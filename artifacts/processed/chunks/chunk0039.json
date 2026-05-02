@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "A company is experiencing a broadcast storm in their Layer 2 network. What is the most likely cause, and how does STP mitigate this?",
+    "output": "The most likely cause is a physical switching loop where multiple active paths exist between switches without a loop-prevention mechanism. Spanning Tree Protocol (STP) mitigates this by using the 802.1D algorithm to elect a Root Bridge. It then calculates the shortest path from every other switch to that bridge, placing redundant ports in a 'Blocking' state to ensure a loop-free logical topology.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez la différence entre le routage statique et le routage dynamique dans un réseau d'entreprise.",
+    "output": "Le routage statique est configuré manuellement par l'administrateur ; il est stable et consomme peu de CPU, mais ne s'adapte pas aux pannes de lien. Le routage dynamique utilise des protocoles comme OSPF ou BGP pour échanger des tables de routage automatiquement. Il permet une convergence rapide en cas de modification de la topologie, bien qu'il nécessite plus de ressources système.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الفرق بين نموذج OSI ونموذج TCP/IP من حيث الطبقات؟",
+    "output": "يتكون نموذج OSI من 7 طبقات (الفيزيائية، ربط البيانات، الشبكة، النقل، الجلسة، التقديم، والتطبيق). بينما يتكون نموذج TCP/IP التقليدي من 4 طبقات (الوصول إلى الشبكة، الإنترنت، النقل، والتطبيق). الفرق الرئيسي هو أن TCP/IP يدمج طبقات الجلسة والتقديم والتطبيق الخاصة بـ OSI في طبقة تطبيق واحدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "An administrator needs to secure a WLAN using WPA3. What are the primary improvements it offers over WPA2?",
+    "output": "WPA3 introduces Simultaneous Authentication of Equals (SAE), replacing the PSK 4-way handshake to protect against offline dictionary attacks. It also mandates Protected Management Frames (PMF) and provides 192-bit cryptographic strength for enterprise environments, ensuring better forward secrecy even if a password is later compromised.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment fonctionne le protocole ARP (Address Resolution Protocol) lors de l'envoi d'un paquet IP ?",
+    "output": "Lorsqu'un hôte connaît l'adresse IP de destination mais pas son adresse MAC, il diffuse une 'ARP Request' (Broadcast) sur le réseau local. L'appareil possédant cette IP répond avec une 'ARP Reply' (Unicast) contenant son adresse MAC. L'expéditeur stocke ensuite cette correspondance dans son cache ARP pour les communications futures.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح وظيفة بروتوكول DHCP والخطوات الأربع لعملية التأجير.",
+    "output": "يعمل DHCP على تعيين عناوين IP تلقائيًا للأجهزة. تتم العملية عبر أربع خطوات (DORA): 1. Discover (بحث العميل عن خادم)، 2. Offer (عرض عنوان من الخادم)، 3. Request (طلب العميل للعنوان المعروض)، 4. Acknowledgment (تأكيد الخادم وحجز العنوان).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A network engineer sees an MTU mismatch between two OSPF neighbors. What happens to the adjacency?",
+    "output": "The OSPF adjacency will fail to form and typically get stuck in the 'EXSTART' or 'EXCHANGE' state. This happens because OSPF includes the interface MTU in its Database Description (DBD) packets. If the MTUs do not match, the routers will not synchronize their Link State Databases (LSDB).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la fonction d'une zone DMZ (Zone Démilitarisée) dans une architecture réseau ?",
+    "output": "Une DMZ est un sous-réseau isolé qui contient les services exposés à l'extérieur (serveurs web, mail). Elle agit comme une zone tampon entre le réseau interne de confiance (LAN) et le réseau non fiable (Internet), limitant les risques si l'un des serveurs publics est compromis.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو دور بروتوكول NAT (ترجمة عناوين الشبكة) في شبكات IPv4؟",
+    "output": "يقوم NAT بتحويل عناوين IP الخاصة (Private) داخل الشبكة المحلية إلى عنوان IP عام (Public) واحد أو أكثر للاتصال بالإنترنت. يساعد ذلك في الحفاظ على العناوين المحدودة لـ IPv4 ويوفر طبقة أمنية أساسية بإخفاء الهيكل الداخلي للشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe the purpose of the Border Gateway Protocol (BGP) and its classification.",
+    "output": "BGP is a Path Vector protocol used to exchange routing information between different Autonomous Systems (AS) on the internet. Unlike OSPF which is an IGP (Interior Gateway Protocol), BGP is an EGP (Exterior Gateway Protocol) that focuses on policy-based routing rather than just technical metrics like hop count or bandwidth.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Trunking' VLAN (802.1Q) et pourquoi est-il utilisé ?",
+    "output": "Le Trunking permet de transporter le trafic de plusieurs VLANs sur un seul lien physique entre deux commutateurs. Il utilise le marquage 802.1Q, qui ajoute un tag (identifiant de VLAN) à l'en-tête de la trame Ethernet pour que le commutateur de réception sache à quel VLAN appartient la trame.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي ميزة استخدام IPv6 مقارنة بـ IPv4؟",
+    "output": "يوفر IPv6 مساحة عناوين ضخمة (128 بت مقارنة بـ 32 بت)، مما يلغي الحاجة إلى NAT. كما يتضمن ميزات مدمجة مثل التكوين التلقائي (SLAAC)، وتحسين معالجة الحزم في الراوترات، ودعم أمني أفضل من خلال التضمين الافتراضي لبروتوكول IPsec.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A server cannot be reached. You perform a 'tracert' and it stops at a specific hop. What does this indicate?",
+    "output": "It indicates that the connection is failing at that specific router or that the subsequent router/firewall is dropping ICMP Time Exceeded packets or Echo Requests. The problem lies either with the routing configuration at that hop or a security policy blocking the traffic beyond that point.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'Default Gateway' pour un ordinateur client.",
+    "output": "La passerelle par défaut est l'adresse IP de l'interface du routeur local sur laquelle un hôte envoie le trafic destiné à un réseau extérieur. Sans elle, un appareil peut communiquer avec les autres machines de son propre sous-réseau, mais ne peut pas accéder à Internet ou à d'autres réseaux distants.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يعمل بروتوكول الـ VLAN (الشبكات المحلية الافتراضية) على تحسين أداء الشبكة؟",
+    "output": "تقوم الـ VLANs بتقسيم نطاق البث (Broadcast Domain) إلى أجزاء أصغر، مما يقلل من حركة المرور غير الضرورية ويحسن الأمان من خلال عزل المجموعات الوظيفية. هذا يمنع انتشار العواصف الإذاعية ويسمح بتطبيق سياسات أمنية محددة لكل قسم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the difference between TCP and UDP in terms of reliability?",
+    "output": "TCP (Transmission Control Protocol) is connection-oriented and provides reliable delivery through sequencing, acknowledgments, and retransmissions. UDP (User Datagram Protocol) is connectionless and 'best-effort,' offering no guarantee of delivery but significantly lower overhead, making it ideal for real-time traffic like VoIP or streaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est l'utilité d'un enregistrement DNS de type 'MX' ?",
+    "output": "L'enregistrement MX (Mail Exchanger) indique quel serveur de messagerie est responsable de la réception des e-mails pour un nom de domaine spécifique. Il pointe généralement vers un enregistrement 'A' ou 'AAAA' qui contient l'adresse IP du serveur de courrier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح الفرق بين التشفير المتماثل (Symmetric) وغير المتماثل (Asymmetric).",
+    "output": "التشفير المتماثل يستخدم مفتاحًا واحدًا للتشفير وفك التشفير، وهو سريع جدًا (مثل AES). التشفير غير المتماثل يستخدم زوجًا من المفاتيح (عام وخاص)؛ ما يتم تشفيره بالعام لا يفك إلا بالخاص، وهو ما يضمن الأمان في تبادل المفاتيح وتوقيع البيانات الرقمية (مثل RSA).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A technician configures a 'Port Channel'. What is the purpose of EtherChannel technology?",
+    "output": "EtherChannel (Port Channel) bundles multiple physical Ethernet links into a single logical link. This provides increased bandwidth (load-balancing) and redundancy; if one physical link fails, the traffic automatically fails over to the remaining links in the bundle without spanning-tree convergence delays.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي وظيفة طبقة 'الوصول إلى الشبكة' (Network Access Layer) في نموذج TCP/IP؟",
+    "output": "هذه الطبقة مسؤولة عن وضع البيانات على الوسائط الفيزيائية (الأسلاك أو الإشارات اللاسلكية). وهي تجمع بين وظائف الطبقة الفيزيائية وطبقة ربط البيانات في نموذج OSI، حيث تتعامل مع العناوين المادية (MAC addresses) وتغليف البيانات في أطر (Frames).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A network engineer wants to prevent rogue DHCP servers from handing out IP addresses on a specific VLAN. What feature should be enabled on the access switches?",
+    "output": "The engineer should enable DHCP Snooping. This feature categorizes ports as 'trusted' (connected to the legitimate DHCP server or uplink) or 'untrusted' (connected to end-users). The switch will drop any DHCP server messages (like DHCP Offer or ACK) received on an untrusted port, effectively blocking rogue servers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez l'utilité du protocole HSRP (Hot Standby Router Protocol).",
+    "output": "HSRP est un protocole de redondance de premier saut (FHRP) propriétaire Cisco. Il permet à plusieurs routeurs de se présenter comme une seule passerelle par défaut virtuelle avec une adresse IP et une adresse MAC partagées. Si le routeur actif tombe en panne, le routeur en veille prend le relais quasi instantanément, assurant la continuité du service pour les clients sans reconfiguration.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي الفكرة الأساسية وراء تقنية الـ SD-WAN وكيف تختلف عن الـ WAN التقليدي؟",
+    "output": "تعتمد SD-WAN على فصل طبقة التحكم (Control Plane) عن طبقة البيانات (Data Plane) باستخدام البرمجيات. بخلاف الـ WAN التقليدي الذي يعتمد على أجهزة التوجيه المادية والروابط الثابتة مثل MPLS، تتيح SD-WAN إدارة حركة المرور بمرونة عبر روابط متعددة (Internet, 4G/5G, MPLS) بناءً على جودة الخدمة والتكلفة، مما يحسن أداء التطبيقات السحابية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the '3-2-1 backup rule' in the context of data center management?",
+    "output": "The 3-2-1 rule dictates that you should have at least 3 copies of your data, stored on 2 different types of media (e.g., disk and tape/cloud), with 1 copy kept off-site. This strategy ensures data resilience against physical disasters, hardware failure, and ransomware encryption.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Décrivez le rôle d'un contrôleur de domaine dans un environnement Active Directory.",
+    "output": "Un contrôleur de domaine (DC) est un serveur qui gère les requêtes de sécurité et d'authentification au sein d'un domaine Windows. Il héberge la base de données Active Directory, vérifie les identifiants des utilisateurs (login/mot de passe), applique les stratégies de groupe (GPO) et gère les autorisations d'accès aux ressources réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح وظيفة سجل الـ CNAME في نظام DNS.",
+    "output": "سجل CNAME (Canonical Name) يُستخدم لإنشاء اسم مستعار (Alias) لاسم نطاق آخر. بدلاً من توجيه الاسم إلى عنوان IP مباشرة، فإنه يوجهه إلى اسم نطاق موجود (A Record). هذا مفيد عند الحاجة لتشغيل عدة خدمات (مثل www و ftp) على نفس الخادم، حيث يتم تغيير عنوان IP في مكان واحد فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "An application is suffering from high jitter. How does a Jitter Buffer help, and where is it typically implemented?",
+    "output": "A Jitter Buffer is used in real-time communication (VoIP/Video) to collect incoming packets and release them at a constant rate to reduce timing variations. It is typically implemented at the receiving endpoint (like an IP phone or gateway). While it improves audio/video smoothness, a buffer that is too large can introduce unwanted latency.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la différence entre une attaque DoS et une attaque DDoS ?",
+    "output": "Une attaque DoS (Denial of Service) provient d'une seule source unique pour saturer une cible. Une attaque DDoS (Distributed Denial of Service) utilise un réseau d'ordinateurs compromis (botnet) répartis géographiquement pour lancer des requêtes simultanées. La nature distribuée de la DDoS la rend beaucoup plus difficile à bloquer par simple filtrage d'IP.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الغرض من استخدام تقنية الـ VTP (VLAN Trunking Protocol) في الشبكات الكبيرة؟",
+    "output": "يُستخدم VTP لتبسيط إدارة الـ VLANs عبر شبكة من المفاتيح (Switches). عند إضافة أو حذف أو تعديل VLAN على المفتاح الذي يعمل كـ 'Server'، يقوم البروتوكول بنشر هذه التغييرات تلقائيًا إلى جميع المفاتيح الأخرى في نفس النطاق (VTP Domain)، مما يقلل من أخطاء التكوين اليدوي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A firewall is configured with 'Implicit Deny'. What does this mean for network traffic?",
+    "output": "Implicit Deny is a fundamental security principle where any traffic that is not explicitly permitted by a defined rule is automatically blocked. It is usually the final 'catch-all' rule at the bottom of an Access Control List (ACL), ensuring that only known and authorized traffic can pass through the network.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Mon téléphone affiche 'Appels d'urgence uniquement'. Ma carte SIM est-elle grillée ?",
+    "output": "Pas forcément. Cela arrive si le téléphone ne capte pas le réseau ou si la SIM est mal insérée. Essayez de nettoyer la puce avec un chiffon sec et de redémarrer l'appareil. Si cela persiste dans plusieurs zones, la SIM est peut-être défectueuse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I change the Wi-Fi password if I can't access 192.168.1.1?",
+    "output": "If you can't access the page, ensure you are connected to that router's Wi-Fi. If you forgot the admin login, you must press the 'Reset' button on the back for 10 seconds. This resets everything to factory defaults (password is usually 'admin' or on the sticker).",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع إرسال 'رسائل صوتية' في الواتساب رغم أن الإنترنت يعمل؟",
+    "output": "تأكد من منح 'صلاحية الميكروفون' لتطبيق واتساب في إعدادات الهاتف. أيضاً، إذا كانت الذاكرة الداخلية لهاتفك ممتلئة، فلن يتمكن التطبيق من تسجيل أو تحميل الرسائل الصوتية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le froid ou la neige peuvent affecter ma connexion 4G ?",
+    "output": "Le froid intense n'affecte pas les ondes, mais de fortes chutes de neige ou une pluie dense peuvent légèrement atténuer le signal entre votre modem et le pylône. En général, l'impact est minime sauf en cas de tempête majeure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I want to block a specific website only for one device in my house. Is it possible?",
+    "output": "Yes, if your router supports 'Parental Controls'. You can target a specific device (using its MAC address) and add the URL to its block list. If your router doesn't support this, you'll need to install filtering software on that specific device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة كم بقي لي من 'جيجابايت' في باقة الألياف البصرية؟",
+    "output": "اشتراكات الألياف البصرية المنزلية (Fiber) هي غير محدودة الحجم عادةً، لذا لا يوجد عداد للبيانات. يمكنك التصفح والتحميل بحرية طوال الشهر طالما أن اشتراكك الزمني ما زال سارياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Ping est-il de 200ms sur les serveurs de jeux européens ?",
+    "output": "Un Ping élevé vers l'Europe peut être dû à un routage international encombré ou à l'utilisation du Wi-Fi. Utilisez un câble Ethernet et fermez les téléchargements en cours. Si vous êtes en 4G, le Ping sera naturellement plus élevé qu'en Fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use my smartphone as a 'Wi-Fi Repeater'?",
+    "output": "Most smartphones can only act as a 'Hotspot' (sharing mobile data), not as a repeater (sharing an existing Wi-Fi). However, some newer high-end Android phones support 'Wi-Fi Sharing' which allows this functionality.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني المودم 'تحديث البرنامج' (Firmware Update) وهل هو ضروري؟",
+    "output": "نعم، التحديث ضروري جداً؛ فهو يغلق الثغرات الأمنية ويحسن استقرار الاتصال. نوصي دائماً بالموافقة على التحديث، مع التأكد من عدم إطفاء المودم أثناء العملية لتجنب تلفه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne ADSL est trop loin du central (NRA) ?",
+    "output": "Dans l'interface du modem, regardez la valeur 'Line Attenuation' (en dB). Si elle dépasse 45 dB, vous êtes loin du central, ce qui explique un débit faible ou instable. L'atténuation idéale est inférieure à 20 dB.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm having 'Packet Loss' in Microsoft Teams meetings. How to fix?",
+    "output": "Packet loss is often caused by Wi-Fi interference. Switch to a wired Ethernet connection. Also, try disabling 'Hardware Acceleration' in Teams settings and ensure no one else is streaming high-definition video on your network during the call.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خدمة انتظار المكالمات' في هاتف شاومي.",
+    "output": "اذهب إلى تطبيق 'الهاتف' > الإعدادات (الثلاث نقاط) > حسابات الاتصال > إعدادات إضافية > انتظار المكالمات. فعل الخيار وسيصلك تنبيه عند وجود مكالمة ثانية أثناء تحدثك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher mon téléphone fixe directement sur la prise murale sans filtre ADSL ?",
+    "output": "Seulement si vous n'avez pas d'internet ADSL sur cette ligne. Si vous avez l'ADSL, le filtre est obligatoire pour séparer les fréquences voix et données, sinon votre internet se coupera dès que vous recevrez un appel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'APN Roaming Protocol' and should I set it to IPv4 or IPv6?",
+    "output": "For best compatibility, set it to 'IPv4/IPv6'. This allows your phone to use the newer IPv6 standard where available while falling back to IPv4 in older networks, ensuring you stay connected while traveling.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر لي 'علامة الـ 5G' رغم أنني اشتريت هاتفاً يدعمها؟",
+    "output": "تأكد من ثلاث نقاط: 1- أن منطقتك مغطاة فعلياً بشبكة 5G. 2- أن شريحتك من نوع USIM حديث. 3- أن خيار الـ 5G مفعل في إعدادات الشبكة بهاتفك. يمكنك التأكد من التغطية عبر خارطة موقعنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment créer un compte sur l'application mobile sans numéro de client ?",
+    "output": "Le numéro de client (ou numéro de ligne) est indispensable pour l'inscription car il lie l'application à votre contrat. Vous le trouverez en haut de votre facture ou sur votre contrat initial. Sans lui, vous ne pourrez pas voir vos consommations.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I request a 'Technician Visit' on a Friday or a public holiday?",
+    "output": "Technical support for home users is generally available from Sunday to Thursday. However, for critical infrastructure faults or for our Business (VIP) clients, we have emergency standby teams available 24/7.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تغيير 'تشفير الواي فاي' من TKIP إلى AES.",
+    "output": "ادخل لإعدادات المودم، قسم 'Security'. اختر نمط WPA2-PSK وغير 'Encryption' إلى AES. نظام AES أسرع وأكثر أماناً، وهو ضروري للوصول لسرعات تتجاوز 54 ميجا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon modem redémarre-t-il tout seul plusieurs fois par jour ?",
+    "output": "Cela peut être dû à une surchauffe ou à une alimentation électrique instable. Vérifiez que le modem est bien ventilé et essayez de le brancher sur une autre prise. Si le problème persiste, le bloc d'alimentation est peut-être fatigué.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set up a 'Static Route' for my office VPN to work?",
+    "output": "In the router's Advanced settings, look for 'Static Route'. You will need to enter the Destination Network IP, Subnet Mask, and the Gateway (your VPN server IP). This tells the router exactly where to send VPN traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتم إلغاء 'باقة الإنترنت' الخاصة بي قبل موعد انتهائها؟",
+    "output": "الباقات تنتهي إما بانتهاء 'المدة الزمنية' أو بانتهاء 'حجم البيانات'. إذا استهلكت جميع الـ جيجابايت المتاحة قبل نهاية الشهر، فستتوقف الباقة تلقائياً. يمكنك التحقق من استهلاكك عبر التطبيق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un câble de téléphone de 15 mètres pour mon modem ?",
+    "output": "Il est déconseillé d'utiliser un long câble entre la prise murale et le modem ADSL, car cela affaiblit le signal. Il vaut mieux placer le modem près de la prise et utiliser un long câble Ethernet pour relier votre PC.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find my 'External IP' address to share with my IT support?",
+    "output": "The easiest way is to search 'What is my IP' on Google. Alternatively, log into your router and check the 'WAN' status page. Your external (Public) IP is the one assigned by our network to your device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خاصية الرد التلقائي' عند الانشغال.",
+    "output": "يمكنك تفعيل 'تحويل المكالمات عند الانشغال' بطلب الكود *67*الرقم#. بمجرد تفعيله، سيتم تحويل أي مكالمة تصلك وأنت تتحدث إلى الرقم الذي اخترته (مثلاً بريدك الصوتي).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma prise de fibre optique est cassée à l'intérieur ?",
+    "output": "Si le voyant 'LOS' clignote en rouge et que vous avez récemment déplacé le modem ou nettoyé le câble, il est probable que la fibre de verre soit brisée. Ne regardez jamais dans le connecteur (danger pour les yeux) et demandez un technicien.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 443' for my own secure server on a home plan?",
+    "output": "Port 443 is typically open on most home plans, but some routers reserve it for their own web interface. You might need to change the router's remote management port to 8443 first before you can forward 443 to your local server.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'رصيد غير كافٍ' عند محاولة إرسال SMS لرقم دولي؟",
+    "output": "الرسائل الدولية لها تسعيرة مختلفة عن الرسائل المحلية. تأكد من شحن 'رصيد إضافي' (Credit) وليس باقة إنترنت فقط، لأن الباقات عادة لا تشمل الرسائل الدولية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer le 'Mode Nuit' pour couper le Wi-Fi automatiquement ?",
+    "output": "Dans les paramètres 'WLAN Schedule' ou 'Time Settings' de votre modem, vous pouvez définir des plages horaires (ex: 00:00 à 07:00) où le Wi-Fi s'éteint tout seul pour réduire les ondes et économiser l'énergie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Limited Connectivity' on my laptop while other devices work fine?",
+    "output": "Try 'Forgetting' the network on your laptop and reconnecting. If that doesn't work, reset your network stack: open CMD as admin and type 'netsh winsock reset', then restart your laptop. This fixes most local Windows network bugs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'رصيد مجاني' بمناسبة عيد ميلادي.",
+    "output": "نحن نقدر ولاءك! عادة ما نرسل هدايا (دقائق أو إنترنت) تلقائياً لعملائنا في مناسباتهم الخاصة. تأكد من أن تاريخ ميلادك مسجل بشكل صحيح في بياناتك لدى الوكالة لتصلك الهدية عبر رسالة نصية.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use 'Port Forwarding' with more than one device for the same port?",
+    "output": "No, a single external port can only be directed to ONE internal IP. If you have two cameras, you must use different external ports (e.g., 8081 for Cam1 and 8082 for Cam2).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne fixe est sur écoute ?",
+    "output": "Les bruits de fond sont généralement dus à de l'humidité dans les câbles. Techniquement, une interception légale est indétectable par l'utilisateur. Si vous avez des doutes sur la sécurité, utilisez des applications cryptées.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خاصية حجب الأرقام' المزعجة.",
+    "output": "معظم الهواتف الحديثة تحتوي على 'قائمة سوداء' مدمجة. اضغط مطولاً على الرقم في سجل المكالمات واختر 'حظر'. لن يتمكن هذا الرقم من الوصول إليك مجدداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I clear the 'ARP Cache' on my Windows computer?",
+    "output": "Open Command Prompt as Administrator and type 'arp -d'. This forces your computer to re-verify the physical MAC addresses of your router and other devices on your local network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je demander une adresse 'IP Fixe' pour mon entreprise ?",
+    "output": "Oui, c'est une option payante pour les comptes Business. Elle est indispensable si vous gérez vos propres serveurs de messagerie ou un VPN inter-sites permanent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يفتح موقع 'تويتش' (Twitch) بسلاسة رغم أن السرعة عالية؟",
+    "output": "تويتش يستخدم خوادم بعيدة قد لا تكون مرتبطة بشكل مباشر بشبكتنا. جرب استخدام 'VPN' أو تغيير الـ DNS لعل ذلك يحسن المسار (Routing) نحو خوادم البث.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'MAC Filtering' to allow only my family's phones?",
+    "output": "Go to Security > MAC Filter. Change the mode to 'Whitelist'. Add the MAC addresses of your family's phones. Warning: If you don't add your own PC/phone first, you will lock yourself out of the router!",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est en mode 'Pont' (Bridge) ?",
+    "output": "Si vous ne pouvez pas accéder à internet sans lancer une connexion manuelle sur votre PC, ou si votre propre routeur reçoit une IP publique, alors votre modem est en mode Bridge.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الإنترنت' عبر الرسائل النصية.",
+    "output": "أرسل '1' للباقة اليومية، أو '2' للأسبوعية، إلى الرقم 600. ستصلك رسالة تأكيد فورية وسيتم خصم المبلغ من رصيدك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'OpenDNS' to filter adult content for my children?",
+    "output": "Yes, set your router's DNS to 208.67.222.123 and 208.67.220.123. This is a free and very effective way to block inappropriate websites for every device in your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma Fibre est saturée par trop d'utilisateurs ?",
+    "output": "Regardez le voyant 'LAN' ou 'Wi-Fi'. S'il clignote frénétiquement alors que vous ne faites rien, un appareil télécharge peut-être une mise à jour cachée. Utilisez le gestionnaire d'appareils du modem pour voir qui consomme quoi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا أحصل على 'Ping' عالٍ جداً عند استخدام الواي فاي؟",
+    "output": "الواي فاي يتأثر بالمسافة والعوائق. للألعاب الأونلاين، ننصح دائماً باستخدام 'كابل إيثرنت' فهو يضمن استقراراً تاماً للبينغ وعدم فقدان البيانات (Packet Loss).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I factory reset my modem if the 'Reset' button is broken?",
+    "output": "If you can still log into the web interface, go to System Tools > Restore Default. If you can't log in and the button is broken, you will need to take it to our technical center for repair.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer mon modem 4G par un modèle plus récent ?",
+    "output": "Oui, vous pouvez acheter le dernier modèle '4G+' en agence. Il supporte l'agrégation de bandes, ce qui peut doubler votre vitesse par rapport aux anciens modèles simples.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'إشعار الرصيد' بعد كل مكالمة.",
+    "output": "هذه الخدمة مفعلة تلقائياً. ستظهر لك رسالة منبثقة على الشاشة فور انتهاء أي مكالمة توضح مدتها والتكلفة والرصيد المتبقي في حسابك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I've been waiting for a technician for 3 hours! This is unacceptable. Fix my internet now!",
+    "output": "I sincerely apologize for the delay and understand your frustration. I have checked the dispatch status; the technician is currently finishing a nearby task. I've marked your ticket as 'High Priority' to ensure you are the very next stop. Thank you for your patience.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لقد سئمت من انقطاع الخدمة المتكرر. أريد التحدث إلى المدير فوراً!",
+    "output": "أعتذر بشدة عن الإزعاج الذي سببه لك انقطاع الخدمة. بصفتي مساعداً تقنياً، قمت برفع تقرير مفصل بجميع الانقطاعات الأخيرة إلى القسم المختص للمراجعة الفورية. هل ترغب في أن يقوم مشرف الفريق بالاتصال بك هاتفياً خلال ساعة؟",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Votre service est médiocre. Je vais résilier mon abonnement et aller chez la concurrence.",
+    "output": "Nous regrettons sincèrement que notre service ne soit pas à la hauteur de vos attentes. Avant de procéder à la résiliation, permettez-moi de vérifier si un geste commercial ou une mise à niveau technique peut résoudre votre problème. Votre satisfaction est notre priorité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I report a physical damage to the fiber box in my building's hallway?",
+    "output": "Thank you for reporting this. Please provide the building address and, if possible, a photo of the damage via our app. I am creating an emergency infrastructure ticket (Level 5 Escalation) to have our field team secure the box within 24 hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تم سحب مبلغ إضافي من بطاقتي الذهبية هذا الشهر؟",
+    "output": "يرجى تزويدي برقم الفاتورة. سأقوم بمراجعة السجل المالي فوراً. قد يكون السبب باقة إضافية تم تفعيلها أو رسوم متأخرة من الشهر الماضي. إذا تبين وجود خطأ، سنقوم برد المبلغ كرصيد لحسابك في الفاتورة القادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le nom du titulaire du contrat car je déménage et mon colocataire reste ?",
+    "output": "Oui, c'est une procédure de 'Cession de Contrat'. Vous et votre colocataire devez signer un formulaire de transfert. Votre colocataire devra fournir une pièce d'identité et un justificatif de domicile pour reprendre la ligne à son nom.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My internet is working but I can't access my company's VPN. My IT guy says it's your fault.",
+    "output": "This often relates to 'MTU size' or 'SIP ALG' settings in the router. I recommend disabling SIP ALG in the security settings and setting the MTU to 1492. This usually resolves VPN tunneling issues on our network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد حجب الأرقام الدولية من الاتصال بي، هل هذا ممكن؟",
+    "output": "نعم، يمكنك تفعيل ميزة 'حظر المكالمات الدولية الواردة' عبر إعدادات حسابك في التطبيق أو بطلب الكود *35*0000*1# (إذا كان الرمز الافتراضي هو 0000). سيمنع هذا جميع الأرقام من خارج الدولة من الوصول إليك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que votre modem 4G supporte les antennes externes SMA ?",
+    "output": "Oui, la plupart de nos modèles (comme le Huawei B311/B535) possèdent deux ports SMA à l'arrière sous un cache plastique. Vous pouvez y brancher une antenne Yagi ou MIMO pour améliorer la réception dans les zones à faible signal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I see a strange device called 'Wokwi-Guest' on my network. Is someone hacking me?",
+    "output": "Don't panic. If you use smart home devices or microcontrollers (like ESP32), they sometimes broadcast their own setup SSID. However, for safety, I suggest checking your 'Connected Devices' list in the router settings and changing your Wi-Fi password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني الحصول على 'رقم PUK2'؟ الهاتف يطلبه مني.",
+    "output": "رمز PUK2 يُستخدم للوصول إلى وظائف محددة في الشريحة. يمكنك العثور عليه مطبوعاً على البطاقة البلاستيكية الأصلية للشريحة، أو يمكننا تزويدك به بعد التحقق من بيانات هويتك عبر الاتصال بخدمة العملاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma latence est passée de 20ms à 200ms en jouant à LoL. Pourquoi ?",
+    "output": "Une hausse soudaine de latence (Ping) peut être due à une saturation du canal Wi-Fi ou à un téléchargement en arrière-plan. Essayez de passer sur la bande 5GHz ou d'utiliser un câble Ethernet pour éliminer les interférences locales.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use my router's USB port to charge my phone?",
+    "output": "While the port provides 5V power, it is designed for data transfer (USB drives/printers) and has a low amperage (usually 0.5A). Charging a phone will be extremely slow and might cause the router to overheat or reboot.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع إرسال صور في واتساب رغم أن المتصفح يفتح المواقع؟",
+    "output": "هذا يشير إلى أن 'سرعة الرفع' (Upload) ضعيفة جداً أو أن هناك قيوداً في إعدادات التطبيق. تأكد من منح واتساب صلاحية الوصول الكامل للبيانات في إعدادات الهاتف وجرب إعادة تشغيل المودم لتحديث الجلسة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer le mode 'Pont' (Bridge) sur le modem ZTE ?",
+    "output": "Allez dans 'Network' > 'WAN Connection'. Modifiez la connexion existante et changez le 'Type' de 'Route' à 'Bridge'. Attention : cela désactivera le Wi-Fi du modem et nécessitera l'utilisation d'un routeur externe pour gérer vos appareils.",
+    "lang": "fr"
+  }
+]

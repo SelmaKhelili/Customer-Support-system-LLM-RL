@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "هل يمكنني ربط هاتفي الأرضي مباشرة بجهاز المودم في تقنية الألياف البصرية؟",
+    "output": "نعم، في تقنية FTTH، يتم ربط الهاتف الأرضي بمنفذ 'TEL' أو 'POTS' الموجود خلف المودم لاستخدام خدمة الهاتف عبر الإنترنت (VoIP).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to set up a static IP on my Windows 11 PC for hosting a local game server.",
+    "output": "Go to Network Settings > Ethernet > IP Assignment. Change 'Automatic (DHCP)' to 'Manual', enable IPv4, and enter an IP like 192.168.1.50 with 255.255.255.0 as the mask.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment puis-je transférer ma SIM physique actuelle vers une eSIM ?",
+    "output": "Générez un code de transfert via l'application mobile, puis scannez le code QR affiché sur votre nouvel appareil. Votre SIM physique sera désactivée dès que l'eSIM sera active.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أواجه مشكلة في استقبال رسائل الـ OTP من البنك، هل هناك حظر على رقمي؟",
+    "output": "لا يوجد حظر عادةً، لكن تأكد من أن ذاكرة الرسائل ليست ممتلئة، وأنك لم تقم بتفعيل 'حظر الأرقام غير المعروفة' في إعدادات الرسائل بهاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What are the APN settings for using a 4G tablet as a hotspot?",
+    "output": "The APN should be set to 'internet.telecom'. Set the 'APN Protocol' to IPv4/IPv6 and make sure the 'Tethering' or 'Hotspot' feature is enabled in the device settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je avoir une réduction si j'installe plusieurs lignes Fibre dans le même immeuble ?",
+    "output": "Oui, nous proposons des offres 'Immeuble Connecté' avec des tarifs dégressifs pour les copropriétés ou les promoteurs immobiliers. Contactez notre service commercial.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خدمة 'إنترنت الأشياء' (IoT) لمنزلي الذكي؟",
+    "output": "نحن نوفر شرائح M2M المخصصة لأجهزة الإنذار والكاميرات. يمكنك تفعيل باقة IoT الشهرية التي تبدأ من 200 دج للشهر عبر أي وكالة تجارية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My modem keeps rebooting every 10 minutes. Is it a hardware issue?",
+    "output": "It could be a faulty power adapter or overheating. Try plugging it into a different wall socket and ensure it's in a well-ventilated area. If it continues, we will replace it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment bloquer les achats 'In-App' facturés directement sur ma facture mobile ?",
+    "output": "Désactivez l'option 'Paiement par Mobile' dans votre espace client sous l'onglet 'Services Tiers' pour bloquer toute facturation directe depuis Google Play ou App Store.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية استرجاع رصيد باقة الإنترنت إذا قمت بإلغائها عن طريق الخطأ.",
+    "output": "للأسف، بمجرد تأكيد إلغاء الباقة، يتم حذف الحجم المتبقي ولا يمكن استرجاعه آلياً. يمكنك الاتصال بخدمة العملاء 100 لتقديم التماس في الحالات الاستثنائية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Is the 5G signal safe for home use near children?",
+    "output": "Yes, our 5G equipment operates within the international safety limits set by ICNIRP. The radio waves used are non-ionizing and are similar to those used in Wi-Fi and TV.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment configurer le contrôle parental sur le décodeur TV ?",
+    "output": "Allez dans Paramètres > Sécurité > Contrôle Parental. Vous pouvez y définir un code PIN pour bloquer l'accès aux chaînes ou aux contenus classés par âge.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا تصلني تنبيهات استهلاك الـ 80% والـ 100% من الباقة؟",
+    "output": "تأكد من أن رقمك مفعل لاستقبال 'رسائل النظام' ومن أنك لم تضع رقم الخدمة 660 في قائمة الحظر بهاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to host a website on my home connection. Do you allow port 80 and 443?",
+    "output": "For residential accounts, these ports are often blocked for security. You would need a 'Business Fiber' plan with a Static IP to have full control over web hosting ports.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment réinitialiser le mot de passe du Wi-Fi invité ?",
+    "output": "Accédez à l'interface de gestion (192.168.1.1), allez dans l'onglet 'Réseau Invité' et modifiez le mot de passe dans le champ 'Clé partagée'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني دفع فاتورة صديقي باستخدام بطاقتي الذهبية عبر هاتفي؟",
+    "output": "نعم، تطبيقنا يتيح لك إدخال 'رقم العقد' أو 'رقم الهاتف' لأي مشترك آخر وإتمام عملية الدفع له بكل سهولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My speed drops significantly when I connect my laptop via VPN.",
+    "output": "A VPN adds encryption overhead and routes data through another server, which naturally slows down the connection. Try choosing a VPN server closer to your actual location.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Ping' et pourquoi est-il élevé sur ma ligne ADSL ?",
+    "output": "Le Ping mesure le temps de réponse de votre connexion. S'il est élevé, cela peut être dû à une friture sur la ligne de cuivre ou à un téléchargement en cours sur un autre appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تحويل شريحتي مسبقة الدفع إلى شريحة 'بيانات فقط' (Data SIM)؟",
+    "output": "لا يمكن تحويل الشريحة الصوتية إلى شريحة بيانات، ولكن يمكنك شراء شريحة بيانات جديدة (4G Modem SIM) وتفعيلها في نفس الوقت على اسمك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I lost my broadband username and password for the PPPoE connection.",
+    "output": "You can retrieve them by sending 'PPPOE' to 100 from your registered mobile number, or by checking the back of your original contract document.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Le câble de fibre optique dans mon salon est plié, est-ce grave ?",
+    "output": "Oui, les câbles en fibre sont très sensibles. Une pliure excessive peut casser le verre interne et causer des pertes de signal. Évitez de le plier à plus de 90 degrés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل توجد باقة خاصة لمتابعة مباريات كرة القدم؟",
+    "output": "نعم، لدينا باقة 'ستريم برو' التي تمنحك وصولاً مجانياً لتطبيق 'BeIN Connect' و 50 جيجابايت مخصصة للبث المباشر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use a third-party router instead of the one provided by the company?",
+    "output": "For ADSL/VDSL, yes. For Fiber (FTTH), you must use our ONT (Modem) because it is specifically registered on our network, but you can bridge it to your own router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon numéro est éligible à la migration vers la Fibre ?",
+    "output": "Entrez votre numéro de téléphone fixe sur notre test d'éligibilité en ligne. Si votre quartier est câblé, une option 'Demander la Fibre' apparaîtra.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تفعيل ميزة 'الأرقام المحظورة' دولياً لمنع المكالمات من دول معينة.",
+    "output": "يمكننا تفعيل 'حظر المكالمات الدولية الصادرة' بالكامل، ولكن لحظر دول محددة، ستحتاج لاستخدام تطبيق إدارة المكالمات على هاتفك الذكي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the 'FUP' (Fair Usage Policy) for the 4G unlimited plan?",
+    "output": "After consuming 100GB in a month, your speed will be reduced to 512Kbps until the end of the billing cycle, but your connection will remain active.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer le canal Wi-Fi pour éviter les interférences ?",
+    "output": "Oui, allez dans les paramètres Wi-Fi du modem et changez le canal de 'Auto' à 1, 6 ou 11, qui sont les canaux les moins encombrés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا تعمل خدمة 'الجيل الخامس' في الطابق السفلي من منزلي؟",
+    "output": "إشارات الـ 5G ذات تردد عالي وتواجه صعوبة في اختراق الجدران الخرسانية السميكة. نوصي باستخدام 'موسع إشارة' (Wifi Extender) لتحسين التغطية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check my broadband data balance without logging into the portal?",
+    "output": "Simply dial *222# from the mobile number linked to your broadband account to receive an instant SMS with your remaining data volume.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma demande de nouvelle ligne a été acceptée ?",
+    "output": "Vous recevrez un SMS de confirmation dès que l'étude technique sera terminée. Vous pouvez aussi suivre l'état sur l'application mobile via 'Mes Demandes'.",
+    "lang": "fr"
+  }
+]

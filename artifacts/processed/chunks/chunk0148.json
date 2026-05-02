@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "My router is completely dead, no lights at all.",
+    "output": "For a dead router: 1. Verify the wall outlet is working by plugging in a lamp. 2. Check if the power adapter is securely plugged into both the wall and the back of the router. 3. If it's still dead, the power supply or router is fried and needs replacement.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I turn on Data Saver mode to use less mobile data?",
+    "output": "To enable Data Saver: 1. On Android: Go to Settings > Network & internet > Data Saver and turn it on. 2. On iPhone: Go to Settings > Cellular > Cellular Data Options, and toggle on 'Low Data Mode'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I can make calls but my mobile internet isn't working.",
+    "output": "If only data is failing: 1. Ensure 'Cellular Data' is turned on in settings. 2. Toggle Airplane mode on for 10 seconds, then off. 3. If that fails, go to Settings > Network > Reset Network Settings to clear any corrupted data profiles.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I check my remaining high-speed hotspot data?",
+    "output": "To check hotspot usage: 1. Open our carrier app or dial *123# and press call. 2. Navigate to 'Usage' or 'Plan Details'. 3. You will see separate meters for your standard mobile data and your dedicated mobile hotspot data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I restrict background data for a specific app?",
+    "output": "To restrict an app: 1. Go to Settings > Apps. 2. Select the data-hungry app (like Instagram). 3. Tap 'Mobile data & Wi-Fi'. 4. Toggle off 'Background data'. The app will now only load new content when you actively open it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I switch my network mode to LTE only?",
+    "output": "To lock to LTE: 1. Open your phone's dialer. 2. Type *#*#4636#*#* to open the testing menu. 3. Tap 'Phone information'. 4. Under 'Set Preferred Network Type', select 'LTE only'. Note: This may prevent you from making calls if VoLTE isn't active.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone says 'No Service' indoors, how do I use Wi-Fi calling?",
+    "output": "To use Wi-Fi Calling: 1. Go to Settings > Cellular > Wi-Fi Calling. 2. Toggle it ON. 3. Enter your E911 emergency address when prompted. When you have low signal but strong Wi-Fi, calls will route through the internet automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I manually update carrier settings on my iPhone?",
+    "output": "To check for carrier updates: 1. Ensure you are connected to Wi-Fi. 2. Go to Settings > General > About. 3. Wait on this screen for about 15 seconds. If an update is available, a prompt will appear asking you to update. Tap 'Update'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I stop apps from automatically updating over cellular data?",
+    "output": "To stop auto-updates on data: 1. On iPhone: Go to Settings > App Store, and turn off 'Automatic Downloads' under Cellular Data. 2. On Android: Open the Play Store, tap your profile > Settings > Network Preferences > Auto-update apps, and select 'Over Wi-Fi only'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I clear the cache of my phone's SIM toolkit app?",
+    "output": "To clear SIM Toolkit cache: 1. Go to Android Settings > Apps. 2. Ensure system apps are visible. 3. Find 'SIM Toolkit' in the list. 4. Tap 'Storage' then 'Clear Cache' and 'Clear Data'. Restart your phone to refresh the SIM connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I know if my phone is using the 5G Ultra Wideband network?",
+    "output": "To identify Ultra Wideband: Look at the network icon in your status bar at the top of your screen. Standard 5G will just show '5G'. If you are on the high-speed millimeter-wave network, you will see '5G UW', '5G UC', or '5G+', depending on your carrier.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I download a payment receipt for my employer?",
+    "output": "To get a receipt: 1. Log into your account online. 2. Go to 'Billing & Payments'. 3. Click 'Payment History'. 4. Click the 'Download PDF' icon next to the payment date. This document serves as an official receipt.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up paperless billing?",
+    "output": "To enroll in paperless billing: 1. Open the mobile app. 2. Navigate to 'Billing Settings'. 3. Toggle 'Paperless Billing' to the ON position. 4. Verify your email address. You will now receive statements via email, which often includes a monthly discount.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to make a split payment using two different credit cards.",
+    "output": "To split a payment: 1. Log into the portal and click 'Make a Payment'. 2. Instead of paying the full balance, edit the 'Payment Amount' box to the amount you want to charge the first card, and process it. 3. Repeat the process for the remaining balance with the second card.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I dispute a late fee on my bill?",
+    "output": "To dispute a fee: 1. Log into your account via the app. 2. Open the 'Support' chat. 3. Type 'Dispute late fee'. The automated system will review your payment history. If you have a good record, it will usually issue an instant courtesy credit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change my billing cycle date?",
+    "output": "To change your due date: 1. Call customer service or use the web portal. 2. Go to 'Account Settings' > 'Change Due Date'. 3. Select a new available date. Note: Your next bill will be prorated to adjust to the new billing cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How can I see if my AutoPay went through successfully?",
+    "output": "To verify AutoPay: 1. Open the app and check the Home screen. If the balance says $0.00, it processed. 2. You can also go to 'Payment History' to see the exact date, time, and confirmation number of the automated transaction.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I have a credit balance on my account, how do I get a refund?",
+    "output": "For a credit refund: 1. If the credit is left over after a cancellation, a refund check is automatically mailed to you within 30 days. 2. If it's an active account, the credit will automatically apply to next month's bill. To request it back to your card, you must call billing support.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I find my account number without looking at a paper bill?",
+    "output": "To find your account number: 1. Open the carrier app. 2. Tap on the 'Profile' or 'Account' tab at the bottom. 3. Your 9 to 12 digit account number will be displayed at the top of the screen, right below your name.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I apply a student discount to my plan?",
+    "output": "To apply a student discount: 1. Go to our website's Student Discount portal. 2. Click 'Verify Eligibility'. 3. You will be redirected to UNiDAYS or SheerID to log in with your .edu email. Once verified, the discount will be applied to your next billing cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I update my billing address after moving?",
+    "output": "To update your address: 1. Log into your account online. 2. Go to 'Profile & Settings'. 3. Under 'Contact Information', click 'Edit' next to your billing address. 4. Enter your new address and click 'Save'. Make sure your credit card zip code matches this new address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I purchase an international travel pass?",
+    "output": "To buy a travel pass: 1. Open the app and select 'International & Roaming'. 2. Enter your destination country. 3. Choose the 'Daily Pass' or 'Monthly Pass' option. 4. Select the start date of your trip and confirm the purchase.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone is not connecting to any network in Europe.",
+    "output": "To fix international connection issues: 1. Go to Settings > Cellular > Network Selection. 2. Turn off 'Automatic'. 3. Wait for the list of networks to populate (can take 2 minutes). 4. Manually select a major local carrier (like Vodafone or Orange).",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I make a local call in a foreign country?",
+    "output": "To call locally abroad: 1. Open your dialer. 2. Hold the '0' key to type a '+' sign. 3. Enter the country code of the country you are currently in. 4. Enter the local phone number and press call.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I completely disable roaming so I don't get charged?",
+    "output": "To disable roaming: 1. Call customer service to put a hard block on international roaming at the account level. OR 2. On your phone, go to Settings > Cellular and turn off 'Data Roaming', and keep your phone in Airplane mode with Wi-Fi enabled.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I check roaming rates for a specific country?",
+    "output": "To check rates: 1. Send a text message with the name of the country to our Roaming Info number (e.g., text 'FRANCE' to 150). 2. You will instantly receive an SMS detailing the per-minute, per-SMS, and per-MB charges for that specific destination.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use my domestic data plan in Canada and Mexico?",
+    "output": "To use data in North America: 1. Check your plan details in the app. Most premium unlimited plans include Canada and Mexico at no extra charge. 2. Just ensure 'Data Roaming' is toggled ON in your phone settings when you cross the border.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I access my voicemail while traveling internationally?",
+    "output": "To check voicemail abroad: 1. Open your dialer. 2. Dial your own mobile number using the full international format (e.g., +1-555-123-4567). 3. When your greeting starts, press the '*' key. 4. Enter your voicemail PIN to listen to your messages.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I know if I'm connected to a cruise ship network?",
+    "output": "To identify maritime networks: Check your carrier tag at the top of the screen. If it says 'Cellular at Sea', '901', or 'Norwegian', you are on the ship's satellite network. Rates are extremely high, so we recommend airplane mode unless you purchased a Cruise Pass.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up an eSIM for travel before I leave?",
+    "output": "To prepare a travel eSIM: 1. Buy the international eSIM plan online. 2. Scan the provided QR code in your Cellular Settings > 'Add eSIM'. 3. Leave the new eSIM turned OFF. 4. Turn it ON only when your plane lands at your destination.",
+    "lang": "en"
+  }
+]

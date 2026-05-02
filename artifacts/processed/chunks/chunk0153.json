@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "هل سرعة الرفع (Upload) مهمة في الألعاب؟",
+    "output": "سرعة الرفع مهمة، لكن في الألعاب الأونلاين العامل الأهم هو سرعة الاستجابة (Ping). تأكد من توصيل البلايستيشن أو الكمبيوتر بالمودم عبر سلك (Ethernet) للحصول على أفضل استجابة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني نقل ملكية خط الإنترنت باسم شخص آخر؟",
+    "output": "لنقل الملكية، يجب أن يقوم المالك الحالي برفع طلب 'تنازل' من خلال التطبيق وإدخال رقم هوية المالك الجديد. سيصل للمالك الجديد رسالة لتأكيد قبول النقل عبر نظام 'أبشر'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "تم سحب مبلغ الفاتورة مرتين من بطاقتي الائتمانية.",
+    "output": "أعتذر عن هذا الخطأ التقني. أرى العملية المزدوجة في النظام بسبب تأخر استجابة البنك. سيتم رد المبلغ الثاني تلقائياً إلى حسابك البطاقة خلال 3 إلى 5 أيام عمل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد إلغاء الاشتراك في خدمة البث التلفزيوني لديكم.",
+    "output": "بكل سرور يمكنني مساعدتك في ذلك. الإلغاء لا يتطلب أي رسوم، وسيتم إيقاف الخدمة بنهاية دورتك الفوترية الحالية. هل هناك سبب معين للإلغاء لنتمكن من تحسين خدماتنا؟",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل تقدمون باقات إنترنت خاصة لضعاف السمع أو البصر؟",
+    "output": "نعم، نحن فخورون بدعم ذوي الهمم. نقدم خصماً يصل إلى 50% على باقات مختارة للمسجلين في بطاقة 'تسهيلات' لذوي الإعاقة. يمكنك تفعيلها بزيارة أقرب فرع مع إبراز البطاقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "جهاز التلفزيون يطلب مني إدخال رمز القفل الأبوي وأنا لا أعرفه.",
+    "output": "الرمز الافتراضي لجميع أجهزتنا هو 0000. إذا قمت بتغييره ونسيته، يمكنني إعادة تعيينه لك من النظام الآن لتتمكن من ضبط إعدادات القفل من جديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I set up a guest Wi-Fi network?",
+    "output": "I can help with that! It's great for security. 1. Log into your router at 192.168.1.1. 2. Go to 'Wireless' > 'Guest Network'. 3. Enable it and set a new password. 4. Save changes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to change my Wi-Fi password immediately.",
+    "output": "Let's secure your network right away. 1. Open our ISP app. 2. Tap 'My Network'. 3. Select your Wi-Fi name. 4. Tap 'Edit Password', type the new one, and hit Save. Your router will restart.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I hide my Wi-Fi name from neighbors?",
+    "output": "Hiding your SSID is a smart move. 1. Access your router's admin page via browser. 2. Navigate to WLAN settings. 3. Uncheck the box that says 'Broadcast SSID'. 4. Apply changes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the WPS button on my router for?",
+    "output": "WPS lets you connect devices without typing a password. 1. Press the WPS button on the router for 2 seconds. 2. Within two minutes, select the network on your device. It will connect automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I update my router's firmware?",
+    "output": "Keeping firmware updated ensures peak performance. 1. Log into your router's web interface. 2. Go to 'System Tools' or 'Administration'. 3. Click 'Firmware Upgrade' and then 'Check for Updates'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I set bedtime limits on the Wi-Fi for my kids?",
+    "output": "Absolutely, parental controls are built-in. 1. Open our network app. 2. Go to 'Family Profiles'. 3. Create a profile for your child's devices. 4. Set the 'Bedtime' schedule to pause their internet automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I force my laptop to use the 5GHz band?",
+    "output": "To prioritize speed: 1. Log into the router. 2. Turn off 'Band Steering' or 'Smart Connect'. 3. Rename your 5GHz network (e.g., add '-5G'). 4. Connect your laptop specifically to that new name.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My internet is crawling. How do I reboot the router?",
+    "output": "A quick reboot solves most speed issues. 1. Unplug the power cord from the back of the router. 2. Wait exactly 30 seconds. 3. Plug it back in and wait 2 minutes for the lights to stabilize.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How can I see who is connected to my Wi-Fi?",
+    "output": "I understand wanting to check for freeloaders! 1. Open the carrier app. 2. Tap on 'Connected Devices'. You'll see a list of everything currently using your internet. You can pause any unknown devices here.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to open a port for my Xbox gaming.",
+    "output": "Let's fix your NAT type. 1. Log into 192.168.1.1. 2. Go to 'Advanced' > 'Port Forwarding'. 3. Add a new rule with your Xbox's IP address and the specific port numbers required by Xbox Live.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up AutoPay to save $5 a month?",
+    "output": "Great choice for the discount! 1. Log into your account online. 2. Go to 'Billing'. 3. Click 'Enroll in AutoPay'. 4. Link your bank account or debit card and confirm the terms.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I switch to paperless billing?",
+    "output": "Going green is easy! 1. Open our mobile app. 2. Tap 'More' > 'Settings' > 'Paperless Billing'. 3. Toggle it on and confirm your preferred email address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "There is a $10 fee on my bill I don't recognize. How do I dispute it?",
+    "output": "I totally get why an unexpected fee is upsetting. 1. Open the app and go to 'Billing'. 2. Tap the specific charge. 3. Select 'Dispute this charge'. Our automated system will review and likely issue a credit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need a PDF of my bill for my employer.",
+    "output": "I can guide you to your official statements. 1. Log into the website. 2. Click 'Billing History'. 3. Next to the month you need, click the small PDF icon to download the document.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I move my bill due date to the 15th?",
+    "output": "We can certainly adjust that to fit your payday. 1. Go to 'Account Settings' in the app. 2. Tap 'Payment Due Date'. 3. Select the 15th from the calendar. Note: Your next bill will be prorated.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I add a new credit card to my account?",
+    "output": "Updating payment methods is quick. 1. Log into your web portal. 2. Go to 'Payment Methods'. 3. Click 'Add New Card', enter the details, and set it as your default payment option.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I split my bill payment between two cards?",
+    "output": "Yes, you can do partial payments. 1. Click 'Make a Payment' in the app. 2. Change the payment amount to what you want on the first card and submit. 3. Repeat with the second card for the remaining balance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Where do I type in this promotional code?",
+    "output": "Let's get you that discount! 1. Go to the checkout or billing page online. 2. Look for the 'Add Promo Code' link below your total. 3. Enter the code and click 'Apply'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I check my prepaid balance quickly?",
+    "output": "You can check it without using data. 1. Open your phone's dialer. 2. Dial *123# and press call. A pop-up will show your exact remaining balance instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I verify my student status for the discount?",
+    "output": "We love supporting students! 1. Visit our website's Student page. 2. Click 'Verify with UNiDAYS'. 3. Log in with your .edu email address. The discount will apply to your next cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm going to Mexico, how do I buy a travel pass?",
+    "output": "Safe travels! 1. Open our app. 2. Navigate to 'International'. 3. Search for 'Mexico'. 4. Select the 'Daily Travel Pass' and activate it. You'll only be charged on days you actually use your phone there.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I check how much roaming data I've used?",
+    "output": "To avoid overages while traveling: 1. Dial *177# on your keypad. 2. Press call. You'll get a text message detailing your consumed and remaining international data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I make sure my phone uses NO data while abroad?",
+    "output": "Let's prevent any surprise charges. 1. Go to your phone's Settings. 2. Tap 'Cellular'. 3. Turn off 'Cellular Data'. For extra safety, go into 'Cellular Data Options' and ensure 'Data Roaming' is toggled off.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use Wi-Fi calling from a hotel in Europe to call the US?",
+    "output": "Yes, and it's free! 1. Connect to the hotel Wi-Fi. 2. Ensure Wi-Fi Calling is ON in your settings. 3. Put your phone in Airplane Mode. 4. Make the call as usual; it will route over the internet.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Ma carte SIM affiche 'Carte SIM invalide'.",
+    "output": "Soit la carte SIM est défectueuse, soit le téléphone est 'simlocké' (verrouillé par un autre opérateur). S'il s'agit d'un ancien téléphone d'un autre opérateur, vous devez leur demander le code de désimlockage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai effacé par erreur le QR Code de mon eSIM.",
+    "output": "Pour des raisons de sécurité, un QR code eSIM n'est utilisable qu'une seule fois. Si vous l'avez effacé de votre téléphone, il faut demander le renouvellement de l'eSIM via votre compte client pour générer un nouveau QR code.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que je garde mon numéro avec la nouvelle carte SIM ?",
+    "output": "Oui, tout à fait. Le changement de support (carte physique ou eSIM) n'affecte en rien votre numéro de téléphone ou votre forfait actuel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box TV affiche un écran noir avec un code d'erreur S01.",
+    "output": "L'erreur S01 indique un problème de réception du signal internet vers la box TV. Assurez-vous que le câble Ethernet entre la box internet et le décodeur TV est bien branché des deux côtés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "La télécommande de mon décodeur TV ne répond plus.",
+    "output": "Changez d'abord les piles. Si ça ne fonctionne toujours pas, il faut resynchroniser la télécommande en appuyant simultanément sur les touches 'Menu' et 'OK' pendant 5 secondes face au décodeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "L'image de la télé se fige et pixellise tout le temps.",
+    "output": "Si le décodeur est connecté en Wi-Fi, les interférences peuvent causer des freezes. Essayez de rapprocher la box ou utilisez un câble Ethernet direct. Si vous avez des CPL, ils peuvent aussi être la source du problème.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment souscrire à Netflix depuis mon décodeur ?",
+    "output": "Rendez-vous sur le canal 66 ou dans l'onglet 'Vidéo à la demande' de la TV. Suivez les étapes de souscription. Le montant de l'abonnement sera directement prélevé sur votre facture internet mensuelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Où est le Replay (télévision de rattrapage) ?",
+    "output": "Appuyez sur le bouton 'Maison/Accueil' de votre télécommande et naviguez vers la section 'Replay' ou 'À la demande'. Vous y trouverez les chaînes classées pour revoir vos émissions.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon décodeur TV fait beaucoup de bruit (ventilateur).",
+    "output": "Un ventilateur très bruyant signale que le décodeur surchauffe ou qu'il y a un défaut matériel. Ne l'enfermez pas dans un meuble clos. Je vous envoie un bordereau pour procéder à son échange en point relais.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je enregistrer deux programmes en même temps ?",
+    "output": "Avec notre nouveau décodeur TV 4K, vous avez un disque dur numérique (dans le Cloud) qui vous permet d'enregistrer jusqu'à 4 programmes simultanément sans ralentir votre connexion internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je n'ai pas les chaînes régionales (France 3).",
+    "output": "Pour changer la version régionale de France 3, allez sur la chaîne 300 (la mosaïque des chaînes régionales) ou modifiez votre région directement dans le menu 'Réglages > Chaînes > Région' de votre décodeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment retrouver mon code parental TV ?",
+    "output": "Pour réinitialiser le code parental, connectez-vous à votre Espace Client en ligne. Dans la section Télévision, choisissez 'Réinitialiser le code parental'. Vous devrez ensuite redémarrer votre décodeur TV.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment désactiver les sous-titres malentendants ?",
+    "output": "Pendant qu'une chaîne est affichée, appuyez sur la touche 'Option' (souvent une roue crantée ou un bouton i) de la télécommande. Dans le menu 'Langues et Sous-titres', sélectionnez 'Désactivé'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je souhaite résilier mon abonnement internet.",
+    "output": "J'en prends note. Êtes-vous certain de votre choix ? La résiliation prendra effet 10 jours après votre demande. Des frais de clôture fixes de 49€ s'appliqueront, ainsi que les mois restants si vous êtes encore sous engagement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux garder mon numéro fixe en allant chez un concurrent.",
+    "output": "Surtout ne résiliez pas vous-même ! Vous devez demander votre code RIO fixe en appelant le 3179. Donnez ce code à votre nouvel opérateur, c'est lui qui s'occupera de la résiliation chez nous et du transfert du numéro.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Où rendre la box après résiliation ?",
+    "output": "Suite à votre résiliation, vous allez recevoir un e-mail avec un bon de retour (étiquette Chronopost). Emballez la box et ses câbles, collez l'étiquette, et déposez le colis dans un point relais sous 30 jours.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je annuler ma demande de résiliation ?",
+    "output": "Oui, si la ligne n'est pas encore totalement coupée. Je peux annuler votre demande immédiatement. Votre service continuera sans aucune interruption ni frais supplémentaires.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "On me facture la box après ma résiliation !",
+    "output": "C'est une pénalité pour non-restitution du matériel. Si vous avez bien renvoyé les équipements, veuillez me communiquer le numéro de suivi du colis. Si le point relais l'a scanné, j'annulerai cette pénalité tout de suite.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je suis au chômage, puis-je résilier sans frais ?",
+    "output": "Oui, la perte d'un emploi en CDI (licenciement) est un motif légitime de résiliation anticipée. Envoyez-nous l'attestation France Travail (Pôle Emploi), et nous procéderons à la résiliation sans facturer les mois d'engagement restants.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai un délai de rétractation de 14 jours, c'est bien ça ?",
+    "output": "Tout à fait. Si vous avez souscrit par internet ou téléphone, vous bénéficiez du droit de rétractation légal de 14 jours. Je lance la procédure, et toutes les sommes engagées vous seront intégralement remboursées.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Si je résilie, je perds mon adresse email opérateur ?",
+    "output": "Selon la loi, nous maintenons votre adresse e-mail fonctionnelle pendant 6 mois après la résiliation de votre abonnement. Je vous conseille de migrer vos comptes importants vers une adresse indépendante (Gmail, Outlook) durant ce délai.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon père entre en EHPAD, il n'a plus besoin du téléphone.",
+    "output": "Nous comprenons la situation. L'entrée en maison de retraite médicalisée est un motif légitime d'exonération des frais de résiliation. Transmettez-nous le certificat d'admission et nous clôturerons la ligne gratuitement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Faut-il résilier l'assurance mobile à part ?",
+    "output": "Oui, l'assurance casse/vol est souvent gérée par un partenaire (comme Chubb ou SPB). Résilier votre ligne mobile ne résilie pas automatiquement l'assurance. Je peux vous fournir leur numéro de contact pour stopper les prélèvements.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux changer de mobile, comment ça marche ?",
+    "output": "Puisque vous avez dépassé 24 mois de contrat, vous avez droit au tarif 'Nouveau Mobile' avantageux. Vous pouvez choisir un téléphone avec réengagement de 24 mois, ou le payer au prix nu en gardant votre forfait actuel sans engagement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment fonctionne la reprise de mon ancien téléphone ?",
+    "output": "C'est simple : nous estimons votre ancien appareil en ligne ou en boutique. S'il est en bon état, le montant de la reprise est déduit immédiatement du prix d'achat de votre nouveau smartphone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je changer pour un forfait moins cher ?",
+    "output": "Si vous n'êtes plus sous engagement, oui, vous pouvez passer à un forfait inférieur gratuitement. Si vous êtes encore engagé, un changement vers un forfait inférieur peut engendrer des frais de migration.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi je dois payer un acompte sur mon nouvel iPhone ?",
+    "output": "Pour les téléphones de très haute valeur, nous proposons un paiement étalé sans frais. Un premier versement (acompte) est demandé à la commande, et le reste est lissé sur 24 mois sur votre facture, à hauteur de 8€ par mois par exemple.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai reçu mon nouveau téléphone, faut-il le charger à 100% ?",
+    "output": "Les batteries modernes en lithium-ion n'ont plus besoin d'être rechargées 12h avant la première utilisation. Vous pouvez l'utiliser dès la sortie de la boîte sans endommager la batterie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment transférer mes données sur le nouveau téléphone ?",
+    "output": "Si c'est un iPhone, utilisez l'outil 'Démarrage rapide' en approchant les deux téléphones. Si c'est un Android, utilisez l'application Smart Switch ou Google Backup. Assurez-vous d'être connecté au Wi-Fi car cela demande beaucoup de données.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "La garantie de mon téléphone acheté chez vous est de combien de temps ?",
+    "output": "Tous les téléphones neufs vendus sont couverts par la garantie légale de conformité de 2 ans. Si le téléphone tombe en panne (hors casse ou oxydation), la réparation est gratuite pendant cette période.",
+    "lang": "fr"
+  }
+]

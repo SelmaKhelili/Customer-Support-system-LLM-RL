@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف يعمل 'الفحص التقني للسيارات' بالذكاء الاصطناعي في 2026؟",
+    "output": "كاميرات ومجسات متطورة تفحص السيارة في دقيقة واحدة وتكتشف أي عطل خفي في المحرك أو الهيكل. في 2026، هي 'لوجستية السلامة المرورية' التي تضمن أن كل سيارة في الطريق آمنة تماماً، مما يقلل الحوادث.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le 'Télétravail' est-il devenu la norme pour l'administration ?",
+    "output": "Parce que cela réduit les frais de bureaux et les embouteillages, tout en augmentant la productivité. En 2026, la logistique administrative est dématérialisée : le fonctionnaire sert le citoyen depuis son interface numérique, où qu'il soit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Edge Computing' for Algiers' traffic lights?",
+    "output": "It means the traffic light itself has a 'brain' and makes decisions locally instead of waiting for a central server. In 2026, it’s the logistics of speed—no lag, just instant reaction to the cars on the street.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تعتبر 'البطاقة الذهبية' أداة لمحاربة التضخم في 2026؟",
+    "output": "عبر تتبع أسعار السلع الأساسية ومنع التلاعب بها من خلال مراقبة المعاملات الرقمية. في 2026، هي 'العين اللوجستية للاقتصاد'؛ تضمن أن الدعم يصل لمستحقيه وأن الأسعار تبقى عادلة للجميع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Réalité Virtuelle' (VR) pour la formation professionnelle ?",
+    "output": "C'est apprendre à réparer un moteur d'avion ou à éteindre un incendie dans un monde numérique sans aucun danger. En 2026, c'est la logistique du savoir pratique : on apprend par l'action, sans gaspiller de matériel réel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Digital Twin' of the Algerian Power Grid?",
+    "output": "A virtual map that shows exactly where energy is being used and where a blackout might happen. In 2026, engineers fix problems on the 'Twin' first to ensure the real lights never go out. It’s the logistics of continuous power.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'تطبيقات الهاتف' في تنظيم الأسواق الجوارية؟",
+    "output": "تسمح للمواطن بمعرفة أسعار الخضر والفواكه في كل سوق قبل خروجه من البيت. في 2026، هي 'لوجستية التسوق الذكي'؛ تقضي على المضاربة وتمنح المستهلك القدرة على اختيار الأفضل والارخص دائماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 n'ont-ils plus de carte SIM physique ?",
+    "output": "Tout est passé à l'eSIM (SIM virtuelle). En 2026, changer d'opérateur se fait en un clic depuis les réglages. C'est la logistique de la liberté de connexion : vous choisissez le meilleur réseau à chaque instant, sans plastique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Powered Personal Finance'?",
+    "output": "An app that analyzes your spending and automatically saves a few dinars every time you buy something. In 2026, it’s the logistics of 'Invisible Saving'—helping you build a future without even feeling the effort.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبح 'الذكاء الاصطناعي' صديق الفلاح الجزائري في 2026؟",
+    "output": "لأنه يخبره بموعد البذر، كمية السماد، وتوقعات الجفاف بدقة مذهلة. في 2026، الفلاحة ليست تعباً فقط، بل هي 'لوجستية علمية' تضمن إنتاجاً غزيراً يحمي الجزائر من تقلبات الأسواق العالمية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Paiement par Reconnaissance Faciale' ?",
+    "output": "C'est payer ses courses simplement en regardant une caméra à la caisse. En 2026, votre visage est votre carte bancaire. C'est la logistique de l'identité biologique : rapide, sûr, et impossible à oublier chez soi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cyber-Hygiene' for 2026 seniors?",
+    "output": "Basic rules like 'never give your code on the phone' or 'check the lock icon'. In 2026, we teach our elders the logistics of digital safety. It’s about making sure the tech revolution includes everyone, safely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'البطاقة الذهبية' في رقمنة قطاع الصحة؟",
+    "output": "عبر ربطها بملفك الطبي وتسهيل دفع تكاليف العلاج والدواء إلكترونياً. في 2026، هي 'الجسر اللوجستي للصحة'؛ تنهي فوضى المواعيد وتضمن أن كل مواطن يحصل على الرعاية التي يحتاجها بسرعة وكفاءة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Robots' de 2026 sont-ils utilisés dans les mines ?",
+    "output": "Pour explorer des zones trop profondes ou dangereuses pour les hommes. En 2026, la logistique extractive est robotisée : on protège les vies humaines tout en augmentant la production de ressources vitales pour l'industrie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Personalized Health Alerts' via Smartwatch?",
+    "output": "In 2026, your watch can detect early signs of a flu or a heart problem before you feel symptoms. It’s the logistics of 'Pre-emptive Health'—fixing the body before it breaks down.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'المدن الذكية' في الجزائر تركز على المساحات الخضراء؟",
+    "output": "لأن الذكاء الاصطناعي أثبت أن الأشجار هي أفضل 'لوجستية تبريد' طبيعية وأهم وسيلة لراحة المواطن النفسية. في 2026، التكنولوجيا لا تعني الإسمنت فقط، بل تعني كيف نعيش في تناغم مع الطبيعة بذكاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Donnée Souveraine' pour une petite entreprise ?",
+    "output": "C'est l'assurance que les fichiers de vos clients ne sont pas analysés par une multinationale pour vous piquer vos idées. En 2026, la logistique de la confidentialité est l'atout numéro 1 des entreprises locales.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Instant Translation' in 2026 earbuds?",
+    "output": "You hear someone speaking Chinese, but you hear it in your own language in real-time. In 2026, it removes the logistics of language barriers, making global business and travel as easy as talking to your neighbor.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف غيرت 'البطاقة الذهبية' مفهوم الادخار لدى الجزائريين؟",
+    "output": "سمحت لهم بفتح حسابات ادخار رقمية وإدارتها من الهاتف بمرونة تامة. في 2026، الادخار أصبح ثقافة يومية بفضل 'السهولة اللوجستية'؛ لم يعد المال ينام تحت الوسادة، بل يعمل في الدورة الاقتصادية بذكاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Villes de 2026' interdisent-elles les voitures thermiques au centre ?",
+    "output": "Pour éliminer la pollution sonore et atmosphérique. En 2026, la logistique urbaine est 100% électrique et partagée. On ne possède plus une voiture, on utilise un service de mobilité fluide et propre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Driven Crisis Management'?",
+    "output": "In 2026, when a storm hits, AI instantly reroutes power, sends emergency drones, and alerts residents via their phones. It’s the logistics of 'Resilience'—using data to protect the city when nature gets tough.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Prompt Engineering' for Algerian artists in 2026?",
+    "output": "It’s the skill of communicating with AI to generate visuals that blend modern styles with traditional motifs like 'Zellidj'. In 2026, artists aren't replaced; they become 'Creative Directors' who manage the logistics of AI imagination to produce unique Algerian designs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي 'السينما التفاعلية' التي انتشرت في 2026؟",
+    "output": "هي أفلام تسمح للمشاهد باختيار مسار القصة عبر هاتفه أو نظارات الواقع الافتراضي. في 2026، يمكنك أن تقرر إذا كان بطل الفيلم سينجح في مهمته في شوارع القصبة أم لا. هي 'لوجستية السرد' حيث يصبح المشاهد هو كاتب السيناريو في الوقت الحقيقي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Influenceur Virtuel' en Algérie ?",
+    "output": "En 2026, ce sont des avatars créés par IA qui parlent 'Darja' et font la promotion du tourisme local. Ils ne dorment jamais et peuvent être partout à la fois. C'est une logistique marketing ultra-performante qui ne remplace pas l'humain mais complète sa présence numérique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Spatial Video' on social media in 2026?",
+    "output": "It’s video recorded in 3D. When you watch a clip of a wedding in Constantine, you can move your head to look around the room as if you were standing there. It’s the logistics of 'Immersive Memory'—capturing depth, not just pixels.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يحمي الذكاء الاصطناعي 'التراث الغنائي' الجزائري في 2026؟",
+    "output": "عبر تقنيات 'الترميم الصوتي' التي تحول التسجيلات القديمة المشوشة لفنانين مثل 'دحمان الحراشي' إلى جودة استوديو حديثة. هي 'لوجستية الأرشفة' التي تضمن انتقال فننا للأجيال القادمة بأفضل حلة تقنية ممكنة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Podcasts' sont-ils devenus des 'Vidcasts' en 2026 ?",
+    "output": "Grâce à la 5G généralisée, l'audio seul ne suffit plus. On veut voir les expressions et les décors générés par IA. En 2026, la logistique de production est simplifiée : une chambre d'étudiant peut ressembler à un plateau TV professionnel grâce aux filtres neuronaux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Generated Gaming'?",
+    "output": "Games where the world is built as you walk. No two players have the same experience because the AI creates the logistics of the map, quests, and enemies based on your specific playing style. In 2026, gaming is infinite and unrepeatable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو 'الميتافيرس التعليمي' لطلاب التاريخ في الجزائر؟",
+    "output": "هو فضاء افتراضي يسمح للطلاب 'بزيارة' ثورة التحرير أو التجول في 'تيمقاد' الرومانية وهي في عز مجدها. في 2026، التاريخ ليس كتاباً يُحفظ، بل 'لوجستية تجربة' تجعل المعلومة تلتصق بالذاكرة من خلال العيش فيها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Musique Générative' pour le travail ?",
+    "output": "C'est une IA qui compose une mélodie infinie adaptée à votre rythme cardiaque pour maximiser votre concentration. En 2026, c'est la logistique du 'Deep Work' : le son s'adapte à votre cerveau pour éliminer les distractions du monde extérieur.",
+    "lang": "fr"
+  }
+]

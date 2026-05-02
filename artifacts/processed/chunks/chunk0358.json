@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Packet Steering' in multi-core routers?",
+    "output": "In 2026, routers have 4 or even 8 CPU cores. Packet steering distributes the network traffic across all cores. Without it, one core gets overwhelmed by your 4K stream while the others sit idle. It’s like having 4 cashiers at a supermarket instead of 1 long line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة 'الألياف البصرية' عند استخدام الـ VPN؟",
+    "output": "لأن الـ VPN يضيف 'محطة توقف' إضافية لبياناتك ويقوم بـ 'تشفيرها'. هذا التشفير يحتاج قوة معالجة من هاتفك ومن سيرفر الـ VPN. إذا كان السيرفر بعيداً أو مزدحماً، فستخسر حوالي 10% إلى 20% من سرعتك الأصلية مقابل الخصوصية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Limite de Splitter' en fibre optique ?",
+    "output": "Le signal qui part du central est divisé (splitté) pour 32 ou 64 abonnés. Si votre quartier est saturé et que le splitter est de mauvaise qualité, votre signal (exprimé en dBm) peut chuter. En 2026, si votre signal est inférieur à -27dBm, préparez-vous à des déconnexions intempestives.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I hide my Wi-Fi name (SSID) for better security?",
+    "output": "You can, but it’s 'security through obscurity'—it doesn't stop real hackers, only your guests. In fact, some 2026 devices struggle to connect to hidden networks, and your phone will actually use *more* battery constantly shouting 'Are you there?' to find the hidden router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Airtime Fairness' ولماذا هي مهمة للمنازل المزدحمة؟",
+    "output": "تخيل أن عندك جهازاً قديماً وبطيئاً وجهازاً حديثاً. المودم العادي سينتظر الجهاز البطيء حتى ينهي كلامه، مما يبطئ الجميع. 'Airtime Fairness' تعطي كل جهاز وقتاً متساوياً؛ البطيء يتحدث في وقته، والحديث ينطلق بسرعة في وقته. الجميع يربح!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi Windows affiche 'Réseau non identifié' ?",
+    "output": "C'est souvent un problème de 'bail DHCP'. Votre PC demande une adresse IP mais la box ne répond pas. En 2026, la solution rapide reste la même : débranchez le câble, redémarrez la box, et rebranchez. Si ça persiste, fixez une IP statique dans les réglages de votre carte réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Multi-RU'?",
+    "output": "In older Wi-Fi, if a small part of a channel was busy, the whole channel stayed blocked. Multi-RU (Resource Unit) lets Wi-Fi 7 use the 'empty' parts of a busy channel. It’s like being able to use the shoulder of a highway to pass a traffic jam. Pure efficiency for 2026.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تؤثر الرطوبة في المناطق الساحلية على 'الفايبر'؟",
+    "output": "الألياف نفسها (الزجاج) لا تتأثر بالرطوبة. لكن، 'رؤوس الكابلات' (Connectors) في علب التوزيع الخارجية قد تتأكسد أو تتسخ بالأملاح إذا لم تكن مغلقة بإحكام. في 2026، إذا كنت تسكن قرب البحر، تأكد من أن فني الصيانة قام بتغطية التوصيلات جيداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment optimiser sa box pour le télétravail (Zoom/Teams) ?",
+    "output": "Activez la **Priorisation du Trafic** (QoS) pour votre PC de bureau. En 2026, la plupart des box permettent de dire : 'Ce PC est prioritaire sur Netflix'. Cela garantit que votre voix ne sera pas robotique même si vos enfants regardent des vidéos en 4K dans l'autre pièce.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What happens if I use a Cat5 (not Cat5e) cable in 2026?",
+    "output": "You will be stuck in the year 2001. A standard Cat5 cable is limited to **100 Mbps**. Even if you pay for a 300 Mbps fiber plan, your cable will 'choke' the speed. Always look for 'Cat6' or 'Cat6a' printed on the cable jacket to get what you pay for.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا سقط المودم وتوقف عن العمل؟",
+    "output": "1. افصل الكهرباء فوراً. 2. هز المودم بلطف؛ إذا سمعت صوت قطع صغيرة تتحرك بالداخل، فغالباً انكسر هوائي الواي فاي أو قطعة من اللوحة الأم. 3. إذا لم تكن هناك أصوات، جرب شاحناً آخر؛ أحياناً الصدمة تتلف الشاحن فقط وليس المودم نفسه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'DNS Sinkhole' (ex: Pi-Hole) ?",
+    "output": "C'est un petit appareil qui agit comme un filtre à pubs pour TOUTE la maison. Il bloque les serveurs publicitaires au niveau du DNS. Résultat en 2026 : plus de pubs sur vos Smart TV, vos smartphones et vos PC sans installer d'extension sur chaque appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and how to test for it?",
+    "output": "Bufferbloat is when your router builds up a 'queue' of data that causes massive lag. Test it at `waveform.com/tools/bufferbloat`. If you get a 'C' or 'D' grade, your gaming will suffer whenever someone else uses the internet. The fix is a router with better SQM features.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يفضل استخدام تردد '5GHz' في العمارات المزدحمة؟",
+    "output": "تردد 2.4GHz مزدحم جداً (يوجد فيه 13 قناة فقط)، وإشارات الجيران تتداخل مع بعضها. أما تردد 5GHz فيملك قنوات أكثر بكثير وإشارته لا تخترق الجدران بسهولة، مما يعني أنك لن تتأثر بواي فاي جارك، وهو لن يتأثر بك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les ports Ethernet de ma box sont de couleurs différentes ?",
+    "output": "Souvent, le port **Rouge** est réservé à l'arrivée de la fibre (WAN), tandis que les ports **Jaunes** sont pour vos appareils locaux (LAN). En 2026, certains routeurs ont aussi un port **Bleu** ou **Argent** pour le 2.5Gbps. Ne vous trompez pas, sinon pas d'internet !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3-SAE' (Simultaneous Authentication of Equals)?",
+    "output": "It’s the technical name for the handshake in WPA3. It makes 'dictionary attacks' (where hackers try millions of passwords) impossible. Even if you have a simple password, WPA3-SAE makes it much harder to crack than the old WPA2. It's the standard for security in 2026.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف أن 'جارنا' يخترق شبكة الواي فاي الخاصة بي؟",
+    "output": "ادخل لصفحة المودم (192.168.1.1) وابحث عن قائمة 'DHCP Client List'. إذا وجدت اسماً غريباً (مثل 'Galaxy-S21' وأنت لا تملكه)، فهناك متسلل. الحل؟ غير الباسوورد فوراً وعطل ميزة الـ **WPS** لأنها أضعف نقطة اختراق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que la poussière peut ralentir mon internet ?",
+    "output": "Indirectement, oui. La poussière s'accumule dans les grilles d'aération du modem, ce qui provoque une surchauffe. Un processeur qui chauffe réduit sa vitesse (thermal throttling) pour ne pas brûler. En 2026, un coup d'air sec sur votre box tous les 6 mois peut sauver votre débit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Configuration Networking' (mDNS)?",
+    "output": "It’s the magic that lets your iPhone find your MacBook or your Printer without you typing an IP address. It broadcasts 'I am a printer' to the whole network. In 2026, it’s great for convenience but can clutter your network; pro users sometimes disable it for speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'MTU' وما هي القيمة المثالية لـ 'اتصالات الجزائر'؟",
+    "output": "الـ MTU يحدد حجم أكبر 'طرد' بيانات يمكن إرساله. لاتصالات الجزائر، القيمة الافتراضية والأكثر استقراراً هي **1492**. تغييرها لقيم أخرى قد يحسن البينغ في بعض الألعاب، لكنه قد يمنع بعض المواقع من الفتح تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon routeur est compatible Wi-Fi 6 ?",
+    "output": "Regardez l'étiquette sous l'appareil. Si vous voyez la mention **802.11ax**, c'est du Wi-Fi 6. Si vous voyez **802.11ac**, c'est du Wi-Fi 5. En 2026, le Wi-Fi 6 est devenu le standard minimum pour profiter pleinement de l'offre 'Idoom Fiber'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'IPv6 Privacy Extensions'?",
+    "output": "In 2026, IPv6 gives every device a public address. Privacy Extensions change your 'temporary' address every few hours so websites can't track you across the internet using your static IP. It’s like a built-in, mini-VPN for your identity.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب بعض المواقع إغلاق الـ 'AdBlock'؟",
+    "output": "لأن الإعلانات هي مصدر دخلهم الوحيد. في 2026، أصبحت أنظمة كشف مانع الإعلانات متطورة جداً. نصيحة: بدلاً من إغلاقه بالكامل، استخدم مانع إعلانات ذكي مثل **uBlock Origin** أو متصفح **Brave**، فهما يتجاوزان هذه الرسائل في أغلب الأحيان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Double NAT' ?",
+    "output": "C'est quand vous avez deux routeurs l'un derrière l'autre (ex: votre propre routeur branché sur la box opérateur). Cela crée des problèmes pour les jeux en ligne et les serveurs. Pour régler ça en 2026, mettez votre box en 'Bridge Mode' ou utilisez la DMZ pour le deuxième routeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Target Wake Time' (TWT) in Wi-Fi 6?",
+    "output": "TWT allows the router to tell your phone: 'Sleep for 10ms, then wake up to receive data.' This prevents the phone from constantly searching for a signal, which saves a massive amount of battery life. In 2026, this is why your phone lasts longer on Wi-Fi than on 5G.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ 'ONT' والـ 'SFP'؟",
+    "output": "الـ **ONT** هو علبة خارجية تحول ضوء الألياف إلى إيثرنت. الـ **SFP** هو قطعة صغيرة تركب مباشرة داخل الراوتر الاحترافي لتقوم بنفس المهمة. في 2026، الانتقال من ONT إلى SFP يوفر مساحة ويقلل من استهلاك الطاقة والأسلاك الزائدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la 5G est-elle parfois plus rapide que ma fibre ?",
+    "output": "Cela arrive si vous êtes juste à côté d'une antenne 5G peu occupée. La 5G en 2026 peut atteindre 1 Gbps. Cependant, la fibre est **illimitée** et plus **stable** (le ping ne saute pas). La 5G est un sprint, la fibre est un marathon.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'BSS Coloring' and how does it help in apartments?",
+    "output": "In a crowded building, your neighbor's Wi-Fi interference can slow you down. BSS Coloring 'tags' your data packets with a specific color. Your devices will ignore any packets that aren't 'your' color, drastically reducing lag in noisy 2026 urban environments.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقوية إشارة الواي فاي باستخدام 'علبة بيبسي'؟",
+    "output": "تقنياً، نعم. قص علبة الألمنيوم على شكل نصف دائرة وضعها خلف هوائي المودم. الألمنيوم سيعكس الإشارة التي كانت ستذهب للحائط ويوجهها للأمام. هي 'خدعة الفقراء' في 2026 لكنها تعمل لتحسين الإشارة في غرفة واحدة محددة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser son réseau 'IoT' (objets connectés) ?",
+    "output": "Créez un **Réseau Invité** (Guest Network) uniquement pour vos ampoules, caméras et aspirateurs intelligents. Si un objet connecté chinois est piraté en 2026, le pirate restera bloqué sur ce réseau isolé et n'aura pas accès à votre PC ou vos comptes bancaires.",
+    "lang": "fr"
+  }
+]

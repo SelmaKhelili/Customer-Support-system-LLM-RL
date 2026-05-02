@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لا أستطيع إرسال أي رسالة بالبريد الإلكتروني رغم أن التصفح يعمل بشكل ممتاز.",
+    "output": "العديد من مزودي خدمة الإنترنت يقومون بحظر المنفذ رقم 25 افتراضيا، وهو المنفذ التقليدي المستخدم لإرسال رسائل البريد الإلكتروني غير المشفرة، وذلك لمنع أجهزة الكمبيوتر المصابة بالفيروسات من إرسال رسائل البريد العشوائي. لإصلاح ذلك، يجب عليك تغيير إعدادات خادم البريد الصادر في تطبيقك لاستخدام منفذ آمن مثل 465 أو 587.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le terme SFP+ figure sur mon materiel reseau, quelle est la difference avec SFP ?",
+    "output": "Les modules SFP standard sont limites a une vitesse d un Gigabit par seconde. Les modules SFP+ sont une version amelioree concue pour le materiel professionnel et peuvent transferer des donnees a des vitesses allant jusqu a 10 Gigabits par seconde, essentiels pour les serveurs et la fibre a tres haut debit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the purpose of the MAC Clone feature in router settings?",
+    "output": "Some ISPs lock your internet connection to the specific MAC address of the first computer or modem connected to their line. If you install a new router, the ISP will reject it. The MAC Clone feature copies your computer hardware address and applies it to the router, tricking the ISP into accepting the connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن للمودم الخاص بي تتبع المواقع التي أزورها وحفظها؟",
+    "output": "نعم، العديد من أجهزة المودم الحديثة تسجل سجلات تفصيلية لحركة مرور الشبكة وعناوين DNS التي تم طلبها من قبل الأجهزة المتصلة. على الرغم من أن هذا مفيد للرقابة الأبوية واستكشاف الأخطاء، إلا أنه يعني أن مسؤول الشبكة يمكنه رؤية النطاقات التي زرتها، ولكن لا يمكنه رؤية المحتوى المشفر داخل الصفحات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon telephone propose de desactiver le Wi-Fi Calling en itinerance, pourquoi ?",
+    "output": "Certains operateurs facturent les appels Wi-Fi passes depuis l etranger comme s ils etaient des appels internationaux normaux vers le pays visite. Pour eviter des frais surprise enormes, il est souvent recommande de desactiver les appels Wi-Fi en itinerance et de n utiliser que des applications comme WhatsApp.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I interpret the Rx and Tx optical power readings in my fiber router?",
+    "output": "Rx is Receive power and Tx is Transmit power, measured in decibel-milliwatts. A good Rx signal usually sits between negative 15 and negative 25 dBm. If your Rx drops below negative 27 dBm, the light signal is critically weak due to line damage, and your internet will start dropping.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إجبار هاتفي على البقاء على شبكة 4G فقط وعدم التبديل لشبكة 3G البطيئة؟",
+    "output": "تحتوي معظم الهواتف على قائمة إعدادات شبكة مخفية. يمكنك كتابة كود خاص مثل نجمة مربع نجمة مربع 4636 مربع نجمة مربع نجمة في لوحة الاتصال، ثم الدخول لمعلومات الهاتف واختيار وضع LTE Only من القائمة المنسدلة. انتبه أن هذا قد يمنع استقبال المكالمات الصوتية إذا كانت شبكتك لا تدعم تقنية VoLTE.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le voyant Internet de mon routeur est-il orange au lieu de vert ?",
+    "output": "Un voyant orange fixe ou clignotant indique generalement que le routeur est physiquement connecte au modem, mais qu il n a pas pu obtenir d adresse IP de la part de votre fournisseur d acces. Verifiez que vos identifiants PPPoE sont correctement saisis dans l interface du routeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is Network Slicing on modern 5G networks?",
+    "output": "Network Slicing allows operators to partition a single physical 5G infrastructure into multiple virtual networks. They can dedicate one ultra-reliable slice to emergency services and another high-speed slice to public smartphones, ensuring that regular internet traffic never interferes with critical communications.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة حماية رفض الخدمة DoS Protection الموجودة في إعدادات المودم؟",
+    "output": "تقوم هذه الميزة بمراقبة حركة المرور الواردة من الإنترنت لاكتشاف الأنماط الضارة، مثل آلاف الطلبات الوهمية التي يتم إرسالها في ثانية واحدة لإغراق شبكتك وإيقافها. عندما يكتشف جدار الحماية هذا السلوك، فإنه يحظر عناوين IP المهاجمة بصمت للحفاظ على استقرار أجهزتك واتصالك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Que signifie le mode pass-through IP sur les modems cellulaires 4G ?",
+    "output": "Le mode pass-through IP est similaire au mode pont. Le modem 4G desactive son propre routage local et attribue l adresse IP publique directement a l equipement branche derriere lui. C est essentiel pour les entreprises qui utilisent des pare-feux professionnels et veulent gerer leur propre reseau sans double NAT.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I see a warning about bufferbloat on my gaming tests. What does it mean?",
+    "output": "Bufferbloat occurs when your router buffers too much network data instead of dropping excess packets. When someone starts a large download, the router queues up the data, which causes small gaming packets to get stuck in the traffic jam. Enabling QoS limits bandwidth slightly but eliminates the queue delay.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني إرسال رسائل فاكس باستخدام اتصال الهاتف عبر الألياف الضوئية؟",
+    "output": "نعم، ولكن أجهزة الفاكس التناظرية القديمة تعاني غالبا مع خطوط الإنترنت الرقمية بسبب ضغط الصوت. لضمان إرسال الفاكسات بنجاح، يجب عليك التأكد من أن المودم الخاص بك وشركة الاتصالات يدعمان بروتوكول T.38 الذي يترجم إشارات الفاكس بطريقة تتناسب مع شبكات الإنترنت دون فقدان البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon reseau local affiche une vitesse de connexion de 100 Mbps au lieu de 1 Gbps.",
+    "output": "Verifiez les cables. Les cables Ethernet ont huit petits fils a l interieur. Si un seul de ces fils est casse, ou si vous utilisez un vieux cable de categorie 5, le materiel negociera automatiquement la vitesse a la baisse pour eviter les erreurs. Remplacez le cable par un Cat6 neuf.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between Half-Duplex and Full-Duplex communication?",
+    "output": "Half-Duplex is like a walkie-talkie; devices can send or receive data, but not at the same time, leading to collisions and slowdowns. Full-Duplex is like a telephone call; devices can transmit and receive data simultaneously on different wires, maximizing network throughput on modern Ethernet connections.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل الراديو FM المدمج في الهاتف إلا عند توصيل سماعات الرأس السلكية؟",
+    "output": "تحتاج موجات راديو FM إلى هوائي طويل جدا لالتقاط الإشارات من محطات البث البعيدة، وهو أمر لا يمكن تضمينه داخل الهيكل الصغير للهاتف الذكي. لذلك، تعتمد الشركات المصنعة على السلك المعدني الطويل الموجود داخل سماعات الرأس السلكية ليعمل كهوائي خارجي لالتقاط الترددات بنجاح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu est-ce que le mode d economie d energie WMM Power Save sur mon routeur ?",
+    "output": "Wi-Fi Multimedia Power Save permet aux appareils fonctionnant sur batterie, comme les smartphones, de mettre leur puce Wi-Fi en veille pendant des fractions de seconde sans perdre la connexion. Le routeur stocke les paquets en attente et les envoie en rafale des que l appareil se reveille.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do fiber optic technicians warn against looking directly into the cables?",
+    "output": "Fiber networks use powerful infrared lasers to transmit data. Because infrared light is invisible to the human eye, your blink reflex will not trigger to protect you. Looking directly into a live fiber cable can cause permanent retinal damage without you even realizing it is happening.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي الفائدة من تفعيل خاصية IGMP Snooping في المودم الخاص بي؟",
+    "output": "خاصية التطفل على بروتوكول إدارة المجموعات ضرورية إذا كنت تستخدم خدمات البث التلفزيوني عبر الإنترنت IPTV. بدونها، يقوم المودم ببث تدفق الفيديو الثقيل إلى جميع الأجهزة المتصلة بالشبكة، مما يؤدي إلى شلل الشبكة. تقوم هذه الخاصية بتوجيه الفيديو بذكاء إلى جهاز التلفزيون المعني فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon ordinateur me previent que le reseau Wi-Fi utilise une norme de securite obsolete.",
+    "output": "Ce message apparait generalement si votre routeur est regle sur l ancienne methode de cryptage WEP ou WPA de premiere generation, qui peuvent etre facilement piratees. Pour votre securite, vous devez vous connecter au routeur et changer le type de securite pour WPA2-AES ou WPA3.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check if my home router is vulnerable to DNS hijacking?",
+    "output": "DNS hijacking is a malware attack that changes your router settings to redirect you to fake banking sites. You can verify your security by logging into your router and checking the DNS server addresses. If they point to unknown IPs instead of your ISP or trusted servers like Google, you must factory reset the device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف إذا كان هاتفي المحمول يحتوي على فيروس يستنزف باقة الإنترنت؟",
+    "output": "أفضل طريقة للتحقق هي مراقبة استهلاك البيانات في إعدادات النظام. إذا لاحظت أن تطبيقا غير معروف أو تطبيق نظام وهمي يستهلك جيجابايتات من البيانات في الخلفية، فهذا مؤشر قوي على وجود برامج ضارة. قم بتشغيل وضع الطيران فورا واستخدم برامج الحماية القوية لفحص النظام أو قم بإعادة ضبط المصنع كحل جذري.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A quoi sert le reglage de largeur de canal 160 MHz sur le Wi-Fi 6 ?",
+    "output": "La largeur de canal de 160 MHz fusionne plusieurs canaux standards en une autoroute massive de donnees, permettant d atteindre des vitesses superieures au Gigabit par seconde en sans-fil. Cependant, cette largeur extreme est tres sensible aux interferences et n est recommandee que si vous etes pres du routeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet drop when my neighbor uses a specific kind of ham radio?",
+    "output": "Amateur radio operators sometimes use high-powered transmitters that create extreme electromagnetic interference. If your DSL cables or Ethernet wiring are unshielded, they act like giant antennas, absorbing this radio energy. The resulting electrical noise overwhelms your modem processors, causing the connection to crash.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية الجيل الرابع المتقدمة LTE-A وكيف تختلف عن 4G العادي؟",
+    "output": "تقنية الجيل الرابع المتقدمة هي ترقية للشبكة تستخدم ميزات مثل تجميع النطاقات لدمج عدة ترددات راديو مختلفة معا في وقت واحد. في حين أن شبكة 4G العادية تستخدم مسارا واحدا للبيانات، يمكن لـ LTE-A دمج ما يصل إلى خمسة مسارات، مما يضاعف سرعة التنزيل الممكنة إلى أرقام تتجاوز 1000 ميجابت في الثانية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le bouton de reinitialisation de mon routeur semble casse et ne clique plus.",
+    "output": "Si le bouton de reinitialisation physique est bloque, vous pouvez toujours restaurer les parametres d usine via le logiciel. Connectez-vous a l interface web d administration, naviguez vers les outils systeme ou la maintenance, et cherchez l option Restaurer les parametres d usine par defaut. Le resultat est identique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the role of a Subnet Gateway in network routing?",
+    "output": "A subnet gateway is the doorway out of your local network. When your computer tries to reach an IP address that is not part of your home subnet mask, it sends the data straight to the gateway address, which is typically your router. The router then forwards it out to the global internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لا أستطيع إرسال أي ملفات كبيرة عبر البلوتوث إلى حاسوبي رغم نجاح الاقتران.",
+    "output": "البلوتوث مصمم بشكل أساسي لنقل البيانات الصغيرة ببطء وللحفاظ على طاقة البطارية. لنقل الملفات الكبيرة، يجب عليك استخدام تقنيات النقل عبر الواي فاي المباشر أو التطبيقات التي تنشئ شبكة محلية مؤقتة بين هاتفك وحاسوبك، حيث أنها توفر سرعات نقل أسرع بمئات المرات من البلوتوث التقليدي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment identifier quelle application consomme toute ma bande passante ?",
+    "output": "La plupart des routeurs modernes possedent un moniteur de trafic en temps reel dans leur interface web. Sinon, vous pouvez ouvrir le gestionnaire des taches sur votre ordinateur Windows et trier la colonne Reseau pour voir exactement quel processus sature votre ligne en ce moment precis.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my smartphone get warm when setting it up as a Wi-Fi tethering hotspot?",
+    "output": "When acting as a hotspot, your phone must simultaneously power its cellular modem to pull data from the towers, power the Wi-Fi chip to broadcast a network, and use its processor to route packets. This massive continuous workload generates a significant amount of heat and quickly drains the battery.",
+    "lang": "en"
+  }
+]

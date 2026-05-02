@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment savoir si quelqu'un pirate mon Wi-Fi ?",
+    "output": "Le moyen le plus simple est de regarder la liste des 'Appareils connectés' dans l'interface de votre box (souvent à l'adresse 192.168.1.1). Si vous voyez un appareil que vous ne connaissez pas (par exemple 'Android-123' alors que vous avez un iPhone), c'est un intrus. Changez immédiatement votre mot de passe pour une clé WPA2-AES ou WPA3.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I bought a 'Matter' light bulb, but it won't connect to my old Zigbee hub. Why?",
+    "output": "Matter and Zigbee are different languages. While both can use the same radio frequency (2.4GHz), Matter is **IP-based**. Your old Zigbee hub doesn't 'speak' IP to its devices. To bridge them, you need a 'Matter Bridge' (many newer hubs like the 2026 Echo or Apple TV act as one). Moving forward, look for the 'Matter' logo to ensure everything talks to each other natively without proprietary bridges.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ '5G-Advanced' الذي بدأنا نسمع عنه في 2026؟",
+    "output": "يُعرف تقنياً بـ **Release 18**. هو تطوير للجيل الخامس يركز على 'الذكاء الاصطناعي' داخل الشبكة لتحسين السرعة في الأماكن المزدحمة وتقليل استهلاك بطارية الهاتف بنسبة تصل لـ 20%. كما يوفر دقة تحديد مواقع داخلية (Indoor Positioning) تصل لسنتيمترات، وهو ما سيفيد جداً في تطبيقات الواقع المعزز والمصانع الذكية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon nouveau routeur Wi-Fi 7 n'atteint pas les 10 Gbps promis sur mon PC ?",
+    "output": "C'est le syndrome du 'maillon faible'. Pour dépasser 1 Gbps en Wi-Fi 7, toute votre chaîne doit suivre : votre abonnement internet doit être multi-gigabit, et surtout, votre PC doit être branché via un port **Ethernet 10GbE** ou posséder une carte Wi-Fi 7. Si votre switch ou votre câble (Cat5e) est limité à 1 Gbps, votre Wi-Fi 7 sera bridé à cette vitesse, peu importe la puissance du routeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Thread Border Router' and do I need to buy a separate device for it?",
+    "output": "A Thread Border Router connects your low-power smart devices (like sensors) to your home Wi-Fi/Internet. The good news is you probably already own one! Many 2024-2026 devices like the **Apple TV 4K, HomePod, and Eero routers** have this built-in. If you see 'Thread' on your device specs, it means it can lead your smart home mesh without needing a dedicated 'hub' plugged into your wall.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'eSIM' أفضل للسفر من الشريحة التقليدية في عام 2026؟",
+    "output": "بمراحل! سوق الـ **eSIM** انفجر في 2026 وأصبح بإمكانك تحميل 'باقة دولية' قبل إقلاع الطائرة بثوانٍ عبر تطبيق. الميزة الكبرى هي 'المرونة'؛ يمكنك تفعيل باقة بيانات من مشغل رخيص للسفر مع الاحتفاظ برقمك الأصلي للمكالمات (Dual SIM). كما أنها أكثر أماناً لأن السارق لا يمكنه إزالة الشريحة لتعطيل 'تتبع الهاتف' (Find My iPhone).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Network Slicing' en 5G et est-ce que ça va augmenter ma facture ?",
+    "output": "Le Network Slicing permet à l'opérateur de découper sa fibre en 'tranches' virtuelles. Une tranche peut être réservée aux urgences (priorité absolue), une autre au gaming (latence ultra-basse), et une autre au public. En 2026, certains opérateurs proposent des options 'Gaming Pass' qui utilisent cette technologie pour vous garantir un ping stable même dans un stade bondé. C'est une option payante, mais très efficace.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My phone supports 'L4S' for video calls. What does that actually do?",
+    "output": "L4S stands for **Low Latency, Low Loss, Scalable throughput**. It’s a 2026 networking standard that stops 'queuing lag.' When your network gets busy, instead of your video freezing for 3 seconds, L4S tells the app to instantly drop the resolution slightly to keep the motion smooth. It's the difference between a jerky, frozen Zoom call and a slightly blurry but perfectly fluid one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أحمي خصوصيتي عند استخدام أجهزة المنزل الذكي (IoT)؟",
+    "output": "أفضل استراتيجية في 2026 هي استخدام تقنية **'Local-First'**. تأكد أن أجهزتك تدعم 'Matter' وتعمل عبر 'Thread' أو 'Wi-Fi' محلي. هذا يعني أن أوامر إطفاء الأضواء أو فتح القفل لا تذهب لسيرفرات في الخارج (السحابة) بل تتم داخل منزلك فقط. هذا يضمن أن أجهزتك ستعمل حتى لو انقطع الإنترنت، ويمنع الشركات من التجسس على عاداتك المنزلية.",
+    "ar": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-ce que je vois 'Satellite' dans la barre d'état de mon iPhone 17 ?",
+    "output": "En 2026, la connectivité satellite n'est plus réservée aux urgences. Grâce aux partenariats (comme Apple/Globalstar ou Starlink/T-Mobile), votre téléphone peut envoyer des SMS ou des messages WhatsApp basiques même en plein désert ou en haute mer. C'est lent et limité au texte, mais cela vous assure de ne jamais être totalement 'hors zone'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the difference between 'Wi-Fi 7' and '5G Home Internet' (FWA)?",
+    "output": "Wi-Fi 7 is the **local** network *inside* your house (from your router to your phone). 5G Home Internet (Fixed Wireless Access) is the **external** connection *to* your house (from the tower to your router). You can have a 5G router that broadcasts Wi-Fi 7. Think of 5G as the water pipe coming to your house, and Wi-Fi 7 as the high-tech showerhead in your bathroom.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يصر الجميع على استخدام 'IPv6' بدلاً من 'IPv4' التقليدي؟",
+    "output": "لأن عناوين **IPv4** نفدت من العالم (هناك 4 مليار عنوان فقط). في 2026، مع مليارات أجهزة الـ IoT، نحتاج لـ **IPv6** الذي يوفر عدداً لا نهائياً من العناوين. استخدام IPv6 يقلل الحاجة لتقنية (NAT) التي تسبب مشاكل في الألعاب، مما يجعل اتصالك أكثر مباشرة وسرعة مع سيرفرات المواقع العالمية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le 'Quantum-Resistant Encryption' est nécessaire pour mon Wi-Fi ?",
+    "output": "Pour un usage domestique, pas encore. Mais en 2026, les gouvernements et les banques l'adoptent car les ordinateurs quantiques commencent à menacer les mots de passe classiques. Les futurs routeurs 'Ultra-Sécure' intègrent ce chiffrement pour éviter que vos données interceptées aujourd'hui ne soient déchiffrées dans 5 ans. C'est du futur-proofing pur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What happens if I mix Wi-Fi 6 and Wi-Fi 7 nodes in a Mesh network?",
+    "output": "It will work, but you'll have 'speed bumps.' Your devices will support Wi-Fi 7 speeds near the main node, but as soon as they roam to a Wi-Fi 6 node, the speed and features (like MLO) will drop to Wi-Fi 6 levels. It’s like having a 10-lane highway that suddenly narrows to 2 lanes—the whole network can only move as fast as the bottleneck allows.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة ما إذا كانت شركة الاتصالات تتلاعب بسرعتي (Throttling)؟",
+    "output": "استخدم موقع **Fast.com** (التابع لنتفلكس). إذا كانت السرعة فيه أقل بكثير من موقع **Speedtest.net**، فهذا يعني أن شركتك تخنق سرعة 'الفيديو' تحديداً. الحل في 2026 هو استخدام VPN مشفر؛ حيث لن تتمكن الشركة من التعرف على نوع البيانات (فيديو أم تحميل عادي) وستضطر لمنحك السرعة الكاملة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon PC affiche 'Standard Wi-Fi 7 (802.11be)'. Que signifie le 'be' ?",
+    "output": "C'est le nom de code technique de l'IEEE. Chaque génération a son suffixe : 'n' pour le Wi-Fi 4, 'ac' pour le 5, 'ax' pour le 6, et **'be'** pour le 7. Cela signifie 'Extremely High Throughput'. C'est ce petit suffixe qui garantit que votre matériel est certifié pour les dernières avancées comme les canaux de 320 MHz.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Should I point all the antennas on my Wi-Fi router straight up to get the best signal?",
+    "output": "Not necessarily! Wi-Fi antennas broadcast the signal outward, perpendicular to the direction they are pointing (like a donut shape). If your home has only one floor, pointing them all straight up is great. But if you have multiple floors, you should point one or two antennas horizontally. This directs the Wi-Fi signal up through the ceiling and down through the floor to cover the other levels.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يرتفع البينج (Ping) في الألعاب بشكل جنوني بمجرد أن يقوم شخص آخر في المنزل بتشغيل نتفليكس؟",
+    "output": "هذا يحدث لأن مقاطع الفيديو عالية الدقة تستهلك جزءاً كبيراً من سعة التحميل (Bandwidth) الخاصة بك. عندما يبدأ نتفليكس بتحميل أجزاء الفيديو، يقوم الراوتر بإعطاء الأولوية لهذه الحزم الضخمة من البيانات، مما يضع بيانات لعبتك الصغيرة (التي تحتاج لاستجابة سريعة) في طابور الانتظار المزدحم. لحل هذا، قم بتفعيل ميزة (QoS) في الراوتر لإعطاء الأولوية القصوى لحزم بيانات الألعاب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai la fibre, mais pourquoi devrais-je acheter un routeur Wi-Fi 6 ? Mon Wi-Fi 5 fonctionne bien.",
+    "output": "Le grand avantage du Wi-Fi 6 n'est pas seulement la vitesse brute, mais surtout sa capacité à gérer de nombreux appareils en même temps sans ralentir. Le Wi-Fi 5 met les appareils dans une 'file d'attente' (ce qui crée des micro-latences). Le Wi-Fi 6, grâce à la technologie OFDMA, peut communiquer avec plusieurs téléphones, TV et ampoules connectées simultanément. C'est parfait pour une maison moderne très connectée !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I need to run a 50-foot Ethernet cable across my house. Will a cable that long slow down my internet?",
+    "output": "Not at all! Standard Ethernet cables (like Cat5e or Cat6) are designed to carry full-speed data up to 100 meters (328 feet) without any drop in speed or increase in latency. A 50-foot run is well within the optimal operating range, so you will get the exact same blazing-fast performance as you would from a 3-foot cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل ترك المودم يعمل على مدار 24 ساعة يومياً يقلل من عمره الافتراضي أو يشكل خطراً؟",
+    "output": "لا على الإطلاق! أجهزة المودم والراوتر مصممة هندسياً للعمل بشكل متواصل لسنوات دون توقف. مكوناتها تستهلك طاقة منخفضة جداً ومصممة لتحمل الحرارة الناتجة عن التشغيل الطبيعي. في الواقع، الإطفاء والتشغيل المتكرر كل يوم قد يؤدي إلى تمدد وانكماش المكونات الداخلية بسبب تغير الحرارة، مما قد يقلل من عمرها، بالإضافة إلى حرمان أجهزتك من التحديثات الليلية التلقائية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Changer mon serveur DNS pour celui de Cloudflare (1.1.1.1) permet-il de contourner les sites bloqués par mon opérateur ?",
+    "output": "Oui, dans de nombreux cas ! Souvent, les fournisseurs d'accès internet bloquent un site web simplement en le retirant de leur propre annuaire DNS. En utilisant un serveur DNS public et indépendant comme celui de Cloudflare ou de Google, votre navigateur utilise un autre annuaire qui n'applique pas la censure locale, ce qui vous permet souvent d'accéder au site bloqué très facilement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a MoCA adapter, and is it better than a Powerline adapter?",
+    "output": "A MoCA (Multimedia over Coax Alliance) adapter uses the existing coaxial cables in your walls (the thick cables used for Cable TV) to transmit internet data. Yes, it is vastly superior to Powerline adapters! While Powerline relies on noisy, unpredictable electrical wiring, coaxial cables are heavily shielded and designed specifically for high-speed data, giving you a fast, stable connection that rivals a direct Ethernet cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "التلفاز الذكي الخاص بي متصل بكابل إيثرنت، لكن السرعة لا تتجاوز 100 ميجا رغم أن الفايبر لدي 500 ميجا. لماذا؟",
+    "output": "هذا 'بخل' من الشركات المصنعة للتلفاز! لتوفير التكاليف، 99% من الشاشات الذكية (حتى أغلى شاشات 4K أو 8K) تحتوي على منفذ إيثرنت قديم يدعم سرعة 100 ميجابت فقط. الغريب أن شريحة الواي فاي المدمجة في نفس التلفاز تكون أحدث وتدعم سرعات أعلى! إذا كنت تحتاج لسرعة أكبر، افصل الكابل واستخدم شبكة واي فاي 5GHz، أو استخدم محول (USB to Ethernet Gigabit) إذا كان التلفاز يدعمه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Dans les paramètres de mon routeur, je vois 'Masque de sous-réseau : 255.255.255.0'. À quoi ça sert ?",
+    "output": "Le masque de sous-réseau est une règle qui définit la taille de votre réseau local. La valeur '255.255.255.0' est la norme pour les réseaux domestiques ; elle signifie que les trois premiers nombres de votre adresse IP (ex: 192.168.1) identifient le réseau de la maison, et le dernier nombre (ex: de 1 à 254) identifie vos appareils. Cela permet à votre box de savoir si elle doit chercher un appareil chez vous ou sur internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my laptop say 'Connected, No Internet' but my phone sitting right next to it has perfectly fine Wi-Fi?",
+    "output": "Since the phone works, the router and internet connection are fine. The issue is entirely local to your laptop. It could be an expired IP lease, a scrambled DNS cache, or a VPN software acting up. The fastest fix is to go into your laptop's settings, tell it to 'Forget' the Wi-Fi network, and reconnect by typing the password again. This forces a fresh, clean connection request.",
+    "lang": "en"
+  },
+  {
+    "instruction": "إذا كان ضوء (LOS) في مودم الألياف البصرية يرمش باللون الأحمر، فماذا يعني ذلك؟",
+    "output": "ضوء (LOS - Loss of Signal) الأحمر المتقطع يعني أن المودم لا يستقبل أي إشارة ضوئية من كابل الفايبر. هذا لا علاقة له بالإعدادات، بل هو عطل فيزيائي! إما أن الكابل الزجاجي الأصفر الرقيق الموصل بالمودم قد انكسر أو انثنى بشدة، أو أن الكابل الرئيسي في الشارع قد انقطع بسبب أعمال حفر. لا تحاول إعادة ضبط المودم، بل اتصل بمزود الخدمة فوراً لإرسال فني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce qu'utiliser la zone DMZ de mon routeur pour ma console est dangereux pour mon PC ?",
+    "output": "Non, ce n'est pas dangereux pour votre PC, mais ça l'est pour l'appareil placé dans la DMZ ! La 'Zone Démilitarisée' (DMZ) expose complètement une adresse IP spécifique à internet en désactivant le pare-feu du routeur pour elle. C'est pratique pour résoudre les problèmes de connexion d'une console (qui a son propre système fermé), mais ne mettez jamais un PC ou une caméra IP dans la DMZ, car ils seraient vulnérables aux piratages.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Are flat Ethernet cables just as good as the traditional round ones?",
+    "output": "For short distances and basic home use, flat cables work fine. However, they are physically inferior to round cables. Traditional round cables use 'Twisted Pairs' of wires that cancel out electromagnetic interference, and they often include extra shielding and a plastic core separator. Flat cables can't twist the wires properly or add thick shielding, making them highly susceptible to interference and slower speeds over long distances.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الـ VPN الخاص بي يفصل بشكل متكرر عند استخدامه على شبكة الجوال، لكنه مستقر على الواي فاي. ما الحل؟",
+    "output": "شبكات الجوال (4G/5G) تتسم بتغيرات مستمرة في الإشارة وعناوين الـ IP أثناء تنقلك أو تغيير البرج الذي تتصل به. معظم بروتوكولات الـ VPN التقليدية (مثل OpenVPN) حساسة جداً لأي انقطاع صغير وتفصل الاتصال لحمايتك. لحل هذه المشكلة، ادخل لإعدادات تطبيق الـ VPN وقم بتغيير البروتوكول إلى (WireGuard) أو (IKEv2)؛ فهما يتميزان بقدرة عالية على استعادة الاتصال فوراً وبسلاسة أثناء التنقل.",
+    "lang": "ar"
+  }
+]

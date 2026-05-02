@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا تظهر لي رسالة (Connected, No Internet)؟",
+    "output": "تعني أن جهازك متصل بالمودم بنجاح، لكن المودم نفسه غير قادر على الوصول لشبكة الانترنت. قد يكون السبب مشكلة في الفاتورة، أو انقطاع في الكابل الخارجي، أو صيانة في منطقتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est compatible avec la fibre ?",
+    "output": "Vous pouvez effectuer un test d'eligibilite sur notre site web en saisissant votre adresse exacte ou votre numero de ligne fixe. Nous vous dirons instantanement si le tres haut debit est disponible chez vous.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi le voyant LAN clignote alors que je n'utilise pas mon PC ?",
+    "output": "C'est tout a fait normal. Votre ordinateur et votre box s'echangent en permanence de petits paquets de donnees pour verifier que la connexion est toujours active ou pour des mises a jour en arriere-plan.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que je peux brancher ma console sur le port LAN 4 ?",
+    "output": "Oui, tous les ports LAN de votre box sont identiques et offrent la meme vitesse. Vous pouvez brancher n'importe quel appareil sur n'importe quel port numerote de 1 a 4.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le technicien a laisse un cable qui depasse, puis-je le couper ?",
+    "output": "Surtout pas. Ce cable est probablement une reserve de fibre en cas de reparation future. Si vous le coupez, vous devrez payer pour une nouvelle intervention technique complete.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box fait des bips sonores, qu'est-ce que ca veut dire ?",
+    "output": "Nos box n'ont normalement pas de haut-parleur pour biper. Verifiez si le bruit ne vient pas d'un onduleur de secours ou d'un autre appareil electrique a proximite qui pourrait signaler une batterie faible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le WiFi 2.4 GHz est-il dangereux pour les bebes ?",
+    "output": "Non, les ondes WiFi sont des ondes de faible puissance qui ne provoquent aucun effet thermique ou biologique prouve. C'est la meme technologie que les telecommandes ou la radio FM que nous utilisons depuis des decennies.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi mon upload est plus rapide que mon download ?",
+    "output": "C'est tres rare mais possible sur certaines lignes de test ou si vous avez un probleme technique majeur sur le canal de reception. Redemarrez votre box, et si cela persiste, signalez-le nous pour une verification.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment faire pour que mon WiFi porte jusque dans le jardin ?",
+    "output": "La meilleure solution est d'installer une borne WiFi exterieure reliee par cable a votre box. Les solutions interieures ont souvent du mal a traverser les murs porteurs epais qui donnent sur l'exterieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai change mon offre mais ma vitesse n'a pas augmente",
+    "output": "Il faut parfois attendre 24h pour que la mise a jour technique soit effective sur nos serveurs. Pensez egalement a redemarrer votre box pour qu'elle recupere son nouveau profil de vitesse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que le CPL est mieux que le WiFi ?",
+    "output": "Le CPL utilise votre reseau electrique. C'est souvent plus stable que le WiFi pour les murs epais, mais la vitesse depend de la qualite de vos cables electriques. Le cable ethernet reste la solution reine.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the primary advantage of OpenRAN (O-RAN) in cellular network deployments?",
+    "output": "Traditional cellular sites use proprietary hardware and software from a single vendor, locking the operator into their ecosystem. OpenRAN standardizes the interfaces between radio antennas and the baseband units, allowing carriers to mix and match hardware and software from different vendors, increasing competition and lowering costs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية التوجيه الشبكي المعرف برمجياً (SD-WAN) وكيف تفيد الشركات؟",
+    "output": "تقنية SD-WAN تفصل نظام التحكم في الشبكة عن الأجهزة المادية. بدلاً من الاعتماد حصرياً على خطوط MPLS باهظة الثمن، تتيح للشركات دمج خطوط الإنترنت العادية وألياف النطاق العريض وشبكات 4G/5G معاً. يقوم البرنامج بتوجيه حركة المرور الحرجة (مثل مكالمات الفيديو) عبر المسار الأكثر استقراراً في الوقت الفعلي، مما يقلل التكاليف ويرفع الكفاءة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les operateurs utilisent-ils le protocole MPLS (Multiprotocol Label Switching) ?",
+    "output": "Le MPLS accelere la vitesse de routage sur les grands reseaux. Au lieu que chaque routeur examine l'adresse IP de destination et consulte des tables de routage complexes, le MPLS ajoute une etiquette (label) predefinie au paquet. Les routeurs se contentent de lire cette etiquette pour expedier le paquet vers la sortie exacte presque instantanement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How does Beamforming work in modern 5G and Wi-Fi networks?",
+    "output": "Instead of broadcasting a wireless signal in all directions like a lightbulb, beamforming uses multiple antennas to transmit the same signal at slightly different times. These overlapping waves interfere constructively to create a focused, laser-like beam of data aimed directly at your specific device, increasing speed and reducing interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين تقنية الإرسال المزدوج بتقسيم التردد (FDD) وتقسيم الوقت (TDD)؟",
+    "output": "في تقنية FDD، يستخدم الهاتف تردداً لإرسال البيانات وتردداً آخر مختلفاً لاستقبالها في نفس الوقت، مثل طريق سريع بمسارين منفصلين. في تقنية TDD، يُستخدم تردد واحد فقط للإرسال والاستقبال، ولكن يتم التبديل بينهما بسرعة هائلة بأجزاء من الثانية، مثل طريق بمسار واحد يتناوب فيه المرور، وهو شائع في شبكات 5G.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que l'architecture SASE (Secure Access Service Edge) ?",
+    "output": "SASE combine les fonctions de reseau etendu (comme le SD-WAN) avec des services de securite cloud complets (pare-feu, passerelle web securisee, Zero Trust). Au lieu de forcer tout le trafic des employes distants a transiter par le siege social pour etre inspecte, SASE securise la connexion directement a la peripherie du cloud, au plus pres de l'utilisateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do IoT devices use LoRaWAN instead of standard Wi-Fi or cellular?",
+    "output": "LoRaWAN (Long Range Wide Area Network) uses extremely low frequency, narrow pulses that can travel miles through buildings and forests. While its data speed is incredibly slow (only bytes per second), it consumes so little power that a smart water meter or soil sensor can run on a single battery for up to 10 years without needing replacement.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة الاستعداد الخلوي (Cellular Standby) ولماذا تستهلك بطارية الهاتف بكثافة أحياناً؟",
+    "output": "تمثل هذه الميزة الطاقة التي يستخدمها المودم الداخلي للهاتف للبحث عن أبراج الاتصال والبقاء متصلاً بالشبكة. إذا كنت في منطقة ذات تغطية ضعيفة، سيقوم الهاتف بزيادة طاقة الإرسال للحد الأقصى للوصول إلى البرج البعيد والبحث باستمرار عن إشارة أقوى، مما يؤدي إلى استنزاف هائل لبطارية الهاتف حتى وإن كان الشاشة مغلقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A quoi servent les serveurs STUN et TURN dans les appels VoIP ou WebRTC ?",
+    "output": "Les routeurs domestiques utilisent le NAT, ce qui cache votre adresse IP reelle. Un serveur STUN permet a votre application de decouvrir son adresse IP publique pour etablir un appel direct en peer-to-peer. Si les pare-feux bloquent cette connexion directe, l'appel bascule sur un serveur TURN, qui agit comme un relais payant pour faire transiter l'audio.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the role of an HLR (Home Location Register) in a mobile core network?",
+    "output": "The HLR is the master database for a cellular carrier. It stores every subscriber's phone number, SIM card IMSI, authorized services (like 5G or roaming), and current billing status. It also tracks the approximate geographic location of the phone by communicating with the VLR (Visitor Location Register) so the network knows where to route incoming calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو بروتوكول المصادقة EAP-TLS ولماذا يستخدم في شبكات الشركات بدلاً من كلمات المرور؟",
+    "output": "بروتوكول EAP-TLS لا يعتمد على كلمات المرور التي يمكن سرقتها أو تخمينها. بدلاً من ذلك، يستخدم شهادات رقمية مشفرة يتم تثبيتها مسبقاً على أجهزة الموظفين المصرح لهم. لا يمكن للكمبيوتر الاتصال بشبكة الواي فاي أو السلكية للشركة إلا إذا تم التحقق من هذه الشهادة بواسطة خادم الشركة، مما يجعله آمناً ضد هجمات التصيد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Que signifie le terme 'Dark Web' du point de vue du routage reseau ?",
+    "output": "Contrairement au web classique ou les adresses IP sont publiques, le Dark Web (comme Tor) utilise un routage en oignon. Chaque paquet est chiffre par plusieurs couches. Il rebondit aleatoirement a travers plusieurs noeuds (ordinateurs) dans le monde. Chaque noeud ne dechiffre qu'une couche pour connaitre le saut suivant, masquant ainsi l'expediteur et le destinataire finaux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between DOCSIS 3.1 and the upcoming DOCSIS 4.0 standard?",
+    "output": "DOCSIS 3.1 enabled gigabit download speeds over coaxial cable, but upload speeds remained heavily restricted (often under 50 Mbps). DOCSIS 4.0 introduces Full Duplex technology and Extended Spectrum, allowing cable operators to offer symmetrical multi-gigabit speeds (e.g., 10 Gbps down and 10 Gbps up), directly competing with fiber optics.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أضاف معيار वाई-فاي 7 ميزة 'ثقب التمهيد' (Preamble Puncturing)؟",
+    "output": "في الأجيال السابقة، إذا أراد المودم استخدام قناة عريضة جداً (مثل 160 ميجاهرتز) وكان جزء صغير منها مشغولاً بتداخل من شبكة جارك، فلن يتمكن من استخدام القناة بأكملها. ميزة ثقب التمهيد تسمح للمودم باقتطاع وتخطي الجزء المتداخل الصغير فقط، واستخدام بقية القناة المتاحة، مما يحافظ على سرعات عالية حتى في البيئات المزدحمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que la commutation de circuits par rapport a la commutation de paquets ?",
+    "output": "La commutation de circuits (anciens telephones fixes) reserve un chemin physique continu et dedie entre l'appelant et l'appele pour toute la duree de l'appel. La commutation de paquets (Internet, VoIP) decoupe la voix ou les donnees en petits blocs independants qui empruntent des chemins differents selon l'encombrement du reseau et sont reassembles a l'arrivee.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is CSMA/CA and how does it prevent wireless data collisions?",
+    "output": "Carrier Sense Multiple Access with Collision Avoidance is the core protocol of Wi-Fi. Before a device transmits, it listens to the radio channel. If it hears another transmission, it waits a random amount of time and tries again. Unlike wired ethernet that detects collisions after they happen, Wi-Fi actively attempts to avoid them because radios cannot send and receive simultaneously on the same frequency.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية الجذع المباشر لبروتوكول بدء الجلسة (SIP Trunking) للشركات؟",
+    "output": "تقنية SIP Trunking تستبدل الأسلاك النحاسية التقليدية للهواتف التي كانت تربط بدالات الشركات (PBX) بمزود الخدمة. بدلاً من ذلك، تقوم بنقل جميع المكالمات الهاتفية المتزامنة عبر اتصال الإنترنت الأساسي للشركة باستخدام بروتوكول الإنترنت (VoIP). هذا يسمح للشركات بإضافة أو إزالة خطوط هاتفية فورياً وتقليل فواتير المكالمات الدولية بشكل هائل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment l'itinerance Wi-Fi (802.11r/k/v) fonctionne-t-elle dans un reseau Mesh ?",
+    "output": "Ces protocoles d'itinerance rapide permettent au routeur et a votre telephone de communiquer intelligemment. Le routeur informe le telephone des meilleurs points d'acces voisins (802.11k) et pre-authentifie la connexion (802.11r). Ainsi, lorsque vous marchez dans la maison, votre appareil bascule d'une borne a l'autre en moins de 50 millisecondes sans couper votre appel video.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a Denial of Service (DoS) attack via a Smurf Attack method?",
+    "output": "A Smurf attack occurs when a hacker spoofs your IP address and sends an ICMP Ping request to the broadcast address of a massive network. Every single device on that large network receives the ping and simultaneously sends a reply back to your spoofed IP. Your router is instantly overwhelmed by thousands of replies it never asked for, crashing your connection.",
+    "lang": "en"
+  }
+]

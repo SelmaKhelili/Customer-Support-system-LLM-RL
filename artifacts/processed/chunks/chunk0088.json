@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ماذا أفعل إذا سقط المودم في الماء؟",
+    "output": "افصل الكهرباء عنه فورا ولا تحاول تشغيله. جففه جيدا من الخارج واتركه في مكان جيد التهوية لمدة 48 ساعة على الأقل. لا تستخدم مجفف الشعر الساخن لأنه قد يذيب المكونات الداخلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un boitier ONT ?",
+    "output": "L'ONT est le petit boîtier où arrive la fibre optique. Il transforme le signal lumineux en signal electrique pour votre box. Sans lui, votre box ne peut pas se connecter au reseau de l'operateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que je peux limiter la vitesse de mes invites ?",
+    "output": "Certaines box permettent de creer un Reseau Invites avec une bande passante limitee. Cela evite que vos amis ne consomment toute votre connexion en telechargeant des fichiers pendant que vous travaillez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi ma box redemarre toute seule parfois ?",
+    "output": "Cela peut arriver lors d'une mise a jour automatique ou si le bloc d'alimentation a des micro-coupures. Si cela arrive plusieurs fois par jour, votre ligne a peut-etre un defaut technique qui demande l'avis d'un expert.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le voyant Phone est eteint, mais j'ai internet",
+    "output": "Cela signifie que votre service de telephonie fixe n'est pas configure ou a un probleme de serveur. Essayez de redemarrer la box. Si le voyant reste eteint, le service n'est pas actif sur votre ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma Smart TV dit Connexion Cablee alors que je suis en WiFi",
+    "output": "C'est un bug d'affichage courant sur certaines TV. Si vous avez un cable branche meme s'il ne fonctionne pas, la TV donnera la priorite au cable. Debranchez-le physiquement pour forcer le WiFi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que le WiFi traverse les vitres ?",
+    "output": "Oui, mais le double ou triple vitrage avec isolation thermique contient souvent une fine couche de metal invisible qui bloque partiellement les ondes. Le signal passera, mais sera moins fort qu'a travers une porte en bois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je changer le mot de passe de ma box pour un plus simple ?",
+    "output": "Oui, mais nous vous le deconseillons fortement. Un mot de passe trop simple comme 12345678 est tres facile a pirater. Gardez un melange de chiffres et de lettres pour proteger votre vie privee.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon ordinateur dit Reseau non identifie",
+    "output": "Cela arrive quand l'ordinateur ne parvient pas a obtenir une adresse IP de la box. Essayez de desactiver puis reactiver votre carte reseau ou de redemarrer votre ordinateur et votre box en meme temps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le WiFi est-il plus lent si on est plusieurs dessus ?",
+    "output": "Oui, car le WiFi est une ressource partagee. Imaginez une pizza : plus il y a de monde a table, plus les parts sont petites. Si tout le monde telecharge en meme temps, la vitesse de chacun diminue.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je vois des travaux dans ma rue, est-ce pour la fibre ?",
+    "output": "C'est fort possible ! Si vous voyez des techniciens passer des cables noirs ou verts dans les fourreaux souterrains, cela annonce generalement l'arrivee prochaine du tres haut debit dans votre quartier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet stop working when the power goes out, even if I have a laptop?",
+    "output": "Your laptop has a battery, but your router needs electricity from the wall to function. If you want internet during a blackout, you need to plug your router into a UPS or a backup battery power station.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between Fiber to the Home and Fiber to the Cabinet?",
+    "output": "Fiber to the Home (FTTH) is 100% fiber optic to your living room. Fiber to the Cabinet (FTTC) uses fiber to the street box, but old copper wires for the last part, making it much slower and less reliable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use a VPN to get faster speeds?",
+    "output": "Usually, no. A VPN adds encryption and routes your data through another server, which typically makes your internet slightly slower. People use it for privacy or to access different content, not for raw speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my PlayStation download updates so slowly?",
+    "output": "Sony often limits download speeds on their servers during busy times. Also, the PlayStation WiFi chip is known to be picky. Using an ethernet cable usually fixes this and speeds up your game updates significantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is a firmware and why does my router need it?",
+    "output": "Firmware is the internal brain of your router. It is the software that tells the hardware how to work. Keeping it updated ensures your router is protected against the latest internet threats and runs efficiently.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My neighbor gave me his WiFi password but I cant connect",
+    "output": "You might be too far away. Even if you see one bar of signal, your device might not have enough power to send a signal all the way back to his router. WiFi is a two-way conversation, both sides must be loud enough.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my 2.4GHz WiFi so crowded?",
+    "output": "Because almost everything uses it: old phones, smart bulbs, microwaves, and Bluetooth. It only has 3 channels that dont overlap (1, 6, and 11). If you have many neighbors, everyone is fighting for the same space.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I cut the fiber cable if I want to remove the box?",
+    "output": "Absolutely not. Cutting the cable can damage your eyes due to the laser light and it is very expensive to repair. If you need to move or remove the box, please call our official technicians to do it safely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my internet feel faster after a simple reboot?",
+    "output": "Like a computer, a router can get a full memory or stuck processes over time. A reboot clears the cache, restarts the wireless radios, and often picks a cleaner, less congested frequency channel.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does using a long extension cord for my router affect speed?",
+    "output": "A power extension cord wont affect internet speed, but a long phone or DSL extension cable will. Long copper cables pick up electrical noise from the air, which can cause your connection to drop or slow down.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين سرعة الـ Mbps والـ MB/s؟",
+    "output": "الـ Mbps هي سرعة الخط (بت)، والـ MB/s هي سرعة التحميل التي تراها في المتصفح (بايت). لتحويلها، اقسم سرعة خطك على 8. مثلا خط 16 ميجا يحمل فعليا بسرعة 2 ميجابايت في الثانية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني تغيير مكان علبة الفايبر في الصالة؟",
+    "output": "هذا يتطلب فني مختص لأن سلك الفايبر حساس جدا ولا يمكن ثنيه بزوايا حادة. إذا حاولت تحريكها بنفسك قد ينكسر الزجاج الداخلي للسلك وتفقد الخدمة تماما. اتصل بنا لترتيب زيارة فنية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا تطلب مني خدمة العملاء فصل المودم لمدة 10 دقائق؟",
+    "output": "فصل الجهاز لفترة قصيرة يسمح للسيرفرات في السنترال بإغلاق جلستك القديمة (Session) وبدء جلسة جديدة نظيفة. هذا يحل مشاكل تعليق الـ IP التي قد تمنعك من تصفح بعض المواقع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل تؤثر الرطوبة العالية على أسلاك الانترنت؟",
+    "output": "في أسلاك النحاس القديمة، نعم، الرطوبة تسبب تآكل التوصيلات (الأكسدة) مما يضعف الإشارة. أما في الفايبر، فالأسلاك زجاجية ومحمية تماما ولا تتأثر بالرطوبة أو الأملاح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد تقوية الواي فاي في الطابق الثاني، ماذا أشتري؟",
+    "output": "أفضل حل هو نظام Mesh WiFi. هو عبارة عن قطعتين أو أكثر تعمل معا كشبكة واحدة تغطي المنزل بالكامل دون الحاجة لتغيير الشبكة يدويا عند التنقل بين الطوابق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا لا يغطي الواي فاي الحديقة الخارجية؟",
+    "output": "الجدران الخارجية للمنازل عادة ما تكون سميكة جدا وتحتوي على عوازل تمنع مرور الإشارة. يمكنك تركيب (Outdoor Access Point) وهو جهاز مخصص للعمل في الأماكن المفتوحة ومقاوم للمطر والشمس.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل البرامج التي تسرع الانترنت حقيقية؟",
+    "output": "في الغالب لا. لا يمكن لبرنامج أن يزيد السرعة الفيزيائية للخط التي يقدمها المزود. هذه البرامج قد تقوم فقط بتحسين بعض إعدادات الويندوز، لكن بعضها قد يكون فيروسات تسرق بياناتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أجعل المودم لا يظهر للجيران؟",
+    "output": "يمكنك الدخول للإعدادات وتعطيل خيار (SSID Broadcast). بهذا لن يظهر اسم شبكتك لأي شخص يبحث عن واي فاي، وسيكون عليك إدخال الاسم وكلمة المرور يدويا في أجهزتك لأول مرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل هناك ساعات معينة يكون فيها الانترنت أبطأ؟",
+    "output": "نعم، عادة في وقت الذروة (من 7 مساء إلى 11 مساء) عندما يعود الجميع للمنازل ويبدأون في استخدام خدمات البث. هذا الضغط الجماعي على الشبكة الدولية قد يسبب بطئا طفيفا في بعض المواقع.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I prioritize my work laptop over other devices?",
+    "output": "Login to your router and look for **QoS** (Quality of Service). Find your laptop in the list of connected devices and set its priority to 'High' or 'Highest'. The router will now reserve bandwidth for your laptop even if someone else starts a large download.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Mu-MIMO'؟ وهل أحتاجها؟",
+    "output": "Mu-MIMO تسمح للمودم بالتحدث مع عدة أجهزة في نفس الوقت بدلاً من جهاز واحد تلو الآخر. هي مفيدة جداً إذا كان لديك عائلة كبيرة والكل يستخدم هواتف ذكية وتلفاز IP في نفس اللحظة. هي تمنع 'الزحام' داخل الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un vieux modem ADSL comme simple routeur ?",
+    "output": "Oui, c'est possible ! Désactivez le DHCP sur le vieux modem, donnez-lui une IP compatible (ex: 192.168.1.2) et reliez-le à votre box principale par un câble Ethernet. Il servira de point d'accès Wi-Fi supplémentaire pour couvrir une zone morte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and how can I see it?",
+    "output": "Packet loss happens when data gets lost on its way to the server. It causes 'teleporting' in games or stuttering in videos. You can test it by opening CMD and typing `ping google.com -t`. If you see 'Request timed out', you have packet loss.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب وضع المودم خلف التلفاز مباشرة؟",
+    "output": "لأن التلفاز يحتوي على قطع معدنية ولوحات إلكترونية كبيرة تعمل كدرع يمتص إشارة الواي فاي. وضع المودم خلف التلفاز يقلل مدى الإشارة بنسبة 50%. الأفضل وضعه في مكان مكشوف ومرتفع قليلاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment changer le canal Wi-Fi sur une box ZTE ?",
+    "output": "Allez dans 'Network' > 'WLAN' > 'WLAN Radio 2.4G'. Changez le 'Channel' de 'Auto' à un chiffre fixe (1, 6 ou 11). Testez chaque canal pour voir lequel est le moins saturé par vos voisins. C'est radical pour stabiliser le débit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'IPv4/IPv6 No Internet Access'?",
+    "output": "This usually means your router is connected to the ISP but hasn't received an IP address yet. Try: 1. Restarting the router. 2. Checking if your subscription has expired. 3. Verifying that the 'WAN' status in your router shows 'Connected'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي وظيفة الزر 'WPS' في المودم؟",
+    "output": "وظيفته هي السماح للأجهزة (مثل الطابعات) بالاتصال بالواي فاي بضغطة زر دون كتابة كلمة السر. لكن نصيحة: عطله من الإعدادات لأنه ثغرة أمنية سهلة الاختراق من طرف تطبيقات 'كشف الواي فاي'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon iPhone me dit 'Sécurité faible' sur mon Wi-Fi ?",
+    "output": "C'est parce que votre Wi-Fi utilise le protocole WPA ou WPA2 (TKIP), qui sont vieux. Pour corriger cela, allez dans les réglages de la box et passez le cryptage en **WPA2 (AES)** ou, mieux, en **WPA3** si votre matériel le permet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'MTU' setting and should I change it?",
+    "output": "MTU (Maximum Transmission Unit) determines the size of data packets. For most Algerian Fiber connections, the default **1500** is perfect. Only change it to **1492** if you are on ADSL/PPPoE and experiencing issues with some websites not loading.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تشغيل 'IPTV' بسرعة 10 ميغا؟",
+    "output": "نعم، يمكنك تشغيل قنوات بدقة SD أو HD بشكل مقبول. لكن لمشاهدة قنوات 4K بدون تقطيع، ستحتاج لسرعة 20 ميغا فما فوق، ويفضل ربط جهاز الاستقبال (Démo) بكابل إيثرنت بدلاً من الواي فاي لضمان استقرار البث.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise mon Wi-Fi ?",
+    "output": "Connectez-vous à l'interface 192.168.1.1 et cherchez l'onglet 'Status' > 'DHCP Client List' ou 'Associated Devices'. Si vous voyez des noms d'appareils que vous ne reconnaissez pas (ex: Samsung de Mohamed), c'est qu'il est temps de changer votre mot de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I disable the Wi-Fi at a specific time every night?",
+    "output": "Look for 'WLAN Schedule' or 'Time Control' in your router's advanced settings. You can set it to automatically turn off Wi-Fi at midnight and turn it back on at 7 AM. Great for saving power and ensuring kids sleep instead of scrolling.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني لمبة 'LOS' الحمراء في مودم الألياف؟",
+    "output": "تعني 'Loss of Signal' أي فقدان الإشارة الضوئية. السبب غالباً هو انكسار في كابل الألياف الأصفر أو مشكلة في العلبة خارج المنزل. تفقد الكابل جيداً، إذا كان سليماً، فعليك الاتصال بـ 100 ليرسلوا تقنياً لإصلاح الخط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma box avec un panneau solaire ?",
+    "output": "Oui, tant que vous utilisez un contrôleur de charge qui sort du **12V stable**. La plupart des modems consomment entre 10W et 20W, ce qui est très peu. C'est une solution écologique et pratique pour les zones rurales ou les pannes fréquentes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'UPnP' and should I leave it on?",
+    "output": "UPnP (Universal Plug and Play) allows apps and games to open ports automatically. It’s convenient for gaming (NAT Type 2). However, it’s a security risk because malware can also open ports. If you don't play online games, it's safer to turn it off.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يسخن المودم كثيراً؟ وهل هذا خطر؟",
+    "output": "المودم يعمل 24 ساعة ويقوم بمعالجة بيانات ضخمة، لذا من الطبيعي أن يسخن. لكن الحرارة المفرطة تقصر عمره. حاول وضعه في مكان جيد التهوية، ولا تضعه فوق أجهزة إلكترونية أخرى تولد الحرارة مثل 'الديمو' أو الحاسوب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment réinitialiser le mot de passe Wi-Fi d'origine ?",
+    "output": "Si vous avez fait un 'Reset' d'usine, le mot de passe Wi-Fi redevient celui qui est imprimé sur l'étiquette collée sous ou derrière votre box (WLAN Key). Si l'étiquette est effacée, vous devrez vous connecter via un câble Ethernet pour en créer un nouveau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I improve my Wi-Fi signal in a house with thick concrete walls?",
+    "output": "Concrete and steel are Wi-Fi killers. The best solution is to use **Powerline Adapters (CPL)**. They send the internet through your home's electrical wiring, letting you 'teleport' the connection to another room without drilling holes for cables.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping' المثالي للألعاب؟",
+    "output": "للألعاب التنافسية (Counter-Strike, Valorant)، الـ 'Ping' المثالي هو أقل من 50ms. في الجزائر، الوصول لـ 40ms-60ms على سيرفرات أوروبا يعتبر ممتازاً جداً. إذا كان الـ 'Ping' فوق 120ms، فستلاحظ تأخراً واضحاً في اللعب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux changer le nom de mon Wi-Fi ?",
+    "output": "Bien sûr ! Allez dans les réglages 'WLAN SSID'. Vous pouvez lui donner le nom que vous voulez (ex: 'Batcave' ou 'Internet Libre'). Évitez juste d'utiliser votre nom de famille pour garder un peu d'anonymat vis-à-vis des voisins.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and how do I avoid it?",
+    "output": "Double NAT happens when you connect a second router to your ISP modem without proper setup. It breaks online games and VPNs. To avoid it, put your second router in **Access Point (AP) mode** or put the ISP modem in **Bridge mode**.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع الإنترنت عندما تمطر؟ (في الـ ADSL)",
+    "output": "لأن مياه الأمطار قد تتسرب لعلب الربط النحاسية القديمة في الشارع وتسبب 'قصر في الدائرة' أو رطوبة تضعف الإشارة. هذا المشكل غير موجود في 'الألياف البصرية' لأنها تستخدم الضوء ولا تتأثر بالماء أو الكهرباء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box supporte le Wi-Fi 6 ?",
+    "output": "Regardez l'étiquette : si vous voyez la mention **'AX'** (ex: AX1800 or 802.11ax), c'est du Wi-Fi 6. Si vous voyez **'AC'**, c'est du Wi-Fi 5. Le Wi-Fi 6 est beaucoup plus performant dans les maisons où il y a beaucoup de smartphones connectés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam Download is slow' in Algiers?",
+    "output": "1. Go to Steam Settings > Downloads. 2. Change the 'Download Region' to 'Italy' or 'France' (these often have better routes from Algeria than the default). 3. Ensure 'Limit bandwidth' is unchecked. This often doubles the speed instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي أفضل قناة (Channel) للـ واي فاي 2.4GHz؟",
+    "output": "القنوات الأفضل هي **1، 6، و 11**. لماذا؟ لأنها القنوات الوحيدة التي لا تتداخل تردداتها مع بعضها البعض. اختر القناة الأقل استخداماً من طرف جيرانك (يمكنك معرفة ذلك بتطبيق Wi-Fi Analyzer) وستلاحظ استقراراً أكبر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je cacher mon réseau Wi-Fi pour que personne ne le voie ?",
+    "output": "Oui, cochez l'option **'Hide SSID'** dans les réglages WLAN. Votre Wi-Fi n'apparaîtra plus dans la liste des réseaux disponibles. Pour vous connecter, vous devrez entrer manuellement le nom exact du réseau et le mot de passe sur chaque appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between 2.4GHz and 5GHz Wi-Fi?",
+    "output": "2.4GHz has a long range and can pass through walls easily but is slower and crowded. 5GHz is ultra-fast and has less interference but cannot go through walls well. Use 5GHz for gaming/streaming in the same room, and 2.4GHz for general browsing in other rooms.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف كم بقي لي من رصيد الإنترنت؟ (Idoom 4G)",
+    "output": "ادخل لموقع 'espace-client.algerietelecom.dz' أو استخدم تطبيقهم الرسمي. أدخل رقم خطك الـ 4G وكلمة السر، وستظهر لك كمية الجيغابايت المتبقية وتاريخ انتهاء الصلاحية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un câble Ethernet Cat5 pour la fibre 300 Mbps ?",
+    "output": "Le Cat5 standard est limité à 100 Mbps. Si vous l'utilisez, vous perdrez les 2/3 de votre vitesse. Pour 300 Mbps ou plus, vous devez impérativement utiliser du **Cat5e** (minimum) ou du **Cat6** (recommandé) pour profiter du plein débit.",
+    "lang": "fr"
+  }
+]

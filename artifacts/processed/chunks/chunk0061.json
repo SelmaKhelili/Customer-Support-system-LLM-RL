@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Expliquez la différence entre un hub, un switch et un routeur, et dans quel contexte chaque équipement est utilisé.",
+    "output": "Ces trois équipements opèrent à des couches différentes du modèle OSI et ont des rôles bien distincts :\n\n**Hub (Concentrateur) — Couche 1 (Physique) :**\n- Dispositif passif qui répète simplement le signal électrique sur tous ses ports.\n- Tout le trafic entrant est diffusé sur tous les ports (domaine de collision partagé).\n- Fonctionne en mode **half-duplex** — deux hôtes ne peuvent pas émettre simultanément.\n- Génère un seul domaine de collision et un seul domaine de broadcast.\n- **Obsolète** : remplacé par les switches. Encore utilisé en laboratoire ou pour la capture de trafic passif.\n\n**Switch (Commutateur) — Couche 2 (Liaison de données) :**\n- Apprend les adresses MAC des hôtes connectés et les stocke dans une table CAM (Content Addressable Memory).\n- Achemine les trames **uniquement** vers le port de destination (pas de diffusion sauf pour les broadcasts et les entrées MAC inconnues).\n- Chaque port est un domaine de collision indépendant, mode **full-duplex** possible.\n- Crée des VLANs pour segmenter les domaines de broadcast.\n- **Usage** : connexion d'équipements au sein d'un même réseau local (LAN).\n\n**Routeur — Couche 3 (Réseau) :**\n- Prend des décisions de routage basées sur les **adresses IP** et la table de routage.\n- Chaque interface est un domaine de broadcast distinct — le routeur n'effectue pas de diffusion entre ses interfaces.\n- Relie des réseaux différents (LAN-WAN, inter-VLAN).\n- Applique des ACLs, NAT, QoS, et d'autres politiques.\n- **Usage** : connexion à Internet, routage inter-sites, interconnexion de sous-réseaux.\n\n**En résumé :** Hub = partage le signal, Switch = commute par MAC, Routeur = route par IP.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو NAT (Network Address Translation)، وما الفرق بين Static NAT وDynamic NAT وPAT؟",
+    "output": "NAT (ترجمة عناوين الشبكة) هي تقنية يستخدمها الموجّه لتحويل العناوين الخاصة (Private IP) إلى عناوين عامة (Public IP) والعكس، مما يسمح لعدد كبير من الأجهزة بالوصول إلى الإنترنت باستخدام عدد محدود من العناوين العامة.\n\n**Static NAT (ترجمة ثابتة):**\nيربط عنواناً خاصاً واحداً بعنوان عام واحد بشكل دائم (1:1).\n```\nip nat inside source static 192.168.1.10 203.0.113.10\n```\n- الاستخدام: الخوادم التي تحتاج إلى الوصول من الإنترنت (خوادم الويب، FTP)\n- العيب: تتطلب عنواناً عاماً لكل جهاز داخلي\n\n**Dynamic NAT (ترجمة ديناميكية):**\nyربط عناوين خاصة بعناوين عامة من مجموعة (Pool) بشكل ديناميكي عند الحاجة.\n```\nip nat pool PUBLIC_POOL 203.0.113.1 203.0.113.10 netmask 255.255.255.240\nip nat inside source list 1 pool PUBLIC_POOL\n```\n- إذا نفدت العناوين في المجموعة، لا تستطيع الأجهزة الجديدة الاتصال.\n- الاستخدام: بيئات بها عناوين عامة متعددة لكنها أقل من عدد الأجهزة الداخلية.\n\n**PAT - Port Address Translation (ترجمة المنافذ / Overload):**\nأكثر أنواع NAT شيوعاً. يربط آلاف العناوين الخاصة بعنوان عام واحد باستخدام أرقام المنافذ للتمييز بين الجلسات.\n```\nip nat inside source list 1 interface GigabitEthernet0/0 overload\n```\n- الدولة (State Table): يحتفظ الموجّه بجدول يتضمن: العنوان الداخلي، المنفذ الداخلي، العنوان العام، المنفذ العام المخصص.\n- الاستخدام: الشبكات المنزلية وشبكات الشركات الصغيرة — عنوان عام واحد لآلاف الأجهزة.\n- العيب: لا يدعم الاتصال من الخارج إلى الداخل ابتداءً (الحل: Port Forwarding).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A developer reports that their web application is experiencing intermittent timeouts when connecting to a PostgreSQL database hosted on a separate server. How do you diagnose and resolve this?",
+    "output": "This is a multi-layered problem. Approach it systematically:\n\n**Step 1 — Verify network connectivity:**\n```bash\n# Basic reachability\nping db-server-ip\n\n# Test the specific port (PostgreSQL default: 5432)\nnc -zv db-server-ip 5432\n# Or: telnet db-server-ip 5432\n\n# Check for packet loss with extended ping\nping -c 100 db-server-ip | tail -2\n```\n\n**Step 2 — Check firewall rules:**\nOn the database server, verify iptables or firewalld is not blocking 5432:\n```bash\nsudo iptables -L INPUT -n -v | grep 5432\nsudo ss -tlnp | grep 5432   # Confirm PostgreSQL is listening\n```\n\n**Step 3 — PostgreSQL connection limits:**\nCheck `max_connections` in `postgresql.conf` (default 100). If the pool is exhausted, new connections queue or fail:\n```sql\nSELECT count(*), state FROM pg_stat_activity GROUP BY state;\nSHOW max_connections;\n```\nIf near the limit, implement a connection pooler like **PgBouncer** or increase `max_connections` (also increase `shared_buffers`).\n\n**Step 4 — Idle connection timeout:**\nCheck `tcp_keepalives_idle` on PostgreSQL and OS-level TCP keepalive settings. A firewall/NAT device may be killing idle connections:\n```bash\ncat /proc/sys/net/ipv4/tcp_keepalive_time  # Default: 7200s (too long)\n```\nSet `keepalives_idle=60`, `keepalives_interval=10`, `keepalives_count=6` in the PostgreSQL connection string.\n\n**Step 5 — Application-level connection pooling:**\nEnsure the app uses a connection pool (e.g., PgBouncer, HikariCP for Java, psycopg2-pool for Python) to avoid repeatedly opening/closing connections.\n\n**Step 6 — Logs and slow queries:**\nEnable `log_min_duration_statement = 1000` in `postgresql.conf` to log queries taking >1s. Long-running queries can hold locks, causing timeouts for other connections.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le DNS et comment fonctionne la résolution d'un nom de domaine de bout en bout ?",
+    "output": "DNS (Domain Name System) est l'annuaire d'Internet — il traduit les noms de domaine lisibles (exemple.com) en adresses IP utilisables par les ordinateurs.\n\n**Architecture DNS — Hiérarchie :**\n```\n. (Racine - Root)\n├── .com, .org, .fr ... (TLD - Top-Level Domain)\n│   ├── exemple.com (Domaine)\n│   │   └── www.exemple.com (Sous-domaine)\n```\n\n**Résolution complète étape par étape :**\n\n1. **Cache local :** Le navigateur et l'OS vérifient d'abord leur cache DNS local et le fichier `/etc/hosts` (Windows: `C:\\Windows\\System32\\drivers\\etc\\hosts`).\n\n2. **Résolveur récursif :** Si pas de cache, la requête est envoyée au résolveur récursif fourni par le FAI ou configuré manuellement (8.8.8.8 Google, 1.1.1.1 Cloudflare). Il effectue la résolution pour le client.\n\n3. **Serveurs racines (Root Servers) :** Le résolveur interroge un des 13 serveurs racines (A-M.root-servers.net). Ils répondent avec l'adresse des serveurs TLD responsables (ex: `.com`).\n\n4. **Serveurs TLD :** Le serveur TLD `.com` répond avec les serveurs de noms autoritaires (NS records) pour `exemple.com`.\n\n5. **Serveur autoritaire :** Le serveur NS de `exemple.com` répond avec l'enregistrement A (IPv4) ou AAAA (IPv6) de `www.exemple.com`.\n\n6. **Cache et réponse :** Le résolveur met la réponse en cache selon le TTL (Time To Live) défini dans l'enregistrement, puis la retourne au client.\n\n**Types d'enregistrements DNS importants :**\n- `A` : IPv4\n- `AAAA` : IPv6\n- `CNAME` : Alias\n- `MX` : Serveur mail\n- `TXT` : Texte (SPF, DKIM, vérification de domaine)\n- `NS` : Serveurs de noms\n- `PTR` : Résolution inverse (IP → nom)\n\n**Outil de diagnostic :** `dig www.exemple.com +trace` simule la résolution complète étape par étape.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "اشرح مفهوم الـ Subnetting وكيف يتم تقسيم شبكة /24 إلى 4 شبكات فرعية متساوية.",
+    "output": "الـ Subnetting هو تقسيم شبكة IP واحدة إلى شبكات فرعية أصغر (Subnets) بهدف تنظيم الشبكة، تقليل نطاق البث، وتحسين الأمان والأداء.\n\n**المبدأ الأساسي:**\nيتكون عنوان IPv4 من 32 بتاً مقسومة إلى قسمين:\n- **Network Part:** تحدده قناع الشبكة (Subnet Mask)\n- **Host Part:** الجزء المتبقي لعناوين الأجهزة\n\n**مثال: تقسيم 192.168.1.0/24 إلى 4 شبكات:**\n\nلإنشاء 4 شبكات فرعية، نحتاج 2 بت إضافية (2² = 4) من الجزء المخصص للأجهزة:\n- القناع الجديد: /24 + 2 = **/26**\n- القناع بالأوكتتات: 255.255.255.192\n\n**الشبكات الأربع الناتجة:**\n\n| الشبكة | عنوان الشبكة | أول عنوان صالح | آخر عنوان صالح | عنوان البث | عدد الأجهزة |\n|--------|-------------|----------------|----------------|------------|-------------|\n| 1 | 192.168.1.0/26 | 192.168.1.1 | 192.168.1.62 | 192.168.1.63 | 62 |\n| 2 | 192.168.1.64/26 | 192.168.1.65 | 192.168.1.126 | 192.168.1.127 | 62 |\n| 3 | 192.168.1.128/26 | 192.168.1.129 | 192.168.1.190 | 192.168.1.191 | 62 |\n| 4 | 192.168.1.192/26 | 192.168.1.193 | 192.168.1.254 | 192.168.1.255 | 62 |\n\n**القاعدة الحسابية:**\n- عدد الشبكات = 2^n (n = عدد البتات المستعارة)\n- عدد الأجهزة لكل شبكة = 2^(32-prefix) - 2\n- /26 → 2^(32-26) - 2 = 2^6 - 2 = 62 جهاز\n\n**VLSM (Variable Length Subnet Masking):**\nيسمح باستخدام أقنعة مختلفة لكل شبكة فرعية بحسب الحاجة الفعلية، مما يقلل هدر العناوين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Explain how TLS 1.3 works and what improvements it brings over TLS 1.2.",
+    "output": "TLS 1.3 (RFC 8446, 2018) is a significant redesign of the TLS protocol, with major improvements in speed and security.\n\n**TLS 1.3 Handshake (1-RTT):**\n1. **ClientHello:** Client sends supported cipher suites, TLS version, and **key shares** (pre-computed Diffie-Hellman public values for supported groups like X25519 and P-256). This is sent in the first message.\n2. **ServerHello + Finished:** Server picks the cipher suite and DH group, sends its key share, computes the shared secret, and immediately sends encrypted extensions, certificate, and Finished — all in one flight.\n3. **Client Finished:** Client verifies the certificate and sends its Finished message. Application data can flow immediately.\n\n**0-RTT Resumption:** TLS 1.3 allows sending application data on the very first message (0-RTT) using a pre-shared key from a previous session, reducing latency for repeat connections. (Note: 0-RTT is vulnerable to replay attacks and should be used carefully.)\n\n**Key improvements over TLS 1.2:**\n\n| Feature | TLS 1.2 | TLS 1.3 |\n|---|---|---|\n| Handshake RTTs | 2 RTT | 1 RTT (0-RTT possible) |\n| Key Exchange | RSA, ECDHE, DHE | ECDHE/DHE only (no static RSA) |\n| Cipher suites | 37 (including weak ones) | 5 (all AEAD) |\n| Forward Secrecy | Optional | Mandatory |\n| MD5/SHA-1 | Allowed | Removed |\n| Renegotiation | Supported | Removed |\n| Downgrade attacks | Possible | Prevented via Finished MAC |\n\n**Forward Secrecy is mandatory:** Static RSA key exchange (where the private key decrypts all recorded sessions) is eliminated. Every session uses ephemeral DH keys, so past sessions cannot be decrypted even if the server's private key is later compromised.\n\n**Cipher suites in TLS 1.3:** Only AEAD ciphers: AES-128-GCM-SHA256, AES-256-GCM-SHA384, CHACHA20-POLY1305-SHA256.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment configurer un serveur NTP (Network Time Protocol) sur un système Linux et pourquoi la synchronisation temporelle est-elle critique en infrastructure IT ?",
+    "output": "**Pourquoi la synchronisation temporelle est critique :**\n- **Sécurité :** Les certificats TLS/SSL ont des dates de validité strictes. Un décalage d'horloge invalide les authentifications Kerberos (tolérance de 5 minutes max) et peut empêcher la connexion à Active Directory.\n- **Logs et forensics :** Des timestamps cohérents sont essentiels pour corréler les événements de sécurité entre plusieurs serveurs.\n- **Réplication de bases de données :** MySQL, PostgreSQL, et Cassandra dépendent de l'heure pour résoudre les conflits de réplication.\n- **Transactions financières :** Les systèmes de trading et de paiement exigent une précision inférieure à la milliseconde.\n\n**Configuration de chrony (recommandé sur RHEL/CentOS/Ubuntu modernes) :**\n\n```bash\n# Installation\nsudo apt install chrony       # Ubuntu/Debian\nsudo dnf install chrony       # RHEL/CentOS\n\n# Configuration : /etc/chrony.conf\npool 2.fr.pool.ntp.org iburst  # Serveurs NTP publics français\npool ntp.ubuntu.com iburst\n\n# Autoriser les clients locaux (si ce serveur sert aussi de serveur NTP)\nallow 192.168.0.0/16\nlocal stratum 10              # Source locale de dernier recours\n\n# Activer et démarrer\nsudo systemctl enable --now chronyd\n\n# Vérification\nchronyc tracking              # État de synchronisation\nchronyc sources -v            # Sources NTP et leur qualité\nchronyc makestep              # Forcer une synchronisation immédiate\n```\n\n**Configuration de systemd-timesyncd (serveurs simples) :**\n```bash\n# /etc/systemd/timesyncd.conf\n[Time]\nNTP=0.fr.pool.ntp.org 1.fr.pool.ntp.org\nFallbackNTP=ntp.ubuntu.com\n\nsudo systemctl enable --now systemd-timesyncd\ntimedatectl status\n```\n\n**Hiérarchie NTP (Strata) :**\n- Stratum 0 : Horloge atomique / GPS (référence)\n- Stratum 1 : Serveur directement connecté au Stratum 0\n- Stratum 2 : Synchronisé sur un Stratum 1\n- Stratum 3+ : Cascade descendante\n\n**Bonne pratique :** Configurer au moins 3-4 sources NTP pour la résistance aux pannes et la détection d'anomalies par vote majoritaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو بروتوكول SSH وكيف يعمل، وما هي الطرق المختلفة للمصادقة فيه؟",
+    "output": "SSH (Secure Shell) هو بروتوكول شبكي مشفّر (RFC 4251-4254) يُستخدم للوصول الآمن عن بُعد إلى الأنظمة والخوادم عبر شبكة غير آمنة. يعمل افتراضياً على المنفذ 22.\n\n**كيف يعمل SSH؟**\n\n**1. إنشاء الاتصال ومفاوضة الخوارزميات:**\nيتبادل الطرفان قوائم الخوارزميات المدعومة: تبادل المفاتيح (مثل ECDH)، التشفير (AES-256-GCM)، وخوارزميات MAC.\n\n**2. تبادل المفاتيح (Diffie-Hellman):**\nيتفق الطرفان على مفتاح جلسة مشترك دون إرساله عبر الشبكة. هذا المفتاح يُستخدم لتشفير كل الجلسة.\n\n**3. التحقق من هوية الخادم:**\nيُرسل الخادم مفتاحه العام (Host Key). عند الاتصال الأول، يسأل SSH المستخدم بـ: `Are you sure you want to continue connecting?` ويخزّن المفتاح في `~/.ssh/known_hosts`. عند الاتصالات اللاحقة، يُقارَن المفتاح للتحقق من عدم وجود هجوم MITM.\n\n**4. المصادقة:**\n\n**أ. مصادقة بكلمة المرور:**\n```bash\nssh user@server\n# يُطلب كلمة المرور (مشفّرة في النفق)\n```\nالعيب: معرّضة لهجمات القوة الغاشمة (Brute Force).\n\n**ب. مصادقة بالمفتاح العام (الأكثر أماناً):**\n```bash\n# إنشاء زوج مفاتيح\nssh-keygen -t ed25519 -C 'email@example.com'\n\n# نسخ المفتاح العام للخادم\nssh-copy-id user@server\n# يضيف المفتاح إلى ~/.ssh/authorized_keys على الخادم\n\n# الاتصال بدون كلمة مرور\nssh user@server\n```\n\n**ج. مصادقة عبر شهادات SSH:**\nتُصدر مرجعية مركزية (CA) شهادات موقّعة، مما يُبسّط إدارة المفاتيح على نطاق واسع.\n\n**د. مصادقة GSSAPI (Kerberos):**\nتُستخدم في بيئات Active Directory لتسجيل الدخول الموحد (SSO).\n\n**أهم إعدادات الأمان في /etc/ssh/sshd_config:**\n```\nPermitRootLogin no\nPasswordAuthentication no\nPubkeyAuthentication yes\nPort 2222\nAllowUsers john alice\n```",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is a denial-of-service (DoS) and distributed denial-of-service (DDoS) attack, and what are the primary mitigation techniques at the network level?",
+    "output": "**DoS Attack:** A single attacker floods a target (server, network link, or service) with traffic or malformed requests to exhaust its resources — CPU, memory, bandwidth, or connection table — making it unavailable to legitimate users.\n\n**DDoS Attack:** The same goal, but orchestrated from thousands or millions of compromised machines (a botnet), making it far harder to block (you can't just blackhole one IP). Volumetric DDoS attacks can exceed terabits per second.\n\n**Attack categories:**\n- **Volumetric:** Saturate bandwidth — UDP floods, DNS amplification (attacker sends small spoofed requests to open DNS resolvers that respond with large replies to the victim), NTP amplification (amplification factor up to 556x).\n- **Protocol attacks:** Exhaust stateful resources — SYN flood (half-open TCP connections fill the server's SYN backlog), Ping of Death, Smurf attack.\n- **Application Layer (Layer 7):** HTTP flood, Slowloris (opens many connections and sends headers slowly, exhausting the server's connection pool without high bandwidth).\n\n**Network-level mitigation techniques:**\n\n1. **Ingress filtering (BCP38):** ISPs implement uRPF (Unicast Reverse Path Forwarding) to drop spoofed-source packets at the network edge, preventing amplification attacks.\n\n2. **Rate limiting and traffic shaping:** Routers and firewalls apply per-source rate limits:\n```bash\n# Linux: limit ICMP flood\niptables -A INPUT -p icmp --icmp-type echo-request -m limit --limit 5/s -j ACCEPT\niptables -A INPUT -p icmp --icmp-type echo-request -j DROP\n```\n\n3. **Anycast diffusion:** Large CDNs and DDoS mitigation providers (Cloudflare, Akamai) announce the same IP block from hundreds of PoPs globally via BGP Anycast, absorbing and diffusing attack traffic across their network.\n\n4. **Blackhole routing (RTBH):** Null-route the attacked IP temporarily to protect the rest of the infrastructure. Can be triggered via BGP community to upstream ISPs.\n\n5. **SYN cookies:** The OS responds to SYN packets with a cryptographic cookie without allocating state, protecting against SYN floods (`net.ipv4.tcp_syncookies = 1` in Linux sysctl).\n\n6. **Scrubbing centers:** Traffic is rerouted through a scrubbing center that inspects and filters attack traffic before forwarding clean traffic to the destination.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le protocole SNMP et comment est-il utilisé pour la supervision d'infrastructure réseau ?",
+    "output": "SNMP (Simple Network Management Protocol) est le protocole standard de supervision et de gestion des équipements réseau (routeurs, switches, serveurs, imprimantes). Il opère sur UDP, ports 161 (agent) et 162 (trap receiver).\n\n**Architecture SNMP :**\n\n- **Gestionnaire (NMS)** : Le serveur de supervision (ex: Zabbix, PRTG, LibreNMS) qui envoie les requêtes et reçoit les données.\n- **Agent** : Processus qui tourne sur l'équipement supervisé et répond aux requêtes ou envoie des alertes.\n- **MIB (Management Information Base)** : Base de données hiérarchique structurée en OID (Object Identifiers) décrivant tous les objets gérables. Ex: `1.3.6.1.2.1.1.1.0` = sysDescr (description du système).\n\n**Versions et sécurité :**\n\n| Version | Sécurité | Usage |\n|---------|----------|-------|\n| SNMPv1 | Community string en clair | Obsolète |\n| SNMPv2c | Community string en clair | Encore répandu |\n| SNMPv3 | Authentification (MD5/SHA) + Chiffrement (AES/DES) | **Recommandé** |\n\n**Opérations SNMP :**\n- `GET` : Lit une valeur spécifique (ex: utilisation CPU)\n- `GETNEXT` : Lit l'OID suivant dans la MIB\n- `GETBULK` (v2c+) : Récupère plusieurs valeurs en une requête (efficace)\n- `SET` : Modifie une valeur sur l'agent\n- `TRAP` : L'agent envoie proactivement une alerte au gestionnaire (ex: interface tombée)\n- `INFORM` : Comme TRAP mais avec accusé de réception\n\n**Configuration SNMPv3 sur un routeur Cisco :**\n```\nsnmp-server group MONITORING v3 priv\nsnmp-server user ZABBIX MONITORING v3 auth sha MonAuthKey123 priv aes 128 MonPrivKey456\nsnmp-server host 192.168.1.100 version 3 priv ZABBIX\n```\n\n**OIDs utiles en supervision :**\n- `1.3.6.1.2.1.2.2.1.10` : ifInOctets (bytes entrants par interface)\n- `1.3.6.1.2.1.2.2.1.16` : ifOutOctets (bytes sortants)\n- `1.3.6.1.4.1.9.2.1.56` : CPU Cisco (MIB propriétaire)\n\n**Outil de test :** `snmpwalk -v3 -u ZABBIX -l authPriv -a SHA -A MonAuthKey123 -x AES -X MonPrivKey456 192.168.1.1`",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is my laptop buffering YouTube, but my phone works perfectly on the same Wi-Fi?",
+    "output": "It’s a hardware bottleneck. Your phone likely has a modern Wi-Fi chip, while your laptop might be running on an older adapter or downloading massive Windows updates in the background. Think of your router as a waiter; your phone is grabbing a quick espresso, while your PC is ordering a seven-course meal in the background.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتقطع اليوتيوب في حاسوبي، بينما يعمل بشكل ممتاز في هاتفي على نفس شبكة الواي فاي؟",
+    "output": "المشكلة غالباً في العتاد وليس في الشبكة. هاتفك يمتلك شريحة واي فاي حديثة، بينما حاسوبك قديم أو يقوم بتحميل تحديثات 'ويندوز' ضخمة في الخلفية. المودم كالنادل في المطعم؛ هاتفك يطلب قهوة سريعة، بينما حاسوبك يطلب وجبة دسمة في الخفاء وتستنزف السرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon ordinateur rame sur YouTube alors que mon téléphone marche parfaitement sur le même Wi-Fi ?",
+    "output": "C'est un goulot d'étranglement matériel. Votre téléphone possède probablement une puce Wi-Fi moderne, tandis que votre PC utilise une carte réseau vieillissante ou télécharge de grosses mises à jour en arrière-plan. Le routeur est comme un serveur : le téléphone commande un expresso, mais le PC demande un festin complet en secret.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "The 'LOS' light on my fiber modem is blinking red. What does that mean?",
+    "output": "A blinking red **LOS** (Loss of Signal) light means your modem is physically blind. It’s no longer receiving laser light from the central exchange. This is usually due to a bent, broken, or unplugged fiber optic cable. Don't try to fix the cable yourself; you need a technician with a splicer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الضوء المكتوب عليه 'LOS' في مودم الألياف البصرية يومض باللون الأحمر. ماذا يعني ذلك؟",
+    "output": "الضوء الأحمر الوامض في **LOS** (فقدان الإشارة) يعني أن المودم أعمى فيزيائياً. لم يعد يستقبل إشارة الليزر من السنترال. هذا يحدث غالباً بسبب انثناء أو انقطاع أو انفصال كابل الألياف البصرية. لا تحاول إصلاح الكابل بنفسك؛ تحتاج إلى تقني يمتلك جهاز تلحيم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le voyant 'LOS' de mon modem fibre clignote en rouge. Qu'est-ce que ça veut dire ?",
+    "output": "Un voyant **LOS** (Loss of Signal) clignotant en rouge signifie que votre modem est physiquement 'aveugle'. Il ne reçoit plus la lumière laser du central. C'est généralement dû à un câble en fibre optique plié, cassé ou débranché. Ne tentez pas de le réparer vous-même, il faut l'intervention d'un technicien.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Should I connect my smart fridge to the 2.4GHz or 5GHz network?",
+    "output": "Put the smart fridge on the **2.4GHz** band. Smart appliances only send tiny packets of data (like temperature logs), so they don't need the blazing speed of 5GHz. Plus, 2.4GHz penetrates walls and cabinets much better, ensuring your fridge stays connected even in the kitchen corner.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يجب أن أربط ثلاجتي الذكية بشبكة 2.4GHz أم 5GHz؟",
+    "output": "اربط ثلاجتك الذكية بشبكة **2.4GHz**. الأجهزة المنزلية ترسل بيانات صغيرة جداً (مثل درجات الحرارة)، لذا فهي لا تحتاج إلى السرعة الخارقة لـ 5GHz. بالإضافة إلى ذلك، شبكة 2.4GHz تخترق الجدران والخزائن بشكل أفضل، مما يضمن بقاء الثلاجة متصلة حتى في زاوية المطبخ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Dois-je connecter mon frigo intelligent au réseau 2.4GHz ou 5GHz ?",
+    "output": "Connectez le frigo intelligent à la bande **2.4GHz**. Les appareils domotiques n'envoient que de minuscules paquets de données, ils n'ont donc pas besoin de la vitesse fulgurante du 5GHz. De plus, le 2.4GHz traverse bien mieux les murs, garantissant que votre frigo reste connecté dans la cuisine.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it bad for my router if I leave it powered on 24/7?",
+    "output": "It's perfectly fine. Routers are designed to run 24/7 without breaking a sweat. Turning them off daily actually prevents them from receiving crucial security updates overnight. If it acts sluggish, a quick reboot is enough, but powering it down every night is unnecessary.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يضر جهاز التوجيه (الروتر) إذا تركته مشتغلاً على مدار الساعة طوال أيام الأسبوع؟",
+    "output": "الأمر طبيعي جداً. أجهزة المودم مصممة لتعمل على مدار الساعة طوال أيام الأسبوع دون مشاكل. إطفاؤها يومياً يمنعها في الواقع من تلقي التحديثات الأمنية المهمة ليلاً. إذا أصبح بطيئاً، فيكفي إعادة تشغيله، لكن إطفاءه كل ليلة أمر لا داعي له.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce mauvais pour mon routeur de le laisser allumé 24h/24 et 7j/7 ?",
+    "output": "C'est tout à fait normal. Les routeurs sont conçus pour fonctionner 24h/24 sans problème. Les éteindre tous les jours les empêche de recevoir des mises à jour de sécurité importantes pendant la nuit. S'il ralentit, un simple redémarrage suffit, mais l'éteindre chaque soir est inutile.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is my download speed 100 Mbps but my upload is only 20 Mbps?",
+    "output": "You're on an **asymmetrical** connection (like ADSL or Fiber GPON). ISPs know people download 10x more data (movies, games, browsing) than they upload (sending emails, video calls). So, they configure the internet 'highway' to have 8 lanes for downloading and only 2 for uploading to maximize efficiency.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا سرعة التحميل (Download) عندي 100 ميجابت، بينما سرعة الرفع (Upload) 20 ميجابت فقط؟",
+    "output": "أنت تستخدم اتصالاً **غير متماثل** (مثل ADSL أو الفايبر). مزودو الخدمة يعلمون أن الناس يقومون بالتحميل (أفلام، ألعاب) أكثر بـ 10 مرات من الرفع (إرسال إيميل، مكالمات فيديو). لذلك، يقسمون الطريق ليكون فيه 8 مسارات للتحميل ومسارين فقط للرفع لزيادة الكفاءة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse de téléchargement est de 100 Mbps mais mon envoi (upload) n'est que de 20 Mbps ?",
+    "output": "Vous avez une connexion **asymétrique** (comme l'ADSL ou la Fibre GPON). Les FAI savent qu'on télécharge 10 fois plus de données (films, jeux) qu'on n'en envoie (emails, visio). Ils configurent donc l'autoroute numérique avec 8 voies pour le téléchargement et seulement 2 pour l'envoi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My PC says 'Connected, no internet'. How do I fix this?",
+    "output": "This means your PC successfully connected to the router (the local network), but the router itself can't reach the outside world (the internet). It's like calling a receptionist who tells you the external phone lines are down. Restart the router; if it persists, your ISP is likely having an outage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "حاسوبي يعطيني رسالة 'متصل، لا يوجد إنترنت'. كيف أصلح هذا المشكل؟",
+    "output": "هذا يعني أن حاسوبك متصل بنجاح بالمودم (الشبكة المحلية)، لكن المودم نفسه غير قادر على الوصول إلى العالم الخارجي (الإنترنت). الأمر يشبه الاتصال بعامل الهاتف ليخبرك أن الخطوط الخارجية مقطوعة. أعد تشغيل المودم، وإذا استمرت المشكلة، فالعطل غالباً من مزود الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon PC affiche 'Connecté, pas d'internet'. Comment régler ça ?",
+    "output": "Cela signifie que votre PC est bien connecté au routeur (le réseau local), mais que le routeur ne peut pas joindre le monde extérieur (internet). C'est comme appeler une réceptionniste qui vous dit que les lignes externes sont coupées. Redémarrez le routeur ; si ça persiste, c'est une panne de votre FAI.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My Wi-Fi doesn't reach the bedroom. Should I buy a repeater or a mesh system?",
+    "output": "Skip the repeater and go **Mesh**. A repeater just catches the signal, cuts your speed in half, and broadcasts it under a new name. A Mesh system works as a unified swarm of nodes, keeping your speed high and your connection seamless as you walk from room to room.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الواي فاي لا يصل إلى غرفة النوم. هل أشتري مقوي إشارة (Repeater) أم نظام Mesh؟",
+    "output": "تجاوز مقوي الإشارة (Repeater) واذهب لنظام **Mesh**. المقوي يلتقط الإشارة، ويقسم سرعتك إلى النصف، ويبثها باسم جديد مما يسبب التقطيع. بينما نظام Mesh يعمل كخلية ذكية توزع الإشارة بنفس الاسم وتحافظ على السرعة العالية أينما تحركت في المنزل.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ما هو رمز PIN الخاص بالشريحة ولماذا يُطلب مني؟",
+    "output": "رمز PIN هو قفل أمان لحماية شريحة الاتصال (SIM) نفسها. إذا سُرق هاتفك، قد يقوم السارق بوضع شريحتك في هاتف آخر لاستخدام باقتك أو سرقة حساباتك البنكية المرتبطة برقمك. هذا الرمز يمنع الشريحة من العمل في أي هاتف إلا بإدخال الرقم المكون من 4 أرقام.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا لا أستطيع إرسال فيديو مدته 5 دقائق عبر البريد الإلكتروني؟",
+    "output": "البريد الإلكتروني مصمم في الأساس للنصوص والمستندات الصغيرة ويسمح عادة بإرفاق 25 ميجابايت فقط. فيديو مدته 5 دقائق بالهواتف الحديثة قد يصل حجمه إلى 500 ميجابايت. لإرساله، يجب رفعه على خدمات التخزين السحابي (مثل جوجل درايف) وإرسال رابط الفيديو للطرف الآخر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يعرف هاتفي عدد الخطوات التي أمشيها يومياً؟",
+    "output": "يحتوي هاتفك على شريحة دقيقة تسمى 'مقياس التسارع' (Accelerometer) وهي تستشعر الحركة والاهتزاز. عندما تمشي، ينتج عن خطواتك نمط اهتزاز إيقاعي مميز، تقوم البرمجيات في هاتفك بتحليل هذا النمط وتعده كخطوة رياضية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا يفضل استخدام كابل الإنترنت المباشر للبلايستيشن بدلاً من الواي فاي؟",
+    "output": "الواي فاي عرضة للتشويش من الأجهزة الأخرى وجدران المنزل، مما يسبب تأخيراً مفاجئاً (Lag) أو تقطيعاً في الألعاب التنافسية. استخدام الكابل المباشر (Ethernet) يوفر مساراً آمناً ومباشراً للبيانات، مما يمنحك استجابة فورية للإنترنت لا تتأثر بأي عوامل خارجية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكن للإنترنت أن ينفد من العالم؟",
+    "output": "لا، الإنترنت ليس مورداً طبيعياً مثل الماء أو النفط يمكن أن ينفد. الإنترنت هو مجرد شبكة عملاقة من أجهزة الكمبيوتر والكابلات المتصلة ببعضها. طالما أن هناك كهرباء لتشغيل هذه الأجهزة، فإن الإنترنت سيبقى موجوداً، ويمكن دائماً إضافة المزيد من الخوادم لاستيعاب المزيد من البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو عنوان الـ IP ولماذا أحتاجه؟",
+    "output": "عنوان الـ IP يشبه عنوان منزلك البريدي ولكن على الإنترنت. عندما تطلب فتح موقع جوجل، يحتاج موقع جوجل إلى معرفة المكان الذي سيرسل إليه صفحة الويب لتظهر على شاشتك. هذا العنوان الرقمي يعرّف جهازك على الشبكة ليضمن وصول البيانات إليك بشكل صحيح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon ordinateur devient-il tres lent au demarrage avec le temps ?",
+    "output": "Chaque fois que vous installez un nouveau programme (comme Skype ou Spotify), il a tendance a s'ajouter a la liste de demarrage automatique. Quand vous allumez votre PC, tous ces programmes essaient de s'ouvrir en meme temps, ce qui sature le disque dur et ralentit considerablement le demarrage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Dois-je eteindre ma box internet (routeur) toutes les nuits ?",
+    "output": "Ce n'est pas necessaire. Les routeurs sont concus pour fonctionner 24h/24. De plus, c'est souvent la nuit que votre routeur ou vos appareils (telephone, ordinateur) telechargent leurs mises a jour de securite importantes. L'eteindre vous fait economiser quelques centimes d'electricite mais bloque ces mises a jour.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi mon telephone charge-t-il plus lentement dans la voiture ?",
+    "output": "Les ports USB integres dans les voitures sont generalement concus pour lire des cles USB avec de la musique, ils delivrent donc tres peu d'energie (souvent 0,5 Ampere). Pour charger rapidement, vous devez acheter un chargeur de voiture dedie qui se branche sur l'allume-cigare.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Que signifie le mode 'Ne pas deranger' sur mon telephone ?",
+    "output": "Le mode 'Ne pas deranger' bloque toutes les notifications, vibrations et sonneries d'appels pour ne pas vous reveiller ou vous deconcentrer. Les messages arrivent toujours, mais silencieusement. Vous pouvez le configurer pour laisser passer les appels de vos favoris (comme votre famille) en cas d'urgence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi l'espace de stockage de mon iPhone est plein a cause de 'Systeme' ?",
+    "output": "La section 'Systeme' ou 'Autres' comprend les fichiers temporaires de vos applications (comme le cache des videos TikTok), les voix de Siri, et les fichiers prepares pour les mises a jour iOS. Redemarrer l'iPhone ou vider le cache de certaines applications comme Safari aide a reduire cette taille.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A quoi sert le petit trou a cote de l'appareil photo de mon smartphone ?",
+    "output": "Ce petit trou est un microphone supplementaire. Son role n'est pas d'enregistrer votre voix, mais d'ecouter le bruit de fond ambiant (comme la rue ou le vent) pour l'annuler numeriquement. Cela permet a votre interlocuteur de vous entendre clairement sans les bruits parasites.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi mes ecouteurs sans fil se deconnectent-ils soudainement dans le train ?",
+    "output": "Les ecouteurs Bluetooth utilisent la frequence 2,4 GHz, la meme que celle utilisee par le Wi-Fi du train et par les telephones des centaines de passagers autour de vous. Dans des espaces aussi bondes, l'air est sature d'ondes radio, ce qui cree des interferences et coupe votre connexion Bluetooth.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi le Phishing (hameconnage) par email ?",
+    "output": "Le phishing est une arnaque ou des pirates envoient un faux email imitant parfaitement votre banque ou Netflix. Ils pretexteront un probleme de paiement et incluront un lien vers un faux site web. Leur seul but est de vous faire taper votre mot de passe et vos donnees bancaires pour les voler.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi dois-je ejecter ma cle USB avant de la retirer de l'ordinateur ?",
+    "output": "L'ordinateur utilise un cache pour travailler plus vite : il peut retenir des fichiers en memoire et ne les ecrire sur la cle qu'a la derniere seconde en arriere-plan. Si vous arrachez la cle alors qu'une ecriture invisible est en cours, le fichier sera coupe en deux et deviendra corrompu et illisible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que le mode d'economie de batterie abime mon telephone ?",
+    "output": "Non, pas du tout. Le mode d'economie d'energie reduit simplement les performances du processeur, diminue la luminosite de l'ecran et empeche les applications de se mettre a jour en arriere-plan. Cela preserve l'autonomie de la batterie en demandant moins d'efforts aux composants.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi l'heure de mon telephone change-t-elle toute seule quand je voyage ?",
+    "output": "Votre telephone est connecte au reseau de l'operateur de telecommunications local. Ces tours cellulaires envoient constamment des signaux incluant l'heure exacte et le fuseau horaire de la region. Votre telephone utilise ces informations pour se mettre a l'heure automatiquement sans votre intervention.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment l'application Shazam fait-elle pour reconnaitre une chanson en quelques secondes ?",
+    "output": "Shazam ecoute un extrait de la musique et en extrait une empreinte numerique basee sur les frequences et le rythme. Il envoie ensuite cette empreinte a ses serveurs et la compare avec une base de donnees de millions de chansons. S'il trouve une correspondance parfaite, il vous renvoie le titre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi les cables d'origine d'Apple (Lightning) s'abiment-ils si vite ?",
+    "output": "Apple a choisi d'utiliser des materiaux plus ecologiques et sans PVC pour la gaine de ses cables afin de reduire la pollution. Bien que ce soit bon pour l'environnement, ce materiau est physiquement plus fragile et a tendance a se fissurer au niveau du connecteur si on le plie regulierement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un code QR et comment ca marche ?",
+    "output": "Un code QR (Quick Response) est comme un code-barres en deux dimensions. Ces petits carres noirs et blancs forment un puzzle qui contient generalement du texte ou un lien web. L'appareil photo de votre telephone analyse la disposition des carres pour vous rediriger instantanement vers le menu d'un restaurant, par exemple.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi la connexion internet par la fibre est-elle meilleure que l'ADSL ?",
+    "output": "L'ADSL utilise de vieux fils de cuivre concus il y a des decennies pour le telephone, et le signal electrique faiblit avec la distance. La fibre optique utilise un fil de verre plus fin qu'un cheveu pour transmettre les donnees sous forme de flashs de lumiere, ce qui permet des vitesses incroyables sur de tres longues distances sans perte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A quoi sert le NFC sur mon smartphone ?",
+    "output": "Le NFC (Near Field Communication) est une technologie de communication a tres courte distance (quelques centimetres). Elle est principalement utilisee pour payer sans contact avec votre telephone (Apple Pay, Google Wallet) en l'approchant du terminal de la carte bancaire, ou pour valider votre titre de transport.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce qu'un mot de passe complique comme 'X#9pL!' est vraiment utile ?",
+    "output": "Oui, car les pirates utilisent des programmes informatiques pour essayer des millions de mots du dictionnaire par seconde. Un mot de passe avec des lettres majuscules, des chiffres et des symboles augmente de maniere exponentielle le nombre de combinaisons possibles, rendant le piratage mathematiquement impossible en un temps raisonnable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi dois-je accepter les cookies sur tous les sites web recemment ?",
+    "output": "Cela est du au RGPD (Reglement General sur la Protection des Donnees), une loi europeenne. Avant, les sites recoltaient vos donnees de navigation secretement pour vous cibler avec des pubs. Maintenant, la loi les oblige a vous demander la permission explicite avant de pouvoir placer ces trackers (cookies) sur votre appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does the internet come from a satellite or the ground?",
+    "output": "For most people, it comes from under the ground through huge networks of fiber optic cables. Only people in very remote areas typically use satellites, which are slower and more expensive.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I cleaned my router with a wet cloth and now it won't turn on.",
+    "output": "Water may have entered the vents and short-circuited the internal board. Unplug it immediately and let it dry for 48 hours. If it still doesn't work, it likely needs to be replaced.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I plug my toaster and router into the same outlet?",
+    "output": "Yes, but high-power appliances like toasters can sometimes cause a tiny 'dip' in power when they click on, which might cause your sensitive router to reboot. Using a surge protector is a better idea.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my internet stop working when I microwave popcorn?",
+    "output": "Microwaves operate on the 2.4GHz frequency, which is the same as older WiFi. If the microwave's shielding is old, it 'leaks' and drowns out your WiFi signal. Use the 5GHz WiFi band to avoid this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My cat chewed the thin white internet wire. Is it dangerous?",
+    "output": "The fiber optic wire isn't electrically dangerous, but the glass shards inside can be sharp and the laser light can damage eyes if you look directly at the cut end. Call us for a repair immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use my neighbor's WiFi if I pay them half?",
+    "output": "While you can technically do this, it usually violates your service agreement. It also creates security risks, as your neighbor could potentially see your data, and your connection speed will be much slower.",
+    "lang": "en"
+  }
+]

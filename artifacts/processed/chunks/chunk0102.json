@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف يعمل بروتوكول DNS-over-HTTPS (DoH) ولماذا هو أفضل للخصوصية؟",
+    "output": "عادة، عندما تطلب موقعاً، يتم إرسال طلب الـ DNS الخاص بك بنص عادي غير مشفر، مما يعني أن مزود الإنترنت (ISP) الخاص بك أو أي شخص يتجسس على الشبكة يمكنه رؤية قائمة المواقع التي تزورها. بروتوكول DoH يقوم بتشفير طلبات الـ DNS وإخفائها داخل حركة مرور HTTPS العادية الآمنة، مما يمنع مزود الإنترنت من التجسس على سجل تصفحك ويزيد من خصوصيتك بشكل كبير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai connecte un deuxieme routeur au modem de mon FAI pour etendre mon Wi-Fi, mais maintenant j'ai des problemes de 'Double NAT'. Qu'est-ce que c'est ?",
+    "output": "Le Double NAT se produit lorsque votre modem/routeur FAI et votre deuxieme routeur essaient tous les deux de faire le travail de 'routier' (attribuer des adresses IP locales et masquer l'IP publique). Vos donnees sont traduites deux fois. Cela n'affecte pas la navigation web basique, mais cela brise les connexions entrantes pour les jeux en ligne, le transfert de ports, et l'acces a distance a vos cameras. Vous devez mettre le deuxieme routeur en 'Mode Point d'Acces (AP)'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the APN setting on my phone, and why do I sometimes have to change it when traveling or switching SIMs?",
+    "output": "The Access Point Name (APN) is basically the doorway your phone uses to connect to your carrier's specific internet network. It tells your phone the correct IP addresses, security gateways, and MMS servers to use. If the APN is blank or incorrect (which can happen with cheap roaming SIMs or MVNOs), your phone will show cell bars for voice calls, but cellular data will simply not work.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بتغيير عرض القناة (Channel Width) في الواي فاي لتردد 5GHz من 40MHz إلى 80MHz أو 160MHz. السرعة زادت لكن الإشارة أصبحت أضعف في الغرف البعيدة. لماذا؟",
+    "output": "هذه مقايضة هندسية معروفة. عرض القناة (160MHz) يسمح بنقل كمية هائلة من البيانات في نفس الوقت (مثل طريق بـ 8 مسارات)، مما يعطي سرعات قصوى. لكن كلما زاد عرض القناة، زادت نسبة التقاط التشويش من البيئة المحيطة (Noise Floor)، وتقلصت المسافة التي يمكن للإشارة الوصول إليها بفعالية. للاستقرار والتغطية الأوسع عبر الجدران، يُفضل استخدام 40MHz أو 80MHz.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que l'adresse IP 127.0.0.1 (Localhost) et a quoi sert-elle ?",
+    "output": "L'adresse 127.0.0.1 (et le nom 'localhost') est une adresse de bouclage interne speciale (Loopback). Elle pointe toujours vers votre propre appareil. Si vous etes un developpeur creant un site web sur votre ordinateur, vous tapez 127.0.0.1 dans votre navigateur pour tester le site localement sans avoir besoin d'une connexion Internet. Les donnees ne quittent jamais votre carte mere.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I read that VLANs are good for smart home security. Why should I put my IoT devices on a separate VLAN?",
+    "output": "Smart TVs, cheap smart plugs, and Wi-Fi cameras are notorious for having weak security and rarely get software updates. If a hacker compromises your $10 smart bulb, and it's on the same default network as your personal laptop, they can access your private files or banking data. Putting IoT devices on a separate Virtual Local Area Network (VLAN) physically isolates them. They can reach the internet, but they cannot 'see' or attack your laptops and phones.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتم تقسيم شبكة الـ IP (Subnetting) في الشركات إلى أجزاء مثل /24 أو /25 بدلاً من تركها كشبكة واحدة كبيرة؟",
+    "output": "تقسيم الشبكة يقلل من حجم رسائل البث العام (Broadcasts). تخيل غرفة فيها 1000 شخص يصرخون بأسماء بعضهم البعض لتبادل الملفات؛ ستحدث فوضى وزحام ولن يستطيع أحد العمل (Broadcast Storm). تقسيم الشبكة (مثل /24 الذي يعطي 254 جهازاً كحد أقصى) يشبه تقسيمهم إلى غرف أصغر؛ كل قسم (المبيعات، الإدارة) في غرفة معزولة، مما يحسن الأداء، ويزيد الأمان، ويجعل تتبع المشاكل أسهل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon VPN professionnel utilise le protocole IPSec, alors que mon VPN personnel utilise WireGuard. Lequel est le meilleur ?",
+    "output": "WireGuard est generalement considere comme le futur des VPN. IPSec (souvent combine avec IKEv2) est l'ancienne norme d'entreprise : il est tres securise et integre dans presque tous les systemes, mais son code est lourd (des centaines de milliers de lignes) et sa negociation de connexion est lente. WireGuard est ultra-moderne, son code est tres leger (environ 4000 lignes), il se connecte presque instantanement et consomme beaucoup moins de batterie sur les smartphones.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I see MTU size is set to 1500 on my router. Should I change it to fix fragmentation issues on my PS5?",
+    "output": "Usually, leaving it at 1500 (the standard Ethernet Maximum Transmission Unit) is best. However, if your ISP uses PPPoE (requiring a username/password), the PPPoE header takes up 8 bytes, meaning your actual payload must be 1492. If your router doesn't automatically adjust this, packets larger than 1492 must be fragmented, which requires CPU power and causes lag spikes in gaming. Lowering it slightly to 1492 (or 1472 for ping tests) can sometimes resolve specific connection drops.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أفهم أن الألياف الضوئية (Fiber) أفضل من النحاس، لكن كيف يستطيع خط ليف ضوئي واحد أن يرسل ويستقبل البيانات في نفس الوقت (Full-Duplex) دون أن تتصادم؟",
+    "output": "يتم ذلك عبر تقنية تسمى WDM (Wavelength Division Multiplexing). الألياف الضوئية ترسل البيانات على شكل ضوء ليزر. لتجنب التصادم في سلك واحد، يقوم النظام بإرسال بيانات 'التحميل' (Upload) بلون ضوئي (طول موجي) معين، وبيانات 'التنزيل' (Download) بلون ضوئي آخر مختلف تماماً. لأن الألوان المختلفة لا تتداخل مع بعضها البعض داخل الزجاج، يمكنها السفر في اتجاهين متعاكسين في نفس الوقت بأمان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les ports USB 3.0 (bleus) de mon ordinateur interferent-ils avec ma souris sans fil 2.4 GHz ?",
+    "output": "C'est un probleme de conception materielle bien connu. Le transfert de donnees a haute vitesse via un cable ou un port USB 3.0 non blinde genere un 'bruit' electromagnetique (des interferences) dont la frequence est tres proche de 2.4 GHz. Ce bruit couvre le signal de la souris, provoquant des saccades. Brancher le recepteur de la souris sur un port USB 2.0 eloigne, ou utiliser une rallonge USB, resout le probleme.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is there a difference between Roaming on a mobile network vs Roaming on an enterprise Wi-Fi network?",
+    "output": "Yes, a huge difference! In mobile cellular roaming, the cellular Core Network handles everything smoothly; it tracks your phone and actively orchestrates the handover from one cell tower to the next without dropping your call. In Wi-Fi networks (unless 802.11r/k/v are perfectly configured), the *client device* (your phone) makes all the decisions. The phone clings to the first Access Point until the signal is almost completely dead before painfully disconnecting and hunting for a new one, causing dropped VoIP calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو بروتوكول BGP وهل هو المسؤول عن انقطاع خدمات فيسبوك عالمياً في بعض الأحيان؟",
+    "output": "بروتوكول BGP (Border Gateway Protocol) هو نظام التوجيه البريدي للإنترنت. هو الذي يخبر مزودي الخدمة في العالم بكيفية الوصول إلى خوادم فيسبوك. في الحوادث الشهيرة، قام مهندسو فيسبوك بالخطأ بتحديث إعدادات BGP مما أدى إلى مسح 'خريطة الطريق' الخاصة بهم من الإنترنت. كانت خوادم فيسبوك تعمل بشكل سليم، ولكن لم يعد هناك أي راوتر في العالم يعرف المسار للوصول إليها، فاختفت من الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Bufferbloat' et comment le test DSLReports m'aide-t-il a le diagnostiquer ?",
+    "output": "Le Bufferbloat se produit quand votre routeur accumule trop de paquets de donnees dans sa memoire (buffer) lors d'un gros telechargement, au lieu de les gerer de maniere fluide. Cela cree une enorme file d'attente qui bloque les petits paquets urgents (comme les tirs dans un jeu video). Un test de Bufferbloat (comme Waveform ou DSLReports) sature volontairement votre connexion et mesure a quel point votre ping augmente pendant ce temps. S'il explose de +100ms, vous avez du Bufferbloat.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is MU-MIMO in Wi-Fi routers, and does it actually work for everything?",
+    "output": "MU-MIMO (Multi-User, Multiple Input, Multiple Output) allows a router to talk to multiple devices at the exact same millisecond, rather than rapidly switching between them one by one. While great in theory, in Wi-Fi 5 (802.11ac), it only worked for downloading, not uploading, and required client devices to support it. It's much more effective in Wi-Fi 6 (802.11ax), but it still mostly benefits a household with multiple high-end devices operating simultaneously, not your older smart home gadgets.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أسمع أن كابلات الإيثرنت النحاسية تتأثر بأسلاك الكهرباء القريبة. هل هذا صحيح وهل يجب أن أقلق في منزلي؟",
+    "output": "نعم، هذا ما يسمى بالتداخل الكهرومغناطيسي (EMI). إذا قمت بتمديد كابل إيثرنت عادي (UTP غير معزول) بمحاذاة كابل كهرباء رئيسي طويل (خاصة للمكيفات أو المضخات)، فقد يشوش المجال المغناطيسي على بيانات الشبكة. في المنزل، تقاطع الكابلات بشكل عمودي لا يضر، ولكن إذا كنت ستمدد كابل الشبكة داخل نفس الأنبوب البلاستيكي مع كابل الكهرباء لمسافة طويلة، يجب عليك استخدام كابلات إيثرنت معزولة (FTP أو STP) لتجنب انقطاع الإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les operateurs brident-ils la vitesse d'upload mais pas la vitesse de download sur le cable coaxial (DOCSIS) ou l'ADSL ?",
+    "output": "Historiquement, l'utilisation d'Internet etait asymetrique : les gens telechargeaient de gros fichiers (videos, pages web) et n'envoyaient que de petites requetes (clics, textes). Les operateurs ont donc alloue la grande majorite des frequences du cable en cuivre pour le download, et une infime partie pour l'upload. De plus, la diaphonie (interferences) sur le cuivre rend les frequences d'upload moins stables. La fibre optique resout ce probleme en offrant des vitesses symetriques naturelles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can a bad HDMI cable cause network issues on my Smart TV?",
+    "output": "Surprisingly, yes! Some very cheap or damaged HDMI cables are improperly shielded and emit electromagnetic radiation that perfectly overlaps with the 2.4 GHz Wi-Fi frequency. If your TV connects to Wi-Fi on the 2.4 GHz band and you have a poorly shielded HDMI cable plugged in right next to the TV's Wi-Fi antenna, it can severely degrade the wireless signal, causing Netflix to buffer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تستخدم أبراج الاتصالات الخلوية 3 قطاعات هوائية (Sectors) وكل منها يغطي 120 درجة بدلاً من هوائي واحد يغطي 360 درجة؟",
+    "output": "إذا استخدمنا هوائياً واحداً يبث لـ 360 درجة (Omnidirectional)، فإن جميع المستخدمين في الدائرة سيتشاركون نفس التردد المحدود، وسيتداخلون مع بعضهم البعض عند الزحام. تقسيم البرج إلى 3 قطاعات (كل منها 120 درجة) يسمح للشركة بإعادة استخدام الترددات نفسها بشكل منفصل في كل قطاع، مما يضاعف سعة البرج ثلاث مرات، ويقلل التداخل، ويوفر خدمة لعدد أكبر من المستخدمين في نفس المنطقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le protocole de routage OSPF est-il utile dans un petit reseau de petite entreprise avec 3 switchs et 1 routeur ?",
+    "output": "Non, pas du tout. OSPF (Open Shortest Path First) est un protocole de routage dynamique complexe concu pour les grands reseaux avec plusieurs chemins redondants entre de nombreux routeurs. Pour une petite entreprise avec un seul routeur central et quelques switchs, le routage se fait naturellement grace aux routes directement connectees et a une simple 'route par defaut'. Activer OSPF ici ne ferait que gaspiller la puissance du processeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does a Ping test to Google return ~15ms, but connecting via SSH to my cloud server in the exact same city takes over 1 second to establish?",
+    "output": "Ping uses ICMP, which is connectionless and takes a single round trip (request and reply). Establishing an SSH connection involves the TCP 3-way handshake, followed by complex cryptographic key exchanges (Diffie-Hellman, RSA/Ed25519) to set up the secure tunnel. This requires multiple round trips back and forth over the network, plus the server and your PC taking CPU time to process the math. The high latency is from the handshake complexity, not the network distance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تختلف تقنية Beamforming (توجيه الإشارة) في معيار Wi-Fi 6 عن الهوائيات العادية؟",
+    "output": "الهوائيات القديمة تبث إشارة الواي فاي في جميع الاتجاهات مثل المصباح العادي، مما يهدر الطاقة ويسبب تشويشاً. تقنية Beamforming تستخدم مصفوفة من الهوائيات الذكية لإرسال الإشارة بفروق زمنية دقيقة جداً. هذه الفروق تجعل الموجات تتداخل إيجابياً في نقطة واحدة (مكان هاتفك) لتكوين شعاع مركز وقوي مثل الليزر، مما يزيد السرعة ويقلل تأثير العوائق والجدران.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une attaque DDoS par 'Amplification DNS' et pourquoi est-elle si redoutable ?",
+    "output": "Une attaque par amplification exploite les serveurs DNS ouverts. Le pirate envoie une petite requete au serveur DNS (64 octets), mais en falsifiant (spoofing) l'adresse d'origine pour y mettre l'adresse IP de la victime. La requete demande un dossier DNS enorme. Le serveur DNS repond alors avec un fichier tres lourd (plus de 3000 octets) directement a la victime. Le pirate multiplie sa force de frappe par 50, inondant la connexion de la cible sans utiliser sa propre bande passante.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is MAC Randomization on my iPhone/Android breaking my home network features?",
+    "output": "It actually can. Modern phones randomly change their MAC address to prevent tracking when connecting to public Wi-Fi. However, if they do this on your home Wi-Fi, features on your router like Parental Controls, Quality of Service (QoS), or Static IP assignments will suddenly stop working because the router thinks a brand new device has joined the network every few weeks. You should disable 'Private Wi-Fi Address' specifically for your trusted home network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي خاصية IGMP Snooping ولماذا يتوقف تلفزيون الـ IPTV عن العمل إذا عطلتها؟",
+    "output": "خدمات البث التلفزيوني عبر الإنترنت (IPTV) للشركات تعتمد على بروتوكول البث المتعدد (Multicast) لإرسال قناة واحدة لعدة مشتركين. المحول العادي لا يفهم ذلك، فيقوم ببث الفيديو الثقيل لجميع الأجهزة في المنزل، مما يخنق الشبكة. خاصية IGMP Snooping تراقب الطلبات بذكاء، وترسل حزم الفيديو فقط للمنفذ المتصل بجهاز التلفزيون. إذا عطلتها، قد يرفض مزود الخدمة تمرير الفيديو لحماية الشبكة أو قد تنهار شبكتك المحلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A quoi sert l'adresse MAC Broadcast (FF:FF:FF:FF:FF:FF) sur un reseau Ethernet ?",
+    "output": "L'adresse MAC Broadcast est utilisee lorsqu'un appareil a besoin d'envoyer un message a tous les autres appareils du reseau local simultanement, car il ne connait pas encore leur adresse exacte. Par exemple, lorsqu'un ordinateur demarre et n'a pas d'adresse IP, il envoie un appel a l'aide (DHCP Discover) a l'adresse FF:FF:FF:FF:FF:FF. Tous les equipements le recoivent, mais seul le serveur DHCP y repond avec une adresse IP valide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is Network Address Translation (NAT) Hairpinning / Loopback, and why do I need it for my self-hosted web server?",
+    "output": "NAT Hairpinning allows a device on your local home network to access another device on the same local network by using the router's public external IP address. Without it, if you host a website at home and type your public domain (e.g., mysite.com) while connected to your home Wi-Fi, your router will get confused by a request originating inside aiming at the outside to get back inside, and the connection will fail. Hairpinning loops it back internally.",
+    "lang": "en"
+  },
+  {
+    "instruction": "عند ضبط إعدادات القناة في راوتر واي فاي، لماذا ينصح دائماً باختيار القنوات 1 أو 6 أو 11 لتردد 2.4GHz؟",
+    "output": "نطاق 2.4GHz ضيق جداً والقنوات فيه متداخلة (Overlapping). إذا اخترت القناة 3 مثلاً، فإن إشارتك ستتداخل بشكل جزئي مع إشارات الجيران على القنوات 1 و 2 و 4 و 5، مما يسبب تشويشاً معقداً لا يستطيع الراوتر التعامل معه بكفاءة. القنوات 1 و 6 و 11 هي القنوات الثلاث الوحيدة المتباعدة تماماً والتي لا تتقاطع موجاتها أبداً، مما يوفر اتصالاً أنظف وخالياً من تداخل الإشارات المجاورة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la difference entre une IP Publique et une IP Privee en termes de securite ?",
+    "output": "Une IP privee (ex: 192.168.1.10) n'existe que dans votre reseau local. Elle est totalement invisible et inaccessible depuis Internet grace a votre routeur (NAT). Une IP publique (ex: 82.124.X.X) est votre adresse officielle sur le net mondial. Tout equipement qui se voit attribuer une IP publique directement (comme un serveur non protege) sera scanne et potentiellement attaque par des robots du monde entier en quelques minutes. L'IP privee agit comme un bouclier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do some cellular antennas have mechanical tilt and electrical tilt?",
+    "output": "Cell towers need to direct their radio waves precisely. Mechanical tilt physically angles the antenna panel downward to cover the ground nearby rather than shooting signals over the horizon. Electrical tilt does the same thing via software, altering the phase of the signal to shift the beam downward electronically without sending a technician up the tower. They use both to control coverage areas and prevent overlapping interference with neighboring towers.",
+    "lang": "en"
+  }
+]

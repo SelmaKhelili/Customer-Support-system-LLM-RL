@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ما هو الفرق الحقيقي بين كابل الشبكة (Cat 6) و (Cat 6a)؟ هل يستحق دفع المزيد؟",
+    "output": "الفرق يكمن في 'المسافة' والتغطية! كلاهما يدعم سرعات هائلة تصل إلى 10 جيجابت في الثانية. لكن كابل (Cat 6) العادي يمكنه الحفاظ على هذه السرعة لمسافة 55 متراً فقط، وبعدها تنخفض السرعة. أما كابل (Cat 6a) (حرف a يعني Augmented) فهو يحتوي على تغليف وعزل فيزيائي أقوى بكثير، مما يسمح له بنقل سرعة 10 جيجابت لمسافة 100 متر كاملة دون أي فقدان للإشارة. للمنازل العادية، Cat 6 أكثر من كافٍ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon casque Bluetooth grésille ou se déconnecte quand je suis dans la cuisine. Pourquoi ?",
+    "output": "C'est un problème d'interférence classique ! Le Bluetooth utilise exactement la même fréquence radio (2.4 GHz) que de nombreux appareils domestiques, et surtout, votre four à micro-ondes. Même s'il est bien blindé, un micro-ondes en marche 'fuit' toujours un tout petit peu d'ondes, ce qui crée un brouillage massif pour le signal fragile de votre casque Bluetooth. Éloignez-vous du micro-ondes lorsqu'il fonctionne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do I have to complete so many CAPTCHAs (selecting traffic lights) when I use a public VPN?",
+    "output": "When you use a popular VPN, you are sharing that specific server's IP address with thousands of other users at the same time. Websites like Google see a massive, unnatural amount of search requests coming from a single IP address. Their automated security systems flag this as suspicious 'bot' activity. To prove you are a real human and not a malicious script, they force you to solve CAPTCHAs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الواي فاي عندي اسمه واحد، لكنني أسمع عن شبكات 2.4 و 5 جيجاهرتز. أين هي؟",
+    "output": "الراوتر الخاص بك يستخدم ميزة ذكية تسمى (Smart Connect) أو (Band Steering). هذه الميزة تقوم بدمج شبكة 2.4GHz وشبكة 5GHz تحت اسم واحد (SSID) وكلمة مرور واحدة لتسهيل الأمور عليك. عندما يتصل هاتفك بالشبكة، يقوم الراوتر 'تلقائياً' بتحديد التردد الأفضل لك بناءً على المسافة؛ فإذا كنت قريباً يعطيك 5GHz للسرعة، وإذا ابتعدت ينقلك بسلاسة إلى 2.4GHz للتغطية دون أن تشعر بانقطاع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon internet ADSL coupe à chaque fois qu'il pleut fort. Est-ce possible ?",
+    "output": "Absolument, c'est un problème très connu sur les vieilles lignes en cuivre ! Contrairement à la fibre optique (qui utilise la lumière), l'ADSL utilise des signaux électriques. Si les câbles téléphoniques souterrains de votre rue ou le boîtier de raccordement extérieur sont vieux et mal isolés, l'eau de pluie va s'infiltrer et créer des micro-courts-circuits ou de l'oxydation, ce qui fait immédiatement chuter ou couper votre connexion internet. Il faut qu'un technicien répare l'isolation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does the 'Wake-on-LAN' setting in my computer's BIOS actually do?",
+    "output": "Wake-on-LAN (WoL) is an amazing feature that lets you turn on your computer remotely! Even when your PC is completely shut down, its network card stays on, drawing a tiny amount of standby power, and listens to the network. If you send a specific data packet (called a 'Magic Packet') from an app on your phone or another PC, the network card receives it and sends a signal to the motherboard to boot up the computer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل إيقاف تشغيل بروتوكول (IPv6) في الراوتر الخاص بي يحسن سرعة الإنترنت؟",
+    "output": "في 99% من الحالات، لا! بروتوكول IPv6 هو الجيل الجديد من عناوين الإنترنت، وهو مصمم ليكون أسرع وأكثر كفاءة من IPv4 القديم. إيقافه لن يزيد من سرعتك، بل قد يمنعك مستقبلاً من الوصول إلى بعض المواقع الحديثة. الحالة الوحيدة التي يُنصح فيها بتعطيل IPv6 مؤقتاً هي إذا كنت تواجه مشاكل في الاتصال بألعاب أونلاين قديمة جداً لا تدعم هذا البروتوكول بشكل صحيح، مما يسبب أخطاء في الـ Matchmaking.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre un Switch et un Hub Ethernet ? Ils se ressemblent beaucoup.",
+    "output": "Physiquement ils sont identiques, mais à l'intérieur, c'est le jour et la nuit ! Un Hub est 'stupide' : quand il reçoit une donnée, il la copie et l'envoie aveuglément à tous les ports, ce qui crée des embouteillages et ralentit le réseau. Un Switch est 'intelligent' : il lit l'adresse de destination du paquet de données et l'envoie uniquement au port exact de l'appareil concerné. N'achetez jamais de Hub de nos jours, utilisez toujours un Switch.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My wireless printer constantly shows up as 'Offline' on my PC until I reboot the printer. How do I fix this permanently?",
+    "output": "This happens because your router keeps changing the printer's IP address (DHCP lease expiration), but your PC is still looking for the printer at its old address. To fix this permanently, you need to assign a 'Static IP Address' to your printer. You can do this by logging into your router's settings, finding the 'DHCP Reservation' menu, and locking a specific IP address to your printer's MAC address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بتغطية الراوتر بقطعة قماش سميكة لإخفاء أضواء الـ LED المزعجة ليلاً. هل هذا يضر بالإنترنت؟",
+    "output": "نعم، هذا مضر جداً للجهاز وللإنترنت! قطعة القماش تعمل كعازل حراري، وتمنع الهواء من الدخول لفتحات التهوية الخاصة بالراوتر. هذا سيؤدي لارتفاع حرارة المعالج الداخلي، مما يتسبب في بطء شديد في الإنترنت (Thermal Throttling) أو إعادة تشغيل الجهاز بشكل متكرر. لإخفاء الأضواء، ادخل إلى إعدادات الراوتر (صفحة الإدارة) وستجد في معظم الأجهزة الحديثة خياراً باسم (LED Control) أو (Night Mode) لإطفاء الأضواء برمجياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il techniquement possible d'avoir un ping de 1 ms dans un jeu vidéo ?",
+    "output": "Oui, mais c'est extrêmement rare ! Pour avoir un ping de 1 ms, deux conditions physiques doivent être remplies : vous devez avoir une connexion en Fibre Optique (qui transmet les données à la vitesse de la lumière sans aucun traitement complexe), et vous devez habiter géographiquement très près (souvent dans la même ville) du serveur du jeu vidéo. Dès que la distance dépasse quelques dizaines de kilomètres, la physique impose un ping plus élevé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my phone suddenly switch to my expensive cellular data when I have full Wi-Fi bars in my house?",
+    "output": "Full Wi-Fi bars only mean your phone has a strong connection to your *router*, it does not guarantee your router actually has a connection to the *internet*. If your ISP goes down, the router stays on, broadcasting an empty Wi-Fi signal. Smart features like 'Wi-Fi Assist' (iOS) or 'Adaptive Wi-Fi' (Android) detect that no actual internet data is flowing and automatically switch you to cellular data so your web browsing isn't interrupted.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام سلك الهاتف العادي (RJ11) لتوصيل الإنترنت في مودم الـ ADSL؟",
+    "output": "نعم، بالتأكيد! تقنية الـ ADSL والـ VDSL مصممة أساساً للعمل عبر البنية التحتية النحاسية لأسلاك الهاتف الثابت. الكابل المستخدم لتوصيل المودم بمنفذ الجدار هو بالفعل كابل هاتف عادي ذو رأس صغير (RJ11). تأكد فقط من استخدام كابل قصير وبحالة جيدة وتجنب التوصيلات (اللحامات) اليدوية في السلك، لأنها تسبب تداخلاً كهربائياً يرفع من نسبة التشويش ويؤدي إلى انقطاع الإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon PC de bureau consomme-t-il beaucoup de bande passante s'il est allumé mais que je ne fais rien ?",
+    "output": "Pas beaucoup, mais il n'est jamais totalement silencieux ! Un PC 'inactif' vérifie constamment les mises à jour Windows en arrière-plan, synchronise vos fichiers avec le cloud (OneDrive, Dropbox), met à jour les clients de jeux (Steam, Epic), et rafraîchit les widgets météo ou actualités. Cela consomme quelques mégaoctets par heure. Ce n'est pas gênant pour une connexion fixe, mais cela peut vider votre forfait si vous êtes connecté au partage de connexion 4G de votre téléphone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Port Forwarding' and why does my security camera manual say I need it?",
+    "output": "Your router's firewall acts like a strict bouncer at a club door; it lets your requests out, but blocks uninvited requests from coming in. If you are away from home and want to view your security camera using an app, your app's request is hitting the outside of your router and getting blocked. Port Forwarding is a rule you create in the router that says, 'If traffic arrives at Door (Port) 8080, let it in and send it straight to the Camera's IP address.'",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل وضع جهاز الراوتر بالقرب من حوض أسماك كبير يؤثر على قوة إشارة الواي فاي؟",
+    "output": "نعم، بشكل هائل! الماء هو أحد أسوأ أعداء إشارات الواي فاي. موجات الراديو (خاصة في تردد 2.4GHz) يتم امتصاصها وتشتيتها بشكل كبير جداً عند اصطدامها بالماء السائل. حوض الأسماك المليء بعشرات اللترات من الماء سيعمل كـ 'جدار عازل' شبه مثالي، مما سيمنع إشارة الواي فاي من المرور عبره إلى الجانب الآخر من الغرفة. يجب أن تبعد الراوتر عن أي مسطحات مائية أو مواسير مياه ضخمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "If I buy a 3-pack of Mesh Wi-Fi nodes, should I put one right in the middle of the 'dead zone'?",
+    "output": "No! This is the most common mistake. If you place a node in the dead zone, it will receive a terrible signal from the main router and simply rebroadcast that terrible signal. You must place the secondary node halfway between the main router and the dead zone, so it can catch a strong, clean signal and push it further into the dark area.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط كابل الفايبر بعقدة (عقدة دائرية) لتنظيم الأسلاك المبعثرة؟",
+    "output": "إياك أن تفعل ذلك! كابل الألياف البصرية يحتوي على زجاج رقيق ينقل الضوء. الانحناءات الحادة أو العُقد ستكسر الزجاج الداخلي فوراً، مما يقطع الإنترنت تماماً ويكلفك رسوم صيانة. إذا أردت ترتيب السلك الزائد، قم بلفه في دوائر واسعة جداً (لا يقل قطر الدائرة عن 10 سم) واستخدم أربطة فيلكرو ناعمة بدلاً من العقد أو الأربطة البلاستيكية القاسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon VPN bloque l'accès au Wi-Fi de l'aéroport ou de l'hôtel. Que dois-je faire ?",
+    "output": "C'est normal ! Les réseaux publics utilisent un 'portail captif' qui doit intercepter votre première requête web pour afficher la page de connexion (pour accepter les conditions ou payer). Le VPN chiffre cette requête, empêchant l'interception, ce qui bloque le processus. Désactivez temporairement votre VPN, connectez-vous au portail, puis réactivez le VPN pour sécuriser votre navigation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and why does it ruin my gaming latency?",
+    "output": "Bufferbloat happens when your router's memory (buffer) fills up with large background data (like Netflix streams or game updates), trapping your tiny, time-sensitive gaming packets behind them in a queue. This causes massive latency spikes and rubber-banding. Enabling SQM (Smart Queue Management) or QoS on your router fixes this by managing the queue and letting gaming packets skip the line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "سرعة الواي فاي تنخفض جداً عندما أستخدم سماعة البلوتوث مع هاتفي. هل هذا طبيعي؟",
+    "output": "نعم، هذا يحدث كثيراً! البلوتوث والواي فاي (بتردد 2.4GHz) يستخدمان نفس الهوائي الداخلي في معظم الهواتف ويتشاركان نفس التردد الراديوي. عندما يعملان معاً، يحدث تداخل وتقسيم للموارد، مما يبطئ الإنترنت. لحل المشكلة جذرياً، قم بتوصيل هاتفك بشبكة الواي فاي بتردد 5GHz لفصل إشارات الإنترنت عن إشارات البلوتوث تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "À quoi sert la 'Passerelle par défaut' (Default Gateway) dans mes paramètres réseau ?",
+    "output": "La passerelle par défaut est littéralement l'adresse IP de votre routeur (souvent 192.168.1.1 ou 192.168.0.1). C'est la 'porte de sortie' de votre maison numérique. Quand votre ordinateur cherche un site web qui ne se trouve pas sur votre réseau local, il envoie la demande à cette passerelle, qui se charge de l'expédier sur le vaste réseau Internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use two different internet providers at the same time to get double the download speed on my PC?",
+    "output": "You cannot combine them to make a single download twice as fast, but you *can* use a 'Load Balancing' router! This router connects to both ISPs. If you are downloading a game on your PC and streaming 4K on your TV, it will send the PC traffic to ISP 1 and the TV traffic to ISP 2, effectively doubling your total household capacity and preventing congestion.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر طول كابل الإيثرنت (10 أمتار) على سرعة التنزيل أو يزيد من الـ Ping؟",
+    "output": "إطلاقاً! كابلات الإيثرنت القياسية (مثل Cat 5e أو Cat 6) مصممة لنقل البيانات بسرعتها القصوى وبدون أي تأخير (Ping) حتى مسافة 100 متر (328 قدماً). طالما أن الكابل سليم وليس به قطع أو تشقق، فإن طول 10 أمتار يعتبر قصيراً جداً في عالم الشبكات ولن تلاحظ أي فرق بينه وبين كابل طوله متر واحد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il préférable de brancher ma console PS5 en Wi-Fi 6 ultra-rapide ou avec un vieux câble Ethernet ?",
+    "output": "Même un 'vieux' câble Ethernet (Cat 5e) sera toujours supérieur au meilleur Wi-Fi 6 pour le gaming ! Le Wi-Fi utilise des ondes radio sujettes aux micro-interférences et fonctionne en 'half-duplex' (il ne peut pas envoyer et recevoir en même temps). L'Ethernet est en 'full-duplex', garantissant une connexion parfaitement stable, sans perte de paquets, et avec le ping le plus bas possible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my router have a 'WMM' setting, and should I leave it enabled?",
+    "output": "WMM stands for Wi-Fi Multimedia, and yes, it must absolutely stay ON! It is a mandatory form of Quality of Service (QoS) specifically for wireless networks. It prioritizes time-sensitive data, like voice calls (VoIP) and video streaming, over bulk background downloads. If you turn WMM off, your Wi-Fi speeds will drastically drop, and videos will buffer constantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أعيش في شقة صغيرة لكن الواي فاي لا يصل لغرفة النوم بسبب الجدران. هل أشتري مقوي إشارة (Extender)؟",
+    "output": "مقوي الإشارة اللاسلكي التقليدي غالباً سيضاعف المشكلة؛ لأنه سيستقبل إشارة ضعيفة ويبثها ببطء أكبر، كما أنه ينشئ شبكة باسم مختلف مما يربك هاتفك. الحل الأفضل والأقل تكلفة لشقة صغيرة هو تغيير مكان الراوتر ليصبح في 'منتصف' الشقة تماماً بدلاً من الزاوية، أو استخدام أجهزة (Powerline) لنقل الإنترنت عبر أسلاك الكهرباء إلى غرفتك مباشرة وتركيب موزع واي فاي هناك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon adresse IP locale (celle de mon PC) change-t-elle parfois quand je le redémarre ?",
+    "output": "C'est à cause du système de 'Bail DHCP' (DHCP Lease). Votre routeur 'loue' une adresse IP (ex: 192.168.1.15) à votre PC pour une durée limitée (souvent 24h). Si votre PC est éteint plus longtemps que cette durée, le routeur reprend cette IP pour la donner à un autre appareil. Au rallumage, votre PC reçoit simplement une nouvelle adresse IP disponible dans la liste.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does turning off the router every night save a significant amount of electricity?",
+    "output": "Not really. A typical modern router uses only about 5 to 15 watts of power. If you leave it on 24/7 for an entire year, it costs roughly $10 to $15 total in electricity. Turning it off at night saves just pennies a month, but it disrupts your network, preventing your smart home devices from working and stopping your phone and router from downloading crucial security updates that normally happen at 3 AM.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يُطلب مني تغيير كلمة مرور الإدارة (Admin) للراوتر، أليست كلمة مرور الواي فاي كافية للحماية؟",
+    "output": "كلمة مرور الواي فاي تمنع الغرباء من الاتصال بشبكتك، لكن كلمة مرور الإدارة تحمي 'عقل' الراوتر نفسه! إذا تركتها بكلمة المرور الافتراضية المكتوبة خلف الجهاز (مثل admin/admin)، يمكن لأي تطبيق خبيث على حاسوبك، أو لأي ضيف يتصل بشبكتك، الدخول بسهولة لصفحة الإدارة وتغيير إعدادات الـ DNS لسرقة بياناتك البنكية، أو ببساطة تغيير كلمة السر وطردك من شبكتك الخاصة.",
+    "lang": "ar"
+  }
+]

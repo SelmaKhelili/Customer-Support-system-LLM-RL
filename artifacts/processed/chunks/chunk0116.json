@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Why do I have to use your DNS servers to access your customer portal?",
+    "output": "That's a great technical observation! Our customer portal and certain local IPTV services are hosted on our internal intranet for security reasons. They don't have public IP addresses, so third-party DNS servers like Google won't know how to route you to them.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I disable IPv4 and run pure IPv6 on my home network?",
+    "output": "You are very ahead of the curve! While you can run a pure IPv6 local network, you will find that many older websites, smart home IoT devices, and older games do not support IPv6 yet. We recommend keeping 'Dual Stack' enabled so both protocols run simultaneously.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What happens if I bend the fiber optic cable sharply around a corner?",
+    "output": "Please be careful! Fiber optic cables have a strict 'minimum bend radius'. If you bend it sharply (like a 90-degree angle), the light will literally leak out of the glass core, causing severe signal loss or completely breaking the delicate glass inside.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام مقوي واي فاي لزيادة سرعة الانترنت؟",
+    "output": "أهلاً بك! مقوي الواي فاي (Extender) يساعد في زيادة مساحة التغطية للغرف البعيدة، ولكنه عادة ما يقلل السرعة إلى النصف لأنه يستقبل ويرسل البيانات في نفس الوقت. إذا كنت تبحث عن أقصى سرعة وتغطية معاً، فننظام الـ Mesh هو الخيار الأمثل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا أجد خيار 'Hardware Offloading' في إعدادات الراوتر؟",
+    "output": "مرحباً! هذا خيار ممتاز جداً. تفعيله يجعل شريحة معالجة الشبكة تتولى مهام التوجيه بدلاً من المعالج الرئيسي (CPU). هذا يمنع ارتفاع حرارة الراوتر ويسمح لك بالوصول لسرعة الجيجابت الكاملة دون أي تقطيع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة الأجهزة المتصلة بشبكتي وسحبها للانترنت؟",
+    "output": "يسعدني مساعدتك! يمكنك الدخول لإعدادات المودم (عادة عبر 192.168.1.1) والتوجه إلى قسم 'Connected Devices' أو 'WLAN Status'. هناك سترى قائمة بكل الأجهزة (Mac Address و IP)، وفي بعض المودمات الحديثة يظهر لك الاستهلاك المباشر لكل جهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "واجهت مشكلة Double NAT عند ربط راوتر الألعاب بمودم الشركة.",
+    "output": "أتفهم مشكلتك تماماً، وهي مزعجة للاعبين. لحل الـ Double NAT، يرجى الدخول لمودم الشركة وتغيير إعداداته إلى 'Bridge Mode' (أو تمرير المنفذ)، ليقوم مودمنا بدور محول الإشارة فقط، بينما يقوم راوتر الألعاب الخاص بك بإدارة الشبكة بالكامل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يجب أن أطفي المودم يومياً لإراحته؟",
+    "output": "أهلاً بك. الأجهزة الحديثة مصممة لتعمل 24 ساعة يومياً طوال العام دون الحاجة لإطفائها. الإطفاء المتكرر قد يوهم أنظمة المراقبة في الشبكة بأن خطك غير مستقر. يمكنك إعادة تشغيله مرة كل بضعة أشهر فقط إذا لاحظت بطئاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو عنوان الـ Mac Spoofing ولماذا تمنعه الشبكة؟",
+    "output": "سؤال تقني رائع! انتحال الماك (Mac Spoofing) هو تغيير هوية جهازك ليبدو كجهاز آخر. بعض أنظمة الحماية في شبكاتنا تمنع ذلك لأنه أسلوب يُستخدم أحياناً لاختراق الشبكات وتخطي الرقابة الأبوية أو تجاوز حظر الأجهزة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "السرعة عبر الواي فاي متذبذبة في المساء، ما السبب؟",
+    "output": "أفهم انزعاجك من هذا التذبذب. في المساء، يزداد استخدام الإنترنت في الحي، وبما أن الواي فاي يعتمد على قنوات راديوية، فإن تداخل إشارات المودمات لدى الجيران (التشويش) يسبب هذا البطء. جرب تغيير قناة الواي فاي لتقليل التداخل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يدعم المودم بروتوكول OSPF لتوجيه الشبكات؟",
+    "output": "مرحباً. أجهزة المودم المنزلية التي نقدمها تدعم التوجيه الأساسي (Static Routing و RIPv2). بروتوكول OSPF مصمم للشبكات المؤسسية المعقدة ولا يتوفر في واجهة المستخدم العادية للأجهزة المنزلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد تخصيص IP ثابت لطابعتي المنزلية، كيف؟",
+    "output": "خطوة ممتازة لضمان استقرار الطباعة! يمكنك ذلك عبر الدخول لإعدادات الـ DHCP في الراوتر، والبحث عن 'Address Reservation' أو 'Static Lease'. أضف الـ MAC Address الخاص بالطابعة وعين لها IP مثل 192.168.1.50، وسيبقى ثابتاً لها دائماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل ينفع تركيب سلك فايبر أطول بنفسي داخل المنزل؟",
+    "output": "نعم يمكنك، لكن أرجو الحذر! أسلاك الفايبر (Patch cords) حساسة جداً. تأكد من شراء السلك بالرأس المناسب (عادة SC/APC الأخضر) وتجنب لمس الزجاجة الداخلية للرأس، ولا تقم بثني السلك بشدة عند الزوايا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je ne peux plus accéder à mon serveur NAS depuis l'extérieur, pourquoi ?",
+    "output": "Bonjour ! Si vous avez récemment changé de box ou été migré vers une nouvelle infrastructure, vous avez peut-être perdu votre IP publique dédiée (CGNAT). Contactez notre service client pour demander le retour à une 'IP Full Stack', cela restaurera vos redirections de ports.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Hairpinning' ou 'NAT Loopback' ?",
+    "output": "C'est une fonction très pratique ! Elle vous permet de taper l'adresse publique de votre site web hébergé chez vous tout en étant connecté sur votre propre réseau local Wi-Fi. La box comprend la requête et fait une boucle interne vers votre serveur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box fibre fait-elle office de pare-feu ?",
+    "output": "Absolument. Votre box est équipée d'un pare-feu SPI (Stateful Packet Inspection) robuste. Il rejette par défaut toutes les tentatives de connexion entrantes non sollicitées depuis Internet, protégeant ainsi vos ordinateurs et objets connectés des attaques automatisées.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je forcer mes objets connectés sur la bande 2.4 GHz ?",
+    "output": "Oui, c'est même recommandé pour certains objets (ampoules, aspirateurs) qui ont du mal avec les réseaux fusionnés. Vous pouvez aller dans l'interface de votre box et séparer les réseaux en donnant des noms différents au 2.4 GHz et au 5 GHz.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi le test Ping sous l'invite de commande affiche des pertes ?",
+    "output": "Je comprends votre inquiétude. Si vous observez des pertes (Request timed out) lors d'un test ping, cela indique une instabilité de la ligne ou des micro-coupures Wi-Fi. C'est le moment idéal pour tester avec un câble RJ45 direct afin d'isoler le problème.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Que veut dire la mention 'BSS Coloring' sur ma nouvelle box ?",
+    "output": "C'est une des meilleures nouveautés du Wi-Fi 6 ! Le 'Coloriage BSS' attribue une 'couleur' numérique à votre réseau. Ainsi, votre box ignore les interférences venant de la box du voisin qui utilise la même fréquence, ce qui accélère votre connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Dois-je débrancher la box lors d'un départ en vacances ?",
+    "output": "C'est une bonne pratique écologique et sécuritaire. La débrancher protège l'équipement des surtensions liées aux orages d'été et économise de l'énergie. Par contre, n'oubliez pas que votre alarme connectée ou vos caméras perdront leur accès Internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le voyant 'TEL' clignote, qu'est-ce que cela signifie ?",
+    "output": "Bonjour ! Le voyant de téléphonie clignote généralement pour vous avertir que vous avez un message vocal en attente sur votre messagerie fixe. Si vous n'avez pas de message, un simple redémarrage de la box effacera ce voyant récalcitrant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je utiliser un VPN directement installé sur la box ?",
+    "output": "Nos box résidentielles standard ne permettent pas l'installation native d'un client VPN (comme ExpressVPN ou NordVPN) pour protéger tout le réseau d'un coup. Vous devrez installer l'application VPN individuellement sur vos PC et smartphones.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma vitesse d'upload est plus lente que celle de mon ami chez le même opérateur.",
+    "output": "Cela peut s'expliquer par le type d'architecture. Vous êtes peut-être sur une ligne câble (FTTLa) où l'upload est physiquement limité, tandis que votre ami possède une ligne 100% fibre optique (FTTH) qui offre des débits montants symétriques. Je peux vérifier votre éligibilité FTTH si vous le souhaitez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is TCP Window Scaling turned on by the router or the PC?",
+    "output": "Hello! TCP Window Scaling is actually negotiated end-to-end between your PC and the server you are downloading from. The router simply passes these packets through. Modern operating systems have this enabled by default to ensure high-speed gigabit downloads.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my internet drop precisely every 24 hours at 3 AM?",
+    "output": "I'm sorry for that annoyance! This usually happens if your router's DHCP Lease Time is set to 24 hours and your device struggles to renew it smoothly, or if our network performs an automatic IP rotation at that hour. Changing the lease time to 7 days in the settings often resolves this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can an unshielded Ethernet cable cause interference?",
+    "output": "Yes, absolutely! If an unshielded (UTP) Ethernet cable runs parallel and very close to heavy electrical power lines or fluorescent light ballasts, the electromagnetic interference can cause packet loss. Using shielded cables (STP) prevents this issue.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I clear the ARP cache on my router?",
+    "output": "Hello! You can clear the ARP cache by simply rebooting the router, which flushes the temporary memory. If you are using advanced routing gear, you can usually connect via SSH and run 'arp -d *' to clear the table manually without dropping the connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What's the difference between Active and Passive optical networks?",
+    "output": "Great technical question! In a Passive Optical Network (PON), the connection is split using unpowered glass prisms in the street cabinets, which is reliable and cheap. Active networks use electrically powered switches in the cabinets to route traffic to your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my Smart TV buffer 4K video even when hardwired?",
+    "output": "I understand how frustrating that is. Interestingly, most Smart TVs, even modern high-end ones, are equipped with cheap 100Mbps Ethernet ports. 4K HDR streams can occasionally peak above that. Switching the TV to a strong 5GHz Wi-Fi signal often yields faster speeds than the cable!",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does your ISP throttle torrent traffic?",
+    "output": "We value Net Neutrality and do not artificially throttle specific protocols like P2P or torrents. However, if a torrent client opens too many simultaneous connections (thousands), it can overwhelm your home router's NAT table, making the internet feel artificially slow.",
+    "lang": "en"
+  }
+]

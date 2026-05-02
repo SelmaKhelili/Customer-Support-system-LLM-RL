@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "هل يمكنني استخدام نقاط المكافآت للحصول على هاتف جديد؟",
+    "output": "نعم، إذا جمعت أكثر من 50,000 نقطة، يمكنك الحصول على قسيمة شراء (Voucher) تخصم مبلغاً معتبراً من سعر أي هاتف في فروعنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am getting a 'No Internet, Secured' error on my Wi-Fi. What does it mean?",
+    "output": "This means your device is connected to the router, but the router has no internet. Check if your subscription has expired or if the modem is correctly synchronized.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je commander une adresse IP fixe pour ma connexion résidentielle ?",
+    "output": "L'adresse IP fixe est une option payante (500 DA/mois). Vous pouvez l'activer en envoyant un ticket au support technique via l'espace client.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو كود إلغاء جميع 'تحويلات المكالمات' النشطة على خطي؟",
+    "output": "لإلغاء كافة التحويلات، اطلب الكود #002# ثم اضغط على زر الاتصال. سيتم إعادة ضبط هاتفك لاستقبال المكالمات بشكل عادي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I update the emergency contact number linked to my account?",
+    "output": "Log into the mobile app, go to Profile > Account Settings > Emergency Contacts. You will need to verify the change via an OTP sent to your primary number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment désactiver le WPS pour sécuriser ma connexion ?",
+    "output": "Accédez à 192.168.1.1, allez dans Sans Fil > WPS, et réglez-le sur 'Désactivé'. Cela empêche les tentatives de connexion simplifiées non sécurisées.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تم خصم مبلغ من رصيدي عند استقبالي لمكالمة دولية وأنا في الخارج؟",
+    "output": "عندما تكون في 'تجوال دولي'، فإن استقبال المكالمات ليس مجانياً. يتم احتساب تكلفة الاستقبال بناءً على المنطقة التي تتواجد فيها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to enable Bridge Mode on my GPON ONT. How?",
+    "output": "Bridge Mode usually requires a technician's authorization. You can request it by calling 121; once enabled, your own router will handle the PPPoE login.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que vous proposez une assurance contre le vol pour les smartphones ?",
+    "output": "Oui, nous proposons une 'Assurance Mobile' lors de l'achat. Elle couvre le vol, la casse accidentelle et l'oxydation pendant 12 mois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل باقة 'فيسبوك وواتساب' تعمل حتى لو انتهى رصيد الإنترنت العام؟",
+    "output": "نعم، هذه الباقة مخصصة وتستمر في العمل حتى لو نفذ حجم البيانات العام لديك، وذلك طوال فترة صلاحية الباقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check if my smartphone supports the 2100MHz 4G band?",
+    "output": "You can check your device specs on the manufacturer's website or use an app like 'NetMonster' to see which bands your phone is currently using.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment signaler une zone sans couverture réseau ?",
+    "output": "Vous pouvez utiliser l'option 'Signaler un problème réseau' sur notre application mobile. Cela envoie vos coordonnées GPS directement à notre équipe technique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ماذا تفعل ميزة 'الرصيد الاحتياطي'؟",
+    "output": "تمنحك مبلغاً صغيراً (مثلاً 50 دج) لتتمكن من إجراء مكالمات طارئة عندما ينتهي رصيدك، ويتم استرجاعه آلياً عند شحنك القادم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Is there a limit on how many SIM cards I can have under my ID?",
+    "output": "By law, a single ID can register up to 3 prepaid SIM cards. For postpaid (contract) lines, there is no set limit as long as you pass the credit check.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quels sont les avantages d'utiliser le DNS de l'entreprise ?",
+    "output": "Notre DNS local est plus rapide pour les sites hébergés en Algérie et offre une protection contre les sites de phishing connus.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خدمة 'البريد الصوتي' باللغة العربية؟",
+    "output": "اطلب الرقم 555، اختر الإعدادات (رقم 3)، ثم اختر اللغة (رقم 1) وحدد 'اللغة العربية' لجميع الرسائل الصوتية القادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I cannot access certain local government websites. Is there a maintenance?",
+    "output": "It's possible. Check our 'Network Status' page for planned maintenance reports. If the issue is only with one site, the server might be down.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Peut-on changer la voix de l'assistant vocal du service client ?",
+    "output": "Actuellement, la voix est standardisée. Cependant, vous pouvez choisir entre une voix masculine ou féminine dans les paramètres de l'application.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد حجز 'موعد' لزيارة الوكالة التجارية لتجنب الطوابير.",
+    "output": "يمكنك حجز موعد عبر تطبيقنا؛ اختر 'حجز موعد'، حدد الوكالة والوقت المناسب، وستحصل على رقم أولوية عند وصولك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I upgrade my old 3G SIM to a 5G-ready USIM?",
+    "output": "Visit any branch with your ID. The upgrade is free, and we will transfer your number and balance to the new 5G-enabled card instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le mode 'Gamer' sur votre nouvelle offre Fibre ?",
+    "output": "Le mode 'Gamer' optimise votre route vers les serveurs de jeux européens pour réduire la latence au minimum possible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني تفعيل 'رصيد إضافي' لمكالمات كندا؟",
+    "output": "نعم، اطلب الكود *155# واشترك في 'باقة دولي أمريكا الشمالية' التي تمنحك 60 دقيقة بسعر مخفض جداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My modem lights are all solid green, but I have no internet access.",
+    "output": "Solid green lights mean the connection is fine. The issue might be with your device's IP settings. Try restarting your computer or smartphone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma consommation data est anormale ?",
+    "output": "Consultez l'historique journalier dans l'application. Si vous voyez des pics de 5 Go sans activité, vérifiez vos mises à jour automatiques ou votre sécurité Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني الحصول على 'رقم مميز' (Gold Number) لمشروعي الجديد؟",
+    "output": "يمكنك تصفح قائمة الأرقام الذهبية المتاحة عبر موقعنا وحجز الرقم الذي تريده، ثم التوجه للوكالة لإتمام العقد ودفع الرسوم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am getting a 'Credit Limit Exceeded' message on my postpaid line.",
+    "output": "This happens when your current usage reaches the limit set on your account. You can increase this limit by paying a security deposit or settling your current unbilled usage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux suspendre mon abonnement pendant mon service national ?",
+    "output": "Oui, avec une copie de votre convocation, nous suspendons votre abonnement et les frais mensuels pendant toute la durée de votre service.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الواي فاي' في الغرف البعيدة عن المودم؟",
+    "output": "إشارة الواي فاي تضعف مع المسافة والجدران. نوصي باستخدام أجهزة 'Mesh Wi-Fi' لتوزيع الإشارة بشكل متساوٍ في جميع أنحاء المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I activate the 'Find my SIM' tracking feature?",
+    "output": "We don't offer direct SIM tracking for privacy reasons. However, you can use Google's 'Find My Device' if the SIM is inside an Android phone with GPS on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Peut-on payer avec des Bitcoins ou des crypto-monnaies ?",
+    "output": "Non, conformément à la législation actuelle, nous n'acceptons que le Dinar Algérien via les moyens de paiement électronique officiels (CIB, Edahabia).",
+    "lang": "fr"
+  }
+]

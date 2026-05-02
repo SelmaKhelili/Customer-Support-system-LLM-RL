@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How does a Guest Wi-Fi network keep my devices safe?",
+    "output": "Guest networks use a feature called 'Client Isolation'. It allows devices connected to the guest SSID to reach the internet, but the router firewall blocks them from seeing or communicating with any other devices on your local network, protecting your private files and smart home controls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is WPA3-Transition mode?",
+    "output": "It's a compatibility setting. It allows a router to broadcast WPA3 security for brand new devices, while simultaneously allowing older devices that only understand WPA2 to connect to the same network name. It's convenient but sacrifices some of WPA3's strict security benefits.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does MAC Address Filtering prevent hackers from joining my Wi-Fi?",
+    "output": "No, it's trivial to bypass. Anyone with free network sniffing software can see the MAC addresses of the devices currently allowed on your network. They can then simply change (spoof) their computer's MAC address to match yours and bypass the filter entirely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is hiding my Wi-Fi network name (SSID) considered a bad security practice?",
+    "output": "Hiding the SSID doesn't encrypt anything; it just stops broadcasting the name. Your devices will constantly shout the hidden name out loud everywhere you go, asking 'Are you there?'. Hackers can easily intercept these requests and find the network anyway.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my Ping in games still 80ms even though I upgraded to a 1 Gigabit connection?",
+    "output": "Bandwidth (Gigabit) is how much data you can download at once. Ping (Latency) is the physical distance and routing time to the server. If the game server is 2,000 miles away, it will always take about 80ms for the signal to travel there and back, regardless of your bandwidth.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is Bufferbloat and how do I fix it?",
+    "output": "Bufferbloat happens when a router's memory queues up too many large packets (like a 4K download), delaying small urgent packets (like a gaming input). You fix it by enabling Smart Queue Management (SQM) or QoS on your router to manage the queue fairly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does Quality of Service (QoS) work on Wi-Fi?",
+    "output": "QoS works best at the router level for outgoing internet traffic. While Wi-Fi has its own internal QoS (WMM - Wi-Fi Multimedia) to prioritize voice and video over the air, general internet QoS is handled by the router's CPU prioritizing packets before they hit the modem.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do I need to Port Forward to host a server?",
+    "output": "Your router's firewall blocks all unsolicited incoming internet traffic by default. Port Forwarding is a rule you create that tells the router: 'If external traffic asks for port 25565, don't block it; send it directly to my PC's local IP address.'",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do security experts say to disable UPnP on my router?",
+    "output": "Universal Plug and Play (UPnP) allows apps on your network to automatically open firewall ports. While great for gaming consoles, if your PC gets malware, that malware can use UPnP to open ports and invite more viruses in without asking your permission.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My Xbox says I have a 'Strict NAT'. How do I get an 'Open NAT'?",
+    "output": "Strict NAT means your router is blocking incoming peer-to-peer gaming connections. You can get an Open NAT by enabling UPnP, manually forwarding the specific ports Xbox Live uses, or (less securely) placing the Xbox's IP address into your router's DMZ.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Will upgrading my Cat5e cable to Cat8 make my internet faster?",
+    "output": "No. Cat5e can easily handle 1 Gigabit speeds up to 100 meters. Unless you are paying for internet faster than 1 Gbps or running 10 Gbps servers internally, Cat8 is massive overkill and will not lower your ping or increase your ISP speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do Powerline Ethernet adapters work?",
+    "output": "They transmit network data over your home's existing electrical wiring. You plug one near the router and another in a far room. While convenient, they are highly susceptible to interference from appliances like refrigerators or microwaves, which can drop speeds drastically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Are MoCA adapters better than Powerline?",
+    "output": "Yes, significantly better. MoCA uses the coaxial cables (TV cables) inside your walls. Because coax is heavily shielded and designed for high-frequency data, MoCA can deliver near-Gigabit speeds and very low ping, making it almost as good as direct Ethernet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I plug a non-PoE device into a Power over Ethernet (PoE) switch port?",
+    "output": "Yes. Active PoE switches use a handshake protocol. They send a tiny test voltage first. If the device on the other end (like a laptop) doesn't reply asking for power, the switch acts like a normal, unpowered data port. It won't fry your laptop.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does '5G UW' or '5G UC' mean on my phone screen?",
+    "output": "It stands for Ultra Wideband or Ultra Capacity. It means your phone is connected to the high-frequency (C-band or mmWave) versions of 5G, which provide massive speeds (often 500+ Mbps). Standard '5G' is often just low-band, which feels similar to 4G LTE.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my 5G slower than LTE in some areas?",
+    "output": "Carriers often use Dynamic Spectrum Sharing (DSS), which forces 5G and 4G to share the same frequency bands. The overhead of managing both protocols simultaneously, combined with poor signal strength, can sometimes make 5G perform worse than a dedicated LTE connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "If I turn off VoLTE, why does my internet drop when I make a phone call?",
+    "output": "VoLTE (Voice over LTE) routes your call as data over the 4G network. Without it, your phone is forced to drop back to ancient 3G or 2G networks just to handle the voice signal, and those older networks cannot handle voice and data at the same time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How does Wi-Fi Calling work if I have no cell service?",
+    "output": "Wi-Fi calling creates a secure IPsec VPN tunnel directly from your phone, through your home Wi-Fi, to your carrier's core network. The carrier routes your call over the internet instead of cell towers, allowing you to text and call normally.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is an eSIM and how does it switch carriers so fast?",
+    "output": "An eSIM is a permanent, rewritable chip soldered onto your phone's motherboard. Instead of waiting for a piece of plastic in the mail, you simply scan a QR code to download the carrier's cryptographic network credentials directly onto the chip in seconds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do I have cell bars but no internet until I change my APN settings?",
+    "output": "The Access Point Name (APN) is the gateway password. Cell bars mean you've connected to the tower for voice, but the APN tells the tower which IP gateway to use for internet. If the APN is wrong, the tower denies you data access.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How does Data Roaming actually charge me money?",
+    "output": "When you roam, a foreign carrier handles your traffic but sends it back to your home country's gateway. The foreign carrier logs your data usage and bills your home carrier wholesale rates. Your home carrier then passes that cost (plus a markup) to you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my prepaid MVNO plan slower in crowds than my friend's postpaid plan?",
+    "output": "Mobile Virtual Network Operators (like Mint or Cricket) rent space on major networks. During congestion, the main carrier enforces 'QCI priorities'. They prioritize their own premium postpaid customers first, meaning MVNO users get their speeds temporarily deprioritized (slowed down).",
+    "lang": "en"
+  },
+  {
+    "instruction": "How does a cell tower handoff work when I'm driving 70 mph?",
+    "output": "Your phone constantly measures the signal of surrounding towers. As tower A gets weaker and tower B gets stronger, the core network orchestrates a 'soft handover.' It prepares tower B to take over the session, switching your connection in milliseconds without dropping the call.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 5G Network Slicing?",
+    "output": "Network slicing allows carriers to virtually divide a single 5G network. They can create a 'slice' for mobile gaming with guaranteed low ping, a separate 'slice' for self-driving cars with ultimate reliability, and a third 'slice' for normal web browsing, all on the same antenna.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Will changing my DNS to 8.8.8.8 increase my download speed?",
+    "output": "No. DNS just translates names (google.com) to IP addresses. A faster DNS makes the *initial* page load feel snappier because it finds the address faster, but once the download starts, it relies entirely on your ISP's bandwidth limit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do I need to flush my DNS cache?",
+    "output": "Your computer saves old IP addresses to save time. If a website moves its servers to a new IP address, your computer might still try to use the old saved address, resulting in an error. Flushing the cache forces it to fetch the new, correct IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is a Pi-hole and how does it block ads network-wide?",
+    "output": "A Pi-hole is a custom local DNS server you run at home. When a device on your network asks for the IP address of a known ad server (like doubleclick.net), the Pi-hole replies with '0.0.0.0' (a black hole), preventing the ad from ever loading.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is DNS over HTTPS (DoH)?",
+    "output": "Normally, DNS requests are sent in plain text, meaning your ISP can see every website you visit. DoH encrypts your DNS requests inside regular HTTPS traffic, hiding your browsing history from your ISP and protecting against eavesdropping.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is Split Tunneling in a VPN?",
+    "output": "Split tunneling lets you choose which apps use the VPN. You can route your torrent client through the encrypted VPN to hide your IP, while letting Netflix bypass the VPN and connect directly to your normal ISP to avoid location blocks and slowdowns.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How does a VPN Kill Switch work?",
+    "output": "If your VPN connection drops unexpectedly, your PC might default back to your normal, unprotected ISP connection. A Kill Switch alters your firewall rules to instantly block all internet traffic the moment the VPN disconnects, preventing accidental IP leaks.",
+    "lang": "en"
+  }
+]

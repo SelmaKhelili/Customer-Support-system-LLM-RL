@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I update the firmware of my router?",
+    "output": "For Algeria Telecom modems, updates are usually pushed automatically by the ISP. For personal routers (TP-Link, Asus), go to the 'System Tools' > 'Firmware Upgrade' section in the settings. Always download the firmware from the official website for your specific model version.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني الحاسوب 'DNS Server Not Responding'؟",
+    "output": "يعني أن الحاسوب لا يستطيع تحويل اسم الموقع (مثل google.com) إلى عنوان IP. الحل السريع هو تغيير الـ DNS يدوياً في إعدادات الشبكة إلى **8.8.8.8** و **8.8.4.4**. سيحل هذا المشكل فوراً في أغلب الأحيان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment nettoyer les connecteurs de ma fibre optique ?",
+    "output": "Ne les touchez jamais avec vos doigts (le gras bloque la lumière) ! Utilisez un stylo de nettoyage spécial fibre ou un chiffon non pelucheux avec un peu d'alcool isopropylique à 99%. Mais attention, c'est très fragile, faites-le uniquement si vous avez des déconnexions.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SSID Isolation'?",
+    "output": "SSID Isolation (or AP Isolation) prevents devices on the same Wi-Fi from talking to each other. It’s great for security on a Guest network (guests can't hack each other), but turn it OFF for your main network if you want to use a wireless printer or Chromecast.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية 'VDSL2'؟",
+    "output": "هي تطوير لـ VDSL تسمح بسرعات أعلى تصل لـ 100 ميغا على مسافات قصيرة من السنترال (أقل من 500 متر). إذا كانت منطقتك تدعمها، فهي بديل ممتاز للألياف البصرية لمن لا يستطيع تمديد كابل جديد لمنزله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher deux modems sur la même ligne téléphonique ?",
+    "output": "Non, cela va créer un conflit et aucun des deux ne fonctionnera. Une ligne téléphonique (ou fibre) est associée à un seul compte client et un seul signal à la fois. Si vous voulez plus de ports, utilisez un **Switch** ; si vous voulez plus de portée, utilisez un **Routeur**.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check my real-time internet speed on a Mac?",
+    "output": "You can open 'Activity Monitor', go to the 'Network' tab, and look at 'Data received/sec' at the bottom. For a quick test, you can also type `networkQuality` in the Terminal. It’s a built-in tool in macOS Monterey and newer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة التحميل عند استخدام 'الويفي'؟",
+    "output": "الواي فاي يتأثر بكل شيء: المسافة، الجدران، تداخل أجهزة الجيران، وحتى المرايا. الكابل (Ethernet) ينقل السرعة كاملة 100% دون ضياع، بينما الواي فاي قد يفقد 20% إلى 50% من قوته حسب العوائق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que laisser ma box allumée 24h/24 consomme beaucoup d'électricité ?",
+    "output": "Pas vraiment. Une box consomme en moyenne 10 à 15 Watts, ce qui revient à environ quelques dinars par mois sur votre facture Sonelgaz. Il est même préférable de la laisser allumée, car les cycles d'allumage/extinction fréquents usent les composants prématurément.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latent Lag' in online gaming?",
+    "output": "It's when your ping looks low (e.g., 40ms) but you still experience delays. This is often caused by **Packet Loss** or a slow game server. Always check your 'Network Statistics' inside the game settings to see if your packets are actually arriving.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني 'SNR' في صفحة حالة المودم؟",
+    "output": "تعني 'Signal to Noise Ratio' أو نسبة الإشارة إلى الضجيج. كلما كان هذا الرقم مرتفعاً (أكثر من 10)، كان خطك أنقى وأفضل. إذا كان الرقم منخفضاً (أقل من 6)، فهذا يعني أن هناك 'ضجيجاً' كهربائياً يشوش على إنترنت منزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer l'accès à un appareil spécifique ?",
+    "output": "Utilisez le **'MAC Filtering'** dans l'onglet Sécurité de votre box. Ajoutez l'adresse MAC de l'appareil (que vous trouverez dans ses réglages à propos) et sélectionnez 'Deny'. L'appareil sera banni du Wi-Fi même s'il connaît le mot de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I disable IPv6 and why would I?",
+    "output": "On Windows: Network Settings > Change Adapter Options > Right-click your connection > Properties > Uncheck 'Internet Protocol Version 6'. You might do this because some older servers and games in Algeria still struggle with IPv6, causing slow loading or connection errors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقوية الواي فاي باستخدام 'علبة كوكاكولا'؟",
+    "output": "هذه 'خرافة' قديمة. وضع قطعة معدنية خلف الهوائي قد يوجه الإشارة قليلاً في اتجاه واحد، لكنه يشوه الموجات ويسبب عدم استقرار في الاتصال. الأفضل هو وضع المودم في مكان مرتفع ومفتوح أو شراء 'Extender' حقيقي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box clignote mais je n'ai pas d'internet ?",
+    "output": "Si le voyant 'Internet' clignote, la box cherche à s'authentifier. Vérifiez que vos identifiants (Login/Pass) sont corrects. Si c'est le voyant 'ADSL/PON' qui clignote, c'est que le signal physique ne passe pas (câble mal branché ou ligne coupée dans la rue).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the '5GHz DFS' channel?",
+    "output": "DFS channels are part of the 5GHz spectrum also used by weather radars. If your router is on a DFS channel and detects a radar, it must legally jump to another channel, causing a 1-minute Wi-Fi dropout. If this happens often, manually set your 5GHz to a non-DFS channel like 36 or 44.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تسريع فتح المواقع على متصفح كروم؟",
+    "output": "1. قم بتفعيل ميزة 'Preload pages' في الإعدادات. 2. استخدم DNS سريع مثل Cloudflare (1.1.1.1). 3. قم بتنظيف الكاش (Cache) دورياً. هذه الخطوات ستقلل وقت الاستجابة وتجعل التصفح يبدو أسرع بكثير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est en fin de vie ?",
+    "output": "Les signes ne trompent pas : il redémarre tout seul sans raison, le Wi-Fi se coupe alors que les voyants sont allumés, ou il devient brûlant au toucher après seulement 30 minutes. Si votre modem a plus de 5 ans, il est probablement temps de demander un remplacement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I optimize my router for a large family with many devices?",
+    "output": "1. Separate the 2.4GHz and 5GHz bands. 2. Connect fixed devices (TVs, Consoles) via Ethernet. 3. Enable **Airtime Fairness** in settings. 4. Use a Wi-Fi 6 router. This ensures that slow, old phones don't hold back the fast, new ones.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا لم تنجح كل الحلول وبقيت الإنترنت بطيئة؟",
+    "output": "قم بتجربة الإنترنت بجهاز آخر (هاتف أو حاسوب مختلف). إذا كانت السرعة جيدة في الجهاز الثاني، فالمشكلة في جهازك الأول. إذا كانت بطيئة في الكل، فاتصل بـ 100 واطلب منهم عمل 'Reset Port' لخطك من جهتهم. أحياناً يكون الحل بسيطاً من عندهم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I have the 1 Gbps plan, but my Wi-Fi only shows 400 Mbps. Why?",
+    "output": "Welcome to the 'Wi-Fi Tax.' Even with Wi-Fi 6, reaching 1 Gbps wirelessly requires a 160MHz channel width and a device that supports it. Most phones peak at 400-600 Mbps. To see that 1000 Mbps glory, you'll need a **Cat6a** cable plugged directly into a 2.5G LAN port.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني إخفاء شبكة الواي فاي عن الجيران؟",
+    "output": "نعم، بتفعيل خيار 'Hide SSID' في إعدادات المودم. ستختفي الشبكة من القائمة، ولن تظهر لأي شخص يبحث عنها. للاتصال بها، يجب أن تكتب الاسم (SSID) يدوياً. إنها طريقة ممتازة لتجنب 'ممكن الكود؟' من الجيران الفضوليين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise mon Wi-Fi ?",
+    "output": "Connectez-vous à l'interface (192.168.1.1) et cherchez 'Wireless Statistics' ou 'Station List'. Si vous voyez un appareil nommé 'Galaxy-S24-de-Mohamed' alors que vous n'avez pas de Mohamed chez vous, c'est qu'il est temps de changer votre mot de passe et de désactiver le WPS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and how do I fix it for gaming?",
+    "output": "Bufferbloat is when your ping spikes because someone else is uploading a photo. It’s caused by the router's buffer getting full. The fix in 2026 is **SQM (Smart Queue Management)**. If your router supports 'Cake' or 'FQ_Codel', enable it. It sacrifices 5% of speed for 100% stability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يسخن المودم كثيراً في الصيف؟",
+    "output": "المودم يعالج آلاف البيانات في الثانية، ومع حرارة جو الجزائر، تصبح فتحات التهوية غير كافية. حاول ألا تضعه فوق أجهزة أخرى (مثل الديمو) واجعله في مكان مفتوح. المودم البارد يعني إنترنت مستقرة؛ المودم الساخن يعني 'تقطعات' مفاجئة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il nécessaire d'éteindre la box la nuit ?",
+    "output": "Pas forcément pour l'électricité, mais c'est excellent pour la sécurité et la 'santé' du matériel. Un redémarrage quotidien vide la mémoire cache et rafraîchit votre adresse IP. En 2026, vous pouvez même programmer une extinction automatique dans les paramètres 'Time Schedule'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My PC has a 10/100 Mbps port. Can I use the 300 Mbps Fiber plan?",
+    "output": "You can, but you'll be capped at 95 Mbps. Your PC's hardware is literally too slow for your internet. You need a **USB 3.0 to Gigabit Ethernet adapter**. It’s a $10 fix that will finally let your computer breathe at 300 Mbps.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أجعل الإنترنت أسرع في غرفة النوم البعيدة؟",
+    "output": "لا تستخدم المقويات (Repeaters) الرخيصة لأنها تقسم السرعة على اثنين. الحل الأفضل في 2026 هو نظام **Mesh Wi-Fi** أو استخدام تقنية **Powerline (CPL)** التي تنقل الإنترنت عبر أسلاك الكهرباء في المنزل لتصل للغرفة البعيدة وكأنها بجانب المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon ping est plus bas sur les serveurs français que tunisiens ?",
+    "output": "C'est une question de 'Routing'. Les câbles sous-marins d'Algérie Télécom (comme Orval/Alval) mènent directement à Marseille ou Valence. Pour aller en Tunisie, vos données passent souvent par l'Europe avant de revenir au Maghreb. C'est le paradoxe du réseau Internet !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Should I use 20MHz or 40MHz for 2.4GHz Wi-Fi?",
+    "output": "In a crowded apartment building, stick to **20MHz**. 40MHz is wider and faster but much more prone to interference from neighbors' Wi-Fi and microwaves. If you want speed, move to the 5GHz band with **80MHz** or **160MHz** instead.",
+    "lang": "en"
+  }
+]

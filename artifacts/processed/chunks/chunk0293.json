@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "هل يمكنني تغيير 'القناة' (Channel) في الواي فاي لتحسين السرعة؟",
+    "output": "نعم! استخدم تطبيق 'Wi-Fi Analyzer' لمعرفة القنوات الأقل ازدحاماً في محيطك. بالنسبة لتردد 2.4 جيجا، يفضل دائماً استخدام القنوات 1، 6، أو 11 لتجنب التداخل مع شبكات الجيران.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma prise téléphonique murale est défectueuse ?",
+    "output": "Si vous entendez des grésillements sur votre téléphone fixe ou si le voyant 'DSL' clignote sans cesse, démontez la prise. Si les fils sont noirs ou oxydés, coupez-les et dénudez-les à nouveau pour retrouver un cuivre propre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'IPv6: No internet access' on my Smart TV?",
+    "output": "Most Smart TVs don't actually need IPv6. You can safely disable it in your router settings or just ignore it. If the TV isn't connecting at all, focus on the IPv4 settings and ensure the DNS is set to 8.8.8.8.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة الرفع (Upload) كثيراً مقارنة بسرعة التحميل في الـ ADSL؟",
+    "output": "تقنية ADSL مصممة لتكون 'غير متماثلة' (Asymmetric) لأن معظم المستخدمين يحملون بيانات أكثر مما يرفعون. إذا كنت بحاجة لسرعة رفع عالية لصناعة المحتوى أو البث المباشر، فالانتقال للألياف البصرية (Fiber) هو الحل الوحيد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Powerline' (CPL) pour envoyer internet dans mon garage ?",
+    "output": "Oui, à condition que votre garage soit sur le même compteur électrique que votre maison. Le CPL utilise vos câbles électriques pour transporter internet. C'est idéal si les murs sont trop épais pour le Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 1701' for L2TP VPN traffic?",
+    "output": "Yes, Port 1701 (UDP) is open. Note that L2TP is usually paired with IPsec for security, so you'll also need Ports 500 and 4500 open for the encryption handshake to complete.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية استرجاع 'اسم المستخدم' الخاص باشتراك الإنترنت الخاص بي.",
+    "output": "اسم المستخدم غالباً ما يكون هو 'رقم الهاتف الثابت' متبوعاً بـ @djaweb.dz أو ما شابه. إذا فقدت كلمة السر، يجب عليك التوجه للوكالة التجارية مع بطاقة الهوية لاستلام نسخة جديدة من عقدك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon modem affiche 'Internet' en rouge, mais le voyant 'DSL/Link' est vert. Pourquoi ?",
+    "output": "Le voyant DSL vert signifie que la ligne est connectée physiquement. Le voyant Internet rouge signifie que vos identifiants (Login/Password) sont incorrects ou que votre abonnement a expiré. Vérifiez votre compte via l'application.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Double NAT' when using my own Google Nest Wi-Fi router?",
+    "output": "The easiest way is to put your ISP modem into 'Bridge Mode'. If that's not possible, put the Google Nest's WAN IP into the ISP modem's 'DMZ'. This bypasses the first firewall and lets the Google router handle everything.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الويفي' في بعض غرف المنزل رغم أن الإشارة تظهر قوية؟",
+    "output": "هذا ما يسمى بـ 'تداخل الإشارة'. قد تظهر الإشارة قوية لكنها مشوشة بسبب الجدران المسلحة أو المرايا أو أجهزة الميكروويف. جرب تغيير مكان المودم ليكون في منطقة مركزية ومفتوحة من البيت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher mon propre décodeur TV sur ma box fibre ?",
+    "output": "Oui, vous pouvez utiliser n'importe quel décodeur Android ou Smart TV. Cependant, pour accéder aux services spécifiques de l'opérateur, vous devrez utiliser l'application officielle disponible sur le store de votre appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 8888' for my local development server?",
+    "output": "Yes, Port 8888 is open. It's a very common alternative for web development. Just remember that it's unencrypted (HTTP), so don't use it to transmit sensitive data outside your local network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة الـ 'Dual Band' في المودم الجديد؟",
+    "output": "الـ Dual Band تعني أن المودم يبث ترددين: 2.4 جيجا (للمسافات البعيدة) و5 جيجا (للسرعات العالية جداً). الأجهزة الحديثة ستتصل بـ 5 جيجا لتعطيك كامل سرعة الألياف البصرية بدون تقطيع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon débit est normal sur Speedtest mais très lent sur YouTube. Pourquoi ?",
+    "output": "Cela peut être dû à un problème de 'Peering' ou de saturation des serveurs DNS. Essayez de changer les DNS de votre appareil pour ceux de Cloudflare (1.1.1.1) ; cela améliore souvent la fluidité du streaming.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'The DNS server is not responding' on a Mac?",
+    "output": "Go to System Settings > Network > Wi-Fi > Details > DNS. Click the '+' and add 8.8.8.8 and 8.8.4.4. This bypasses your router's default DNS which might be struggling with high traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام 'مودم خارجي' (Outdoor CPE) لاستقبال الـ 4G بشكل أفضل؟",
+    "output": "نعم، المودم الخارجي يوضع فوق السطح ويوجه نحو البرج مباشرة، مما يحسن الإشارة بشكل كبير جداً مقارنة بالمودم الداخلي. ستحتاج فقط لتوصيل كابل LAN من السطح إلى داخل البيت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est compatible avec la 'VoIP' ?",
+    "output": "Regardez à l'arrière de votre box. Si vous voyez des ports libellés 'Phone' ou 'TEL', elle est compatible. Cela vous permet de brancher un téléphone fixe directement sur la box pour passer des appels via internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 51820' for WireGuard? Is it restricted?",
+    "output": "Port 51820 is open and unrestricted. WireGuard is highly recommended as it's much faster than OpenVPN and handles high-speed fiber connections with very low CPU overhead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ترتفع درجة حرارة المودم كثيراً في الصيف؟",
+    "output": "المودم يقوم بمعالجة آلاف البيانات في الثانية، مما يولد حرارة. في الصيف، إذا كان المودم في مكان مغلق، قد تتأثر كفاءته. يفضل وضعه في مكان جيد التهوية ورفعه قليلاً عن السطح للسماح بمرور الهواء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je limiter le nombre de personnes connectées à mon Wi-Fi ?",
+    "output": "Oui, dans les paramètres Wi-Fi du modem, cherchez 'Max Clients' ou 'Limit Connections'. Vous pouvez définir un nombre précis (ex: 5). Le 6ème appareil ne pourra pas se connecter même s'il a le bon mot de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi has no valid IP configuration' on Windows 11?",
+    "output": "Open Command Prompt as Admin and run: `netsh winsock reset` followed by `ipconfig /flushdns`. Reboot your computer. This resets the entire network stack and usually clears that specific error.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'اسم المستخدم' (SSID) و'كلمة السر' (Security Key)؟",
+    "output": "الـ SSID هو اسم الشبكة الذي يظهر للناس عند البحث عن واي فاي. أما كلمة السر فهي الرمز الذي تضعه لمنع الغرباء من الدخول. يمكنك تغيير كليهما من إعدادات المودم في أي وقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le câble Ethernet 'blindé' (FTP/STP) est nécessaire chez soi ?",
+    "output": "Pour une maison standard, un câble UTP (non blindé) suffit amplement. Le câble blindé est utile uniquement si vous passez vos câbles internet juste à côté de gros câbles électriques industriels pour éviter les parasites.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 5900' for VNC remote desktop?",
+    "output": "Yes, Port 5900 is open. However, VNC is often unencrypted. It's much safer to use a VPN to get into your network first, or use an SSH tunnel to wrap your VNC session in strong encryption.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر شبكة الـ '5Ghz' في هاتفي القديم؟",
+    "output": "الهواتف القديمة تدعم فقط تردد 2.4 جيجا. تردد 5 جيجا يحتاج لقطعة هاردوير خاصة (802.11ac أو Wi-Fi 5). إذا كان هاتفك لا يراها، فهو ببساطة غير متوافق مع هذا التردد الحديث.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer l'accès à un site spécifique pour tous les appareils ?",
+    "output": "Certains modems ont un menu 'URL Filter'. Vous y entrez le nom du site (ex: facebook.com) et le modem bloquera l'accès. Sinon, utilisez un service comme OpenDNS pour filtrer les sites au niveau du réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Strict NAT' on my PlayStation 5?",
+    "output": "The most effective fix is to give your PS5 a 'Static IP' in its network settings, then go to your router and put that IP address in the 'DMZ' (Demilitarized Zone). This will instantly give you 'NAT Type 2'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا أفعل إذا نسيت كلمة سر 'مدير المودم' (Admin Password)؟",
+    "output": "الحل الوحيد هو الضغط على زر 'Reset' خلف المودم باستخدام إبرة لمدة 10 ثوانٍ. هذا سيعيد المودم لحالة المصنع وستصبح كلمة السر هي المكتوبة على الملصق الخلفي (غالباً admin).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma box fibre à l'horizontale ?",
+    "output": "Oui, mais les box sont souvent conçues pour être à la verticale pour une meilleure dissipation de la chaleur et une meilleure diffusion des ondes Wi-Fi. Si elle chauffe trop à l'horizontale, essayez de la redresser.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 6881' for BitTorrent? Is it throttled?",
+    "output": "We do not throttle specific ports. Port 6881 is open and works fine. However, many torrent clients now use 'Random Ports' to avoid potential local congestion. You can use any port between 49152 and 65535 for maximum speed.",
+    "lang": "en"
+  }
+]

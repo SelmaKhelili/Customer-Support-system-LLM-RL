@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ما هي 'الغابات الحضرية' وكيف تُدار تقنياً في 2026؟",
+    "output": "هي مساحات غابية صغيرة داخل المدن تُسقى آلياً بماء المطر المخزن وتراقبها حساسات جودة الهواء. في 2026، هي 'رئة المدينة اللوجستية' التي تخفض الحرارة وتزيد من سعادة المواطنين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Rétrofit Électrique' des vieux bus ?",
+    "output": "Transformer un vieux bus diesel en bus électrique en changeant le moteur. En 2026, à Alger, c'est la logistique de la 'Seconde Vie' : on modernise le parc existant sans le gaspillage d'en construire un neuf.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart Composting' for 2026 apartment buildings?",
+    "output": "Automated bins that turn food waste into dry fertilizer in 24 hours without smell. In 2026, it’s the logistics of 'Micro-Fertilization'—residents use it for their balcony plants or sell it to local parks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبح 'التبريد الشمسي' حيوياً لمخازن الأدوية بالجنوب؟",
+    "output": "لأنه يضمن حرارة ثابتة حتى لو انقطعت الكهرباء التقليدية، باستخدام طاقة الشمس الحارقة لتوليد البرودة. في 2026، هي 'لوجستية الأمان الدوائي'؛ تحويل التحدي المناخي إلى حل تقني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Data Centers' algériens chauffent-ils les serres agricoles ?",
+    "output": "La chaleur produite par les serveurs est récupérée par des tuyaux pour chauffer les tomates en hiver. En 2026, c'est la logistique de la 'Symbiose Industrielle' : le déchet de l'un est le trésor de l'autre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Optimized Packaging'?",
+    "output": "Software that designs the perfect box size for a product to use the least amount of cardboard and fit perfectly in delivery vans. In 2026, it’s the logistics of 'Volume Efficiency'—no more shipping air.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف غير 'البلوكشين' سوق الصيد البحري في الجزائر؟",
+    "output": "يسمح للمستهلك بمعرفة متى وأين ومن اصطاد السمكة التي يشتريها. في 2026، هي 'لوجستية الاستدامة البحرية' التي تمنع الصيد الجائر في مواسم التكاثر وتحمي ثروتنا السمكية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Biodiversité Augmentée' ?",
+    "output": "L'utilisation de caméras IA pour compter les espèces sauvages (comme le guépard du Sahara) et protéger leur habitat. En 2026, c'est la logistique de la 'Conservation' : on ne peut protéger que ce que l'on mesure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Emission Commuting' rewards?",
+    "output": "In 2026, if you walk or bike to work, your employer gives you digital tokens for the 'Gold Card'. It’s the logistics of 'Human Energy'—paying people to be healthy and eco-friendly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'الطباعة ثلاثية الأبعاد' تستخدم مواد معاد تدويرها؟",
+    "output": "لأننا نجمع بلاستيك الشواطئ ونحوله لـ 'خيوط' طباعة لصناعة الأثاث والأدوات. في 2026، هي 'لوجستية التحويل'؛ تحويل التلوث إلى منتجات مفيدة وجميلة بتكلفة بسيطة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 n'ont-ils plus de boîtes en carton ?",
+    "output": "Ils sont livrés dans des pochettes réutilisables que vous rendez au livreur ou que vous gardez comme protection. En 2026, c'est la logistique de 'l'Emballage Infini' : on arrête de produire du déchet dès l'achat.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Satellite Leak Detection' for Algerian water pipes?",
+    "output": "Satellites use infrared to find tiny underground leaks in the city network before they waste millions of liters. In 2026, it’s the logistics of 'Water Rescue'—fixing the invisible problem instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'تطبيقات السفر الأخضر' في اختيار الفنادق بالجزائر؟",
+    "output": "ترتب الفنادق حسب استهلاكها للماء والطاقة وتدويرها للنفايات. في 2026، السائح يختار 'الفندق المستدام'؛ هي 'لوجستية الوعي السياحي' التي تشجع الاستثمار الصديق للبيئة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Logistique de l'Air Pur' dans le métro ?",
+    "output": "Des systèmes de filtration intelligents qui s'activent selon la densité de passagers et la pollution extérieure. En 2026, le voyage souterrain est plus sain qu'à la surface. Logistique de la santé respiratoire.",
+    "fr": "fr"
+  },
+  {
+    "instruction": "What is 'Crowd-Sourced Environmental Monitoring'?",
+    "output": "Citizens use their phones' sensors to report noise or air pollution levels to a central AI map. In 2026, it’s the logistics of 'Civic Responsibility'—everyone is a guardian of the city’s health.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تعتبر 'البطاقة الذهبية' بوابة لشراء 'شهادات الكربون' للأفراد؟",
+    "output": "لأنها تسمح لك بدفع مبلغ صغير لزراعة شجرة لتعويض انبعاثات رحلتك بالسيارة. في 2026، هي 'لوجستية التوازن البيئي'؛ كل مواطن يمكنه أن يكون 'محايداً كربونياً' بضغطة زر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Toits Verts' sont-ils obligatoires sur les nouvelles cités AADL ?",
+    "output": "Pour isoler naturellement les appartements et cultiver des potagers communautaires. En 2026, c'est la logistique de la 'Nature Urbaine' : l'immeuble produit de la fraîcheur et un peu de nourriture.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Energy Harvesting' from highway traffic?",
+    "output": "Special plates under the road that capture the vibration of cars to power highway lights. In 2026, it’s the logistics of 'Passive Production'—making every car contribute to the infrastructure it uses.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يعمل 'نظام التنبيه من التصحر' في 2026؟",
+    "output": "صور أقمار صناعية تحلل تراجع الغطاء النباتي وترسل تحذيرات للمزارعين للقيام بإجراءات وقائية. في 2026، هي 'لوجستية الدفاع عن الأرض'؛ الاستباقية هي سلاحنا الأول ضد تغير المناخ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Mode Upcyclée' à Oran en 2026 ?",
+    "output": "Des designers qui créent des vêtements de luxe à partir de vieux stocks de tissus industriels. C'est la logistique de la 'Créativité Circulaire' : le déchet textile devient une pièce de créateur unique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart Lighting' for nocturnal animals?",
+    "output": "Streetlights that change spectrum at night to avoid confusing birds and insects while keeping humans safe. In 2026, it’s the logistics of 'Coexistence'—lighting the city without blinding nature.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'السيارات الكهربائية' في الجزائر تدعم شحن الهواتف للمنازل؟",
+    "output": "بفضل تقنية 'V2H' التي تسمح للسيارة بأن تكون 'بطارية طوارئ' للمنزل في حالة انقطاع الكهرباء. في 2026، هي 'لوجستية الطاقة المتنقلة'؛ سيارتك هي مخزن طاقتك وملاذك الآمن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Piles' classiques sont-elles interdites à la vente en 2026 ?",
+    "output": "Parce que tout est passé à la recharge USB-C ou à l'énergie cinétique. En 2026, la logistique du 'Zéro Pile' élimine des tonnes de métaux lourds des sols algériens. On ne jette plus d'énergie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Hyper-Local Recycling' units?",
+    "output": "Small machines in every neighborhood that melt plastic bottles directly into 3D printing material for local use. In 2026, it’s the logistics of 'Short-Loop Recycling'—waste never even leaves the street.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'البطاقة الذهبية' في تشجيع إصلاح الأجهزة بدلاً من رميها؟",
+    "output": "عبر توفير 'كوبونات إصلاح' مدعومة من الدولة تُستخدم عند الحرفيين المعتمدين. في 2026، هي 'لوجستية عمر المنتج'؛ إصلاح غسالتك أرخص من شراء واحدة جديدة، والبيئة هي الرابح الأكبر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Transparence Écologique' des entreprises ?",
+    "output": "L'obligation légale d'afficher le score environnemental sur chaque facture. En 2026, la logistique de la vérité permet au client de boycotter les pollueurs et de soutenir les entreprises responsables.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Managed Desalination' in 2026?",
+    "output": "Plants that produce fresh water from the sea only when solar energy is excessive, reducing costs and environmental impact. In 2026, it’s the logistics of 'Solar Water'—the sea and sun saving the land.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تعتبر 'الدراجات الكهربائية' هي الحل لزحمة 'الجزائر الوسطى'؟",
+    "output": "لأنها سريعة، رخيصة، ولا تحتاج لمساحة ركن كبيرة. في 2026، هي 'لوجستية الحركة الخفيفة'؛ حيث يفضل الجميع التنقل بذكاء وسلاسة في شوارعنا الضيقة والجميلة دون عادم سيارات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le 'Télétravail' est-il l'outil écologique le plus puissant ?",
+    "output": "Parce qu'il supprime des millions de kilomètres de trajets inutiles chaque jour. En 2026, la logistique du travail dématérialisé est la première mesure de réduction des émissions de gaz à effet de serre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Biodegradable Tech' for agriculture?",
+    "output": "Sensors made of wood-pulp and organic circuits that you can leave in the soil to rot safely after they finish monitoring. In 2026, it’s the logistics of 'Ghost Tech'—data without physical traces.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment fonctionne le 'Band Steering' sur ma box ?",
+    "output": "Le Band Steering force intelligemment vos appareils compatibles 5GHz à quitter la bande 2.4GHz saturée. La box 'pousse' le client vers la frequence la plus rapide pour optimiser les performances globales sans intervention manuelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser le port SFP de ma box pour un DAC cable ?",
+    "output": "Generalement non, car les ports SFP des box sont souvent configurés uniquement pour recevoir le module optique d'arrivée internet (WAN) et ne fonctionnent pas comme des ports LAN standards.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi le 'Roaming' WiFi (802.11k/v/r) ?",
+    "output": "Ce sont des protocoles qui permettent à votre telephone de passer d'une borne WiFi à une autre sans coupure (par exemple si vous avez des répéteurs Mesh). Sans cela, le telephone reste 'accroché' à la borne la plus lointaine.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box est-elle compatible avec les Jumbo Frames ?",
+    "output": "La plupart des box residentielles ne supportent pas les Jumbo Frames (9000 bytes) et restent limitées au standard Ethernet de 1500 bytes. Cela n'est utile que pour les transferts de fichiers tres lourds sur un réseau local pro.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Symmetric Fiber' and do I have it?",
+    "output": "Symmetric fiber means your upload and download speeds are equal (e.g., 500Mbps/500Mbps). Most premium FTTH plans are symmetric, whereas older cable (HFC) or DSL plans always have much slower upload speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why am I getting 'Double NAT' when using my Google Nest WiFi?",
+    "output": "Because your ISP modem and your Google Nest are both trying to act as routers. To fix this, you must set the ISP modem to 'Bridge Mode' or 'Passthrough' so the Google Nest handles all the networking duties.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does the ONT use a Class B or Class C laser?",
+    "output": "Residential ONTs typically use Class 1 lasers, which are safe under normal operation. However, the OLT at the street cabinet uses higher power Class B+ or C+ optics to reach long distances, which is why looking into the fiber is dangerous.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I check the 'Optical RX Power' in the admin panel?",
+    "output": "Go to 'Status' or 'Optical Info'. You are looking for 'Receive Power' or 'RX Power'. If the value is between -14 and -24 dBm, your physical fiber connection is perfect. Anything below -27 dBm suggests a hardware fault.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is my router using a Broadcom or Intel chipset?",
+    "output": "Most of our high-end fiber gateways use Broadcom chipsets because they offer superior DSL/Fiber hardware acceleration. You can verify the hardware revision on the bottom sticker to see the specific SoC version.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does this router support 'Guest Network Isolation'?",
+    "output": "Yes. When enabled, users on the Guest WiFi can access the internet but cannot see or communicate with your private devices (like NAS, printers, or smart cameras), keeping your main network secure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the 'Beacon Interval' and should I change it?",
+    "output": "The Beacon Interval (default 100ms) is how often the router announces its presence. Changing it can disrupt connectivity for mobile devices. We recommend leaving it at 100ms unless you are an advanced network engineer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my WiFi connection using '20MHz' width on 2.4GHz?",
+    "output": "The 2.4GHz band is very narrow. In 'Auto' mode, the router drops to 20MHz to avoid overlap with neighbors. Forcing 40MHz might increase speed temporarily but usually causes more drops due to interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use 'Port 80' for my home server?",
+    "output": "Many ISPs block Port 80 and 443 on residential lines to prevent people from running commercial web servers. If your server isn't reachable, try using a non-standard port like 8080 or a VPN tunnel.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does my router support 'WPS Pin' or just 'Push Button'?",
+    "output": "We have disabled the 'WPS Pin' method because it is vulnerable to 'Reaver' attacks. We only support the 'Push Button' (PBC) method, which requires physical access to the router, making it much more secure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Lease Time' في إعدادات الـ DHCP؟",
+    "output": "هو الوقت الذي يظل فيه عنوان الـ IP محجوزاً لجهازك. إذا غادر الجهاز الشبكة، سينتظر المودم انتهاء هذا الوقت قبل إعطاء العنوان لجهاز آخر. ضبطه على 'دائم' قد يسبب نفاذ العناوين إذا كان لديك ضيوف كثيرون.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني ربط الراوتر بسيرفر RADIUS خارجي؟",
+    "output": "المودمات المنزلية تدعم WPA-Personal فقط. لدعم سيرفر RADIUS (WPA-Enterprise)، ستحتاج لراوتر احترافي أو Access Point مخصص للأعمال يسمح بإدخال إعدادات السيرفر والشهادات الأمنية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا أحتاج لـ 'VLAN ID' عند تركيب راوتر خاص؟",
+    "output": "لأن شبكة الفايبر تمرر عدة خدمات (انترنت، تلفزيون، هاتف) عبر نفس السلك. الـ VLAN ID (مثلاً 10 للانترنت و 20 للتلفزيون) يخبر المقسم الرئيسي أي نوع من البيانات يطلبه الراوتر الخاص بك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هي تقنية الـ MU-MIMO وكيف تفيدني؟",
+    "output": "تسمح للراوتر بالتحدث مع عدة أجهزة في نفس اللحظة (Multi-User) بدلاً من التحدث مع جهاز واحد فقط كل مرة. هذا يقلل من وقت الانتظار للأجهزة ويجعل الشبكة أسرع عندما يكون الجميع متصلاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يدعم الراوتر بروتوكول الـ SNMP؟",
+    "output": "نعم، يمكنك تفعيل SNMP (v2 أو v3) لمراقبة استهلاك البيانات وحالة المودم عبر برامج خارجية مثل PRTG أو Zabbix. هذه الخاصية مفيدة جداً للمستخدمين المحترفين لمتابعة أداء الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير الـ MAC Address الخاص بالـ WAN؟",
+    "output": "هذه الخاصية تسمى 'MAC Clone'. تستخدم إذا كان المزود يربط الخدمة بعنوان جهاز معين. يمكنك إدخال عنوان الماك الخاص بالكمبيوتر في إعدادات الراوتر ليظن المزود أنك تستخدم الكمبيوتر مباشرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ WPA2-AES والـ WPA2-TKIP؟",
+    "output": "الـ AES هو التشفير الحديث والآمن والسريع. الـ TKIP قديم وضعيف أمنياً ويحد من سرعة الواي فاي لـ 54 ميجابت فقط. دائماً اختر AES للحصول على أفضل حماية وأعلى سرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا لا يفتح الراوتر صفحة الإعدادات 192.168.1.1؟",
+    "output": "تأكد أنك متصل بالراوتر، وأن عنوان الـ IP الخاص بجهازك في نفس النطاق (مثلاً 192.168.1.5). إذا لم يفتح، قد يكون العنوان قد تم تغييره لـ 192.168.0.1 أو 10.0.0.1.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني جدولة إغلاق الواي فاي (WiFi Scheduling)؟",
+    "output": "نعم، من قائمة Parental Controls أو Wireless Schedule، يمكنك تحديد ساعات معينة (مثلاً وقت النوم) يغلق فيها الواي فاي تلقائياً لتوفير الطاقة وتقليل التعرض للموجات وتحديد وقت الأبناء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو الـ DMZ ولماذا يستخدمه الجيمرز؟",
+    "output": "الـ DMZ تضع جهازك (مثل البلايستيشن) خارج جدار حماية الراوتر تماماً. هذا يحل كل مشاكل الـ NAT Type والاتصال، لكنه خطر جداً على أجهزة الكمبيوتر لأنه يتركها مكشوفة لأي محاولة اختراق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma box comme serveur VPN (OpenVPN ou Wireguard) ?",
+    "output": "Certaines box haut de gamme incluent un serveur VPN natif. Cela vous permet d'acceder a vos fichiers personnels de facon securisée depuis l'exterieur comme si vous etiez chez vous. Verifiez l'onglet 'Services' de votre interface.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi la fonction 'Loopback' sur un routeur ?",
+    "output": "Le NAT Loopback vous permet d'acceder à votre propre serveur (ex: NAS) en utilisant votre adresse IP publique ou votre nom de domaine depuis l'interieur de votre réseau. Sans cela, vous seriez obligé d'utiliser l'IP locale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi ma box affiche-t-elle 'Synchronisation VDSL' au lieu de 'Fibre' ?",
+    "output": "Si vous avez une offre fibre mais que la box indique VDSL, c'est que vous etes probablement en technologie FTTB (Fibre jusqu'à l'immeuble) où la fin de la connexion se fait sur les vieux cables cuivre telephoniques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment fonctionne le 'QoS' (Quality of Service) ?",
+    "output": "Le QoS donne la priorité à certains trafics. Par exemple, il fait passer les paquets de votre appel Zoom avant le telechargement d'un gros fichier, garantissant que votre voix ne coupe pas meme si la ligne est saturée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box est-elle compatible avec le 'Smart Home' (Zigbee/Thread) ?",
+    "output": "Certaines box recentes integrent une antenne Zigbee pour controler vos ampoules ou volets connectés sans hub supplementaire. Verifiez les specifications techniques pour voir si votre box peut servir de passerelle domotique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Quelle est la limite de 'Sauts' (Hop Count) sur mon réseau ?",
+    "output": "En IPv4, le TTL (Time to Live) limite le nombre de routeurs qu'un paquet peut traverser (souvent 64 ou 128). Pour votre réseau domestique, cela n'a aucun impact car vous n'avez generalement qu'un ou deux sauts.",
+    "lang": "fr"
+  }
+]

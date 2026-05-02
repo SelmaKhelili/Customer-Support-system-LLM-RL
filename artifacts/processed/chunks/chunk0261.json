@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I enable 'Port Forwarding' for my Minecraft server?",
+    "output": "Go to Advanced > Forwarding > Virtual Server. Add a new entry: Service Port 25565, Internal IP [Your PC's IP], Protocol TCP/UDP. Save the settings and ensure your PC's firewall allows the connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية استرجاع 'كود الـ PUK' الخاص بشريحتي.",
+    "output": "كود PUK موجود خلف البطاقة البلاستيكية للشريحة. إذا فقدتها، يمكنك الحصول عليه عبر تطبيقنا (قسم معلومات الشريحة) أو عبر الاتصال بخدمة العملاء بعد تزويدهم ببيانات هويتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon abonnement de 20 Mbps à 50 Mbps par téléphone ?",
+    "output": "Oui, si votre ligne est techniquement éligible. Vous pouvez effectuer la demande via notre centre d'appels ou directement depuis l'application mobile sans avoir à vous déplacer en agence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between '2.4GHz' and '5GHz' Wi-Fi bands?",
+    "output": "2.4GHz has a longer range and penetrates walls better but is slower. 5GHz is much faster and has less interference but a shorter range. We recommend 5GHz for gaming/streaming and 2.4GHz for general browsing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع إجراء مكالمات دولية رغم وجود رصيد كافٍ؟",
+    "output": "قد تكون ميزة 'الاتصال الدولي' غير مفعلة في شريحتك. يمكنك تفعيلها مجاناً بطلب الكود *600# أو عبر التواصل مع مركز الخدمة للتأكد من عدم وجود حظر على المكالمات الصادرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est en fin de vie ?",
+    "output": "Si votre modem redémarre tout seul fréquemment, si le Wi-Fi se coupe sans raison ou si vous ne pouvez plus accéder à la page 192.168.1.1, il est probable que le matériel soit défectueux. Nous pouvons le tester en agence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Bridge Mode' with your provided fiber router?",
+    "output": "Yes, but you must contact our technical support to enable it on your account profile first. Once enabled, port LAN1 will act as a bridge for your own high-end router to handle the PPPoE session.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'تنبيه الرسائل القصيرة' عند صدور الفاتورة.",
+    "output": "هذه الخدمة مجانية ومفعلة تلقائياً لجميع المشتركين. بمجرد صدور فاتورتك، ستصلك رسالة نصية تحتوي على المبلغ المستحق ورابط الدفع الإلكتروني السريع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je déplacer ma prise de fibre optique dans une autre pièce ?",
+    "output": "Le déplacement d'une prise optique nécessite une soudure spéciale. Vous devez faire une demande de 'Déménagement Interne' en agence. Un technicien interviendra pour installer une nouvelle jarretière (prestation payante).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I clear the 'DNS Cache' on my Windows computer?",
+    "output": "Open the Command Prompt (search for 'cmd' in the Start menu) and type 'ipconfig /flushdns'. This clears the stored website addresses and can help resolve 'Page Not Found' errors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتم استهلاك 'بيانات الإنترنت' بسرعة كبيرة في هاتفي؟",
+    "output": "تأكد من إيقاف 'التحديثات التلقائية' للتطبيقات و'مزامنة الصور' في الخلفية. أيضاً، يفضل خفض جودة الفيديوهات في تطبيقات مثل يوتيوب وتيك توك عند استخدام بيانات الهاتف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer la 'VoLTE' sur un Samsung Galaxy ?",
+    "output": "Allez dans Paramètres > Connexions > Réseaux Mobiles et cochez 'Appels VoLTE'. Cela vous permettra de passer des appels en haute définition tout en restant connecté en 4G/5G.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I pay my bill using a 'CIB' bank card online?",
+    "output": "Yes, we support all CIB and Edahabia cards. You can pay via our official website or mobile app. The payment is processed instantly and your line will be reactivated within minutes if it was suspended.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تحويل 'المكالمات الواردة' إلى رقم آخر.",
+    "output": "لتفعيل تحويل جميع المكالمات، اطلب الكود *21*الرقم#. للإلغاء، اطلب #21#. يرجى العلم أن تكلفة المكالمة المحولة سيتم خصمها من رصيدك كأنك قمت بالاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi ne s'affiche plus dans la liste des réseaux ?",
+    "output": "Vérifiez si le voyant 'WLAN' est allumé sur le modem. S'il est éteint, appuyez sur le bouton Wi-Fi à l'arrière. Si le voyant est allumé mais invisible, vous avez peut-être coché 'Hide SSID' dans les paramètres.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check the 'Signal Strength' of my 4G router (RSRP/RSRQ)?",
+    "output": "Log into the router interface (192.168.1.1) and go to Status > Device Information. Look for RSRP (closer to -70 is better) and RSRQ (closer to -3 is better). This helps in placing the router near the best window.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع الوصول إلى موقع '192.168.1.1' من هاتفي؟",
+    "output": "تأكد من أنك متصل بالواي فاي الخاص بالمودم وليس ببيانات الهاتف. أيضاً، جرب استخدام متصفح مختلف وتأكد من كتابة الأرقام بشكل صحيح دون إضافة 'www' قبلها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer ma carte SIM physique en E-Sim depuis chez moi ?",
+    "output": "Non, pour des raisons de sécurité, le passage à l'E-Sim nécessite une vérification d'identité en personne. Vous devez vous présenter en agence avec votre pièce d'identité pour récupérer votre QR Code d'activation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I block 'Anonymous Calls' on my landline?",
+    "output": "Dial *251# from your fixed phone to activate the 'Anonymous Call Rejection' service. Callers who hide their numbers will receive a message stating that you do not accept anonymous calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الألعاب' (Gaming Pack).",
+    "output": "باقة الألعاب تمنحك أولوية في الشبكة لتقليل الـ 'Ping' وتوفير حجم بيانات كبير للألعاب أونلاين. يمكنك تفعيلها عبر تطبيقنا في قسم 'الباقات المتخصصة'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem a été piraté ?",
+    "output": "Si vos paramètres DNS ont changé sans votre accord ou si vous voyez des appareils inconnus dans la liste 'Connected Devices', faites un 'Reset' usine et changez immédiatement les mots de passe admin et Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'IPv6' on my home network? Is it better than IPv4?",
+    "output": "Yes, you can enable IPv6 in the WAN settings. It is more modern and provides better routing for some gaming and streaming services, but for basic browsing, you won't notice a significant difference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتم استهلاك الرصيد عند عدم استخدام الهاتف ليلاً؟",
+    "output": "غالباً ما تقوم الهواتف الذكية بعمل 'نسخ احتياطي' للصور أو تحديثات للنظام ليلاً عند الاتصال بالبيانات. يفضل إيقاف 'بيانات الجوال' قبل النوم لتجنب الاستهلاك المفاجئ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je suspendre mon abonnement internet pendant un mois ?",
+    "output": "Oui, c'est l'option 'Mise en veille'. Vous pouvez la demander en agence. Des frais fixes de maintien de ligne s'appliqueront, mais vous ne paierez pas le prix fort de l'abonnement pendant votre absence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Double NAT' issues when using my own Google Nest Wi-Fi?",
+    "output": "To fix Double NAT, you should set our modem to 'Bridge Mode'. If that's not possible, place your Google Nest's IP address in the 'DMZ' section of our modem to allow traffic to pass through freely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تغيير 'باسورد المدير' (Admin Password) للمودم.",
+    "output": "بعد الدخول لصفحة 192.168.1.1، اذهب إلى Maintenance > Password. أدخل الباسورد الحالي (admin) ثم أدخل الباسورد الجديد مرتين واضغط حفظ. هذا يزيد من أمان شبكتك بشكل كبير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Ping est élevé en soirée ?",
+    "output": "Le soir est une 'heure de pointe'. Beaucoup d'utilisateurs se connectent en même temps, ce qui peut créer une légère congestion sur le réseau local. L'utilisation d'un câble Ethernet peut aider à stabiliser votre Ping.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I get a 'Refund' if I accidentally recharged twice?",
+    "output": "We do not offer cash refunds for recharges, but the extra amount will remain as 'Balance' in your account and can be used to pay for next month's bill or to buy extra data packages.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع إرسال 'رسائل نصية' رغم وجود رصيد؟",
+    "output": "تأكد من صحة رقم 'مركز الرسائل' (SMS Center) في إعدادات هاتفك. أيضاً، تأكد من أنك لا تحاول الإرسال لرقم دولي دون وجود باقة دولية مفعلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM est périmée ?",
+    "output": "Si votre téléphone affiche 'SIM non valide' ou 'Aucun service' de façon permanente et que vous n'avez pas rechargé depuis plus de 6 mois, la ligne a probablement été résiliée et le numéro récupéré.",
+    "lang": "fr"
+  }
+]

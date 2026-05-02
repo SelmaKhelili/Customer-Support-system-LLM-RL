@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "يوجد خصم 5 دراهم يومياً من رصيدي لخدمة لا أعرفها!",
+    "output": "الخصم اليومي عادة يكون لخدمات الألعاب أو الرسائل الإخبارية. لقد كشفت على نظامك ووجدت اشتراكاً في خدمة 'ألعاب النجوم'. قمت بإلغاء الاشتراك فوراً ووضعت حظراً شاملاً (VAS Block) لمنع أي اشتراكات مشابهة مستقبلاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خاصية الرقابة الأبوية على الإنترنت المنزلي؟",
+    "output": "لحماية أطفالك، يمكنك استخدام تطبيقنا المنزلي وتفعيل 'الرقابة الأبوية'. من هناك يمكنك حجب مواقع محددة، أو تحديد أوقات عمل الإنترنت (مثلاً فصله في وقت النوم) لأجهزة أطفالك فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "اشتريت هاتفاً مستعملاً واكتشفت أنه مغلق على شبكتكم، كيف أفتحه؟",
+    "output": "بما أن الهاتف مغلق على شبكتنا (Sim-locked)، يجب أن يكون العقد المرتبط به قد انتهى. يرجى تزويدي بالرقم التسلسلي (IMEI) للهاتف، وسأتحقق من إمكانية إصدار كود فك التشفير لك مجاناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الشاشة السوداء تظهر في بعض القنوات التلفزيونية المشفرة فقط.",
+    "output": "إذا كانت بعض القنوات تعمل والبعض الآخر لا، فالمشكلة غالباً في تحديث اشتراكك. سأرسل إشارة تنشيط لبطاقة جهاز الاستقبال الخاص بك (Smart Card). أبقِ الجهاز مفتوحاً على إحدى القنوات المظلمة وستعمل خلال 5 دقائق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد تقديم شكوى رسمية في الموظف الذي تحدثت معه أمس، كان وقحاً جداً.",
+    "output": "أنا أعتذر لك بشدة عن تلك التجربة، هذا التصرف لا يمثل قيمنا إطلاقاً. سأقوم بفتح تذكرة شكوى رسمية الآن واستخراج التسجيل الصوتي للمكالمة، وسيتواصل معك مدير الجودة شخصياً للاعتذار واتخاذ الإجراء المناسب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أشعر أن باقتي تستهلك بيانات أكثر من المعتاد هذا الشهر، هل تسرقون بياناتي؟",
+    "output": "لا تقلق، نظام الفوترة لدينا دقيق ومراقب. الاستهلاك السريع ينتج غالباً من تطبيقات تعمل في الخلفية، أو تحديثات النظام التلقائية، أو مشاهدة الفيديوهات بجودة عالية 4K. يمكنك مراقبة استهلاك كل تطبيق بالتفصيل من إعدادات هاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أنا من ذوي الاحتياجات الخاصة، هل لديكم باقات مخفضة؟",
+    "output": "نحن نفخر بخدمتك. نعم، لدينا باقة 'أصحاب الهمم' الخاصة التي تمنحك خصماً قدره 50% على الباقات المفوترة مدى الحياة. فقط أرسل لنا نسخة من البطاقة التعريفية الخاصة بك وسنقوم بتفعيل الخصم فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني إعادة تشغيل الراوتر من هاتفي دون النهوض من مكاني؟",
+    "output": "يمكنك ذلك بسهولة! افتح تطبيق 'إدارة الراوتر' الخاص بنا، واذهب إلى الإعدادات المتقدمة، وستجد زر 'إعادة التشغيل' (Reboot). سيقوم الراوتر بإعادة التشغيل وسيعود للعمل خلال دقيقتين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "جاءتني رسالة تفيد بنفاد رصيدي رغم أنني قمت بالشحن قبل قليل!",
+    "output": "لقد راجعت السجل، ويبدو أنك كنت متصلاً ببيانات الهاتف أثناء عملية الشحن، وبما أن باقة الإنترنت لديك كانت منتهية، تم خصم الرصيد الجديد كاستهلاك بيانات بالتعرفة القياسية. كتعويض لمرة واحدة، سأعيد لك الرصيد وأفعل لك الباقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I demand to speak to your manager. This is the third time my call has dropped while talking to support!",
+    "output": "I am so sorry for the dropped calls, I know how incredibly frustrating that is. My manager is currently available, and I will transfer you to them right away. I've also detailed the issue in the notes so you won't have to repeat yourself.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone is literally melting. The battery is expanding and popping the screen off!",
+    "output": "Please put the phone down immediately on a non-flammable surface, like concrete or tile, away from anything that can catch fire. Do not try to charge it or use it. This is a severe battery failure. I am dispatching a safety replacement unit to you right now via priority overnight shipping.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to configure a static route on the managed switch you provided. How do I access the CLI?",
+    "output": "For security reasons on managed enterprise equipment, direct SSH/CLI access is restricted. However, you can add static routes through the cloud portal under the 'Network Management' tab. If you need complex routing, I can submit a ticket to our NOC to configure it for you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "So, my 'new' refurbished phone arrived with someone else's photos still on it. Real secure.",
+    "output": "That is a massive security and privacy breach, and I sincerely apologize. Refurbished phones should undergo a strict multi-pass data wipe. I am escalating this to our warehouse management immediately. I will send you a brand new, non-refurbished device as a replacement today.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Hello. I was wondering if it's possible to change my caller ID name so my business name shows up when I call people?",
+    "output": "Hello! Yes, absolutely. We can update your CNAM (Caller Name Delivery) record. I can change it to your business name right now. Please note that it can take up to 72 hours for the new name to propagate to other phone carriers' databases.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Please help! I think my ex-husband is tracking my location through the family plan!",
+    "output": "Your safety is our top priority. Because he is the primary account holder on the family plan, he may have access to location services. I highly recommend turning off 'Location Services' in your phone's settings immediately. I can also help you separate your number into your own private account right now.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm running a traceroute and my ping jumps to 500ms on the second hop. Is there a routing loop?",
+    "output": "A ping spike on the second hop usually indicates congestion at the local CMTS node rather than a routing loop. I'll run a line quality test to check for high latency or jitter on your node. If confirmed, I'll alert the plant maintenance team to balance the node traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Oh, wonderful. Another $5 convenience fee for paying my bill online. You guys really love milking us.",
+    "output": "I completely understand the frustration with extra fees. The $5 fee applies to one-time manual payments processed by third-party gateways. To avoid this fee entirely going forward, I can help you set up AutoPay using your checking account, which is always 100% free.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I feel so dumb, I put my SIM card in the memory card slot and it's stuck.",
+    "output": "Don't feel dumb, the slots look exactly the same on many phones! Please don't try to pry it out with a needle, as it might damage the pins. Take it to any of our retail stores; the technicians there have the proper tools to safely extract it in seconds for free.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Just cancel it. I've been on hold for 40 minutes and I'm done.",
+    "output": "I deeply apologize for the unacceptable hold time. I hear your frustration loud and clear. I will process your cancellation immediately without any further delay or retention offers. Before I click confirm, are you transferring your number, or should I terminate the number permanently?",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تفعيل خطي الجديد باستخدام جواز السفر بدلاً من الهوية الوطنية؟",
+    "output": "نعم، بالتأكيد! بالنسبة للمقيمين والزوار، يمكننا تفعيل الشريحة باستخدام جواز سفر ساري المفعول مع تأشيرة الدخول أو الإقامة. يمكنك زيارة أي كشك لنا في المطار أو الفروع الرئيسية لإتمام ذلك بسرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لقد قمت بتحميل تطبيقكم لكنه يعطيني رسالة 'خطأ في الخادم' عند محاولة تسجيل الدخول.",
+    "output": "نعتذر عن ذلك. نقوم حالياً بترقية خوادم التطبيق لتقديم خدمة أفضل. التطبيق سيعود للعمل خلال ساعة. في هذه الأثناء، يمكنك إدارة حسابك وتسديد فواتيرك عبر موقعنا الإلكتروني دون مشالماكل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة الأجهزة المتصلة بشبكة الواي فاي الخاصة بي؟",
+    "output": "يمكنك معرفة ذلك بسهولة عبر الدخول لتطبيق إدارة الراوتر، واختيار قسم 'الأجهزة المتصلة' (Connected Devices). ستظهر لك قائمة بجميع الهواتف وأجهزة الكمبيوتر المتصلة، ويمكنك أيضاً حظر أي جهاز غريب بنقرة واحدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أحتاج إلى تغيير موعد زيارة الفني لتركيب الألياف البصرية، غداً لن أكون في المنزل.",
+    "output": "لا توجد مشكلة إطلاقاً. لقد قمت بإلغاء موعد الغد. ما هو اليوم والوقت المناسب لك الأسبوع القادم لكي أقوم بجدولة الموعد الجديد للفني؟",
+    "lang": "ar"
+  },
+  {
+    "instruction": "يا أخي التلفزيون يقطع والمباريات تروح عليّ، ما الحل؟",
+    "output": "أعذرك على هذا الإزعاج، تقطيع البث أثناء المباريات أمر لا يحتمل. هل جهاز الاستقبال متصل بالواي فاي؟ أنصحك بشدة بتوصيله بكابل إيثرنت (Ethernet) مباشرة من الراوتر لضمان استقرار الصورة ومنع التقطيع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد ترقية باقة الإنترنت لكن بدون التزام بعقد جديد، هل هذا ممكن؟",
+    "output": "نعم، يمكنك ترقية سرعة الإنترنت إلى الباقة الأعلى بدون توقيع عقد جديد إذا كان عقدك الأساسي قد انتهى. سيتم احتساب السعر الشهري الجديد فقط، ويمكنك العودة للباقة القديمة متى شئت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "وصلتني رسالة ترحيبية من شبكة في فرنسا وأنا لا أزال في مطار بلدي!",
+    "output": "هذا يحدث أحياناً إذا كنت قريباً من الحدود، أو إذا قام هاتفك بالتقاط إشارة قوية من شبكة طائرة دولية على المدرج. لقد قمت بضبط إعدادات الشبكة لديك لترفض أي شبكة أجنبية طالما أنك لم تسافر بعد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أنا طالب جامعي وميزانيتي محدودة، هل لديكم عروض خاصة للطلاب؟",
+    "output": "نعم، ندعم الطلاب! نقدم باقة 'الشباب' المخفضة بنسبة 30% للطلاب الجامعيين. تمنحك بيانات غير محدودة لتطبيقات التواصل الاجتماعي والمحاضرات المرئية. يمكنك تفعيلها بتقديم بطاقتك الجامعية الصالحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خدمة انتظار المكالمات؟",
+    "output": "لتفعيل ميزة انتظار المكالمات، افتح تطبيق الاتصال في هاتفك واطلب الرمز *43# ثم اضغط زر الاتصال. ستظهر لك رسالة تفيد بتفعيل الخدمة بنجاح، وستتمكن من سماع تنبيه إذا اتصل بك شخص آخر أثناء مكالمتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الفني الذي جاءني اليوم لتركيب الخط كان محترفاً ومهذباً جداً، أريد شكره.",
+    "output": "هذا يسعدنا جداً! تعليقك الإيجابي يعني لنا الكثير. سأقوم بتسجيل رسالة شكر وإشادة باسم الفني في ملفه الوظيفي وإرسالها لمديره المباشر. شكراً لك على وقتك وتقديرك لجهوده.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا تم حظر موقع الألعاب الذي أستخدمه دائماً؟",
+    "output": "نحن لا نقوم بحظر المواقع إلا بناءً على توجيهات هيئة الاتصالات في الدولة، وغالباً ما يكون بسبب انتهاك الموقع لحقوق الملكية الفردية أو احتوائه على محتوى غير آمن. يمكنك التحقق من حالة الموقع عبر منصة هيئة الاتصالات.",
+    "lang": "ar"
+  }
+]

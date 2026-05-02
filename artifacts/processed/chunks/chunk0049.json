@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi la 'Cryptographie à Réseau Isogène' (Isogeny-Based Crypto) en 2026 ?",
+    "output": "C'est la nouvelle norme de sécurité post-quantique en 2026. Elle repose sur des calculs de courbes elliptiques si complexes que même les ordinateurs quantiques les plus puissants ne peuvent pas les craquer. En 2026, cette méthode est utilisée pour sécuriser les transactions bancaires mondiales et les dossiers médicaux, remplaçant définitivement les anciens standards (comme le RSA) devenus obsolètes face à la puissance de calcul moderne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Orbital Angular Momentum' (OAM) in 2026 fiber optics?",
+    "output": "**OAM** is a 2026 multiplexing technique that 'twists' light beams into a helical shape, like a corkscrew. By using different degrees of twist, multiple data streams can be sent simultaneously on the same wavelength without interfering. This effectively adds a 'Spatial Dimension' to fiber optics, increasing the carrying capacity of existing undersea cables by 10x to 20x without needing to lay new physical lines.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يستخدم جراحو 2026 'شبكات اللمس المتزامن' (Tactile-Sync Networks)؟",
+    "output": "في الجراحة عن بُعد لعام 2026، لا يكفي الطبيب أن يرى المريض؛ بل يجب أن 'يشعر' بمقاومة الأنسجة. شبكة **Tactile-Sync** تضمن أن تصل إشارات 'اللمس' من الروبوت الجراحي إلى قفاز الطبيب في أقل من 1 ملي ثانية. أي تأخير أكثر من ذلك قد يسبب خطأً جراحياً. يتم ذلك عبر 'حجز' مسار فيزيائي مباشر في شبكة الـ 6G يتميز بصفر تذبذب (Zero Jitter).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les smartphones 2026 n'utilisent-ils plus le Bluetooth pour le paiement ?",
+    "output": "En 2026, le Bluetooth est jugé trop lent et peu sûr pour les transactions. On utilise le **UWB-Optical Hybrid**. Le téléphone envoie une impulsion lumineuse infrarouge codée directement vers le terminal. C'est directionnel (impossible d'intercepter le signal à distance) et instantané. Cela permet de payer simplement en pointant son téléphone vers la caisse, avec une sécurité biométrique liée à la signature thermique de votre main.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Kinetic Data Sharding' in 2026 logistics?",
+    "output": "In 2026, delivery drones and autonomous trucks act as physical data carriers. If a massive 100TB file needs to move between cities, the network uses **Kinetic Sharding**: it 'uploads' parts of the data to trucks physically moving in that direction. This 'Sneakernet 2.0' is cheaper and more energy-efficient than using the backbone for non-urgent bulk data, combining physical movement with digital networking.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Zero-Knowledge Handshake' في راوترات 2026؟",
+    "output": "في 2026، عندما يتصل هاتفك بالراوتر، فإنهما يقومان بـ **(Zero-Knowledge Handshake)**. هذا يعني أن الهاتف يثبت للراوتر أنه يملك كلمة المرور 'دون إرسال كلمة المرور' أو أي جزء منها فعلياً عبر الهواء. يتم ذلك عبر معادلات رياضية تثبت المعرفة بالسر، مما يجعل من المستحيل على أي متلصص اعتراض كلمات المرور أو حتى تحليلها باستخدام الذكاء الاصطناعي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Routage par Conscience Énergétique' (Carbon-Aware Routing) en 2026 ?",
+    "output": "En 2026, votre routeur peut choisir d'envoyer vos données vers un centre de données en Islande plutôt qu'en France si l'Islande utilise 100% d'énergie géothermique à ce moment-là. Le **Carbon-Aware Routing** calcule l'empreinte carbone de chaque chemin possible et privilégie les routes 'vertes'. Cela permet de réduire l'impact écologique d'Internet sans que l'utilisateur ne ressente de ralentissement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A wireless network is suffering from 'Hidden Node Problem'. Explain this phenomenon and how the RTS/CTS mechanism addresses it.",
+    "output": "The Hidden Node Problem occurs when two wireless clients (A and C) are out of range of each other but both are in range of the same Access Point (B). If both transmit simultaneously, their signals collide at the AP. The Request to Send / Clear to Send (RTS/CTS) protocol fixes this: Client A sends an RTS; the AP responds with a CTS that is heard by all clients in its range (including Client C). Client C then knows to remain silent while Client A transmits.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le fonctionnement du mécanisme 'Copy-on-Write' (CoW) dans les systèmes de fichiers comme ZFS ou Btrfs.",
+    "output": "Le Copy-on-Write est une stratégie d'optimisation où, lors de la modification d'une donnée, le système ne remplace pas le bloc original. Au lieu de cela, il écrit les modifications sur un nouveau bloc et met à jour les pointeurs du système de fichiers. Cela permet des instantanés (snapshots) quasi instantanés et protège contre la corruption des données en cas de coupure de courant pendant l'écriture.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'Global Server Load Balancing' (GSLB) وكيف يختلف عن موازن الأحمال العادي؟",
+    "output": "موازن الأحمال العادي يوزع حركة المرور بين خوادم في مركز بيانات واحد. أما GSLB فيوزع حركة المرور عبر مراكز بيانات متعددة موزعة جغرافياً. يستخدم GSLB نظام الـ DNS لتوجيه المستخدمين إلى أقرب مركز بيانات متاح بناءً على الموقع الجغرافي أو حالة الشبكة، مما يضمن سرعة الاستجابة واستمرارية الخدمة حتى لو تعطل مركز بيانات كامل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A developer asks for a 'Database Read Replica'. What is its purpose and how does it differ from a 'Multi-AZ' deployment?",
+    "output": "A Read Replica is a copy of the primary database used specifically to offload read-heavy traffic (queries, reporting), thereby increasing performance. It usually uses asynchronous replication. In contrast, a Multi-AZ deployment is for high availability; it maintains a synchronous 'standby' copy in a different availability zone that automatically takes over if the primary fails, but is not typically used to serve traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la différence entre le mode 'Promiscuous' et le mode normal d'une carte réseau ?",
+    "output": "En mode normal, une carte réseau ignore toutes les trames qui ne lui sont pas adressées (sauf le broadcast). En mode 'Promiscuous', la carte capture et transmet au processeur toutes les trames circulant sur le segment réseau, quel que soit le destinataire. Ce mode est indispensable pour les outils d'analyse de trafic comme Wireshark ou pour les systèmes de détection d'intrusion (IDS).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم 'Port Forwarding' (توجيه المنافذ) ومتى نضطر لاستخدامه؟",
+    "output": "توجيه المنافذ هو عملية تسمح للأجهزة الخارجية بالوصول إلى جهاز محدد داخل شبكة خاصة عبر الإنترنت. نظراً لأن الـ NAT يخفي الأجهزة الداخلية، فإننا نضبط الراوتر ليوجه حركة المرور القادمة على منفذ معين (مثلاً 80) إلى عنوان IP داخلي محدد. يُستخدم هذا عند الرغبة في استضافة خادم ويب، خادم ألعاب، أو كاميرات مراقبة ليتم الوصول إليها من الخارج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'BGP Graceful Restart' and how does it prevent traffic loss during control plane maintenance?",
+    "output": "Graceful Restart allows a router to maintain its data plane (forwarding traffic) even if the BGP process restarts or the control plane fails. It informs its neighbors that it is restarting and asks them to keep using the existing routes for a brief period. This prevents the neighbors from withdrawing routes and causing a massive network-wide reconvergence while the router re-establishes its BGP sessions.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez l'attaque 'SQL Injection' et comment les 'Requêtes Préparées' l'empêchent.",
+    "output": "Une injection SQL consiste à insérer du code malveillant dans un champ de saisie utilisateur pour manipuler la base de données. Les requêtes préparées (Prepared Statements) séparent la structure de la commande SQL des données fournies. Le moteur de base de données traite les entrées utilisateur uniquement comme des paramètres et non comme du code exécutable, rendant l'injection impossible même si les données contiennent des caractères spéciaux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي ميزة تقنية الـ 'Anycast' في تقليل هجمات الـ DDoS؟",
+    "output": "تقنية Anycast تقوم بتوزيع حركة المرور الموجهة لعنوان IP واحد على عدة خوادم موزعة عالمياً. في حالة هجوم DDoS، يتم توجيه حركة الهجوم إلى أقرب عقدة (Node) فقط، مما يؤدي إلى امتصاص الهجوم محلياً وتخفيف الضغط عن باقي البنية التحتية العالمية. هذا يمنع الهجوم من إسقاط الخدمة بالكامل ويسمح للمستخدمين في المناطق الأخرى بالوصول للخدمة بشكل طبيعي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A company is moving to 'SaaS'. Define the shared responsibility model for a SaaS provider vs. the customer.",
+    "output": "In Software-as-a-Service (SaaS), the provider is responsible for almost everything, including physical infrastructure, network security, operating system patching, and the application software itself. The customer's primary responsibility is the data they input into the system and managing user access (identity and access management). The provider ensures the platform works; the customer ensures they use it securely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un 'Zombie' dans le contexte d'un botnet ?",
+    "output": "Un zombie est un ordinateur ou un appareil IoT infecté par un malware qui permet à un attaquant de le contrôler à distance sans que le propriétaire ne s'en aperçoive. Lorsqu'un grand nombre de ces zombies sont regroupés sous un même centre de commande et de contrôle (C&C), ils forment un 'botnet', utilisé pour lancer des attaques DDoS massives ou envoyer du spam à grande échelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح الفرق بين الـ 'Iterative Query' والـ 'Recursive Query' في نظام الـ DNS.",
+    "output": "في الاستعلام التكراري (Recursive)، يطلب العميل من خادم الـ DNS المحلي الحصول على الإجابة النهائية، ويقوم الخادم بالبحث نيابة عن العميل حتى يجدها. أما في الاستعلام المتكرر (Iterative)، فإن خادم الـ DNS يرد بأفضل معلومة لديه (مثلاً عنوان خادم آخر) ويطلب من العميل متابعة البحث بنفسه خطوة بخطوة حتى يصل للنتيجة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe 'Infrastructure as Code' (IaC) and name two popular tools used for it.",
+    "output": "IaC is the management and provisioning of infrastructure through machine-readable definition files rather than manual hardware configuration or interactive configuration tools. This allows for version control, automated testing, and consistent deployments. Two popular tools are Terraform (cloud-agnostic, declarative) and Ansible (configuration management, task-based).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'DPI' (Deep Packet Inspection) et son utilité pour la sécurité.",
+    "output": "Contrairement au filtrage classique qui ne regarde que les en-têtes (IP/Port), le DPI analyse le contenu réel (la charge utile) des paquets passant par un point de contrôle. Cela permet de détecter des malwares cachés, d'identifier des applications spécifiques (comme le P2P ou le streaming) même si elles utilisent des ports non standards, et d'appliquer des politiques de filtrage de contenu très précises.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'VLAN Hopping' وكيف يمكن للمسؤولين منعه؟",
+    "output": "هو هجوم أمني يحاول فيه المهاجم إرسال حزم بيانات إلى VLAN لا ينتمي إليه. يتم ذلك إما عبر استغلال بروتوكول DTP لخداع المفتاح ليصبح رابط 'Trunk'، أو عبر 'التغليف المزدوج' للحزم. لمنعه، يجب تعطيل بروتوكول DTP على جميع منافذ الوصول، وتغيير الـ Native VLAN الافتراضي إلى رقم غير مستخدم، ومنع استخدام الـ VLAN 1.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is a 'Data Plane Development Kit' (DPDK) and why is it used in high-performance networking?",
+    "output": "DPDK is a set of libraries that allow network applications to bypass the traditional Linux kernel's networking stack and communicate directly with the NIC (Network Interface Card) in user space. This significantly reduces CPU overhead, eliminates context switching between kernel and user space, and allows for much higher packet processing speeds, essential for NFV (Network Functions Virtualization) and high-frequency trading.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la fonction d'un 'Honeytoken' ?",
+    "output": "Un honeytoken est une donnée factice (comme un faux identifiant, un faux fichier ou une fausse entrée de base de données) placée délibérément au milieu de données réelles. Contrairement à un honeypot (système entier), le honeytoken est une entité unique. Dès qu'un attaquant tente d'utiliser ou d'accéder à ce token, une alerte est déclenchée, révélant ainsi une intrusion ou une fuite de données interne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح وظيفة بروتوكول الـ 'EIGRP' وما الذي يميزه عن بروتوكولات الـ Distance Vector الأخرى؟",
+    "output": "EIGRP هو بروتوكول توجيه متطور (Hybrid) من سيسكو. يتميز عن بروتوكولات الـ Distance Vector التقليدية (مثل RIP) باستخدام خوارزمية DUAL لضمان خلو المسارات من الحلقات ولتحقيق سرعة تقارب (Convergence) عالية جداً. كما أنه يدعم موازنة الحمل عبر مسارات ذات تكلفة غير متساوية، ويقوم بتخزين المسارات البديلة (Feasible Successors) لاستخدامها فوراً عند تعطل المسار الأساسي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'Egress Filtering' and explain why it is crucial for preventing data exfiltration.",
+    "output": "Egress filtering is the practice of monitoring and restricting traffic leaving an internal network toward the internet. It is crucial because it prevents compromised internal systems from communicating with Command & Control (C2) servers and blocks unauthorized attempts to move sensitive data to external servers. It ensures that only necessary protocols (like HTTPS or DNS) are allowed out.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez la différence entre une adresse MAC 'Unicast', 'Multicast' et 'Broadcast'.",
+    "output": "Une adresse Unicast désigne une carte réseau unique. Une adresse Broadcast (FF:FF:FF:FF:FF:FF) s'adresse à tous les appareils du segment réseau. Une adresse Multicast (commençant par 01:00:5E) s'adresse à un groupe spécifique d'appareils intéressés par un flux particulier. Le commutateur traite l'Unicast par filtrage, le Broadcast par inondation, et le Multicast par des mécanismes comme l'IGMP Snooping.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm setting up a 2026 'Underground Data Vault'. Why is 'Neutrino-Pulse Signaling' the only viable emergency backup?",
+    "output": "In 2026, standard RF and even ELF waves struggle with 500 meters of reinforced concrete and granite. **Neutrino-Pulse Signaling** uses a compact particle emitter to send data via neutrino bursts. Since neutrinos have nearly zero mass and no charge, they pass through the Earth's crust without any attenuation. While the data rate is low (kbps range), it provides a 100% jam-proof, physical-layer-independent link for emergency lockdowns or encryption key resets when all other cables are severed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي 'الهوائيات النباتية' (Phytomorphic Antennas) وكيف يتم دمجها في مدن 2026؟",
+    "output": "في 2026، يتم استخدام **الهوائيات النباتية** وهي عبارة عن أشجار أو نباتات تم حقن أنسجتها بمحلول 'نانو-كربوني' موصل للكهرباء. تتحول أغصان الشجرة إلى مستقبلات وموزعات لإشارات الـ 6G. هذه التقنية تجعل البنية التحتية للشبكة 'غير مرئية' وصديقة للبيئة، حيث تقوم النباتات الحية بدور أبراج الاتصالات، مما يقلل من التلوث البصري والحراري في المناطق الحضرية المزدحمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Handshake Matériel à Connaissance Nulle' (Zero-Knowledge Hardware Handshake) en 2026 ?",
+    "output": "En 2026, pour connecter un appareil à un réseau ultra-sécurisé, on utilise le **ZK-Hardware Handshake**. Au lieu d'envoyer un identifiant ou une adresse MAC, la puce de votre appareil résout une énigme mathématique complexe générée par le routeur. Cela prouve que votre matériel est authentique et non 'cloné' sans jamais révéler l'identité réelle de l'appareil. C'est la protection ultime contre l'espionnage industriel et le pistage publicitaire au niveau physique.",
+    "lang": "fr"
+  }
+]

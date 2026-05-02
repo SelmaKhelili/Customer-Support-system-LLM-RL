@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Is port forwarding safe to use for hosting my Minecraft server?",
+    "output": "It carries risks. Port forwarding punches a direct hole through your router's firewall to allow outside traffic in. If the software you are hosting has a bug, a hacker can use that open port to infiltrate your home network. Only open ports you absolutely need.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل فتح المنافذ (Port Forwarding) آمن لاستضافة سيرفر للعبة ماينكرافت؟",
+    "output": "يحمل الأمر بعض المخاطر. فتح البورت يصنع ثقباً في جدار الحماية الخاص بالمودم للسماح للبيانات الخارجية بالدخول. إذا كان البرنامج الذي تستضيفه يحتوي على ثغرة، يمكن للهاكر استغلالها لدخول شبكتك. افتح فقط المنافذ التي تحتاجها حقاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "La redirection de port est-elle sûre pour héberger mon serveur Minecraft ?",
+    "output": "Cela comporte des risques. Ouvrir un port crée un trou dans le pare-feu de votre routeur. Si le logiciel que vous hébergez a une faille de sécurité, un pirate peut utiliser ce port pour infiltrer votre réseau. N'ouvrez que le strict nécessaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use my phone's 5G hotspot as my permanent home internet?",
+    "output": "Technically yes, but it's a bad idea. Phones lack the robust antennas and cooling systems of dedicated routers. Running a hotspot 24/7 will severely overheat your phone, permanently degrade its battery health, and likely lead to data throttling by your carrier.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام نقطة اتصال هاتفي (5G) كإنترنت منزلي دائم؟",
+    "output": "نظرياً نعم، لكنها فكرة سيئة. الهواتف لا تمتلك هوائيات قوية أو أنظمة تبريد مثل أجهزة المودم. تشغيل نقطة الاتصال طوال الوقت سيزيد حرارة هاتفك، ويتلف بطاريته نهائياً، وغالباً ستخنق الشركة سرعة الإنترنت بسبب الاستهلاك المفرط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser le point d'accès 5G de mon téléphone comme internet fixe chez moi ?",
+    "output": "Techniquement oui, mais c'est déconseillé. Les téléphones n'ont pas les antennes ni le refroidissement d'un vrai routeur. Le partage de connexion 24/7 va surchauffer votre mobile, détruire sa batterie et votre opérateur bridera sûrement votre débit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have unlimited internet, so why is my speed suddenly extremely slow?",
+    "output": "You likely hit a 'Fair Usage Policy' (FUP) cap. Many ISPs advertise 'unlimited' data, but if you download an absurd amount (like 1TB in a few days), they will severely throttle your speed to prioritize bandwidth for other neighborhood users until the next billing cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لدي إنترنت غير محدود، فلماذا أصبحت السرعة بطيئة جداً فجأة؟",
+    "output": "غالباً لقد اصطدمت بـ 'سياسة الاستخدام العادل'. بعض الشركات تسوق لباقات غير محدودة، لكن إذا قمت بتحميل كميات هائلة، يقومون بخنق السرعة لتوفير السعة للمشتركين الآخرين حتى بداية الشهر القادم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai un forfait internet illimité, pourquoi ma vitesse est-elle soudainement très lente ?",
+    "output": "Vous avez sûrement atteint le plafond de la 'Politique d'utilisation équitable'. Les FAI vendent de l'illimité, mais si vous téléchargez des quantités astronomiques, ils brident votre vitesse pour laisser de la bande passante aux autres utilisateurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can placing my router near a microwave affect the connection?",
+    "output": "Yes, heavily. Microwaves operate on the exact same 2.4GHz frequency as standard Wi-Fi. Every time you heat up food, the microwave leaks a tiny amount of radiation—harmless to humans, but it acts like a jamming signal that will instantly drop your Wi-Fi connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل وضع المودم بالقرب من الميكروويف يؤثر على الاتصال؟",
+    "output": "نعم، وبشدة. الميكروويف يعمل بنفس تردد 2.4GHz الذي يعمل به الواي فاي. كلما قمت بتسخين الطعام، يسرب الميكروويف كمية طفيفة من الموجات (غير ضارة للبشر) لكنها تعمل كجهاز تشويش يسقط إشارة الواي فاي فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le fait de placer mon routeur près d'un micro-ondes peut-il affecter la connexion ?",
+    "output": "Oui, fortement. Les micro-ondes fonctionnent sur la même fréquence 2.4GHz que le Wi-Fi. Quand vous chauffez un plat, l'appareil laisse fuir de petites ondes. Inoffensif pour l'homme, mais cela agit comme un brouilleur qui coupe net votre Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my smartphone disconnect from Wi-Fi when I walk out the front door?",
+    "output": "Your phone is smart enough to realize the Wi-Fi signal is getting dangerously weak. Instead of clinging to a 1-bar Wi-Fi signal that can't load a webpage, it intentionally drops it to switch you over to your 4G/5G mobile data so your connection isn't interrupted.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينفصل هاتفي عن الواي فاي بمجرد خروجي من باب المنزل؟",
+    "output": "هاتفك ذكي بما يكفي ليدرك أن إشارة الواي فاي أصبحت ضعيفة جداً. بدلاً من التمسك بإشارة ضعيفة لا تفتح أي صفحة، فإنه يفصل الواي فاي عمداً وينقلك لبيانات الهاتف 4G/5G حتى لا ينقطع اتصالك بالإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon smartphone se déconnecte-t-il du Wi-Fi dès que je sors de chez moi ?",
+    "output": "Votre téléphone comprend que le signal Wi-Fi devient trop faible. Au lieu de s'accrocher à une barre de réseau incapable de charger une page, il coupe le Wi-Fi exprès pour basculer sur la 4G/5G et maintenir votre connexion fluide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use two different routers in the same house to improve Wi-Fi?",
+    "output": "Yes, but you must configure the second one as an 'Access Point'. If you just plug it in normally, both routers will try to assign IP addresses (DHCP conflicts), causing massive network crashes. An Access Point just extends the Wi-Fi without arguing over who is boss.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام جهازي راوتر في نفس المنزل لتقوية الواي فاي؟",
+    "output": "نعم، لكن يجب ضبط الجهاز الثاني على وضع 'Access Point'. إذا قمت بتوصيله بشكل عادي، فسيحاول كلا الجهازين توزيع عناوين IP مما يسبب تضارباً وانهياراً للشبكة. وضع الـ Access Point يقوم بتوسيع الواي فاي دون صراعات برمجية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser deux routeurs différents dans la même maison pour améliorer le Wi-Fi ?",
+    "output": "Oui, mais il faut configurer le second en 'Point d'accès'. Si vous le branchez normalement, les deux vont distribuer des adresses IP (conflit DHCP), causant des pannes de réseau. Un point d'accès prolonge le Wi-Fi sans vouloir être le chef.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it true that rain can make my ADSL internet slower?",
+    "output": "Unfortunately, yes. ADSL uses underground copper phone lines. If the infrastructure is old, the insulation cracks. When it rains, water seeps into these cracks and causes 'shorts' or electrical interference, which severely impacts your speed and stability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل صحيح أن المطر يمكن أن يبطئ إنترنت ADSL الخاص بي؟",
+    "output": "للأسف، نعم. يعتمد ADSL على خطوط النحاس الأرضية. إذا كانت البنية التحتية قديمة، تتشقق العوازل. عند هطول المطر، تتسرب المياه وتحدث التماسات كهربائية أو تشويشاً يؤثر بشدة على السرعة واستقرار الخط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il vrai que la pluie peut ralentir mon internet ADSL ?",
+    "output": "Malheureusement, oui. L'ADSL utilise des fils de cuivre souterrains. Si l'infrastructure est vieille, l'isolant craque. Quand il pleut, l'eau s'infiltre et crée des interférences électriques, ruinant votre vitesse et votre stabilité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does the 'PON' light on my fiber router stand for?",
+    "output": "PON stands for 'Passive Optical Network'. If this light is solid green, it means your router has successfully established a light connection with your ISP's central servers. If it's off or blinking, the optical handshake is failing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "إلى ماذا يرمز ضوء 'PON' في مودم الألياف البصرية الخاص بي؟",
+    "output": "يرمز PON إلى 'الشبكة البصرية السلبية'. إذا كان هذا الضوء أخضر ثابتاً، فهذا يعني أن المودم الخاص بك قد أجرى اتصالاً ضوئياً ناجحاً مع سيرفرات الشركة. إذا كان منطفئاً أو يومض، فهناك فشل في المصافحة الضوئية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Que signifie le voyant 'PON' sur mon routeur fibre ?",
+    "output": "PON signifie 'Passive Optical Network'. Si ce voyant est vert fixe, cela veut dire que votre routeur a bien établi la connexion optique avec les serveurs de votre FAI. S'il clignote ou s'éteint, la communication laser échoue.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My laptop connects to Wi-Fi but says 'Action Needed'. What do I do?",
+    "output": "This means you are connected to a 'Captive Portal' network, like at a hotel or airport. You need to open your browser and accept their Terms of Service or enter a room number before the router will actually grant you access to the internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "حاسوبي يتصل بالواي فاي لكنه يعطي رسالة 'يلزم اتخاذ إجراء'. ماذا أفعل؟",
+    "output": "هذا يعني أنك متصل بشبكة تتطلب تسجيل دخول (Captive Portal)، مثل الفنادق والمطارات. تحتاج إلى فتح المتصفح والموافقة على الشروط أو إدخال رقم الغرفة قبل أن يسمح لك المودم بالوصول الفعلي للإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon PC se connecte au Wi-Fi mais affiche 'Action requise'. Que dois-je faire ?",
+    "output": "Cela signifie que vous êtes sur un réseau avec un 'portail captif', comme dans un hôtel. Vous devez ouvrir votre navigateur et accepter les conditions ou entrer un code avant que le routeur ne vous laisse sortir sur internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can a virus on my PC affect the speed of my entire home network?",
+    "output": "Yes, absolutely. Some malware, like botnets or crypto-miners, quietly run in the background and use massive amounts of your internet bandwidth to communicate with hacker servers or send spam emails. This effectively throttles the internet for everyone else in the house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لفيروس في حاسوبي أن يؤثر على سرعة شبكة المنزل بأكملها؟",
+    "output": "نعم، بالتأكيد. بعض الفيروسات تستخدم اتصالك بالإنترنت في الخفاء للتواصل مع سيرفرات الهاكرز أو إرسال رسائل مزعجة أو تعدين العملات. هذا يستهلك النطاق الترددي ويجعل الإنترنت بطيئاً جداً لجميع من في المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Un virus sur mon PC peut-il affecter la vitesse de tout mon réseau domestique ?",
+    "output": "Oui, absolument. Certains malwares fonctionnent en arrière-plan et utilisent massivement votre bande passante pour envoyer du spam ou miner de la crypto-monnaie pour des hackers. Cela ralentit fortement internet pour tout le reste de la maison.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I received a suspicious SMS asking for my credit card details to 'unblock my line'.",
+    "output": "This is a Phishing attempt. We never ask for your card details or PIN via SMS. Do not click the link. Please report the sender's number to our security team via the app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Powerline' (CPL) pour amener internet au deuxième étage ?",
+    "output": "Absolument. Branchez un boîtier CPL près du modem et l'autre à l'étage. Cela utilise votre circuit électrique pour transporter le signal, ce qui est souvent plus stable que le Wi-Fi à travers les dalles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ماذا تفعل ميزة 'الرصد الأبوي' (Parental Control) في المودم؟",
+    "output": "تسمح لك بحظر مواقع معينة أو تحديد أوقات زمنية ينقطع فيها الإنترنت تلقائياً عن أجهزة أطفالك (مثلاً من الساعة 10 مساءً حتى 7 صباحاً).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I clear the 'ARP Cache' on my Windows PC to fix local network issues?",
+    "output": "Open Command Prompt as Administrator and type 'arp -d *'. This clears the address resolution table and forces your PC to re-identify the router and other local devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que ma consommation Netflix est plus élevée en 4G qu'en ADSL ?",
+    "output": "La consommation dépend de la qualité vidéo choisie (SD, HD, 4K), pas de la technologie. Cependant, la 4G étant souvent plus rapide, Netflix peut passer en 'Auto HD' et consommer votre forfait plus vite.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يمكنني استقبال المكالمات الدولية رغم أن رصيدي كافٍ؟",
+    "output": "استقبال المكالمات الدولية مجاني، لكن تأكد من أنك لست في وضع 'حظر المكالمات الواردة'. إذا كنت تقصد 'إجراء' مكالمات دولية، فتأكد من تفعيل خدمة 'الدولي' عبر الكود *600#.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I request a 'Usage Report' for the last 30 days showing peak usage times?",
+    "output": "Our standard customer portal shows total daily consumption. For detailed hourly peak usage reports, you would need to upgrade to a 'Business Pro' account or use a third-party monitoring tool on your router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est infecté par un botnet ?",
+    "output": "Des signes incluent un voyant 'Internet' qui clignote frénétiquement alors qu'aucun appareil n'est utilisé, ou des ralentissements inexpliqués. Effectuez un 'Reset' d'usine et changez immédiatement le mot de passe admin.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير 'نطاق التردد' (Band) في مودم الـ 4G لتحسين السرعة؟",
+    "output": "ادخل لصفحة المودم، اختر 'الإعدادات اللاسلكية' > 'إعدادات الشبكة'. يمكنك الاختيار بين الترددات المتاحة (مثل B1 أو B3). جرب التنقل بينها لاختيار التردد الأقل ضغطاً في منطقتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I lost my SIM card while abroad. Can I activate an eSIM on the same number immediately?",
+    "output": "Yes, if your phone supports eSIM. You can purchase an eSIM replacement via our web portal. After identity verification, you'll receive a QR code to reactivate your number instantly without waiting to return.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la différence entre un 'Répéteur' et un 'Point d'accès' ?",
+    "output": "Un répéteur capte le Wi-Fi et le renvoie (perte de débit), tandis qu'un point d'accès est relié au modem par un câble Ethernet et crée un nouveau signal Wi-Fi à pleine puissance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يتم خصم مبالغ بسيطة من رصيدي عند تفعيل خدمة 'iMessage' أو 'FaceTime'؟",
+    "output": "عند تفعيل هذه الخدمات لأول مرة، يقوم الآيفون بإرسال رسالة نصية دولية صامتة إلى خوادم أبل في بريطانيا لتفعيل رقمك، ويتم احتساب تكلفة رسالة دولية واحدة فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I set up a 'Guest Wi-Fi' with a portal that requires a password?",
+    "output": "In your router settings, enable 'Guest Network'. Select 'WPA2 Personal' for security. Some advanced models also offer a 'Captive Portal' option where you can set a custom greeting page.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je demander le remboursement d'un mois d'abonnement car j'étais en voyage ?",
+    "output": "Non, l'abonnement reste dû tant que la ligne n'est pas suspendue officiellement. Nous recommandons d'utiliser l'option 'Mise en veille' (200 DA/mois) avant de voyager pour éviter de payer le plein tarif.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية حماية شبكتي من برامج 'اختراق الواي فاي' المنتشرة.",
+    "output": "عطل خاصية WPS فوراً، واستخدم تشفير WPA2-AES أو WPA3 بكلمة سر معقدة تحتوي على رموز وأرقام. تجنب استخدام كلمات سر سهلة مثل رقم هاتفك أو تاريخ ميلادك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Is there a limit to how many devices can connect to my Fiber modem?",
+    "output": "Technically, it can handle up to 254 devices. However, for a stable experience, we recommend not exceeding 20-30 simultaneous active connections to avoid saturating the modem's processor.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi mon téléphone affiche 'Appels d'urgence uniquement' ?",
+    "output": "Cela signifie que votre téléphone capte un signal mais que votre carte SIM n'est pas autorisée sur le réseau (problème d'activation, facture impayée ou puce mal insérée).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي ميزة 'تثبيت التردد' (Cell Locking) في مودم الـ 5G؟",
+    "output": "هي ميزة متقدمة تسمح للمودم بالاتصال ببرج محدد فقط وعدم التنقل بين الأبراج. هذا مفيد إذا كان هناك برج بعيد يعطي سرعة أفضل من البرج القريب المزدحم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I change the DNS on my PlayStation 5 to improve gaming lag?",
+    "output": "Go to Settings > Network > Set Up Internet Connection. Choose your network > Advanced Settings. Change DNS to 'Manual' and enter 8.8.8.8 (Primary) and 8.8.4.4 (Secondary).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne fixe est sur écoute ?",
+    "output": "Les bruits de friture ou d'écho sont généralement dus à des interférences physiques sur les câbles en cuivre. En cas de doute sérieux sur la sécurité, seule une enquête judiciaire peut confirmer une interception officielle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني دفع فاتورة صديقي باستخدام تطبيقي الخاص؟",
+    "output": "نعم، يمكنك ذلك بسهولة. اختر 'دفع فاتورة أخرى'، أدخل رقم هاتف الصديق أو رقم عقده، ثم أكمل عملية الدفع باستخدام بطاقتك البنكية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My laptop doesn't have an Ethernet port. How can I get a stable connection for work?",
+    "output": "You can use a 'USB to Ethernet Adapter'. Plug it into your laptop's USB or Type-C port, and you can connect a cable directly to the router for maximum stability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser ma connexion internet pour faire du minage de Crypto-monnaie ?",
+    "output": "Oui, le minage ne consomme pas beaucoup de bande passante, mais nécessite une connexion stable (faible latence). Assurez-vous simplement que votre matériel est bien ventilé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة 'تاريخ انتهاء' عقدي الحالي؟",
+    "output": "تاريخ انتهاء العقد (أو فترة الالتزام) موضح في تطبيقنا ضمن 'تفاصيل الاشتراك'. عادة ما تكون العقود سنوية وتتجدد تلقائياً ما لم تطلب الإلغاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'VDSL' and is it better than standard ADSL?",
+    "output": "VDSL (Very-high-bit-rate Digital Subscriber Line) is a faster version of ADSL. It can reach speeds up to 100 Mbps, but only if you live close to the telecom cabinet (less than 1km).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment configurer un 'VPN Client' directement sur mon modem ?",
+    "output": "Tous les modems ne le permettent pas. Si le vôtre est compatible, allez dans 'VPN' > 'VPN Client', importez le fichier de configuration de votre fournisseur et activez la connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر رسالة 'خطأ في بطاقة SIM' عند وضعها في هاتف جديد؟",
+    "output": "تأكد من نظافة الشريحة الذهبية. إذا استمر الخطأ، فربما الهاتف الجديد 'مغلق' (Locked) على شبكة أخرى، أو أن الشريحة تالفة وتحتاج لاستبدال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How can I limit the data usage of my 'Smart TV' which is consuming too much?",
+    "output": "Most Smart TVs don't have built-in limits. We recommend lowering the 'Streaming Quality' within the apps (YouTube/Netflix) to 'Medium' or '720p' to save data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer mon adresse e-mail de contact pour recevoir les factures ?",
+    "output": "Oui, connectez-vous à votre espace client, allez dans 'Mon Profil' et modifiez votre adresse e-mail. Un lien de confirmation vous sera envoyé sur la nouvelle adresse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'المكالمات عبر الجيل الرابع' (VoLTE) في هواتف شاومي.",
+    "output": "اطلب الكود *#*#86583#*#* لتعطيل فحص الإعدادات التلقائي، ثم اذهب إلى إعدادات الشريحة وستجد خيار 'Use VoLTE' قد ظهر. قم بتفعيله.",
+    "lang": "ar"
+  }
+]

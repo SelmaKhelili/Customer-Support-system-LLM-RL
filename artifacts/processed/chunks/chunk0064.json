@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Should I pay extra for a Static IP address for everyday use?",
+    "output": "No. For streaming, gaming, and browsing, a standard Dynamic IP is perfectly fine. Static IPs are only necessary if you run a server at home, need remote access to local cameras, or have specific business requirements. Save your money.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يجب أن أدفع مبلغاً إضافياً للحصول على IP ثابت (Static IP) للاستخدام العادي؟",
+    "output": "لا. لتصفح الإنترنت ومشاهدة الأفلام والألعاب، الـ IP الديناميكي يفي بالغرض تماماً. الـ IP الثابت ضروري فقط إذا كنت تستضيف سيرفراً في منزلك، أو تحتاج للوصول لكاميرات المراقبة عن بعد. وفر مالك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Dois-je payer un supplément pour une adresse IP statique pour un usage quotidien ?",
+    "output": "Non. Pour le streaming, les jeux et le web, une IP dynamique standard suffit amplement. Une IP statique n'est utile que si vous hébergez un serveur chez vous ou devez accéder à des caméras locales à distance. Économisez votre argent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Will changing my DNS to 8.8.8.8 make my download speed faster?",
+    "output": "No. DNS is like a phonebook; it translates a website name into an IP address. Changing to Google's DNS (8.8.8.8) might make websites *start* loading a fraction of a second faster, but it will not increase your actual file download speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل سيؤدي تغيير الـ DNS إلى 8.8.8.8 إلى زيادة سرعة التحميل؟",
+    "output": "لا. الـ DNS يشبه دليل الهاتف؛ فهو يترجم اسم الموقع إلى عنوان IP. تغييره إلى DNS جوجل قد يجعل المواقع *تبدأ* في التحميل بشكل أسرع بأجزاء من الثانية، لكنه لن يزيد من سرعة تحميل الملفات نفسها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Changer mon DNS pour 8.8.8.8 va-t-il augmenter ma vitesse de téléchargement ?",
+    "output": "Non. Le DNS est comme un annuaire : il traduit le nom d'un site en adresse IP. Passer au DNS de Google peut faire démarrer le chargement des pages un peu plus vite, mais cela n'augmentera pas la vitesse de téléchargement de vos fichiers.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet speed drop specifically between 8 PM and 11 PM?",
+    "output": "This is 'prime time'. Everyone in your neighborhood is coming home from work, turning on Netflix, and playing games. Your ISP's local infrastructure has a total capacity, and during peak hours, that capacity gets stretched thin, leading to temporary slow speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة الإنترنت لدي تحديداً بين الساعة 8 و 11 مساءً؟",
+    "output": "هذا هو 'وقت الذروة'. الجميع في منطقتك يعودون من العمل ويبدأون في استخدام نتفليكس والألعاب. البنية التحتية المحلية لمزود الخدمة لها سعة إجمالية، وخلال ساعات الذروة، يتم استهلاك هذه السعة بالكامل مما يؤدي إلى بطء مؤقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse internet baisse-t-elle spécifiquement entre 20h et 23h ?",
+    "output": "C'est 'l'heure de pointe'. Tous les habitants du quartier rentrent du travail, lancent Netflix et jouent en ligne. L'infrastructure locale de votre FAI a une capacité maximale, et durant ces heures, le réseau sature, causant des ralentissements.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I connected a new router to my ISP modem, but now I have a 'Double NAT' error.",
+    "output": "You have two devices trying to act as the 'boss' of your network, giving out conflicting IP addresses. To fix this, log into your ISP's modem and put it in **Bridge Mode**. This turns it into a 'dumb' modem, letting your new router handle all the routing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بتوصيل راوتر جديد بمودم الشركة، لكنني أواجه الآن خطأ 'Double NAT'.",
+    "output": "لديك جهازان يحاولان لعب دور 'المدير' في شبكتك ويوزعان عناوين IP متعارضة. لحل هذا، ادخل لإعدادات مودم الشركة وقم بضبطه على وضع **Bridge Mode**. هذا سيجعله مجرد جسر للإنترنت ويترك مهمة التوجيه للراوتر الجديد الخاص بك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai branché un nouveau routeur sur ma box, mais j'ai une erreur 'Double NAT'.",
+    "output": "Deux appareils essaient de jouer au 'chef' sur votre réseau et distribuent des IP en conflit. Pour corriger cela, connectez-vous à la box de votre FAI et passez-la en mode **Bridge**. Elle deviendra un simple modem, laissant le routeur gérer le réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is MAC filtering a good way to block neighbors from my Wi-Fi?",
+    "output": "It's highly ineffective. MAC addresses are broadcasted openly over the air. Anyone with basic hacking tools can 'spoof' (clone) the MAC address of an allowed device and bypass your filter completely. Use a strong WPA2/WPA3 password instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تصفية عناوين MAC طريقة جيدة لمنع الجيران من سرقة الواي فاي؟",
+    "output": "إنها طريقة غير فعالة إطلاقاً. عناوين MAC تبث بشكل مكشوف في الهواء. يمكن لأي شخص يمتلك أدوات اختراق بسيطة استنساخ عنوان MAC لجهاز مسموح له وتجاوز الفلتر تماماً. استخدم كلمة سر قوية بتشفير WPA3 بدلاً من ذلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le filtrage MAC est-il un bon moyen d'empêcher les voisins d'utiliser mon Wi-Fi ?",
+    "output": "C'est très inefficace. Les adresses MAC circulent en clair dans l'air. N'importe qui avec de petits outils de piratage peut cloner l'adresse MAC d'un appareil autorisé et contourner votre filtre. Un mot de passe WPA3 solide est bien plus sûr.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How often should I update my router's firmware?",
+    "output": "Check for updates at least once every 6 months. Manufacturers release firmware updates to patch critical security vulnerabilities and improve stability. Many modern routers have an 'Auto-Update' feature—we highly recommend turning this on so you don't have to worry about it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كم مرة يجب أن أقوم بتحديث نظام التشغيل (Firmware) الخاص بالمودم؟",
+    "output": "تحقق من وجود تحديثات مرة كل 6 أشهر على الأقل. الشركات تطلق التحديثات لسد الثغرات الأمنية الخطيرة وتحسين الاستقرار. العديد من أجهزة المودم الحديثة تحتوي على ميزة 'التحديث التلقائي'، وننصح بشدة بتفعيلها لترتاح من هذا الأمر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "À quelle fréquence dois-je mettre à jour le firmware de mon routeur ?",
+    "output": "Vérifiez les mises à jour au moins tous les 6 mois. Les fabricants les sortent pour corriger des failles de sécurité critiques et améliorer la stabilité. Beaucoup de routeurs récents ont une fonction de mise à jour automatique : activez-la pour être tranquille.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "When I backup large files to the cloud, my browsing becomes impossible. Why?",
+    "output": "Uploading maxes out your limited 'upload bandwidth'. When this pipeline is full, your browser can't even send the tiny requests needed to ask a server for a webpage, so downloads stall too. Limit your cloud software's upload speed to 80% in its settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "عندما أقوم برفع ملفات كبيرة إلى السحابة، يصبح التصفح مستحيلاً. لماذا؟",
+    "output": "عملية الرفع تستهلك كل 'سرعة الرفع' المحدودة لديك. عندما يمتلئ هذا المسار، لا يستطيع متصفحك إرسال الطلبات الصغيرة لفتح المواقع، فيتوقف التحميل أيضاً. قم بتقييد سرعة الرفع في برنامج السحابة إلى 80% من إعداداته.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quand je sauvegarde de gros fichiers sur le cloud, la navigation devient impossible. Pourquoi ?",
+    "output": "L'envoi sature votre bande passante montante (upload). Quand ce tuyau est plein, votre navigateur ne peut même plus envoyer les petites requêtes nécessaires pour ouvrir une page web. Limitez la vitesse d'envoi de votre logiciel cloud à 80 % dans ses paramètres.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have bad cellular reception at home. How can VoWiFi (Wi-Fi Calling) help?",
+    "output": "VoWiFi routes your standard phone calls and SMS through your home Wi-Fi network instead of relying on cellular towers. If you turn it on in your phone's settings, your calls will be crystal clear as long as your Wi-Fi is stable, even if you have zero cell bars.",
+    "lang": "en"
+  },
+  {
+    "instruction": "إشارة الهاتف الخلوي ضعيفة في منزلي. كيف يمكن لخدمة (Wi-Fi Calling) أن تساعدني؟",
+    "output": "الخدمة تقوم بتمرير مكالماتك الهاتفية ورسائلك عبر شبكة الواي فاي بدلاً من أبراج الاتصال. إذا قمت بتفعيلها في إعدادات هاتفك، ستكون مكالماتك واضحة جداً طالما أن الواي فاي مستقر، حتى لو لم تكن هناك أي تغطية خلوية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je capte mal le réseau mobile chez moi. Comment les Appels Wi-Fi (VoWiFi) peuvent-ils m'aider ?",
+    "output": "Le VoWiFi fait passer vos appels et SMS par votre réseau Wi-Fi au lieu des antennes relais. En l'activant sur votre téléphone, vos appels seront de haute qualité tant que le Wi-Fi fonctionne, même si vous n'avez aucune barre de réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does keeping 5G on drain my smartphone battery faster than 4G?",
+    "output": "Yes, currently it does. Connecting to 5G requires your phone's modem to work harder, and because 5G networks are still being built out, your phone constantly searches for signals or switches between 4G and 5G. If battery life is a priority, setting your phone to '4G Only' helps.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل إبقاء شبكة 5G قيد التشغيل يستنزف بطارية هاتفي أسرع من 4G؟",
+    "output": "نعم، في الوقت الحالي. الاتصال بـ 5G يتطلب جهداً أكبر من معالج الاتصال، ولأن التغطية لم تكتمل بعد، فإن هاتفك يبحث باستمرار عن الإشارة ويتبدل بين 4G و 5G. إذا كانت البطارية أهمية قصوى، اضبط هاتفك على 4G فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Laisser la 5G activée vide-t-elle la batterie de mon smartphone plus vite que la 4G ?",
+    "output": "Oui, actuellement. Se connecter à la 5G demande plus d'efforts au modem du téléphone. Comme le réseau 5G est en cours de déploiement, le téléphone cherche constamment le signal et bascule entre 4G et 5G. Pour préserver la batterie, passez en '4G uniquement'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does an eSIM give better network coverage than a physical SIM card?",
+    "output": "No, the coverage is identical. An eSIM connects to the exact same antennas using the exact same frequencies as a physical SIM. The only difference is that an eSIM is a chip soldered inside your phone, making it easier to switch carriers digitally.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل توفر الشريحة الإلكترونية (eSIM) تغطية شبكة أفضل من الشريحة العادية؟",
+    "output": "لا، التغطية متطابقة تماماً. الـ eSIM تتصل بنفس الأبراج وباستخدام نفس الترددات التي تستخدمها الشريحة العادية. الفرق الوحيد هو أن الـ eSIM هي شريحة مدمجة داخل هاتفك تسهل عليك تغيير الشركات رقمياً دون الحاجة لبطاقة بلاستيكية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Une eSIM offre-t-elle une meilleure couverture réseau qu'une carte SIM physique ?",
+    "output": "Non, la couverture est identique. Une eSIM se connecte aux mêmes antennes et utilise les mêmes fréquences qu'une SIM classique. La seule différence est qu'elle est soudée dans le téléphone, ce qui permet de changer d'opérateur numériquement.",
+    "lang": "fr"
+  }
+]

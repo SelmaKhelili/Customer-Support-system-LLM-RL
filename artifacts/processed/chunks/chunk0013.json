@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا يطلب مني موظف الدعم تغيير 'قيمة الـ MTU'؟",
+    "output": "الـ MTU (Maximum Transmission Unit) هو حجم 'الرزم' التي يرسلها هاتفك. إذا كان الحجم كبيراً جداً، فقد لا يستوعبه سيرفر اللعبة أو الموقع، مما يسبب تقطعاً. تغييرها لرقم مثل **1450** أو **1472** قد يساعد في استقرار الاتصال إذا كنت تواجه مشاكل في الدخول لبعض المواقع العالمية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I bought a 'Wi-Fi Extender' but my IT guy says I should have bought an 'Access Point'. What is the difference?",
+    "output": "Your IT guy is right if you want peak performance! A Wi-Fi Extender grabs your existing weak wireless signal and repeats it (cutting your speed in half). An Access Point (AP), however, connects directly to your main router using a physical Ethernet cable. It then broadcasts a brand-new, full-strength Wi-Fi signal. If you have the ability to run a wire, an Access Point is infinitely superior to a wireless extender.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لدي إنترنت ألياف بصرية (فايبر) بسرعة 300 ميجا، لكن الـ Ping في لعبة الفيفا مرتفع جداً. هل أحتاج إلى زيادة السرعة إلى 1 جيجا؟",
+    "output": "لا تهدر أموالك! زيادة سرعة الباقة لن تخفض الـ Ping ولو بمقدار ملي ثانية واحدة. السرعة (الباندويث) تشبه 'عرض' الشارع، بينما الـ Ping هو 'طول' المسافة بينك وبين سيرفر اللعبة. فيفا تعتمد على خوادم قد تكون بعيدة عنك جغرافياً. طالما لديك فايبر، فأنت تمتلك أفضل استجابة ممكنة في منطقتك. تأكد فقط من توصيل البلايستيشن بكابل شبكة بدلاً من الواي فاي لضمان استقرار هذا الـ Ping.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai lu que le réseau 5 GHz est plus rapide, mais pourquoi est-ce que je le perds dès que je vais dans ma chambre ?",
+    "output": "C'est une loi fondamentale de la physique des ondes ! Plus la fréquence d'une onde radio est élevée (5 GHz), plus elle peut transporter de données (vitesse), mais moins elle peut voyager loin ou traverser des obstacles denses. Les ondes 5 GHz rebondissent et sont absorbées par vos murs. Le 2.4 GHz, étant une fréquence plus basse, voyage plus loin et traverse facilement les murs, même s'il est plus lent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can a microwave interfere with my fiber optic internet connection?",
+    "output": "It absolutely cannot interfere with the fiber optic cable itself, because fiber uses light, not radio waves or electricity. However, the microwave *will* interfere with your Wi-Fi! If your router is sitting next to the microwave, the microwave's radiation (which operates at 2.4GHz) will completely drown out your 2.4GHz Wi-Fi signal while you are heating up your food. The internet coming into the house is fine, but the wireless broadcast is getting jammed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل من الآمن مشاركة رمز الاستجابة السريعة (QR Code) الخاص بالواي فاي مع ضيوفي؟",
+    "output": "نعم، هذا آمن تماماً وعملي جداً! رمز الاستجابة السريعة هو ببساطة طريقة رقمية لكتابة اسم الشبكة (SSID) وكلمة المرور دون الحاجة لإملائها عليهم. ومع ذلك، بمجرد أن يمسح الضيف الرمز، يصبح جهازه متصلاً بشبكتك المحلية. إذا كنت لا تثق بهم أو تخاف من الفيروسات الموجودة على هواتفهم، فالأفضل هو إنشاء 'شبكة ضيوف' (Guest Network) منفصلة وتوليد رمز QR خاص بها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma Smart TV est bien connectée au Wi-Fi, mais Netflix et YouTube disent 'Pas de connexion Internet'. Pourquoi ?",
+    "output": "C'est souvent un problème d'horloge, pas de réseau ! Les applications sécurisées comme Netflix vérifient les certificats de sécurité (SSL) des serveurs. Si la date et l'heure de votre téléviseur sont complètement déréglées (par exemple, bloquées en 2018 à cause d'une coupure de courant), les serveurs de Netflix rejetteront la connexion pour des raisons de sécurité. Allez dans les paramètres de la TV, réglez l'heure sur 'Automatique', et tout refonctionnera.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My PS5 says I have 'NAT Type 3 (Strict)'. I can't join my friends' voice chat. How do I fix this?",
+    "output": "NAT Type 3 means your router's firewall is blocking incoming communication from other players, treating it as a security threat. To fix this, you need to log into your router's admin panel and enable 'UPnP' (Universal Plug and Play), which lets the PS5 automatically open the ports it needs. Alternatively, you can assign a static IP to your PS5 and put it in your router's 'DMZ', bypassing the firewall entirely for that one device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بشراء نظام 'Mesh Wi-Fi' مكون من 3 قطع. هل أترك واي فاي المودم الأساسي يعمل أم أطفئه؟",
+    "output": "يجب عليك إطفاء الواي فاي في المودم الأساسي فوراً! إذا تركته يعمل، سيتداخل (يتشوش) لاسلكياً مع نظام הـ Mesh الجديد لأن كلاهما يبثان في نفس المكان. بالإضافة إلى ذلك، أجهزتك قد ترتبك وتتصل بالمودم القديم بدلاً من الشبكة الجديدة السريعة. ادخل لإعدادات المودم الأساسي، أوقف بث الـ (WLAN/Wi-Fi)، واترك أجهزة الـ Mesh تتولى مهمة التغطية اللاسلكية بالكامل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon navigateur affiche l'erreur 'DNS_PROBE_FINISHED_NXDOMAIN'. Qu'est-ce que ça veut dire ?",
+    "output": "Cette erreur signifie que l'annuaire de votre internet (le serveur DNS) n'a pas pu trouver l'adresse du site que vous cherchez. Soit le site web n'existe plus (ou a été mal tapé), soit le serveur DNS de votre opérateur est en panne. Pour contourner ce problème, vous pouvez changer les paramètres réseau de votre ordinateur et utiliser des serveurs DNS publics et fiables, comme ceux de Google (8.8.8.8) ou Cloudflare (1.1.1.1).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I found a cheap 'Ethernet Splitter' online. Can I use it to plug my Xbox and my PC into one wall port at the same time?",
+    "output": "No, a simple, cheap Ethernet 'splitter' will not work the way you want. Unlike a headphone splitter, you cannot just divide network data wires physically; the data packets will crash into each other. If you want to turn one Ethernet port into multiple ports, you need to buy an 'Ethernet Switch' (an unmanaged Gigabit switch costs about $15). It's a tiny smart device that acts as a traffic controller for both devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكن لفنيي الألياف البصرية إصلاح كابل زجاجي مقطوع تحت الأرض؟",
+    "output": "لا يتم 'ربط' الكابل كما نفعل مع الأسلاك النحاسية، بل يتم 'لحامه ضوئياً'! يستخدم الفنيون آلة دقيقة جداً ومكلفة تسمى (Fusion Splicer). تقوم الآلة بتنظيف أطراف الشعيرات الزجاجية المقطوعة، ثم تستخدم قوساً كهربائياً عالي الحرارة لصهر الزجاج ولحم الطرفين معاً بدقة ميكرومترية، بحيث يعود الضوء للمرور عبر الزجاج الملحوم دون أي تسريب أو فقدان للإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai des boîtiers CPL, mais ils refusent de se synchroniser. Pourtant ma maison est neuve !",
+    "output": "Si votre maison est grande ou neuve, vous avez peut-être une installation électrique 'triphasée'. Cela signifie qu'il y a trois circuits électriques distincts qui entrent dans votre maison. Si le boîtier CPL du salon est sur la phase 1, et que le boîtier de la chambre est sur la phase 2, ils ne pourront jamais communiquer entre eux car les fils ne se croisent pas ! Vous devrez faire appel à un électricien pour installer un 'coupleur de phase'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I daisy-chain three routers together to get internet in my barn?",
+    "output": "You can, but you must configure them correctly, otherwise you'll create a massive 'Triple NAT' nightmare! If you plug Router A into Router B into Router C, each one tries to act as the boss, handing out IPs and blocking traffic. To fix this, Router B and Router C must be put into 'Access Point (AP) Mode'. This turns off their routing brains and just makes them mindless Wi-Fi antennas for Router A.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لشبكة (VPN) أن تجعلني أشاهد محتوى نتفليكس الخاص بدولة أخرى دون أن يتم كشفي؟",
+    "output": "نظرياً نعم، الـ VPN يغير موقعك الجغرافي الافتراضي. ولكن نتفليكس تستخدم أنظمة معقدة جداً لاكتشاف وحظر الـ IPs التابعة لشركات الـ VPN. إذا اكتشفت نتفليكس أنك تستخدم VPN، فلن تحظر حسابك، لكنها ستخفي جميع الأفلام والمسلسلات وتظهر لك فقط المحتوى 'الأصلي' الذي تملكه نتفليكس حصرياً (Netflix Originals). لتجنب ذلك، تحتاج إلى مزود VPN يمتلك خوادم (Obfuscated) تتجاوز حظر نتفليكس.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'VDSL' par rapport à l'ADSL et à la fibre ?",
+    "output": "Le VDSL est la version 'boostée' de l'ADSL ! Il utilise les mêmes câbles en cuivre que le téléphone, mais avec des fréquences beaucoup plus hautes. Résultat : vous pouvez atteindre 50 à 100 Mbps (contre 20 Mbps max pour l'ADSL). Cependant, le VDSL est extrêmement sensible à la distance : il ne fonctionne à pleine vitesse que si vous habitez à moins d'un kilomètre du répartiteur. La fibre optique, elle, offre des vitesses de 1000 Mbps et ne souffre d'aucune perte liée à la distance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I just bought a new Wi-Fi 6E router, but my two-year-old iPhone doesn't see the new 6GHz network. Is the router broken?",
+    "output": "The router is perfectly fine! Your older iPhone literally lacks the physical hardware antenna required to 'see' or tune into the new 6GHz radio frequency. It’s like trying to listen to an FM radio station on an old AM radio. Only the newest devices (like the iPhone 15 Pro, newer Android flagships, and recent laptops) have the Wi-Fi 6E chips required to detect and connect to that exclusive 6GHz band.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لدي كاميرات مراقبة خارجية أود توصيلها بشبكة الواي فاي. هل هناك نصائح أمنية؟",
+    "output": "نعم، الأهم هو عدم وضع الكاميرات على شبكتك الأساسية! العديد من كاميرات الواي فاي الرخيصة تحتوي على ثغرات أمنية. إذا تم اختراقها، يمكن للمخترق استخدامها كجسر للوصول إلى حاسوبك الشخصي أو هاتفك المتصل بنفس الشبكة. أنشئ 'شبكة ضيوف' (Guest Wi-Fi) أو استخدم ميزة (VLAN) في الراوتر الخاص بك لربط الكاميرات وعزلها تماماً عن أجهزتك الشخصية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma carte réseau PC est bloquée à 100 Mbps ou si elle gère le Gigabit (1000 Mbps) ?",
+    "output": "Sur Windows, c'est très simple ! Faites un clic droit sur l'icône réseau en bas à droite, choisissez 'Ouvrir les paramètres réseau', puis 'Modifier les options de l'adaptateur'. Double-cliquez sur votre connexion Ethernet. Dans la fenêtre d'état qui s'ouvre, regardez la ligne 'Vitesse'. Si elle indique 100,0 Mbits/s, c'est que votre carte (ou votre câble !) est limité. Si elle indique 1,0 Gbits/s, vous êtes prêt pour la fibre Gigabit !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My ISP advertises 'Symmetrical' gigabit speeds. What does symmetrical actually mean for me?",
+    "output": "Historically, internet connections (like Cable or ADSL) are 'Asymmetrical'—meaning they give you a massive lane for downloading, but a tiny dirt path for uploading. Symmetrical means your Upload speed is exactly the same as your Download speed (e.g., 1000 Mbps Down AND 1000 Mbps Up). This is life-changing if you are a content creator uploading 4K videos to YouTube, streaming on Twitch, or working from home backing up huge files to cloud servers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني إخفاء جهاز المودم خلف التلفاز لتجميل مظهر الغرفة؟",
+    "output": "هذا أسوأ مكان يمكنك وضع المودم فيه! التلفاز الحديث عبارة عن لوح كبير من المعدن واللوحات الإلكترونية. إذا وضعت المودم خلفه، فإن التلفاز سيعمل كدرع ضخم (درع كهرومغناطيسي) يمتص ويحجب معظم إشارات الواي فاي قبل أن تصل إلى غرفتك. بالإضافة إلى أن الحرارة المنبعثة من التلفاز قد تؤدي إلى ارتفاع حرارة المودم وبطء أدائه. ضع المودم في مكان مرتفع ومفتوح دائماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I just bought a 'Mesh' system. Where is the best place to put the second node?",
+    "output": "Think of the second node as a relay runner. If you put it in the 'dead zone' where there is no signal, it has nothing to pass on. The sweet spot is **halfway** between your main router and the dead zone. It needs a strong connection to the base to give you a strong connection in the bedroom. Avoid placing nodes inside cabinets or behind metal appliances.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على سرعة كاملة في 'Speedtest' ولكن التحميل في المتصفح بطيء جداً؟",
+    "output": "هذا يعود لسببين: إما أن السيرفر الذي تحمل منه بعيد أو محدود السرعة، أو أن مزود الخدمة يعطي أولوية (Priority) لمواقع قياس السرعة ليظهر لك أن الخط سليم. جرب التحميل باستخدام برنامج **IDM**؛ لأنه يفتح عدة مسارات للتحميل في وقت واحد ويستغل كامل عرض النطاق الترددي المتاح لك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un câble Ethernet de 50 mètres sans perdre de débit ?",
+    "output": "Oui, sans aucun problème ! Les câbles Ethernet (Cat5e ou Cat6) sont conçus pour maintenir un débit maximal jusqu'à **100 mètres**. Contrairement au Wi-Fi qui s'affaiblit avec la distance et les murs, un câble de 50 mètres vous offrira exactement la même vitesse qu'un câble de 1 mètre. C'est la solution la plus fiable pour le gaming ou le télétravail.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Guest Network' feature for? Should I use it?",
+    "output": "Yes, you should! It creates a separate Wi-Fi bubble for visitors. This keeps your main network secure because guests can't access your private files, smart home cameras, or printer. It also prevents a virus on a friend's phone from jumping to your personal laptop. It's a digital 'airlock' for your home security.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 5G يستهلك بطارية الهاتف أسرع من الـ 4G؟",
+    "output": "نعم، حالياً نعم. لأن تقنية 5G تتطلب من الهاتف البحث عن ترددات أعلى وأكثر تعقيداً، كما أنها غالباً ما تدمج بين شبكتي 4G و 5G في وقت واحد (Non-Standalone). إذا كنت لا تحتاج لسرعات خيالية، فإن تثبيت الشبكة على **4G/LTE** في الإعدادات سيوفر لك حوالي 15-20% من عمر البطارية يومياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma connexion coupe à chaque fois que quelqu'un utilise l'ascenseur dans mon immeuble. Pourquoi ?",
+    "output": "C'est un problème d'interférences électromagnétiques. Le moteur de l'ascenseur génère un champ magnétique puissant qui peut perturber les câbles ADSL non blindés ou le Wi-Fi s'il est trop proche de la cage d'ascenseur. La solution est de passer à la **Fibre Optique**, qui utilise de la lumière et est totalement insensible aux perturbations électriques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can a hacker see my bank password if I use a VPN?",
+    "output": "Actually, it's the opposite. A VPN encrypts your traffic in a secure 'tunnel.' Even if a hacker is on the same public Wi-Fi as you, they will only see scrambled gibberice. However, a VPN only protects the 'road' to the bank. If you give your password to a fake 'phishing' website, the VPN can't save you. Security is about the road *and* the destination.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping' وما هي علاقته بسرعة الإنترنت؟",
+    "output": "السرعة هي 'كمية' البيانات التي تصلك، أما الـ **Ping** فهو 'سرعة الاستجابة'. تخيل أن السرعة هي شاحنة كبيرة تحمل بضائع، والـ Ping هو الوقت الذي تحتاجه الشاحنة لتبدأ بالتحرك بعد تلقي الأمر. في الألعاب، الـ Ping أهم من السرعة؛ فبينغ 20ms مع سرعة 10 ميغا أفضل بكثير من بينغ 150ms مع سرعة 100 ميغا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma Box chauffe énormément ?",
+    "output": "Une Box est un petit ordinateur qui travaille 24h/24. Si elle est enfermée dans un meuble TV sans aération ou posée sur un autre appareil chaud (décodeur, console), elle surchauffe. Cela provoque des ralentissements et des déconnexions. Posez-la verticalement si possible et assurez-vous que les grilles d'aération ne sont pas obstruées par de la poussière.",
+    "lang": "fr"
+  }
+]

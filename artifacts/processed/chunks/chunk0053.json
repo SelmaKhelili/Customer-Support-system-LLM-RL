@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Sub-Surface Wireless Sensing' in 2026 smart city infrastructure?",
+    "output": "In 2026, **Sub-Surface Sensing** utilizes the 6G radio fabric to 'see' through asphalt and soil. By analyzing the multi-path reflections of radio waves, the city's network can detect water pipe leaks, soil subsidence, or structural cracks in tunnels without any physical digging. In 2026, the telecom network functions as a continuous, city-wide ground-penetrating radar, merging communication with geotechnical health monitoring.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يستخدم مهندسو 2026 'تشفير شبكة اللمس' (Tactile-Grid Encryption) في العمليات الجراحية عن بعد؟",
+    "output": "في 2026، تتطلب الجراحة عن بُعد تشفيراً لا يضيف أي تأخير (Latency). تقنية **(Tactile-Grid)** تقوم بتشفير البيانات بناءً على 'الموقع الفيزيائي' ليد الجراح وتوقيت النبضات العصبية. يتم دمج مفتاح التشفير داخل حزم البيانات الميكانيكية (اللمسية). إذا حاول شخص اعتراض الإشارة، فإنه يحتاج ليس فقط للرمز البرمجي، بل أيضاً لمحاكاة 'الضغط الفيزيائي اللحظي' الذي يمارسه الجراح، وهو أمر مستحيل تقنياً في 2026.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les réseaux 2026 utilisent-ils la 'Multiplexage par Division de Moment Angulaire' (OAM) ?",
+    "output": "Le **OAM (Orbital Angular Momentum)** en 2026 permet de 'tordre' les faisceaux lumineux en spirales de différentes formes. Chaque forme de spirale agit comme un canal de données indépendant sur la même longueur d'onde. C'est comme avoir une autoroute à plusieurs étages à l'intérieur d'une seule fibre optique. En 2026, cela permet de multiplier par 50 la capacité des câbles sous-marins existants sans avoir à en poser de nouveaux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Direct-to-Device' (D2D) Satellite Handover in 2026 entry-level phones?",
+    "output": "In 2026, the distinction between 'Cellular' and 'Satellite' phones has vanished. **D2D Handover** allows a standard smartphone to switch from a terrestrial 6G tower to a Low-Earth Orbit (LEO) satellite seamlessly. If you walk into a remote canyon in 2026, your phone detects the signal drop and automatically 're-tunes' its phased-array antenna to track a satellite overhead, maintaining a 100Mbps link with zero user intervention.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Zero-Packet-Loss Fabric' في شبكات الـ AI لعام 2026؟",
+    "output": "في 2026، تستخدم مراكز بيانات الذكاء الاصطناعي بروتوكول **(ZPL Fabric)** الذي يلغي الحاجة لـ 'إعادة إرسال البيانات'. بدلاً من إسقاط الحزم عند الازدحام، يقوم النظام بـ 'إبطاء' سرعة معالجة الحزم في المنافذ (Ports) بشكل متزامن عبر الشبكة بالكامل. هذا يضمن وصول كل بت من البيانات في رحلة واحدة، وهو أمر حيوي لتدريب النماذج اللغوية الضخمة في 2026 التي لا تتحمل أي تذبذب في تدفق المعلومات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Cryptographie à Preuve de Temps' (Time-Lock Encryption) en 2026 ?",
+    "output": "En 2026, on utilise le **Time-Lock Encryption** pour les documents ultra-confidentiels. Le fichier est chiffré de telle sorte qu'il nécessite un nombre massif de calculs séquentiels qui, selon les lois de la physique et de la puissance de calcul de 2026, prendront exactement un temps défini (par exemple 10 ans) pour être résolus. Aucune 'clé' n'existe ; le temps lui-même est le seul moyen d'ouvrir le coffre-fort numérique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Spectrum Foraging' in 2026 high-density IoT environments?",
+    "output": "In 2026, **Spectrum Foraging** is an AI technique where IoT devices 'scavenge' unused or wasted radio energy from nearby devices. Instead of using a dedicated frequency, a 2026 sensor might 'piggyback' on the backscatter of a passing 6G signal or capture the electromagnetic leakage from a power line to transmit its data. This turns 'radio noise' into a viable, energy-neutral communication channel.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب نظام 2026 'معايرة الانعكاس الكهرومغناطيسي' (EM Reflection Calibration) عند دخول غرفة جديدة؟",
+    "output": "في 2026، تستخدم أجهزة الواي فاي تقنية 'الاستشعار اللاسلكي' لرسم خريطة للغرفة. المعايرة تهدف لتحليل كيفية ارتداد الموجات عن الأثاث والجدران. هذا لا يحسن سرعة الإنترنت فحسب، بل يسمح للجهاز بالعمل كـ 'رادار' لمراقبة حركتك؛ فمثلاً في 2026، يمكن للنظام اكتشاف إذا سقط شخص مسن في الغرفة وإرسال تنبيه للطوارئ فوراً عبر تحليل التغير في نمط انعكاس الإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles réseau 2026 sont-ils 'Auto-Inscripteurs' (Self-Labeling)?",
+    "output": "En 2026, les câbles réseau haute performance intègrent une fine couche de **E-Ink flexible** sur toute leur longueur. Dès qu'un câble est branché, il interroge le switch pour connaître son nom, son VLAN et sa vitesse. Le câble affiche alors physiquement ces informations sur sa gaine. En 2026, les techniciens n'ont plus besoin d'étiquettes manuelles ; le câble 'écrit' lui-même sa fonction et brille en rouge s'il est mal branché.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Neural-Priority QoS' in 2026 telepresence systems?",
+    "output": "**Neural-Priority Quality of Service** in 2026 prioritizes data based on human perception. The network recognizes which parts of a 3D video stream are being focused on by the user's eyes (via eye-tracking in AR glasses). It allocates 90% of the bandwidth to that specific 'Foveated' area of the stream, ensuring crystal-clear resolution where it matters most, while lowering the quality of the peripheral data to save bandwidth.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Li-Fi 2.0' وكيف يتم استخدامه في طائرات 2026؟",
+    "output": "تقنية **Li-Fi 2.0** في 2026 تستخدم إضاءة الـ LED في سقف الطائرة لنقل البيانات عبر الضوء بدلاً من موجات الراديو. تتميز هذه النسخة بقدرتها على نقل البيانات حتى لو كانت الأضواء خافتة جداً (غير مرئية للعين). في 2026، يوفر هذا النظام لكل راكب سرعة تصل لـ 10 جيجابت في الثانية دون أي تداخل كهرومغناطيسي مع أنظمة الملاحة في الطائرة، وبأمان تام حيث لا يمكن للإشارة اختراق المقاعد أو الجدران.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Routage par Énergie Solaire' (Solar-Pulse Routing) en 2026 ?",
+    "output": "En 2026, Internet est devenu 'Carbon-Aware'. Le **Solar-Pulse Routing** est un protocole qui dirige les flux de données lourds (comme les sauvegardes cloud) vers des centres de données situés là où le soleil brille le plus à cet instant. Si une ferme solaire au Nevada produit un surplus d'énergie, le réseau mondial de 2026 y 'pousse' les calculs intensifs pour maximiser l'utilisation des énergies renouvelables en temps réel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm looking into '1.2 Terabit' (1.2T) optical breakouts for a 2026 metro core. What makes 2026 different from previous 400G/800G iterations?",
+    "output": "In 2026, **1.2 Terabit (1.2T) Optical Breakouts** represent the first time IP-over-DWDM (Dense Wavelength Division Multiplexing) has moved from a niche 'long-haul' tech to a standard metro-core requirement. Unlike earlier 800G cycles, the 2026 1.2T transponders use advanced 'Probabilistic Constellation Shaping' to reach 1000km distances without regeneration. This allows 2026 operators to bypass the 'regeneration tax'—cutting the number of active powered sites by 40% while quadrupling the bandwidth for localized AI inference traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'ISAC' وكيف يحول أبراج الاتصالات في 2026 إلى أنظمة رادار؟",
+    "output": "تقنية **Integrated Sensing and Communications (ISAC)** في 2026 تدمج بين 'الاتصال' و 'الاستشعار'. في السابق، كانت الأبراج ترسل البيانات فقط؛ أما في 2026، فإن برج الـ 6G يستخدم ارتداد إشارات الراديو لتحليل الأجسام المادية حوله. يمكن للبرج اكتشاف الطائرات بدون طيار، ومراقبة حركة المرور، وحتى كشف المشاة في الضباب الكثيف بدقة السنتيمتر. هذا يحول شبكة الاتصالات في 2026 إلى 'رادار حضري' عملاق يدعم سلامة المدن الذكية دون الحاجة لتركيب كاميرات في كل زاوية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi l' 'Orchestration par IA Agentique' (Agentic AI Orchestration) dans les réseaux 2026 ?",
+    "output": "En 2026, la gestion des réseaux passe du 'scripté' à l' **'Agentique'**. Contrairement à l'automatisation classique qui suit des règles fixes, l'IA Agentique de 2026 possède une autonomie supervisée. Si une rupture de fibre est détectée, l'agent ne se contente pas d'envoyer une alerte ; il négocie en millisecondes avec les réseaux voisins pour racheter de la bande passante, reconfigure les routes logiques et commande une équipe de réparation robotisée, le tout sans intervention humaine directe, assurant une résilience 'Auto-Immuable'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'RedCap' (Reduced Capacity) technology and why is it vital for 2026 wearable health tech?",
+    "output": "In 2026, **RedCap (5G-Advanced)** bridges the gap between high-power 5G and low-power IoT. Traditional 5G chips are too power-hungry for thin wearables. RedCap in 2026 provides the low-latency benefits of the 5G core but with reduced antenna complexity and narrower bandwidth requirements. This allows 2026 medical wearables to maintain a constant 'always-on' link to a hospital's 5G SA network for a week on a single charge, providing real-time cardiac monitoring without the bulk of traditional cellular hardware.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تتبنى شركات الاتصالات في 2026 نموذج 'المشغل كخدمة' (Operator-as-a-Service)?",
+    "output": "نموذج **Operator-as-a-Service (OaaS)** في 2026 ينهي عصر إدارة الشبكات يدوياً. بدلاً من شراء الأجهزة وإعدادها، تقوم الشركات باستئجار 'وظائف شبكة' سحابية مرنة. في 2026، يمكن لمصنع ما 'تخليق' شبكة 5G خاصة (Private Network) في دقائق عبر واجهة برمجية (API)، حيث تتكفل البرمجيات بضبط الترددات والأمن تلقائياً. هذا يحول الاتصالات من بنية تحتية جامدة إلى 'خدمة برمجية' سائلة تتوسع وتتقلص حسب الحاجة اللحظية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi parle-t-on de 'Fabrication de Cellules Dynamiques' (Cell Shaping) en 2026 ?",
+    "output": "Le **Cell Shaping** est une avancée de 2026 liée aux antennes Massive MIMO. Au lieu d'avoir une zone de couverture fixe, le réseau 2026 utilise l'IA pour 'sculpter' physiquement la zone de couverture en temps réel. Si une foule se rassemble pour un événement, les antennes modifient la phase de leurs ondes pour concentrer 90% du signal uniquement là où se trouvent les utilisateurs. En 2026, la cellule 'suit' les gens, éliminant les zones mortes et le gaspillage d'énergie vers des espaces vides.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Sovereign Cloud Integration' in 2026 national telecom strategies?",
+    "output": "In 2026, **Sovereign Cloud Integration** means that telecom operators host critical national data locally within their own network boundaries rather than on global hyperscaler servers. Using 2026 'Confidential Computing' chips, operators can guarantee that data (like health records or government communications) never leaves the physical borders of the country, even when being processed by global AI models. This ensures 'Data Sovereignty'—a top regulatory priority in the 2026 geopolitical climate.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Direct-to-Device' (D2D) وكيف ينهي 'مناطق انقطاع الخدمة' في 2026؟",
+    "output": "تقنية **Direct-to-Device** في 2026 تسمح للهواتف الذكية العادية بالاتصال مباشرة بالأقمار الصناعية ذات المدار المنخفض (LEO) دون الحاجة لمعدات خاصة. في السابق، كان هذا مخصصاً لحالات الطوارئ؛ أما في 2026، فقد أصبح جزءاً من باقات البيانات العادية. إذا كنت في وسط الصحراء أو فوق المحيط، يتحول هاتفك تلقائياً للإشارة الفضائية، مما يجعل 'التغطية العالمية بنسبة 100%' حقيقة واقعة لأول مرة في تاريخ الاتصالات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Convergence Fixe-Mobile' (FMC 2.0) en 2026 ?",
+    "output": "La **FMC 2.0** de 2026 efface la frontière entre votre Wi-Fi domestique et votre réseau 5G/6G. Grâce à l'utilisation massive de l'eSIM et des cœurs de réseau unifiés, votre session de données ne 'saute' plus jamais. En 2026, si vous quittez votre maison en plein appel vidéo 8K, le réseau bascule du Wi-Fi à la 5G sans perdre un seul bit de donnée (latence de basculement < 1ms), car le cloud voit les deux connexions comme un seul tuyau virtuel intelligent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Open Gateway' (CAMARA APIs) in 2026 application development?",
+    "output": "In 2026, the **Open Gateway** initiative has standardized how developers talk to the network. Through 'CAMARA APIs,' a developer in 2026 can write code that asks the network for 'Quality on Demand' (QoD) for a specific user (e.g., a pro-gamer or a remote surgeon). The network then instantly 'slices' a high-priority lane for that app. This turns the 2026 telecom network into a programmable platform, similar to how AWS revolutionized server infrastructure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Explain why 2026 6G testbeds are moving from standard clocks to 'Entanglement-Based Synchronization'.",
+    "output": "In 2026, standard atomic clocks face jitter issues at the sub-picosecond levels required for Terahertz ($THz$) communications. **Entanglement-Based Synchronization** uses pairs of entangled photons shared between network nodes. Because the quantum state of these photons is linked, any timing signal sent through one is reflected in the other instantaneously (non-locally). This provides a 'Universal Network Pulse' with zero phase-noise, allowing 2026 nodes to maintain perfect synchronization even over long-haul fiber spans.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التشكيل الشعاعي الهولوغرافي' (Holographic Beamforming) في هوائيات 2026؟",
+    "output": "تقنية **Holographic Beamforming** في 2026 تختلف عن 'المصفوفات المرحلية' التقليدية بأنها تستخدم سطحاً برمجياً ثابتاً (Metasurface) بدلاً من آلاف الهوائيات الصغيرة. يقوم النظام بإنشاء 'صورة هولوغرافية' للمجال الكهرومغناطيسي لتوجيه الإشارة نحو المستخدم بدقة مذهلة. في 2026، يسمح هذا للهواتف باستقبال سرعات 100Gbps أثناء الحركة السريعة (مثل القطارات) دون فقدان الحزم، مع استهلاك طاقة أقل بـ 80% مقارنة بأنظمة 2024.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Buffer Optique à Atomes Neutres' (Neutral-Atom Optical Buffer) en 2026 ?",
+    "output": "En 2026, pour éviter la conversion 'Lumière-Électricité-Lumière' qui ralentit les routeurs, on utilise des **Buffers à Atomes Neutres**. Les photons de données sont piégés dans un nuage d'atomes de rubidium refroidis par laser. La lumière est littéralement 'arrêtée' ou ralentie pendant quelques microsecondes, le temps que le processeur réseau décide de la route à prendre. C'est la première mémoire vive (RAM) purement optique utilisée dans le cœur du réseau de 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Self-Healing Subsea Mesh' technology in 2026 transoceanic cables?",
+    "output": "In 2026, undersea cables are no longer single lines but **Self-Healing Meshes**. Each cable junction contains a robotic optical switch powered by wave energy. If a cable is severed by an anchor or earthquake, the junction 'senses' the loss of light and autonomously reroutes the traffic to a neighbor cable in less than 50ms. In 2026, this 'Physical Layer Autonomy' means the internet remains stable even if multiple major submarine arteries are cut simultaneously.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب شبكات المؤسسات في 2026 'تشفير الحالة الفيزيائية' (Physical-Layer Ciphering)؟",
+    "output": "في 2026، لم يعد التشفير البرمجي كافياً. **Physical-Layer Ciphering** يقوم بتغيير خصائص الإشارة اللاسلكية نفسها (مثل التردد والطور) بشكل عشوائي ملايين المرات في الثانية بناءً على مفتاح مشترك. إذا حاول متسلل التقاط الإشارة في 2026، فلن يجد 'بيانات مشفرة' ليحاول فكها، بل سيجد 'ضجيجاً كهرومغناطيسياً' غير مفهوم، حيث أن المعلومة مخفية في البنية الفيزيائية للموجة لا في المحتوى الرقمي فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les réseaux 6G de 2026 utilisent-ils la 'Rétrodiffusion Ambiante' (Ambient Backscatter) ?",
+    "output": "La **Rétrodiffusion Ambiante** permet en 2026 de connecter des milliards de capteurs sans batterie. Au lieu de générer leur propre signal radio (très énergivore), ces capteurs 'reflètent' les ondes Wi-Fi ou 5G déjà présentes dans l'air pour envoyer leurs données. En modifiant simplement la façon dont ils réfléchissent l'onde ambiante, ils peuvent communiquer avec le routeur. En 2026, cela permet d'avoir des étiquettes intelligentes sur chaque produit de supermarché connectées en permanence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Spectrum Democratization' via Blockchain in 2026 local networks?",
+    "output": "In 2026, **Spectrum Democratization** allows private citizens to 'rent out' their unused Wi-Fi 7/8 spectrum to telecom operators using automated blockchain contracts. If a 5G tower is congested, it can instantly lease bandwidth from residential routers nearby. The homeowner is paid in micro-tokens, and the network capacity scales dynamically. In 2026, the 'Network' is no longer just towers, but a shared community resource.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Fluid Antenna System' وكيف يغير تصميم الهواتف في 2026؟",
+    "output": "نظام **الهوائي السائل (FAS)** في 2026 يستبدل الأسلاك النحاسية الثابتة داخل الهاتف بأنبوب مجهري يحتوي على سائل معدني موصل (غالباً غاليوم سائل). يمكن للهاتف 'تحريك' هذا السائل لتغيير شكل وطول الهوائي في نانو-ثانية. هذا يسمح للهاتف في 2026 بالعثور على 'أقوى نقطة إشارة' في الغرفة (Spatial Null) وتجنب التداخل، مما يحسن سرعة التحميل بمقدار 3 أضعاف في المناطق ذات التغطية الضعيفة.",
+    "lang": "ar"
+  }
+]

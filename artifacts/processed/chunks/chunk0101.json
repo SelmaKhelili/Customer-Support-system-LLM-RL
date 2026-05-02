@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je desactiver l'IPv6 sur ma box ?",
+    "output": "C'est possible sur certains modèles, mais deconseillé. Internet passe progressivement au tout IPv6. Le desactiver peut causer des problemes de connexion avec certains services modernes (Xbox Live, Netflix, etc.).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi le 'Dynamic DNS' (DDNS) ?",
+    "output": "Le DDNS associe un nom de domaine (ex: monchezmoi.dyndns.org) à votre adresse IP changeante. Ainsi, meme si votre IP publique change, vous pouvez toujours retrouver votre maison à la meme adresse sur internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box fait du 'WiFi Intelligent', c'est bien ?",
+    "output": "Oui, cela fusionne les noms 2.4GHz et 5GHz. La box decide pour vous quelle frequence est la meilleure. C'est simple, mais les experts preferent souvent separer les deux noms pour garder un controle manuel total.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je brancher un Switch 'Manageable' sur ma box ?",
+    "output": "Oui, sans probleme. Cependant, assurez-vous de ne pas creer de 'Boucle Reseau' (Network Loop) en branchant deux cables entre le switch et la box, sauf si vous maitrisez le Spanning Tree Protocol (STP).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is my fiber speed testing much lower on my iPhone than on my PC?",
+    "output": "Mobile devices use smaller, power-efficient antennas and have stricter CPU throttling. To hit 800Mbps+ over WiFi, you need a high-end device with 160MHz channel support and a clear line of sight to the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the 'GEM Port' and 'T-CONT' on my fiber line?",
+    "output": "In GPON technology, GEM Ports (GPON Encapsulation Method) are virtual pipes for your data, and T-CONTs (Transmission Containers) manage the bandwidth allocation. They ensure your service quality remains stable even if the fiber branch is busy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I interpret the 'System Uptime' vs 'Link Uptime'?",
+    "output": "System Uptime shows how long the router has been powered on. Link Uptime shows how long the internet connection has been active. If Link Uptime is much shorter, it means your internet is dropping even if the power stays on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my router have two MAC addresses?",
+    "output": "One MAC address is for the WAN (the side facing the street/internet) and the other is for the LAN/WLAN (your home side). They are unique IDs so traffic is routed correctly between the outside world and your internal network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does my ISP use 'PCP' (Port Control Protocol)?",
+    "output": "If we use DS-Lite or CGNAT, we may support PCP. It allows your home router to request temporary port mappings directly from our main network core, which can help with gaming and P2P in shared-IP environments.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the 'RTS/CTS Threshold' setting for?",
+    "output": "Request to Send / Clear to Send is a 'handshake' to avoid collisions in busy WiFi environments. You should generally leave it at the default (2347) unless you have many hidden devices causing constant network retransmissions.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is my router vulnerable to the 'FragAttacks' WiFi flaw?",
+    "output": "No, we have released a firmware update that patches the fragmentation and aggregation vulnerabilities in the WiFi standard. Your device is protected as long as it is running the latest system version.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my traceroute show 'Private IPs' in the first two hops?",
+    "output": "The first hop is your home router. The second hop is often our internal network infrastructure (CGNAT gateway or local exchange). This is normal and doesn't necessarily mean you are being intercepted.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use 'SFP-Stick' ONTs with my third-party router?",
+    "output": "Some 'GPON-on-a-stick' modules work, but they are difficult to configure. You must clone the PLOAM password or SN of your original ONT for it to authenticate with our OLT. It is not officially supported and is for advanced users only.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my 'Upload' speed much lower than 'Download' on my speed test?",
+    "output": "If you are not on a symmetric plan, our network configuration prioritizes download bandwidth (for streaming/browsing) over upload. This is a business decision to manage total network capacity efficiently.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my 5G phone sometimes test slower than my old 4G phone? It's really frustrating!",
+    "output": "It can definitely be frustrating! This often happens due to a technology called Dynamic Spectrum Sharing (DSS). To roll out 5G quickly, carriers overlap 5G signals on existing 4G frequency bands. If the tower is congested with 4G users, your 5G phone has to share that limited bandwidth, which combined with the processing overhead of 5G, can sometimes result in slower speeds than a dedicated 4G connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما الفرق الحقيقي بين أجهزة Mesh Wi-Fi ومقويات الإشارة التقليدية (Extenders)؟ ولماذا الـ Mesh أغلى؟",
+    "output": "مقويات الإشارة التقليدية تلتقط شبكة الواي فاي وتعيد بثها كشبكة جديدة، مما يقلص السرعة للنصف ويجبر هاتفك على التبديل اليدوي بين الشبكتين. أما نظام Mesh فهو عبارة عن عقد (Nodes) تتواصل مع بعضها ببروتوكول ذكي لتكوين شبكة واحدة موحدة. هو أغلى لأنه يملك قناة راديو مخصصة (Backhaul) للتواصل بين العقد دون التأثير على سرعة أجهزتك، ويوفر انتقالاً سلساً (Roaming) لهاتفك أثناء تنقلك في المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai la fibre 1 Gbps, mais sur mon PC en Wi-Fi je ne depasse jamais 300 Mbps. Pourquoi mon routeur 'AX3000' ment-il sur la boite ?",
+    "output": "C'est une confusion tres courante ! Le chiffre '3000' sur la boite est une vitesse theorique cumulee. Il additionne la vitesse maximale de la bande 2.4 GHz et de la bande 5 GHz dans des conditions parfaites de laboratoire. Dans la vraie vie, votre PC ne se connecte qu'a une seule bande a la fois. Avec les murs, les interferences et le chiffrement, atteindre 300 a 500 Mbps en Wi-Fi est en fait un excellent resultat.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I setup Port Forwarding for my game server, but my friends still can't connect. My ISP says I have a CGNAT. What is that?",
+    "output": "Carrier-Grade NAT (CGNAT) means your ISP isn't giving your house a unique public IP address. Instead, you and hundreds of other customers are sharing a single public IP, like employees sharing a single company phone number with extensions. Because you don't control the 'main' router at the ISP level, any Port Forwarding rules you set on your home router are ignored. You'd need to request a Static IP from your ISP or use a tunneling service like Ngrok.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينقطع صوتي في مكالمات الواتساب (VoIP) لثوانٍ معدودة بينما يستمر تشغيل فيديو يوتيوب دون أي تقطيع على نفس الشبكة؟",
+    "output": "يوتيوب يستخدم بروتوكول TCP الذي يقوم بتحميل (Buffer) ثوانٍ أو دقائق من الفيديو مسبقاً، فإذا تذبذبت الشبكة، يواصل تشغيل ما تم تحميله دون أن تلاحظ. أما مكالمات الواتساب فتستخدم بروتوكول UDP الذي ينقل الصوت في الوقت الفعلي (Real-time) دون تخزين مسبق لتجنب التأخير الزمني. لذلك، أي فقدان صغير للبيانات (Packet Loss) في الشبكة سيؤدي إلى انقطاع الصوت فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce utile d'acheter un cable Ethernet Cat 7 ou Cat 8 pour mon PC gaming a la maison ?",
+    "output": "Honnêtement, non. Les cables Cat 7 et Cat 8 sont concus pour les centres de donnees avec des serveurs fonctionnant a 40 Gbps sur de courtes distances, et necessitent une mise a la terre specifique. Pour un reseau domestique avec une box internet a 1 ou 2 Gbps, un cable Cat 5e ou Cat 6 est largement suffisant, beaucoup moins cher, plus flexible et vous donnera exactement le meme ping de 1 ms.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "If I change my DNS from my ISP's default to Google's (8.8.8.8) or Cloudflare's (1.1.1.1), will it increase my internet download speed?",
+    "output": "No, it won't increase your download bandwidth. DNS is just the internet's phonebook; it translates names like 'google.com' into IP addresses. Changing to Cloudflare might make the *initial loading time* of a webpage feel snappier because the lookup is milliseconds faster, but once the download starts (like fetching a 10GB game update), it will download at the exact same speed your ISP provides.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أرى خيار 'Band Steering' في إعدادات الراوتر الخاص بي. هل يجب أن أتركه مفعلاً أم أفصل شبكة 2.4 عن 5 جيجاهرتز؟",
+    "output": "ميزة Band Steering تدمج الترددين تحت اسم (SSID) واحد، ويقوم الراوتر بنقل هاتفك بينهما بذكاء. هذا مريح للمستخدم العادي. ولكن إذا كانت لديك أجهزة منزلية ذكية قديمة (مثل المصابيح الذكية) التي تدعم 2.4 فقط، فقد تواجه مشاكل في الاتصال. كمستخدم متقدم، يُفضل غالباً فصلهما وتسمية كل شبكة بشكل مختلف لضمان اتصال حاسوبك الدائم بتردد 5 الأسرع وعدم قيام الراوتر بنقله للتردد الأبطأ بالخطأ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Lorsque je fais un 'Traceroute', certains sauts (hops) au milieu affichent 'Request Timed Out' ou des etoiles (*), mais j'atteins quand meme le site web. Pourquoi ?",
+    "output": "C'est tout a fait normal. Les routeurs intermediaires sur Internet sont concus et optimises pour transferer rapidement des paquets de donnees d'un point A a un point B. Pour economiser leurs ressources CPU et se proteger contre les attaques DDoS, les administrateurs reseau configurent souvent ces routeurs pour qu'ils ignorent ou bloquent les requetes ICMP (ping/traceroute) directes. Le routeur fait son travail de routage, mais refuse juste de vous repondre poliment.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have an active Power over Ethernet (PoE) switch. Will it fry my non-PoE laptop or TV if I accidentally plug it in?",
+    "output": "Don't worry, it won't fry your devices. Standard Active PoE (802.3af/at/bt) includes a handshake protocol. Before the switch sends any high voltage down the cable, it sends a tiny, harmless test current to check if the device on the other end is asking for power. Since your laptop won't respond to this handshake, the switch simply acts as a normal data port and sends zero power.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة جودة الخدمة (QoS) وهل تفعيلها سيحل مشكلة الـ Ping المرتفع أثناء لعب أونلاين؟",
+    "output": "إذا كان الـ Ping يرتفع فقط عندما يقوم شخص آخر في المنزل بالتحميل أو مشاهدة نتفليكس (ما يُعرف بـ Bufferbloat)، فإن تفعيل QoS سيحل المشكلة بالتأكيد؛ حيث سيقوم بتخصيص مسار أولوية لبيانات الألعاب الخفيفة لتتجاوز طابور التحميل الثقيل. أما إذا كان الـ Ping مرتفعاً دائماً حتى وأنت وحدك على الشبكة، فالمشكلة تكمن في مزود الخدمة أو المسافة الجغرافية لسيرفر اللعبة، ولن تفيد الـ QoS في هذه الحالة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les adresses IPv6 sont-elles si longues et compliquees, et mon reseau local en a-t-il vraiment besoin ?",
+    "output": "L'IPv4 (comme 192.168.1.1) n'offrait que 4 milliards d'adresses, ce qui est epuise. L'IPv6 utilise 128 bits (lettres et chiffres) pour offrir 340 undecillions d'adresses, assez pour que chaque atome sur Terre ait son IP. Pour un reseau local domestique, vous n'en avez pas strictement besoin car le NAT d'IPv4 fonctionne tres bien. Cependant, l'IPv6 supprime le besoin de NAT, ce qui simplifie le routage et ameliore legerement la connectivite peer-to-peer (comme les consoles de jeux).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my phone say 'VoLTE' during calls, and what happens if I turn it off?",
+    "output": "VoLTE stands for Voice over LTE. Before VoLTE, your phone used 4G for fast internet, but had to drop down to older 3G or 2G networks just to make a standard phone call, meaning you couldn't browse the web while talking. VoLTE routes your call as high-quality data packets over the 4G network. If you turn it off, your calls will sound muffled, take longer to connect, and your internet will drop during calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بتفعيل تصفية عناوين (MAC Address Filtering) في الراوتر كحماية إضافية، هل شبكتي الآن آمنة من الاختراق؟",
+    "output": "تصفية الـ MAC جيدة لمنع الأطفال من الاتصال بأجهزة معينة، لكنها لا توفر حماية حقيقية ضد المخترقين. أي شخص لديه خبرة بسيطة ويستخدم برامج مراقبة الشبكات اللاسلكية يمكنه رؤية عناوين الـ MAC الخاصة بالأجهزة المتصلة براوترك (حتى لو كانت الشبكة مشفرة)، ومن ثم يمكنه 'تزييف' (Spoofing) عنوان MAC الخاص بجهازه ليطابق جهازك، وسيتجاوز التصفية بسهولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon FAI utilise la technologie FTTH, mais mon ami a du FTTLa. Quelle est la difference en termes de performances ?",
+    "output": "Le FTTH (Fiber To The Home) signifie que le cable en fibre optique arrive directement jusqu'a la prise de votre salon. C'est la fibre 100% pure, offrant des vitesses symetriques (upload = download) et un ping ultra-faible. Le FTTLa (Fiber To The Last Amplifier) emmene la fibre jusqu'a une armoire dans votre rue, puis utilise l'ancien cable coaxial en cuivre TV pour finir le trajet. Le FTTLa est rapide en telechargement, mais l'upload est souvent tres limite.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I bend a fiber optic patch cable sharply around a 90-degree corner in my living room?",
+    "output": "You should avoid sharp 90-degree bends! Inside the cable is a delicate glass core. If you bend it beyond its 'minimum bend radius' (usually about the size of a standard coffee cup), the light pulses inside will start leaking through the glass cladding (attenuation), causing packet loss and speed drops. If bent too sharply, the glass core will physically snap, permanently ruining the cable.",
+    "lang": "en"
+  }
+]

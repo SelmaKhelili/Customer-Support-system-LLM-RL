@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment configurer le 'Port Forwarding' pour héberger un serveur Minecraft ?",
+    "output": "Entrez dans les paramètres NAT de votre routeur, créez une règle pour rediriger le port 25565 (TCP/UDP) vers l'adresse IP locale de votre ordinateur de jeu.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'APN Type' setting on mobile phones and when should I use 'dun'?",
+    "output": "APN Type defines the data connection's purpose (default, mms, etc.). The 'dun' type is specifically used to tell the carrier that the data is being used for tethering or a mobile hotspot.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تؤثر الرطوبة العالية على جودة إشارة الألياف البصرية؟",
+    "output": "لا، الألياف البصرية تعتمد على الضوء ولا تتأثر بالرطوبة أو التداخل الكهرومغناطيسي، مما يجعلها أكثر استقراراً من الكابلات النحاسية في الظروف الجوية المختلفة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon smartphone chauffe-t-il énormément lorsque j'utilise la 5G ?",
+    "output": "La 5G traite une quantité massive de données et utilise des fréquences plus hautes, ce qui demande plus d'énergie au modem et au processeur, générant ainsi plus de chaleur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I configure 'MAC Address Randomization' for privacy on public Wi-Fi?",
+    "output": "This is usually enabled by default on modern iOS and Android versions. In your Wi-Fi settings for a specific network, ensure 'Private Wi-Fi Address' or 'Randomized MAC' is toggled on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'خدمة التجوال' لبيانات الجوال فقط بدون المكالمات؟",
+    "output": "لا توجد طريقة لفصل الخدمة من الشبكة، ولكن يمكنك من إعدادات هاتفك تفعيل 'تجوال البيانات' وتعطيل 'استقبال المكالمات' أو تفعيل وضع 'الرد التلقائي' للمكالمات الواردة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre un ONT et un SFP pour la fibre ?",
+    "output": "L'ONT est un boîtier externe qui convertit le signal optique en Ethernet. Le SFP est un petit module que l'on insère directement dans un routeur compatible pour éliminer le besoin d'un boîtier externe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set up a 'Timed Access' rule on my router to block internet after 10 PM?",
+    "output": "Navigate to 'Access Control' or 'Parental Controls'. Select the target device, set the schedule for 'Deny', and choose the time range (e.g., 22:00 to 06:00).",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية استرجاع رقمي الذي تم إلغاؤه بسبب عدم الشحن.",
+    "output": "إذا لم يتجاوز الإلغاء فترة معينة (عادة 30-90 يوماً)، يمكنك زيارة الفرع لطلب استعادة الرقم وتفعيله مرة أخرى بعد دفع الرسوم المطلوبة وتحديث بياناتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je forcer ma box à utiliser uniquement la bande de fréquence 5GHz ?",
+    "output": "Oui, désactivez le 'Smart Wi-Fi' ou 'Band Steering' dans les réglages. Vous pourrez alors nommer les réseaux 2.4GHz et 5GHz différemment et ne connecter vos appareils qu'au 5GHz.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Fragmentation' and how does it impact VoIP calls?",
+    "output": "Fragmentation happens when data packets are larger than the MTU size and must be split. For VoIP, this causes delays and 'robotic' voices because the packets arrive out of order or late.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خدمة 'الرسائل النصية الترويجية' مرة أخرى بعد حظرها؟",
+    "output": "يمكنك إعادة استقبال الرسائل الترويجية بإرسال كلمة 'استمرار' أو 'START' إلى الرقم 900، وستبدأ العروض والرسائل بالوصول إليك مجدداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment vérifier l'atténuation de ma ligne fibre (exprimée en dB) ?",
+    "output": "Cette information est disponible dans l'interface de votre ONT ou box, sous 'Informations Optiques'. Une valeur entre -15 et -25 dBm est signe d'une excellente connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find the 'Default Gateway' using a Mac terminal?",
+    "output": "Open the Terminal app and type 'netstat -nr | grep default'. The IP address listed next to 'default' is your router's local IP address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'تغطية الواي فاي الذكية' التي تقدمونها؟",
+    "output": "هي خدمة تتضمن تركيب أجهزة تقوية بنظام 'المش' (Mesh) لضمان وصول إشارة قوية لكل ركن في منزلك مع إدارة ذكية للأجهزة المتصلة لضمان أفضل سرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I need to set up an 'IPsec Tunnel' for a remote office. What is the difference between 'Main Mode' and 'Aggressive Mode'?",
+    "output": "Main Mode is more secure as it hides the identities of the connecting parties by encrypting them during the handshake, but it requires three exchanges. Aggressive Mode is faster (only two exchanges) but transmits identities in clear text, making it less secure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'خاصية حماية التطبيقات' من استهلاك البيانات الزائد؟",
+    "output": "يمكنك استخدام ميزة 'توفير البيانات' في إعدادات الأندرويد، حيث تمنع التطبيقات من استخدام البيانات في الخلفية إلا إذا منحتها إذناً خاصاً بذلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon routeur est compatible avec la technologie 'OFDMA' ?",
+    "output": "L'OFDMA est une caractéristique clé du Wi-Fi 6 (802.11ax). Si votre routeur porte le logo Wi-Fi 6, il utilise cette technologie pour diviser les canaux et servir plusieurs appareils simultanément sans latence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'BSS Coloring' feature in Wi-Fi 6?",
+    "output": "BSS Coloring adds a 'color' tag to wireless frames, allowing your router to ignore signals from neighboring networks on the same channel, effectively reducing interference in crowded apartment buildings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية إعداد 'نقطة وصول' (Access Point) باستخدام راوتر قديم.",
+    "output": "قم بتعطيل خيار DHCP في الراوتر القديم، وقم بتغيير عنوان الـ IP الخاص به ليكون مختلفاً عن الراوتر الأساسي، ثم قم بتوصيله عبر كابل إيثرنت من منفذ LAN إلى LAN.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion fibre est-elle limitée à 100 Mbps alors que j'ai souscrit à 1 Gbps ?",
+    "output": "Cela vient souvent d'un câble Ethernet de catégorie 5 (limité à 100 Mbps) ou d'un port réseau sur votre ordinateur qui n'est pas compatible 'Gigabit Ethernet'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I configure 'Static NAT' for a specific server on my network?",
+    "output": "In the NAT configuration of your firewall, create a one-to-one mapping between a dedicated public IP address and the internal private IP address of your server.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ 'Ping' والـ 'Jitter' في أداء الألعاب؟",
+    "output": "الـ Ping هو زمن وصول البيانات، بينما الـ Jitter هو التذبذب في هذا الزمن. إذا كان الـ Jitter عالياً، ستواجه تقطيعاً مفاجئاً حتى لو كان الـ Ping منخفضاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer le 'Roaming' sur mon forfait sans avoir de frais de surprise ?",
+    "output": "Souscrivez à un 'Pass Voyage' avant votre départ. Une fois sur place, le téléphone se connectera aux réseaux partenaires inclus dans votre pass sans facturation à la minute.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Load Balancing' in a dual-WAN router setup?",
+    "output": "Load balancing distributes internet traffic across two separate ISP connections simultaneously to prevent congestion and provide higher overall bandwidth for the network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير قناة الواي فاي لتجنب التداخل مع الجيران؟",
+    "output": "ادخل إلى إعدادات الراوتر، ابحث عن قسم 'Wireless' أو 'Wi-Fi'، وقم بتغيير القناة من 'Auto' إلى قناة ثابتة (مثل 1 أو 6 أو 11) للنطاق 2.4 جيجاهرتز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser une antenne externe pour améliorer ma réception 5G ?",
+    "output": "Oui, si votre routeur 5G possède des ports SMA ou TS-9, vous pouvez brancher une antenne MIMO externe sur votre toit pour capter un signal plus fort et plus stable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find the 'Public IP' of my connection using the Linux command line?",
+    "output": "You can use the command 'curl ifconfig.me' or 'wget -qO- https://ipecho.net/plain'. This will return the external IP address assigned to your router by your ISP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تفعيل ميزة 'المكالمات عبر الواي فاي' (Wi-Fi Calling) في جهازي الآيفون.",
+    "output": "انتقل إلى الإعدادات > الهاتف > مكالمات Wi-Fi، وقم بتفعيل الخيار. ستتمكن من إجراء المكالمات عبر أي شبكة واي فاي عند ضعف إشارة الجوال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer un 'Virtual Server' sur mon routeur pour accéder à ma caméra IP ?",
+    "output": "Allez dans 'Forwarding' > 'Virtual Servers', ajoutez le port utilisé par votre caméra (ex: 8080) et l'adresse IP locale de celle-ci, puis sauvegardez.",
+    "lang": "fr"
+  }
+]

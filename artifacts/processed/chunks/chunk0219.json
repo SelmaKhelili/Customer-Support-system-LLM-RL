@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "العميل يقول إن الموقع يظهر باللغة الإنجليزية رغم أنه اختار العربية.",
+    "output": "هذا خلل في 'تفضيلات الكوكيز' (Cookie Preferences) أو الـ 'Localization Cache'. اطلب من العميل مسح ملفات تعريف الارتباط للمتصفح. برمجياً، قد يكون السبب هو تجاوز إعدادات المتصفح الافتراضية للغة المختارة في الموقع، ويحتاج المبرمج لضبط 'أولوية اللغة'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment gérer un bug de 'Prix Erroné' (ex: un iPhone à 1€) ?",
+    "output": "C'est une situation critique. 1. Suspendez immédiatement la vente du produit. 2. Consultez les conditions générales de vente (CGV) : souvent, une erreur de prix manifeste permet d'annuler la commande. 3. Communiquez honnêtement avec les clients en expliquant l'erreur technique et offrez un geste commercial pour éviter un bad buzz.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Concurrency Control' in a high-traffic support ticketing system?",
+    "output": "It's a feature that prevents two agents from replying to the same customer at the same time (often called 'Agent Collision'). A 'collision detection' bug happens when this lock fails, leading to the customer receiving two different (and potentially conflicting) answers from two different agents.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا أفعل إذا اكتشف العميل ثغرة تسمح له برؤية طلبات عملاء آخرين؟",
+    "output": "هذا خلل أمني كارثي يسمى 'IDOR' (Insecure Direct Object Reference). يجب فوراً: 1. تعطيل الوصول لصفحة الطلبات مؤقتاً. 2. إبلاغ فريق الأمن السيبراني فوراً. 3. عدم مشاركة تفاصيل الثغرة مع أي جهة خارجية حتى يتم سدها برمجياً لضمان حماية بيانات العملاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les images de mes produits ne s'affichent pas dans le suivi de commande ?",
+    "output": "C'est souvent un bug lié au 'CDN' (Content Delivery Network) ou à un certificat SSL expiré sur le serveur d'images. Si le lien de l'image est en 'http' alors que le site est en 'https', le navigateur bloque l'affichage pour des raisons de sécurité (Mixed Content bug).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I troubleshoot a bug where the 'Track My Order' button works on Desktop but not on Mobile?",
+    "output": "This is a 'Responsive Design' or 'CSS Overlay' bug. Sometimes an invisible element (like a transparent banner or a chat widget) covers the button on smaller screens, making it unclickable. Engineers can find this by using 'Inspect Element' in a mobile emulator to see which layer is blocking the 'Click Event'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm seeing 'Internal Server Error (500)' when I click 'Confirm Return'. Is my return processed?",
+    "output": "A 500 error is a generic 'catch-all' for a server-side crash. It means the request reached the server, but the server encountered an unexpected condition. Your return is likely not processed. Before trying again, check your email for a confirmation; if none arrived, the database transaction likely failed or rolled back. Report this as a 'Backend Exception' to support.",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل يشتكي أن نظام التتبع يظهر له خريطة لمدينة أخرى تماماً، ما السبب؟",
+    "output": "هذا خلل في 'تنسيق البيانات' (Data Mapping). غالباً ما يحدث عندما يتم إدخال رقم تتبع (Tracking Number) قديم أُعيد استخدامه من قبل شركة الشحن، أو بسبب خطأ في ربط خطوط العرض والطول (GPS Coordinates) داخل واجهة برمجة التطبيقات (API). يتطلب الأمر 'تحديث يدوياً' لمصدر البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment gérer un bug de 'Double Notification' (le client reçoit 10 SMS pour la même commande) ?",
+    "output": "C'est un bug de 'Boucle Infinie' ou de 'Retry Logic'. Si le serveur de SMS ne renvoie pas un accusé de réception (ACK) assez vite, votre système croit que l'envoi a échoué et réessaie indéfiniment. Les développeurs doivent vérifier les 'Idempotency Keys' pour s'assurer qu'une action n'est exécutée qu'une seule fois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Address Normalization' and how does it prevent shipping bugs?",
+    "output": "Normalization is the process of converting a user's messy input (e.g., 'St. vs Street') into a standard format recognized by carriers. Without it, the 'Order Sync' bug occurs where the warehouse system rejects the order because the format doesn't match their database, leading to unfulfilled orders stuck in 'Pending' status.",
+    "lang": "en"
+  },
+  {
+    "instruction": "واجه العميل مشكلة 'تداخل الحسابات'؛ يرى سلة تسوق لعميل آخر عند تسجيل الدخول.",
+    "output": "هذا خلل أمني خطير يتعلق بـ 'إدارة الجلسات' (Session Management) أو الـ 'Caching'. يحدث غالباً عند استخدام خادم وسيط (Proxy) يقوم بتخزين الصفحات بشكل خاطئ. يجب إبلاغ الفريق التقني فوراً لتفريغ الـ (CDN Cache) ومنع تسرب بيانات الخصوصية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un 'Deadlock' dans une base de données de support client ?",
+    "output": "Un deadlock survient quand deux processus (ex: un agent qui met à jour un statut et un système automatique qui clôture le ticket) s'attendent mutuellement pour verrouiller la même donnée. Résultat : le système 'gèle' et la mise à jour ne se fait jamais. C'est un bug de performance qui nécessite une optimisation des requêtes SQL.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I report a bug where the 'Estimated Delivery' date is in the past?",
+    "output": "This is a 'Logic Bug' in the date calculation script. It often happens when the system doesn't account for weekends, holidays, or time zone differences (UTC vs Local). Capture the 'Order Creation Date' and the 'Erroneous Delivery Date' to help developers find the flaw in the mathematical formula.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'Out of Stock' رغم أن المنتج متاح في الصفحة الرئيسية؟",
+    "output": "هذا 'خلل في التزامن' (Inventory Desync) بين صفحة العرض (Front-end) وقاعدة بيانات المخزون (Back-end). قد يكون المنتج متاحاً في مستودع بعيد لا يشحن لمنطقتك، لكن النظام فشل في توضيح ذلك، مما تسبب في ارتباك العميل. يجب تحديث 'مخزون المستودعات الإقليمي'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon chatbot répond-il 'Désolé, je ne comprends pas' à chaque fois qu'un client donne son numéro de commande ?",
+    "output": "C'est probablement un bug de 'Regex' (Expression Régulière). Si le format des numéros de commande a changé (ex: de 6 à 8 chiffres) mais que le bot n'a pas été mis à jour pour reconnaître ce nouveau format, il rejettera toutes les saisies valides. Il faut ajuster les filtres de reconnaissance de texte du bot.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Graceful Degradation' in a support portal during a server crash?",
+    "output": "It is a design strategy where, if a major bug occurs (like the tracking map failing), the system disables the map but still shows the raw tracking text. This ensures the customer can still get their information instead of seeing a completely broken page or a white screen of death.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm receiving a 'CORS Error' when trying to view my digital invoice. What does that mean?",
+    "output": "A CORS (Cross-Origin Resource Sharing) error is a security bug where your browser blocks a request because the invoice is hosted on a different domain than the support portal. This happens if the developers forgot to 'whitelist' the support site on the invoice server. To fix it, the tech team needs to update the 'Access-Control-Allow-Origin' headers on the server side.",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل يقول إن الموقع يطلب منه 'تسجيل الدخول' مراراً وتكراراً في حلقة مفرغة.",
+    "output": "هذا الخلل يسمى 'Infinite Redirect Loop'. يحدث عادةً بسبب تضارب في ملفات تعريف الارتباط (Cookies) أو ضبط خاطئ لبروتوكول HTTPS. اطلب من العميل مسح الـ Cache أو تجربة متصفح آخر. تقنياً، قد يكون السبب هو توجيه الخادم للمستخدم لصفحة تسجيل الدخول بينما يعتقد النظام أنه سجل دخوله بالفعل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment expliquer à un client que son paiement est 'En attente' (Pending) à cause d'un bug de communication ?",
+    "output": "Expliquez que c'est une 'désynchronisation' entre la banque et votre site. L'argent a été autorisé par la banque, mais le signal de confirmation n'est pas encore parvenu à votre système de commande. Conseillez au client de ne pas repasser commande pour éviter un double débit et assurez-lui que le statut sera mis à jour manuellement sous 24h.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'API Polling' and why is it making my tracking page slow?",
+    "output": "Polling is when your browser constantly asks the server 'Is there an update?' every few seconds. If thousands of users do this at once, it creates a 'Bottleneck' bug that slows down the entire site. A better solution for the dev team is using 'WebSockets' or 'Push Notifications' to send updates only when the status actually changes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "واجهت مشكلة في 'تطبيق الجوال'؛ الخريطة تظهر باللون الأسود تماماً.",
+    "output": "هذا خلل في 'مفتاح واجهة الخريطة' (API Key). إما أن المفتاح انتهت صلاحيته، أو أن التطبيق فشل في تحميل المكتبة البرمجية بسبب ضعف الاتصال. كحل مؤقت، اطلب من العميل استخدام 'نسخة الويب' من المتصفح، وقم بإبلاغ المطورين بوجود مشكلة في 'Map Rendering'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une 'Regression Visuelle' dans une interface de support ?",
+    "output": "C'est un bug où une mise à jour change l'apparence du site sans le vouloir (ex: le bouton 'Suivre mon colis' devient minuscule ou illisible). Même si la fonction marche toujours, le client ne la trouve plus. Le support doit envoyer une capture d'écran aux designers pour corriger le CSS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I handle a bug where the 'Search' bar returns zero results for valid order IDs?",
+    "output": "This is a 'Search Indexing' bug. The database contains the order, but the search engine (like Elasticsearch) hasn't indexed it yet. Ask the customer to wait 15 minutes, or provide them with a direct link. Internally, engineers may need to 'Reindex' the database to fix the visibility of new orders.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Payload' ولماذا يطلبه المبرمجون عند فحص مشكلة تتبع الطلب؟",
+    "output": "الـ Payload هو 'محتوى البيانات' الفعلي الذي تم إرساله من جهاز العميل إلى الخادم. إذا كان هناك خلل، فقد يكون الـ Payload يحتوي على معلومات ناقصة أو خاطئة (مثل رقم طلب بصيغة نصية بينما يتوقعه الخادم كرقماً)، مما يسبب فشل العملية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le statut de ma commande est-il passé de 'Livré' à 'En préparation' sans raison ?",
+    "output": "C'est un bug de 'Race Condition' dans l'ordre de traitement des messages. Si le message 'En préparation' est arrivé avec du retard après le message 'Livré', le système a écrasé le statut final par un ancien. Le support doit corriger le statut manuellement et le dev doit implémenter un 'Timestamp validation'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Horizontal Scaling' and how does it prevent support site crashes during a sale?",
+    "output": "Horizontal scaling means adding more servers to handle a surge in traffic (like during Black Friday). If the system only has 'Vertical Scaling' (one big server), a bug in a single process can crash everything. With horizontal scaling, if one server fails, the others keep the 'Where is my order?' page running smoothly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm seeing a 'Captcha loop' where I solve the puzzle but it keeps asking for more. Is this a bug?",
+    "output": "This is often a 'Browser Fingerprinting' or 'VPN' conflict. The system flags your connection as suspicious and fails to validate the success token. To fix this, try disabling your VPN or clearing your browser's 'Local Storage'. If it affects many users, it's a bug in the Captcha API integration that requires the dev team to adjust the 'Risk Score' threshold.",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل يشتكي أن خانة 'الرمز البريدي' لا تقبل أكثر من 5 أرقام رغم أن رمزه مكون من 7.",
+    "output": "هذا خلل في 'قواعد التحقق' (Validation Rules). يبدو أن النظام مبرمج على معايير دولة معينة فقط. يجب على الفريق التقني تحديث 'Regex' الخاص بحقل الرمز البريدي ليدعم المعايير الدولية (International Zip Codes) لضمان قدرة جميع العملاء على إتمام الشراء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment gérer un bug de 'Notification Push' envoyée à la mauvaise personne ?",
+    "output": "C'est un problème grave de 'Mapping de Token'. Le jeton de notification d'un ancien utilisateur est resté associé à l'ID d'un nouvel utilisateur dans la base de données. Il faut immédiatement invalider les tokens de session et demander aux développeurs de nettoyer la table des 'Device Tokens' pour éviter toute fuite de données privées.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Partial Cache Invalidation' and why did my order status not update after I refreshed?",
+    "output": "When a status changes, the system should clear the specific 'Cache' for that order. If a bug occurs in the 'Cache Invalidation' logic, your browser keeps loading the old 'In Progress' version from a CDN or local server instead of the new 'Shipped' status from the database. A 'Hard Refresh' (Ctrl+F5) usually bypasses this.",
+    "lang": "en"
+  }
+]

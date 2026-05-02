@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What does '5G UC' mean on my phone screen?",
+    "output": "'5G UC' stands for 5G Ultra Capacity. It means you are connected to our mid-band or high-band 5G network, which delivers the fastest possible download speeds—perfect for streaming or downloading large files.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change the billing address on my account?",
+    "output": "You can update your billing address by logging into your online profile and going to 'Account Settings'. Keep in mind, this only changes where paper bills are sent, not your physical service address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to add my teenager to my plan. Do they get unlimited data?",
+    "output": "Yes! When you add a new line to your family plan, they receive the same unlimited data benefits as your primary line. Plus, adding a line usually reduces the average cost per line on your bill.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is there a grace period if I can't pay my bill on the due date?",
+    "output": "We offer a standard 5-day grace period before any late fees are applied. If you need more time, I can help you set up a 'Payment Arrangement' today to delay your payment without service interruption.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does my unlimited plan cover roaming in Canada and Mexico?",
+    "output": "Yes, our current unlimited plans include free roaming in North America. You get unlimited talk, text, and 5GB of high-speed data per month in Canada and Mexico, followed by unlimited basic speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I separate my phone line from my ex-spouse's account?",
+    "output": "You will need to perform a 'Transfer of Billing Responsibility'. Your ex-spouse must authorize the release of your number, and then you can assume liability and create a new account in your name.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My child accidentally bought a $10 data pass. Can you refund it?",
+    "output": "I see that purchase was made just an hour ago. As a one-time courtesy, I will reverse the $10 charge. To prevent this in the future, I can disable in-app purchases on their specific line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I read the data usage graph on my bill?",
+    "output": "The graph shows data consumed during your billing cycle. Blue bars represent peak hours, while grey bars are off-peak. Remember, Wi-Fi usage at home does not count toward this cellular data graph.",
+    "lang": "en"
+  },
+  {
+    "instruction": "There is a $9.99 charge for 'Premium SMS' on my bill. What is this?",
+    "output": "Premium SMS charges are from third-party services, like trivia games or horoscope subscriptions, that you may have accidentally opted into. I will cancel the subscription now and block all future third-party billing on your account.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I set a spending limit so my son doesn't buy extra data?",
+    "output": "Absolutely. Through our Family Control portal, you can set a strict $0 spending limit on his line. This will completely block him from purchasing data passes or international calling minutes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My organization is a non-profit. Are we tax-exempt?",
+    "output": "Yes, 501(c)(3) organizations can be tax-exempt. Please email your state tax exemption certificate to our business support team, and they will remove the applicable taxes from all future billing statements.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How much does it cost to fix a spliced fiber line in my yard?",
+    "output": "If the line was accidentally cut by you or a landscaper, there is typically a $99 dispatch fee to re-splice and bury the cable. I can schedule a technician to get that fixed for you right away.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Where should I put the router in my 3-story house?",
+    "output": "For the best coverage, place the router in a central location on the middle floor, elevated off the ground. Avoid putting it in the basement or hiding it behind large appliances or fish tanks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do different speed test sites give me different results?",
+    "output": "Speed tests use different servers located in different cities. A server closer to you will show faster speeds and lower ping. For the most accurate test of your line, use the speed test built directly into our router app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between Wi-Fi 6E and Wi-Fi 7?",
+    "output": "Wi-Fi 6E introduced the new 6GHz band to reduce congestion. Wi-Fi 7 takes it further by allowing devices to connect to multiple bands (2.4, 5, and 6GHz) simultaneously, drastically reducing latency and increasing top speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I run a home server. How do I request a static IP?",
+    "output": "We offer static IP blocks for our residential power-user plans for an additional $10/month. Would you like me to add a single static IPv4 address to your account today?",
+    "lang": "en"
+  },
+  {
+    "instruction": "The coax cable outside looks chewed by a rat.",
+    "output": "Rodents love chewing on the PVC coating of cables! Exposed shielding will let moisture in and ruin your signal. I will dispatch a field technician to replace the outdoor drop line at no cost to you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Will an unmanaged switch slow down my home theater?",
+    "output": "Not at all! A Gigabit unmanaged switch is extremely efficient and has plenty of backplane capacity. It's the perfect way to wire your TV, console, and soundbar to a single Ethernet wall port.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I install ExpressVPN directly onto your rented router?",
+    "output": "Our provided gateway routers are locked down for security and stability, so they do not support third-party VPN installations. You will need to use your own compatible router if you want network-wide VPN coverage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My VoIP work phone keeps dropping calls. IT said to disable SIP ALG.",
+    "output": "SIP ALG is a router feature that inspects voice traffic, but it often corrupts modern encrypted VoIP packets. I can log into your router remotely and disable SIP ALG right now to fix your work phone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My speed test is 500Mbps, but Twitch keeps buffering.",
+    "output": "This sounds like a 'peering' issue. While your connection to our local hub is fast, the specific route from our network to Twitch's servers might be congested. Changing your DNS or using a VPN often bypasses this congestion.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I return my leased modem if I bought my own?",
+    "output": "Once you've activated your own modem, simply bring our leased modem and its power cord to any local UPS Store. They will scan it and ship it back to us for free, instantly removing the rental fee from your bill.",
+    "lang": "en"
+  },
+  {
+    "instruction": "All the lights on my modem are green, but I have no internet.",
+    "output": "If the lights are green, the physical line is healthy. The issue is likely a frozen DHCP lease in your router or a DNS failure. Let's reboot the router first. If that fails, I will refresh your IP profile from here.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is the WPS button on my router a security risk?",
+    "output": "While WPS is convenient for quick connections, the PIN method of WPS does have known vulnerabilities to brute-force attacks. If you are security-conscious, you can disable WPS entirely in the router's admin panel.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I bought a Mesh system. Do I plug it into your router?",
+    "output": "Yes, plug the main mesh node into port 1 of our router. However, to prevent IP conflicts (Double NAT), we need to put our router into 'Bridge Mode'. Let me know when it's plugged in, and I'll configure it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My router keeps rebooting exactly every 10 minutes.",
+    "output": "A continuous, timed reboot loop usually indicates a failing power supply adapter or a corrupted firmware update trying to install and failing. Let's process a warranty replacement to get you a healthy unit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does the gateway router support Power over Ethernet (PoE)?",
+    "output": "No, our standard residential gateways do not provide PoE out. If you have PoE security cameras or access points, you will need to purchase a separate PoE switch or use individual PoE injectors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between rebooting and factory resetting?",
+    "output": "Rebooting (unplugging for 10 seconds) just clears the temporary memory and fixes minor glitches. Factory resetting (holding the pinhole button) erases all your passwords and custom settings, returning it to how it left the factory.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up a guest network for my Airbnb guests?",
+    "output": "You can enable the 'Guest Wi-Fi' feature easily through our app. It creates a separate network name and password, allowing your guests to browse the web safely without accessing your private home computers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I manually upgrade my router's firmware?",
+    "output": "We manage the firmware updates on our leased equipment automatically from our end to ensure network compatibility. If you believe you are missing a crucial security patch, I can push an update command to your router now.",
+    "lang": "en"
+  }
+]

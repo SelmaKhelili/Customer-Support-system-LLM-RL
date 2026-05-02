@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا تطلب مني شركة الاتصالات 'فتح الـ API' لاستخدام باقة الألعاب؟",
+    "output": "هذا جزء من مبادرة **Open Gateway** العالمية في 2026. بفتح الـ API (مثل Camara)، تسمح للعبة بالتواصل مباشرة مع الشبكة لطلب 'جودة حسب الطلب' (QoD). الشبكة ستعطيك أولوية قصوى لخفض البينغ (Ping) أثناء اللعب فقط، ثم تعود للوضع العادي عند الانتهاء لتوفير بياناتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la différence entre la '5G' et la '5G-Advanced' sur mon nouveau forfait ?",
+    "output": "La **5G-Advanced** (ou 5.5G) est la mise à jour majeure de 2026. Elle apporte trois choses : une précision de localisation au centimètre près (utile pour les drones), une consommation de batterie réduite de 20% grâce à une gestion intelligente du signal, et le support massif des objets **RedCap** (montres et capteurs) pour qu'ils restent connectés sans s'épuiser.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My router has a 'Sovereign Cloud' mode. Should I enable it?",
+    "output": "Yes, if you value privacy. In 2026, **Sovereign Cloud** ensures that your smart home data (cameras, voice assistants) is processed locally or in data centers within your own country's legal jurisdiction. It prevents your personal data from being sent to foreign servers where privacy laws might be weaker or non-existent.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام نظارات الواقع المعزز (AR) على شبكة الـ 4G؟",
+    "output": "نظرياً نعم، لكن التجربة ستكون سيئة جداً. نظارات AR في 2026 تحتاج لـ 'زمن استجابة' فائق السرعة (أقل من 10ms) لكي لا تشعر بالدوار. شبكة **5G Standalone** هي الوحيدة القادرة على توفير هذا الاستقرار. الـ 4G سيسبب 'تقطيعاً' في الصورة يفسد واقعية التجربة تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion internet est-elle 'auto-réparée' pendant la nuit ?",
+    "output": "C'est l'IA de maintenance prédictive. En 2026, les réseaux sont **'Self-Healing'**. Si l'algorithme détecte une baisse de signal ou un voisin qui fait des interférences, il change automatiquement vos fréquences ou réinitialise votre port à 3h du matin pour que vous ayez une ligne parfaite au réveil. C'est totalement invisible pour vous.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'RedCap' and why is my smartwatch using it?",
+    "output": "RedCap stands for **Reduced Capacity**. It's a special version of 5G designed for 2026 wearables. Instead of trying to provide 1Gbps speeds (which a watch doesn't need), it provides a steady, low-power 10-50Mbps connection. This allows your watch to stay connected to 5G for weeks on a single charge instead of just a few days.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Edge AI' ولماذا يجعل المساعد الصوتي أسرع؟",
+    "output": "في 2026، لم يعد المساعد الصوتي يرسل كلامك إلى سيرفرات بعيدة. الـ **Edge AI** يعني أن 'المعالجة' تتم في أقرب نقطة لك (مثل كبينة الهاتف في شارعك). هذا يقلل وقت الرد من ثانية كاملة إلى أجزاء من الثانية، مما يجعل الحوار مع الذكاء الاصطناعي يبدو طبيعياً وكأنك تحدث بشراً بجانبك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai un port '2.5G' sur ma nouvelle Box. Puis-je utiliser un vieux câble Cat5 ?",
+    "output": "C'est déconseillé. Un vieux câble Cat5 est limité à 100 Mbps. Pour profiter d'un port **2.5 Gbps** (standard en 2026), vous devez utiliser au minimum un câble **Cat5e** (pour de courtes distances) ou idéalement un **Cat6**. Sinon, votre connexion sera bridée à une vitesse 25 fois inférieure à ce que votre Box peut offrir.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Network Slicing' and can I buy a 'Gaming Slice'?",
+    "output": "Yes! In 2026, operators use **Network Slicing** to divide a single 5G tower into virtual lanes. You can subscribe to a 'Gaming Slice' that guarantees you 10ms latency even if the rest of the network is congested by people watching 8K video. It’s like a VIP toll lane on a crowded highway specifically for your data packets.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب مني الشركة تفعيل 'IPv6' بدلاً من 'IPv4'؟",
+    "output": "لأن عناوين IPv4 لم تعد تكفي لمليارات أجهزة المنزل الذكي في 2026. الـ **IPv6** لا يوفر فقط مساحة أجهزة غير محدودة، بل إنه أسرع لأنه يلغي الحاجة لعملية (NAT) التي يقوم بها الراوتر. هذا يحسن أداء الألعاب الجماعية واتصالات الفيديو بشكل ملحوظ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que la 6G est déjà disponible en 2026 ?",
+    "output": "Non, pas encore pour le public. En 2026, nous sommes dans la phase des **premiers prototypes et tests en laboratoire**. La 6G est prévue pour 2030. Cependant, les technologies comme l'**ISAC** (détection d'objets par ondes radio) commencent déjà à être intégrées dans la 5G-Advanced pour préparer le terrain.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I see '5G-Advanced' in my carrier's plan for 2026. Is this just a marketing gimmick for 6G?",
+    "output": "Not at all. **5G-Advanced** (technically 3GPP Release 18) is the bridge to 6G. In 2026, its biggest benefit is 'Smarter Power Saving.' It uses AI to predict when your phone doesn't need a high-speed data pipe and puts the modem into a deep-sleep mode for milliseconds at a time, extending your battery life by about 20% compared to standard 5G. It also adds 'centimeter-level' location accuracy for indoor navigation.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'التصحيح الذاتي' (Self-Healing) التي تروج لها شركات الإنترنت في 2026؟",
+    "output": "هذه الميزة تعتمد على **الذكاء الاصطناعي الوكيل (Agentic AI)**. في 2026، لم يعد المودم ينتظر منك الاتصال بالدعم؛ بل يقوم النظام بمراقبة جودة الإشارة باستمرار. إذا اكتشف تداخلاً من جارك أو عطلاً في الكبينة، يقوم 'الوكيل الذكي' بإعادة برمجة القنوات أو تحويل مسار بياناتك تلقائياً في أجزاء من الثانية دون أن تشعر بأي انقطاع في البث.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon nouveau PC Wi-Fi 7 affiche-t-il une vitesse de 46 Gbps théorique ?",
+    "output": "C'est grâce à la combinaison de trois technologies clés du Wi-Fi 7 (802.11be) en 2026 : les canaux ultra-larges de **320 MHz**, la modulation **4096-QAM** qui densifie les données, et surtout le **MLO (Multi-Link Operation)**. Le MLO permet à votre PC d'utiliser simultanément les bandes 2.4, 5 et 6 GHz. C'est comme si votre ordinateur fusionnait trois autoroutes en une seule pour supprimer tout ralentissement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Direct-to-Device' (D2D) satellite service and do I need a satellite phone?",
+    "output": "In 2026, you don't need special hardware. **Direct-to-Device** allows your standard smartphone to connect directly to Low Earth Orbit (LEO) satellites (like Starlink or AST SpaceMobile). It’s designed for 'Always-On' connectivity; if you hike into a canyon with no towers, your phone automatically switches to satellite to send texts or emergency alerts. It’s the end of 'dead zones' for basic messaging.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل فعلاً يمكن لبرج الـ 6G أن يعمل كـ 'رادار' للكشف عن الأشياء في 2026؟",
+    "output": "نعم، هذه تقنية تسمى **ISAC (Integrated Sensing and Communications)** وهي أحد أعمدة أبحاث 6G في 2026. البرج لا يرسل إشارات بيانات فقط، بل يحلل 'ارتداد' الموجات ليعرف بوجود أجسام مثل السيارات أو الطائرات المسيرة أو حتى سقوط شخص في منزله. هذا يوفر حماية أمنية ورعاية صحية دون الحاجة لتركيب كاميرات خصوصية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Network Slicing' et puis-je acheter une 'tranche' pour mon télétravail ?",
+    "output": "Oui, c'est l'une des grandes nouveautés commerciales de 2026. Le **Network Slicing** permet à l'opérateur de découper virtuellement son antenne 5G. Vous pouvez souscrire à une 'tranche télétravail' qui garantit une priorité absolue et une latence de 10 ms pour vos appels Zoom, même si tout votre quartier sature le réseau en regardant des vidéos 8K. C'est une garantie de performance logicielle sur une infrastructure physique partagée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Preamble Puncturing' and why is it important for crowded apartments?",
+    "output": "Think of a wide 320MHz Wi-Fi channel as a 16-lane highway. In the past, if a neighbor's old router caused interference on just one lane, the whole highway would slow down. In 2026, Wi-Fi 7 uses **Preamble Puncturing** to 'punch a hole' around that specific interference, keeping the other 15 lanes running at full speed. It’s the ultimate fix for high-density living where everyone has Wi-Fi.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما الفرق بين شريحة الـ eSIM العادية وتقنية 'eSIM Me-to-Me' الجديدة؟",
+    "output": "تقنية **eSIM Me-to-Me** هي معيار 2026 الذي يسمح بنقل الشريحة من هاتفك القديم إلى الجديد بلمسة واحدة عبر البلوتوث أو السحابة. لم تعد بحاجة لزيارة فرع الشركة أو مسح كود QR معقد؛ الهاتفان يتحدثان معاً ويتم نقل 'هوية المشترك' بشكل مشفر وآمن في ثوانٍ معدودة، تماماً مثل نقل الصور.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon entreprise déploie le 'Zero Trust Architecture'. Pourquoi est-ce lié au réseau 5G ?",
+    "output": "En 2026, la 5G SA (Standalone) intègre nativement le **Zero Trust**. Contrairement au Wi-Fi classique où être 'connecté' donne souvent trop d'accès, la 5G de 2026 vérifie l'identité, la santé de l'appareil et la localisation à chaque paquet de données. C'est une sécurité granulaire qui empêche un pirate d'utiliser un appareil volé pour accéder au cœur du réseau de l'entreprise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does 'L4S' stand for in my video calling app settings?",
+    "output": "L4S stands for **Low Latency, Low Loss, Scalable throughput**. It is a networking standard that became mainstream in 2026 to kill 'Lag.' Instead of your video freezing when the network gets busy, L4S tells the server to instantly adjust the data flow in real-time. This keeps the motion perfectly fluid, even if the image quality drops slightly, preventing those frustrating 3-second freezes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تتوجه شركات الاتصال لاستخدام 'الألياف الهوائية' (Aerial Fiber) في 2026؟",
+    "output": "لأنها أسرع وأرخص في النشر بنسبة 40%. بدلاً من حفر الخنادق وإغلاق الشوارع، يتم تمديد كابلات الألياف البصرية على أعمدة الكهرباء الموجودة مسبقاً باستخدام موصلات 'Plug-and-Play' جاهزة. هذا سمح لسرعات الـ **10 جيجابت (XGS-PON)** بالوصول للمناطق الضاحية والريفية التي كان من المستحيل وصول الألياف إليها سابقاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que la 5G RedCap est utile pour ma montre connectée en 2026 ?",
+    "output": "Absolument. Le **RedCap** (Reduced Capacity) est une version 'allégée' de la 5G. Au lieu de vider votre batterie pour chercher des débits de 1 Gbps dont une montre n'a pas besoin, le RedCap offre une connexion stable de 20-50 Mbps avec une consommation d'énergie infime. Cela permet à votre montre 2026 de rester connectée au réseau mobile pendant plusieurs jours sans recharge.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I found a 'Matter-over-Thread' setting on my router. What does this change for my smart home?",
+    "output": "In 2026, this is the gold standard. **Matter** is the language your devices speak, and **Thread** is the low-power mesh network they use to talk. Because your router acts as a 'Thread Border Router,' your light bulbs and sensors don't need a separate bridge or hub anymore. Everything responds instantly, works offline, and consumes almost zero battery.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Edge AI' ولماذا يجعل المساعد الصوتي في منزلي يستجيب فوراً؟",
+    "output": "في 2026، تتم معالجة الأوامر الصوتية عبر **Edge AI**، أي في أقرب نقطة جغرافية لك (مثل سيرفر صغير في الحي) بدلاً من إرسالها لسيرفرات عالمية بعيدة. هذا يقلل وقت الاستجابة من ثانية كاملة إلى أقل من 50 ميلي ثانية، مما يجعل الحوار مع الذكاء الاصطناعي يبدو طبيعياً ولحظياً دون أي تأخير 'Loading'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les opérateurs parlent-ils de 'API Camara' en 2026 ?",
+    "output": "L'**API Camara** (via GSMA Open Gateway) est une révolution qui permet aux développeurs d'applications de 'parler' directement au réseau. Par exemple, une application de banque peut utiliser l'API pour vérifier instantanément la localisation de votre SIM afin d'autoriser un paiement, ou une application de jeu peut demander au réseau de baisser votre 'Ping' pour une session compétitive. Le réseau devient un logiciel programmable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I just got fiber internet. Do I still need to buy a modem, or just a router?",
+    "output": "With true fiber optic internet, you actually don't use a traditional 'modem' at all! Modems translate analog signals (from phone or cable lines) into digital data. Fiber uses light, which is already digital. Your ISP will install an 'ONT' (Optical Network Terminal) on your wall to convert the light pulses into electrical data. All you need to buy is a standard wireless router to plug into that ONT.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ترتفع حرارة هاتفي بشكل كبير عندما أقوم بتشغيل نقطة اتصال الواي فاي (Hotspot)؟",
+    "output": "هذا أمر طبيعي تماماً ولا يدعو للقلق. عند تشغيل الـ Hotspot، يقوم هاتفك بوظيفتين شاقّتين في نفس الوقت: الأولى هي الاتصال ببرج الجوال (4G/5G) لاستقبال الإنترنت، والثانية هي تحويل شريحة الواي فاي الداخلية إلى جهاز بث (راوتر) لإرسال الإشارة للأجهزة الأخرى. هذا الجهد المزدوج يجعل المعالج وبطاقات الشبكة تعمل بأقصى طاقة، مما يولد حرارة عالية ويستنزف البطارية بسرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le bouton 'WPS' sur ma box ? Est-ce que je dois l'utiliser ?",
+    "output": "Le WPS (Wi-Fi Protected Setup) est un bouton physique qui permet de connecter un appareil (comme une imprimante) à votre Wi-Fi sans avoir à taper le long mot de passe. Vous appuyez sur le bouton de la box, puis sur celui de l'appareil, et ils se synchronisent. C'est très pratique et sécurisé si vous utilisez le bouton physique. En revanche, désactivez absolument la fonction 'WPS par code PIN' dans les paramètres de la box, car elle est très vulnérable aux piratages.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can a gaming VPN actually increase my download speeds if I'm being throttled?",
+    "output": "Yes, but only in one very specific scenario! If your Internet Service Provider (ISP) is actively 'throttling' (intentionally slowing down) specific types of traffic, like torrents or large game downloads from Steam, a VPN encrypts your traffic. Because the ISP can no longer see *what* you are downloading, their automated systems can't throttle it, allowing you to bypass the restriction and get your full speed back.",
+    "lang": "en"
+  }
+]

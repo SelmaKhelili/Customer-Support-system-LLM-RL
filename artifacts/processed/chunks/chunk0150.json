@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I force close an unresponsive app on my phone?",
+    "output": "To force close: 1. On phones without a home button: Swipe up from the bottom of the screen and pause in the middle to open the app switcher. 2. Find the frozen app. 3. Swipe the app's preview card straight up and off the screen to close it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I just landed in Germany and have no signal on my phone.",
+    "output": "Welcome to Germany! Please restart your phone first. If you still have no signal, go to your cellular settings and ensure 'Data Roaming' is toggled on, and try manually selecting 'Telekom' or 'Vodafone' from the network list.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I check how much high-speed hotspot data I have left?",
+    "output": "You can check your remaining hotspot allowance instantly by dialing *123# and pressing call. Alternatively, you can view the live data tracker on the home screen of our mobile app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is there a way to roll over my unused data to next month?",
+    "output": "If you are on our 'Flex Prepaid' plan, your unused data automatically rolls over for one billing cycle. However, on our standard unlimited plans, there is no data rollover since your standard data is already unlimited.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone says I've used 50GB, but your app says 40GB.",
+    "output": "Your phone's internal tracker measures all data since you last reset it, while our app only measures data used in your current 30-day billing cycle. Our app's tracker is the one used for your billing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use my mobile data on a cruise ship?",
+    "output": "Cruise ship cellular networks are satellite-based and very expensive, usually not covered by standard roaming passes. We strongly recommend keeping your phone in Airplane Mode and purchasing the ship's Wi-Fi package instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why am I only getting 3G speeds in the countryside?",
+    "output": "Rural areas often rely on lower-frequency bands that reach further but have lower capacity, sometimes displaying as 3G or LTE depending on tower distance. We are actively expanding our 5G rural footprint this year.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to block my number from showing up on caller ID for one call.",
+    "output": "You can easily hide your caller ID for a single call by dialing *67 before typing the phone number you wish to reach. Your number will appear as 'Private' to the receiver.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up a custom ringback tone for people calling me?",
+    "output": "Ringback tones have been phased out of our network as of last year due to declining usage and to optimize network resources for HD Voice calling. Callers will now hear the standard ringing sound.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My iPhone says 'Call Failed' every time I try to dial out.",
+    "output": "This can happen if your carrier settings are out of date. Please connect to Wi-Fi, go to Settings > General > About, and wait 10 seconds. If a carrier update pops up, install it and try calling again.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I have two phone numbers on the same phone?",
+    "output": "Yes! If your phone supports Dual SIM (a physical SIM and an eSIM), we can activate a second line on the eSIM. This is perfect for keeping your work and personal calls separate on one device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is HD Voice and does it cost extra?",
+    "output": "HD Voice is a free, built-in feature that uses VoLTE (Voice over LTE) to make calls sound crystal clear, reducing background noise. It is automatically enabled as long as you have 4G/5G coverage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am hard of hearing. Do you offer TTY services?",
+    "output": "Absolutely. Our network fully supports Teletypewriter (TTY) devices. You can enable TTY in your phone's accessibility settings. We also support Real-Time Text (RTT) for seamless text-based conversations during a voice call.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I factory reset my Samsung Galaxy before selling it?",
+    "output": "Go to Settings > General Management > Reset > Factory Data Reset. Make sure you back up your photos first and log out of your Google and Samsung accounts so the new owner isn't locked out.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you offer screen protectors with a lifetime warranty?",
+    "output": "Yes, we sell premium tempered glass protectors for $40. If it ever cracks, you can bring your phone to any of our retail stores, and we will install a brand-new one for free.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone is getting extremely hot when I charge it.",
+    "output": "A little warmth is normal, especially if you are using it while fast-charging. However, if it's too hot to hold, unplug it immediately. It could be a faulty cable or a swollen battery. Let's check your warranty status.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I trade in a phone with a cracked screen?",
+    "output": "Yes, we accept phones with cracked screens for trade-in! The trade-in value will be lower than a phone in perfect condition, but we can still apply that value toward your new device upgrade.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between AppleCare and your carrier insurance?",
+    "output": "AppleCare+ focuses on hardware repair directly through Apple. Our carrier insurance covers hardware repairs but also includes coverage for loss and theft, meaning we will ship you a replacement if you lose your phone entirely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I received an empty box when my new phone was delivered.",
+    "output": "I am so sorry! This indicates theft during transit. Please keep the box and all packaging materials. I am immediately opening an investigation with the courier and processing a replacement phone to be shipped overnight.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up autopay with my credit card?",
+    "output": "You can enroll in AutoPay via the mobile app under the 'Billing' tab. Please note that to get the $10/month AutoPay discount, you must link a checking account or debit card, not a credit card.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I lost my job and cannot pay my bill this month.",
+    "output": "I am very sorry to hear that. We want to keep you connected during this time. I can apply a 'Hardship Deferral' to your account, which pauses your service suspensions and waives late fees for 30 days.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why was my partial payment rejected?",
+    "output": "If your account is already past due or in a suspended state, the system requires the full past-due balance to restore service. Partial payments are only accepted before the suspension occurs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I pay my bill using cryptocurrency?",
+    "output": "At this time, we only accept payments via credit/debit card, bank account routing, Apple Pay, and Google Pay. We do not currently support payments via Bitcoin or other cryptocurrencies.",
+    "lang": "en"
+  },
+  {
+    "instruction": "There is a $5 charge for a paper bill. How do I remove it?",
+    "output": "That fee is to cover printing and postage. I can remove that charge going forward by switching your account to Paperless Billing. You will receive an email PDF each month instead. Shall I update that?",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is this 'Regulatory Cost Recovery Fee' on my receipt?",
+    "output": "This fee helps recover costs associated with complying with federal, state, and local regulations. It is not a government tax, but a standard carrier surcharge applied proportionally to all subscriber lines.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to authorize my daughter to make changes to my account.",
+    "output": "I can easily add her as an 'Authorized User'. This will allow her to upgrade phones, change plans, and troubleshoot with us. She will just need to provide your account PIN when she calls in.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I update my email address on file?",
+    "output": "You can update your contact email right from the profile section of the mobile app. For security, we will send a verification link to the new email before making the change official.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am moving to an area where you don't have coverage.",
+    "output": "I'm sad to see you go! If you are moving outside our coverage footprint, we can waive your final contract termination fees. We just need proof of your new address, like a utility bill, to process the waiver.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I combine my account with my fiancée's account?",
+    "output": "Congratulations! We can merge your accounts through a process called 'Consolidation'. One of you will need to accept billing responsibility for the other's lines. It takes just a few minutes over the phone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I pause my service while I am deployed overseas?",
+    "output": "Thank you for your service! Yes, you can place your account on 'Military Suspension' for up to 39 months. You will not be billed during this time, and your phone number will be waiting for you when you return.",
+    "lang": "en"
+  }
+]

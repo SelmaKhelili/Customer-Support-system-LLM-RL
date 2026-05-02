@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is the difference between 'Hard Reset' and 'Soft Reset' on a modem?",
+    "output": "A soft reset reboots the device without changing settings. A hard reset (factory reset) wipes all configurations, including passwords and Wi-Fi names, returning it to original settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط خطي هاتف أرضي معاً لزيادة سرعة الإنترنت؟",
+    "output": "نعم، عبر تقنية تسمى 'Bonding'؛ تتطلب راوتر خاصاً واشتراكاً يدعم هذه الخدمة لدمج خطي ADSL/VDSL في اتصال واحد أسرع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je désactiver le SSID (nom du réseau) pour cacher mon Wi-Fi ?",
+    "output": "Oui, décochez 'Broadcast SSID' dans les paramètres. Le réseau sera invisible, mais vous devrez entrer le nom manuellement sur chaque appareil pour vous connecter.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check my data usage if the mobile app is not working?",
+    "output": "You can usually dial a USSD code like *100# or *160# (depending on your carrier) to receive a text message with your remaining balance and data usage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني طلب تعويض عن فترة انقطاع الخدمة في الفايبر؟",
+    "output": "يجب رفع تذكرة شكوى عبر التطبيق توضح تاريخ وبداية ونهاية العطل. سيقوم النظام بمراجعة السجلات الفنية وإضافة رصيد تعويضي فاتورتك القادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm setting up a home server. Should I put it in the DMZ or use Port Forwarding?",
+    "output": "You should use Port Forwarding. Putting a server in the DMZ exposes all its ports to the internet, which is a major security risk. Port Forwarding only opens the specific ports necessary for the server to function.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'خدمة الرصيد التلقائي' عند وصول باقتي للصفر؟",
+    "output": "يمكنك تفعيل خدمة 'التجديد التلقائي' من خلال تطبيقنا، حيث يتم سحب مبلغ الباقة من بطاقتك البنكية المسجلة فور انتهاء صلاحية الباقة الحالية لضمان عدم انقطاع الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne fixe est compatible avec la technologie VDSL2 ?",
+    "output": "Vous pouvez effectuer un test d'éligibilité sur notre site. Le VDSL2 est généralement disponible si vous vous trouvez à moins de 1200 mètres du central téléphonique (NRA).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latent Provisioning' in fiber optic networks?",
+    "output": "It refers to the practice of installing more fiber cores than currently needed during initial construction. This allows for future capacity expansion without the need for additional digging or cable laying.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية إخفاء استهلاكي للبيانات عن مزود الخدمة باستخدام VPN.",
+    "output": "الـ VPN يقوم بتشفير محتوى تصفحك بحيث لا يعرف المزود المواقع التي تزورها، لكنه سيظل قادراً على معرفة إجمالي كمية البيانات (الجيجابايت) التي تستهلكها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi 6 est-il lent sur mon ancien ordinateur portable ?",
+    "output": "Le Wi-Fi 6 est rétrocompatible, mais votre ancien ordinateur utilise probablement une carte réseau Wi-Fi 4 ou 5, ce qui limite la vitesse au maximum supporté par votre matériel le plus ancien.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I configure a 'Fallback DNS' on my router?",
+    "output": "In your DHCP settings, enter your primary DNS (e.g., 8.8.8.8) and a secondary 'Fallback' DNS (e.g., 1.1.1.1). If the primary fails, your devices will automatically switch to the secondary.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment vérifier l'état des voyants (LED) sur mon boîtier ONT ?",
+    "output": "Le voyant 'PON' doit être vert fixe (signal actif). Si le voyant 'LOS' clignote en rouge, il y a une coupure physique de la fibre optique sur votre ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'APN Protocol' and why should I choose IPv4/IPv6?",
+    "output": "It determines how your device connects to the internet. Choosing 'IPv4/IPv6' (dual stack) ensures compatibility with both old and new web standards, providing a more stable connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام شريحة الجوال في راوتر فايبر؟",
+    "output": "لا، راوتر الفايبر يعتمد على مدخل بصري، بينما تحتاج لاستخدام راوتر 4G أو 5G يحتوي على مدخل شريحة (SIM Slot) لتعمل الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer le 'Contrôle de flux' sur mon switch réseau ?",
+    "output": "Accédez à l'interface d'administration du switch, allez dans les paramètres de port et activez 'Flow Control' (802.3x) pour éviter la perte de paquets lors d'un trafic intense.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find my router's 'External IP' without using a website?",
+    "output": "Log into your router's admin interface and check the 'Status' or 'WAN' page. The IP address listed under 'Internet IP' is your external/public address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تحويل المكالمات إلى البريد الصوتي عند انشغال الخط فقط؟",
+    "output": "يمكنك تفعيل ذلك بطلب الكود 67123# (حيث 123 هو رقم البريد الصوتي)، وسيتم التحويل فقط عندما ترفض المكالمة أو يكون الخط مشغولاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le mot de passe de ma box via l'application mobile ?",
+    "output": "Oui, dans l'onglet 'Mon Wi-Fi' de l'application, vous pouvez modifier le nom du réseau (SSID) et la clé de sécurité sans avoir à entrer dans l'interface web.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPS PIN' and why is it a security risk?",
+    "output": "WPS PIN is an 8-digit code used to connect devices. It is insecure because it can be easily cracked via 'brute force' attacks, allowing unauthorized access to your network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تقليل 'زمن الاستجابة' (Latency) عند استخدام الـ 5G.",
+    "output": "تأكد من تعطيل تطبيقات الخلفية، واستخدام هاتفك في منطقة مفتوحة، وتجنب وجود عوائق معدنية بينك وبين برج الإشارة للحصول على أقل زمن استجابة ممكن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment réinitialiser mon répéteur Wi-Fi ?",
+    "output": "Maintenez le bouton 'Reset' enfoncé avec un trombone pendant 10 secondes jusqu'à ce que les voyants clignotent, puis recommencez la procédure d'appairage avec votre box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I enable 'DHCP Relay' on my secondary router?",
+    "output": "Go to the DHCP settings on the secondary router, select 'Relay' mode, and enter the IP address of your main router to let it handle all IP assignments.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة رقم هويتي المسجل عليه الشريحة؟",
+    "output": "يمكنك إرسال رسالة فارغة إلى الرقم 998 أو الاتصال بخدمة العملاء لتزويدك بآخر 4 أرقام من الهوية المسجلة في نظامنا للتحقق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to set up a 'VLAN' to separate my home office from my smart home devices. What hardware do I need?",
+    "output": "To implement VLANs, you need a 'VLAN-aware' router (or a firewall like pfSense) and a 'Managed Switch'. Standard unmanaged switches cannot read VLAN tags and will drop the separated traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خاصية 'تنبيه المكالمات المفقودة' والرسائل الصوتية؟",
+    "output": "يمكنك تفعيل خدمة 'موجود' بطلب الكود 62122# لتصلك رسالة بالأرقام التي اتصلت بك عندما يكون هاتفك مغلقاً أو خارج التغطية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM est trop ancienne pour supporter la 4G+ ou la 5G ?",
+    "output": "Regardez l'inscription sur la puce. Si elle indique 'UICC' ou '64K', elle est probablement limitée. Les cartes SIM modernes sont généralement marquées '128K' ou 'LTE/5G'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DNS Poisoning' and how can I protect my router from it?",
+    "output": "DNS Poisoning involves redirecting your traffic to fake websites. To protect yourself, use secure DNS providers like Cloudflare (1.1.1.1) and ensure your router's firmware is always updated.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية استرداد رقمي الذي تم سحبه بسبب انتهاء الهوية.",
+    "output": "يجب عليك تحديث بيانات هويتك عبر منصة 'أبشر' أولاً، ثم زيارة الفرع لطلب إعادة تفعيل الرقم وربطه بهويتك الجديدة بعد دفع رسوم التفعيل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Injecteur PoE' pour alimenter ma caméra de surveillance via le câble internet ?",
+    "output": "Oui, si votre caméra est compatible PoE (Power over Ethernet). L'injecteur envoie l'électricité nécessaire à travers le câble RJ45, éliminant le besoin d'une prise électrique à côté de la caméra.",
+    "lang": "fr"
+  }
+]

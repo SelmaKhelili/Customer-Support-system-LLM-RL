@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا تظهر لي رسالة 'لم يتم التسجيل على الشبكة' رغم وجود تغطية؟",
+    "output": "قد يكون السبب خللاً في الشريحة، أو مشكلة مؤقتة في إعدادات الشبكة. جرب تفعيل 'وضع الطيران' ثم إيقافه، أو قم بإعادة ضبط إعدادات الشبكة من إعدادات الهاتف (Reset Network Settings).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je installer un 'Firewall' logiciel si j'en ai déjà un dans mon routeur ?",
+    "output": "Oui, c'est même recommandé. Le firewall du routeur (matériel) protège l'entrée de votre réseau, tandis qu'un firewall logiciel (comme celui de Windows) surveille les processus internes et les connexions sortantes de votre PC spécifique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'IP Address Conflict' on a local network?",
+    "output": "This happens when two devices are assigned the same IP. To fix it, set your devices back to 'Obtain an IP address automatically' (DHCP), or manually change the static IP of one device to a unique number that isn't being used by anything else.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Gateway' ولماذا هو 192.168.1.1 غالباً؟",
+    "output": "البوابة الافتراضية هي عنوان الراوتر الذي يربطك بالإنترنت. العنوان 192.168.1.1 هو معيار افتراضي اختارته الشركات المصنعة كأول عنوان في النطاق الخاص المخصص للشبكات المنزلية لسهولة الحفظ والإعداد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre 'Cat6' et 'Cat6a' pour un câblage mural ?",
+    "output": "Le Cat6 supporte 10 Gbps jusqu'à 55 mètres, mais le Cat6a (Augmented) est conçu pour supporter 10 Gbps sur toute la longueur de 100 mètres et réduit mieux les interférences grâce à un blindage supérieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' and how does it differ from 'Jitter'?",
+    "output": "Latency is the total time for a packet to reach its destination (delay). Jitter is the variation in that delay. Low latency is good, but low jitter is even more important for steady voice and video calls to avoid 'robotic' audio.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة استهلاك 'كل تطبيق' للبيانات في هاتفي؟",
+    "output": "في الأندرويد، اذهب إلى الإعدادات > الاتصالات > استخدام البيانات > استخدام بيانات الجوال. ستظهر لك قائمة مرتبة بالتطبيقات من الأكثر استهلاكاً إلى الأقل خلال فترة زمنية محددة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne un 'Serveur Proxy' au bureau ?",
+    "output": "Le proxy agit comme un intermédiaire : quand vous demandez un site web, le proxy le télécharge pour vous. Cela permet à l'entreprise de filtrer les sites interdits, de mettre en cache les pages pour économiser de la bande passante et de masquer votre IP réelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I perform a 'Trace Route' and what do the asterisks () mean?",
+    "output": "Type tracert google.com in CMD. Each line is a 'hop'. An asterisk () means the packet didn't get a response from that specific router within the time limit, usually because that router is configured to ignore 'ping' requests for security.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية 'Zigbee' وهل تحتاج إلى واي فاي؟",
+    "output": "Zigbee هي تقنية لاسلكية مخصصة للمنازل الذكية (مثل الحساسات واللمبات). هي لا تستخدم الواي فاي بل تعمل على شبكة 'Mesh' خاصة بها موفرة للطاقة، لكنها تحتاج إلى 'Hub' خاص ليربطها بالإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Gateway' وكيف أجده؟",
+    "output": "البوابة الافتراضية هي عنوان الراوتر الذي يربطك بالإنترنت. يمكنك إيجاده بكتابة ipconfig في شاشة الأوامر (CMD)؛ العنوان الموجود بجانب 'Default Gateway' (غالباً 192.168.1.1) هو المطلوب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm experiencing 'Packet Loss' in my home network. How do I troubleshoot if it's my router or the ISP?",
+    "output": "To isolate the issue, run a continuous ping to your router (e.g., ping 192.168.1.1 -t) and another to a public server (e.g., ping 8.8.8.8 -t). If loss appears only on the public server, the issue is likely with your ISP or the external line. If loss appears on your router's IP, the problem is your local Wi-Fi signal, Ethernet cable, or the router itself.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm setting up a small home server. Should I use a 'Reverse Proxy' or 'Port Forwarding'?",
+    "output": "A Reverse Proxy (like Nginx or Traefik) is much safer. It allows you to access multiple services via a single port (usually 443) using subdomains, provides a layer of security by hiding your internal IPs, and makes managing SSL certificates (HTTPS) much easier through automation like Let's Encrypt.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the 'OSI Model' and why is it still relevant today?",
+    "output": "The OSI model is a 7-layer framework used to describe how data moves through a network. It is relevant because it provides a universal language for network engineers to troubleshoot, allowing them to pinpoint if a failure is at the Physical layer (broken cable) or the Application layer (software error).",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة ما إذا كان جهازي يدعم تردد الـ '5 جيجاهرتز'؟",
+    "output": "في الأندرويد, اذهب لإعدادات الواي فاي > تفاصيل الشبكة؛ إذا رأيت 'تردد الشبكة 5GHz' فأنت متصل به. في الآيفون، جميع الأجهزة من iPhone 5 وما فوق تدعم هذا التردد تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm setting up a home security system. Should I use a 'NVR' or a 'DVR'?",
+    "output": "If you want high-definition 4K video, go with an NVR (Network Video Recorder). NVRs use IP cameras that process data at the source and send it via Ethernet (PoE). DVRs (Digital Video Recorders) use older analog cameras and coaxial cables, which are harder to wire and offer lower resolution.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة الـ 'Beamforming' في راوترات الواي فاي الحديثة؟",
+    "output": "بدلاً من بث إشارة الواي فاي في جميع الاتجاهات بشكل عشوائي، تقوم تقنية Beamforming بتركيز الإشارة وتوجيهها مباشرة نحو الأجهزة المتصلة. هذا يزيد من قوة التغطية وسرعة البيانات ويقلل من التداخل في المناطق المزدحمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre un 'Modem' et un 'Routeur' ?",
+    "output": "Le modem est votre porte d'entrée vers Internet (il traduit le signal de votre fournisseur), tandis que le routeur distribue cette connexion à tous vos appareils et crée votre réseau local (Wi-Fi). Aujourd'hui, la plupart des 'Box' combinent les deux en un seul appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Shadow IT' and why does it worry network administrators?",
+    "output": "Shadow IT refers to hardware or software used by employees within an organization without the IT department's approval. It’s a major security risk because these apps or devices aren't monitored, patched, or backed up, creating 'blind spots' for potential data breaches.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف إذا كان هناك 'تداخل قنوات' (Channel Interference) في شبكتي؟",
+    "output": "استخدم تطبيق 'Wi-Fi Analyzer'؛ إذا وجدت شبكات الجيران تعمل على نفس القناة (غالباً 1 أو 6 أو 11 في تردد 2.4GHz)، قم بتغيير قناتك يدوياً إلى القناة الأقل ازدحاماً للحصول على سرعة أفضل واستقرار أعلى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne le 'Zero Trust' en cybersécurité ?",
+    "output": "Le modèle Zero Trust repose sur le principe 'ne jamais faire confiance, toujours vérifier'. Même si un utilisateur est déjà dans le réseau de l'entreprise, il doit s'authentifier à chaque étape pour accéder à différentes applications ou données, limitant ainsi les dégâts en cas d'intrusion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Handshake' in network protocols (like SSL/TLS)?",
+    "output": "A handshake is the initial process where two devices establish the rules for communication. In SSL/TLS, it's where the client and server exchange keys, verify identities, and agree on an encryption algorithm before any actual data (like your credit card info) is sent.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Loopback Address' (127.0.0.1) وفيمَ يستخدم؟",
+    "output": "هذا العنوان يشير دائماً إلى 'جهازك نفسه'. يستخدمه المبرمجون ومهندسو الشبكات لاختبار البرمجيات أو خدمات الويب محلياً على الجهاز قبل نشرها على الإنترنت، للتأكد من أن بطاقة الشبكة والبروتوكولات تعمل بشكل سليم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre 'IPv4' et 'IPv6' ?",
+    "output": "L'IPv4 utilise des adresses sur 32 bits (ex: 192.168.1.1), limitées à environ 4 milliards d'adresses. L'IPv6 utilise 128 bits, offrant un nombre quasi infini d'adresses pour connecter tous les objets du monde (IoT) sans avoir besoin de techniques complexes comme le NAT.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How does 'Multipath TCP' (MPTCP) improve mobile internet?",
+    "output": "MPTCP allows a smartphone to use both Wi-Fi and Cellular data simultaneously for a single connection. If you walk out of your house and the Wi-Fi signal drops, the connection seamlessly continues over 5G without dropping your Zoom call or video stream.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm setting up a small office. Should I buy a 'Managed' or 'Unmanaged' switch?",
+    "output": "An Unmanaged switch is 'plug-and-play' with no settings, ideal for simple home use. A Managed switch is better for an office as it allows you to configure VLANs for security, monitor traffic, and prioritize bandwidth (QoS) for important tasks like VoIP calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة الـ 'MU-MIMO' في أجهزة الراوتر الحديثة؟",
+    "output": "هي اختصار لـ Multiple User, Multiple Input, Multiple Output. تسمح هذه التقنية للراوتر بالتواصل مع عدة أجهزة في وقت واحد بدلاً من جهاز واحد تلو الآخر، مما يقلل وقت الانتظار بشكل كبير في المنازل التي تحتوي على أجهزة كثيرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne le 'Port Triggering' par rapport au 'Port Forwarding' ?",
+    "output": "Le Port Forwarding garde un port ouvert en permanence vers une IP fixe. Le Port Triggering est plus dynamique et sécurisé : il n'ouvre le port entrant que lorsqu'un appareil du réseau local commence à envoyer des données sur un port sortant spécifique, puis le referme après.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Collision Domain' in networking?",
+    "output": "A collision domain is a section of a network where data packets can collide with one another while being sent on a shared medium. In modern networks, using a switch effectively breaks each port into its own collision domain, eliminating the performance issues found in old hubs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني استخدام 'تنبيهات استهلاك البيانات' في الآيفون؟",
+    "output": "اذهب إلى الإعدادات > خلوي > خيارات البيانات الخلوية. يمكنك تفعيل 'نمط البيانات المنخفضة' لتقليل التحديثات التلقائية، كما يمكنك في أسفل قائمة 'خلوي' رؤية استهلاك كل تطبيق وإيقاف وصوله للإنترنت إذا كان يستهلك الكثير.",
+    "lang": "ar"
+  }
+]

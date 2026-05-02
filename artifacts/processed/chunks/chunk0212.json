@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I'm experiencing intermittent Wi-Fi drops. How can I use 'Channel Analysis' to fix this?",
+    "output": "Use a Wi-Fi analyzer app to see which channels are congested by neighboring networks. For 2.4 GHz, stick to non-overlapping channels 1, 6, or 11. For 5 GHz, find a channel with the least overlap. Manually setting your router to these clean channels prevents the 'auto-switching' that causes brief disconnections.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين تقنية MIMO و MU-MIMO في أجهزة الراوتر؟",
+    "output": "تقنية MIMO تسمح للجهاز بإرسال واستقبال بيانات متعددة في نفس الوقت لجهاز واحد، بينما MU-MIMO تسمح للراوتر بالتواصل مع أجهزة متعددة في وقت واحد بدلاً من انتظار كل جهاز لدوره، مما يحسن كفاءة الشبكة المزدحمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Roaming' Wi-Fi (802.11r) et comment cela fonctionne-t-il ?",
+    "output": "Le Roaming Wi-Fi permet à votre appareil de passer d'un point d'accès à un autre de manière transparente sans déconnexion. Le protocole 802.11r accélère l'authentification lors du passage, ce qui est crucial pour les appels VoIP ou le streaming en mouvement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'VLAN Tagging' (802.1Q) and why is it used in managed switches?",
+    "output": "VLAN Tagging adds a specific ID (tag) to Ethernet frames so that a single physical cable can carry traffic for multiple virtual networks. It allows managed switches to identify which VLAN a packet belongs to, keeping guest, IoT, and private traffic isolated.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تقليل استهلاك البطارية عند استخدام بيانات الجوال (5G)؟",
+    "output": "يمكنك تغيير إعدادات الشبكة إلى '5G Auto' بدلاً من '5G On' في الآيفون، أو 'LTE/3G/2G Auto' في الأندرويد. هذا يمنع الهاتف من البحث المستمر عن إشارة 5G ضعيفة، مما يوفر طاقة البطارية بشكل كبير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser mon réseau local contre les attaques 'ARP Spoofing' ?",
+    "output": "Pour contrer le spoofing ARP, vous pouvez configurer des inspections ARP dynamiques (DAI) sur vos switchs administrables ou utiliser des adresses IP/MAC statiques pour les équipements critiques. L'utilisation d'un VPN interne peut également chiffrer le trafic local.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set up a 'Site-to-Site VPN' between two office locations?",
+    "output": "You need two routers that support IPsec or WireGuard. Configure one as the 'Server' and the other as the 'Client' (or both as Peers), define the encryption keys, and set the 'Local' and 'Remote' subnets so that devices in Office A can talk to Office B as if they were on the same network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي وظيفة الـ 'Split Tunneling' في برامج الـ VPN؟",
+    "output": "هذه الميزة تسمح لك باختيار تطبيقات معينة تمر عبر الـ VPN (مثل المتصفح)، بينما تستمر التطبيقات الأخرى (مثل الألعاب أو الخدمات البنكية المحلية) في استخدام اتصالك العادي مباشرة، مما يحسن السرعة والوصول للخدمات المحلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon débit Wi-Fi chute-t-il lorsque j'utilise mon four à micro-ondes ?",
+    "output": "Les micro-ondes fonctionnent sur la fréquence 2,4 GHz, qui est la même que celle de nombreux routeurs Wi-Fi. Les fuites d'ondes électromagnétiques créent des interférences massives. La solution est de passer vos appareils sur la bande 5 GHz ou 6 GHz.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'MTU' (Maximum Transmission Unit) and should I change it?",
+    "output": "MTU defines the largest packet size that can be sent over a network. The default is usually 1500 bytes. You should only change it (e.g., to 1492 for PPPoE) if you experience fragmentation issues or specific connectivity problems with certain websites or games.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أواجه مشكلة في 'توجيه المنافذ' (Port Forwarding) بسبب وجود CGNAT، ما الحل؟",
+    "output": "بما أنك خلف CGNAT، لا يمكنك فتح منافذ تقليدية. الحل هو استخدام تقنيات 'Tunneling' مثل Tailscale أو Cloudflare Tunnel، أو طلب الحصول على عنوان IP عام ثابت (Public IP) من مزود الخدمة مقابل رسوم إضافية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment diagnostiquer un problème de 'DNS Leak' ?",
+    "output": "Utilisez un site comme dnsleaktest.com pendant que votre VPN est actif. Si vous voyez les serveurs DNS de votre fournisseur d'accès Internet habituel au lieu de ceux de votre VPN, cela signifie que vos requêtes ne sont pas sécurisées.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I interpret 'Packet Loss' results from a Ping Plotter test?",
+    "output": "Look for where the red lines start. If packet loss begins at your router (first hop), the issue is your local hardware/cables. If it begins at a mid-hop, it's an ISP routing issue. If it's only at the final destination, the target server might be rate-limiting ICMP requests.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Gateway' ولماذا هو مهم؟",
+    "output": "البوابة الافتراضية هي نقطة الخروج من شبكتك المحلية إلى الإنترنت (غالباً هي عنوان الراوتر). بدونها، لن تعرف أجهزتك أين ترسل البيانات المتوجهة إلى خارج الشبكة المنزلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre 'Half-Duplex' et 'Full-Duplex' ?",
+    "output": "En Half-Duplex, les données ne peuvent circuler que dans un sens à la fois (comme un talkie-walkie). En Full-Duplex, les données circulent simultanément dans les deux sens (comme un téléphone), ce qui double la capacité de communication effective.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Network Slicing' in the context of 6G development?",
+    "output": "Network Slicing allows a single physical network infrastructure to be divided into multiple virtual networks 'slices.' Each slice can be optimized for specific needs, such as ultra-low latency for autonomous cars or massive bandwidth for 8K streaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حماية الراوتر من ثغرات 'WPS'؟",
+    "output": "يجب عليك الدخول إلى إعدادات الراوتر وتعطيل خاصية WPS (Wi-Fi Protected Setup) تماماً. هذه الخاصية تحتوي على ثغرات برمجية تسمح للمخترقين بتخمين رمز الـ PIN والوصول إلى شبكتك بسهولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble Cat7 pour ma maison connectée ?",
+    "output": "Bien que possible, le Cat7 utilise des connecteurs propriétaires (GG45/TERA) pour atteindre son plein potentiel. Pour un usage domestique haut de gamme, le Cat6a est préférable car il supporte le 10 Gbps avec des connecteurs RJ45 standard beaucoup moins chers.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check if my ISP is 'Throttling' my Netflix or YouTube traffic?",
+    "output": "Run a speed test on Fast.com (owned by Netflix) and compare it to a standard test on Speedtest.net. If Fast.com is significantly slower, your ISP might be limiting video streaming speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية 'VoLTE' وكيف أعرف أنها تعمل في هاتفي؟",
+    "output": "هي تقنية إجراء المكالمات الصوتية عبر شبكة الـ 4G بدلاً من العودة للـ 3G. تعرف أنها تعمل إذا بقيت أيقونة '4G' أو 'LTE' ظاهرة أعلى الشاشة أثناء إجراء المكالمة، مما يوفر جودة صوت نقية جداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am experiencing 'Packet Loss' in my home network. How do I troubleshoot if it's my router or the ISP?",
+    "output": "To isolate the issue, run a continuous ping to your router (e.g., ping 192.168.1.1 -t) and another to a public server (e.g., ping 8.8.8.8 -t). If loss appears only on the public server, the issue is likely with your ISP or the external line. If loss appears on your router's IP, the problem is your local Wi-Fi signal, Ethernet cable, or the router itself.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية 'تجميع الناقل' (Carrier Aggregation) في شبكات الجوال؟",
+    "output": "هي تقنية تسمح للهاتف بالاتصال بعدة ترددات (نطاقات) في نفس الوقت بدلاً من واحد فقط. يعمل هذا على دمج سرعات النطاقات المختلفة لزيادة السرعة الإجمالية واستقرار الاتصال، وتظهر عادةً على شاشة الهاتف كأيقونة 4G+ أو 5G+.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer un 'VLAN' pour isoler mes objets connectés (IoT) ?",
+    "output": "Sur un routeur compatible, créez un nouveau VLAN (ex: ID 10) et assignez-lui un sous-réseau différent. Configurez ensuite un SSID Wi-Fi dédié lié à ce VLAN. Utilisez des règles de pare-feu pour autoriser l'accès à Internet tout en bloquant toute communication vers votre réseau principal (VLAN 1).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and why does it make my internet feel slow during uploads?",
+    "output": "Bufferbloat occurs when network equipment holds too much data in a queue, causing high latency. When you upload a large file, the router's buffer fills up, forcing small, urgent packets (like web requests or gaming inputs) to wait behind the large file, making the connection feel sluggish.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إعداد 'DNS' خاص على جهاز البلايستيشن لتحسين الأونلاين؟",
+    "output": "انتقل إلى إعدادات الشبكة > إعداد اتصال الإنترنت > مخصص. اختر 'تلقائي' لجميع الإعدادات حتى تصل إلى الـ DNS؛ اختر 'يدوي' وأدخل 8.8.8.8 كأولي و 8.8.4.4 كثانوي (Google) أو 1.1.1.1 و 1.0.0.1 (Cloudflare).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est l'utilité du protocole 'SNMP' dans la gestion d'un parc informatique ?",
+    "output": "Le SNMP (Simple Network Management Protocol) permet aux administrateurs de surveiller l'état des équipements réseau (routeurs, switchs, imprimantes) à distance. Il collecte des données comme l'utilisation du processeur, le trafic des ports et les erreurs système pour anticiper les pannes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I interpret a 'Traceroute' to find where a network bottleneck is?",
+    "output": "Run tracert [address]. Each line represents a 'hop' (a router). Look for the first hop where latency (ms) jumps significantly or shows 'Request timed out'. If the jump happens in the first 2-3 hops, the issue is likely local or with your ISP's immediate node.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ 'Ping' والـ 'Latency'؟",
+    "output": "الـ Latency هو الوقت الفعلي الذي تستغرقه البيانات للسفر من المصدر إلى الوجهة. أما الـ Ping فهو الأداة أو 'الإشارة' المرسلة لقياس هذا الوقت. غالباً ما يتم استخدامهما بالتبادل للتعبير عن سرعة الاستجابة بالملي ثانية (ms).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser l'interface d'administration de mon routeur ?",
+    "output": "1. Changez le mot de passe par défaut. 2. Désactivez l'accès à distance (Remote Management). 3. Utilisez le protocole HTTPS. 4. Changez le port par défaut (ex: de 80 à 8080). 5. Activez le filtrage par adresse MAC pour restreindre l'accès à votre seul PC.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'QoS' (Quality of Service) and how should I set it up for a home office?",
+    "output": "QoS prioritizes specific types of traffic. For a home office, set your router to prioritize 'Real-time' or 'VoIP' traffic (Zoom/Teams) and the MAC address of your work laptop. This ensures your video calls stay clear even if someone else is streaming 4K video.",
+    "lang": "en"
+  }
+]

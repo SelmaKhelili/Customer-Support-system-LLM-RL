@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How many devices can connect to my router?",
+    "output": "Our current routers can technically support up to 64 devices per band (2.4GHz and 5GHz). However, your overall internet speed is shared among them, so having 30 active devices might slow down your overall experience.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My laptop says 'Connected, no internet'.",
+    "output": "This usually means your device is connected to the router's Wi-Fi, but the router itself isn't receiving a signal from the outside network. Let's restart the router first; if that fails, I can check your line status.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I move my router to the bedroom?",
+    "output": "You can move it, but only if there is an active fiber or Ethernet jack in the bedroom. Please be very careful not to bend the fiber optic cable sharply, as the glass inside can break easily.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why am I only getting 300Mbps on my 1 Gigabit plan?",
+    "output": "I understand the concern! Speeds over Wi-Fi are often limited by the device itself or environmental interference. To see your true 1 Gigabit speed, please run a speed test on a computer connected directly via a Cat6 Ethernet cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does the red 'LOS' light mean?",
+    "output": "The red LOS (Loss of Signal) light means your modem is no longer receiving the light signal from our fiber network. This is usually due to a disconnected cable or a network outage in your area. Let me check your area status.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Should I turn off my router at night to save power?",
+    "output": "We recommend leaving it on. Routers consume very little power, and turning it off prevents your devices from receiving overnight security updates and stops any smart home devices from functioning.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can the ISP see my browsing history?",
+    "output": "We take your privacy seriously. While we route your traffic, we do not actively monitor or sell your personal browsing history. Most modern websites use HTTPS, meaning we can only see the website domain, not the specific pages or data you view.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up a guest network?",
+    "output": "Setting up a guest network is a great idea for security! You can enable it via our mobile app under 'Network Features'. This gives visitors internet access without letting them see your personal devices or smart home gadgets.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My VPN is blocking my local printer.",
+    "output": "This happens because your VPN is tunneling all your traffic to a remote server, bypassing your local network. Look for a setting in your VPN app called 'Split Tunneling' or 'Allow Local Network Access' to fix this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is MAC filtering?",
+    "output": "MAC filtering is a security feature that allows you to specify exactly which devices (using their unique hardware MAC address) are allowed to join your Wi-Fi. It's an extra layer of security beyond just a password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you throttle internet speeds after a certain limit?",
+    "output": "If you are on our unlimited fiber plans, we do not throttle your speeds based on usage. Your speed remains consistent all month. Only legacy mobile or satellite plans have strict data caps and throttling.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I lost the power adapter for the router. Can I use a generic one?",
+    "output": "You must use an adapter with the exact same Voltage (usually 12V) and equal or higher Amperage (e.g., 2A). Using the wrong voltage can permanently fry the router. We can also ship you an official replacement!",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I update the router's firmware?",
+    "output": "Good news! Our routers update their firmware automatically during off-peak hours (usually around 3 AM) to ensure you always have the latest security patches. You don't need to do anything manually.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my ping spike when someone else watches YouTube?",
+    "output": "This is a classic bandwidth contention issue. The video stream is crowding the router's queue, delaying your gaming packets. Enabling QoS (Quality of Service) in your router settings can prioritize your gaming traffic to fix this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can a microwave really mess up my Wi-Fi?",
+    "output": "Yes, absolutely! Older microwaves operate on the 2.4GHz frequency, which is the same as standard Wi-Fi. If the microwave's shielding is degraded, it creates heavy static that disrupts the Wi-Fi signal while it's running.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the WPS button for?",
+    "output": "WPS stands for Wi-Fi Protected Setup. Pressing it allows you to connect compatible devices (like printers or Wi-Fi extenders) to your network securely without having to type in the long password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is it safe to put my router near a window?",
+    "output": "It's generally safe, but prolonged direct sunlight can cause the router to overheat, which degrades performance. Also, placing it near an exterior window broadcasts half your Wi-Fi signal outside into the yard.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone says the Wi-Fi has 'Weak Security'.",
+    "output": "Apple and Android devices show this warning if your router is using older encryption like WPA or WEP. I can help you change your router's security setting to WPA2-AES or WPA3, which will remove that warning.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do I need an antivirus if my router has a firewall?",
+    "output": "Yes, you still do. The router's firewall blocks unauthorized incoming connections from the internet, but it cannot stop you from accidentally downloading a malicious file or clicking a bad link. Device-level antivirus is still crucial.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is bridging a modem?",
+    "output": "Bridging turns off the routing and Wi-Fi functions of our provided gateway, turning it into a simple modem. This is perfect if you want to use your own advanced third-party mesh Wi-Fi system to manage your home network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my IP address blacklisted?",
+    "output": "Since we use dynamic IP addresses, you might have been assigned an IP recently used by someone with malware. Simply unplugging your router for 5 minutes usually forces our system to assign you a fresh, clean IP address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can bad weather affect my fiber connection?",
+    "output": "Unlike satellite or older copper lines, buried fiber optic glass is completely immune to rain, snow, and electromagnetic interference. The only weather risk is physical damage, like a falling tree snapping an aerial line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I access my security cameras remotely?",
+    "output": "To view local cameras from outside your home, you will need to set up Port Forwarding in the router's advanced settings, or use a DDNS service. However, most modern cloud-based cameras handle this automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My smart bulbs won't connect to the new router.",
+    "output": "Most smart home devices only work on the 2.4GHz band. If your new router combines 2.4GHz and 5GHz into one name, the bulbs might get confused. We can temporarily disable the 5GHz band to let them connect.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What's the difference between a modem and a router?",
+    "output": "The modem is the translator that brings the internet into your home from our network. The router is the traffic cop that shares that internet connection with all your personal devices via Wi-Fi and Ethernet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why are some Ethernet cables flat and some round?",
+    "output": "Round cables have twisted pairs of wires and often shielding, making them better for long distances and reducing interference. Flat cables are easier to run under carpets but are more susceptible to signal noise over long runs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use my neighbor's Wi-Fi if mine is down?",
+    "output": "Only if they give you explicit permission and their password! Accessing someone else's network without permission is unauthorized. We are working hard to get your service restored as quickly as possible.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is a 'mesh' Wi-Fi system?",
+    "output": "A mesh system uses multiple small routers placed around your home that talk to each other to create one seamless, giant Wi-Fi network. It's the best solution for large homes with dead zones.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my internet speed test start fast and then slow down?",
+    "output": "Some speed tests show a 'burst' speed initially as your router clears its queues, before settling into the sustained bandwidth of your plan. Also, your device's CPU might be struggling to process the test data at gigabit speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can a virus on my computer infect the router?",
+    "output": "It's rare but possible. Some specific malware, like DNS changers, target routers with default passwords. To stay safe, always change the router's admin password from the default one printed on the sticker.",
+    "lang": "en"
+  }
+]

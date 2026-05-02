@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment résilier mon abonnement internet ?",
+    "output": "Pour résilier, vous devez envoyer une lettre recommandée avec accusé de réception à notre service client. La résiliation sera effective 10 jours après la réception de votre courrier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai oublié de payer ma facture, comment faire ?",
+    "output": "Vous pouvez régulariser votre situation immédiatement par carte bancaire. Connectez-vous à l'application mobile et cliquez sur le bandeau rouge 'Régulariser ma facture'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi ma première facture est-elle plus élevée que prévu ?",
+    "output": "Votre première facture inclut le mois en cours au prorata, plus le mois d'abonnement suivant payé d'avance, ainsi que les frais de mise en service éventuels.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon téléphone me demande un code PUK.",
+    "output": "Vous avez tapé 3 codes PIN faux. Retrouvez votre code PUK à 8 chiffres sur le support en plastique de votre carte SIM ou dans votre Espace Client, rubrique 'Urgences et Dépannage'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box internet est grillée à cause de l'orage.",
+    "output": "Je lance immédiatement l'échange gratuit de votre matériel. Vous recevrez un code par SMS pour retirer votre nouvelle box dans le point relais le plus proche dès demain.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment ajouter un forfait cellulaire à mon Apple Watch ?",
+    "output": "Ouvrez l'application 'Watch' sur votre iPhone, allez dans l'onglet 'Forfait cellulaire' et suivez les instructions. L'option coûte 5€/mois et s'active en quelques minutes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment configurer mon annonce de messagerie vocale ?",
+    "output": "Appelez le 888 depuis votre mobile. Le serveur vocal vous guidera tapez 2 pour personnaliser votre annonce d'accueil, puis enregistrez votre message après le bip.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment bloquer les appels anonymes sur ma ligne fixe ?",
+    "output": "Pour rejeter les appels masqués sur votre ligne fixe, décrochez votre téléphone et tapez *82#. Le service bloquera automatiquement les correspondants qui cachent leur numéro.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment activer le réseau 5G sur mon forfait ?",
+    "output": "Vérifiez d'abord que votre smartphone est compatible 5G. Ensuite, allez dans votre Espace Client, rubrique 'Options', et souscrivez à l'option 'Réseau 5G' (gratuite selon votre offre).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment passer ma box en mode bridge pour utiliser mon propre routeur ?",
+    "output": "Connectez-vous à l'interface de la box (192.168.1.1). Dans le menu 'Réseau' ou 'Configuration Avancée', activez l'option 'Mode Bridge'. Branchez ensuite votre routeur sur le port LAN 1.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le partage de connexion ne fonctionne pas sur mon iPhone.",
+    "output": "Allez dans Réglages > Données cellulaires > Réseau de données cellulaires. Dans la section 'Partage de connexion', entrez l'APN de notre réseau. Éteignez et rallumez votre téléphone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma télécommande TV ne répond plus du tout.",
+    "output": "Avez-vous changé les piles ? Si oui, il faut la réappairer. Appuyez simultanément sur les boutons 'OK' et 'Retour' pendant 5 secondes en pointant vers le décodeur TV.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Il me manque des chaînes dans mon bouquet TV.",
+    "output": "Faisons une recherche de chaînes. Sur votre télécommande, appuyez sur Menu, allez dans 'Réglages TV', puis sélectionnez 'Mise à jour des chaînes'. L'opération prendra 3 minutes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le voyant de mon décodeur TV clignote en rouge rapidement.",
+    "output": "Cela indique une erreur de mise à jour. Éteignez le décodeur avec le bouton à l'arrière, débranchez le câble Ethernet, patientez une minute, rebranchez tout et rallumez-le.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment lier mon compte Netflix à ma facture d'opérateur ?",
+    "output": "Allez sur le canal 66 de votre TV. Une page Netflix s'ouvrira. Connectez-vous avec vos identifiants existants ; on vous proposera alors de basculer le paiement sur votre facture internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux résilier l'option BeIN Sports.",
+    "output": "Pour désactiver ce bouquet, rendez-vous dans l'application mobile > 'Mon Forfait' > 'Mes Options', sélectionnez BeIN Sports et cliquez sur 'Résilier'. L'arrêt sera effectif à la fin du mois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai besoin de mon téléphone pour mon voyage aux États-Unis.",
+    "output": "Nous proposons le 'Pass USA'. Pour 29€, vous bénéficiez de 10 Go de données, ainsi que des appels et SMS illimités depuis les États-Unis vers la France pendant 31 jours.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon téléphone acheté chez vous refuse une carte SIM étrangère.",
+    "output": "Votre téléphone est probablement simlocké. Munissez-vous du code IMEI (en tapant *#06#) et faites la demande de désimlockage depuis votre espace client. C'est gratuit après 3 mois d'achat.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment débloquer mon iPhone qui affiche 'Réseau indisponible' ?",
+    "output": "Si le téléphone est désimlocké, connectez-le au Wi-Fi. Allez dans Réglages > Général > Mise à jour logicielle. Parfois, insérer la carte SIM en étant connecté à iTunes force la mise à jour.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "On m'a volé mon téléphone. Comment faire jouer l'assurance ?",
+    "output": "Vous devez d'abord porter plainte au commissariat dans les 48h. Ensuite, contactez notre courtier d'assurance SPB avec le dépôt de plainte pour déclarer le sinistre et obtenir un remplacement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "L'écran de mon smartphone est fissuré. L'assurance couvre-t-elle cela ?",
+    "output": "Si vous avez l'assurance 'Casse et Vol', oui. Déclarez le sinistre sur votre Espace Client. Vous devrez payer une franchise, et un réparateur agréé remplacera l'écran.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Où en est la livraison de mon nouveau téléphone ?",
+    "output": "Connectez-vous à votre espace client, rubrique 'Suivi de commande'. Vous y trouverez le lien direct vers le transporteur (Chronopost ou Colissimo) pour suivre votre colis en temps réel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment modifier mon adresse de facturation après mon déménagement ?",
+    "output": "Allez sur votre profil en ligne, cliquez sur 'Mes coordonnées personnelles' et mettez à jour votre adresse. Cela s'appliquera pour la prochaine facture mensuelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment ajouter ma conjointe comme co-titulaire du contrat ?",
+    "output": "Il faut télécharger le formulaire 'Ajout de co-titulaire' dans l'Espace Client, le signer tous les deux, et nous le renvoyer accompagné d'une copie de sa pièce d'identité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma carte bancaire a expiré, comment mettre à jour le prélèvement ?",
+    "output": "Connectez-vous, allez dans 'Factures et Paiements' > 'Modifier mes coordonnées bancaires', et saisissez le nouvel IBAN. Validez le mandat SEPA par signature électronique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment remplacer ma carte SIM physique par une eSIM ?",
+    "output": "Dans l'application, allez sur 'Gérer ma carte SIM' puis 'Passer à l'eSIM'. Un QR code s'affichera à l'écran de votre ordinateur ; scannez-le avec votre smartphone pour l'activer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Proposez-vous une offre internet pour les étudiants ?",
+    "output": "Oui, nous avons une box fibre étudiante à tarif réduit et sans engagement. Pour en profiter, envoyez-nous une copie de votre carte étudiante de l'année en cours via le formulaire en ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma vitesse Wi-Fi est extrêmement lente ce soir.",
+    "output": "Testez avec un câble Ethernet pour voir si le problème vient du réseau ou du Wi-Fi. Si le problème est le Wi-Fi, redémarrez votre box ou changez le canal Wi-Fi dans les réglages.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment faire un redémarrage d'usine sur mon routeur ?",
+    "output": "Pour réinitialiser votre routeur, trouvez le petit trou 'Reset' à l'arrière. Enfoncez-y un trombone pendant environ 15 secondes jusqu'à ce que tous les voyants clignotent, puis relâchez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai oublié le mot de passe Wi-Fi. Où le trouver ?",
+    "output": "Par défaut, le mot de passe Wi-Fi (Clé de sécurité) est inscrit sur l'étiquette au dos ou en dessous de votre box internet. Si vous l'avez modifié, vous pouvez le retrouver dans l'application mobile.",
+    "lang": "fr"
+  }
+]

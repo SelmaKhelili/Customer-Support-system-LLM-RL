@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ما هو الفرق بين شبكات FTTB وشبكات FTTH؟",
+    "output": "مصطلح FTTB يعني الألياف إلى المبنى، حيث يصل كابل الألياف الرئيسي إلى قبو العمارة، ثم يتم توزيع الإنترنت على الشقق باستخدام كابلات نحاسية. أما FTTH فيعني الألياف إلى المنزل، حيث يدخل كابل الألياف الزجاجية مباشرة إلى شقتك، مما يوفر أقصى سرعة ممكنة دون أي فقد للبيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment une fuite de route BGP peut-elle ralentir ma connexion internet ?",
+    "output": "Une fuite BGP se produit lorsqu un petit operateur annonce par erreur qu il possede le chemin le plus rapide vers un grand service comme YouTube. Tout le trafic mondial se dirige alors vers ce petit reseau, creant un goulot d etranglement massif qui ralentit le chargement des videos pour tout le monde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my voice sound robotic on VoIP calls when someone is streaming Netflix?",
+    "output": "Voice packets are highly sensitive to delay. If your router lacks Quality of Service settings, the massive Netflix video packets will clog the network queue, causing your small voice packets to arrive out of order or late. This results in missing audio data and a robotic sound.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الإنترنت انقطع بالكامل عن دولتي وقيل أن السبب كابل بحري.",
+    "output": "تعتمد الغالبية العظمى من حركة الإنترنت العالمية على كابلات الألياف الضوئية الممتدة في قاع المحيطات. إذا تعرض أحد هذه الكابلات الرئيسية للقطع بسبب مرساة سفينة أو زلزال بحري، تفقد المنطقة الجغرافية بأكملها اتصالها بالخوادم الدولية حتى يتم تحويل المسار عبر كابلات بديلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon telephone privilegie-t-il la bande LTE 20 a l interieur des batiments ?",
+    "output": "La bande LTE 20 fonctionne sur une basse frequence de 800 megahertz. Bien que sa vitesse maximale soit inferieure aux hautes frequences, ses ondes plus longues penetrent tres facilement le beton et les murs epais, ce qui en fait le signal le plus fiable a l interieur des structures solides.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can someone clone my physical SIM card to steal my phone number?",
+    "output": "While older SIM cards were vulnerable, modern SIMs use advanced cryptography that makes remote cloning practically impossible. However, criminals can use social engineering to trick your carrier customer service into issuing a new SIM card to them, which is a scam known as SIM swapping.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لا أستطيع مشاركة الإنترنت من هاتفي إلى حاسوبي رغم تفعيل نقطة الاتصال.",
+    "output": "قد تمنع شركة الاتصالات الخاصة بك مشاركة البيانات. للتحقق من ذلك، اذهب إلى إعدادات أسماء نقاط الوصول في هاتفك وابحث عن حقل نوع APN. يجب أن تضيف كلمة dun إلى القائمة للسماح بتوجيه بيانات نقطة الاتصال بشكل صحيح عبر شبكة مزود الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma messagerie vocale visuelle ne se synchronise plus sur mon iPhone.",
+    "output": "La messagerie vocale visuelle necessite une connexion de donnees cellulaires active avec votre operateur pour telecharger les fichiers audio. Assurez-vous que le Wi-Fi est desactive un instant et que les donnees mobiles fonctionnent. Si le probleme persiste, vous devrez reinitialiser vos parametres reseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is my office SIP phone not registering with the cloud PBX?",
+    "output": "SIP typically uses port 5060 to initiate phone calls. Many consumer internet providers actively block port 5060 by default to prevent unauthorized servers from running on residential lines. You must contact your ISP to unblock this port or configure your phone to use encrypted SIP on port 5061.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يختفي تردد 5 جيجاهرتز من شبكة الواي فاي الخاصة بي لعدة دقائق أحيانا؟",
+    "output": "قد تكون تستخدم إحدى قنوات التردد الديناميكي أو ما يعرف بـ DFS. تتداخل هذه القنوات مع رادارات الطقس والمطارات. بموجب القانون، إذا اكتشف المودم الخاص بك إشارة رادار قريبة، يجب عليه إيقاف بث الواي فاي فورا والبحث عن قناة أخرى، مما يسبب هذا الاختفاء المؤقت للشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment la technologie OFDMA ameliore-t-elle le Wi-Fi 6 ?",
+    "output": "L OFDMA permet au routeur de diviser un seul canal sans fil en plusieurs sous-canaux plus petits. Au lieu d envoyer un camion de livraison entier pour un seul petit colis, le routeur peut regrouper les donnees de votre telephone, de votre television et de votre tablette dans le meme envoi, reduisant ainsi la latence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the benefit of XGS-PON technology over standard GPON fiber?",
+    "output": "Standard GPON limits the entire neighborhood splitter to about 2.5 Gbps download and 1.2 Gbps upload. XGS-PON is a much more advanced optical standard that provides a massive 10 Gbps symmetrical bandwidth. This guarantees that your upload speeds are exactly as fast as your download speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "فني الألياف استخدم قلما لتنظيف رأس الكابل قبل تركيبه، لماذا؟",
+    "output": "رأس كابل الألياف الضوئية يحتوي على قلب زجاجي دقيق جدا. حتى ذرة غبار واحدة أو بصمة إصبع صغيرة يمكن أن تحجب شعاع الليزر وتعكسه للوراء، مما يدمر الإشارة تماما أو يتلف معدات الإرسال. يستخدم الفنيون أدوات تنظيف خاصة لضمان اتصال نقي وخال من الشوائب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu est-ce que le service Dynamic DNS ou DDNS dans mon routeur ?",
+    "output": "Si vous hebergez un serveur chez vous, votre adresse IP publique change regulierement. Le DDNS resolut ce probleme en liant automatiquement votre IP changeante a un nom de domaine fixe. Ainsi, vous pouvez toujours acceder a vos cameras de securite en tapant le meme nom, meme si votre IP a change.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I set up a local server, but I cannot access it using my public IP while I am at home.",
+    "output": "This happens because your router does not support NAT Loopback. When a device inside your home tries to access its own home using the external public IP, the router drops the connection because it gets confused by the circular routing. You must use the local IP address when on the same network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني استخدام الواي فاي في الفندق على أكثر من جهاز رغم أنهم يسمحون بجهاز واحد فقط؟",
+    "output": "تتعرف شبكة الفندق على الأجهزة من خلال عنوان MAC الفريد الخاص بها. يمكنك توصيل حاسوبك المحمول أولا، ثم إنشاء نقطة اتصال واي فاي من الحاسوب لمشاركة الإنترنت مع هاتفك. سيقوم الفندق برؤية بيانات حاسوبك المحمول فقط كجهاز واحد متصل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A quoi sert le parametre Intervalle de balise sur mon reseau Wi-Fi ?",
+    "output": "L intervalle de balise determine la frequence a laquelle votre routeur diffuse le nom du reseau pour signaler sa presence aux appareils environnants. Augmenter cet intervalle peut economiser legerement la batterie de vos appareils connectes, mais cela ralentira la decouverte du reseau pour les nouveaux appareils.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is an Ethernet crossover cable used for?",
+    "output": "Historically, a crossover cable was specifically wired to connect two identical devices directly to each other, like a PC to another PC, without using a switch in between. Today, modern network cards use auto-MDIX technology to automatically reconfigure the pins, making crossover cables obsolete.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بتوصيل عدة كاميرات مراقبة بمحول الشبكة ولكن بعضها لا يعمل إطلاقا.",
+    "output": "إذا كان المحول يدعم نقل الطاقة عبر الإيثرنت أو ما يسمى بـ PoE، فربما تكون قد تجاوزت ميزانية الطاقة القصوى للجهاز. كل محول لديه حد أقصى للواط يمكنه تقديمه. إذا كانت الكاميرات تستهلك طاقة أكثر مما يوفره المحول، فسيتم إيقاف تشغيل المنافذ الأخيرة تلقائيا لمنع الاحتراق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon ancien telephone ne capte plus de reseau depuis que l operateur a ferme la 3G.",
+    "output": "Si votre telephone ne supporte pas la technologie VoLTE pour acheminer les appels vocaux sur le reseau 4G, il dependait de l ancienne infrastructure 3G ou 2G. Avec la fermeture de ces anciens reseaux, votre appareil ne peut plus s authentifier pour les appels. Vous devez le remplacer par un modele recent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my phone show Emergency Calls Only when I have full signal bars?",
+    "output": "This means your phone can detect physical cellular towers nearby, but your specific carrier is either blocking your SIM card or experiencing an authentication outage. By law, the phone connects to any available rival network tower to ensure you can reach emergency services, but blocks regular usage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تنشيط عدة أرقام على شريحة إلكترونية واحدة في نفس الوقت؟",
+    "output": "يمكنك حفظ ملفات تعريف متعددة لشرائح إلكترونية مختلفة على هاتفك، ولكن في معظم الهواتف، يمكنك تشغيل شريحة إلكترونية واحدة فقط بشكل نشط في نفس الوقت إلى جانب الشريحة المادية. بعض الهواتف الرائدة الحديثة جدا تدعم تشغيل شريحتين إلكترونيتين نشطتين في نفس الوقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu est-ce que le protocole WPA3 SAE et pourquoi est-il meilleur ?",
+    "output": "SAE signifie Simultaneous Authentication of Equals. C est le systeme de poignee de main cryptographique du WPA3. Contrairement au WPA2, meme si un pirate capture le trafic Wi-Fi et essaie de deviner votre mot de passe hors ligne, SAE bloque completement ces attaques par dictionnaire, rendant votre reseau tres sur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My DSL internet drops exactly when someone picks up the landline phone.",
+    "output": "This is a classic sign of a missing or faulty microfilter. The filter prevents the low-frequency analog voice signals of the phone from interfering with the high-frequency digital signals of the internet. Ensure every single phone connected to a wall socket has a working filter plugged in first.",
+    "lang": "en"
+  },
+  {
+    "instruction": "يطلب مني النظام إدخال إعدادات VCI و VPI لبرمجة مودم قديم.",
+    "output": "هذه إعدادات خاصة باتصالات ADSL القديمة لتحديد مسار الاتصال الافتراضي بين المودم ومقسم الشركة. تختلف هذه الأرقام حسب بلدك ومزود الخدمة، على سبيل المثال 0 و 35 أو 8 و 35. يجب عليك الاتصال بالدعم الفني للحصول على الأرقام الدقيقة لتكتمل عملية المصادقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon ordinateur sous Windows affiche un type de reseau Public au lieu de Prive.",
+    "output": "Windows bloque le partage de fichiers et la decouverte d imprimantes sur les reseaux definis comme Publics pour des raisons de securite. Pour changer cela, allez dans les proprietes de votre connexion Wi-Fi actuelle et modifiez le profil reseau sur Prive. Vos dossiers partages deviendront accessibles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the TR-069 protocol mentioned in my router management logs?",
+    "output": "TR-069 is a remote management protocol. It allows your Internet Service Provider to securely communicate with your router from their headquarters. They use it to push automatic firmware updates, change network settings, or perform remote diagnostics without needing to send a technician to your house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تؤثر أجهزة الميكروويف فعلا على سرعة الواي فاي؟",
+    "output": "نعم، بشكل كبير جدا. تعمل أجهزة الميكروويف على تردد 2.4 جيجاهرتز لتسخين جزيئات الماء، وهو نفس التردد الدقيق الذي تستخدمه شبكات الواي فاي القياسية. عندما يعمل الميكروويف، فإنه يسرب كمية صغيرة من الإشعاع الكهرومغناطيسي الذي يغمر المنطقة المحيطة بضوضاء لاسلكية، مما يقطع اتصالك مؤقتا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu est-ce qu un commutateur KVM dans un rack de serveurs reseau ?",
+    "output": "KVM signifie Keyboard Video Mouse. C est un appareil materiel qui permet a un administrateur reseau de controler des dizaines de serveurs differents en utilisant un seul clavier, un seul ecran et une seule souris. Il suffit d appuyer sur un bouton pour passer du controle du serveur A au serveur B.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do some Ethernet cables have a solid metal shielding inside the jacket?",
+    "output": "Shielded Twisted Pair cables, or STP, are used in industrial environments with heavy machinery or near high-voltage power lines. The metal foil blocks severe electromagnetic interference that would normally corrupt the network data. For standard home use, unshielded cables are perfectly fine.",
+    "lang": "en"
+  }
+]

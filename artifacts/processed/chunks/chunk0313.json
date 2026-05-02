@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "هل يمكنني استخدام 'باور بانك' لتشغيل المودم أثناء انقطاع الكهرباء؟",
+    "output": "نعم، ولكن ستحتاج لكابل تحويل (5V to 12V Step-up cable) لأن المودم يحتاج 12 فولت والباور بانك يخرج 5 فولت فقط. هي قطعة رخيصة تجدها في محلات الإلكترونيات وستبقيك متصلاً لساعات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box fibre a reçu une mise à jour ?",
+    "output": "Les mises à jour sont automatiques et se font souvent la nuit. Si vous remarquez que vos paramètres Wi-Fi ont été réinitialisés ou que l'interface a changé de couleur, c'est qu'une mise à jour a eu lieu. Sinon, vous ne verrez rien !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I disable the 'WPS' button on a Huawei router?",
+    "output": "Log into the web interface, go to 'Advanced' > 'Wi-Fi' > 'Wi-Fi Security Settings' and look for the WPS switch. Turn it OFF. This makes your network much harder to crack using 'WPS Pin' hacking tools.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping' وكيف أجعله أقل من 50ms؟",
+    "output": "البينغ هو سرعة رد الفعل. لتقليله: استخدم كابل إيثرنت، أغلق برامج التحميل، واختر سيرفرات قريبة (أوروبا). إذا كنت على ADSL فالبينغ غالباً سيكون فوق 40ms بسبب طبيعة النحاس، الألياف هي الحل للأرقام الصغيرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que partager mon Wi-Fi avec mon voisin ralentit ma connexion ?",
+    "output": "Oui, car vous partagez la même 'bande passante'. S'il télécharge une mise à jour sur son téléphone, votre vidéo YouTube passera en basse qualité. De plus, s'il fait quelque chose d'illégal, c'est votre adresse IP qui sera enregistrée !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between 'Reset' and 'Restart'?",
+    "output": "Restart is like a 'nap'—it clears the memory and starts fresh, keeping your settings. Reset is like a 'factory lobotomy'—it wipes everything (passwords, SSID, config) and makes the router brand new. Only Reset if you are truly lost!",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'Site Not Secure' في بعض المواقع؟",
+    "output": "هذا يعني أن الموقع لا يستخدم تشفير (HTTPS). قد يكون الموقع آمناً للقراءة فقط، ولكن لا تدخل فيه أبداً بيانات بطاقتك البنكية أو كلمات سرك، لأن أي شخص في الشبكة يمكنه 'رؤية' ما تكتبه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon décodeur IPTV coupe toutes les 2 minutes ?",
+    "output": "L'IPTV est très sensible aux micro-coupures du Wi-Fi. Si vous avez la fibre, le souci vient souvent du serveur de l'IPTV qui est saturé. Essayez de brancher le décodeur par câble pour éliminer le doute sur votre connexion locale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Limited Access' on an Android phone?",
+    "output": "Go to Wi-Fi settings, long-press your network, and select 'Modify'. Change IP settings from DHCP to 'Static'. Enter an IP like 192.168.1.50 and use DNS 8.8.8.8. This bypasses the router's struggle to assign you an address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تضعف إشارة الواي فاي إذا كان المودم بجانب 'المرآة'؟",
+    "output": "نعم! المرايا تحتوي على طبقة معدنية خلف الزجاج، والمعادن تعكس أمواج الواي فاي كأنها جدار حديدي. وضع المودم أمام مرآة كبيرة قد يحجب الإشارة عن الغرفة التي تقع خلف تلك المرآة تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je installer mon propre firmware (OpenWRT) sur ma box Idoom ?",
+    "output": "C'est risqué et souvent impossible sur les modèles propriétaires (ZTE/Huawei d'Algérie Télécom). Si vous vous trompez, la box est 'brickée' (morte). Il vaut mieux acheter un routeur compatible et le mettre derrière la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What happens if I use a 12V 1A power adapter on a router that needs 12V 2A?",
+    "output": "The router will start, but as soon as you connect many devices or use heavy Wi-Fi, it will crash or reboot. The adapter will also get dangerously hot. Always match the Volts and ensure the Amps (A) are equal or higher.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني وجود ضوء 'LOS' أحمر يرمش في المودم؟",
+    "output": "يعني Loss of Signal. هناك انقطاع في خيط الألياف البصرية. قد يكون الكابل الأصفر في بيتك مثنياً بقوة، أو هناك انقطاع في الحي. تفقد الكابل داخل البيت أولاً، وإذا كان سليماً فاتصل بمصلحة الأعطال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est compatible Wi-Fi 6 ?",
+    "output": "Regardez l'étiquette : si vous voyez 'AX' (ex: AX3000), c'est du Wi-Fi 6. Si vous voyez 'AC', c'est du Wi-Fi 5. Les nouvelles box fibre noires d'Algérie Télécom commencent à supporter ce standard plus rapide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I improve my Wi-Fi for Zoom calls?",
+    "output": "Move closer to the router or use a cable. Also, in Zoom settings, uncheck 'Enable HD'—it uses 3x more bandwidth and is the main cause of lag on slower connections. Your colleagues won't mind the slightly lower video quality!",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني منع جاري من رؤية اسم شبكتي أصلاً؟",
+    "output": "نعم، بتفعيل خيار 'Hide SSID' في إعدادات الواي فاي. ستختفي الشبكة من القائمة، وللاتصال بها يجب أن تكتب اسمها ونوع التشفير يدوياً. هي طريقة جيدة لتقليل محاولات الاختراق 'العشوائية'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse est divisée par deux quand j'utilise un VPN ?",
+    "output": "Le VPN crypte vos données et les envoie vers un serveur lointain avant d'aller sur internet. Ce 'détour' et le travail de cryptage consomment de la vitesse. Pour perdre le moins possible, choisissez un serveur VPN situé en France ou en Italie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I leave the fiber ONT (small white box) on 24/7?",
+    "output": "Yes, they are designed for constant operation. They consume very little power. However, it's a good habit to restart it once a month just to clear any 'software cobwebs' and keep the connection fresh.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا أفعل إذا نسيت كلمة سر صفحة إعدادات المودم؟",
+    "output": "إذا لم تكن هي الافتراضية (admin)، فالحل الوحيد هو عمل 'Reset' بضغط زر صغير خلف المودم بإبرة لمدة 10 ثوانٍ. سيعود المودم لحالة المصنع، ولكن انتبه! ستمسح كل إعدادات الإنترنت والواي فاي أيضاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce qu'un vieux téléphone peut ralentir tout mon Wi-Fi ?",
+    "output": "Oui, via une technologie appelée 'Airtime Fairness'. Si un vieil appareil (en Wi-Fi b/g) télécharge, le routeur passe plus de temps à lui parler, ce qui fait attendre vos appareils modernes et rapides. Éteignez les vieux gadgets inutiles !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'DNS_PROBE_FINISHED_NXDOMAIN'?",
+    "output": "Your browser can't find the website's IP. Try flushing your DNS: Open Command Prompt and type `ipconfig /flushdns`. If that fails, change your DNS to Google's (8.8.8.8) in your computer's network settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل وضع المودم فوق 'التلفاز' فكرة جيدة؟",
+    "output": "لا، التلفاز يخرج حرارة وقد يسبب تداخلات إلكترومغناطيسية تؤثر على جودة الواي فاي. أيضاً، شاشة التلفاز الكبيرة قد تعمل كحاجز للإشارة. الأفضل وضع المودم في مكان مرتفع وبعيد عن الأجهزة الإلكترونية الأخرى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le DNS directement sur ma Smart TV Samsung ?",
+    "output": "Oui ! Allez dans Réglages > Réseau > État du réseau > Paramètres IP. Réglez le DNS sur 'Manuel' et entrez 1.1.1.1. Cela peut régler les problèmes de chargement lent sur l'application YouTube de la télé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' and why does it make my voice sound like a robot?",
+    "output": "Jitter is the variance in time between data packets. If packets arrive at irregular intervals, your voice chat or video call will stutter or sound robotic. Jitter is usually caused by network congestion or a weak Wi-Fi signal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على سرعة كاملة في الصباح و 2 ميغا في المساء؟",
+    "output": "هذا يسمى 'الاختناق' أو التشبع. في المساء الجميع يشاهد نتفليكس ويوتيوب في حيك، مما يضغط على المركز الهاتفي (Central). الألياف البصرية هي الوحيدة التي تخلصك من هذا المشكل تقريباً لأن سعتها أكبر بكثير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser mon Wi-Fi contre les applications de 'décodage' ?",
+    "output": "Désactivez le **WPS** dans vos paramètres de sécurité. C'est par là que passent 99% de ces applications. Utilisez aussi un mot de passe avec des majuscules, des chiffres et un symbole comme @ ou #. Là, vous serez tranquille.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check if someone is stealing my Wi-Fi right now?",
+    "output": "Log into 192.168.1.1 and look for 'DHCP Client List' or 'Associated Devices'. If you see 'Android-xyz' or 'iPhone-de-Mouloud' and you don't know who they are, they are connected. Block their MAC address immediately!",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط مودمين في نفس البيت؟",
+    "output": "نعم، ولكن ليس مباشرة في خط الهاتف. المودم الأول يكون رئيسياً، والثاني تربطه معه بكابل LAN وتضبطه كـ 'نقطة وصول' (Access Point). هذا ممتاز لتغطية الطابق الثاني أو مرآب البيت بالإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box clignote 'Power' et ne démarre pas ?",
+    "output": "C'est souvent le signe que le transformateur (prise secteur) est fatigué et n'envoie plus assez de jus. Essayez avec un autre chargeur de même voltage (12V) pour voir si la box redémarre normalement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the best 'Channel Width' for 2.4GHz Wi-Fi?",
+    "output": "Stick to **20MHz**. While 40MHz promises more speed, it is very prone to interference in crowded buildings. 20MHz is much more stable and reliable for surfing the web in a typical Algerian apartment complex.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "The public Wi-Fi login page won't pop up on my phone. How to fix it?",
+    "output": "This happens when your browser forces a secure 'HTTPS' connection before the network can redirect you. Open your browser and type `neverssl.com` or `1.1.1.1`. These are unencrypted HTTP pages, which will force the router to intercept your request and show the login portal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "صفحة تسجيل الدخول لشبكة الواي فاي العامة لا تظهر في هاتفي. كيف أصلح ذلك؟",
+    "output": "يحدث هذا عندما يجبر متصفحك الاتصال المشفر HTTPS قبل أن يوجهك المودم للصفحة. افتح متصفحك واكتب `neverssl.com` أو `1.1.1.1`. هذه صفحات غير مشفرة، مما سيجبر المودم على اعتراض طلبك وإظهار بوابة تسجيل الدخول.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "La page de connexion du Wi-Fi public ne s'affiche pas sur mon téléphone. Que faire ?",
+    "output": "Cela arrive quand votre navigateur force une connexion sécurisée (HTTPS) avant que le réseau ne puisse vous rediriger. Ouvrez votre navigateur et tapez `neverssl.com` ou `1.1.1.1`. C'est une requête non chiffrée qui forcera l'apparition du portail de connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My router has an IPv6 setting. Should I enable it?",
+    "output": "Yes, you should. IPv4 addresses ran out years ago, and IPv6 is the modern standard that gives every device a unique address without needing complex NAT routing. Enabling it ensures compatibility with modern servers and can sometimes result in slightly lower latency in games.",
+    "lang": "en"
+  },
+  {
+    "instruction": "المودم الخاص بي يحتوي على إعداد IPv6. هل يجب أن أقوم بتفعيله؟",
+    "output": "نعم، يفضل ذلك. عناوين IPv4 نفدت منذ سنوات، و IPv6 هو المعيار الحديث الذي يمنح كل جهاز عنواناً فريداً دون الحاجة لتوجيه معقد. تفعيله يضمن التوافق مع السيرفرات الحديثة وقد يقلل من الـ Ping قليلاً في بعض الألعاب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon routeur a un paramètre IPv6. Dois-je l'activer ?",
+    "output": "Oui, c'est recommandé. Les adresses IPv4 sont épuisées depuis des années. L'IPv6 est le standard moderne offrant une adresse unique à chaque appareil. L'activer assure la compatibilité avec les nouveaux serveurs et peut légèrement améliorer la latence en jeu.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Will I be charged extra if I leave Data Roaming on while traveling abroad?",
+    "output": "Yes, heavily! Data Roaming allows your phone to connect to foreign networks, and ISPs charge exorbitant fees for international data. Unless you have purchased a specific travel package from your provider, turn Data Roaming OFF before boarding your flight.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل سيتم فرض رسوم إضافية إذا تركت خدمة 'تجوال البيانات' مفعلة أثناء السفر للخارج؟",
+    "output": "نعم، وبشكل كبير! تجوال البيانات يسمح لهاتفك بالاتصال بالشبكات الأجنبية، والشركات تفرض رسوماً باهظة جداً على البيانات الدولية. ما لم تكن قد اشتريت باقة سفر مخصصة، قم بإيقاف تشغيل تجوال البيانات قبل صعود الطائرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Vais-je payer des frais supplémentaires si je laisse l'itinérance des données activée à l'étranger ?",
+    "output": "Oui, énormément ! L'itinérance permet à votre téléphone d'utiliser des réseaux étrangers, et les FAI facturent des tarifs exorbitants pour ça. Sauf si vous avez un forfait voyage spécifique, désactivez l'itinérance des données avant de prendre l'avion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between bandwidth and internet speed?",
+    "output": "Think of bandwidth as a highway and speed as the cars. Bandwidth is how wide the highway is (how much data can travel at once), and speed is how fast the cars are driving. More bandwidth allows more devices to stream simultaneously without slowing each other down.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين سعة النطاق الترددي (Bandwidth) وسرعة الإنترنت؟",
+    "output": "تخيل أن السعة (Bandwidth) هي طريق سريع والسرعة هي السيارات. السعة هي مدى عرض الطريق (كمية البيانات التي يمكن أن تمر في نفس الوقت)، والسرعة هي مدى سرعة انطلاق السيارات. السعة الأكبر تسمح لأجهزة أكثر بالعمل في نفس الوقت دون تباطؤ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre la bande passante et la vitesse internet ?",
+    "output": "Imaginez la bande passante comme une autoroute et la vitesse comme les voitures. La bande passante est la largeur de l'autoroute (la quantité de données simultanées), et la vitesse est l'allure des voitures. Plus de bande passante permet à plusieurs appareils de fonctionner sans se gêner.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I unplug the fiber optic cable to clean the yellow connector?",
+    "output": "Absolutely not! The invisible laser inside the cable can cause permanent eye damage if you look directly at it. Additionally, fiber ends are microscopic; wiping it with a shirt will scratch it permanently. Leave fiber maintenance to trained technicians.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني فصل كابل الألياف البصرية لتنظيف الموصل الأصفر؟",
+    "output": "قطعية لا! الليزر غير المرئي داخل الكابل يمكن أن يسبب عمى دائماً إذا نظرت إليه. بالإضافة إلى ذلك، أطراف الألياف مجهرية؛ مسحها بقميصك سيؤدي إلى خدشها وتلفها للأبد. اترك صيانة الفايبر للتقنيين المتخصصين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je débrancher le câble fibre optique pour nettoyer l'embout jaune ?",
+    "output": "Absolument pas ! Le laser invisible à l'intérieur peut causer des lésions oculaires graves. De plus, les embouts sont microscopiques ; les essuyer avec un chiffon va les rayer et les détruire. Laissez la maintenance de la fibre aux techniciens.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I used a splitter on my DSL line, but my internet drops. Why?",
+    "output": "Splitters deteriorate over time, and cheap ones introduce 'noise' onto the copper line, dropping your connection. If you don't use a landline telephone anymore, bypass the splitter entirely and plug the modem's cable directly into the wall socket.",
+    "lang": "en"
+  },
+  {
+    "instruction": "استخدمت موزعاً (Splitter) لخط الـ DSL، لكن الإنترنت ينقطع. لماذا؟",
+    "output": "الموزعات تتلف مع مرور الوقت، والأنواع الرخيصة منها تسبب 'تشويشاً' في الخط النحاسي مما يفصل الإنترنت. إذا لم تكن تستخدم هاتفاً أرضياً، استغن عن الموزع تماماً وقم بتوصيل كابل المودم مباشرة في مقبس الحائط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai mis un filtre ADSL (Splitter) sur ma ligne, mais mon internet coupe. Pourquoi ?",
+    "output": "Les filtres s'usent avec le temps, et les modèles bas de gamme créent des interférences sur la ligne en cuivre. Si vous n'utilisez plus de téléphone fixe, retirez complètement le filtre et branchez la box directement sur la prise murale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Should I connect my 4K Smart TV to Wi-Fi or use an Ethernet cable?",
+    "output": "Whenever possible, use an Ethernet cable. 4K streaming demands a high, constant bit rate. Wi-Fi is susceptible to interference from microwaves or neighbors, causing buffering. A direct Ethernet cable guarantees maximum stability for your Netflix streams.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يجب أن أربط تلفازي الذكي (4K) بالواي فاي أم أستخدم كابل إيثرنت؟",
+    "output": "كلما أمكن ذلك، استخدم كابل الإيثرنت. بث 4K يتطلب تدفق بيانات عالٍ وثابت. الواي فاي عرضة للتشويش من الجيران أو الأجهزة الأخرى مما يسبب التقطيع في الصورة. الكابل يضمن لك أقصى درجات الاستقرار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Dois-je connecter ma Smart TV 4K au Wi-Fi ou utiliser un câble Ethernet ?",
+    "output": "Dans la mesure du possible, utilisez un câble Ethernet. Le streaming 4K exige un débit constant. Le Wi-Fi est sensible aux interférences, ce qui provoque des coupures d'image. Le câble garantit une stabilité maximale pour vos soirées films.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My router feels quite warm to the touch. Is it going to break?",
+    "output": "Warm is normal, hot to the point it burns your hand is bad. Routers process millions of data packets and lack internal cooling fans. Just make sure it is not sitting in direct sunlight, placed on a soft fabric that blocks its vents, or stacked on top of another hot device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أشعر أن حرارة المودم مرتفعة عند لمسه. هل سيتعطل؟",
+    "output": "الدفء طبيعي، لكن الحرارة اللاسعة سيئة. أجهزة المودم تعالج ملايين البيانات ولا تحتوي على مراوح تبريد. فقط تأكد من عدم وضعه في الشمس، أو على قماش يسد فتحات التهوية، أو فوق جهاز ساخن آخر مثل جهاز الاستقبال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon routeur est assez chaud au toucher. Va-t-il tomber en panne ?",
+    "output": "Qu'il soit tiède est normal. S'il est brûlant, c'est un problème. Les routeurs n'ont pas de ventilateurs internes. Assurez-vous juste qu'il n'est pas au soleil, posé sur un tissu qui bloque l'air, ou empilé sur un autre appareil chaud.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it safe to use my ISP's default DNS servers?",
+    "output": "It's safe, but not always private or fast. ISPs often log your DNS requests to track which websites you visit, and their servers can sometimes be slow to respond. Switching to Cloudflare (1.1.1.1) is generally faster and offers better privacy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل من الآمن استخدام سيرفرات DNS الافتراضية الخاصة بمزود الخدمة؟",
+    "output": "هي آمنة، لكنها ليست دائماً سريعة أو تحترم الخصوصية. مزودو الخدمة يسجلون أحياناً طلبات الـ DNS لمعرفة المواقع التي تزورها. التبديل إلى DNS مثل Cloudflare (1.1.1.1) يكون أسرع غالباً ويمنحك خصوصية أفضل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il sûr d'utiliser les serveurs DNS par défaut de mon FAI ?",
+    "output": "C'est sûr, mais rarement privé ou rapide. Les FAI enregistrent souvent vos requêtes DNS pour voir quels sites vous visitez. Passer sur Cloudflare (1.1.1.1) est généralement plus rapide et plus respectueux de la vie privée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I pressed the reset button on my router and now I have no internet.",
+    "output": "You erased the ISP configuration! The reset button wipes all settings, including the PPPoE username and password required to connect to the central exchange. You will need to log into the router interface and re-enter the credentials provided by your ISP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ضغطت على زر الـ Reset في المودم والآن لا يوجد إنترنت.",
+    "output": "لقد مسحت إعدادات شركة الاتصالات! زر الريسيت يمسح كل شيء، بما في ذلك اسم المستخدم وكلمة السر (PPPoE) اللازمة للاتصال بالسنترال. ستحتاج للدخول لصفحة المودم وإعادة إدخال هذه البيانات التي أعطتها لك الشركة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai appuyé sur le bouton reset de mon routeur et je n'ai plus d'internet.",
+    "output": "Vous avez effacé la configuration ! Le reset supprime tous les paramètres, y compris les identifiants PPPoE nécessaires pour se connecter au réseau. Vous devez accéder à l'interface du routeur et retaper les identifiants fournis par votre opérateur.",
+    "lang": "fr"
+  }
+]

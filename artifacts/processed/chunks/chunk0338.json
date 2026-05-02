@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Peut-on utiliser la fibre pour la domotique (maison connectée) ?",
+    "output": "Absolument ! La fibre est idéale car elle gère des centaines d'appareils simultanément sans ralentir. Avec un bon routeur Wi-Fi 6, vous pouvez connecter vos ampoules, caméras, et frigos intelligents sans craindre de faire sauter votre connexion principale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I disable 'Smart Connect' on my router?",
+    "output": "Go to Wireless settings and uncheck 'Smart Connect' or 'Dual-band Selection'. This will allow you to have two separate Wi-Fi names (e.g., MyWiFi_2.4G and MyWiFi_5G). It's better for gamers who want to ensure they stay on the 5 GHz band.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا سقط المودم في الماء؟",
+    "output": "افصله عن الكهرباء فوراً! لا تحاول تشغيله. قم بتنشيفه من الخارج ثم ضعه في كيس به أرز جاف (أو حبيبات السيليكا) لمدة 48 ساعة لامتصاص الرطوبة من الداخل. إذا كنت محظوظاً، فقد يعمل مجدداً، لكن غالباً ما تتضرر الدوائر الإلكترونية بسبب الأملاح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse de téléchargement est différente sur Steam et sur Chrome ?",
+    "output": "Steam est très bien optimisé et utilise plusieurs connexions simultanées pour saturer votre ligne. Chrome, par défaut, est plus lent. Pour égaler Steam, utilisez un gestionnaire comme IDM qui divise le fichier en plusieurs morceaux téléchargés en même temps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Prioritization'?",
+    "output": "It's a QoS feature where the router identifies the type of data. It says 'This is a voice call, send it now!' and 'This is a movie download, it can wait 10 milliseconds.' This prevents your Netflix stream from making your WhatsApp call sound robotic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إطفاء أضواء المودم المزعجة في الليل؟",
+    "output": "بعض المودمات الحديثة تحتوي على خيار 'LED Control' في الإعدادات، حيث يمكنك إطفاؤها تماماً أو برمجتها لتنطفئ في وقت معين. إذا كان مودمك قديماً، فالحل البسيط والفعال هو وضع قطعة شريط لاصق داكن فوق الأضواء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I bought a 10 Gbps Ethernet cable, but I only see 1 Gbps on my PC. Did I get scammed?",
+    "output": "Not scammed, just 'bottlenecked.' A Cat6a or Cat7 cable can carry 10 Gbps, but if your PC's motherboard only has a **Gigabit (1.0 Gbps)** port and your router is also 1.0 Gbps, the cable can't perform miracles. It's like putting a 10-inch pipe between two 1-inch taps.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر الغبار الموجود داخل فتحات المودم على السرعة؟",
+    "output": "الغبار لا يلمس البيانات، لكنه يقتل التهوية. عندما يسخن المعالج الداخلي للمودم بسبب انسداد الفتحات، يبدأ بـ 'التهنيج' (Thermal Throttling) لتقليل الحرارة، مما يسبب انخفاضاً مفاجئاً في السرعة وتقطعات في الواي فاي. نظفه بضغط هواء خفيف كل بضعة أشهر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon iPhone affiche 'Privacy Warning' sur mon Wi-Fi ?",
+    "output": "C'est parce que votre routeur utilise un cryptage obsolète (comme TKIP) ou n'utilise pas d'adresse MAC privée. Pour régler ça en 2026, passez le protocole de sécurité à **WPA3** ou **WPA2-AES (CCMP)** dans les réglages de votre box. Apple veut juste vous dire que votre 'porte' est trop facile à crocheter.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Wi-Fi Optimization' found in modern routers?",
+    "output": "It's a 2026 marketing term for a real feature: the router scans the environment every few hours and automatically switches to the least congested channel. It also learns which devices need more priority based on their usage patterns. It’s like having a tiny IT guy living inside your router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب أن أترك المودم مشتغلاً أثناء سفري لمدة أسبوع؟",
+    "output": "بعيداً عن توفير الكهرباء، المودم جهاز يسخن وقد يتعرض لضغط كهربائي مفاجئ (Surge) أثناء غيابك، مما قد يؤدي لاحتراقه أو حتى نشوب حريق. كما أن إطفاءه يمنع أي محاولات اختراق لشبكتك وأنت لست موجوداً لمراقبتها. 'الحذر أفضل من الندم'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le Wi-Fi traverse l'eau (comme un aquarium) ?",
+    "output": "Très mal ! L'eau absorbe les ondes radio de 2.4 GHz (c'est d'ailleurs comme ça que fonctionne un micro-ondes). Si vous placez votre routeur derrière un grand aquarium, vous aurez une zone morte géante de l'autre côté. Évitez aussi de le mettre près des tuyaux de plomberie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set up a 'Timed Reboot' for my router?",
+    "output": "Most 2026 routers have this under 'System Tools' > 'Reboot Schedule.' Set it to restart at 4:00 AM once a week. This clears the memory leaks and resets the IP, keeping the connection fresh. It's the digital equivalent of a quick power nap for your hardware.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'Fiber to the Home' و 'Fiber to the Building'؟",
+    "output": "في **FTTH**، يصل كابل الألياف حتى منزلك مباشرة (أفضل سرعة). أما في **FTTB**، تصل الألياف للعمارة ثم يتم التوزيع بالشراكة مع كابلات نحاسية قديمة، مما يقلل السرعة قليلاً ويزيد من تأخر البيانات (Ping). تأكد دائماً من طلب FTTH للحصول على الأداء الكامل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer une adresse MAC spécifique sur mon routeur ?",
+    "output": "Allez dans 'Security' > 'MAC Filtering'. Entrez l'adresse MAC du 'squatteur' et choisissez 'Deny'. C'est radical : même s'il connaît votre mot de passe, son appareil sera rejeté par le routeur comme un videur rejette quelqu'un d'une boîte de nuit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use a 12V 1.0A power supply on a router that asks for 12V 2.0A?",
+    "output": "No, don't do it. Your router might turn on, but it will crash or reboot the moment you start a heavy download. It’s like trying to run a truck with a motorcycle battery; it doesn't have enough 'juice' to handle the peaks in workload.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر سرعة الرفع (Upload) ضعيفة جداً في اختبارات السرعة؟",
+    "output": "اتصالات الجزائر في أغلب عروضها تتبع سياسة 'التماثل غير المتساوي'. سرعة الرفع تكون عادة **10% إلى 20%** من سرعة التحميل. إذا كان لديك 100 ميغا تحميل، فمن الطبيعي أن تجد الرفع حوالي 10-20 ميغا. هذا كافٍ لرفع الملفات، لكنه قد يكون قليلاً للمصممين أو الـ Streamers.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer l'antenne de mon routeur pour une plus grande ?",
+    "output": "Si votre routeur a des antennes amovibles (SMA), oui. Une antenne 'High-Gain' (9dBi ou plus) peut augmenter la portée horizontale. Par contre, elle réduit souvent la portée verticale. C'est bien pour une grande villa de plain-pied, moins pour une maison à plusieurs étages.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'OFDMA' in Wi-Fi 6/7?",
+    "output": "It stands for Orthogonal Frequency Division Multiple Access. Instead of giving a whole channel to one device, it splits the channel into smaller sub-channels. Think of it as a delivery truck that can carry packages for 10 different houses in one trip instead of making 10 separate trips.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف أن كابل الألياف البصرية مقطوع داخل الجدار؟",
+    "output": "إذا كانت لمبة 'LOS' تومض باللون الأحمر، فهذا يعني انقطاع الإشارة تماماً. إذا لم يكن الكابل الأصفر الخارجي متضرراً، فالانقطاع داخلي. التقني يستخدم جهاز 'VFL' (قلم ليزر أحمر)؛ إذا رأيت ضوءاً أحمر يتسرب من خلال الجدار أو الأنبوب، فهناك كسر في تلك النقطة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le CPL (Powerline) fonctionne sur une multiprise ?",
+    "output": "C'est fortement déconseillé. Les multiprises filtrent les hautes fréquences, ce qui 'tue' le signal internet. Pour que le CPL fonctionne au maximum de sa forme, il doit être branché directement sur la prise murale. De nombreux modèles ont une prise 'pass-through' pour ne pas condamner la prise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Touch Provisioning' (ZTP)?",
+    "output": "It’s a 2026 feature where you plug in a new router and it automatically gets its configuration (Username, Password, VLAN) from the ISP’s cloud without you typing a single letter. It’s designed to make 'Idoom Fiber' installations idiot-proof for the average user.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع الإنترنت عند هطول الأمطار الغزيرة؟",
+    "output": "في الألياف البصرية، المطر لا يؤثر على الكابل نفسه. المشكلة تكون غالباً في تسرب المياه لعلب التوزيع الخارجية (PBO) مما يسبب تشتت الضوء، أو في انقطاع الكهرباء عن المحطات الرئيسية. إذا تكرر الأمر، أطلب من التقني فحص 'العزل' في العلبة الخارجية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi Windows me dit 'Réseau public' au lieu de 'Privé' ?",
+    "output": "C'est un réglage de sécurité. En mode 'Public', Windows cache votre PC des autres appareils de la maison (plus sûr mais pas de partage de fichiers). Pour changer, allez dans les paramètres Wi-Fi et passez le profil réseau sur **Privé**. C'est indispensable pour utiliser une imprimante Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'DFS' channel on 5GHz Wi-Fi?",
+    "output": "DFS channels are frequencies shared with weather radars. If your router detects a radar nearby, it must legally jump to another channel immediately. This can cause a temporary 1-minute Wi-Fi disconnect. If you live near an airport, avoid DFS channels (52-144) to keep your connection stable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'WiFi Agile Multiband'؟",
+    "output": "هي تقنية تجعل التنقل بين أجهزة الـ Mesh أسرع وأسلس. إذا كنت تجري مكالمة فيديو وتتحرك في المنزل، فهي تضمن انتقال هاتفك من جهاز راوتر إلى آخر دون أن تنقطع المكالمة أو يتوقف الصوت. هي العمود الفقري للبيوت الذكية في 2026.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment limiter le nombre de personnes connectées à ma box ?",
+    "output": "Dans les paramètres WLAN, cherchez 'Max Clients'. Vous pouvez le régler sur 5 ou 10, par exemple. Une fois la limite atteinte, personne d'autre ne pourra se connecter, même avec le bon mot de passe. C'est une barrière physique contre le partage excessif du code Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it worth buying a Wi-Fi 7 router if I only have 100 Mbps?",
+    "output": "Honestly? No. It's like buying a supersonic jet to travel between two nearby neighborhoods. Wi-Fi 7 shines at speeds above 2,000 Mbps. For a 100 Mbps plan, a decent **Wi-Fi 6** router will give you the exact same experience for a third of the price.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا طلب منك التقني تغيير 'الخيط الأسود' بخيط 'أصفر'؟",
+    "output": "الخيط الأسود هو كابل ألياف خارجي (Drop Cable) مخصص لتحمل العوامل الجوية. الخيط الأصفر (Patch Cord) هو داخلي ورقيق جداً. التقني يقصد غالباً استبدال الجزء التالف داخل المنزل. تأكد فقط أن الخيط الأصفر ليس مضغوطاً تحت الباب أو الأثاث.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse est divisée par deux avec mon répéteur Wi-Fi ?",
+    "output": "Parce qu'un répéteur classique utilise la même radio pour 'écouter' la box et 'répéter' vers vous. Il ne peut pas faire les deux à la fois, donc il divise le débit par deux. En 2026, préférez les répéteurs **Tri-bande** ou le **Mesh** qui ont une bande dédiée pour discuter entre eux.",
+    "lang": "fr"
+  }
+]

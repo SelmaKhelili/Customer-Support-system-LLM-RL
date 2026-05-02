@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "My smart bulbs only connect to 2.4GHz, but my router uses 5GHz.",
+    "output": "Log into your router settings and look for 'Band Steering' or 'Smart Connect'. Disable it temporarily so the 2.4GHz and 5GHz networks appear as separate names. Connect the bulbs to the 2.4GHz one, then turn Band Steering back on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I accidentally deleted a very important voicemail. Can it be recovered?",
+    "output": "In the Visual Voicemail app, scroll to the very bottom and tap 'Deleted Messages'. You can select the voicemail and tap 'Undelete' to move it back to your inbox. This only works if you haven't cleared the deleted folder.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I cancel the premium antivirus subscription on my bill?",
+    "output": "To remove the add-on, log into your account, go to 'Manage Add-ons & Services', uncheck the 'Premium Antivirus' box, and click 'Save'. The charge will be removed on your next cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is this prorated charge on my bill?",
+    "output": "A prorated charge occurs when you make a change in the middle of your billing cycle. You are only paying for the exact number of days you used the new plan or feature before the cycle ended.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you offer a discount for military veterans?",
+    "output": "Yes, we proudly offer a 15% discount on all unlimited plans for active duty military and veterans. Please visit our 'Military Offers' webpage to verify your status with ID.me.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm 65, do you have a senior citizen discount?",
+    "output": "We do! Our Unlimited 55+ plan offers premium service at a discounted rate. You can easily switch to this plan online or by visiting a local store with your ID.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I turn on closed captioning on my cable box?",
+    "output": "Press the 'Menu' or 'Options' button on your cable remote. Navigate to 'Accessibility Settings', select 'Closed Captions', and toggle it to 'On'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My local news channel disappeared from my TV guide.",
+    "output": "Sometimes channel lineups update automatically. Try rebooting your cable box by unplugging it for 30 seconds. If the channel is still missing, it may be due to a temporary local broadcast dispute.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The audio on my TV doesn't match the actors' lips.",
+    "output": "This lip-sync issue can be fixed in the settings. Press 'Menu' on your remote, go to 'Audio Setup', and adjust the 'Audio Delay' slider until the sound syncs with the picture.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I program my cable remote to control my soundbar volume?",
+    "output": "Press and hold the 'Setup' button on the remote until the light blinks. Type in the 4-digit code for your soundbar brand (found in our online manual), and test the volume buttons.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My Xbox says I have a 'Strict NAT'. How do I fix it?",
+    "output": "Log into your router at 192.168.1.1, go to the 'Gaming' or 'Port Forwarding' section, and open ports 3074, 88, and 500 for the IP address assigned to your Xbox.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am switching carriers and need my Port Out PIN.",
+    "output": "To securely transfer your number, log into our app, go to 'Account Settings' > 'Number Transfer', and click 'Generate Transfer PIN'. This 6-digit code is valid for 7 days.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I add my husband as an authorized user so he can call support?",
+    "output": "Log into your account online, navigate to 'Manage Users', click 'Add User', and enter his name and phone number. He will now be able to verify the account when calling in.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The primary account holder passed away. What is the process?",
+    "output": "Please accept my deepest condolences. To close the account or transfer the number to your name, please email a copy of the death certificate to bereavement@telecom.com, and our specialist team will handle everything.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to pay off my phone installment plan early.",
+    "output": "You can pay off your device balance anytime. Log into the app, go to 'Devices', select your phone, and click 'Pay Off Device'. You can use a credit or debit card for the remaining balance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone battery drains from 100% to 20% in two hours.",
+    "output": "Let's check your battery health. Go to Settings > Battery > Battery Health. If the maximum capacity is below 80%, the battery is chemically degraded and needs to be physically replaced.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I transfer my eSIM to my newly purchased iPhone?",
+    "output": "Keep both iPhones turned on and close to each other. During the setup of the new iPhone, it will ask 'Transfer Cellular Plan'. Select your number and it will securely move the eSIM over via Bluetooth.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone says 'No Service' after I did a software update.",
+    "output": "Software updates sometimes reset network profiles. Turn on Airplane Mode for 10 seconds, then turn it off. If it still says No Service, go to Settings > General > Reset > Reset Network Settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can you unlock my phone so I can use a local SIM in Europe?",
+    "output": "Since your phone is fully paid off, I can unlock it. I have submitted the unlock request. Please connect your phone to Wi-Fi within the next 24 hours to receive the unlock policy update from Apple/Google.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How much does it cost to call India from the US?",
+    "output": "Standard international rates apply. It is $3.00 per minute. However, you can add our 'Global Calling' package for $15/month, which gives you unlimited calls to India and 50 other countries.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you have a roaming package for Royal Caribbean cruise ships?",
+    "output": "Yes, we offer a Maritime Cruise Package. For $50, you get 50 minutes of talk, 100 texts, and 500MB of data to use on the ship's satellite network. Would you like to activate this?",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need Wi-Fi on my flight tomorrow. Is that included?",
+    "output": "Yes, if you are on our premium unlimited plan, you get free in-flight Wi-Fi on partnered airlines. Just turn on Wi-Fi during the flight, select the airline's network, and choose the 'Carrier Free Wi-Fi' option.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am being charged $40 for roaming in Canada, but I thought it was free!",
+    "output": "Let me investigate. It appears you were connected to a maritime network while near the border on a ferry, which isn't covered. As a one-time courtesy, I will credit this $40 back to your account.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I get the 5G Home Internet gateway setup?",
+    "output": "It's plug-and-play! Place the gateway near a window for the best 5G signal, plug it into a power outlet, and use our app to scan the QR code on the bottom to configure your Wi-Fi name.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I have terrible cell service inside my metal building. Can I get a signal booster?",
+    "output": "We do sell network extenders that plug into your home broadband to create a mini cell tower inside your house. Alternatively, turning on 'Wi-Fi Calling' in your phone settings will fix this for free.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My calls keep dropping exactly at 5:00 PM every day.",
+    "output": "This sounds like severe network congestion during rush hour in your sector. I am opening a network engineering ticket so our team can evaluate the tower's capacity and optimize the radio frequencies.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I unlist my landline number from the public directory?",
+    "output": "I can process that for you. I have marked your landline as 'Non-Published'. It will be removed from online directories within 48 hours and will not appear in the next printed phonebook.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to change the language of my voicemail prompts from Spanish back to English.",
+    "output": "Dial into your voicemail and press 4 for Personal Options, then press 4 again for Language Options. Select 1 for English, and all future automated prompts will play in English.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My cable box is frozen and won't respond to the remote at all.",
+    "output": "Let's perform a hard reset. Unplug the power cord from the back of the cable box, wait exactly 30 seconds, and plug it back in. It will take about 3 minutes to reboot and download the guide.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I got a text saying my account is locked and a link to verify it.",
+    "output": "Please do not click that link! It is a phishing scam attempting to steal your login credentials. Forward the text to 7726 (SPAM) and then delete the message.",
+    "lang": "en"
+  }
+]

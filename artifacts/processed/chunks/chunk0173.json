@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "هناك عطل عام في الحي، متى سيتم إصلاحه؟",
+    "output": "نعتذر عن هذا الانقطاع المفاجئ بسبب أعمال حفريات خارجية. فرق الطوارئ متواجدة في الموقع حالياً، والوقت التقديري لعودة الخدمة بالكامل هو ساعتين من الآن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أفعل خدمة انتظار المكالمات؟",
+    "output": "لتفعيل انتظار المكالمات، افتح تطبيق الاتصال في هاتفك، واطلب الرمز *43# ثم اضغط على زر الاتصال. ستسمع رسالة صوتية تؤكد تفعيل الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لا أريد خدمة البريد الصوتي، كيف يمكنني إلغاؤها؟",
+    "output": "لإلغاء البريد الصوتي بالكامل حتى لا يترك لك المتصلون رسائل، يمكنك إرسال رمز الإلغاء النصي المخصص، أو يمكنني إيقاف الخدمة من النظام الآن بناءً على طلبك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "مساحة التخزين السحابية الخاصة بالخط ممتلئة.",
+    "output": "يمكنك مسح الملفات القديمة لتوفير مساحة، أو ترقية باقتك السحابية. اذهب إلى تطبيق التخزين الخاص بنا واختر 'ترقية السعة' للحصول على 50 جيجابايت إضافية مقابل رسوم رمزية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أضعت هاتفي هل يمكنكم تحديد موقعه؟",
+    "output": "نحن كشركة اتصالات لا نملك صلاحية تتبع الموقع الجغرافي للأجهزة لأسباب تتعلق بالخصوصية. يرجى استخدام تطبيقات تتبع الأجهزة مثل 'Find My iPhone' أو 'Find My Device' من جوجل للعثور عليه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الشريحة مقفلة برمز PIN، ما هو الرمز الافتراضي؟",
+    "output": "الرمز الافتراضي لمعظم شرائحنا هو '0000' أو '1234'. إذا قمت بتغييره سابقاً ونسيته، لا تستمر في التخمين حتى لا تحترق الشريحة، واستخدم رمز الـ PUK بدلاً من ذلك لفتحها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I need help setting up my new voicemail greeting.",
+    "output": "To set up your greeting, press and hold the '1' key on your dial pad to access voicemail, enter your PIN, press '3' for greeting options, and then '1' to record a new personal greeting.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone is showing 'SOS only' in the top corner.",
+    "output": "This means your phone has lost connection to our network but can still dial emergency services via other towers. Please restart your phone and ensure your software is fully updated.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I check my remaining data balance?",
+    "output": "You can quickly check your data usage by dialing *#100# and pressing call, or by checking the 'Usage' tab on the home screen of our mobile app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I cannot receive any text messages from iPhones.",
+    "output": "If you recently switched from Apple to Android, your number might still be registered with iMessage. You need to visit Apple's 'Deregister iMessage' website to release your number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use my mobile hotspot for my smart TV?",
+    "output": "Yes, you can connect your TV to your mobile hotspot. However, streaming HD video consumes a lot of data and will quickly deplete your monthly hotspot allowance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why are my calls dropping when I drive on the highway?",
+    "output": "Call drops at high speeds can happen during the handoff between cell towers. We are constantly optimizing tower handoffs, but ensuring 'VoLTE' is enabled in your settings helps stabilize the connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to block a specific number from calling me.",
+    "output": "You can block the number directly from your phone's recent calls list by tapping the 'i' icon and selecting 'Block this Caller', or I can add a network-level block for you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone says 'Not Registered on Network'.",
+    "output": "This error usually indicates a SIM card issue. Please power off the device, remove the SIM, wipe it gently with a dry cloth, reinsert it, and power the phone back on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can you track my stolen phone using the IMEI?",
+    "output": "As a carrier, we cannot track the live GPS location of a device. We can only blacklist the IMEI so it cannot be used on any network. Please use 'Find My Device' to locate it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to upgrade to a 5G SIM card.",
+    "output": "If you have a 4G SIM, upgrading to a 5G SIM is completely free. We can mail one to your home within 3 business days, or you can pick one up today at any retail store.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up autopay with my checking account?",
+    "output": "You can set up ACH autopay by logging into your online portal, navigating to 'Payment Methods', selecting 'Add Bank Account', and entering your routing and account numbers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need a copy of last year's January bill.",
+    "output": "Past statements are available for up to 18 months online. Go to 'Billing History' in your account, select the year from the dropdown menu, and click 'Download PDF' next to the January statement.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why am I being charged a 'Regulatory Recovery Fee'?",
+    "output": "The Regulatory Recovery Fee is a standard industry charge that helps carriers recover the costs of complying with various federal, state, and local government mandates and programs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I prepay for 6 months of service in advance?",
+    "output": "Yes, you can make an overpayment on your account at any time. The credited amount will sit on your account and automatically apply to your upcoming monthly invoices until exhausted.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My refund has not appeared on my credit card yet.",
+    "output": "Refunds typically take 3 to 5 business days to process and reflect on your bank statement, depending on your financial institution. I can provide the transaction ID for your bank if needed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is there a fee for paying my bill over the phone with an agent?",
+    "output": "Yes, there is a $5 convenience fee for agent-assisted payments. To avoid this fee, you can use our automated phone system, pay online, or use the mobile app for free.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am filing for bankruptcy, what happens to my account?",
+    "output": "Please provide us with your bankruptcy case number and the court of filing. Our legal department will place a stay on any collections activity and adjust the account according to court guidelines.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I change my billing address to a PO Box?",
+    "output": "You can use a PO Box for your mailing and billing address, but federal regulations require us to maintain a physical residential address on file for emergency 911 location purposes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I don't understand the prorated charges on my bill.",
+    "output": "Prorated charges occur when you change your plan mid-cycle. You are billed a partial amount for the days you used the old plan, and a partial amount for the days on the new plan.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I redeem my promotional gift card?",
+    "output": "Your digital gift card will be emailed to you after 60 days of active, paid service. Once received, click the link in the email to activate the card and view your virtual card numbers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My home internet speed drops drastically every evening.",
+    "output": "Evening slowdowns can be caused by neighborhood network congestion. I will run a diagnostic on your local node to see if capacity upgrades are required in your area.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The fiber line to my house is sagging very low.",
+    "output": "A low-hanging fiber line is a safety hazard. I have created an urgent ticket for our exterior line technicians to re-tension and secure the aerial drop cable by tomorrow afternoon.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I access the parental controls on the router?",
+    "output": "Open the companion router app on your phone, navigate to the 'Family' or 'Parental Controls' tab. From there, you can create profiles, pause the internet, and filter adult content.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My Wi-Fi password is not working after a power outage.",
+    "output": "Sometimes a power surge can reset the router to factory defaults. Please try using the default Wi-Fi password printed on the sticker located on the bottom of the router.",
+    "lang": "en"
+  }
+]

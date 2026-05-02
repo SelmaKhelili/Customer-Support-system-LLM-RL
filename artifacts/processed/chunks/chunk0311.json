@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I factory reset a ZTE router without the password?",
+    "output": "Look for a tiny hole on the back or side labeled 'Reset.' While the router is ON, push a paperclip inside for 10-15 seconds until all the lights flash at once. It will return to 'admin/admin' or the password printed on the label.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين '2.4GHz' و '5GHz' باختصار؟",
+    "output": "الـ 2.4GHz: بطيئة، لكنها تصل لغرف بعيدة وتخترق الجدران. الـ 5GHz: سريعة جداً، لكن مداها قصير ولا تتحمل الجدران. استخدم الـ 5GHz للألعاب والتحميل بجانب المودم، والـ 2.4GHz للتصفح في الغرف الأخرى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je mettre ma box dans un meuble en verre ?",
+    "output": "Oui, le verre bloque très peu le Wi-Fi. Par contre, attention à l'aération ! Les meubles fermés gardent la chaleur. Assurez-vous qu'il y a des trous pour que l'air circule, sinon votre box va 'cuire' en silence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latent Heat' and why is it killing my internet?",
+    "output": "Latent heat builds up when you stack devices. If your router is sitting on top of a hot TV box, the heat slows down the router's processor, leading to random reboots and lag. Space them out like they are social distancing!",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف أن 'خيط الألياف' مقطوع من الخارج؟",
+    "output": "إذا وجدت لمبة 'LOS' تومض باللون الأحمر، ولم يتغير شيء بعد إعادة التشغيل وتفقد السلك الأصفر داخل البيت، فالمشكلة غالباً خارجية (قطع في العمود أو العلبة الرئيسية). هنا يجب التبليغ عن عطل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box fibre a 4 ports LAN alors que je n'en utilise qu'un ?",
+    "output": "C'est pour vous donner de la flexibilité. Vous pouvez brancher un PC, une console de jeu, une Smart TV et un décodeur IPTV en même temps. Le câble sera toujours plus stable que le Wi-Fi, utilisez-les si vous le pouvez !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I block adult sites for the whole house?",
+    "output": "The easiest way is to use **OpenDNS FamilyShield**. Change your router's DNS settings to Primary: **208.67.222.123** and Secondary: **208.67.220.123**. It blocks most bad sites automatically at the source.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استعمال 'تطويلة' لخيط الهاتف العادي؟",
+    "output": "نعم، لكن حاول أن لا تزيد عن 5-10 أمتار. الخيوط الطويلة جداً تسبب 'ضجيجاً' في الخط وتقلل من جودة الإشارة، مما يجعل الإنترنت تنقطع باستمرار. يفضل دائماً أن يكون المودم قريباً من مأخذ الهاتف الرئيسي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser mon routeur personnel derrière celui d'Algérie Télécom ?",
+    "output": "Oui, c'est même recommandé pour un meilleur Wi-Fi. Branchez votre routeur sur le port LAN1 du modem Idoom, et configurez-le. Vous aurez un meilleur signal et plus d'options de sécurité. C'est le combo gagnant !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi keeps dropping on my iPhone'?",
+    "output": "Go to Settings > Wi-Fi, tap the 'i' next to your network, and turn off **'Private Wi-Fi Address'**. Sometimes this security feature confuses older routers, making them 'kick' the iPhone off the network every few minutes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يشتعل ضوء 'الإنترنت' باللون الأخضر ولكن لا توجد تصفح؟",
+    "output": "هذا يعني أن المودم متصل بالشبكة، لكن هناك مشكلة في 'السيرفر' أو في 'DNS'. جرب فتح موقع جوجل؛ إذا فتح فالمشكلة في الموقع الذي تحاول دخوله. إذا لم يفتح شيء، فغير الـ DNS إلى 8.8.8.8.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le débit fibre est-il asymétrique (plus de download que d'upload) ?",
+    "output": "C'est un choix commercial et technique. La plupart des gens téléchargent beaucoup mais envoient peu de données. En limitant l'upload, l'opérateur peut offrir des prix plus bas. Si vous voulez un débit symétrique, il faut passer sur des offres 'Pro' très chères.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use an old Android phone as a Wi-Fi repeater?",
+    "output": "Yes! You can download apps like 'NetShare' or 'EveryProxy' from the Play Store. It allows your phone to share its Wi-Fi connection with other devices. It's a great 'life hack' for getting signal in a dead spot without buying a real repeater.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Mu-MIMO' وهل هي مفيدة لعائلة كبيرة؟",
+    "output": "نعم، هي مفيدة جداً! تسمح للمودم بالتحدث مع عدة أجهزة في 'نفس اللحظة' بدلاً من الانتظار بالدور. إذا كان لديك 4 أشخاص يشاهدون فيديوهات في نفس الوقت، فهذه الميزة ستمنع التقطيع عن الجميع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le Wi-Fi traverse l'eau ?",
+    "output": "Non, l'eau bloque totalement les ondes Wi-Fi. Si vous avez un aquarium géant entre votre box et votre PC, vous n'aurez aucun signal. Pareil pour les murs très humides ou les grosses plantes vertes gorgées d'eau !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'NAT Type 3' on my Nintendo Switch?",
+    "output": "The Switch is very picky. Give it a **Static IP** in the settings, then go to your router and put that IP in the **DMZ**. This is the only reliable way to get 'NAT Type A' or 'B' for smooth Mario Kart races.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الواي فاي' في هاتفي رغم أنه متصل؟",
+    "output": "تأكد من 'تاريخ ووقت' الهاتف. إذا كان التاريخ خاطئاً، فلن تعمل المواقع المؤمنة (HTTPS). اضبط الوقت على 'تلقائي' وستجد أن الإنترنت عادت للعمل فوراً. هي مشكلة بسيطة لكنها تحير الكثيرين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box fibre a une petite fente sur le côté ?",
+    "output": "C'est souvent l'emplacement pour une carte SIM (sur les modèles hybrides) ou un bouton caché pour le WPS ou le Reset. Si c'est juste une fente vide, c'est pour l'aération. Ne rien insérer dedans pour ne pas endommager les composants !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I hide my router inside a plastic box to protect it from dust?",
+    "output": "You can, but make sure the box has many air holes. Plastic traps heat, and dust is actually less dangerous than a 'cooked' motherboard. A well-ventilated router lasts years; a choked one lasts months.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل لمبة 'WPS' ولماذا يكرهها خبراء الحماية؟",
+    "output": "تسمح بربط الأجهزة بضغطة زر بدون كلمة سر. يكرهها الخبراء لأنها تملك ثغرة تسمح للمخترقين بتخمين 'الكود' والدخول لشبكتك في دقائق. نصيحتي: عطلها فوراً من الإعدادات واستخدم كلمة السر العادية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble RJ45 pour brancher mon téléphone fixe ?",
+    "output": "Non, la prise est plus large. Mais vous pouvez brancher un câble RJ11 (téléphone) dans un port RJ45 (internet) et ça marchera souvent car les broches centrales s'alignent. Cependant, c'est 'sale' techniquement, utilisez les bons ports !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Limited Access' on Windows 10?",
+    "output": "Try the 'Troubleshoot' option by right-clicking the Wi-Fi icon. If it says 'Gateway not available,' restart your router. If it persists, try disabling and re-enabling your Wi-Fi card in the 'Device Manager.' Windows just needs a nudge sometimes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقوية الويفي باستخدام 'علبة كوكاكولا'؟",
+    "output": "هي طريقة قديمة وفعالة جزئياً. قص علبة الألمنيوم ووضعها خلف الهوائي يعمل كـ 'عاكس' يوجه الإشارة لجهة واحدة بدلاً من ضياعها خلف المودم. هي ليست سحراً، لكنها تعطي دفعة بسيطة في اتجاه معين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un transformateur 12V d'un autre appareil ?",
+    "output": "Seulement si l'ampérage (A) est égal ou supérieur à celui d'origine. Si votre box demande 1.5A and vous donnez 0.5A, elle va redémarrer sans cesse ou griller. Vérifiez bien l'étiquette avant de brancher quoi que ce soit !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I block my own Wi-Fi during exam season?",
+    "output": "The most 'hardcore' way is to change the password to something long and random, write it on a paper, and give it to someone you trust to hide. Or, use the 'Parental Control' timer to disable internet after 8 PM automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر شبكتي في قائمة الويفي عند البحث؟",
+    "output": "قد تكون خاصية 'Hide SSID' مفعلة في المودم. في هذه الحالة، يجب عليك إضافة الشبكة يدوياً بكتابة اسمها ونوع التشفير بدقة. أو قد يكون المودم قد تعطل وبحاجة لإعادة تشغيل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je connecter plus de 20 personnes sur ma box Idoom ?",
+    "output": "Techniquement oui, mais ça va ramer sévère. Les box standards saturent vite. Si vous avez une fête, attendez-vous à ce que certains ne puissent pas se connecter ou que les vidéos ne chargent plus du tout. La box n'est pas un serveur pro !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check my Fiber signal level (dBm)?",
+    "output": "Log into your router, go to 'Status' > 'Optical Information.' Look for **'Rx Optical Power'**. It should be between **-8 dBm and -27 dBm**. If it's -30 dBm or lower, your fiber is dirty or damaged and you need a technician.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يحدث إذا قمت بـ 'تحديث' سوفتوير المودم من موقع غير رسمي؟",
+    "output": "خطر كبير! قد 'تقتل' المودم نهائياً (Brick) ويصبح غير قابل للإصلاح. أيضاً، النسخ غير الرسمية قد تحتوي على تجسس. دائماً انتظر التحديثات التلقائية من اتصالات الجزائر أو استخدم السوفتوير الأصلي فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le Wi-Fi est meilleur dans mon jardin que dans ma chambre ?",
+    "output": "Peut-être qu'il y a moins de murs entre le jardin et la box, ou que vos fenêtres sont en simple vitrage (qui laisse passer les ondes). Les cloisons de chambre avec des armoires et des miroirs sont de vrais boucliers anti-Wi-Fi.",
+    "lang": "fr"
+  }
+]

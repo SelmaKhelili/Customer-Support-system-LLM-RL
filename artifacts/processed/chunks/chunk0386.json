@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi les fichiers 'ZIP' sont-ils encore utiles en 2026 ?",
+    "output": "Pas seulement pour gagner de la place, mais pour la logistique de l'envoi. Envoyer 1000 petits fichiers séparemment est très lent car le système doit vérifier chaque transfert. Envoyer UN seul fichier ZIP est beaucoup plus rapide. C'est comme mettre 1000 lettres dans un seul carton au lieu de les donner une par une.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Frame Generation' in 2026 gaming?",
+    "output": "It’s when the AI creates entirely new frames between the ones rendered by the GPU. It can double your FPS (Frames Per Second). In 2026, it’s like a magical logistical multiplier: you get the smoothness of 120fps while your hardware only works for 60fps.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Sandbox' في أمان المعلومات؟",
+    "output": "هو 'صندوق رمل' معزول لتشغيل البرامج المشبوهة. إذا كان البرنامج يحتوي على فيروس، فإنه سيخرب الصندوق فقط ولن يستطيع الوصول لبقية الجهاز. في 2026، المتصفحات تستخدم هذا المبدأ لوجستياً لحمايتك من المواقع الخبيثة؛ كل تبويب هو سجن صغير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Modérateur IA' sur les réseaux sociaux ?",
+    "output": "C'est un algorithme qui scanne des millions de messages en une seconde pour supprimer les insultes ou le contenu illégal. En 2026, c'est la seule façon de gérer la logistique de la haine en ligne, car aucun humain ne peut lire autant de messages en temps réel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'IP68' rating really?",
+    "output": "The '6' means it's totally dust-proof. The '8' means it can survive being submerged in water (usually 1.5m for 30 mins). In 2026, it’s a logistical insurance policy for your phone. But remember: it doesn't cover salt water or hot showers—steam and salt are the true tech killers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تفشل 'الترجمة الآلية' أحياناً في فهم النكات؟",
+    "output": "لأن النكتة تعتمد على 'السياق الثقافي' (Cultural Context) وليس المعنى الحرفي. في 2026، رغم تطور الذكاء الاصطناعي، إلا أنه لا يزال يكافح لوجستياً لربط الكلمات بالمشاعر والتاريخ البشري. الترجمة هي نقل 'روح' الكلام، وليس فقط ترتيب المفردات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les ordinateurs portables de 2026 n'ont-ils plus de disque dur interne ?",
+    "output": "Parce qu'un disque dur (HDD) est trop fragile, bruyant et lent. La logistique de la mobilité exige de la solidité. Le SSD est devenu si abordable en 2026 qu'installer un disque mécanique dans un laptop serait comme mettre un moteur de tracteur dans une Tesla.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Target Wake Time' (TWT)?",
+    "output": "It allows the router and your phone to schedule when the phone 'wakes up' to receive data. Instead of being 'always on' and wasting battery, the phone sleeps for milliseconds at a time. It’s logistical scheduling that saves up to 30% battery for IoT devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Antivirus' السحابي؟",
+    "output": "هو برنامج لا يحتاج لتحميل 'قاعدة بيانات' ضخمة على جهازك. بدلاً من ذلك، هو يرسل بصمة الملفات المشبوهة لسيرفر الشركة في 2026 ليتم فحصها فوراً. هو أخف على الجهاز لوجستياً وأسرع في اكتشاف الفيروسات الجديدة التي ظهرت قبل دقائق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Réalité Virtuelle' autonome (Standalone VR) ?",
+    "output": "C'est un casque qui contient son propre processeur et sa propre batterie (comme l'Oculus/Quest). Pas besoin de câbles ni de PC puissant. En 2026, c'est le standard car la logistique du 'sans-fil' est primordiale pour l'immersion. Vous pouvez jouer dans votre jardin ou votre salon sans trébucher.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'E-Ink' and why is it only on E-readers?",
+    "output": "E-Ink uses tiny capsules of black and white pigment that move with electricity. Once they move, they stay there without using any power. In 2026, it’s perfect for reading (it looks like paper) but too slow for video. It’s a logistical masterpiece of power saving for static text.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المتصفح 'إذن الموقع' (Location) دائماً؟",
+    "output": "ليعطيك نتائج قريبة منك (مثل حالة الطقس في الجزائر أو أقرب مطعم). في 2026، هذه بيانات لوجستية قيمة للمعلنين أيضاً. إذا كنت لا تحتاج لخدمات مكانية من الموقع، ارفض الطلب؛ لا داعي لأن يعرف موقع 'خلفيات شاشة' أين تسكن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le format 'MP3' est-il toujours là en 2026 ?",
+    "output": "Parce qu'il est 'suffisamment bon' pour la plupart des oreilles et compatible avec absolument TOUT. Même si le format FLAC est de meilleure qualité, le MP3 reste le standard logistique universel de l'audio numérique depuis 30 ans. On ne change pas une équipe qui gagne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bitrate' in 2026 streaming?",
+    "output": "Bitrate is how much data is sent every second of a video. A 4K movie with a low bitrate looks like a blurry mess; a 4K movie with a high bitrate looks like real life. In 2026, speed doesn't matter if the provider limits your bitrate—it’s the 'quality' of the logistical flow.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Firmware' وماذا يحدث إذا انقطع الكهرباء أثناء تحديثه؟",
+    "output": "هو 'نظام التشغيل المصغر' المحفور داخل القطع (مثل الراوتر). إذا انقطع الكهرباء أثناء تحديثه في 2026، قد يصبح الجهاز 'جثة هامدة' (Bricked) لأنه فقد تعليمات التشغيل الأساسية. التحديث هو عملية لوجستية حساسة جداً؛ دائماً تأكد من استقرار الطاقة قبل البدء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Adblocker' en 2026 ?",
+    "output": "C'est un logiciel qui filtre le code des sites pour empêcher les publicités de s'afficher. En 2026, c'est aussi un outil de sécurité : beaucoup de publicités malveillantes sont bloquées. C'est un filtre logistique qui rend le web plus propre, plus rapide et moins énervant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cloud Sync' conflict?",
+    "output": "It happens when you edit the same file on two different devices at the same time. The cloud doesn't know which one to keep. In 2026, it usually creates a 'conflicted copy'. It’s a logistical 'misunderstanding' that requires a human to decide which version is the right one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تصبح 'سماعات البلوتوث' ضعيفة الصوت بعد أشهر؟",
+    "output": "غالباً ليس بسبب البطارية، بل بسبب 'الأوساخ' التي تسد الفتحات الصغيرة جداً. في 2026، مع دقة التصميم، أي عائق بسيط يمنع الصوت فيزيائياً. التنظيف الدوري هو الصيانة اللوجستية الأهم للسماعات قبل التفكير في أنها تعطلت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les écrans de 2026 sont-ils 'incurvés' (Curved) ?",
+    "output": "Pour les grands moniteurs, l'incurvation permet de garder chaque point de l'écran à la même distance de vos yeux. Cela réduit la fatigue oculaire et augmente l'immersion. C'est de la logistique géométrique pour s'adapter à la courbure naturelle de la vision humaine.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dark Web' monitoring in 2026 antivirus?",
+    "output": "It’s a service that scans the hidden parts of the internet to see if your email or password has been leaked in a data breach. If it finds your info, it alerts you to change your passwords immediately. It’s an early warning system for your logistical identity.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Preamble Puncturing' and why does it feel like a cheat code?",
+    "output": "It essentially allows your router to 'skip' over interference. Imagine a 160MHz highway where a neighbor’s old router is blocking a 20MHz lane in the middle. Old Wi-Fi would shut down the whole road. In 2026, Wi-Fi 7 just 'punctures' (skips) that specific lane and uses the rest. It’s logistical genius for crowded apartment buildings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التصحيح التلقائي' المدعوم بالذكاء الاصطناعي في 2026؟",
+    "output": "في 2026، لوحة المفاتيح لا تصحح الإملاء فقط، بل تفهم 'المعنى'. إذا كتبت 'سأذهب للبنك'، وفهمت من سياق رسائلك أنك تقصد 'البحر'، ستقترح التصحيح بناءً على عاداتك اللوجستية في الكلام. هي لم تعد مجرد قاموس، بل أصبحت شريكاً يفهم نيتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Souveraineté des données' en 2026 ?",
+    "output": "C'est le principe selon lequel vos données doivent rester sur le sol de votre pays. En 2026, de nombreux pays imposent que les serveurs de santé ou de banque soient localisés physiquement chez eux. C'est une logistique de protection nationale pour éviter que des puissances étrangères ne coupent l'accès à vos infos vitales.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dead Reckoning' in 2026 GPS navigation?",
+    "output": "It’s when your GPS loses signal (like in a tunnel) but the car uses its own speed and steering angle sensors to 'guess' where you are. In 2026, this is so accurate you won't even notice the signal drop. It’s the backup logistics of movement when the satellites go dark.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ترفض بعض المواقع التعامل مع بطاقتي البنكية في الجزائر أحياناً؟",
+    "output": "في 2026، الأمر يتعلق غالباً بـ 'بروتوكول الأمان 3D Secure'. إذا لم تصلك رسالة التأكيد (OTP)، فهذا يعني وجود خلل في 'الربط اللوجستي' بين البنك والتاجر العالمي. تأكد دائماً أن هاتفك يستقبل الرسائل الدولية، أو استخدم تطبيقات الدفع الوسيطة التي تدعمها البنوك المحلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les écrans de 2026 utilisent-ils le 'Hertz' (Hz) variable ?",
+    "output": "Pour économiser la batterie. Si vous lisez un texte fixe, l'écran descend à 1Hz (une image par seconde). Si vous jouez, il monte à 144Hz. C'est une logistique de l'énergie : ne pas gaspiller de puissance pour rafraîchir une image qui ne bouge pas.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Metadata' and why is it more dangerous than the content?",
+    "output": "Content is what you said; metadata is who you talked to, for how long, and where you were. In 2026, AI can build a perfect map of your life just from metadata. It’s the 'logistics of the message'—knowing the envelope's details is often enough to know the secret inside.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أحمي 'الراوتر' من شمس الصيف في الجزائر؟",
+    "output": "في 2026، الراوترات القوية تعمل كالمدافئ الصغيرة. ضعها في مكان به 'تيار هواء'، وتجنب وضعها داخل خزانة مغلقة أو قرب نافذة مشمسة. إذا لمست الجهاز ووجدته ساخناً جداً، سيبدأ في تقليل سرعة الإنترنت (Throttling) كإجراء حماية لوجستي. البرودة تساوي السرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Smart Contract' (Contrat intelligent) ?",
+    "output": "C'est un code informatique qui s'exécute tout seul quand les conditions sont remplies. Exemple en 2026 : si votre avion a 2h de retard, le contrat intelligent vous rembourse automatiquement sans que vous n'ayez à remplir un formulaire. C'est la logistique de la confiance automatisée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Right to Repair' in 2026?",
+    "output": "It’s a global movement forcing tech giants to sell spare parts and manuals to everyone. In 2026, it means you can take your broken phone to a local shop in Algiers and they’ll have the official tools to fix it. It’s a logistical shift from 'planned obsolescence' to 'planned longevity'.",
+    "lang": "en"
+  }
+]

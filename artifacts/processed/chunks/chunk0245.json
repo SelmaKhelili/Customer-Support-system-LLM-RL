@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Is there a way to 'Snooze' my internet for 2 hours while I focus on work?",
+    "output": "You can use the 'Wi-Fi Schedule' feature in your router settings to turn off Wi-Fi for a specific block of time, or simply disable the Wi-Fi radio button on the modem.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise mon Wi-Fi sans mon autorisation ?",
+    "output": "Regardez la liste des 'Clients DHCP' dans votre modem. Si vous voyez un nom d'appareil (ex: 'iPhone de Ahmed') que vous ne reconnaissez pas, c'est qu'il est connecté.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل الإنترنت في هاتفي رغم وجود إشارة 4G قوية؟",
+    "output": "تأكد من تفعيل 'بيانات الهاتف'. إذا كانت مفعلة ولا يوجد إنترنت، فربما انتهت باقتك أو أن إعدادات 'نقطة الوصول' (APN) غير صحيحة. اطلب *100# للتأكد من الرصيد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I upgrade my Fiber plan to 1Gbps mid-month? Will I pay the full price?",
+    "output": "You can upgrade anytime. You will pay a pro-rated difference for the remaining days of the month. The high speed will be active within 2 hours of payment.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je demander une adresse IP publique fixe pour mon serveur de fichiers ?",
+    "output": "Oui, cette option est disponible pour 500 DA/mois. Elle permet à votre serveur d'être accessible depuis n'importe où dans le monde avec la même adresse IP.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني إلغاء اشتراكي في 'باقة الفيديو' اليومية؟",
+    "output": "أرسل كلمة 'إلغاء فيديو' إلى الرقم 555 أو استخدم التطبيق لإدارة اشتراكاتك النشطة وإيقاف التجديد التلقائي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check the 'Noise Margin' (SNR) of my ADSL line?",
+    "output": "Go to the 'Status' or 'DSL' tab in your modem interface. A Noise Margin (SNR) above 10dB is good; below 6dB will cause frequent disconnections.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon téléphone est compatible avec la '5G SA' (Stand Alone) ?",
+    "output": "La 5G SA nécessite un modem mobile de dernière génération (ex: Snapdragon X60+). Vérifiez les spécifications techniques de votre fabricant pour voir si 'SA' est listé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تحويل 'نقاط الولاء' إلى رصيد مكالمات.",
+    "output": "اطلب الكود *555#، اختر 'استبدال النقاط'، ثم اختر 'رصيد مكالمات'. سيتم تحويل نقاطك فوراً إلى مبلغ مالي مضاف لرصيدك الإضافي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I block a specific website (like Facebook) on my router for all devices?",
+    "output": "Yes, look for 'URL Filter' or 'Domain Blocking' in the router's security settings. Enter the website address and set it to 'Block' for all local IP addresses.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser ma propre box TV Android avec votre connexion Fibre ?",
+    "output": "Oui, nos services internet sont compatibles avec toutes les box Android du marché. Vous n'êtes pas obligé d'utiliser le décodeur fourni par l'entreprise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'الشبكة مشغولة' عند الاتصال بالأرقام المختصرة (مثل 121)؟",
+    "output": "هذا يحدث أثناء ساعات الذروة عندما يكون هناك ضغط كبير على مركز الاتصال. حاول الاتصال مرة أخرى بعد قليل أو استخدم خيار 'المساعدة' في التطبيق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I update the 'APN' settings on a Windows 11 laptop with a SIM slot?",
+    "output": "Go to Settings > Network & Internet > Cellular > Cellular operator settings. Click 'Add APN' and enter 'internet.telecom' in the APN field, then save and apply.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM a expiré ?",
+    "output": "Si le téléphone affiche 'Aucun service' et que vous ne pouvez même pas appeler les numéros d'urgence, la SIM est probablement désactivée. Vérifiez la date de validité via *100#.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الوضع الليلي' في تطبيق الشركة.",
+    "output": "من إعدادات التطبيق، اختر 'المظهر' (Appearance) ثم اختر 'الوضع الداكن' (Dark Mode). هذا سيساعد في تقليل إجهاد العين وتوفير بطارية الهاتف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I set a 'Data Limit' on my Windows PC so it doesn't use all my 4G data?",
+    "output": "Yes. Go to Settings > Network & Internet > Status > Data Usage. Select your Wi-Fi/Cellular connection and set a monthly limit in GB.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je demander une 'Facture Groupée' pour toutes mes lignes mobiles et fixe ?",
+    "output": "Oui, c'est le service 'Convergence'. Vous recevrez une seule facture simplifiée chaque mois regroupant la consommation de tous vos abonnements.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا تعمل 'باقة التجوال' في الطائرة؟",
+    "output": "باقات التجوال تعمل فقط مع الأبراج الأرضية. الاتصال داخل الطائرة (In-flight Roaming) يتم عبر الأقمار الصناعية وله أسعار مرتفعة جداً غير مشمولة في الباقات العادية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'IGMP Snooping' and why is it useful?",
+    "output": "IGMP Snooping is found in 'Advanced LAN' settings. It's useful if you have IPTV; it prevents the TV video traffic from flooding and slowing down your other Wi-Fi devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est trop vieux pour la vitesse que je paie ?",
+    "output": "Si vous payez pour 50 Mbps mais que votre modem est limité à la norme 'ADSL2' (max 24 Mbps), vous ne recevrez jamais la vitesse totale. Demandez un modem VDSL en agence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني حماية 'خصوصيتي' ومنع الشركة من تتبع المواقع التي أزورها؟",
+    "output": "نحن لا نراقب محتوى تصفحك. لزيادة خصوصيتك تجاه المواقع الخارجية، يمكنك استخدام ميزة 'Private DNS' في أندرويد واختيار مزود مثل DNS-over-HTTPS.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Port Forwarding' with my smart home hub (like Home Assistant)?",
+    "output": "Yes. In the router's 'Virtual Server' or 'Port Forwarding' section, map the hub's local port (e.g., 8123) to an external port. Note: This requires a Public IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer le nom affiché sur mon 'Caller ID' ?",
+    "output": "Le nom affiché dépend du répertoire de la personne qui reçoit l'appel. Au niveau réseau, seul votre numéro est transmis, pas votre nom personnel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يطلب مني كود 'PIN' عند محاولة الاتصال بشبكة الواي فاي؟",
+    "output": "هذا هو كود WPS المكون من 8 أرقام والموجود خلف المودم. ننصح بعدم استخدامه وإدخال 'كلمة سر الواي فاي' (WPA Key) بدلاً منه لضمان أمان أفضل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check if my modem is using 'Fast Path' or 'Interleaved' mode?",
+    "output": "This is visible in the 'DSL Status' of the modem. 'Fast Path' is better for gaming (lower ping), while 'Interleaved' is better for unstable lines (fewer errors).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma demande de résiliation a été prise en compte ?",
+    "output": "Vous recevrez un SMS de confirmation 'Demande de résiliation enregistrée'. Votre ligne restera active jusqu'à la fin de la période de facturation en cours.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'وضع توفير البيانات' في تطبيق اليوتيوب.",
+    "output": "اذهب إلى إعدادات اليوتيوب > توفير البيانات (Data Saving) > تفعيل 'وضع توفير البيانات'. سيقوم هذا بتقليل جودة الفيديو تلقائياً للحفاظ على باقتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Wi-Fi Calling' (VoWiFi) if I have no cellular bars but strong Wi-Fi?",
+    "output": "Yes! If VoWiFi is enabled on your phone and supported by your plan, you can make and receive calls normally using the Wi-Fi signal as your mobile tower.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je avoir un remboursement si ma fibre est coupée pendant plus de 3 jours ?",
+    "output": "Oui. Après rétablissement, déposez une réclamation. Nous créditerons votre compte d'un montant proportionnel à la durée de l'interruption (Prorata temporis).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا تظهر شبكة الواي فاي الخاصة بي في 'بلاي ستيشن 4' القديم؟",
+    "output": "جهاز PS4 القديم لا يدعم تردد 5GHz. تأكد من تفعيل تردد 2.4GHz في إعدادات المودم لكي يظهر في قائمة الشبكات على جهاز الألعاب.",
+    "lang": "ar"
+  }
+]

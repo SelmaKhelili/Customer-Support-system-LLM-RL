@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment savoir si mon câble réseau est un 'Croisé' ou un 'Droit' ?",
+    "output": "Regardez les couleurs des fils à travers le connecteur transparent aux deux bouts. Si l'ordre est identique, c'est un câble **Droit** (standard). S'il est différent, c'est un **Croisé**. Aujourd'hui, les box s'adaptent automatiquement, donc les deux fonctionnent !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Err_Name_Not_Resolved' on my Android phone?",
+    "output": "This is a DNS issue. Go to Settings > Network > Private DNS. Change it from 'Automatic' to 'Private DNS provider hostname' and type `dns.google` or `1dot1dot1dot1.cloudflare-dns.com`. It bypasses the glitchy local DNS and fixes the error.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الريسيفر' (Demo) بالواي فاي رغم أنه قريب من المودم؟",
+    "output": "بعض أجهزة الريسيفر تملك لاقط واي فاي ضعيف جداً. جرب تغيير 'تشفير' الواي فاي في المودم من WPA2-AES إلى **WPA/WPA2 Mixed**، لأن بعض الريسيفرات القديمة لا تفهم التشفير الحديث وتفشل في الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je désactiver les petites lumières de ma box ? Ça me gêne la nuit.",
+    "output": "Certaines box (comme les modèles haut de gamme) ont une option 'LED Control' dans l'interface. Si la vôtre ne l'a pas, une petite astuce de 'hacker' consiste à mettre un morceau de ruban adhésif noir ou semi-transparent sur les voyants. Radical et efficace !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I forward 'Port 3389' for Remote Desktop safely?",
+    "output": "Absolutely NOT. Port 3389 (RDP) is the #1 target for ransomware bots. If you open it, your PC will be attacked within minutes. Use a VPN to connect to your home network first, or use a secure alternative like Chrome Remote Desktop.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping' المثالي للعب 'ببجي' (PUBG) في الجزائر؟",
+    "output": "البينغ المثالي هو تحت **60ms**. إذا كان بين 60 و 100ms فاللعبة مقبولة. أما فوق 120ms فستبدأ في ملاحظة تقطيع (Lag). للحصول على أفضل بينغ، العب دائماً باستخدام كابل إيثرنت وفي سيرفرات أوروبا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box fibre a deux noms de Wi-Fi différents ?",
+    "output": "C'est parce qu'elle émet en **Dual Band**. Le Wi-Fi 2.4GHz (plus lent mais porte loin) et le Wi-Fi 5GHz (très rapide mais ne traverse pas les murs). Utilisez le 5GHz pour votre PC et le 2.4GHz pour votre téléphone quand vous changez de pièce.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'The default gateway is not available' on my laptop?",
+    "output": "Your PC lost its connection to the router's 'brain.' Right-click the network icon and select 'Troubleshoot problems'. Windows will reset the network adapter. If it keeps happening, update your Wi-Fi card drivers from the manufacturer's website.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط 'كاميرا مراقبة' بالمودم بدون أسلاك؟",
+    "output": "نعم، إذا كانت الكاميرا تدعم الواي فاي. ستحتاج فقط لتوصيلها بالكهرباء ثم تعريفها على تطبيق الهاتف الخاص بها. لكن يفضل دائماً ربط الكاميرات بالأسلاك (PoE) لضمان عدم انقطاع التصوير إذا تشوش الواي فاي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Peut-on mettre un mot de passe Wi-Fi de 50 caractères ?",
+    "output": "La limite théorique est de 63 caractères. Un mot de passe de 50 caractères est ultra-sécurisé, mais préparez-vous à passer 10 minutes à le taper sur chaque nouvel appareil ! Un mot de passe de 12 à 15 caractères avec chiffres et symboles suffit largement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and how is it different from High Ping?",
+    "output": "High Ping is a 'slow' delivery; Packet Loss is 'lost' delivery. Imagine ordering 10 pizzas: High Ping is the delivery guy being late. Packet Loss is him dropping 3 pizzas on the way. You can play with High Ping, but Packet Loss makes games unplayable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'Adresse IP introuvable' في الهاتف؟",
+    "output": "هذا يعني أن المودم ممتلئ أو لا يستطيع إعطاء هاتفك عنواناً. جرب إطفاء الواي فاي في هاتفك وإعادة تشغيله، أو قم بـ 'نسيان الشبكة' (Forget) وأعد إدخال كلمة السر. غالباً ما يحل هذا مشكلة تخصيص الـ IP.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est 'infecté' par un virus ?",
+    "output": "Les modems ne s'infectent pas comme les PC, mais ils peuvent être détournés (Botnet). Si vos voyants LAN clignotent frénétiquement alors que tous vos appareils sont éteints, c'est louche. Faites un reset et changez vos mots de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use a Wi-Fi extender with a different brand of router?",
+    "output": "Yes! Wi-Fi is a universal standard. You can mix a Huawei router with a TP-Link extender or a Xiaomi repeater. They speak the same 'language.' Just follow the setup instructions for the extender and it will work fine.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'فايبر' يحتاج لتغيير الأسلاك الداخلية للبيت؟",
+    "output": "نعم، لأن الألياف البصرية تحتاج لكابل خاص (Optical Fiber). التقني سيقوم بتمرير كابل رقيق جداً من العلبة الخارجية إلى داخل بيتك ويوصله بمودم جديد خاص بالألياف. لن تستخدم أسلاك الهاتف النحاسية القديمة للإنترنت بعد الآن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse de téléchargement chute quand je branche mon chargeur ?",
+    "output": "Certains chargeurs de mauvaise qualité génèrent des parasites électriques intenses. Si votre câble Ethernet ou votre modem est collé au chargeur, cela peut perturber le signal. Éloignez les câbles de données des câbles d'alimentation pour voir la différence !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'NAT Type: Strict' on my Xbox?",
+    "output": "Go to your router settings and enable **UPnP**. If that doesn't work, give your Xbox a static IP and put that IP in the **DMZ**. This opens all the doors for Xbox Live and you'll get 'NAT Type: Open' instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل فتحة 'Reset' الموجودة خلف المودم؟",
+    "output": "هذه الفتحة هي 'الملاذ الأخير'. عند الضغط عليها، تمسح كل الإعدادات والتغييرات التي قمت بها وتعيد المودم كما خرج من المصنع. استخدمها فقط إذا تعطل المودم تماماً أو نسيت كل كلمات السر الخاصة به.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma box fibre en position verticale ?",
+    "output": "Oui, la plupart des box fibre sont conçues pour fonctionner soit à plat, soit à la verticale (parfois avec un socle). L'important est de ne pas boucher les grilles d'aération situées sur les côtés ou en dessous pour éviter la surchauffe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' and how can I test it?",
+    "output": "Jitter is the 'consistency' of your ping. If your ping jumps from 50ms to 200ms and back, that's high jitter. You can test it on sites like 'Cloudflare Speed Test.' High jitter is actually worse for gaming and video calls than a high but stable ping.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'بث الشاشة' (Cast) من الهاتف للتلفاز أحياناً؟",
+    "output": "يجب أن يكون الهاتف والتلفاز متصلين بـ **نفس الشبكة** وبنفس التردد (مثلاً كلاهما على 2.4GHz). إذا كان الهاتف على 5GHz والتلفاز على 2.4GHz، فقد لا يريان بعضهما البعض. تأكد من توحيد الشبكة وستعمل الخاصية فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est en 'Annex A' ou 'Annex B' ?",
+    "output": "En Algérie, on utilise l'**Annex A** (ADSL over POTS). C'est écrit sur l'étiquette au dos du modem ou dans les réglages système. Si vous achetez un modem en Allemagne (Annex B), il ne fonctionnera jamais sur nos lignes ADSL.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 1194' for my home VPN server?",
+    "output": "Yes, Port 1194 is the default for OpenVPN. It's safe to open if you are running a VPN server on a Raspberry Pi or NAS. It's one of the few ports worth forwarding because it allows you to access your home files securely from anywhere.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني زيادة سرعة الرفع (Upload) في الـ ADSL؟",
+    "output": "للأسف، الـ ADSL تقنية 'غير متماثلة' (Asymmetric)، وسرعة الرفع فيها محدودة جداً (غالباً 1 ميغا). لا يمكنك زيادتها برمجياً. الحل الوحيد للحصول على رفع عالي (مثلاً لليوتيوبرز) هو الانتقال للألياف البصرية (VDSL أو Fiber).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My Idoom Fiber modem has a 'PON' light flashing green. What does it mean?",
+    "output": "A flashing 'PON' light means your modem is trying to authenticate with the central office but failing. It's like your modem is knocking on the door, but the ISP isn't answering. Check if your fiber cable is bent; if not, you likely need a technician to 'reactivate' your serial number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني التقني دائماً وضع المودم في 'مكان مفتوح'؟",
+    "output": "لأن الجدران، خاصة الطوب الأحمر في الجزائر، تمتص إشارة الواي فاي كأنها إسفنجة. وضع المودم داخل خزانة أو خلف أريكة يقلل المدى بنسبة 50%. المودم يحب أن يكون 'سيد المكان' ليتمكن من توزيع الأمواج في كل الاتجاهات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble Ethernet de catégorie 5 (Cat5) pour la fibre 300 Mbps ?",
+    "output": "Surtout pas ! Le Cat5 est limité à 100 Mbps. Si vous l'utilisez, vous bridez votre connexion de luxe. Il vous faut au minimum un câble **Cat5e** ou mieux, un **Cat6**, pour laisser passer toute la puissance de la fibre jusqu'à votre PC.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I heard that 'Wi-Fi 6' is coming to Algeria. Is it worth buying a new phone for?",
+    "output": "Wi-Fi 6 is great if you have 50+ devices or want insane speeds next to the router. But unless you have a 100Mbps+ fiber plan, you won't see much difference in your daily TikTok scroll. Save your money until the Wi-Fi 6 routers become the standard at the agency.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'VDSL' وهل هو متوفر في كل مكان؟",
+    "output": "الـ VDSL هو الأخ الأكبر والأسرع للـ ADSL. يمكنه الوصول لسرعات 50 و100 ميغا عبر أسلاك النحاس العادية. لكنه يتطلب أن تكون قريباً جداً من خزانة الإنترنت (MSAN) في حيك. إذا كنت بعيداً بأكثر من 1 كلم، فلن يعمل معك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box s'éteint toute seule quand il fait très chaud ?",
+    "output": "C'est une sécurité thermique. En été, si la température interne dépasse un certain seuil, la box se coupe pour éviter que ses puces ne fondent. Essayez de ne pas la poser sur un autre appareil chaud (comme un décodeur) et laissez-la respirer.",
+    "lang": "fr"
+  }
+]

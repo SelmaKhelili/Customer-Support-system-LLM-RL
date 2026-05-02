@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je utiliser un 'Inverteur' de voiture pour ma box ?",
+    "output": "Oui, mais attention à la qualité du signal électrique. Un inverteur 'Pur Sinus' est préférable pour l'électronique sensible de la box. Cela peut être utile en camping si vous avez besoin d'un point d'accès Wi-Fi via 4G.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi doesn't have a valid IP' on a Chromebook?",
+    "output": "Click the clock > Settings > Network > Wi-Fi. Click the arrow next to your network and select **'Forget'**. Then turn Wi-Fi off and back on. Re-entering the password fresh usually forces the Chromebook to grab a valid IP from the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع خدمة الإنترنت عندما تمطر؟",
+    "output": "في الـ ADSL، مياه الأمطار قد تدخل للعلب المعدنية في الشارع أو التوصيلات القديمة وتسبب 'تلامس' (Short circuit). هذا يضعف الإشارة ويقطعها. في الألياف البصرية هذا نادراً ما يحدث لأن الكابلات معزولة تماماً ولا تتأثر بالرطوبة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I’m getting a 'De-authentication Attack' notification on my security app. Am I being hacked?",
+    "output": "Not necessarily a hacker in a hoodie—it's often just a neighbor's buggy Wi-Fi extender trying to talk to your router. However, to be safe, disable WPS immediately and switch to WPA3 if your devices support it. It makes those 'de-auth' packets much harder to spoof.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الغبار يؤثر على سرعة المودم؟ خيط الهاتف عندي مغطى بالغبار.",
+    "output": "الغبار على الخيط من الخارج لا يضر، لكن إذا دخل الغبار إلى 'فتحات التهوية' في المودم أو داخل 'مقبس الهاتف' (الفيشة)، فقد يسبب سخونة زائدة أو تلامس ضعيف يقلل السرعة. نظف الفتحات بفرشاة جافة وستلاحظ أن المودم أصبح 'يتنفس' أفضل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon modem redémarre tout seul dès que j'allume le climatiseur. Pourquoi ?",
+    "output": "C'est une chute de tension (Voltage Drop). Votre réseau électrique est instable. Le modem est très sensible aux micro-variations. La solution est d'utiliser un **petit stabilisateur de tension** ou un onduleur (UPS) pour garder votre connexion vivante même quand le compresseur du clim démarre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 22' for SFTP? My office needs to upload files securely.",
+    "output": "Yes, Port 22 (SSH/SFTP) is open and perfect for secure transfers. Just a tip: since Port 22 is a favorite target for bots, try changing the 'External Port' to something random like 2222 in your router settings while keeping the 'Internal Port' as 22. Stealth mode activated!",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'Identifiants Incorrects' رغم أنني لم أغير شيئاً؟",
+    "output": "هذه الرسالة تعني أن اسم المستخدم أو كلمة السر في إعدادات المودم غير صحيحة. قد يحدث هذا بعد 'Reset' تلقائي أو إذا انتهت صلاحية اشتراكك. تأكد من شحن رصيدك، ثم أعد إدخال البيانات الموجودة في عقدك بدقة (تأكد من الحروف الكبيرة والصغيرة).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux brancher ma box sur une multiprise parafoudre ?",
+    "output": "C'est même fortement recommandé ! En Algérie, les orages peuvent envoyer des surtensions dans le réseau. Une multiprise parafoudre protégera le circuit d'alimentation de votre box. Par contre, ne branchez pas votre boîtier CPL dessus, sinon le débit s'effondrera.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My Wi-Fi signal is full, but websites take 10 seconds to start loading. Help!",
+    "output": "That's 'Latency' or a 'DNS Hang.' Your signal is strong, but the 'directions' are lost. Change your DNS to **1.1.1.1** (Cloudflare). It's like giving your browser a faster map—it won't increase top speed, but it makes every click feel instant.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف إذا كان كابل الألياف البصرية (الخيط الأصفر) أصلي أو مقلد؟",
+    "output": "الكابل الأصلي يكون مرناً ولا ينكسر بسهولة عند اللمس، وتكون الكتابة عليه واضحة (غالباً G.657.A2). المقلد يكون بلاستيكه صلباً وقد يسبب ضياعاً في الإشارة. يفضل دائماً استخدام الكابل الذي يوفره التقني عند التركيب لضمان أفضل سرعة ضوئية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléchargement s'arrête à 99% sur Chrome ?",
+    "output": "Ce n'est pas votre internet, c'est votre antivirus ou Chrome qui 'scanne' le fichier à la fin. Si votre disque dur est lent ou plein, cela peut prendre du temps. Attendez quelques minutes ou vérifiez si votre dossier 'Téléchargements' n'est pas saturé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I hide my Wi-Fi but still connect my printer?",
+    "output": "Yes, but it's a bit of a headache. You'll have to manually type the SSID (network name) and password into the printer's tiny screen. Tip: Connect the printer *before* you hide the SSID, then hide it. Most printers will remember the 'ghost' network and stay connected.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'WLAN' و 'LAN' في خلف المودم؟",
+    "output": "الـ **WLAN** هو الواي فاي (الشبكة اللاسلكية). أما الـ **LAN** فهي الفتحات الأربعة التي تربط فيها الكابلات للأجهزة القريبة مثل الكمبيوتر أو الرسيفر. كابل الـ LAN دائماً أسرع وأكثر استقراراً من الـ WLAN.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que laisser le Wi-Fi allumé toute la nuit est mauvais pour la santé ?",
+    "output": "Aucune étude scientifique n'a prouvé de danger réel aux doses d'ondes émises par une box domestique. C'est bien moins puissant qu'un téléphone portable. Par contre, éteindre le Wi-Fi la nuit peut aider vos enfants à mieux dormir... et ça, c'est prouvé !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm setting up a VPN on my router. Will it slow down my internet?",
+    "output": "Short answer: Yes. Encryption is heavy work for a standard router's brain. Expect a 10-30% drop in speed. If you have a 300Mbps line, your router might only handle 50Mbps through the VPN. For full speed, run the VPN on your PC/Phone instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع الإنترنت عندما أرفع 'ستوري' على انستغرام؟",
+    "output": "هذا يحدث في الـ ADSL لأن قناة الرفع (Upload) ضيقة جداً (عادة 1 ميغا). عندما ترفع فيديو، يمتلئ 'الأنبوب' تماماً وتتوقف طلبات التصفح الأخرى. الحل؟ قلل جودة الرفع في إعدادات التطبيق أو انتقل للألياف البصرية (Fiber).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est piratée par un voisin ?",
+    "output": "Allez dans l'interface (192.168.1.1), rubrique 'DHCP List'. Si vous voyez un appareil nommé 'Galaxy-de-Mouloud' alors que vous n'avez pas de Mouloud chez vous, changez votre mot de passe et désactivez le WPS immédiatement. Mouloud devra trouver une autre victime !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix the 'DNS Server might be unavailable' error on PS5?",
+    "output": "Don't trust the 'Auto' settings. Go to Network > Set Up Internet Connection > Advanced. Set Primary DNS to **8.8.8.8** and Secondary to **8.8.4.4**. This bypasses local congestion and gets you back into the game lobby faster.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط مودم 4G مع مودم ADSL لزيادة السرعة؟",
+    "output": "لا يمكنك دمجهما مباشرة في مودم عادي. ستحتاج لجهاز يسمى 'Load Balance Router'. هذا الجهاز يأخذ الخطين معاً ويوزعهما على أجهزتك. مفيد جداً إذا كنت تريد إنترنت لا ينقطع أبداً (Redundancy).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer l'adresse IP de ma box (192.168.1.1) ?",
+    "output": "Oui, dans les paramètres LAN. Vous pouvez la changer en 192.168.0.1 ou autre. C'est utile si vous avez deux routeurs sur le même réseau pour éviter un 'conflit d'IP'. N'oubliez pas la nouvelle adresse, sinon vous ne pourrez plus configurer votre box !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'UPnP' and why do gamers keep talking about it?",
+    "output": "UPnP (Universal Plug and Play) is like a 'VIP pass' for your apps. It lets games automatically open the ports they need to communicate. It's great for gaming but slightly risky for security. For most people, keeping it **Enabled** is the best balance for easy gaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يصبح الإنترنت بطيئاً جداً عندما تمتلئ باقة الـ 4G؟",
+    "output": "لأنك تدخل في 'التدفق المنخفض' (Reduced Speed). نحن لا نقطع الإنترنت تماماً، بل نجعله بطيئاً جداً (مثل 512kbps) لتتمكن من إرسال رسائل واتساب فقط. لتستعيد السرعة، يجب تجديد الباقة أو شراء 'Pass' إضافي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment nettoyer les connecteurs d'une box sans l'abîmer ?",
+    "output": "Utilisez une bombe à air sec pour chasser la poussière des ports. Pour les contacts oxydés (couleur verdâtre), un coton-tige avec un peu d'alcool isopropylique suffit. Surtout, faites-le quand la box est éteinte et débranchée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 8080' for my home security camera?",
+    "output": "Yes, Port 8080 is open. It's often used as an alternative to Port 80 (HTTP). It's a good choice for web interfaces of cameras, but make sure the camera itself has a very strong password, as 8080 is frequently scanned by hackers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني وجود 'علامة تعجب صفراء' على أيقونة الشبكة؟",
+    "output": "تعني 'اتصال بدون إنترنت'. جهازك متصل بالمودم بالكابل أو الواي فاي، لكن المودم لا يتلقى إشارة من الشركة. تأكد من لمبة 'Internet'؛ إذا كانت حمراء أو مطفأة، فالمشكلة في الخط الخارجي أو انتهاء الاشتراك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que ma box fibre consomme beaucoup d'électricité ?",
+    "output": "Pas du tout. Une box fibre consomme environ 10 à 15 Watts, soit moins qu'une ampoule classique. La laisser allumée toute l'année vous coûtera très peu sur votre facture de la Sonelgaz, mais son utilité est immense !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi not showing up' on my new Windows 11 laptop?",
+    "output": "Check if your laptop has a 'Wi-Fi 6' card. Some older routers use security settings (like WPA-TKIP) that Windows 11 hates. Log into your router using another device and change the security to **WPA2-AES**. Your laptop should see it instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تنجح عملية 'الدفع الإلكتروني' لتعبئة الإنترنت أحياناً؟",
+    "output": "تأكد من تفعيل خاصية 'الدفع عبر الإنترنت' في بطاقتك الذهبية أو البنكية. أيضاً، قد يكون هناك ضغط على سيرفرات 'بريد الجزائر'. جرب المحاولة في وقت متأخر أو استخدم تطبيق 'بريدي موب' فهو أكثر استقراراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble HDMI de 20 mètres entre ma box et ma TV ?",
+    "output": "C'est risqué. Au-delà de 10-15 mètres, le signal HDMI numérique peut s'affaiblir et l'image va sauter. Pour de telles distances, il est préférable d'utiliser un **extendeur HDMI via câble Ethernet (RJ45)** pour garder une image 4K parfaite.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ما هو الـ 'Deep Web' وهل هو مرعب كما يقولون؟",
+    "output": "الـ Deep Web هو ببساطة أي صفحة لا تظهر في جوجل (مثل بريدك الإلكتروني، حسابك البنكي، ملفاتك الخاصة). في 2026، 90% من الإنترنت هي Deep Web وهي آمنة وضرورية. الجزء المرعب هو الـ 'Dark Web'، وهو مكان صغير ومظلم يتطلب برامج خاصة للدخول.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'SLA' (Service Level Agreement) ?",
+    "output": "C'est un contrat où votre fournisseur internet s'engage à ce que la connexion marche 99,9% du temps. En 2026, pour les entreprises, le SLA est vital : si internet coupe une heure, le fournisseur doit payer des pénalités. C'est la garantie logistique du service.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Metadata' and why are people worried about it?",
+    "output": "Metadata is 'data about data'. It’s not the content of your message, but who you sent it to, when, and from where. In 2026, metadata is more valuable than the messages themselves for tracking people. It’s the logistical footprint of your digital life.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'MIMO' في مواصفات الهواتف؟",
+    "output": "تعني 'Multiple Input, Multiple Output'. هي تقنية تسمح للهاتف باستخدام عدة هوائيات لاستقبال البيانات في وقت واحد. في 2026، هاتف بميزة 4x4 MIMO سيكون أسرع بكثير في الأماكن المزدحمة من هاتف عادي، لأنه يملك 'أيدي' أكثر لالتقاط الإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les claviers AZERTY sont-ils encore utilisés en France/Algérie ?",
+    "output": "C'est un héritage logistique de l'époque des machines à écrire. On a placé les lettres pour éviter que les tiges métalliques ne se coincent. En 2026, c'est devenu une habitude culturelle si forte qu'il est presque impossible de changer tout le monde vers le QWERTY ou le BÉPO.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Port Forwarding' for 2026 console gamers?",
+    "output": "It’s telling your router: 'When data for this specific game arrives, send it straight to my console'. Without it, your NAT Type will be 'Strict' or 'Moderate', making it hard to host games. It’s like giving your friends a VIP pass to enter your digital house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب وضع الراوتر بجانب 'التلفاز'؟",
+    "output": "التلفاز يحتوي على مكونات معدنية وإلكترونية كبيرة تشوش على إشارة الواي فاي. في 2026، وضع الراوتر خلف الشاشة هو بمثابة وضع حاجز أمام الإشارة. للحصول على أفضل تغطية لوجستية، ضع الراوتر في مكان مرتفع وبعيد عن الأجهزة الكهربائية الكبيرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Algorithme' en 2026 ?",
+    "output": "C'est simplement une suite d'instructions. En 2026, on en parle beaucoup car ils décident de ce que vous voyez sur les réseaux sociaux. C'est une logistique de pensée : 'Si l'utilisateur aime les chats, alors montre-lui cette vidéo de chat'. C'est une recette mathématique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic IP' vs 'Static IP'?",
+    "output": "A Dynamic IP changes every time you reboot your modem (it's cheaper for the ISP). A Static IP stays the same forever (useful for servers). In 2026, most homes use Dynamic IPs, which is actually a bit safer because hackers can't find you at the same address every day.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني الرمز '5G' في أسماء شبكات الواي فاي المنزلية؟",
+    "output": "هذا هو التردد **5GHz** وليس تقنية الجيل الخامس للمحمول. في 2026، تردد 5GHz يمنحك سرعة فائقة لكن لمدى قصير، بينما تردد 2.4GHz يمنحك سرعة أقل لكنه يخترق الجدران بشكل أفضل. لا تخلط بين 'التردد' المنزلي و'جيل' شبكة المحمول.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-il important de 'Vider la corbeille' de son PC ?",
+    "output": "Parce que les fichiers supprimés occupent toujours physiquement de la place sur le disque dur tant que la corbeille n'est pas vidée. En 2026, avec des fichiers vidéo de plus en plus lourds, garder une corbeille pleine peut ralentir tout le système. C'est le nettoyage logistique final.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3' security?",
+    "output": "It's the latest Wi-Fi encryption standard. It makes it much harder for hackers to guess your password by trying billions of combinations. In 2026, if your router supports WPA3, you should turn it on immediately. It’s like replacing a wooden door with a bank vault door.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنتهي 'سعة' القرص الصلب دائماً أسرع مما نتوقع؟",
+    "output": "لأن البرامج في 2026 أصبحت ضخمة، والفيديوهات أصبحت بجودة 4K و8K. كما أن نظام التشغيل يخزن ملفات 'مؤقتة' وتحديثات قديمة تأكل المساحة بصمت. الإدارة اللوجستية لمساحتك تتطلب استخدام 'التخزين السحابي' للملفات القديمة والمسح الدوري للمخلفات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Bot' sur internet ?",
+    "output": "C'est un petit programme qui effectue des tâches répétitives automatiquement. Il y a de 'bons' bots (comme celui de Google qui indexe les sites) et de 'mauvais' bots (ceux qui spamment ou achètent tous les billets de concert en une seconde). C'est l'automatisation logistique du web.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Optical Power' (dBm) in Fiber optics?",
+    "output": "It's the measurement of the light's strength. In 2026, a technician checks this to see if your fiber is healthy. If the number is too low (e.g., -30 dBm), it means there’s a 'leak' or a break somewhere. It’s like measuring the water pressure in your pipes, but with light.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'SFP' ولماذا يفضله المحترفون؟",
+    "output": "هو منفذ يسمح لك بتوصيل كابل الألياف البصرية مباشرة بالراوتر دون الحاجة لجهاز وسيط (ONT). في 2026، استخدام SFP يقلل من عدد الكابلات والأجهزة في منزلك ويوفر اتصالاً أكثر استقراراً وسرعة. هو الاختيار اللوجستي الأنيق للمحترفين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les écrans ont-ils des 'Taux de rafraîchissement' (Hz) ?",
+    "output": "Le Hz indique combien de fois l'image change par seconde. 60Hz est le standard, mais 144Hz en 2026 rend tout beaucoup plus fluide, surtout pour les jeux. C'est une logistique visuelle : plus il y a d'images, plus le mouvement paraît naturel à l'œil humain.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Mesh Backhaul'?",
+    "output": "It’s the dedicated 'highway' that Mesh nodes use to talk to each other. In 2026, the best systems use a 'Wired Backhaul' (an Ethernet cable between nodes) to ensure the nodes don't waste their Wi-Fi signal talking to each other. It’s the backbone of a perfect home network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المتصفح أحياناً 'الموافقة على الكوكيز'؟",
+    "output": "بسبب قوانين الخصوصية العالمية. 'الكوكيز' هي ملفات صغيرة تحفظ تفضيلاتك (مثل لغة الموقع أو محتويات سلة التسوق). في 2026، رفض الكوكيز غير الضرورية يحميك من التتبع الإعلاني المزعج الذي يلاحقك من موقع لآخر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Nœud' (Node) dans un réseau ?",
+    "output": "C'est n'importe quel point de connexion : un PC, un serveur, ou un routeur Mesh. En 2026, votre maison est une toile de nœuds. Si un nœud tombe, la logistique du réseau Mesh doit être capable de rediriger les données par un autre chemin. C'est la force de la décentralisation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and why is it worse than low speed?",
+    "output": "Low speed makes things slow; packet loss makes them broken. If 5% of your data packets disappear in 2026, your video call will freeze and your game character will teleport. It’s like a delivery truck that arrives on time, but 5% of the boxes fell off on the way.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping' وما هي القيمة المثالية للألعاب في 2026؟",
+    "output": "البينغ هو الوقت الذي تستغرقه المعلومة للذهاب للسيرفر والعودة. في 2026، أي قيمة تحت **20ms** تعتبر خرافية، تحت **50ms** ممتازة، وفوق **100ms** ستبدأ بالمعاناة من 'اللاغ'. البينغ المنخفض أهم من السرعة العالية عندما يتعلق الأمر بسرعة رد الفعل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi est-il plus lent dans ma chambre ?",
+    "output": "Parce que les ondes Wi-Fi détestent les murs en béton armé. En 2026, si votre routeur est dans le salon, le signal doit 'combattre' les obstacles. Chaque mur réduit la puissance logistique de l'onde. La solution est souvent de déplacer le routeur ou d'ajouter un point d'accès câblé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Multi-RU'?",
+    "output": "In older Wi-Fi, if a device only needed a tiny bit of data, it still occupied a whole 'lane'. Multi-RU in 2026 allows multiple small data packets from different devices to share the same lane simultaneously. It's like a carpool for data, making the network much more efficient.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'الشحن السريع' وهل تدمر البطارية؟",
+    "output": "الشحن السريع يضخ طاقة كبيرة في البداية ثم يقلل السرعة تدريجياً لتجنب الحرارة. في 2026، التقنيات أصبحت ذكية جداً؛ هي لا تدمر البطارية مباشرة، لكن 'الحرارة' الناتجة عنه هي العدو الحقيقي. اشحن هاتفك في مكان بارد لتدوم بطاريتك أطول.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Phishing' (Hameçonnage) ?",
+    "output": "C'est une technique où un pirate se fait passer pour votre banque ou un service connu pour vous voler vos codes. En 2026, les emails de phishing sont si parfaits qu'il est difficile de les distinguer des vrais. La règle d'or : ne cliquez jamais sur un lien suspect, allez directement sur le site officiel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Symmetrical Bandwidth'?",
+    "output": "It means your Download and Upload speeds are exactly the same. In 2026, Fiber plans in Algeria are moving toward this. It’s essential for streamers and people who upload large video files. It’s a logistical balance where you can send data as fast as you receive it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب ترك 'البلوتوث' يعمل طوال الوقت؟",
+    "output": "لسببين في 2026: 1. الحفاظ على البطارية (رغم أن الاستهلاك قل كثيراً). 2. الأمان؛ ترك البلوتوث مفتوحاً في أماكن عامة قد يسمح لبعض المتطفلين بمحاولة الاتصال بجهازك أو تتبعه. افتحه فقط عندما تحتاجه؛ هذا ذكاء لوجستي وأمني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les ordinateurs deviennent-ils lents avec le temps ?",
+    "output": "Ce n'est pas que le matériel fatigue, c'est que les logiciels deviennent plus gourmands et que les fichiers inutiles s'accumulent. En 2026, un PC de 5 ans peut redevenir rapide avec un simple nettoyage du système ou une réinstallation propre. C'est l'entretien logistique du moteur numérique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Anycast' IP?",
+    "output": "Anycast allows multiple servers around the world to share the same IP address. When you send a request, the network automatically routes it to the physically closest server. In 2026, this is why global sites like Google load instantly regardless of where you are. It's logistical teleportation.",
+    "lang": "en"
+  }
+]

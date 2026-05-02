@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je regarder la télé sur mon Apple TV au lieu du décodeur ?",
+    "output": "Tout à fait ! Téléchargez notre application TV officielle sur l'App Store de l'Apple TV. Identifiez-vous avec vos identifiants box, et vous retrouverez tout votre bouquet sans louer de décodeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le match en 4K fait des saccades à l'écran.",
+    "output": "Les flux 4K sont très gourmands. Si votre décodeur est en Wi-Fi, des interférences peuvent causer des saccades. Essayez de le relier à la box avec un câble Ethernet pour stabiliser le débit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai loué un film en VOD mais le son était décalé.",
+    "output": "Je m'excuse pour ce problème technique de synchronisation. Je procède au remboursement intégral de votre location VOD, la somme sera recréditée sur votre prochaine facture.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mes enregistrements s'arrêtent avant la fin de l'émission.",
+    "output": "Les émissions ont souvent du retard. Dans les paramètres de votre disque dur numérique, configurez la 'Marge d'enregistrement' pour ajouter automatiquement 15 minutes supplémentaires à la fin de chaque programme.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le décodeur affiche l'Erreur F3411.",
+    "output": "L'erreur F3411 signifie que le décodeur TV n'arrive pas à obtenir une adresse IP de la box. Redémarrez d'abord la box internet, attendez qu'elle soit synchronisée, puis rallumez le décodeur TV.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment donner procuration à mon mari sur ma ligne ?",
+    "output": "Connectez-vous à votre Espace Client, section 'Gérer mes accès'. Vous pouvez y ajouter votre mari en tant que cotitulaire en renseignant ses coordonnées, ce qui lui donnera les mêmes droits que vous.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment changer mon nom de famille suite à mon mariage ?",
+    "output": "Félicitations ! Pour mettre à jour votre nom, envoyez-nous via le formulaire de contact en ligne une copie de votre livret de famille ou de votre nouvelle carte d'identité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon père est décédé, comment fermer son abonnement ?",
+    "output": "Toutes mes condoléances. Veuillez faire parvenir une copie de l'acte de décès à notre service client. Nous procéderons à la résiliation sans aucun frais de fermeture de ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je regrouper ma ligne avec celle de ma conjointe ?",
+    "output": "Oui, le rapprochement de comptes est possible pour profiter d'une réduction familiale. Le titulaire du compte principal doit faire une 'Demande de rapprochement' depuis son espace client.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je viens de créer mon auto-entreprise, puis-je mettre mon SIRET ?",
+    "output": "Pour ajouter un SIRET, vous devez basculer votre offre résidentielle vers une offre Pro. Cela vous donnera accès à des services adaptés comme le service client prioritaire. Voulez-vous faire la bascule ?",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux annuler l'abonnement de la tablette.",
+    "output": "Je prends en compte la résiliation de la ligne tablette. La coupure sera effective à la fin de votre mois de facturation en cours. Vous pouvez continuer à l'utiliser d'ici là.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je acheter un téléphone à 1€ avec mes points ?",
+    "output": "Votre engagement est terminé, vous êtes donc éligible au programme de renouvellement. Vous pouvez effectivement obtenir un smartphone subventionné à partir de 1€ en vous réengageant pour 24 mois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je n'ai pas reçu l'étiquette de retour pour l'ancienne box.",
+    "output": "L'étiquette de retour chronopost vous a été envoyée par mail, pensez à vérifier vos spams. Si vous ne l'avez plus, je peux vous en renvoyer une immédiatement pour que vous puissiez l'imprimer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le changement d'opérateur avec mon code RIO est bloqué.",
+    "output": "Le rejet de la portabilité indique que le code RIO est correct, mais que les données (Nom/Prénom) ne correspondent pas exactement à celles de votre ancien contrat. Vérifiez bien l'orthographe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon ancien opérateur refuse de désimlocker mon téléphone.",
+    "output": "La loi impose le désimlockage gratuit après 3 mois. S'ils refusent, contactez-les en citant la décision de l'ARCEP. Nous ne pouvons techniquement pas désimlocker un appareil vendu par un concurrent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لقد تم خصم مبلغ الفاتورة مرتين من حسابي البنكي.",
+    "output": "أعتذر عن هذا الخطأ التقني. أرى في النظام عملية الدفع المزدوجة، وسيتم إعادة المبلغ الإضافي إلى بطاقتك البنكية تلقائياً خلال 3 إلى 5 أيام عمل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أحصل على خصم الطلاب الخاص بكم؟",
+    "output": "للحصول على خصم الطلاب بنسبة 15%، قم برفع صورة من بطاقتك الجامعية السارية أو إفادة القبول من خلال تطبيقنا تحت قسم 'العروض الخاصة'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا يوجد رسوم تأسيس على فاتورتي الأولى؟",
+    "output": "رسوم التأسيس هي رسوم تدفع مرة واحدة فقط مقابل تكاليف تفعيل خطك على الشبكة وإصدار الشريحة، ولن تتكرر في الفواتير الشهرية القادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "انقطع الإنترنت لمدة يومين، هل سيتم تعويضي؟",
+    "output": "بالتأكيد. أعتذر عن الانقطاع. لقد قمت بإضافة رصيد تسوية لحسابك يعادل قيمة يومين من اشتراكك، وسيتم خصمه تلقائياً من فاتورتك القادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هناك رسوم إضافية لاتصالي بأرقام تبدأ بـ 700.",
+    "output": "الأرقام التي تبدأ بـ 700 هي أرقام خدمات القيمة المضافة (مثل المسابقات) وتكون تكلفتها عالية وغير مشمولة في الباقة. سأقوم بحظر الاتصال بهذه الأرقام لتجنب أي رسوم مستقبلاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "متى سيتم استرجاع مبلغ التأمين الخاص بالراوتر؟",
+    "output": "بما أنك أتممت عاماً كاملاً من السداد المنتظم، فقد تم تحرير مبلغ التأمين وسيتم إضافته كرصيد دائن في حسابك ليغطي فواتيرك القادمة حتى ينفد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الفاتورة عالية جداً، هل يمكنني تقسيطها؟",
+    "output": "نعم، يمكنك تقسيط الفاتورة. يمكننا جدولة المبلغ على 3 دفعات شهرية متساوية دون أي فوائد، وبذلك نضمن استمرار الخدمة دون فصل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "البطاقة الائتمانية رُفضت أثناء السداد التلقائي.",
+    "output": "يبدو أن تاريخ انتهاء البطاقة المسجلة لدينا قديم. يرجى الدخول للتطبيق وتحديث بيانات بطاقتك الجديدة وإجراء الدفع يدوياً لهذا الشهر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أستفيد من مكافأة نقاط التميز الخاصة بي؟",
+    "output": "يمكنك استبدال نقاطك بعدة خيارات، مثل دفع جزء من الفاتورة، أو شحن رصيد إضافي، أو شراء أجهزة من متجرنا. ادخل لتطبيقنا واختر 'برنامج المكافآت'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل الأسعار في الموقع تشمل ضريبة القيمة المضافة؟",
+    "output": "نعم، جميع أسعار الباقات المعروضة في موقعنا وتطبيقنا هي أسعار نهائية وتشمل ضريبة القيمة المضافة (15%)، ولن تدفع أي مبلغ إضافي عند الاشتراك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أنقل شريحتي الإلكترونية من جوال لآخر؟",
+    "output": "لنقل الشريحة الإلكترونية (eSIM)، يجب أولاً حذفها من جهازك القديم، ثم الدخول لتطبيقنا من الجهاز الجديد وإصدار رمز QR جديد لمسحه وتفعيله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "خدمة مكالمات الواي فاي (VoWiFi) توقفت عن العمل.",
+    "output": "يرجى التأكد من تشغيل الخاصية من إعدادات الاتصال في هاتفك. إذا كانت مفعلة، قم بعمل إعادة ضبط لإعدادات الشبكة في هاتفك لإنعاش الاتصال بمزود الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أفعل البريد الصوتي المرئي في الآيفون؟",
+    "output": "اذهب إلى تطبيق الهاتف واضغط على علامة 'البريد الصوتي'. إذا لم يظهر لك إعداد البريد الصوتي المرئي، قم بتحديث الهاتف لأحدث إصدار من iOS وسيتفعل تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الجوال يطلب مني 'تحديث إعدادات الشبكة'.",
+    "output": "هذا التحديث آمن ومهم جداً. تقوم الشركة بإرساله لتحسين جودة الاتصال وإضافة دعم لتقنيات جديدة مثل الـ 5G. اضغط على 'تحديث' للموافقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد حظر استقبال الرسائل النصية الدولية المزعجة.",
+    "output": "يمكنني تفعيل خدمة 'حظر الرسائل الدولية' على خطك. سيمنع هذا وصول أي رسائل من أرقام خارج الدولة، ولكنه لن يؤثر على استقبال رسائل البنوك المحلية.",
+    "lang": "ar"
+  }
+]

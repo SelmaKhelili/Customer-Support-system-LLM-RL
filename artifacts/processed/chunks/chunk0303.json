@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف يمكنني إخفاء اسم شبكتي 'الويفي' لكي لا يراها أحد؟",
+    "output": "ادخل لإعدادات الواي فاي وابحث عن خيار **Hide SSID** أو **Broadcast SSID** واجعله 'Disabled'. الشبكة ستختفي من القائمة. للاتصال بها، يجب عليك كتابة الاسم يدوياً في هاتفك. هي وسيلة جيدة لإبعاد المتطفلين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box clignote en vert mais je n'ai pas de pages web ?",
+    "output": "La box est synchronisée (elle voit le signal), mais elle n'est pas 'identifiée'. Cela arrive souvent si vous avez oublié de payer votre facture ou si vos identifiants de connexion ont été réinitialisés. Vérifiez votre compte client !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'DHCP Lookup Failed' on my Android phone?",
+    "output": "Your phone is asking for an IP address but the router is staying silent. Try toggling Airplane Mode. If that fails, go to the Wi-Fi settings for your network, change IP settings from 'DHCP' to 'Static', and manually enter an IP like 192.168.1.55.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المودم 'تحديث البرنامج' (Firmware Update)؟ هل هو ضروري؟",
+    "output": "نعم، ضروري جداً! هذه التحديثات تصلح ثغرات أمنية قد يستخدمها المخترقون، وتحسن استقرار إشارة الواي فاي. لا تطفئ المودم أبداً أثناء التحديث، لكي لا يتلف نظامه الداخلي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un long câble de téléphone (gris) pour mon modem ?",
+    "output": "Plus le câble gris est long, plus vous perdez de vitesse et gagnez en parasites. Si vous devez déplacer votre modem, il est préférable d'utiliser un long câble **Ethernet (RJ45)** plutôt qu'un long câble téléphonique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My Wi-Fi keeps switching to 4G automatically. How do I stop this?",
+    "output": "Your phone has a feature called 'Wi-Fi Assist' or 'Adaptive Wi-Fi.' It jumps to 4G if the Wi-Fi signal flickers for a millisecond. Turn it off in your phone's cellular/Wi-Fi settings to stay locked on your home network and save your mobile data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تغيير كلمة سر 'صفحة المودم' وليس الواي فاي. كيف؟",
+    "output": "اذهب إلى إعدادات النظام (System) ثم **Maintenance** أو **User Management**. هناك يمكنك تغيير كلمة السر الخاصة بـ 'admin'. هذا مهم جداً لكي لا يستطيع أي شخص متصل بالواي فاي الدخول لإعدادات جهازك وتغييرها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le miroir dans ma chambre bloque le Wi-Fi ?",
+    "output": "Oui, les miroirs ont une fine couche de métal à l'arrière qui réfléchit les ondes Wi-Fi au lieu de les laisser passer. Si votre modem est caché derrière un grand miroir, vous tuez votre signal. Déplacez-le dans un endroit dégagé !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the difference between a Modem and a Router?",
+    "output": "The **Modem** is the bridge that brings the internet into your house (from the cable/fiber). The **Router** is the traffic cop that distributes that internet to your devices via Wi-Fi or LAN. Most devices we provide today are 'Gateways'—they are both in one box.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع الإنترنت عندما أستعمل 'السشوار' أو المكنسة الكهربائية؟",
+    "output": "هذه الأجهزة تسبب 'ضجيجاً كهرومغناطيسياً' عالياً في شبكة الكهرباء. إذا كان خيط الهاتف أو المودم قريباً جداً من أسلاك الكهرباء القديمة، فقد يتأثر وينقطع. حاول إبعاد المودم عن الأجهزة الكهربائية الكبيرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je limiter la vitesse d'un seul utilisateur sur ma box ?",
+    "output": "Oui, si votre box possède l'option **QoS (Quality of Service)** ou **Bandwidth Control**. Vous pouvez entrer l'adresse MAC de son téléphone et lui allouer un maximum de 2Mbps, par exemple. Parfait pour calmer les gros téléchargeurs !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I clear the cache on my Smart TV's browser? It's crawling.",
+    "output": "Smart TV browsers are notoriously sluggish. Go to the browser's settings menu (usually 3 dots or a gear icon) and look for 'Clear Browsing Data' or 'Delete History'. If it's still slow, unplug the TV from the wall for 60 seconds to clear its temporary memory.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'DNS' وأي واحد هو الأفضل للجزائر؟",
+    "output": "الـ DNS هو مترجم يحول أسماء المواقع (مثل google.com) إلى أرقام يفهمها المودم. أفضل DNS حالياً هو **1.1.1.1** (Cloudflare) أو **8.8.8.8** (Google). استخدامهما يجعل تصفح المواقع أسرع وأكثر استقراراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma box fibre fait un petit bruit de 'clic-clic', est-ce grave ?",
+    "output": "Si c'est un bruit constant, cela peut être un signe de surchauffe ou un composant interne qui fatigue. Assurez-vous qu'elle n'est pas couverte par un napperon (décoration) et qu'elle a de l'air. Si le bruit s'accompagne de coupures, demandez un échange.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use an old Android phone as a Wi-Fi repeater?",
+    "output": "Yes! There are apps like 'NetShare' or 'EveryProxy' that let you do this. Connect the old phone to your Wi-Fi and it will create a new 'hotspot' to extend the signal. It's a great way to reuse old tech for your balcony or backyard.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الواتساب' عندي رغم أن اليوتيوب شغال؟",
+    "output": "قد يكون السبب هو ضبط 'تاريخ ووقت' الهاتف بشكل خاطئ. الواتساب يحتاج لوقت دقيق للعمل. تأكد من تفعيل خيار 'الوقت التلقائي' من إعدادات الهاتف وستحل المشكلة فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble Ethernet est de bonne qualité ?",
+    "output": "Regardez les inscriptions sur le câble. S'il y a écrit **UTP Cat6**, c'est parfait pour la fibre. S'il est écrit **Cat5**, il est limité à 100 Mbps. Si le câble est très fin et mou, il est probablement mal blindé et sensible aux interférences.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my ping jump to 200ms when I'm playing games?",
+    "output": "Someone on your network is likely 'uploading' something—maybe a backup to iCloud or sending a large video on WhatsApp. Uploading saturates the connection faster than downloading. Try using a wired cable and turning off 'Cloud Sync' while you game.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تركيب المودم في 'المطبخ'؟",
+    "output": "لا أنصح بذلك. الرطوبة، بخار الطبخ، والحرارة العالية هي أعداء اللوحات الإلكترونية. كما أن 'الميكروويف' في المطبخ سيقطع إشارة الواي فاي في كل مرة يتم فيها تسخين الطعام. المودم يحب الصالون أو الرواق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer la couleur de ma box fibre ?",
+    "output": "C'est votre box, mais si vous la peignez, vous risquez de boucher les trous d'aération et de provoquer une panne. De plus, si vous devez la rendre à l'agence un jour, ils ne seront pas ravis ! Utilisez plutôt des autocollants discrets qui ne bloquent pas la chaleur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Limited Connectivity' on my laptop?",
+    "output": "This usually means your laptop has an IP but can't talk to the gateway. Go to 'Network Connections', right-click your Wi-Fi, and select **'Diagnose'**. Windows is actually pretty good at resetting the Wi-Fi stack and clearing this specific error.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما فائدة فتحات الـ 'USB' الموجودة خلف المودم؟",
+    "output": "تستخدم عادة لربط 'فلاش ديسك' أو قرص صلب لمشاركة الملفات مع كل أجهزة البيت، أو لربط طابعة لكي تصبح 'طابعة شبكة' يطبع منها الجميع. بعض المودمات تدعم أيضاً مفتاح 4G كاحتياط عند انقطاع الخط الأرضي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux cacher ma box derrière la télé ?",
+    "output": "C'est l'un des pires endroits ! La télé est une énorme plaque de métal et d'électronique qui bloque 80% du signal Wi-Fi partant vers l'arrière. Placez la box à côté ou au-dessus de la télé pour une meilleure diffusion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is there a 'Night Mode' for routers to save power?",
+    "output": "Most modern routers have a 'Wi-Fi Schedule' feature. You can set the Wi-Fi to automatically turn off from 1 AM to 6 AM. It saves a bit of power and reduces the 'digital noise' in your house while you sleep. Check the 'Wireless' or 'System' tab.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يصل الواي فاي للطابق العلوي في منزلي؟",
+    "output": "إشارة الواي فاي تنتشر أفقياً أكثر منها عمودياً، وسقف الإسمنت (الدالة) يمتص الإشارة بقوة. الحل هو وضع المودم في مكان مرتفع في الطابق الأرضي، أو الأفضل: استخدام **كابل LAN** لربط مودم آخر في الطابق العلوي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion fibre est-elle lente sur mon vieux PC ?",
+    "output": "La fibre est rapide, mais votre vieux PC a peut-être une carte réseau limitée à 100 Mbps ou un processeur trop lent pour traiter les données. C'est comme essayer de faire passer un torrent d'eau dans une petite paille.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I forward ports for my Minecraft server?",
+    "output": "Go to 'Port Forwarding' in your router settings. Add a new rule: Port **25565**, Protocol **TCP/UDP**, and enter your PC's local IP address. Make sure your Windows Firewall also allows Port 25565, or your friends won't be able to join your world.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر 'الرسيفر' الموصول بالإنترنت على سرعة التصفح؟",
+    "output": "نعم، خاصة إذا كنت تشاهد قنوات بجودة 4K أو FHD. أجهزة الاستقبال تستهلك تدفقاً مستمراً للبيانات. إذا كان لديك 10 ميغا فقط، فسيأخذ الرسيفر أغلب السرعة ويترك الباقي للتصفح، مما يجعله ثقيلاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne ADSL est stable ?",
+    "output": "Vérifiez la valeur **SNR Margin** dans les statistiques du modem. Si elle est au-dessus de 10 dB, votre ligne est stable. Si elle descend en dessous de 6 dB, attendez-vous à des déconnexions fréquentes dès qu'il y a un peu de vent ou de pluie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I lost my Wi-Fi password. How can I see it without resetting the router?",
+    "output": "If you have a Windows PC already connected, go to Network Settings > Properties of your Wi-Fi > **Security** tab and check 'Show characters'. If you only have a phone, look for a 'Share Wi-Fi' QR code in settings—scan it, and it will reveal the password.",
+    "lang": "en"
+  }
+]

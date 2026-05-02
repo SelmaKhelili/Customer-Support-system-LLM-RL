@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi un 'Serveur de Cache' local ?",
+    "output": "C'est un super-ordinateur installé par l'opérateur en Algérie qui stocke les vidéos YouTube ou les films Netflix les plus populaires. En 2026, au lieu d'aller chercher la vidéo aux USA, votre box la récupère à quelques kilomètres de chez vous. Résultat : zéro chargement et une économie de bande passante internationale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SQM' (Smart Queue Management) and do I need it?",
+    "output": "SQM is the 'traffic cop' for your router. It prevents 'Bufferbloat'—that annoying lag you get when someone else starts an upload. If you’re a gamer in 2026, SQM is the single most important feature to look for in a router to keep your ping rock-solid while the family watches Netflix.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لـ 'الأواني المعدنية' في المطبخ أن تقتل إشارة الواي فاي؟",
+    "output": "بكل تأكيد. المعدن هو العدو اللدود للموجات اللاسلكية. إذا وضعت المودم خلف رفوف المطبخ أو بالقرب من الثلاجة، فأنت تضع 'درعاً' يمتص الإشارة. في 2026، القاعدة الذهبية هي: 'إذا كنت لا تستطيع رؤية المودم، فإشارته لا تستطيع رؤيتك جيداً'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi Windows me demande si mon Wi-Fi est 'Public' ou 'Privé' ?",
+    "output": "C'est une question de 'pare-feu'. En mode **Privé**, votre PC est visible par votre imprimante et votre télé. En mode **Public**, Windows se 'verrouille' pour que personne sur le réseau ne puisse fouiller dans vos dossiers. En 2026, restez toujours en Public si vous utilisez un Wi-Fi de café ou d'aéroport.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Configuration Networking' (mDNS)?",
+    "output": "It's the magic that lets your phone find your smart TV without you typing a single IP address. In 2026, it’s why your devices 'just work' together. However, it can slightly increase network chatter, so pro gamers sometimes disable it to shave off every microsecond of lag.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف أن كابل الألياف البصرية 'نظيف' من الداخل؟",
+    "output": "لا يمكنك رؤية ذلك بالعين، لكن تقنيي 2026 يستخدمون مجهراً خاصاً. حتى ذرة غبار واحدة على رأس الكابل قد تسبب فقدان 3dB من الإشارة، وهو ما يعادل خسارة نصف قوة الليزر. إذا كانت سرعتك غير مستقرة، فقد يحتاج الكابل لـ 'مسحة كحولية' احترافية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Limite de Splitter' (1:64) ?",
+    "output": "C'est la logistique de la fibre. Un seul fil de verre au départ est divisé pour 64 abonnés. Si les 64 voisins téléchargent des jeux de 100 Go en même temps en 2026, la vitesse peut légèrement chuter. C'est le seul petit défaut de l'architecture GPON actuelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Long Term' effect of keeping a router on 24/7?",
+    "output": "Routers are designed for it, but the heat slowly degrades the electrolytic capacitors. In the 2026 Algerian summer, an unventilated router will start rebooting randomly after 2-3 years. Giving it a 5-minute break once a week can actually extend its life significantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يصر المبرمجون على استخدام كابل الـ 'Ethernet' بدلاً من أقوى واي فاي؟",
+    "output": "لأن الواي فاي 'متقلب'. حتى في 2026، قد تتداخل إشارة ميكروويف الجيران أو بلوتوث هاتفك مع الواي فاي. الكابل يوفر 'طريقاً خاصاً' ومحمياً للبيانات، مما يضمن ثباتاً بنسبة 100% وبدون أي تذبذب في البينغ، وهو أمر حيوي للعمل والبرمجة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer l'accès internet à un appareil spécifique ?",
+    "output": "Cherchez 'MAC Filtering' ou 'Access Control' dans votre interface 192.168.1.1. Vous pouvez y entrer l'adresse physique de l'appareil (son ID unique) et lui interdire l'accès. C'est radical pour punir une console de jeu ou bloquer un squatteur de Wi-Fi en 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and how does it feel in a voice call?",
+    "output": "Packet loss is when 'chunks' of data never arrive. In a 2026 WhatsApp call, it feels like the other person is skipping words or sounding like a robot. While high latency just makes the call 'delayed', packet loss makes it 'unintelligible'. It’s usually caused by bad Wi-Fi signal or a damaged cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping' المثالي للعب على سيرفرات 'أوروبا' من الجزائر؟",
+    "output": "في 2026، وعبر الألياف البصرية، البينغ المثالي يتراوح بين **35ms و 55ms**. أي شيء تحت الـ 60ms يعتبر ممتازاً جداً للعب التنافسي. إذا كان البينغ فوق 100ms، فهذا يعني أن بياناتك تمر عبر مسار دولي طويل وغير مباشر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'SFP Stick' ?",
+    "output": "C'est un petit module qui remplace votre gros boîtier ONT. On l'insère directement dans un routeur compatible. En 2026, c'est le choix des puristes : cela réduit le nombre de câbles, libère une prise électrique et diminue légèrement la latence globale de l'installation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Static IP' and do I need it for a Minecraft server?",
+    "output": "A Static IP never changes. Normally, your ISP changes your IP every few days. If you host a server in 2026, a Static IP means your friends don't have to update the address every time you restart your router. In Algeria, this is usually a professional service for an extra fee.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينصح بتغيير 'قناة' (Channel) الواي فاي يدوياً؟",
+    "output": "تخيل أن الواي فاي هو طريق سريع. المودمات تختار القناة 1 أو 6 أو 11 تلقائياً. إذا كان كل جيرانك على القناة 6، فسيحدث ازدحام. في 2026، استخدام تطبيق 'Wi-Fi Analyzer' لاختيار قناة فارغة يمكن أن يضاعف سرعتك في المناطق السكنية المزدحمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon routeur a-t-il 4 antennes s'il n'y a qu'un signal ?",
+    "output": "C'est pour la technologie **MIMO**. Chaque antenne peut envoyer ou recevoir une partie des données simultanément. En 2026, plus d'antennes signifie souvent une meilleure capacité à gérer plusieurs appareils en même temps sans que le débit ne s'effondre pour tout le monde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Target Wake Time' (TWT) in Wi-Fi 6/7?",
+    "output": "TWT allows the router and your phone to 'negotiate' when the phone should wake up to receive data. This stops the Wi-Fi chip from being 'on' 100% of the time, which can save up to 30% of your phone's battery life while connected to Wi-Fi in 2026.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا كان المودم يطلب 'Puk Code'؟",
+    "output": "المودم العادي لا يطلب Puk Code إلا إذا كنت تستخدم مودم 4G بشريحة SIM. هذا يعني أنك أدخلت رمز PIN الخاص بالشريحة بشكل خاطئ 3 مرات. ستحتاج لإدخال الرمز الموجود على بطاقة الشريحة الأصلية لفك القفل. لا تحاول تخمينه لأنك قد تحرق الشريحة نهائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser sa box contre le 'WPS Pin Attack' ?",
+    "output": "La solution en 2026 est simple : **Désactivez le WPS** dans les réglages sans fil. C'est une porte dérobée que les hackers utilisent pour entrer en quelques heures. Utilisez uniquement le mot de passe WPA2 ou WPA3. C'est un peu moins pratique pour les invités, mais 1000 fois plus sûr.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and how to test for it?",
+    "output": "Bufferbloat is when your router is too 'polite' and buffers too much data, causing lag. You can test it at `waveform.com/tools/bufferbloat`. If you get a 'C' or 'D' grade in 2026, your gaming experience will suffer whenever someone else starts a video call in your house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تختفي إشارة الـ '5GHz' عندما أذهب للغرفة المجاورة؟",
+    "output": "لأن تردد 5GHz هو تردد 'عالي'. هو سريع جداً لكن موجاته قصيرة ولا تملك القدرة على اختراق الجدران السميكة أو الخرسانة. في المنازل الجزائرية (المبنية بالطوب والاسمنت)، يفضل دائماً البقاء في نفس الغرفة مع المودم لاستخدام الـ 5GHz بفعالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la différence entre 'Idoom Fiber' et 'Idoom VDSL' ?",
+    "output": "La Fiber utilise du verre et de la lumière (vitesse quasi illimitée). Le VDSL utilise encore les vieux fils de cuivre mais optimisés (limité à 50-100 Mbps). En 2026, la Fiber est beaucoup plus stable car elle n'est pas sensible à l'humidité ou à l'oxydation des câbles dans la rue.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic DNS' (DDNS)?",
+    "output": "Since home IPs change often, DDNS gives you a permanent 'domain name' (like `myhome.ddns.net`) that always points to your router. In 2026, this is essential if you want to access your home security cameras from your office without knowing the current IP address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'MTU' ولماذا لا يجب أن أغيره عشوائياً؟",
+    "output": "الـ MTU يحدد حجم 'طرد' البيانات الذي يرسله المودم. القيمة الافتراضية (غالباً 1492 أو 1500) هي الأفضل. إذا غيرتها لقيمة خاطئة، فقد تواجه مشاكل في فتح بعض المواقع أو انقطاع مفاجئ في الألعاب أونلاين. لا تلمسها إلا إذا كنت خبيراً في 2026.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles Ethernet ont-ils des couleurs différentes ?",
+    "output": "C'est juste pour l'organisation ! Techniquement, un câble jaune, bleu ou noir est identique s'ils sont tous de catégorie **Cat6**. En 2026, on utilise les couleurs pour s'y retrouver : par exemple, Bleu pour le PC, Rouge pour la console et Jaune pour l'arrivée internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Multi-Link Operation' (MLO)?",
+    "output": "It’s a 2026 game-changer. MLO allows your phone to connect to the 5GHz and 6GHz bands **at the same time**. Instead of picking one, it uses both to send data faster and more reliably. It’s like having two engines in one car for double the power.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تقوية إشارة الواي فاي باستخدام 'ورق الألمنيوم'؟",
+    "output": "هذه 'خدعة' تقنية تعمل فعلاً. بوضع قطعة مقوسة من الألمنيوم خلف هوائيات المودم، يمكنك توجيه الإشارة التي كانت تذهب للحائط نحو غرفتك. هي ليست حلاً سحرياً في 2026، لكنها تحسن التغطية بنسبة 10-15% في اتجاه واحد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Bail DHCP' (Lease Time) ?",
+    "output": "C'est la durée pendant laquelle votre box vous 'prête' une adresse IP locale. Si le bail est trop court (ex: 1 heure), vos appareils risquent de se déconnecter brièvement pour demander une nouvelle adresse. En 2026, un bail de 24 heures est le réglage standard pour la stabilité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3' and is it worth upgrading my router for?",
+    "output": "WPA3 is the latest security protocol. It makes 'guessing' your password much harder for hackers and encrypts your connection even better than WPA2. If you handle sensitive work or banking at home in 2026, a WPA3-capable router is a very smart investment.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني لمبة 'LOS' الحمراء في مودم الألياف؟",
+    "output": "تعني **Loss of Signal**. الضوء لا يصل للمودم. الأسباب الشائعة في 2026: كابل الألياف الرقيق منكسر، الكابل غير مركب جيداً، أو انقطاع عام في الحي. أول شيء تفعله هو التأكد من أن الكابل الأصفر ليس ملتوياً بشدة.",
+    "lang": "ar"
+  }
+]

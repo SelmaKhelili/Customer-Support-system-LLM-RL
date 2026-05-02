@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use 'Rain-X' on my outdoor fiber cables?",
+    "output": "There's no need. Water doesn't affect the performance of a fiber optic cable as long as the outer jacket is intact. It's a waste of time and could actually degrade the plastic coating over time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi ma box redémarre toute seule à 3h du matin ?",
+    "output": "C'est le moment où nous envoyons souvent des mises à jour de sécurité ou effectuons des tests de maintenance. La box redémarre pour appliquer ces changements quand l'utilisation est au plus bas.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'DSL' light for if I have fiber?",
+    "output": "On 'Hybrid' routers, the DSL light is for older copper connections. If you have pure fiber, that light should stay off, as your internet is coming through the 'WAN' or 'Optical' port instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تمديد سلك الايثرنت بجانب أسلاك الكهرباء؟",
+    "output": "يفضل ترك مسافة بسيطة. أسلاك الكهرباء قد تسبب تداخلاً كهرومغناطيسياً (Noise) يقلل من جودة البيانات في سلك الايثرنت، إلا إذا كنت تستخدم سلكاً محمياً من نوع 'STP'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why does my WiFi signal drop when I use my cordless phone?",
+    "output": "Older cordless phones use the 2.4GHz frequency, just like WiFi. When you make a call, the phone 'screams' on that frequency, drowning out the quieter data signals from your router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use a mirror to reflect WiFi into another room?",
+    "output": "In theory, yes, but mirrors reflect signals away more than toward. It's very unpredictable and usually results in 'dead spots' elsewhere. A cheap WiFi extender is a much more reliable solution.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma box est piratée ?",
+    "output": "Si vos paramètres changent seuls, si vous recevez des alertes de connexion inhabituelle, ou si votre internet ralentit massivement sans raison, faites un 'Reset' usine et changez tous vos mots de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Auto-Negotiation' in Ethernet?",
+    "output": "It's the process where your computer and router 'talk' to each other to decide the fastest speed they both support (e.g., 100Mbps or 1000Mbps). It ensures they are perfectly synced for data transfer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر عدد الهواتف المتصلة على سرعة المودم؟",
+    "output": "نعم، السرعة مثل 'كعكة' تتقاسمها الأجهزة المتصلة. كلما زاد عدد الأجهزة التي تشاهد فيديوهات أو تحمل ملفات، قلت حصة كل جهاز من السرعة الإجمالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why is my new router smaller than my old one?",
+    "output": "Technology is getting more efficient. Smaller chips generate less heat and perform better, allowing engineers to design more compact and aesthetically pleasing routers for your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use a VPN on my smart fridge?",
+    "output": "Most smart appliances don't support VPN software. To protect them, you would need to install the VPN directly on your router, which then protects every device connected to your home network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi ma box est livrée avec un filtre ADSL si j'ai la fibre ?",
+    "output": "C'est probablement une erreur de colisage ou un kit universel. Avec la fibre, vous n'avez absolument pas besoin de filtre ADSL; vous pouvez le jeter ou le garder comme souvenir de l'ancienne époque !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' vs 'Bandwidth'?",
+    "output": "Bandwidth is the size of the pipe (how much data); Latency is the speed of the water (how fast it gets there). You need bandwidth for 4K movies, but you need low latency for online gaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني وضع المودم تحت السرير؟",
+    "output": "لا ننصح بذلك. المودم سيجمع الكثير من الغبار الذي يسد فتحات التهوية، كما أن السرير والجسم البشري فوقه سيمتصان جزءاً كبيراً من إشارة الواي فاي قبل أن تصل لبقية المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why does my WiFi signal get better when I stand near the router?",
+    "output": "Radio waves lose energy as they travel through the air and walls. Being closer means your device receives a 'louder' and clearer signal with less interference, resulting in faster and more stable speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use my router to block a specific person's phone?",
+    "output": "Yes, using 'MAC Filtering'. Every phone has a unique hardware ID. You can enter that ID into your router's blacklist, and that specific phone will be banned from your WiFi forever.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux laisser ma box allumée pendant un orage ?",
+    "output": "Si vous avez la fibre, le câble ne craint rien. Mais une surtension peut arriver par la prise électrique. Il est toujours plus prudent de débrancher la prise de courant pendant les gros orages.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3' and is it better than WPA2?",
+    "output": "WPA3 is the newest security standard. it makes it much harder for hackers to 'guess' your password and provides better protection even if you choose a simple password. Use it if your devices support it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني الموقع 'كود تحقق' (Captcha) عندما أستخدم الـ VPN؟",
+    "output": "لأن الـ VPN يجعلك تبدو كأنك تأتي من عنوان IP يستخدمه آلاف الأشخاص الآخرين. المواقع تشك أنك 'روبوت' وتحاول التأكد من هويتك البشرية لحماية سيرفراتها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why is my internet slower when I use an extension cord for the fiber?",
+    "output": "Every extra 'joint' or connector in a fiber line causes a tiny bit of light to leak out. If you have too many extensions, the light signal becomes too dim for the ONT to read correctly, causing errors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use my router's WiFi to connect to another WiFi?",
+    "output": "This is called 'Client Mode' or 'WDS'. Some routers support it, allowing them to act like a giant WiFi adapter for a PC without a wireless card. Check your 'Advanced Wireless' settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi j'ai des micros-coupures toutes les heures ?",
+    "output": "Cela peut être dû à un appareil électrique défectueux chez vous (comme un vieux frigo) qui crée des parasites, ou à un problème de synchronisation sur notre réseau. Contactez-nous pour un diagnostic à distance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'UPnP' and should I turn it off?",
+    "output": "UPnP allows devices like game consoles to automatically open ports. It's very convenient, but some security experts suggest turning it off because it can allow malicious software to open 'doors' into your network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can you unblock port 25 for me? I'm trying to run an email server at home.",
+    "output": "Hello! I completely understand wanting to host your own mail server. However, as a residential ISP, we block port 25 outbound by default to prevent spam botnets from abusing our network. I'd recommend using a smart host or a non-standard port like 587 for your outgoing mail.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my SIP phone drop calls after exactly 15 minutes?",
+    "output": "I'm sorry you're experiencing those drops! This is a classic symptom of a feature called SIP ALG (Application Layer Gateway) running on your router. It tries to help but often scrambles VoIP packets. I can guide you to the Advanced settings to disable SIP ALG, which should stabilize your calls instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is it possible to use a /56 IPv6 prefix instead of a /64?",
+    "output": "Great question! By default, we issue a /64 prefix to standard residential gateways. If you are using your own advanced routing equipment and need to subnet for multiple VLANs, you can configure your DHCPv6 client to request a Prefix Delegation (PD) of /56, and our network will grant it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I see an option for 'IGMP Proxy'. Should I turn this on for Netflix?",
+    "output": "Happy to clarify! IGMP Proxy is actually used for Multicast traffic, like our specific IPTV set-top boxes. Streaming services like Netflix use Unicast traffic, so turning this on won't affect Netflix at all. You can safely leave it disabled if you don't have our TV service.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can you disable CGNAT on my connection? My NAT type is strict on Xbox.",
+    "output": "I know how frustrating a strict NAT can be for gaming! Because IPv4 addresses are exhausted globally, we use CGNAT for residential lines. To get an Open NAT, I can add a static Public IPv4 address to your account for a small monthly fee. Would you like me to set that up?",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my router's CPU hitting 90% when I do a gigabit speed test?",
+    "output": "That's completely normal, so no need to worry! When you push a full gigabit of traffic, the router has to process millions of packets per second for NAT translation. As long as it drops back down after the test, the hardware is functioning exactly as designed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use Cloudflare DNS (1.1.1.1) directly on the fiber ONT?",
+    "output": "Thanks for reaching out! The ONT itself is just a bridge that converts light to electricity; it doesn't handle DNS routing. You will need to log into your Wi-Fi router's DHCP settings to change the DNS servers to Cloudflare. I can walk you through that if you'd like!",
+    "lang": "en"
+  }
+]

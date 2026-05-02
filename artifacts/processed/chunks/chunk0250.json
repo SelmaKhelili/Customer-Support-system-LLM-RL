@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة التواصل الاجتماعي' فقط.",
+    "output": "اطلب الكود *444# واختر 'باقات التواصل'. تمنحك هذه الباقة إنترنت مخصصاً لفيسبوك، واتساب، وإنستغرام بسعر منخفض جداً، دون استهلاك الباقة الرئيسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني إعداد 'شبكة ضيف' (Guest Network) مع تحديد وقت معين للاتصال؟",
+    "output": "ادخل إلى إعدادات المودم > WLAN > Guest Network. بعد تفعيل الشبكة وتسميتها، ابحث عن خيار 'Lease Time' أو 'Validity Period' لتحديد مدة الاتصال (مثلاً ساعتين)، وبعدها سيتم فصل المستخدم تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I need to open 'Port 443' for my home server, but it says it's already in use. Why?",
+    "output": "Port 443 is the default port for the router's own HTTPS web interface. To use it for your server, you must first change the 'Local Management Port' of the router to something else (like 8443) in the Security settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un câble Ethernet de 100 mètres sans perdre de qualité ?",
+    "output": "La norme Ethernet (Cat5e/Cat6) supporte jusqu'à 100 mètres sans perte. Au-delà, le signal s'affaiblit. Si vous avez besoin de plus de distance, vous devrez placer un 'Switch' actif au milieu pour régénérer le signal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل تطبيق 'بريدي موب' عند اتصالي بالواي فاي الخاص بكم؟",
+    "output": "تأكد من عدم تفعيل 'VPN' أو 'Ad-blocker' على هاتفك، فهذه التطبيقات قد تمنع الاتصال بخوادم البريد لأسباب أمنية. إذا استمرت المشكلة، جرب تغيير الـ DNS في هاتفك إلى الإعدادات التلقائية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My laptop connects to Wi-Fi but says 'No Internet, Secured'. Other devices work fine.",
+    "output": "This usually means your laptop has a static IP conflict or a wrong DNS. Go to Network Settings, right-click your Wi-Fi adapter, and ensure 'Obtain IP address automatically' and 'Obtain DNS automatically' are both selected.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne ADSL a été victime d'un 'écrasement de ligne' ?",
+    "output": "Si votre service se coupe soudainement et qu'un autre opérateur prétend vous avoir abonné sans votre accord, c'est un écrasement. Contactez notre service client immédiatement pour lancer une procédure de récupération forcée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية حماية شريحتي من عملية 'SIM Swap' (تبديل الشريحة غير القانوني).",
+    "output": "لحماية نفسك، لا تشارك بياناتك الشخصية (رقم العقد أو الرقم التسلسلي للشريحة) مع أي شخص. نحن لا نطلب هذه البيانات عبر الهاتف، وتغيير الشريحة يتطلب حضورك الشخصي للوكالة مع بطاقة الهوية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'DNS over HTTPS' (DoH) and can I enable it on my router?",
+    "output": "DoH encrypts your DNS queries to prevent tracking. Most basic routers don't support it natively yet, but you can enable it in your browser settings (Chrome/Firefox) or on your smartphone to enjoy the privacy benefit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Splitter' HDMI pour enregistrer mes émissions TV ?",
+    "output": "Nos flux TV sont protégés par le protocole HDCP. Un splitter standard risque de ne pas fonctionner ou de dégrader la qualité en 480p pour empêcher la copie illégale des contenus protégés par le droit d'auteur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر سرعة الرفع (Upload) ضعيفة جداً مقارنة بسرعات التحميل في الـ ADSL؟",
+    "output": "تقنية ADSL مصممة لتكون 'غير متماثلة' (Asymmetric)، حيث يتم تخصيص معظم سعة الكابل للتحميل لأنه الأكثر استخداماً. إذا كنت تحتاج سرعة رفع عالية، فننصحك بالانتقال إلى الألياف البصرية (Fiber).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I setup a 'Static Route' for my office VPN to reach the 192.168.2.0 network?",
+    "output": "In the router's Advanced Routing section, add a route: Destination: 192.168.2.0, Mask: 255.255.255.0, Gateway: [Your VPN Client IP]. This tells the router where to send traffic intended for your office network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment bloquer l'accès à internet pour un appareil spécifique à partir de son adresse MAC ?",
+    "output": "Allez dans 'Security' > 'MAC Filtering'. Ajoutez l'adresse MAC de l'appareil, puis sélectionnez 'Deny'. L'appareil pourra se connecter au Wi-Fi mais n'aura aucun accès aux données internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تفعيل ميزة 'تنبيهات المكالمات' عبر البريد الإلكتروني.",
+    "output": "هذه الخدمة متاحة لمشتركي 'الأعمال' فقط. يمكن ضبط نظام الهاتف (PBX) لإرسال تقرير يومي بجميع المكالمات المستلمة والفائتة إلى بريدك الإلكتروني المسجل لدينا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Power over Ethernet' (PoE) with the modem you provided?",
+    "output": "Standard home modems do not provide PoE power on their LAN ports. To power a PoE device (like a camera), you will need a 'PoE Injector' or a 'PoE Switch' connected between the modem and the device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi mon décodeur TV affiche-t-il l'erreur 'Signal Faible' alors que l'internet fonctionne ?",
+    "output": "Le service TV utilise un canal (VLAN) différent de l'internet. Cela peut être dû à un mauvais filtrage dans le modem ou à un câble RJ45 défectueux entre le modem et le décodeur. Essayez de changer de port LAN.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني طلب 'تعليق مؤقت' للخدمة لمدة شهر بسبب السفر؟",
+    "output": "نعم، يمكنك طلب 'Suspension Volontaire' من الوكالة التجارية. سيتوقف الاشتراك الشهري وسيتم احتساب رسوم رمزية فقط (حوالي 200 دج) للحفاظ على الرقم والخط نشطاً حتى عودتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check for 'Packet Loss' on my connection using a Mac?",
+    "output": "Open 'Terminal' and type 'ping -c 50 google.com'. After 50 pings, check the summary. If 'packet loss' is above 1-2%, there is a physical issue with your line or a congestion problem in the local exchange.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment changer le mode de cryptage de WPA2 à WPA3 ?",
+    "output": "Si votre modem est récent, allez dans Paramètres Wi-Fi > Sécurité. Sélectionnez 'WPA3-SAE'. Notez que certains anciens appareils ne pourront plus se connecter car ils ne supportent pas cette nouvelle norme de sécurité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تنقطع المكالمة الدولية بعد مرور 10 دقائق بالضبط؟",
+    "output": "قد يكون هناك 'حد مالي' (Credit Limit) مفعل على حسابك، أو أن شبكة الطرف الآخر تفرض قيوداً على طول المكالمة الدولية لمنع الاحتيال. جرب الاتصال برقم آخر للتأكد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Tailscale' or 'ZeroTier' on your network for remote access?",
+    "output": "Yes! These software-defined networks work perfectly on our 4G and Fiber connections as they handle CGNAT traversal automatically, allowing you to access your home devices from anywhere securely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que l'utilisation d'un 'DNS Cloudflare' améliore vraiment mon Ping en jeu ?",
+    "output": "Le DNS n'améliore pas le Ping pendant que vous jouez (le trafic de jeu utilise des IP directes), mais il réduit le temps de résolution initial (chargement des pages et matchmaking) pour une navigation plus fluide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة عدد الأجهزة المتصلة حالياً بالواي فاي من هاتفي؟",
+    "output": "افتح تطبيقنا الرسمي، اذهب إلى 'إدارة المودم' ثم 'الأجهزة المتصلة'. ستظهر لك قائمة بأسماء الهواتف والحواسيب وعناوين الـ IP الخاصة بها والسرعة التي تستهلكها كل لحظة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'SIP ALG' and when should I disable it?",
+    "output": "SIP ALG is under Firewall settings. It is meant to help VoIP calls, but it often causes dropped calls or 'one-way audio'. If your office IP phone is acting up, we recommend turning SIP ALG 'Off'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je avoir deux abonnements internet (Fibre + 4G) sur la même facture ?",
+    "output": "Oui, c'est tout à fait possible. Vous pouvez regrouper vos comptes sous un même 'ID Client' pour payer l'ensemble de vos abonnements en une seule fois via l'application ou en agence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر لمبة 'Internet' باللون الأحمر في مودم الألياف البصرية؟",
+    "output": "اللون الأحمر يعني فشل في المصادقة (Authentication). تأكد من إدخال اسم المستخدم وكلمة السر (PPPoE) بشكل صحيح، أو تحقق من سداد فاتورتك الشهرية، فقد يكون الحساب معلقاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I request a 'Static IP' for my 4G SIM card?",
+    "output": "Static IPs on 4G are generally reserved for Corporate/M2M accounts. For residential users, we provide a Dynamic IP. If you need remote access, we recommend using a DDNS service like No-IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est infecté par un logiciel malveillant ?",
+    "output": "Si vous remarquez des redirections vers des sites bizarres ou si vos paramètres DNS changent tout seuls, votre modem peut être compromis. Faites un 'Hard Reset' et changez immédiatement le mot de passe admin.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خاصية الرد الآلي' في هاتفي الثابت.",
+    "output": "هذه الخاصية تعتمد على جهاز الهاتف نفسه وليس الشبكة. ابحث في إعدادات جهازك عن 'Answer Machine'. إذا كنت تقصد 'البريد الصوتي' للشبكة، فيمكن تفعيله عبر الكود *123#.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I update the 'APN' for a Windows 10 tablet with a SIM slot?",
+    "output": "Go to Settings > Network & Internet > Cellular > Advanced Options. Click 'Add an APN'. Set APN to 'internet.telecom', leave username/password blank, and set APN Type to 'Default'.",
+    "lang": "en"
+  }
+]

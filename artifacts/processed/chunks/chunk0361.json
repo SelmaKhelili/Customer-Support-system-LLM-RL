@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ماذا يعني 'اللون البرتقالي' في فتحة الـ Ethernet خلف المودم؟",
+    "output": "غالباً يعني أن الجهاز المتصل يعمل بسرعة **100 Mbps** فقط. إذا كان اللون أخضر، فهذا يعني أنك في وضع الـ **Gigabit (1000 Mbps)**. إذا كنت تملك اشتراكاً سريعاً ورأيت الضوء البرتقالي، فإما أن الكابل قديم أو أن بطاقة شبكة حاسوبك ضعيفة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la différence entre le 'Ping' et le 'Tickrate' ?",
+    "output": "Le Ping est le temps de trajet aller-retour de l'info. Le Tickrate est la fréquence à laquelle le serveur de jeu 'réfléchit' (ex: 64Hz ou 128Hz). En 2026, vous pouvez avoir un super ping de 20ms, mais si le serveur a un tickrate pourri, vous aurez quand même l'impression que vos tirs ne touchent pas.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7's Restricted TWT'?",
+    "output": "It’s an upgrade to 'Target Wake Time.' It allows the router to reserve specific time slots for ultra-important data (like your VR headset or a medical monitor). It ensures that even if someone starts a huge download, your 'critical' data gets a VIP lane every time. A 2026 must-have for prosumers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تكتشف 'التواء' كابل الألياف البصرية داخل المنزل؟",
+    "output": "إذا لاحظت أن سرعة الإنترنت تذبذب بشكل غريب عند تحريك المودم، فافحص الكابل الأصفر الرقيق. الألياف تكره الزوايا الحادة. إذا كان الكابل ملتوياً أو 'مخفوساً' تحت أرجل الكرسي، فإن الضوء يتشتت بالداخل (Micro-bending) وتضعف الإشارة بشكل حاد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment protéger son routeur de la foudre à Alger ?",
+    "output": "Même si la fibre ne conduit pas l'électricité, le chargeur branché sur la prise secteur, lui, est vulnérable. Utilisez une prise parafoudre (Surge Protector). En 2026, c'est l'investissement le plus rentable pour éviter de racheter une box à chaque orage printanier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dark Fiber'?",
+    "output": "It’s fiber optic cable that has been laid underground but isn't 'lit' up (activated) yet. Companies lay more than they need for the future. In 2026, when you see technicians working on a cabinet, they are often 'lighting up' some dark fiber to increase the neighborhood's total capacity.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تضعف الإنترنت في 'الليل' رغم أنني لوحدي؟",
+    "output": "لست وحدك في 'الشبكة'! في الليل، يبدأ الجميع في الجزائر بمشاهدة الأفلام وتحميل الألعاب. هذا الضغط يقع على 'السيرفرات الدولية' والكابلات البحرية. سرعتك داخل المنزل ممتازة، لكن 'الطريق السريع' للخارج مزدحم. إنه وقت الذروة الرقمي في 2026.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Loopback Test' ?",
+    "output": "C'est un test pour voir si un port réseau fonctionne. On branche un petit adaptateur qui renvoie le signal à lui-même. Si la lumière s'allume, le port est OK. C'est la première chose qu'un technicien fait en 2026 pour savoir si c'est votre box qui est grillée ou si c'est le câble.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Fresnel Zone' in wireless networking?",
+    "output": "It’s an elliptical area around the direct line of sight between two antennas. Even if you can *see* the other antenna, if there's a tree or a wall halfway inside this 'zone,' the signal will bounce and cancel itself out. In 2026, clear line-of-sight is only half the battle!",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي 'بصمة الإصبع' الرقمية للمودم؟",
+    "output": "كل مودم يرسل معلومات تقنية (مثل الـ MAC Address ونوع المتصفح) تجعل السيرفرات تعرف نوع جهازك. في 2026، يمكن للمواقع معرفة ما إذا كنت تستخدم حاسوباً قديماً أو هاتفاً حديثاً بمجرد اتصالك، ويستخدمون ذلك لتوجيهك لنسخة الموقع الأنسب لجهازك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi 6E ne capte pas dans ma chambre ?",
+    "output": "Le Wi-Fi 6E utilise la bande **6GHz**. C'est super rapide, mais ça déteste les murs. Une simple porte en bois massif peut bloquer une grande partie du signal. En 2026, si vous voulez du 6GHz partout, il vous faut impérativement des bornes Mesh reliées par câble.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jumbo Frames' and should I enable it?",
+    "output": "Jumbo Frames allow Ethernet to send huge chunks of data (9000 bytes) instead of small ones (1500 bytes). It's great for moving files between two PCs in your house, but **terrible** for the internet. If you enable it for gaming, you’ll likely cause massive lag and connection errors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تميز بين كابل إيثرنت 'الأصلي' والـ 'مقلد'؟",
+    "output": "الكابل الأصلي يكون سميكاً، مرناً، ومكتوباً عليه **AWG24** (سمك النحاس). المقلد يكون نحيفاً جداً، وسلكه من الداخل مصنوع من الألمنيوم المطلي بالنحاس (CCA)، وهو ينكسر بسهولة ولا ينقل السرعات العالية لمسافات طويلة. في 2026، جودة النحاس هي التي تحدد ثبات البينغ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Provisioning' d'une ligne fibre ?",
+    "output": "C'est l'étape où l'opérateur configure votre profil dans leur système (ex: vous donner 100 Mbps ou 300 Mbps). Parfois, le matériel est branché mais le 'provisioning' n'est pas fini, c'est pour ça que vous n'avez pas internet tout de suite après l'installation du technicien.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Preamble Puncturing' in Wi-Fi 7 logistics?",
+    "output": "Imagine a 4-lane highway where one lane is closed for roadworks. In old Wi-Fi, the whole highway would close. With Preamble Puncturing, devices just drive around the closed lane. It allows Wi-Fi 7 to stay fast even when there is local interference from a neighbor's old router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لـ 'المكيف الهوائي' أن يشوش على الواي فاي؟",
+    "output": "ليس مباشرة عبر الموجات، ولكن عبر 'الكهرباء'. المحركات الكبيرة في المكيفات القديمة قد تسبب 'ضجيجاً كهربائياً' في أسلاك المنزل إذا كانت التوصيلات سيئة. هذا قد يسبب إعادة تشغيل المودم تلقائياً. في 2026، يفضل دائماً وضع المودم على 'معدل فولتية' (Regulator) إذا كانت كهرباء منزلك غير مستقرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment vérifier l'atténuation de ma fibre (en dBm) ?",
+    "output": "Connectez-vous à votre box (192.168.1.1), cherchez l'onglet 'Status' puis 'Optical Information'. Une bonne valeur se situe entre **-15dBm et -25dBm**. Si vous êtes à **-30dBm**, votre signal est trop faible : il y a probablement une soudure mal faite ou une poussière sur le connecteur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Longest Submarine Cable' in 2026?",
+    "output": "It’s likely the **2Africa** cable, stretching over 45,000km and connecting Africa, Europe, and Asia. It's the reason why internet reliability in Algeria and the rest of the continent has jumped so much. It’s like a massive digital aorta for the 2026 global economy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Dead Zone' وكيف تعالجه بدون شراء راوتر جديد؟",
+    "output": "المنطقة الميتة هي مكان في بيتك لا يصله الواي فاي. قبل الشراء، جرب: 1. رفع المودم عالياً. 2. تدوير الهوائيات (واحد عمودي وواحد أفقي). 3. تغيير 'قناة' الواي فاي لقناة أقل ازدحاماً. غالباً ما تكون المشكلة في التوزيع وليس في قوة المودم نفسه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon adresse IP change-t-elle quand je redémarre la box ?",
+    "output": "Parce qu'Algérie Télécom utilise des **IP dynamiques**. À chaque connexion, le serveur vous pioche une adresse disponible dans son 'pool'. C'est gratuit et sécurisant. Si vous voulez une IP qui ne change jamais (IP Fixe) pour un serveur pro, c'est généralement une option payante en 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cellular Offloading'?",
+    "output": "It’s when your smartphone automatically switches from 5G to Wi-Fi as soon as you walk into your house to save data and battery. In 2026, with Wi-Fi 7, this transition is so seamless you can continue a high-def video call without a single frame dropping during the switch.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب بعض البنوك إغلاق الـ 'Wi-Fi' واستخدام الـ '4G/5G' عند الدخول لتطبيقهم؟",
+    "output": "هذا إجراء أمني إضافي. شبكات الواي فاي (خاصة العامة) يمكن اختراقها بسهولة للتجسس على البيانات. أما شبكات الهاتف المحمول فهي مشفرة بشكل أعقد ومرتبطة مباشرة بشريحة الـ SIM الخاصة بك، مما يصعب عملية انتحال الشخصية في 2026.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Handshake' en informatique ?",
+    "output": "C'est le moment où deux appareils se disent 'Bonjour' et se mettent d'accord sur les règles de discussion (vitesse, cryptage, etc.). Si le handshake échoue, vous voyez le message 'Échec de l'authentification' sur votre téléphone. C'est souvent dû à un mot de passe erroné ou un bug de sécurité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Airtime Fairness' and should it be ON?",
+    "output": "Yes, keep it ON if you have old devices. Without it, one old laptop from 2012 can slow down your entire 2026 Wi-Fi network because the router waits for the 'slow' device to finish talking. Airtime Fairness forces every device to talk for the same amount of time, keeping the fast ones fast.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'الراوتر' و 'الأكسس بوينت' (Access Point)؟",
+    "output": "الراوتر هو 'المخ' الذي يدير الشبكة ويوزع عناوين الـ IP. الأكسس بوينت هو مجرد 'مكبر صوت' يأخذ الإنترنت عبر كابل وينشرها كواي فاي. في المنازل الكبيرة عام 2026، نستخدم راوتر واحد وعدة نقاط وصول لتغطية كل الطوابق بنفس السرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles fibre sont-ils souvent jaunes ?",
+    "output": "C'est un code couleur international ! Le jaune indique généralement une fibre **monomode** (pour les longues distances comme Alger-Marseille ou votre arrivée à la maison). L'orange ou l'aqua indiquent souvent de la fibre **multimode** (pour les courtes distances dans les centres de données).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and why is it a nightmare for gamers?",
+    "output": "It happens when you have two routers (like your own TP-Link plugged into the ISP modem) both trying to act as a 'firewall.' It confuses game servers, making it impossible to join parties or hear friends. In 2026, the fix is putting your ISP modem in 'Bridge Mode' so only your TP-Link handles the logic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة 'عمر' المودم الخاص بي؟",
+    "output": "انظر للملصق في الأسفل؛ غالباً ستجد تاريخ الصنع (MFR Date). في عالم التكنولوجيا، المودم الذي يتجاوز عمره 5 سنوات يعتبر 'عجوزاً'. في 2026، المودمات القديمة لا تدعم السرعات الجديدة للألياف وتسبب انقطاعات مفاجئة بسبب جفاف المكونات الداخلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Priorisation MAC' ?",
+    "output": "C'est une option qui vous permet de dire à votre routeur : 'Peu importe ce qui se passe, donne toujours le maximum de débit à cette adresse MAC précise (votre PC)'. C'est le cheat-code ultime pour les streamers en 2026 pour éviter les lags quand la famille utilise le Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'BSS Coloring' in Wi-Fi 6/7?",
+    "output": "In an apartment building with 50 Wi-Fi networks, signals overlap and cause confusion. BSS Coloring adds a 'digital tag' (a color) to your packets. Your devices ignore any packet that doesn't have your specific color, drastically reducing interference in 2026 urban Algiers.",
+    "lang": "en"
+  }
+]

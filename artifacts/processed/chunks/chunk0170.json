@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use my own modem instead of renting yours for $15 a month?",
+    "output": "Absolutely. You can purchase any DOCSIS 3.1 compatible modem. Once you hook it up, call us with the MAC address printed on the bottom so we can provision it and remove the rental fee.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I check if my phone is compatible with your network before I switch?",
+    "output": "You can use our 'Bring Your Own Device' checker online. Just enter your phone's IMEI number (dial *#06# to find it), and the website will instantly tell you if it is fully compatible.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I activate the free hotspot feature on my phone?",
+    "output": "Go to Settings > Personal Hotspot (iPhone) or Settings > Network & Internet > Hotspot (Android). Toggle it on and set a secure password. Your phone will now broadcast a Wi-Fi signal for other devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My kid used all our hotspot data. Can I buy more?",
+    "output": "Yes, you can purchase a 10GB Hotspot Top-Up for $15. Simply reply 'ADD HOTSPOT' to the data warning text you received, or activate it directly in the 'Add-ons' section of our app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I link my Netflix account to my carrier bill?",
+    "output": "Open our mobile app, navigate to 'Plan Perks', and tap 'Netflix on Us'. You will be redirected to Netflix. Log in with your existing Netflix credentials, and the billing will automatically switch over to us.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my bill have an 'Activation Fee' of $35?",
+    "output": "The activation fee is a one-time charge associated with provisioning a new line on the network. However, since you ordered online, I can go ahead and waive that fee for you as a courtesy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I add an international texting plan?",
+    "output": "Good news! Unlimited international texting from the US to over 200 countries is already included in your current plan at no extra cost. You can start texting abroad right away.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone is requesting a PUK code after I entered my PIN wrong.",
+    "output": "Do not guess the PUK code, or the SIM will permanently lock. Log into your account from a computer, go to 'Device Settings' > 'Unlock SIM', and you will find your unique 8-digit PUK code there.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I combine my home internet and wireless phone bills into one?",
+    "output": "Yes, combining bills simplifies your payments. Log into either account online, navigate to 'Account Settings', select 'Link Accounts', and follow the prompts. You'll even get a $10 monthly bundle discount.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up a custom Ringback Tone for when people call me?",
+    "output": "Ringback tones are managed via our dedicated app. Download the 'Caller Tunes' app, log in, browse the music catalog, and assign specific songs to play for all callers or just specific contacts.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What should I do if my phone is stolen while traveling abroad?",
+    "output": "Please log into your account via Wi-Fi immediately and suspend the line as 'Lost/Stolen' to prevent unauthorized international charges. Then, contact local authorities to file a police report for your insurance claim.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to file bankruptcy, what happens to my account?",
+    "output": "I understand this is a difficult time. Please mail or fax your bankruptcy filing documents with your account number to our legal department. They will update your account status and pause collection activities.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I upgrade my phone early if I am on the Next program?",
+    "output": "Yes! Since you have paid off exactly 50% of your current device, you are eligible to trade it in (in good condition) and upgrade to a new phone without paying off the remaining balance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I clear the cache on my mobile browser to fix website issues?",
+    "output": "On Safari (iPhone), go to Settings > Safari > Clear History and Website Data. On Chrome (Android), tap the three dots > History > Clear Browsing Data, select 'Cached images and files', and clear it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My SIM card tray won't open. Should I use a paperclip?",
+    "output": "A paperclip can work if it fits smoothly, but be gentle so you don't damage the internal spring mechanism. If it requires force, it's safer to take it to a local repair shop or carrier store.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I don't need my 3rd line anymore, how do I cancel just that one?",
+    "output": "I can help with that. To cancel a single line without affecting the rest of your family plan, I will need to verify your account PIN. Keep in mind, any remaining installment balance on that phone will become due.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I enroll in AutoPay with my checking account?",
+    "output": "Log into your web portal, navigate to 'Billing', and select 'Enroll in AutoPay'. Choose 'Bank Account', enter your routing and account numbers, and save. You will receive a $5 monthly discount for using a bank account.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I block my caller ID permanently for all outgoing calls?",
+    "output": "Yes, I can add a 'Line Block' feature on the network side for free. When enabled, your name and number will always appear as 'Private' or 'Restricted' to everyone you call.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My screen is cracked, where do I go to get it fixed with insurance?",
+    "output": "Since you have our device protection plan, you don't need to mail it in. Visit our claims portal online, pay the $29 screen repair deductible, and we will schedule an appointment at your local authorized repair shop.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I completely remove an old eSIM from my settings?",
+    "output": "To free up space, go to Settings > Cellular, tap on the inactive or old cellular plan you want to remove, scroll to the bottom, and select 'Delete eSIM'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The network is too slow, I want a refund for this month.",
+    "output": "I understand your frustration with the speeds. While we don't offer full refunds for service already used, I can apply a $15 courtesy credit to your account and open a ticket to investigate the congestion in your area.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I switch from a physical SIM to an eSIM on the same device?",
+    "output": "It's easy. Connect to Wi-Fi, go to Settings > Cellular, and tap 'Convert to eSIM'. Follow the on-screen instructions. Once it finishes activating, you can remove and discard your plastic SIM card.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between 5G and 5G UW on my screen?",
+    "output": "Standard '5G' uses low-band frequencies for wide coverage, similar to 4G speeds. '5G UW' (Ultra Wideband) connects you to high-frequency millimeter-wave towers, offering ultra-fast gigabit speeds in dense areas.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I buy a data pass just for today while I work from a cafe?",
+    "output": "We offer a '24-Hour Unlimited Hotspot Pass' for $5. You can activate it instantly by replying 'YES' to the usage alert text, or purchase it in the 'Add-ons' section of the app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I delete my online profile from your website entirely?",
+    "output": "If your account is permanently closed, you can request full data deletion by visiting our 'Privacy Center' online and filling out a 'Data Privacy Request' form. Our legal team will purge your data within 30 days.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is there a way to limit the data speed for specific apps like YouTube?",
+    "output": "While you can't throttle specific apps via the network, you can turn on 'Data Saver' in your phone's settings, or go into the YouTube app settings and enable 'Data Saving mode' to force it to play video in lower quality.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Je veux changer mon numéro de téléphone actuel.",
+    "output": "C'est possible. Vous pouvez modifier votre numéro directement depuis votre espace client en ligne dans la rubrique 'Mon compte'. Ce changement est facturé 18€ et prend effet sous 2h.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment transférer ma box internet lors de mon déménagement ?",
+    "output": "Rendez-vous sur l'application, rubrique 'Mon Déménagement'. Indiquez votre nouvelle adresse et la date de votre emménagement. Nous nous occupons d'activer la ligne à votre nouveau domicile.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma connexion internet est coupée depuis ce matin.",
+    "output": "Je vois qu'un incident réseau général est en cours dans votre quartier. Nos techniciens sont déjà sur place. Le rétablissement est prévu pour 15h00. Nous vous prions de nous excuser.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je souhaite modifier l'heure du rendez-vous avec le technicien fibre.",
+    "output": "Pour modifier l'intervention, allez dans votre espace client, rubrique 'Suivi de commande'. Vous pourrez annuler le rendez-vous actuel et choisir un nouveau créneau disponible.",
+    "lang": "fr"
+  }
+]

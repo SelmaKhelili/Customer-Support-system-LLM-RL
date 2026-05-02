@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment configurer un 'DNS Privé' sur mon iPhone pour bloquer les pubs ?",
+    "output": "Allez dans Réglages > Wi-Fi > [Votre Réseau] > Configurer le DNS. Passez en 'Manuel' et ajoutez l'IP d'un service comme AdGuard (94.140.14.14). C'est radical pour nettoyer votre navigation sans installer d'application lourde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 1194' for OpenVPN if I'm behind a CGNAT?",
+    "output": "If you are behind a CGNAT (Carrier-Grade NAT), standard port forwarding won't work because you don't have a unique public IP. You'll need to use a 'Reverse Proxy' or a service like Tailscale/ZeroTier to bypass the CGNAT limitations.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تقليل 'Ping' في لعبة ببجي موبايل باستخدام بيانات الهاتف.",
+    "output": "أغلق جميع تطبيقات الخلفية التي تستهلك البيانات (مثل فيسبوك وإنستغرام). تأكد من أنك لست في 'وضع توفير الطاقة' لأنه يقلل من أداء المعالج والشبكة. يفضل دائماً اللعب بالقرب من نافذة للحصول على أفضل إشارة 4G+.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher un disque dur externe sur ma box pour faire un NAS ?",
+    "output": "Oui, si votre box a un port USB. Activez le service 'Samba' ou 'FTP' dans l'interface de gestion (192.168.1.1). Vous pourrez alors accéder à vos films et photos depuis n'importe quel ordinateur ou TV connectée de la maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi keeps dropping' on my Amazon Echo/Alexa device?",
+    "output": "Alexa devices hate 'Smart Connect' (where 2.4GHz and 5GHz have the same name). Try splitting your Wi-Fi into two separate names and connect Alexa only to the 2.4GHz band. It's more stable for smart speakers through walls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي سرعة الإنترنت 'صفر' في تطبيق القياس رغم أن اليوتيوب يعمل؟",
+    "output": "قد يكون تطبيق القياس يحاول الاتصال بسيرفر بعيد جداً أو معطل. اليوتيوب يستخدم 'سيرفرات كاش' محلية سريعة جداً. جرب تغيير السيرفر في تطبيق Speedtest إلى 'Algerie Telecom' للحصول على نتيجة دقيقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux demander un 'Rapport de consommation' détaillé pour justifier mes frais pro ?",
+    "output": "Nous pouvons vous fournir un relevé mensuel indiquant le volume global consommé et les sessions de connexion. Cependant, par respect de la vie privée, nous ne listons jamais les sites visités ou les applications utilisées.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 3389' for Remote Desktop (RDP)? Is it safe?",
+    "output": "It is open, but exposing 3389 to the internet is very risky due to constant brute-force attacks. If you must use it, change the external port to something obscure (like 54389) or use a VPN to connect to your home network first.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة إذا كان جاري يسرق الإنترنت عبر كابل الإيثرنت؟",
+    "output": "تحقق من المصابيح الموجودة خلف المودم (LAN Ports). إذا كان هناك كابل موصول لا تعرفه، افصله فوراً. يمكنك أيضاً الدخول لصفحة المودم والتأكد من قائمة 'Wired Devices' لمعرفة عدد الأجهزة الموصولة بالكابل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment forcer mon smartphone à rester en 4G même si le signal est faible ?",
+    "output": "Sur Android, utilisez le code *#*#4636#*#*, allez dans 'Informations sur le téléphone' et réglez le type de réseau sur 'LTE Only'. Attention : vous ne recevrez plus d'appels classiques si votre zone ne supporte pas la VoLTE.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'IPv6: No internet access' on my ASUS router?",
+    "output": "Change the IPv6 connection type from 'Native' to 'Passthrough' in the WAN settings. Some ISPs handle IPv6 prefix delegation differently, and Passthrough often resolves the handshake issues between the modem and the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع إرسال رسالة نصية (SMS) تحتوي على 'رابط'؟",
+    "output": "أنظمتنا الأمنية قد تحظر الرسائل التي تحتوي على روابط مشبوهة لمنع عمليات الاحتيال (Phishing). حاول إرسال الرابط بدون 'https://' في البداية، أو تأكد من أن الرابط ليس لموقع محظور عالمياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Injecteur PoE' pour alimenter un point d'accès via ma box ?",
+    "output": "Oui, c'est la solution idéale. Branchez le port LAN de la box sur l'entrée 'Data' de l'injecteur, et le port 'PoE' vers votre point d'accès. Cela permet de placer votre Wi-Fi au plafond sans avoir besoin d'une prise électrique là-haut.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 80' to host my own website? My ISP blocks it sometimes.",
+    "output": "We do not block Port 80 for our residential fiber customers. However, ensure your web server software (Apache/Nginx) is running and that your Windows Firewall isn't the one doing the blocking. Also, check if you're using a static local IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الإنترنت' في سيارتي التي تدعم شريحة SIM.",
+    "output": "تحتاج لتفعيل نقطة وصول (APN) في إعدادات نظام السيارة. اكتب 'internet' في خانة الـ APN واترك الباقي فارغاً. تأكد من أن الشريحة ليس عليها رمز PIN مفعل، لأن أنظمة السيارات غالباً لا تطلب الرمز وتكتفي بفشل الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est 'bridée' par mon propre câble Ethernet ?",
+    "output": "Si votre débit sature à 95-100 Mbps alors que vous avez un forfait 300 Mbps, c'est le câble. Vérifiez l'inscription sur la gaine : s'il est écrit 'Cat5', changez-le pour un 'Cat5e' ou 'Cat6' pour libérer toute la puissance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Connection is not private' in Chrome when accessing my router?",
+    "output": "This is a safety warning because the router uses a 'Self-signed certificate'. Click on 'Advanced' and then 'Proceed to 192.168.1.1 (unsafe)'. Don't worry, it's perfectly safe to do this on your own home network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض جودة 'نتفليكس' فجأة إلى جودة ضعيفة جداً؟",
+    "output": "نتفليكس تطبيق ذكي؛ إذا اكتشف أن سرعة الإنترنت تذبذبت (بسبب ضغط على الواي فاي مثلاً)، يقوم بخفض الجودة فوراً بدلاً من إيقاف الفيديو. جرب استخدام كابل إيثرنت للتلفاز لضمان ثبات الجودة في 4K.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon adresse IP publique sans éteindre ma box ?",
+    "output": "Dans l'interface de la box, allez dans 'État du WAN' et cliquez sur 'Déconnecter' puis 'Connecter'. Cela forcera une nouvelle demande d'IP au serveur sans avoir à attendre le redémarrage physique de l'appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 5060' for my custom PBX? I heard it's reserved.",
+    "output": "Port 5060 is standard for SIP (VoIP). If your modem has 'VoIP' ports for a landline, it might be using 5060 internally. In that case, use Port 5061 or a random port like 5070 for your custom PBX to avoid audio issues.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على 'مودم جديد' يدعم تقنية الواي فاي 6.",
+    "output": "مودم Wi-Fi 6 متوفر حالياً لزبائن عروض الألياف البصرية (Fiber) بسرعات عالية (100 ميجا فما فوق). يمكنك طلب ترقية جهازك في الوكالة التجارية؛ قد يتم احتساب رسوم استبدال بسيطة حسب نوع اشتراكك الحالي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise un répéteur Wi-Fi qui pollue mon signal ?",
+    "output": "Utilisez une application comme 'Wi-Fi Analyzer'. Si vous voyez un réseau avec le même nom que le vôtre mais un signal plus faible, ou un réseau très puissant sur le même canal que vous, c'est lui. Changez votre canal pour le 1, 6 ou 11.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam' server connection errors during downloads?",
+    "output": "Steam sometimes struggles with IPv6. Go to your Network Adapter properties in Windows and uncheck 'Internet Protocol Version 6 (TCP/IPv6)'. This forces Steam to use the more stable IPv4 routing for its game servers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع 'شحن رصيد' الإنترنت الخاص بجاري من هاتفي؟",
+    "output": "يمكنك ذلك عبر تطبيقنا! اختر 'تعبئة رقم آخر'، أدخل رقم الهاتف الثابت الخاص بجارك وسوف يتم الشحن من بطاقتك الذهبية مباشرة. تأكد فقط من إدخال الرقم الصحيح لأن العملية لا يمكن التراجع عنها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que l'orage peut endommager ma connexion fibre optique ?",
+    "output": "La fibre elle-même est insensible à la foudre car elle est en verre. Cependant, le boîtier ONT et le routeur sont branchés électriquement. Un pic de tension sur le réseau électrique peut les griller. Débranchez-les en cas de gros orage !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 1701' for L2TP VPN traffic?",
+    "output": "Yes, Port 1701 (UDP) is standard. Note that for L2TP/IPsec to work, you also need to open Ports 500 and 4500 (UDP) for the encryption handshake. Ensure 'IPsec Passthrough' is enabled in your router settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'وضع الضيف' (Guest Wi-Fi) في مودم هواوي.",
+    "output": "ادخل للإعدادات عبر 192.168.1.1، اذهب إلى 'Advanced' ثم 'Wi-Fi' ثم 'Guest Network'. يمكنك تحديد اسم وكلمة سر خاصة للضيوف وحتى تحديد 'سرعة قصوى' لهم لكي لا يستهلكوا كل باقة الإنترنت الخاصة بك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon forfait mobile est bloqué ou s'il s'agit d'une panne ?",
+    "output": "Essayez de taper le code *100#. Si vous pouvez consulter votre solde, votre ligne est active. Si vous recevez 'Erreur de connexion' ou 'MMI non valide' de façon persistante, c'est probablement un problème de réseau dans votre zone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Double NAT' when using a Google Nest Wi-Fi?",
+    "output": "The best way is to put your ISP modem into 'Bridge Mode'. If your modem doesn't support it, put the WAN IP of the Nest Wi-Fi into the modem's DMZ. This allows Google's router to handle all the networking tasks directly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي عنوان الـ IP الخاص بي في دولة أخرى أحياناً؟",
+    "output": "هذا يحدث غالباً عند استخدام متصفحات مثل 'Opera' التي تحتوي على VPN مدمج، أو إذا كان لديك تطبيق توفير بيانات مفعل. قم بإيقاف هذه الميزات وسيظهر عنوان الـ IP الحقيقي الخاص بك في الجزائر.",
+    "lang": "ar"
+  }
+]

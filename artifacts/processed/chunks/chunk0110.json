@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا يطلب مني المودم اختيار دولة (Country Code) في إعدادات الواي فاي؟",
+    "output": "كل دولة لها قوانين مختلفة بخصوص ترددات البث وقوتها. اختيار الدولة الصحيحة يضمن أن جهازك يعمل ضمن الترددات المسموح بها قانونياً في منطقتك ويتجنب التداخل مع رادارات الطيران أو الجيش.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو الـ 'Dead Zone' وكيف أعالجه؟",
+    "output": "هي منطقة في منزلك لا تصلها إشارة الواي فاي بسبب العوائق. الحل ليس دائماً شراء مقوي؛ أحياناً يكفي تحريك المودم بعيداً عن الجدران الخرسانية أو المرايا بضعة أمتار لتغطية تلك المنطقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le vent peut faire bouger ma connexion fibre ?",
+    "output": "Contrairement au satellite, la fibre est un lien physique. Si elle est enterrée, le vent n'a aucun impact. Si elle est aérienne (sur des poteaux), seule une tempête capable d'arracher les câbles pourrait couper votre connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi ma box chauffe plus quand je regarde Netflix en 4K ?",
+    "output": "Le streaming 4K demande un traitement intensif des données par le processeur de la box. Plus il y a de données à déchiffrer et à acheminer, plus les puces consomment d'énergie et dégagent de la chaleur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use an old phone line to pull a new fiber cable through the wall?",
+    "output": "Technicians often use the old copper wire as a 'pull string' to guide the new fiber through conduits. However, if the old wire is stapled inside the wall, this won't work and a new path must be drilled.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the 'Handshake' in networking?",
+    "output": "It's the process where two devices (like your phone and the router) agree on the rules of communication, such as encryption keys and speed, before they start exchanging your actual data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my internet IP address say I'm in a city 200 miles away?",
+    "output": "IP addresses are assigned to regional data centers. Your traffic is routed through our nearest major hub; websites see the location of that hub, not your house's physical GPS coordinates.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ VPN يحميني من الفيروسات؟",
+    "output": "لا، الـ VPN يشفر اتصالك ويخفي موقعك فقط. إذا قمت بتحميل ملف مصاب بالفيروسات، فسوف يصيب جهازك سواء كنت تستخدم VPN أم لا. أنت لا تزال بحاجة لبرنامج حماية (Antivirus).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا تومض أضواء المودم بسرعة كبيرة أحياناً؟",
+    "output": "الوميض السريع يعني وجود نشاط مكثف لنقل البيانات. قد يكون ذلك بسبب تحديث تلقائي لجهازك، أو لأن شخصاً ما على الشبكة يقوم بتحميل ملف كبير أو مشاهدة فيديو عالي الدقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise mon WiFi ?",
+    "output": "Connectez-vous à l'interface de votre box (souvent 192.168.1.1) et regardez la liste des 'Appareils connectés'. Si vous voyez un nom de smartphone ou de PC que vous ne reconnaissez pas, changez votre mot de passe immédiatement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latent Heat' and can it damage my router?",
+    "output": "In telecom, we worry about heat buildup in enclosed spaces. If your router is in a small cabinet with no airflow, the 'latent heat' can cause the processor to slow down (thermal throttling) or crash.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I clean the fiber connector with my shirt?",
+    "output": "Absolutely not. The oil from your skin and microscopic dust on your clothes will smudge the glass, blocking the light. Fiber connectors must be cleaned with specialized lint-free wipes and 99% isopropyl alcohol.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني الفني عدم فصل الكهرباء عن علبة الـ ONT؟",
+    "output": "علبة الـ ONT هي التي تحول ضوء الليزر إلى بيانات. فصل الكهرباء عنها يقطع الاتصال تماماً عن المودم، وقد يستغرق الأمر عدة دقائق لتعيد الاتصال بالشبكة الرئيسية بمجرد تشغيلها مرة أخرى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Does the color of the Ethernet cable matter for speed?",
+    "output": "No, the color is just for organization. What matters is the text printed on the side, like 'Cat5e', 'Cat6', or 'Cat7'. A pink Cat6 cable is just as fast as a black Cat6 cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser ma box fibre sans abonnement ?",
+    "output": "Non, la box n'est qu'un outil de reception. Sans un abonnement actif, nos serveurs bloquent l'accès de votre box au réseau, même si elle est physiquement branchée au câble de la rue.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' in a VoIP call?",
+    "output": "Jitter is the variation in time between data packets arriving. If packets arrive out of order or at uneven intervals, your voice call will sound 'robotic' or choppy, even if your speed is high.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر الجبس بورد (Gypsum) على الواي فاي؟",
+    "output": "الجبس بورد بحد ذاته لا يحجب الإشارة كثيراً، لكن الإطارات المعدنية (السكك) التي تثبت الجبس هي التي قد تشتت إشارة الواي فاي إذا كانت الإشارة تمر عبرها بزاوية معينة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Is a 10Gbps plan overkill for a family of four?",
+    "output": "For current standards, yes. Most household devices (phones/laptops) can't even handle more than 1Gbps. 10Gbps is mostly for heavy professionals, home labs, or extreme future-proofing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my router have a 'WPS' button if it's insecure?",
+    "output": "It's kept for convenience to help people connect older printers easily. However, we recommend disabling it in the software settings and using the manual password for better security.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Packet' في عالم الانترنت؟",
+    "output": "الانترنت لا يرسل ملفك كقطعة واحدة، بل يقسمه إلى ملايين 'الحزم' الصغيرة (Packets). كل حزمة تأخذ طريقاً مختلفاً وتجتمع مرة أخرى في جهازك لتكوين الصورة أو الفيديو الذي تشاهده.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléchargement est plus lent le soir ?",
+    "output": "C'est l'heure de pointe. Beaucoup d'utilisateurs dans votre quartier utilisent le réseau en même temps, ce qui peut saturer les équipements locaux ou les serveurs du site que vous consultez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can a lightning strike damage my fiber internet?",
+    "output": "The fiber cable itself is glass and doesn't conduct electricity, so it's safe. However, lightning can strike power lines and enter your house through the electrical outlet, frying the router's power adapter.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تغيير اسم الشبكة إلى 'Virus.exe' لمزاح الجيران؟",
+    "output": "يمكنك ذلك، لكن بعض الأجهزة الذكية قد تعتبر الاسم مشبوهاً وترفض الاتصال تلقائياً. كما قد يتصل بك جيرانك قلقين! من الأفضل اختيار اسم بسيط وواضح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Crosstalk' in old internet lines?",
+    "output": "In old copper lines, electrical signals from one wire could 'leak' into the wire next to it, causing interference. Fiber optics do not have this problem because light pulses don't leak out of the glass.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je mettre ma box dans mon garage non chauffé ?",
+    "output": "C'est risqué. L'humidité peut oxyder les composants et le froid extrême peut empêcher certains composants de démarrer correctement. Il vaut mieux la laisser dans une pièce de vie tempérée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my VPN reconnect every time my laptop wakes up?",
+    "output": "When your laptop sleeps, it cuts the WiFi power to save battery. The secure tunnel 'breaks' immediately. The VPN must re-authenticate and build a new tunnel as soon as the WiFi reconnects.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما فائدة فتحات التهوية في المودم؟",
+    "output": "المعالج داخل المودم يعمل 24 ساعة ويولد حرارة. فتحات التهوية تسمح للهواء الساخن بالخروج. إذا قمت بتغطية المودم بمفرش زينة، فسوف يسخن الجهاز ويتوقف عن العمل أو تنخفض سرعته.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Does the internet 'run out' like a battery?",
+    "output": "No, but your 'data cap' might. The internet is a service like a highway; it's always there, but your specific contract might limit how many 'cars' (data) you can send across it each month.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use a hair dryer to blow dust out of my router?",
+    "output": "Only if it has a 'cool' setting. Hot air can melt plastic parts or damage delicate solder joints inside. Compressed air cans are a much safer and more effective choice for cleaning electronics.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصل إشارة الواي فاي إلى الحديقة؟",
+    "output": "الجدران الخارجية للمنازل عادة ما تكون سميكة جداً وبها عوازل حرارية تعكس إشارات الراديو. جرب وضع المودم بالقرب من نافذة تطل على الحديقة لتحسين الوصول.",
+    "lang": "ar"
+  }
+]

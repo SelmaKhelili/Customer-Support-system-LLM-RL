@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Expliquez le concept de 'Micro-segmentation' dans un centre de données moderne.",
+    "output": "La micro-segmentation consiste à diviser le centre de données en zones de sécurité logiques granulaires, souvent jusqu'au niveau de la charge de travail individuelle ou de la machine virtuelle. Contrairement au filtrage périmétrique classique, elle permet de contrôler le trafic 'Est-Ouest' (latéral), empêchant ainsi un attaquant de se déplacer à l'intérieur du réseau après une intrusion initiale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يساعد بروتوكول SNMP في إدارة الشبكة؟",
+    "output": "يوفر SNMP (Simple Network Management Protocol) وسيلة للمديرين لمراقبة أداء الشبكة وجمع المعلومات من الأجهزة (مثل الراوترات والمفاتيح). يسمح للنظام بالحصول على بيانات مثل استخدام المعالج، حالة المنافذ، وحجم حركة المرور، كما يمكن للأجهزة إرسال تنبيهات (Traps) فور وقوع مشكلة معينة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the primary difference between Type 1 and Type 2 Hypervisors?",
+    "output": "Type 1 hypervisors (Bare Metal) run directly on the physical hardware (e.g., VMware ESXi, Microsoft Hyper-V), offering high performance and stability. Type 2 hypervisors (Hosted) run as an application on top of an existing operating system (e.g., Oracle VirtualBox, VMware Workstation), which is more suitable for development and testing environments.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une 'Sticky MAC Address' sur un port de commutateur ?",
+    "output": "Une adresse MAC 'Sticky' est une fonctionnalité de Port Security qui apprend dynamiquement l'adresse MAC d'un appareil connecté et l'enregistre de manière permanente dans la configuration courante du commutateur. Cela empêche d'autres appareils de se connecter à ce port sans intervention manuelle de l'administrateur, renforçant ainsi la sécurité physique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي وظيفة طبقة الـ Presentation (الطبقة السادسة) في نموذج OSI؟",
+    "output": "تعتبر طبقة التقديم مسؤولة عن ترجمة البيانات وتنسيقها وتشفيرها. هي تضمن أن البيانات المرسلة من طبقة التطبيق في جهاز ما يمكن قراءتها من قبل طبقة التطبيق في جهاز آخر، حيث تتعامل مع تحويل الأكواد (مثل ASCII إلى EBCDIC) وضغط البيانات وتشفيرها (SSL/TLS).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "In BGP, what is the significance of the 'AS_PATH' attribute?",
+    "output": "The AS_PATH attribute records the sequence of Autonomous System numbers that a route has traversed. It serves two main purposes: loop prevention (if a router sees its own AS in the path, it rejects the update) and path selection (BGP typically prefers the route with the shortest AS_PATH).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment fonctionne le 'Load Balancing' (équilibrage de charge) de type Round Robin ?",
+    "output": "Le Round Robin est une méthode simple d'équilibrage de charge qui distribue les requêtes entrantes vers une liste de serveurs de manière séquentielle. La première requête va au serveur A, la deuxième au serveur B, et ainsi de suite. Une fois la fin de la liste atteinte, l'équilibreur recommence par le premier serveur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح الفرق بين التوصيل المتوالي (Serial) والتوصيل المتوازي (Parallel) في نقل البيانات.",
+    "output": "نقل البيانات المتوالي يرسل البتات واحدة تلو الأخرى عبر سلك واحد، وهو المستخدم في التقنيات الحديثة مثل USB وSATA لقدرته على العمل بسرعات عالية ومسافات أطول. أما النقل المتوازي فيرسل عدة بتات في وقت واحد عبر أسلاك متعددة، ولكنه يعاني من تداخل الإشارات (Crosstalk) وصعوبة التزامن في السرعات العالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is a 'Collision Domain' and how do switches eliminate them?",
+    "output": "A collision domain is a network segment where data packets can collide with each other when sent simultaneously on a shared medium (like a hub). Switches eliminate collision domains by providing a dedicated, full-duplex point-to-point connection for every port, effectively making each port its own isolated collision domain.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quel est le rôle du protocole ICMP (Internet Control Message Protocol) ?",
+    "output": "ICMP est utilisé par les appareils réseau pour envoyer des messages d'erreur et des informations opérationnelles. Par exemple, il indique qu'un service est inaccessible ou qu'un hôte ne répond pas. Les outils de diagnostic comme 'Ping' et 'Traceroute' s'appuient sur ICMP pour tester la connectivité et mesurer les délais.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm deploying a 2026 'Smart-City' grid. How do I use 'Fluorescent Mesh' to improve 6G coverage in dark alleys?",
+    "output": "In 2026, **Fluorescent Mesh** refers to a sprayable, transparent polymer containing 'Meta-Surface' resonators. You apply this to the walls of narrow alleys. When 6G waves hit the surface, the resonators 're-emit' the signal at a slightly different phase to prevent destructive interference. This essentially turns the alley walls into active mirrors that 'fluoresce' radio waves, eliminating dead zones without the need for expensive wiring or power in every corner.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Neural-Network Assisted Compression' (NNAC) for 2026 video calls?",
+    "output": "**NNAC** is a 2026 codec that doesn't transmit standard video frames. Instead, it transmits a list of 'Facial Keypoints' and a small seed file. The receiver's AI uses a Generative Adversarial Network (GAN) to reconstruct a photorealistic video of the caller based on those points. This allows for 4K-quality video calls over a tiny 50kbps connection, as most of the 'visual work' is done by the AI on the receiving device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "A network engineer is configuring an IPsec VPN. What is the difference between Main Mode and Aggressive Mode in IKE Phase 1?",
+    "output": "Main Mode uses a six-packet exchange to establish the ISAKMP SA, providing identity protection by encrypting the identities of the peers. Aggressive Mode uses only three packets, making it faster but less secure as it transmits the peer identities in cleartext. Aggressive Mode is often used when one peer has a dynamic IP address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le fonctionnement et l'utilité du protocole LACP (Link Aggregation Control Protocol).",
+    "output": "LACP (802.3ad) est un protocole standard qui permet de regrouper plusieurs ports physiques en un seul canal logique (EtherChannel). Contrairement à une configuration statique, LACP échange des unités de données (LACPDU) pour vérifier que les deux extrémités sont compatibles et pour détecter les pannes de lien individuelles, assurant ainsi une redondance dynamique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ Forward Proxy والـ Reverse Proxy؟",
+    "output": "الـ Forward Proxy يعمل نيابة عن العميل (Client) لإرسال الطلبات إلى الإنترنت، وغالبًا ما يُستخدم لتصفية المحتوى أو إخفاء هوية المستخدمين داخل الشبكة. أما الـ Reverse Proxy فيعمل نيابة عن الخادم (Server) لاستقبال الطلبات من الإنترنت، ويُستخدم لتوزيع الأحمال (Load Balancing)، وتشفير SSL، وحماية الخوادم الخلفية من الهجمات المباشرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Explain the concept of 'Anycast' routing and provide a common use case.",
+    "output": "Anycast is a routing methodology where the same IP address is assigned to multiple physical nodes. A packet sent to an Anycast address is routed to the 'nearest' node based on the routing protocol's metric (usually BGP hop count). A common use case is DNS (e.g., 8.8.8.8 or Root Name Servers), which improves latency and provides high availability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que l'inspection d'état (Stateful Inspection) dans un pare-feu ?",
+    "output": "L'inspection d'état permet au pare-feu de suivre le contexte des connexions actives. Au lieu d'analyser chaque paquet isolément, il garde une trace de l'état de la session (ex: SYN envoyé, ACK reçu). Si un paquet entrant correspond à une session sortante déjà établie dans la table d'état, il est autorisé sans avoir besoin de règles de filtrage supplémentaires.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم 'Split Horizon' في بروتوكولات التوجيه وكيف يمنع حلقات التوجيه (Routing Loops).",
+    "output": "قاعدة 'Split Horizon' تمنع الراوتر من إرسال معلومات التوجيه عبر نفس الواجهة التي استلم منها تلك المعلومات في الأصل. هذا يمنع الراوتر من إعادة الإعلان عن شبكة إلى الراوتر الذي أخبره عنها، مما يقلل بشكل كبير من احتمالية حدوث حلقات التوجيه في بروتوكولات الـ Distance Vector مثل RIP.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What are the three main components of a RADIUS authentication process?",
+    "output": "The three components are: 1. The Client (Network Access Server or NAS, like a switch or VPN gateway), 2. The RADIUS Server (the central authority checking credentials), and 3. The User Database (where identities are stored, such as AD or LDAP). The NAS sends Access-Request packets to the Server, which replies with Access-Accept or Access-Reject.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la différence entre le stockage SAN (Storage Area Network) et NAS (Network Attached Storage) ?",
+    "output": "Le NAS est un appareil de stockage de fichiers qui se connecte au réseau local (TCP/IP) et utilise des protocoles comme NFS ou SMB/CIFS ; il apparaît comme un dossier partagé. Le SAN est un réseau dédié haute performance qui fournit un accès au niveau 'bloc' via Fibre Channel ou iSCSI ; il apparaît au système d'exploitation comme un disque dur local.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Route' ومتى يتم استخدامه؟",
+    "output": "المسار الافتراضي (Default Route) هو مسار يتم تمثيله عادة بـ 0.0.0.0/0، ويُستخدم عندما لا يجد الراوتر تطابقًا محددًا لعنوان IP الوجهة في جدول التوجيه الخاص به. يتم إرسال كافة حزم البيانات غير المعروفة إلى هذا المسار، والذي عادة ما يؤدي إلى مزود خدمة الإنترنت (ISP).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe the function of 'Gratuitous ARP' (GARP).",
+    "output": "Gratuitous ARP is an ARP broadcast where the source and destination IP are the same. It is used for two main reasons: to detect IP address conflicts on a local segment and to update the ARP tables of neighboring devices when a hardware address changes (common in high-availability clusters moving a Virtual IP between nodes).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le principe du 'Zéro Trust' (Confiance Zéro) en sécurité informatique.",
+    "output": "Le modèle Zéro Trust repose sur le principe 'ne jamais faire confiance, toujours vérifier'. Contrairement à la sécurité périmétrique classique qui fait confiance à tout ce qui est interne, le Zéro Trust exige une authentification et une autorisation strictes pour chaque utilisateur et appareil, qu'ils soient à l'intérieur ou à l'extérieur du réseau, avant d'accéder aux applications.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي ميزة استخدام الـ Jumbo Frames في شبكات الـ Storage؟",
+    "output": "تسمح الـ Jumbo Frames بزيادة حجم وحدة النقل القصوى (MTU) من 1500 بايت الافتراضية إلى 9000 بايت. هذا يقلل من عدد الحزم المطلوبة لنقل كمية كبيرة من البيانات، مما يقلل من استهلاك المعالج (CPU overhead) ويزيد من كفاءة الإنتاجية في شبكات التخزين والنسخ الاحتياطي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A switchport is in the 'Err-Disabled' state. What are common reasons for this, and how can it be recovered?",
+    "output": "Common reasons include Port Security violations, BPDU Guard triggers, or duplex mismatches. To recover, an administrator must first fix the root cause and then manually issue a 'shutdown' followed by a 'no shutdown' command on the interface. Alternatively, 'errdisable recovery' can be configured for automatic restoration.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'sharding' dans le contexte des bases de données distribuées ?",
+    "output": "Le sharding est une méthode de partitionnement horizontal des données. Au lieu de stocker toute la base de données sur un seul serveur, les données sont divisées en segments plus petits (shards) répartis sur plusieurs serveurs. Cela permet d'augmenter la scalabilité et les performances en répartissant la charge de travail.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يعمل هجوم 'Man-in-the-Middle' (MITM) عبر تسميم مخزن الـ ARP؟",
+    "output": "يقوم المهاجم بإرسال رسائل ARP كاذبة إلى الضحية يدعي فيها أنه هو الراوتر (الGateway)، ويرسل رسائل مشابهة للراوتر يدعي فيها أنه هو الضحية. نتيجة لذلك، تمر كل حركة مرور البيانات بين الضحية والإنترنت عبر جهاز المهاجم، مما يسمح له بالتجسس على البيانات أو تعديلها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define the 'Global Unicast Address' (GUA) in IPv6 and its structure.",
+    "output": "A Global Unicast Address is the IPv6 equivalent of a public IPv4 address, routable on the internet. Its structure typically consists of a 48-bit Global Routing Prefix (assigned by an ISP), a 16-bit Subnet ID (for internal site organization), and a 64-bit Interface ID (uniquely identifying the host).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la différence entre une sauvegarde complète, incrémentielle et différentielle ?",
+    "output": "La complète copie toutes les données. L'incrémentielle ne copie que les données modifiées depuis la dernière sauvegarde (quel que soit le type), ce qui est rapide mais long à restaurer. La différentielle copie les données modifiées depuis la dernière sauvegarde complète ; elle est plus volumineuse que l'incrémentielle mais plus simple à restaurer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح وظيفة بروتوكول الـ OSPF وما هو 'المنطقة صفر' (Area 0).",
+    "output": "OSPF هو بروتوكول توجيه يعتمد على حالة الارتباط (Link-State). يقوم ببناء خريطة كاملة للشبكة لاختيار أقصر مسار. 'المنطقة صفر' (Area 0) هي المنطقة الأساسية (Backbone Area) التي يجب أن تتصل بها جميع المناطق الأخرى. يتم نقل حركة المرور بين المناطق المختلفة عبر المرور دائمًا بالمنطقة صفر لضمان عدم وجود حلقات توجيه.",
+    "lang": "ar"
+  }
+]

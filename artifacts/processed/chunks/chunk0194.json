@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment recharger mon crédit avec une carte à gratter ?",
+    "output": "Composez le *121* suivi du code de recharge à 14 chiffres, puis terminez par #.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My SIM card is blocked. It asks for a PUK code.",
+    "output": "You can find your PUK code on the back of the original SIM card holder or by logging into your online account portal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي أسعار باقات التجوال الدولي؟",
+    "output": "تختلف أسعار التجوال حسب الدولة. يمكنك تفعيل باقة 'جواز السفر' الدولية بطلب الكود *444# قبل سفرك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je souhaite résilier mon abonnement mensuel.",
+    "output": "Pour résilier, vous devez envoyer une lettre de résiliation ou vous rendre en agence avec une pièce d'identité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How can I enable e-SIM on my iPhone?",
+    "output": "Go to Settings > Cellular > Add Cellular Plan, then scan the QR code provided in your e-SIM activation kit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تغيير كلمة سر الواي فاي.",
+    "output": "ادخل إلى صفحة إعدادات الراوتر عبر العنوان 192.168.1.1 واستخدم كلمة السر الافتراضية المكتوبة خلف الجهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma 4G à l'étranger ?",
+    "output": "Oui, mais assurez-vous d'activer l'option 'Roaming' et de vérifier les tarifs en vigueur dans le pays de destination.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How to share my data balance with a friend?",
+    "output": "Use the 'Data Gift' feature in our app or dial *777*friend_number*amount# to transfer data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How to report a dropped call?",
+    "output": "You can report call quality issues through our app's feedback section or by texting 'DROPPED' to 5050.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تجديد باقتي قبل الموعد؟",
+    "output": "لتجديد الباقة مبكراً، قم بشحن رصيد كافٍ ثم اطلب الكود *999# لاختيار خيار التجديد الفوري.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon adresse de facturation en ligne ?",
+    "output": "Oui, connectez-vous à votre espace personnel, allez dans 'Profil' et modifiez vos coordonnées de facturation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between 4G and 5G?",
+    "output": "5G offers significantly faster download speeds, lower latency, and better connectivity in crowded areas compared to 4G.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو رمز تفعيل باقة الويكند؟",
+    "output": "لتفعيل باقة عطلة نهاية الأسبوع التي تمنحك انترنت غير محدود، اطلب الكود *303#.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer le contrôle parental sur mon routeur ?",
+    "output": "Accédez à l'interface de gestion du routeur et recherchez l'onglet 'Sécurité' ou 'Contrôle parental' pour restreindre certains sites.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I am traveling to the USA, which roaming pack is best?",
+    "output": "Our 'North America Pass' offers 10GB of data and 500 minutes for $30, valid for 15 days.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تحويل خطي من مسبق الدفع إلى مفوتر؟",
+    "output": "يرجى زيارة أقرب متجر لنا مع بطاقة الهوية للتوقيع على عقد الخط المفوتر الجديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que mon téléphone est compatible avec la 5G ?",
+    "output": "Vous pouvez vérifier la compatibilité 5G dans les paramètres réseau de votre téléphone ou sur le site du fabricant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How to disable voicemail?",
+    "output": "To turn off your voicemail service, dial ##002# from your mobile phone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تفعيل خدمة انتظار المكالمات.",
+    "output": "لتفعيل خدمة انتظار المكالمات، اطلب الكود *43# ثم اضغط على زر الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment obtenir un duplicata de ma carte SIM ?",
+    "output": "Rendez-vous en boutique muni d'une pièce d'identité. La nouvelle carte SIM sera activée en quelques minutes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What should I do if my phone is water damaged?",
+    "output": "Turn off the phone immediately, do not charge it, and bring it to our service center for professional drying.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني الاشتراك في خدمة رنات المتصل؟",
+    "output": "للاشتراك في خدمة الرنات، أرسل كلمة 'رنة' متبوعة بكود الأغنية إلى الرقم 123.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma connexion internet s'arrête toutes les 5 minutes, pourquoi ?",
+    "output": "Cela peut être dû à des interférences Wi-Fi. Essayez de brancher votre ordinateur via un câble Ethernet pour tester la stabilité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use my mobile balance to pay for apps?",
+    "output": "Yes, you can select 'Carrier Billing' as a payment method in the Google Play Store or Apple App Store.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أين أجد أقرب فرع لشركة الاتصالات؟",
+    "output": "يمكنك العثور على أقرب فرع عبر خاصية 'تحديد الفروع' في تطبيقنا أو عبر خرائط جوجل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment réinitialiser mon mot de passe de messagerie ?",
+    "output": "Cliquez sur 'Mot de passe oublié' sur la page de connexion de votre webmail pour recevoir un code de réinitialisation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How can I block text messages from a specific number?",
+    "output": "Open the message from that number, tap on the contact details, and select 'Block this Caller'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني الغاء جميع الاشتراكات في الخدمات الترفيهية؟",
+    "output": "لإلغاء كافة الخدمات الترفيهية، أرسل رسالة فارغة إلى الرقم 90090.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le débit de ma 4G est très faible ce soir, est-ce normal ?",
+    "output": "Le débit peut ralentir en cas de forte affluence sur l'antenne locale. Essayez de redémarrer votre connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I activate international calling?",
+    "output": "International calling is usually active by default. Ensure you use the country code (e.g., +44 for UK).",
+    "lang": "en"
+  }
+]

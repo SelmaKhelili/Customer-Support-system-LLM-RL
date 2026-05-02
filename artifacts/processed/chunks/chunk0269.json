@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment savoir si ma zone est éligible à la Fibre Optique ?",
+    "output": "Utilisez notre test d'éligibilité en ligne en saisissant votre numéro de téléphone fixe ou votre adresse exacte. Si le résultat est positif, vous pouvez demander le raccordement immédiatement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Powerline' adapters in an old house with old wiring?",
+    "output": "Yes, but performance might be lower. Old wiring can cause signal noise, which reduces speed. For the best results, avoid plugging them into extension leads and try to keep them on the same electrical circuit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي 'خطأ في المصادقة' عند الاتصال بالواي فاي؟",
+    "output": "هذا يعني أن كلمة السر التي أدخلتها غير صحيحة. تأكد من حالة الأحرف (كبيرة/صغيرة) ومن عدم وجود مسافات زائدة. إذا كنت متأكداً، جرب 'نسيان الشبكة' وإعادة إدخال الباسورد من جديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma puce 4G dans un modem d'une autre marque ?",
+    "output": "Oui, si le modem est débloqué tout opérateur. Vous devrez simplement configurer l'APN manuellement sur 'internet.telecom' dans les réglages du modem pour que la connexion s'établisse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'One-Way Audio' on my VoIP phone?",
+    "output": "This is a classic NAT issue. Disable 'SIP ALG' in your router's security settings. SIP ALG often corrupts VoIP packets, causing one side of the conversation to be silent.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الطلاب' المخفضة.",
+    "output": "يجب التوجه للوكالة ومعك 'بطاقة الطالب' سارية المفعول لتفعيل العرض على رقمك. بعد التفعيل، ستتمكن من شراء باقات بأسعار خاصة عبر تطبيقنا أو بطلب الكود المخصص للطلاب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est obsolète ?",
+    "output": "Si votre modem ne supporte que le Wi-Fi 4 (802.11n) ou n'a pas de ports Gigabit, il bride probablement votre connexion fibre. Nous remplaçons gratuitement les anciens modems lors des montées en gamme.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I request a 'Statutory Refund' for overcharging on my last bill?",
+    "output": "Absolutely. If you find an error, please open a 'Billing Dispute' ticket in the app. Attach a screenshot of the discrepancy. Our finance team will review it and apply a credit to your next bill if an error is confirmed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع الاتصال بـ 'شبكة الواي فاي' من الطابق العلوي؟",
+    "output": "إشارة الواي فاي تضعف عند اختراق الجدران والأسقف الخرسانية. ننصح بوضع المودم في مكان مرتفع ومفتوح، أو استخدام 'موزع إشارة' (Wi-Fi Extender) في الطابق العلوي لتقوية التغطية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le nom du titulaire du contrat sans changer de numéro ?",
+    "output": "Oui, c'est une 'Cession de Contrat'. Les deux personnes (l'actuel et le nouveau titulaire) doivent se présenter en agence avec leurs pièces d'identité pour signer le transfert. Le numéro reste inchangé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update my 'Payment Method' for auto-pay?",
+    "output": "In the mobile app, go to 'Payments' > 'Auto-Pay Settings'. You can add a new CIB or Edahabia card, set it as 'Default', and choose the date you want the payment to be deducted each month.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خدمة الرصيد المحول' (سلكني).",
+    "output": "لتحويل رصيد لرقم آخر، اطلب الكود *610*الرقم*المبلغ*0000# (إذا كان الرمز الافتراضي هو 0000). سيصلك تأكيد فوري بنجاح العملية وخصم المبلغ من رصيدك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma consommation de data est due à un virus ?",
+    "output": "Si vous ne faites rien et que votre data s'épuise, vérifiez dans les paramètres de votre téléphone quelles applications consomment le plus. Si une application inconnue consomme des Go en arrière-plan, désinstallez-la immédiatement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 8080' instead of Port 80 for my home server?",
+    "output": "Yes, Port 8080 is a standard alternative and is rarely blocked. It's often safer to use for personal servers as it's not targeted by automated bots as much as the standard port 80.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتم فصل 'الإنترنت' عند استقبال مكالمة هاتفية؟",
+    "output": "هذا يحدث في اشتراكات الـ ADSL عند وجود مشكلة في 'الفلتر' (Splitter). تأكد من أن الهاتف والمودم متصلان عبر الفلتر بشكل صحيح، وجرب استبدال الفلتر إذا استمرت المشكلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer la 4G sur mon modem qui reste bloqué en 3G ?",
+    "output": "Vérifiez dans les paramètres réseau du modem si le mode est sur 'Auto' ou '4G Only'. Si vous forcez le '4G Only' et que le signal disparaît, c'est que la couverture 4G est trop faible dans votre position actuelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Static' noise on my landline phone connected to fiber?",
+    "output": "Static on a fiber line is usually a loose RJ11 cable or a faulty phone handset. Try a different phone cable and ensure it's plugged firmly into the TEL1 port on your ONT box.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الإنترنت' عبر رصيد 'نقاطي'.",
+    "output": "اطلب الكود *555# لرؤية رصيد نقاطك والخيارات المتاحة. اختر 'استبدال النقاط بإنترنت' ثم اختر الباقة التي تناسب رصيد نقاطك. سيتم التفعيل فوراً دون الحاجة لرصيد مالي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm trying to host a game server and need to open port 25565. My router settings show 'Virtual Server' and 'Port Forwarding'. Which one do I use?",
+    "output": "Both terms usually refer to the same thing. In your router interface, go to 'Virtual Server', set the 'External Port' and 'Internal Port' to 25565, and enter your PC's local IP address. Make sure to select 'TCP/UDP' as the protocol to ensure full connectivity for your players.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'تم رفض الوصول' عند محاولة فتح صفحة المودم 192.168.1.1؟",
+    "output": "قد يكون السبب هو إدخال كلمة مرور المدير (Admin) بشكل خاطئ عدة مرات، مما أدى لقفل الواجهة مؤقتاً. انتظر 15 دقيقة ثم حاول مجدداً، أو جرب الدخول من متصفح خفي (Incognito) للتأكد من عدم وجود تداخل مع ملفات الكوكيز القديمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux payer seulement la moitié de ma facture ce mois-ci et le reste plus tard ?",
+    "output": "Nos systèmes ne permettent pas le paiement partiel automatisé pour les particuliers. La facture doit être réglée intégralement pour éviter la suspension de la ligne. En revanche, vous pouvez demander un délai gracieux exceptionnel auprès de votre agence commerciale avant la date d'échéance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have a 'Smart Doorbell' that keeps disconnecting from the Wi-Fi. It's only 5 meters away.",
+    "output": "Smart doorbells often struggle with thick exterior walls or metal doors. Since most doorbells only support 2.4GHz, try changing your router's 2.4GHz channel width from '40MHz' to '20MHz'. This reduces interference and provides a more stable, though slightly slower, connection for IoT devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تحويل باقة الإنترنت الخاصة بي من شريحتي إلى شريحة صديقي؟",
+    "output": "لا يمكن تحويل 'الباقات' المفعلة مسبقاً بين الأرقام. يمكنك فقط تحويل 'الرصيد المالي' عبر خدمة *610#، ومن ثم يمكن لصديقك استخدام ذلك الرصيد لتفعيل الباقة التي يريدها على رقمه الخاص.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne fibre est partagée avec d'autres voisins (débit mutualisé) ?",
+    "output": "L'architecture GPON utilisée pour la fibre domestique est effectivement mutualisée au niveau du répartiteur, mais votre débit contractuel vous est dédié. Si vous ressentez une baisse, faites un test de débit en étant branché par câble Ethernet uniquement; si le débit est bon, le problème vient de votre Wi-Fi interne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My company needs an APN that allows 'Site-to-Site VPN'. Is there a specific configuration?",
+    "output": "For Site-to-Site VPNs over mobile networks, you require a 'Corporate APN' with a Public IP address. Please contact your Account Manager to activate the 'Static IP' service on your SIM cards and use the APN: 'private.telecom.dz' with the provided credentials.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل هاتفي الثابت (القديم جداً) مع مودم الألياف البصرية؟",
+    "output": "الهواتف القديمة جداً التي تستخدم 'التدوير' (Pulse Dialing) لا تتوافق مع أنظمة الـ VoIP الحديثة في المودم. تأكد من أن هاتفك يدعم نظام 'النغمات' (Tone/DTMF). إذا كان به مفتاح صغير في الجانب، قم بتحويله من P إلى T وسيعمل فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Extendeur Wi-Fi' par courant porteur (CPL) si j'ai un compteur triphasé ?",
+    "output": "Le CPL fonctionne mieux sur une installation monophasée. Sur du triphasé, le signal peut ne pas passer d'une pièce à l'autre si elles sont sur des phases différentes. Dans ce cas, nous recommandons plutôt un système 'Wi-Fi Mesh' ou un câblage Ethernet direct.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update the 'Primary Contact' on my account if that person has left the company?",
+    "output": "You need to submit an official request on company letterhead signed by the legal representative. Attach a copy of the new contact's ID and the company's trade register. This ensures we follow corporate security protocols for account management.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'تنبيه استهلاك البيانات' في هاتف أندرويد 14.",
+    "output": "اذهب إلى الإعدادات > الشبكة والإنترنت > توفير البيانات > دورة الفوترة وتحذير البيانات. يمكنك هنا ضبط حد معين (مثلاً 10 جيجا)؛ وسيقوم الهاتف بتنبيهك أو إيقاف البيانات تلقائياً عند الوصول لهذا الحد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le voyant 'Internet' clignote-t-il sans cesse alors que je n'utilise pas l'ordinateur ?",
+    "output": "Le clignotement indique un échange de données. Même si vous n'utilisez pas activement votre ordinateur, des mises à jour en arrière-plan (Windows Update, iCloud, Google Drive) ou des smartphones connectés au Wi-Fi peuvent consommer de la bande passante.",
+    "lang": "fr"
+  }
+]

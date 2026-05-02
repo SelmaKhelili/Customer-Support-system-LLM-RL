@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "My smart bulbs keep disconnecting.",
+    "output": "Smart devices usually require a dedicated 2.4 gigahertz band. Separate your network names to keep smart home devices stable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "مصابيحي الذكية تستمر في الانفصال.",
+    "output": "تتطلب الأجهزة الذكية عادة نطاقا مخصصا. افصل أسماء شبكتك للحفاظ على استقرار أجهزة المنزل الذكي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mes ampoules intelligentes se deconnectent tout le temps.",
+    "output": "Les appareils intelligents exigent un reseau dedie. Separez les noms de vos bandes sans fil pour garder vos accessoires domotiques stables.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I limit the speed of specific users?",
+    "output": "Yes enter your router settings and look for the Quality of Service tab. You can assign bandwidth limits to specific computers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني الحد من سرعة مستخدمين محددين؟",
+    "output": "نعم ادخل إلى إعدادات الموجه وابحث عن علامة تبويب جودة الخدمة. يمكنك تعيين حدود النطاق الترددي لأجهزة كمبيوتر محددة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je peux limiter la vitesse de certains utilisateurs?",
+    "output": "Oui entrez dans la configuration de votre routeur et cherchez la section qualite de service. Vous pourrez assigner des limites de bande passante par ordinateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does the VoLTE icon mean?",
+    "output": "Voice over LTE means your calls travel through our high speed data network providing crystal clear voice quality and faster connection times.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني أيقونة نقل الصوت عبر شبكة الجيل الرابع؟",
+    "output": "يعني أن مكالماتك تنتقل عبر شبكة البيانات عالية السرعة مما يوفر جودة صوت واضحة للغاية وأوقات اتصال أسرع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Que signifie le petit logo VoLTE?",
+    "output": "Cela signifie que vos appels passent par notre reseau de donnees haute vitesse offrant une qualite de voix cristalline et des connexions rapides.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I make calls over WiFi?",
+    "output": "Enable the WiFi calling switch in your phone settings. It allows you to place calls routing through your home network when cell reception is weak.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أقوم بإجراء مكالمات عبر الواي فاي؟",
+    "output": "قم بتمكين مفتاح الاتصال عبر الواي فاي في إعدادات هاتفك. يتيح لك إجراء مكالمات عبر شبكتك المنزلية عندما يكون استقبال الخلية ضعيفا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment passer des appels via le reseau sans fil?",
+    "output": "Activez option appel WiFi dans les reglages de votre telephone. Cela permet de appeler via votre reseau domestique quand la reception cellulaire est faible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I want to add my son to my mobile plan.",
+    "output": "You can convert your single line to a family package. Visit our nearest store with your identification card to sign the contract.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد إضافة ابني إلى خطتي المحمولة.",
+    "output": "يمكنك تحويل خطك الفردي إلى باقة عائلية. قم بزيارة أقرب متجر لدينا مع بطاقة هويتك لتوقيع العقد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je veux ajouter mon fils a mon forfait mobile.",
+    "output": "Vous pouvez transformer votre ligne unique en un pack familial. Visitez notre agence la plus proche avec votre piece de identite pour signer le document.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A truck damaged the telecom pole near my house.",
+    "output": "Please provide your exact location and pole number. We will dispatch an emergency repair team within twenty four hours to secure the area.",
+    "lang": "en"
+  },
+  {
+    "instruction": "تسببت شاحنة في إتلاف عمود الاتصالات بالقرب من منزلي.",
+    "output": "يرجى تقديم موقعك الدقيق ورقم العمود. سنقوم بإرسال فريق إصلاح للطوارئ في غضون أربع وعشرين ساعة لتأمين المنطقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Un camion a abime le poteau telecom pres de chez moi.",
+    "output": "Veuillez donner votre adresse exacte et le numero du poteau. Nous allons envoyer une equipe de reparation en urgence sous vingt quatre heures pour securiser la zone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is my first monthly invoice higher than expected?",
+    "output": "First bills always include a one time installation fee and prorated charges covering the days before your normal billing cycle started.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا فاتورتي الشهرية الأولى أعلى من المتوقع؟",
+    "output": "تتضمن الفواتير الأولى دائما رسوم تثبيت لمرة واحدة ورسوما تناسبية تغطي الأيام التي تسبق بدء دورة الفوترة العادية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma premiere facture mensuelle est plus chere que prevu?",
+    "output": "Les premieres factures incluent toujours des frais de installation uniques et des frais au prorata couvrant les jours avant le debut de votre cycle normal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I cancel my internet subscription?",
+    "output": "You must send a formal cancellation letter requesting termination. Remember that returning the leased router equipment is mandatory to avoid penalties.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف ألغي اشتراك الإنترنت الخاص بي؟",
+    "output": "يجب عليك إرسال رسالة إلغاء رسمية تطلب الإنهاء. تذكر أن إعادة معدات التوجيه المستأجرة إلزامية لتجنب العقوبات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment resilier mon abonnement internet?",
+    "output": "Vous devez envoyer une lettre de resiliation formelle. Souvenez vous que le retour du routeur loue est obligatoire pour eviter des penalites.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I change my home line to a business account?",
+    "output": "Yes business accounts receive priority support and guaranteed uptime agreements. Contact our corporate sales team to discuss the transition details.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تغيير خط منزلي إلى حساب تجاري؟",
+    "output": "نعم تتلقى الحسابات التجارية دعما ذا أولوية واتفاقيات وقت تشغيل مضمونة. اتصل بفريق مبيعات الشركات لدينا لمناقشة تفاصيل الانتقال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je peux transformer ma ligne privee en compte professionnel?",
+    "output": "Oui les comptes professionnels recoivent un support prioritaire et des garanties de temps de fonctionnement. Contactez notre equipe de vente pour discuter des details.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Using my phone as a hotspot drains the battery.",
+    "output": "Broadcasting a wireless signal demands significant power. Keep your phone plugged into a charger while sharing your data connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "استخدام هاتفي كنقطة اتصال يستنزف البطارية.",
+    "output": "يتطلب بث إشارة لاسلكية طاقة كبيرة. أبق هاتفك متصلا بشاحن أثناء مشاركة اتصال البيانات الخاص بك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Utiliser mon telephone comme point de acces vide ma batterie.",
+    "output": "Diffuser un signal reseau demande beaucoup de energie. Gardez votre telephone branche a un chargeur pendant que vous partagez votre connexion.",
+    "lang": "fr"
+  }
+]

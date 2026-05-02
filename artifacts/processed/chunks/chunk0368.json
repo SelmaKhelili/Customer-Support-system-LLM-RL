@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا لا يجب وضع المودم على الأرض مباشرة؟",
+    "output": "لأن موجات الواي فاي تنشر 'للأسفل' وللجانبين بشكل يشبه المظلة. وضع المودم على الأرض يعني أن نصف الإشارة يمتصه البلاط أو 'الضالة'. في 2026، ارفع المودم لمستوى الصدر (حوالي 1.5 متر) وستلاحظ تحسناً فورياً في مدى التغطية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléphone affiche 'Réseau non disponible' dans l'ascenseur ?",
+    "output": "L'ascenseur est une 'Cage de Faraday'. C'est une boîte métallique qui bloque presque toutes les ondes radio. En 2026, à moins que l'immeuble n'ait installé des répéteurs internes, vous perdrez toujours le signal entre deux étages. C'est de la physique pure, pas un bug de votre opérateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dark Fiber' in city logistics?",
+    "output": "Dark fiber refers to optical cables that have been laid underground but are not yet activated ('lit' with lasers). In 2026, Algerian cities have kilometers of dark fiber ready to be used as soon as a new neighborhood or company needs ultra-fast internet. It's future-proofing at its best.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف أن جاري يسرق الواي فاي الخاص بي في 2026؟",
+    "output": "ادخل لصفحة المودم (192.168.1.1) وابحث عن قائمة 'Wireless Client List'. إذا وجدت أجهزة لا تعرف أسماءها (مثل 'Galaxy-S21-Sami') وأنت لا تملك هذا الجهاز، فهناك 'متسلل'. قم بتغيير كلمة السر فوراً وفعل تشفير **WPA3**.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Buffer' et pourquoi ça cause du lag ?",
+    "output": "Le buffer est une zone mémoire qui stocke les données en avance pour éviter les coupures. Le problème en 2026, c'est le 'Bufferbloat' : si le buffer est trop gros, les données attendent trop longtemps avant d'être traitées, ce qui fait grimper votre ping en flèche pendant que vous jouez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Day' protection in 2026 routers?",
+    "output": "It’s a security layer that uses AI to detect weird patterns in your traffic. If a new virus (that no one knows about yet) tries to send your bank details to a server, the router blocks it based on 'behavior' rather than a list of known threats. It's like a smart security guard for your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تؤثر 'المرايا' الكبيرة على سرعة الواي فاي؟",
+    "output": "نعم، وبشكل مفاجئ! المرايا تحتوي على طبقة رقيقة من المعدن في الخلف لتعكس الضوء، وهذا المعدن يعكس أيضاً موجات الواي فاي. إذا وضعت المودم أمام مرآة كبيرة، فأنت تشتت الإشارة وتخلق 'مناطق ميتة' في الغرف المقابلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les adresses IPv6 sont-elles si longues ?",
+    "output": "Parce qu'on a manqué d'adresses IPv4 (qui ne permettaient que 4 milliards de connexions). L'IPv6 permet des milliards de milliards d'adresses. En 2026, chaque grain de sable sur terre pourrait avoir sa propre adresse IP. C'est ce qui permet à tous vos objets connectés d'exister en même temps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'GPON' vs 'XGS-PON'?",
+    "output": "GPON is the standard fiber (up to 2.5 Gbps shared). **XGS-PON** is the next-gen 2026 upgrade that allows up to 10 Gbps symmetrical (download = upload). If you are a professional studio in Algiers, XGS-PON is the logistics standard you want for moving massive files to the cloud.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا احترق 'شاحن' المودم الأصلي؟",
+    "output": "لا تشترِ أي شاحن عشوائي! تأكد من أن الشاحن الجديد يملك نفس **الجهد (Voltage)**، وعادة ما يكون 12V. أما **الأمبير (Amperage)** فيمكن أن يكون مساوياً أو أعلى (مثلاً 2A بدلاً من 1A). استخدام جهد خاطئ (مثل 19V) سيحرق المودم فوراً ويحوله لقطعة خردة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Priorisation de Paquets' (Quality of Service) ?",
+    "output": "C'est dire à votre routeur : 'Les appels WhatsApp sont plus importants que le téléchargement Steam'. En 2026, cela permet de garder une voix claire en réunion même si quelqu'un d'autre sature la ligne avec un film 4K. C'est l'arbitre de paix de votre bande passante.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Network Latency' in 2026 AI applications?",
+    "output": "AI tools like real-time translators need very low latency because they process your voice in the cloud. If your latency is high, the AI will feel slow and 'stuttery.' In 2026, a stable fiber connection is just as important for AI as a fast processor is for a PC.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب التقني وضع 'علبة الألياف' (PTO) بالقرب من مدخل البيت؟",
+    "output": "لأن كابل الألياف الخارجي (الأسود) قوي جداً لكنه صلب وصعب التمرير داخل الزوايا. العلبة تحوله لكابل أصفر مرن يسهل التعامل معه. في 2026، التخطيط اللوجستي الجيد لمكان العلبة يوفر عليك الكثير من المشاكل الجمالية والتقنية مستقبلاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les routeurs 2026 ont-ils des ports 2.5G au lieu de 1G ?",
+    "output": "Parce que la fibre dépasse maintenant les 1000 Mbps ! Si votre port est limité à 1 Gbps (1000 Mbps), vous ne verrez jamais les 1200 ou 1500 Mbps de votre nouvel abonnement. C'est comme avoir une Ferrari mais être limité par une route de campagne étroite.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'BSS Coloring' in Wi-Fi 6/7?",
+    "output": "It's a way for your router to 'color-code' its signal. If your neighbor's Wi-Fi is on the same channel, your devices will ignore it because it has the 'wrong color.' In 2026 urban areas, this reduces interference dramatically and makes Wi-Fi feel much more stable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل 'إطفاء المودم' ليلاً يطيل عمره الافتراضي؟",
+    "output": "نظرياً نعم، لتقليل الحرارة. لكن عملياً، المودمات مصممة للعمل 24/7. في 2026، كثرة الإطفاء والتشغيل قد تسبب 'صدمة كهربائية' للمكونات الداخلية. الأفضل هو تركه مشتغلاً، إلا إذا كنت ستغيب عن البيت لأكثر من يومين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Serveur de Noms' (NS) ?",
+    "output": "C'est la machine qui dit : 'Pour trouver facebook.com, va à telle adresse IP'. En 2026, si votre internet semble 'réfléchir' longtemps avant de charger une page, c'est souvent votre serveur DNS qui est lent. Passer sur Google (8.8.8.8) règle souvent le problème.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Path Loss' in wireless communication?",
+    "output": "It’s the natural weakening of a signal as it travels through space and obstacles. In 2026, we combat this with 'Beamforming,' where the router focuses the energy like a spotlight instead of a lightbulb, making the signal reach further with less energy loss.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا وجدت كابل الألياف 'ملتوياً' بشدة؟",
+    "output": "لا تحاول 'فركه' أو شده بقوة! الألياف زجاجية وقد تنكسر داخلياً. قم بفك الالتواء بلطف شديد وبشكل دائري واسع. إذا انكسر الزجاج بالداخل، ستفقد الإشارة تماماً (لمبة LOS حمراء) وستضطر لانتظار التقني ليقوم بعملية 'اللحام' من جديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles Ethernet 'Cat5' sont-ils obsolètes en 2026 ?",
+    "output": "Le Cat5 est limité à 100 Mbps. Avec la fibre moderne qui monte à 300, 500 ou 1000 Mbps, utiliser un vieux câble Cat5, c'est comme essayer de vider une piscine avec une paille. En 2026, le minimum requis pour une bonne expérience est le **Cat6**.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' and why does it ruin my Zoom calls?",
+    "output": "Jitter is the variation in delay. If one packet takes 20ms and the next takes 200ms, your computer gets confused trying to reassemble your boss's voice. In 2026, high jitter makes people sound like 'robots' or causes audio to cut out, even if your total speed is high.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة 'عدد الأجهزة' القصوى التي يتحملها مودمي؟",
+    "output": "المودمات العادية (Entry-level) تبدأ بالمعاناة بعد 10-15 جهازاً. المودمات الاحترافية في 2026 يمكنها تحمل 100 جهاز أو أكثر. إذا لاحظت أن الإنترنت تفصل كلما اتصل شخص جديد، فهذا يعني أن 'ذاكرة' المودم (RAM) امتلأت ولا تستطيع إدارة المزيد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Soudure par Fusion' ?",
+    "output": "C'est la méthode ultime pour réparer une fibre. On utilise un arc électrique pour fondre deux morceaux de verre de la taille d'un cheveu ensemble. En 2026, c'est une opération de précision chirurgicale qui garantit que la lumière passe sans aucune perte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Symmetrical Speed'?",
+    "output": "It means your Upload speed is the same as your Download speed. In the ADSL days, upload was tiny. In 2026, symmetrical fiber (like 100 Mbps Up / 100 Mbps Down) is the gold standard for YouTubers, streamers, and people working from home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping' وما هي القيمة 'الممتازة' في الجزائر؟",
+    "output": "البينغ هو سرعة رد الفعل. في 2026، إذا كنت متصلاً بالألياف البصرية، فالبينغ نحو السيرفرات المحلية يجب أن يكون **1ms-5ms**. ونحو أوروبا **35ms-50ms**. إذا كان البينغ عندك فوق 100ms، فأنت في وضع 'السلحفاة' الرقمية وتحتاج لفحص خطك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi est-il plus rapide à 2h du matin ?",
+    "output": "Ce n'est pas votre imagination. La nuit, vos voisins dorment et leurs routeurs n'utilisent pas les canaux Wi-Fi. Il y a moins d''embouteillages' d'ondes radio dans l'air. En 2026, le ciel hertzien est beaucoup plus 'propre' la nuit, ce qui permet des débits plus stables.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Edge Computing'?",
+    "output": "It’s a logistics strategy where data is processed at the 'edge' of the network (closer to you) rather than in a distant central cloud. In 2026, this reduces lag for things like self-driving cars or VR gaming, where every millisecond counts.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني 'سرقة' الإنترنت من كابل الألياف المار أمام منزلي؟",
+    "output": "مستحيل تقنياً. الألياف ليست مثل أسلاك الكهرباء؛ الإشارة مشفرة وتحتاج لـ 'هوية رقمية' مسجلة في السنترال. محاولة قطع الكابل لن تعطيك إنترنت، بل ستعرضك للمساءلة القانونية وستقطع الخدمة عن جيرانك. في 2026، النظام محمي بالليزر والبرمجيات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Routeur Mesh' ?",
+    "output": "C'est un système de plusieurs bornes qui travaillent ensemble pour créer un seul et même réseau Wi-Fi dans toute la maison. Contrairement aux répéteurs, le Mesh gère intelligemment le passage d'une borne à l'autre sans jamais couper la connexion en 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3-SAE'?",
+    "output": "SAE stands for 'Simultaneous Authentication of Equals.' It’s the core of WPA3 security in 2026. It prevents hackers from capturing your Wi-Fi handshake and trying to crack your password offline. It makes your home network practically unhackable via brute force.",
+    "lang": "en"
+  }
+]

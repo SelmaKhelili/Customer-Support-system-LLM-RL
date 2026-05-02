@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi mon adresse IP publique commence par 100.x.x.x et m'empêche d'ouvrir des ports ?",
+    "output": "C'est parce que votre opérateur utilise le 'CGNAT' (Carrier-Grade NAT) ! Face à la pénurie mondiale d'adresses IPv4, votre opérateur ne vous donne plus une adresse IP publique unique. Il vous place dans un immense réseau privé avec d'autres clients, et vous partagez tous une seule IP publique. Par conséquent, vous ne pouvez pas ouvrir de ports sur votre box car elle n'est pas directement accessible depuis l'extérieur. Il faut demander une IP publique dédiée au service client.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can a bad modem or router cause blue screen errors (BSOD) on my Windows computer?",
+    "output": "Directly, no. A modem or router just sends network packets; it cannot directly crash Windows. However, *indirectly*, yes! If your computer's Wi-Fi or Ethernet driver software is buggy or severely outdated, a specific type of complex network packet received from the router could cause the driver to panic and crash the operating system, resulting in a Blue Screen of Death. Updating your network drivers usually stops this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لدي راوتر إضافي قديم، كيف يمكنني استخدامه لتقوية الواي فاي في الطابق العلوي دون شراء Mesh؟",
+    "output": "يمكنك تحويله إلى 'نقطة وصول' (Access Point)! أولاً، قم بتوصيل الراوتر القديم بحاسوبك، وادخل لإعداداته، وقم بتعطيل ميزة (DHCP) حتى لا يتداخل مع المودم الأساسي. ثانياً، قم بتغيير عنوان الـ IP الخاص به ليكون مختلفاً قليلاً عن الأساسي (مثلاً 192.168.1.2). ثالثاً، اضبط اسم الواي فاي وكلمة السر لتتطابق مع شبكتك الأساسية. أخيراً، قم بتوصيله بالمودم الأساسي بكابل إيثرنت عبر منفذ (LAN وليس WAN). ستحصل على تغطية ممتازة!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon câble réseau a des fiches en plastique avec un petit loquet cassé. Doit-il être remplacé ?",
+    "output": "Ce petit loquet en plastique (le clip de rétention RJ45) est crucial ! Il maintient le câble fermement enfoncé pour que les minuscules broches métalliques fassent contact. S'il est cassé, le câble va bouger avec les vibrations ou la chaleur, créant des micro-déconnexions invisibles qui vont ruiner votre vitesse ou vous déconnecter en pleine partie. Soit vous changez le câble, soit, si vous êtes bricoleur, vous pouvez couper l'embout et sertir une nouvelle prise RJ45.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do some routers have a USB port on the back?",
+    "output": "That USB port is incredibly useful! You can plug an external hard drive into it, and the router will act as a basic NAS (Network Attached Storage), letting anyone on your home Wi-Fi access those files or stream movies from it. Alternatively, on some routers, you can plug in a USB printer to make it a wireless network printer, or even plug in a 4G/5G USB modem as a backup internet connection if your fiber goes down.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما الفرق بين شبكة الـ (LAN) وشبكة الـ (WAN) في إعدادات الراوتر؟",
+    "output": "ببساطة: (LAN - Local Area Network) هي شبكتك 'الداخلية' الخاصة بك؛ تضم أجهزتك المتصلة بالواي فاي أو الكابل، والراوتر هو من يديرها ويحميها. أما (WAN - Wide Area Network) فهي شبكة 'خارجية' واسعة؛ أي الإنترنت بالكامل الذي توفره لك شركة الاتصالات. منفذ الـ WAN في الراوتر هو المدخل الذي يجلب الإنترنت من الشارع، ومنافذ الـ LAN هي المخارج التي توزع هذا الإنترنت داخل غرفتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I have two routers connected together, and now my Xbox is giving me a 'Double NAT' error. What is that?",
+    "output": "A 'Double NAT' happens when you have two routers back-to-back, and both are trying to act as the 'boss' of the network by handing out private IP addresses. Your Xbox's internet traffic is basically getting stuck going through two separate security checkpoints, which causes voice chat and matchmaking to fail. To fix it, you need to log into your second router and switch it to 'Access Point (AP) Mode' or 'Bridge Mode'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "بطارية راوتر الـ 4G المتنقل الخاص بي أصبحت منتفخة جداً وتدفع الغطاء الخلفي. هل يمكنني الاستمرار في استخدامه إذا وضعته في الشاحن؟",
+    "output": "توقف عن استخدامه فوراً وافصله عن الكهرباء! انتفاخ بطاريات الليثيوم (Lithium-ion) يعني أن هناك تفاعلاً كيميائياً خاطئاً يحدث بداخلها، مما يؤدي إلى تراكم غازات قابلة للاشتعال. إذا استمررت في شحنها أو ارتفعت حرارتها، فقد تنفجر أو تسبب حريقاً خطيراً. قم بإزالة البطارية بحذر (إذا كانت قابلة للإزالة)، وتخلص منها في مراكز إعادة التدوير، واستخدم الراوتر بدون بطارية عبر الشاحن مباشرة إذا كان الموديل يدعم ذلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Si je cache le nom de mon réseau Wi-Fi (SSID invisible), est-ce que cela empêchera les pirates de le voir ?",
+    "output": "Absolument pas, c'est une fausse sécurité ! Cacher le SSID empêche simplement votre réseau d'apparaître dans la liste de vos voisins. Mais votre routeur continue d'émettre des ondes radio en permanence. Un pirate utilisant un logiciel de scan réseau basique (comme Wireshark ou airodump-ng) verra votre réseau 'caché' en quelques secondes de toute façon. La seule vraie protection reste un mot de passe WPA3 ou WPA2 très robuste.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My router has settings for 'Channel Width' like 20MHz, 40MHz, and 80MHz. Should I just pick the highest one for maximum speed?",
+    "output": "It depends on your environment! A wider channel (like 80MHz) is like opening a multi-lane highway—it allows for incredibly fast speeds. However, a wider highway takes up more space and is far more likely to 'collide' with your neighbors' Wi-Fi signals. If you live in an isolated house, use 80MHz on your 5GHz band. If you live in a crowded apartment building, dropping it to 40MHz or 20MHz will actually give you a slower but much more stable and reliable connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني نقل مودم الألياف البصرية (الفايبر) من الصالة إلى غرفتي بنفسي؟",
+    "output": "لا يُنصح بذلك أبداً ما لم تكن خبيراً! كابل الألياف البصرية (السلك الأصفر أو الأبيض الرقيق جداً) يحتوي على زجاج دقيق للغاية ينقل بياناتك عبر نبضات ضوئية. إذا قمت بسحبه بقوة، أو ثنيه بزاوية حادة، سينكسر الزجاج الداخلي ولن يمر الضوء، وسينقطع الإنترنت تماماً وتضطر لدفع رسوم لفني الشركة لاستبداله. من الأفضل استخدام كابل إيثرنت طويل من الصالة إلى غرفتك بدلاً من تحريك المودم نفسه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai un ordinateur de bureau sans Wi-Fi. Vaut-il mieux acheter une clé USB Wi-Fi ou une carte interne PCIe ?",
+    "output": "La carte interne PCIe est largement supérieure ! Une petite clé USB Wi-Fi (Dongle) manque d'espace physique : ses antennes sont minuscules et elle surchauffe vite lors de gros téléchargements, ce qui fait chuter la vitesse. Une carte PCIe s'installe directement sur la carte mère, possède de grandes antennes externes ajustables pour mieux capter le signal, et gère beaucoup mieux la chaleur. L'USB est bien pour dépanner, mais le PCIe est fait pour le long terme et le gaming.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Should I pay my ISP extra for a 'Static IP' for my home?",
+    "output": "For 99% of home users, no. Most internet providers give you a 'Dynamic IP', meaning your public address changes occasionally. This is perfectly fine for browsing, gaming, and streaming. You only need to pay for a Static IP if you are hosting a physical web server in your living room, running a complex remote-access security camera system that doesn't use cloud P2P, or if your employer's strict VPN firewall requires you to whitelist one permanent IP address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الواي فاي يعمل بشكل رائع، لكن الطابعة اللاسلكية ترفض الطباعة من حاسوبي رغم أنها متصلة بنفس الشبكة.",
+    "output": "السبب الأكثر شيوعاً لهذه المشكلة هو برنامج 'مكافح الفيروسات' أو جدار الحماية (Firewall) الموجود على حاسوبك. بعض برامج الحماية الصارمة تعتبر أي طلب تواصل عبر الشبكة المحلية (حتى لو كان من طابعتك) بمثابة هجوم وتمنعه. حاول إيقاف جدار الحماية مؤقتاً لمدة 10 دقائق وجرب الطباعة. إذا نجحت، ستحتاج إلى الدخول لإعدادات مكافح الفيروسات وإضافة عنوان الـ IP الخاص بالطابعة إلى 'القائمة البيضاء' (Whitelist).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment vider le cache DNS de mon ordinateur Windows pour forcer la mise à jour d'un site web ?",
+    "output": "C'est une excellente technique de dépannage ! Parfois, votre PC garde en mémoire l'ancienne adresse d'un site web. Pour effacer cette mémoire, cliquez sur le menu Démarrer, tapez 'cmd', faites un clic droit sur 'Invite de commandes' et choisissez 'Exécuter en tant qu'administrateur'. Dans la fenêtre noire, tapez exactement : `ipconfig /flushdns` puis appuyez sur Entrée. Vous verrez un message confirmant que le cache de résolution DNS a été vidé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why should I bother setting up a 'Guest Network' if my friends already know my main Wi-Fi password?",
+    "output": "It's all about network isolation and security! When friends connect to your main Wi-Fi, their phones have direct access to your local network. If their phone secretly has malware, it can infect your PC, or they could accidentally cast an embarrassing video to your living room TV. A Guest Network gives them internet access but puts up a virtual concrete wall, stopping their devices from 'seeing' or communicating with any of your personal laptops, smart TVs, or security cameras.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الإنترنت ممتاز في جميع أنحاء المنزل، لكن بمجرد دخولي غرفة النوم (الملجأ) ينقطع الإرسال تماماً. لماذا؟",
+    "output": "هذه مشكلة فيزيائية بحتة! الغرف المحصنة (مثل الملاجئ) أو الغرف التي تم بناؤها باستخدام جدران خرسانية سميكة جداً ومليئة بـ 'حديد التسليح'، تعمل كـ 'قفص فاراداي' (Faraday Cage). شبكة الحديد الكثيفة داخل الجدران تقوم بامتصاص وعكس الموجات الكهرومغناطيسية (مثل الواي فاي وإشارة الجوال) وتمنعها من الدخول. الحل الوحيد هنا هو تمرير كابل شبكة (Ethernet) من خارج الغرفة إلى داخلها، وتركيب موزع (Access Point) داخل الغرفة نفسها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai installé une caméra IP PoE (Power over Ethernet). Dois-je quand même la brancher à une prise de courant électrique ?",
+    "output": "Non, et c'est tout l'avantage du PoE ! La technologie 'Power over Ethernet' permet de faire passer à la fois les données internet ET l'alimentation électrique dans le même câble réseau standard (RJ45). Cependant, pour que cela fonctionne, il faut que l'appareil situé à l'autre bout du câble (votre switch ou votre routeur) soit également compatible PoE pour injecter le courant. Si votre box ne l'est pas, vous devrez ajouter un petit 'Injecteur PoE' entre les deux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can a bad hard drive make my online games lag?",
+    "output": "Surprisingly, yes! While network lag (high ping) is caused by your internet connection, a failing or extremely slow hard drive (HDD) causes 'hardware lag' or stuttering. If the game needs to load a new texture, sound, or map area and your hard drive is struggling to read that data, the entire game engine will physically freeze for a split second while it waits. Upgrading your game storage to an SSD (Solid State Drive) will completely eliminate this specific type of lag.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لشخص جالس معي في نفس المقهى أن يسرق حسابي على الواتساب عبر الواي فاي العام؟",
+    "output": "لا يمكنه سرقة محتوى محادثاتك عبر الواي فاي، لأن الواتساب يستخدم تقنية 'التشفير من طرف إلى طرف' (End-to-End Encryption). حتى لو تمكن المخترق من اعتراض بياناتك في المقهى، سيرى فقط نصوصاً مشفرة لا معنى لها. ومع ذلك، يمكنه سرقة 'الحساب' فقط إذا تمكن من خداعك (عبر الهندسة الاجتماعية) لإعطائه كود التفعيل المكون من 6 أرقام الذي يصلك عبر رسالة SMS. دائماً فعّل 'التحقق بخطوتين' (Two-Step Verification) لحماية حسابك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon opérateur me propose une box avec Wi-Fi 6E. Qu'est-ce que le 'E' apporte de plus ?",
+    "output": "Le 'E' signifie 'Extended' (Étendu). C'est la plus grande révolution du Wi-Fi depuis des années ! Alors que les anciens Wi-Fi se battent sur les bandes très encombrées du 2.4 GHz et du 5 GHz (où se trouvent vos voisins, radars, micro-ondes), le Wi-Fi 6E débloque une toute nouvelle autoroute vierge et exclusive : la bande des 6 GHz. Cela garantit une vitesse phénoménale et aucune interférence, mais attention, seuls vos appareils très récents (sortis après 2022) pourront s'y connecter.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Do I need to buy expensive Cat 8 Ethernet cables for my new gaming PC?",
+    "output": "Absolutely not, it is a complete waste of money for a home setup! Cat 8 cables are extremely rigid, shielded cables designed for massive data centers running 40 Gbps connections over short distances. For a home gaming PC, your internet speed and your computer's network card are likely capped at 1 Gbps or 2.5 Gbps. A standard, cheap Cat 6 cable handles 10 Gbps up to 55 meters, which is massively overkill for any home. Save your money and stick to Cat 6.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بتشغيل نقطة اتصال (Hotspot) من هاتفي ليلعب أخي على البلايستيشن، فهل سيستهلك جيجابايت كثيرة؟",
+    "output": "اللعب بحد ذاته عبر الإنترنت يستهلك كمية بيانات قليلة جداً (حوالي 50 إلى 150 ميجابايت في الساعة فقط) لأن اللعبة ترسل وتستقبل بيانات الإحداثيات والنصوص فقط. الخطر الحقيقي يكمن في 'التحديثات'! إذا كان البلايستيشن مبرمجاً على تحميل التحديثات تلقائياً، فقد يبدأ بتحميل تحديث للعبة بحجم 20 جيجابايت في الخلفية بمجرد اتصاله بالواي فاي، مما سيقضي على باقة هاتفك بالكامل في دقائق. تأكد من إيقاف التحديثات التلقائية قبل مشاركة الإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Si j'utilise un VPN gratuit sur mon smartphone, comment le créateur de l'application gagne-t-il de l'argent ?",
+    "output": "Si le service est gratuit, c'est que VOUS êtes le produit ! Maintenir des serveurs VPN coûte extrêmement cher. Les VPN gratuits gagnent de l'argent de plusieurs manières : en vous bombardant de publicités ciblées, en limitant volontairement votre vitesse pour vous frustrer et vous forcer à acheter la version 'Premium', et pire encore, en enregistrant secrètement vos habitudes de navigation pour revendre vos données à des courtiers en données (Data Brokers). Évitez les VPN gratuits pour des raisons de confidentialité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm trying to use the Wi-Fi on an airplane, but it forces me to turn off my Custom DNS or Private Relay. Is that safe?",
+    "output": "Yes, it is generally safe and technically necessary. Airplane Wi-Fi systems (and hotel portals) use Captive Portals. They need to intercept your initial web traffic and reroute it to their specific payment or terms-of-service page. Custom DNS (like 1.1.1.1) or Apple's Private Relay encrypts your DNS requests, which prevents the airplane's router from seeing where you are trying to go, thus preventing it from redirecting you to the login page. Turn it off to log in, then turn it back on once you have internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ترفض أجهزة التوجيه (Routers) القديمة العمل عندما تتجاوز درجات الحرارة في الصيف 45 درجة مئوية؟",
+    "output": "أجهزة التوجيه تعتمد على معالجات (CPUs) صغيرة لمعالجة البيانات. في الأجهزة القديمة أو الرخيصة، لا يوجد 'مشتت حراري' (Heatsink) معدني قوي لتبريد المعالج. عندما ترتفع حرارة الغرفة بشكل كبير، يفشل المعالج في التخلص من حرارته الذاتية، فيقوم بتفعيل آلية 'الاختناق الحراري' (Thermal Throttling) حيث يقلل من أدائه بشكل كبير لتجنب الاحتراق، مما يسبب بطء الإنترنت. وإذا وصلت الحرارة للحد الأقصى، تقوم دائرة الحماية بإطفاء الجهاز أو إعادة تشغيله قسرياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I have a 5G phone, but my bank app keeps saying 'Insecure Connection' when I'm on mobile data. Why?",
+    "output": "In 2026, many apps require **5G Standalone (SA)** for high-security transactions. If your phone is still falling back to '5G NSA' (which uses a 4G core), it might lack the latest **SUCI (Subscription Concealed Identifier)** privacy features. Check if '5G Standalone' is toggled ON in your cellular settings to ensure your identity and data are fully encrypted from the device to the core.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'XGS-PON' ولماذا تعرضه شركات الإنترنت كترقية للألياف البصرية؟",
+    "output": "هو معيار جديد للألياف البصرية يوفر سرعات **متماثلة** تصل إلى 10 جيجابت في الثانية (تحميل ورفع بنفس السرعة). في الألياف القديمة (GPON)، كان الرفع دائماً أبطأ. الـ **XGS-PON** ضروري في 2026 للأشخاص الذين يعملون على 'الواقع الافتراضي' أو يرفعون ملفات ضخمة للسحابة، لأنه يلغي 'عنق الزجاجة' تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon service client dit qu'un 'Agent IA' va réparer ma ligne. Comment ça marche ?",
+    "output": "En 2026, nous utilisons l'**IA Agentique**. Contrairement aux anciens chatbots, cet agent a le pouvoir d'entrer dans le réseau, de tester votre Box à distance, et de 'reconfigurer' votre port au central s'il détecte une anomalie. Il ne fait pas que répondre, il *agit*. Si le problème est physique, il programmera lui-même le passage d'un technicien sans que vous ayez à attendre au téléphone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm in the middle of a forest with no bars, but I can still send a text. How is this possible?",
+    "output": "You are likely using **Direct-to-Device (D2D)** satellite connectivity, a standard feature in 2026 smartphones. Your phone is connecting to a **Low Earth Orbit (LEO)** satellite using the NTN (Non-Terrestrial Network) protocol. It’s perfect for basic messaging (SMS/WhatsApp) when towers are out of reach, though it's still too slow for video streaming.",
+    "lang": "en"
+  }
+]

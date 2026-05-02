@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Ma carte SIM a été volée, que dois-je faire ?",
+    "output": "Appelez immédiatement notre service client pour suspendre la ligne. Présentez-vous ensuite en agence avec votre pièce d'identité pour récupérer une nouvelle carte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة استهلاكي المتبقي من الدقائق والرسائل؟",
+    "output": "اطلب الكود *222# لمشاهدة تفاصيل رصيدك المتبقي من الدقائق والرسائل النصية والبيانات فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I forgot my router's admin password, how can I access the settings?",
+    "output": "You will need to perform a factory reset by holding the 'Reset' button on the back of the router for 10 seconds. The default password is usually 'admin'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quels sont les modes de paiement disponibles pour recharger mon compte ?",
+    "output": "Vous pouvez recharger via carte bancaire, carte Edahabia, tickets de recharge en magasin ou par transfert de crédit 'Salami'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد الحصول على كشف مفصل لمكالماتي للشهر الماضي.",
+    "output": "يمكنك طلب كشف المكالمات عبر تطبيقنا في قسم 'الفواتير' أو بزيارة الوكالة التجارية وتقديم طلب رسمي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I upgrade my fiber speed from 20Mbps to 100Mbps remotely?",
+    "output": "Yes, you can request a speed upgrade through the app. The change will be applied automatically within 1 hour after technical confirmation.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Le service client est-il ouvert le vendredi ?",
+    "output": "Nos agences principales sont ouvertes le vendredi de 15h00 à 19h00. Notre assistance téléphonique reste disponible 24h/24 au 777.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شريحتي لا تظهر أي إشارة (No Service)، ما الحل؟",
+    "output": "تأكد من وضع الشريحة بشكل صحيح، جرب تشغيل وضع الطيران ثم إيقافه. إذا استمر المشكل قد تكون الشريحة تالفة وتحتاج لاستبدال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I register my business for a corporate mobile plan?",
+    "output": "Please contact our Corporate Sales department at business@telecom.com or visit a business center with your trade register documents.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser mon forfait data en partage de connexion (Modem) ?",
+    "output": "Oui, le partage de connexion est autorisé sur tous nos forfaits sans frais supplémentaires.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الحد الأقصى لتحويل الرصيد في اليوم الواحد؟",
+    "output": "يمكنك تحويل ما يصل إلى 1000 دج يومياً كحد أقصى، مقسمة على 5 عمليات تحويل بحد أدنى 10 دج للعملية الواحدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Is there a student discount for broadband internet?",
+    "output": "Yes, we offer a 20% discount for students under 26. Just provide a valid student ID during the registration process.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Mon solde a été débité sans que je passe d'appels.",
+    "output": "Cela peut être dû à une application utilisant les données en arrière-plan. Vérifiez vos abonnements actifs en tapant *154#.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير ملكية الرقم لشخص آخر؟",
+    "output": "يجب حضور الطرفين (المالك الحالي والجديد) إلى الوكالة التجارية مع بطاقات الهوية للتوقيع على عقد التنازل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My phone is showing 3G only, why can't I access 4G/LTE?",
+    "output": "Check if your SIM card is 4G ready and if LTE is enabled in your phone's network settings. You may also be in a low coverage area.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment commander une eSIM sur votre site ?",
+    "output": "Rendez-vous sur notre boutique en ligne, choisissez l'option eSIM et scannez le code QR reçu par e-mail après le paiement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد إلغاء الاشتراك في باقة الإنترنت التلقائية.",
+    "output": "يمكنك إلغاء التجديد التلقائي عبر طلب الكود *111# واختيار 'إلغاء التجديد' من قائمة خيارات الباقة الحالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I have slow internet even though I have full signal bars.",
+    "output": "Full signal only indicates the strength of the connection to the tower. The slowness could be due to high server traffic or background updates.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Le roaming est-il activé par défaut sur les lignes prépayées ?",
+    "output": "Oui, le roaming international est activé par défaut. Il vous suffit de charger suffisamment de crédit ou d'acheter un pass voyage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني تمديد صلاحية الشريحة دون شحن رصيد؟",
+    "output": "تمديد الصلاحية يتم حصراً عبر شحن رصيد جديد. كل شحن بقيمة 100 دج يمنحك 30 يوماً من الصلاحية الإضافية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I hide my caller ID for a single call?",
+    "output": "To hide your number, dial #31# followed by the phone number you are calling. This feature must be supported by your current plan.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le service 'Appelle-moi' ?",
+    "output": "Le service 'Appelle-moi' vous permet d'envoyer un SMS gratuit à un correspondant pour lui demander de vous rappeler quand votre solde est épuisé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لقد أدخلت رمز الـ PIN بشكل خاطئ 3 مرات، ماذا أفعل؟",
+    "output": "ستحتاج الآن لرمز الـ PUK لفتح الشريحة. اطلب الرمز من خدمة العملاء أو ابحث عنه في عقد الاشتراك الأصلي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I pay my bills using a credit card from abroad?",
+    "output": "Yes, our web portal accepts international Visa and Mastercard for bill payments from anywhere in the world.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment résilier mon abonnement Fibre sans frais ?",
+    "output": "La résiliation sans frais est possible uniquement après la fin de la période d'engagement de 12 mois. Sinon, des frais de rupture s'appliquent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة رقم هاتفي الخاص؟",
+    "output": "يمكنك معرفة رقمك بطلب الكود *101# أو إرسال كلمة 'MYNUMBER' إلى الرقم 555.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am traveling to Tunisia, which pack should I choose?",
+    "output": "We recommend the 'Tunisia Daily Plus' which gives you 2GB of data and 20 minutes for only $5. Dial *160*1#.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je perds mon crédit si je change d'offre ?",
+    "output": "Lors d'un changement d'offre, votre crédit principal est conservé, mais les bonus de minutes ou de data liés à l'ancienne offre peuvent être supprimés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل توجد تطبيقات مجانية ضمن باقة الـ 1000 دج؟",
+    "output": "نعم، باقة الـ 1000 دج تمنحك وصولاً غير محدود لتطبيقات فيسبوك، واتساب، وفايبر لمدة 30 يوماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I activate the 'Do Not Disturb' service for marketing calls?",
+    "output": "To stop receiving promotional messages, send 'STOP' to 7700 or manage your preferences in the mobile app profile.",
+    "lang": "en"
+  }
+]

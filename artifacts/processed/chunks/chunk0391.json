@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Adaptive Learning' in 2026 schools?",
+    "output": "AI tutors that change the difficulty of a lesson based on the student's heartbeat and focus. If you’re bored, it gives you a challenge; if you’re stressed, it slows down. It’s the logistics of personalized education at scale.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو 'التوأم الرقمي' (Digital Twin) للمدن؟",
+    "output": "هو نسخة افتراضية كاملة من مدينة (مثل قسنطينة) تُستخدم لمحاكاة حركة المرور أو استهلاك الطاقة. في 2026، يساعد هذا المسؤولين على اتخاذ قرارات لوجستية صحيحة قبل بناء جسر جديد أو تغيير خطوط الحافلات في الواقع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Green Coding' en 2026 ?",
+    "output": "C'est l'art d'écrire des programmes qui consomment moins d'énergie. En 2026, les développeurs sont notés sur l'efficacité écologique de leur code. Un code 'propre' économise des téraoctets sur les serveurs mondiaux. C'est la logistique de la frugalité numérique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Holographic Communication' in 2026 pro meetings?",
+    "output": "Using 3D light projection to show a person standing in your room even if they are miles away. In 2026, it feels like they are actually there. It’s the logistics of 'presence'—eliminating the coldness of a 2D screen call.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا نستخدم 'الدرونز' لفحص خطوط الكهرباء في الجزائر؟",
+    "output": "لأنها أسرع وأرخص وأكثر أماناً من إرسال تقني للتسلق. الدرون في 2026 يكتشف الأعطال بكاميرات حرارية ويرسل الصور فوراً لمركز الصيانة. هي 'الرقابة اللوجستية الذكية' التي تضمن استمرار التيار الكهربائي دون انقطاع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smart Glasses' remplacent-elles les smartphones en 2026 ?",
+    "output": "Parce qu'avoir l'écran devant les yeux est plus naturel que de baisser la tête. En 2026, elles affichent vos messages et votre GPS en transparence. C'est la logistique de l'information mains libres : vous restez connecté tout en regardant le monde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bio-Manufacturing' in 2026?",
+    "output": "Using lab-grown bacteria or fungi to create clothes, building materials, or even leather without animals. In 2026, your sneakers might be grown in a vat. It’s a radical logistical shift from 'extracting' materials to 'growing' them.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني 'الاقتصاد الدائري' (Circular Economy) في التكنولوجيا؟",
+    "output": "هو نظام يضمن أن كل قطعة في هاتفك القديم يُعاد استخدامها في هاتف جديد. في 2026، الشركات مجبرة لوجستياً على تصميم منتجات سهلة التفكيك والتدوير. الهدف هو 'صفر نفايات إلكترونية' واستدامة الموارد النادرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Wi-Fi Sensing' en 2026 ?",
+    "output": "C'est utiliser les ondes Wi-Fi pour détecter les mouvements dans une maison sans caméras. En 2026, cela permet de savoir si une personne âgée est tombée ou si un intrus est entré. C'est la logistique de la surveillance par les ondes ambiantes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Hyper-Personalization' in 2026 marketing?",
+    "output": "Instead of seeing the same ad as everyone, you see an ad generated specifically for you by AI, mentioning your needs and using your favorite colors. In 2026, marketing is a one-to-one logistical conversation, not a broadcast.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تعتبر 'السيارات الكهربائية' في الجزائر استثماراً جيداً في 2026؟",
+    "output": "مع انتشار محطات الشحن السريع في محطات 'نفطال' وتوفر قطع الغيار المطبوعة 3D، أصبحت تكلفتها اليومية أقل بكثير من البنزين. هي 'لوجستية توفير الطاقة'؛ هدوء في القيادة، تلوث أقل، ومصاريف صيانة شبه معدومة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Micro-Influenceurs' sont-ils plus puissants en 2026 ?",
+    "output": "Parce que les gens font plus confiance à un expert local de 5000 abonnés qu'à une star mondiale. En 2026, les marques préfèrent cette logistique de la proximité : toucher une communauté passionnée et engagée plutôt qu'une masse désintéressée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Space Mining' in 2026 news?",
+    "output": "The first robotic missions to land on asteroids to bring back rare metals like Platinum. In 2026, it’s the new gold rush. It’s the ultimate logistical challenge: moving resources from outer space back to Earth’s manufacturing hubs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Deepfake Audio' وكيف نحمي أنفسنا منه؟",
+    "output": "هو تقليد صوتك بدقة مذهلة باستخدام عينة مدتها 3 ثوانٍ فقط. في 2026، المحتالون يستخدمونه في مكالمات الهاتف. الحل اللوجستي هو استخدام 'كلمة سر' عائلية للتأكد من هوية المتحدث في الحالات الحساسة. لا تصدق كل ما تسمعه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le 'Télétravail' est-il devenu un droit en 2026 ?",
+    "output": "Parce que les entreprises ont réalisé que cela réduit les frais de bureaux et le stress des employés. En 2026, la logistique du travail est basée sur le résultat (Output) et non sur le temps de présence. Le bureau est devenu un lieu de rencontre, pas une prison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI Governance' in 2026?",
+    "output": "A set of international laws that decide what AI is allowed to do. For example, AI cannot be used to create weapons or lie in elections. In 2026, it’s the logistical framework for keeping the most powerful tool in history under human control.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساعد 'النظارات الذكية' المكفوفين في حياتهم اليومية عام 2026؟",
+    "output": "النظارة تحتوي على كاميرا وذكاء اصطناعي يصف للمكفوف ما يراه أمامه (مثلاً: 'صديقك أحمد قادم نحوك' أو 'الضوء أخضر للعبور'). هي 'لوجستية الرؤية البديلة' التي تمنحهم استقلالية وحرية حركة لم تكن ممكنة من قبل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Mode Digitale' (Digital Fashion) en 2026 ?",
+    "output": "Ce sont des vêtements que vous n'achetez que pour vos photos ou vos avatars. Pas de tissu, pas de transport, juste des pixels. En 2026, c'est une logistique de l'expression de soi ultra-écologique : briller sur les réseaux sociaux sans gaspiller de ressources physiques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Direct-to-Satellite' phone connectivity?",
+    "output": "The ability of your normal smartphone to send messages via satellites when there is no cell tower. In 2026, you are never 'out of signal' even in the deep Sahara. It’s the logistics of total global connectivity without boundaries.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يعتبر 'الهيدروجين الأخضر' مستقبل الطاقة في الجزائر؟",
+    "output": "لأن الجزائر تملك مساحات شاسعة وشمس قوية لإنتاجه من الماء. في 2026، هو 'النفط الجديد' الذي يمكن تصديره عبر الأنابيب لأوروبا. هي 'التحول اللوجستي للطاقة' من الكربون إلى النظافة، مما يضمن مستقبلاً اقتصادياً مستداماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Algorithmes de recommandation' sont-ils critiqués en 2026 ?",
+    "output": "Parce qu'ils créent des 'bulles de filtres' où l'on ne voit que ce qui nous plaît, ce qui divise la société. En 2026, la logistique de l'information doit être repensée pour introduire de la diversité et de la contradiction saine dans nos flux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Programmable Matter' in 2026 research?",
+    "output": "Materials that can change shape or properties on command (like a table that turns into a chair). In 2026, it’s still in early stages, but it promises a future where the logistics of furniture and tools are fluid and software-defined.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تستخدم 'البطاقة الذهبية' كأداة لوجستية شاملة في 2026؟",
+    "output": "لم تعد للسحب فقط؛ بل لدفع الفواتير، شراء التذاكر، وحتى استلام المنح. في 2026، هي 'المفتاح المالي' الذي يربط المواطن الجزائري بكل الخدمات الرقمية، مما يقلل الطوابير في مراكز البريد ويحقق الكفاءة اللوجستية للدولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Entrepôts Automatisés' sont-ils essentiels en 2026 ?",
+    "output": "Parce que les humains ne peuvent pas préparer des milliers de commandes par heure. Des robots gèrent tout le stock et préparent les colis. C'est la logistique de la vitesse pure qui permet de recevoir son colis le jour même de la commande.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart Irrigation' in 2026 urban parks?",
+    "output": "Sensors in the soil that tell the sprinklers to turn on only when the ground is dry, and only if the weather forecast says it won't rain. In 2026, it’s the logistics of water conservation—never wasting a drop in a thirsty world.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'القيادة الذاتية المستوى الرابع' (Level 4)؟",
+    "output": "هي عندما تستطيع السيارة قيادة نفسها بالكامل في مناطق محددة (مثل وسط المدينة) دون تدخل السائق. في 2026، يمكنك القراءة أو النوم بينما السيارة تدير لوجستيات الطريق والزحام. هي قمة الراحة والأمان التكنولوجي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Data Centers' chauffent-ils les piscines en 2026 ?",
+    "output": "C'est de l'économie circulaire de l'énergie. Les serveurs dégagent énormément de chaleur. En 2026, au lieu de la gaspiller, on la récupère pour chauffer des bâtiments ou des piscines municipales. C'est la logistique de la récupération thermique intelligente.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Voice Commerce' in 2026 kitchens?",
+    "output": "Talking to your fridge to order eggs because it detected you are low. In 2026, your home 'listens' to your logistical needs. 'Alexa, I need more coffee' is a real-world transaction that happens while you are making breakfast.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف ساهمت 'الدفع عبر الهاتف' (QR Code) في تغيير الأسواق الشعبية بالجزائر؟",
+    "output": "حتى 'الخضار' في السوق أصبح يملك كود QR. في 2026، لم تعد بحاجة لحمل الكاش والقلق من 'الفكة'. هي 'السيولة اللوجستية' التي جعلت التجارة اليومية أبسط وأكثر أماناً للتاجر والمستهلك على حد سواء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones reconditionnés' sont-ils plus vendus que les neufs en 2026 ?",
+    "output": "Pour des raisons économiques et écologiques. Un iPhone de 2024 reste super puissant en 2026. La logistique du 'seconde main' est devenue chic et responsable : on répare au lieu de jeter, pour le bien du portefeuille et de la planète.",
+    "lang": "fr"
+  }
+]

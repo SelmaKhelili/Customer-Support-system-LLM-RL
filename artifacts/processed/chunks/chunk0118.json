@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Is it true that WPA-TKIP slows down my network?",
+    "output": "Yes, absolutely! The Wi-Fi standard explicitly mandates that if the outdated TKIP encryption is used, the network speed drops immediately to a maximum of 54 Mbps (the 802.11g limit) for security reasons. Always ensure your security is set to AES-only.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my router have 1Gbps LAN ports but WiFi 6 that claims 2.4Gbps?",
+    "output": "I understand that seems like a contradiction! The 2.4Gbps is the theoretical maximum link rate between wireless devices. While internet traffic is limited to the 1Gbps physical LAN port, data transferred completely wirelessly (like phone to a wireless laptop) can utilize the higher speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is Roaming Aggressiveness and should I change it on my laptop?",
+    "output": "Hi there! This setting dictates how quickly your laptop decides to drop a weak Wi-Fi signal and search for a closer access point. If you sit in a room between two mesh nodes and your laptop keeps disconnecting, lowering the aggressiveness will stop it from constantly jumping back and forth.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my bill suddenly $40 higher this month?",
+    "output": "I understand unexpected charges can be frustrating. Looking at your account, the increase is due to prorated charges from when you upgraded your data plan midway through your billing cycle last month, plus a one-time $35 activation fee for the new device. Your next bill will return to the normal flat rate.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can you waive my late payment fee? I was only two days late.",
+    "output": "I can certainly review your account for a waiver. Since you have a history of on-time payments for the last 12 months, I have successfully applied a courtesy credit of $15 to remove the late fee. Please allow 24 hours for it to reflect on your balance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I transfer the ownership of my phone line to my daughter?",
+    "output": "To do a Transfer of Billing Responsibility, you will need to authorize the release of the line first. I can send you an email link to start the process. Once you complete your part, your daughter will receive an email to accept the line, run a brief credit check, and set up her own billing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I lost my phone last night. What should I do so nobody uses my data?",
+    "output": "I'm sorry to hear that! I will immediately suspend your line and block the device's IMEI. This prevents anyone from making calls, sending texts, or using data on our network. Once you find it or get a replacement, just contact us and we can restore the service.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone is asking for a PUK code after I entered my PIN wrong.",
+    "output": "A PUK (Personal Unblocking Key) code is a security feature for your SIM card. I have verified your account; your 8-digit PUK code is 48291053. Please enter this carefully. If you enter the PUK code incorrectly 10 times, the SIM card will be permanently disabled and you'll need a new one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I just bought a new iPhone but it doesn't have a SIM card slot. How do I activate it?",
+    "output": "The newest iPhones use eSIM technology. Since you're upgrading, I can push an eSIM activation profile directly to your new device. Just connect your new iPhone to Wi-Fi, go to Settings > Cellular, and you should see a prompt to 'Set Up Cellular' or 'Download eSIM'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm travelling to Japan next week. Will my phone work there?",
+    "output": "Yes, your device is compatible with international networks. You can either pay our standard Pay-Per-Use roaming rates, or I can add our International Day Pass to your line. For $10 a day, you get to use your domestic unlimited data, text, and talk just like you do at home. You're only charged on the days you actually use your phone abroad.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why can't I send picture messages (MMS) to Android users from my iPhone?",
+    "output": "This usually happens if MMS Messaging is disabled or if there's a cellular data issue. Please go to Settings > Messages and ensure 'MMS Messaging' is toggled ON. Also, verify that your Cellular Data is on, as picture messages to non-iPhones require an active cellular data connection, not just Wi-Fi.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My home internet router has a solid red 'LOS' light. What does that mean?",
+    "output": "A solid red 'LOS' (Loss of Signal) light indicates that your router is not receiving any optical signal from our fiber network. This usually means the fiber optic cable is physically damaged, unplugged, or there's an outage in your area. Let me run a diagnostic from my end to check for local outages.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to use my own gaming router. How do I bypass your provided modem?",
+    "output": "You can absolutely use your own router! You'll need to set our provided modem into 'Bridge Mode'. This disables its Wi-Fi and routing capabilities, turning it into a simple passthrough device. You can do this by logging into the admin portal at 192.168.1.1, navigating to 'Advanced Settings', and enabling Bridge Mode.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My internet speed drops to a crawl every evening around 8 PM.",
+    "output": "Evening slowdowns can be caused by network congestion in your neighborhood, or Wi-Fi interference if all your neighbors are streaming at the same time. I'd recommend running a wired speed test using an Ethernet cable during these hours. If the wired speed is fine, changing your router's Wi-Fi channel might solve the wireless interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I block scam calls? I get 10 a day about car warranties.",
+    "output": "We offer a free network-level scam blocking service. I can activate 'Scam Shield' on your line right now. It will automatically intercept and block calls from known fraudulent numbers before your phone even rings. Would you like me to turn that on for you?",
+    "lang": "en"
+  },
+  {
+    "instruction": "I have unlimited data, but my video streaming looks blurry.",
+    "output": "Many of our standard unlimited plans include a feature called 'Stream Saver' or 'Data Maximizer', which limits video streaming to DVD quality (480p) to prevent network congestion. If you prefer HD streaming, you can easily toggle this feature off in your mobile app under the 'Plan Add-ons' section.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to unlock my phone so I can use a local SIM card in Europe.",
+    "output": "I can help with that. To be eligible for a network unlock, the device must be fully paid off and active on our network for at least 60 days. Checking your account, your phone meets these criteria. I have submitted the unlock request; you will receive an email within 24 hours with the final instructions.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What are these $9.99 charges for 'Premium SMS' on my bill?",
+    "output": "Premium SMS charges occur when your phone number is subscribed to third-party services like daily horoscopes, ringtones, or trivia games. I can refund this month's charge, unsubscribe you from the current service, and put a 'Premium Purchase Block' on your line to prevent any future third-party charges.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My voicemail is locked and I forgot the PIN.",
+    "output": "No problem, I can reset your voicemail password back to the default setting. The temporary PIN is usually the last four digits of your phone number. Once you dial into your voicemail box, it will immediately prompt you to create a new, secure 4 to 7-digit PIN.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I pause my internet service while I go to my summer home for 3 months?",
+    "output": "Yes! We offer a 'Seasonal Suspend' program. We can put your account on hold for up to 6 months per year. You won't be billed your normal rate, just a small $10 monthly maintenance fee to keep your account and equipment active on the billing system. Let me know the exact dates you'd like it suspended.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My Wi-Fi doesn't reach the upstairs bedroom. Can you boost the signal?",
+    "output": "We cannot remotely increase the physical range of the router, but we can provide solutions! You can rent our mesh Wi-Fi extenders for $5/month, which pair automatically with your current gateway, or you can purchase your own third-party mesh system to eliminate those dead zones.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm moving next month. How do I transfer my internet to my new house?",
+    "output": "I can set up a 'Move Order' for you today. Just provide me your new address. We will verify if it's in our coverage area, schedule an activation date for the new home, and set a disconnection date for your current home. In most cases, you can just take your current router with you and plug it in on move-in day.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my 5G connection draining my battery so fast?",
+    "output": "5G modems can require more power, especially if you are in an area with a weak 5G signal. Your phone constantly searches for the 5G tower, which drains the battery. If you're running low on power, I recommend going into your phone's Cellular settings and changing 'Voice & Data' from '5G On' to '5G Auto' or 'LTE'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to cancel my service. Your network is terrible here.",
+    "output": "I'm genuinely sorry to hear you've had a poor experience with our coverage. Before we proceed with the cancellation, can I verify your zip code to see if there are any reported tower outages or upcoming upgrades in your area? If you still wish to cancel, I can absolutely process that for you without any hassle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How much does it cost to add my Apple Watch to my plan?",
+    "output": "Adding a cellular smartwatch to your existing plan is an additional $10 per month. It will share the same data pool and phone number as your primary iPhone via our 'NumberSync' feature, allowing you to leave your phone at home and still receive calls and texts on your watch.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My Wi-Fi says 'Connected without internet'. What do I do?",
+    "output": "This means your phone is successfully communicating with your router, but the router itself cannot reach the internet. Try unplugging the power cord from the back of the router, waiting 30 seconds, and plugging it back in. This reboot fixes the connection to our servers 90% of the time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I received an email about a 'Copyright Infringement' notice on my account.",
+    "output": "We are legally required to forward those notices when a copyright holder flags your IP address for illegally downloading copyrighted material, such as via BitTorrent. We do not monitor your traffic, but repeated offenses can lead to service suspension. I recommend securing your Wi-Fi password to ensure no neighbors are using your network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I get a static IP address for my residential internet?",
+    "output": "Static IP addresses are typically reserved for our Business Internet plans. If you are running a server or need remote access on a residential plan, I highly recommend using a free Dynamic DNS (DDNS) service instead. Most modern routers have DDNS settings built right in.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm a teacher, do you have any discounts?",
+    "output": "Yes, we proudly offer a First Responder and Educator discount! Teachers get 15% off their monthly data plan. To apply it, you just need to upload a photo of your school ID badge or a recent pay stub through our verification portal online. Once verified, it applies to your next billing cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my mobile hotspot not turning on?",
+    "output": "If the hotspot toggle is greyed out or giving an error, it usually means your current plan doesn't include mobile hotspot data, or you have exhausted your high-speed hotspot allowance for the month. Let me pull up your plan details to see how much hotspot data you're allotted.",
+    "lang": "en"
+  }
+]

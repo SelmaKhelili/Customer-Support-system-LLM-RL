@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je changer le canal Wi-Fi de ma box depuis mon smartphone ?",
+    "output": "Oui, soit en utilisant l'application mobile de gestion de la box, soit en ouvrant le navigateur de votre téléphone et en tapant 192.168.1.1. L'interface est généralement adaptée aux écrans mobiles pour des changements rapides.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 445' for SMB file sharing over the internet?",
+    "output": "Technically yes, but it is EXTREMELY dangerous. Port 445 is the main target for ransomware like WannaCry. Never open this port to the internet. If you need to access files remotely, use a VPN or a secure cloud service.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خاصية البحث عن هاتفي' في حال ضياعه.",
+    "output": "لأجهزة أندرويد، فعل 'العثور على جهازي' (Find My Device) في إعدادات جوجل. لأجهزة آيفون، فعل 'Find My iPhone' في إعدادات iCloud. يجب أن يكون الهاتف مرتبطاً بحساب بريد إلكتروني ليعمل التتبع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma connexion fibre est en 'Single-Mode' ou 'Multi-Mode' ?",
+    "output": "Pour les connexions résidentielles (FTTH), nous utilisons exclusivement la fibre 'Single-Mode' (monomode), reconnaissable à son connecteur souvent vert (APC). Le Multi-mode est réservé aux réseaux internes de courte distance en entreprise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Conflict IP Address' error on my network?",
+    "output": "This happens when two devices have the same IP. Set your devices to 'Obtain IP automatically' (DHCP). If you use static IPs, make sure each one is unique and outside the DHCP pool range (e.g., use .200 to .250 for static).",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض جودة الفيديو في 'يوتيوب' تلقائياً إلى 360p؟",
+    "output": "يوتيوب يقوم بذلك لضمان استمرار التشغيل دون تقطيع إذا اكتشف تذبذباً في سرعة الإنترنت. يمكنك إجبار التطبيق على جودة عالية من إعدادات الفيديو، ولكن قد تلاحظ بعض التوقفات للتحميل (Buffering).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je demander un nouveau numéro de téléphone si je suis harcelé ?",
+    "output": "Oui, pour des raisons de sécurité ou de harcèlement, vous pouvez demander un changement de numéro en agence. Munissez-vous d'un dépôt de plainte si possible pour faciliter la procédure. Des frais de mise en service peuvent s'appliquer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 1433' for remote SQL Server management?",
+    "output": "Yes, but like all database ports, it's safer to use a VPN. If you forward it, ensure your SQL Server has a very complex password and that you've enabled 'IP Filtering' to allow only your specific office/home IP to connect.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'وضع الطيران' لتقوية الإشارة.",
+    "output": "تفعيل وضع الطيران لمدة 10 ثوانٍ ثم إطفاؤه يجبر الهاتف على إعادة البحث عن أقرب وأقوى برج اتصال. هذه 'خدعة' سريعة وفعالة جداً عندما تلاحظ أن الإنترنت أصبح ثقيلاً فجأة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma prise fibre est 'propre' ?",
+    "output": "Si vous avez des déconnexions, n'essayez pas de nettoyer l'embout avec votre chemise ! La poussière microscopique peut rayer le verre. Si vous soupçonnez une saleté, seul un technicien avec un kit de nettoyage spécialisé (stylos de nettoyage optique) doit intervenir.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Slow Upload Speed' on a fiber line?",
+    "output": "First, test with a cable to rule out Wi-Fi limits. If upload is still slow, check if any cloud backup (OneDrive/Dropbox) is saturating the line. Fiber usually has 'Symmetric' or near-symmetric speeds, so a huge gap often means a local configuration issue.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع إرسال رسائل 'SMS' رغم وجود رصيد كافٍ؟",
+    "output": "تأكد من صحة 'رقم مركز الرسائل' (SMS Center Number) في إعدادات الرسائل بهاتفك. الرقم الصحيح لشركتنا هو +213......... إذا كان الرقم خاطئاً، لن يتمكن الهاتف من إرسال أي رسالة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Switch POE' pour alimenter mes caméras via mon modem ?",
+    "output": "Oui, branchez le Switch POE sur un port LAN de votre modem. Le switch s'occupera d'envoyer les données et l'électricité à vos caméras via le câble Ethernet. Cela simplifie énormément l'installation car vous n'avez plus besoin de prises électriques près des caméras.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 161' for SNMP monitoring of my router?",
+    "output": "Yes, but for security, keep SNMP access restricted to your local network only. Never expose Port 161 to the WAN side (internet) unless you are using SNMPv3 with strong encryption and authentication.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الرد الآلي' في واتساب الأعمال (WhatsApp Business).",
+    "output": "اذهب إلى إعدادات الأدوات > رسالة الترحيب أو رسالة خارج أوقات العمل. يمكنك كتابة نص يظهر تلقائياً لكل من يراسلك، وهو مفيد جداً لأصحاب المحلات والمهن الحرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise un 'Jammer' (brouilleur) ?",
+    "output": "Si votre Wi-Fi se coupe totalement dès que vous sortez dans le couloir ou près d'un mur spécifique, et que cela affecte tous vos appareils en même temps, c'est possible. L'utilisation de brouilleurs est illégale; vous pouvez demander une enquête à l'ARPT.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi keeps dropping' on a Tesla or Smart Car?",
+    "output": "Smart cars often have weak Wi-Fi antennas. Ensure your router is near the garage or use an 'Outdoor Access Point'. Also, try setting your 2.4GHz channel to a fixed one (1, 6, or 11) as cars sometimes struggle with 'Auto' channel switching.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي 'ساعة الهاتف' بتوقيت مختلف عن توقيت الجزائر؟",
+    "output": "اذهب لإعدادات التاريخ والوقت وفعل خيار 'ضبط الوقت تلقائياً' (Network provided time). إذا كنت تستخدم VPN، فقد يغير الهاتف توقيته ليناسب الدولة التي اخترتها في التطبيق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je installer mon propre serveur DNS (Unbound) sur mon réseau ?",
+    "output": "Oui, c'est une excellente idée pour la vie privée. Installez Unbound sur un Raspberry Pi, puis indiquez l'IP du Pi comme DNS primaire dans votre modem. Vous ne dépendrez plus d'aucun fournisseur pour vos résolutions de noms.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 8008' for my Chromecast or alternative streaming device?",
+    "output": "Port 8008 is commonly used for local discovery and control. It's usually open on your local network. Make sure 'AP Isolation' is disabled in your router settings, otherwise your phone won't be able to 'see' the device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'شريحة eSIM' في هاتف آيفون 14.",
+    "output": "يجب زيارة الوكالة للحصول على كود QR الخاص بالـ eSIM. اذهب إلى الإعدادات > خلوي > إضافة خطة خلوية، وامسح الكود بالكاميرا. ستعمل الشريحة فوراً كخط ثانٍ بجانب شريحتك العادية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble fibre est trop 'courbé' ?",
+    "output": "La règle d'or est de ne jamais plier le câble avec un rayon inférieur à celui d'une canette de soda. Si vous voyez un pli net ou une cassure, la lumière ne passera plus et vous perdrez la connexion (Voyant LOS rouge).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam Download' being very slow despite fast internet?",
+    "output": "In Steam Settings > Downloads, check your 'Download Region'. Sometimes choosing a server in a neighboring country (like France or Italy) is faster than the local one. Also, ensure 'Limit bandwidth' is unchecked.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الإنترنت' في التلفاز الذكي عبر كابل الإيثرنت؟",
+    "output": "تأكد من أن الكابل سليم (جربه على لابتوب). في إعدادات التلفاز، اختر نوع الاتصال 'سلكي' (Wired). إذا لم ينجح، ربما يحتاج التلفاز لضبط IP يدوي؛ جرب إدخال البيانات يدوياً كما فعلنا في الهواتف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Répéteur Wi-Fi' en extérieur pour mon jardin ?",
+    "output": "Seulement si le répéteur est certifié IP65 ou IP67 (étanche). Un répéteur intérieur grillera à cause de l'humidité ou de la chaleur. Placez-le sous un abri et assurez-vous qu'il reçoit un bon signal depuis l'intérieur de la maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 25565' for a Minecraft server? My ISP says it's blocked.",
+    "output": "We do not block port 25565. If it's showing as 'closed', it's likely your Windows Firewall or a setting in your router. Double-check your Port Forwarding rules and ensure the 'Java' application is allowed in your PC's firewall.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'حظر الأرقام الدولية' المزعجة.",
+    "output": "معظم الهواتف الحديثة تتيح لك 'حظر المكالمات حسب الدولة'. يمكنك أيضاً تحميل تطبيق 'Truecaller' الذي يقوم بتصفية وحظر المكالمات الاحتيالية الدولية تلقائياً بناءً على قاعدة بيانات عالمية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon abonnement supporte la 'VoIP' sur smartphone ?",
+    "output": "Tous nos forfaits data supportent les appels VoIP (WhatsApp, Viber, Messenger). Il n'y a aucun blocage. La seule condition est d'avoir un débit stable (minimum 3G ou Wi-Fi) pour une bonne qualité sonore.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Double NAT' when using my own router behind the ISP modem?",
+    "output": "The best way is to put your ISP modem in 'Bridge Mode'. If that's not possible, put your own router's IP address into the ISP modem's 'DMZ'. This tells the modem to send all traffic directly to your router without filtering it twice.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي رصيد '0 دج' رغم أنني شحنت قبل قليل؟",
+    "output": "أحياناً يتأخر تحديث النظام لبضع دقائق. جرب طلب *100# مجدداً أو تفقد تطبيقنا. إذا استمر المشكلة لأكثر من ساعة، يرجى الاتصال بنا مع تزويدنا برقم العملية الموجود في وصل الشحن.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "واجه العميل مشكلة 'تكرار المنتجات'؛ كلما أضاف حبة واحدة تظهر حبتين في السلة.",
+    "output": "هذا خلل يسمى 'Double Event Trigger'. يحدث عادةً بسبب كود جافا سكريبت يقوم بإرسال الطلب مرتين عند الضغط مرة واحدة، أو بسبب بطء استجابة الزر مما يدفع العميل للضغط مجدداً. الحل البرمجي هو 'تعطيل الزر' فور الضغط عليه (Debouncing) حتى تكتمل العملية الأولى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne le 'Lazy Initialization' dans un portail de support et quel est son risque ?",
+    "output": "C'est une technique où les données (comme les détails d'un ticket) ne sont chargées que lorsqu'on clique dessus. Le risque de bug est que si la connexion est instable au moment du clic, l'interface affiche un 'Spinner' infini. Il faut prévoir un 'Timeout' et un bouton de réessai pour éviter de bloquer l'agent de support.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I handle a bug where the 'Track My Order' map shows the location as '0,0' (the middle of the ocean)?",
+    "output": "This is a 'Null Coordinate' bug. When the shipping company's GPS data is missing or fails to load, the system defaults to Latitude 0 and Longitude 0 (Null Island). Support should inform the tech team to add a check that hides the map if the coordinates are invalid, showing a simple text status instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Edge Case' ولماذا يطلب مني الدعم تجربة الشراء ببطاقة أخرى؟",
+    "output": "الـ Edge Case هو خلل يظهر فقط في ظروف نادرة جداً، مثل استخدام نوع معين من البطاقات (مثلاً بطاقة مسبقة الدفع من بنك محلي صغير). يطلب منك الدعم تجربة بطاقة أخرى للتأكد مما إذا كان الخلل في 'بوابة الدفع' بشكل عام أم أنه 'حالة خاصة' تتعلق ببروتوكولات بنك معين فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les notifications de mon application de support arrivent-elles avec 2 heures de retard ?",
+    "output": "C'est souvent un bug de 'File d'attente' (Queue Congestion). Si le serveur qui gère les notifications est surchargé par des milliers de tâches, votre message reste 'en attente' jusqu'à ce que les tâches précédentes soient traitées. Une solution est d'augmenter le nombre de 'Workers' pour traiter les messages en parallèle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Cold Start' bug in a cloud-based tracking system?",
+    "output": "A cold start happens when a 'Serverless' function (like the one that calculates your delivery date) hasn't been used for a while and takes several seconds to 'wake up'. This delay can cause the website to time out, making the customer think the system is broken when it's actually just warming up.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm trying to use my store credit, but the 'Apply' button is greyed out. Is this a bug?",
+    "output": "This is often a 'Validation Logic' bug. It could be that your cart total is less than the credit amount and the system doesn't know how to handle the remainder, or there is a conflict with another discount code. If you meet all requirements, it’s likely a 'Frontend State' error where the button fails to enable after checking your balance. Refreshing usually fixes it; otherwise, it's a 'UI Logic' bug.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي صفحة 'خطأ في الاتصال' (Connection Error) فقط عند محاولة تتبع الطلب من شبكة العمل؟",
+    "output": "هذا ليس خللاً في الموقع، بل هو 'حظر جدار حماية' (Firewall Block). بعض شبكات الشركات تمنع الوصول إلى واجهات برمجة التطبيقات (APIs) الخارجية التي تستخدمها شركات الشحن لأسباب أمنية. جرب استخدام بيانات الجوال؛ إذا عمل النظام، فالمشكلة في إعدادات الأمان الخاصة بشبكة مكتبك وليست 'Bug' في نظامنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment gérer un bug de 'Géolocalisation' qui place le client dans le mauvais pays ?",
+    "output": "C'est un bug lié à la base de données 'IP-to-Location'. Si le client utilise un VPN ou si son fournisseur d'accès a récemment changé ses plages d'adresses IP, le site peut afficher des tarifs ou une devise incorrects. Le support doit permettre au client de changer manuellement sa région dans les paramètres pour contourner cette erreur de détection automatique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Database Sharding' and how can it cause a 'Missing Order' bug?",
+    "output": "Sharding splits a massive database into smaller pieces across different servers. A 'Missing Order' bug happens if the 'Global Index' fails to track which server holds your specific order data. To the support agent, the order looks deleted, but it's actually just 'hidden' on a different server shard due to a lookup failure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل أبلغ أن تطبيق الدعم 'يغلق فجأة' (Crash) عند محاولة فتح المحادثة المباشرة.",
+    "output": "هذا النوع من الأخطاء يسمى 'Uncaught Exception'. غالباً ما يحدث بسبب نقص في 'صلاحيات التطبيق' (مثل الوصول للذاكرة) أو تعارض مع إصدار قديم من نظام التشغيل. اطلب من العميل تحديث التطبيق إلى آخر نسخة، وقم بتصعيد ملف 'Crash Log' للفريق التقني لتحديد السطر البرمجي المسبب للمشكلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un 'Memory Leak' (Fuite de mémoire) dans un chatbot de support ?",
+    "output": "C'est un bug où le programme oublie de libérer la mémoire vive après chaque message. Plus la conversation est longue, plus le bot devient lent jusqu'à ce que l'onglet du navigateur se ferme tout seul. Les développeurs doivent s'assurer que les variables de session sont correctement nettoyées après chaque échange.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I handle a bug where the 'Estimated Delivery' shows a date 10 years in the future?",
+    "output": "This is a 'Unix Timestamp' bug. The system is likely receiving a '0' or a corrupted value from the carrier's API, which the code interprets as the start of computer time (January 1st, 1970) or adds it incorrectly to the current date. It's a 'Data Parsing' error that requires the dev team to add 'Sanity Checks' for dates.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Cache Poisoning' وكيف يؤثر على معلومات تتبع الطلبات؟",
+    "output": "هو نوع من الأعطال (أو الهجمات) حيث يتم تخزين نسخة خاطئة من صفحة التتبع في 'الذاكرة المؤقتة' للشبكة. إذا حدث ذلك، سيرى كل العملاء نفس معلومات التتبع الخاطئة. يتطلب الحل 'تفريغ الكاش' (Cache Purge) بشكل كامل من الخادم لإجبار النظام على سحب البيانات الصحيحة من قاعدة البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon bouton 'Annuler la commande' a-t-il disparu alors que ma commande n'est pas encore expédiée ?",
+    "output": "C'est souvent un bug de 'Statut de Synchronisation'. Le système logistique a commencé à imprimer l'étiquette, ce qui verrouille l'annulation, mais le site web n'a pas encore mis à jour le statut en 'En cours d'expédition'. Il y a un 'conflit d'état' entre le site et l'entrepôt qui empêche l'action de l'utilisateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'API Documentation' and why does support need it to solve bugs?",
+    "output": "API documentation is the manual for how different systems talk to each other. When a 'Where is my order?' bug is reported, support can check the documentation to see what the 'Error Codes' mean (e.g., Error 104 = Invalid Tracking ID). Without it, solving technical bugs is just guesswork.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm receiving a '413 Payload Too Large' error when trying to upload a photo of my damaged item. What should I do?",
+    "output": "This is a server configuration bug. The web server (like Nginx or Apache) has a hard limit on the size of files it will accept, and your photo exceeds it. To fix this immediately, try compressing the image or taking a screenshot of the photo to reduce its file size. Longer-term, the tech team needs to increase the client_max_body_size in their server settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي مبالغ مختلفة في 'سلة التسوق' وعند 'صفحة الدفع النهائية'؟",
+    "output": "هذا خلل في 'حساب الضرائب أو الشحن' (Price Discrepancy Bug). يحدث عادةً عندما لا يقوم النظام بتحديث السعر بناءً على 'عنوان الشحن' إلا في الخطوة الأخيرة. إذا كان الفرق غير منطقي، فقد يكون هناك تعارض في 'كوكيز' المتصفح يخزن أسعاراً قديمة، أو خطأ في الربط مع نظام حساب الضرائب التابع لجهة خارجية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le client ne peut pas cliquer sur 'Confirmer' car le bouton est masqué par la bannière de consentement aux cookies.",
+    "output": "C'est un bug de 'Z-Index' (superposition des couches). La bannière de cookies a une priorité d'affichage plus élevée que les éléments de navigation du site. C'est un problème d'interface (UI) qui empêche la conversion. Les développeurs doivent ajuster les propriétés CSS pour s'assurer que les éléments critiques restent accessibles ou que la bannière ne bloque pas l'interaction.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dead Code' and how can it cause bugs in the order tracking system?",
+    "output": "Dead code refers to parts of the software that are no longer used but still exist in the system. A bug occurs when a new update accidentally triggers this old code (e.g., an old version of the tracking logic), leading to 'Zombies'—features that appear to work but display outdated or incorrect information to the customer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل يقول إن 'تاريخ التسجيل' الخاص به يظهر بشكل خاطئ (مثلاً 1/1/1970).",
+    "output": "هذا خلل تقني شهير يتعلق بـ 'قيم الصفر' في قواعد البيانات. عندما يفشل النظام في استرجاع التاريخ الحقيقي، فإنه يعود للقيمة الافتراضية لبداية توقيت الحاسب (Unix Epoch). يحتاج الفريق التقني لمراجعة عملية 'هجرة البيانات' (Data Migration) للتأكد من عدم فقدان التواريخ الأصلية للمشتركين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm seeing a 'Circular Redirect' error when I try to log in to see my orders. Why?",
+    "output": "An 'Infinite Loop' bug occurs when Page A tells the browser to go to Page B, but Page B tells it to go back to Page A. This often happens if the system thinks you aren't logged in (sending you to login) but the login page thinks you ARE (sending you to your dashboard). Clearing cookies usually breaks the loop, but devs must fix the underlying logic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Staging Environment' ولماذا يطلب مني موظف الدعم انتظار 'تجربة الإصلاح' هناك أولاً؟",
+    "output": "بيئة الـ Staging هي نسخة طبق الأصل من الموقع لكنها غير متاحة للجمهور. يقوم المبرمجون بتجربة إصلاح الـ Bug (مثل مشكلة تتبع الطلب) هناك للتأكد من أنها لن تتسبب في أعطال أخرى. بمجرد التأكد من نجاح الإصلاح، يتم نقله للموقع الحقيقي (Production) لضمان سلامة بياناتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon application de support me déconnecte-t-elle dès que je change d'onglet ?",
+    "output": "C'est un bug de 'Visibilité de Page' (Page Visibility API) ou une politique de sécurité trop stricte sur les 'Session Cookies'. Le système interprète le changement d'onglet comme une fin de session pour protéger vos données. Les développeurs doivent ajuster les paramètres de 'Session Persistence' pour permettre le multitâche sans déconnexion intempestive.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Backward Compatibility' and how does it prevent bugs for older app users?",
+    "output": "Backward compatibility ensures that new updates to the server (like a new order database) still work for customers using older versions of your mobile app. If a bug occurs where only old app versions can't track orders, it means the 'API Contract' was broken, and the devs need to restore support for the older data formats.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm being asked for a 'Verification Code' but I never received the SMS. Is this a system bug?",
+    "output": "This is often a 'Latency' issue or a 'Carrier Block' bug. The system might have sent the code, but the SMS gateway is congested. It could also be that your phone number is incorrectly formatted in the database (missing country code). Try requesting the code via 'Email' if available. If the issue is widespread, the 'SMS API' provider is likely down and needs an emergency fix from the dev team.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'حدث خطأ غير متوقع' عند محاولة تغيير عنوان الشحن؟",
+    "output": "هذا خلل في 'صلاحيات الكتابة' (Write Permissions) في قاعدة البيانات. قد يكون النظام يسمح لك بـ 'قراءة' العنوان ولكن يفشل في 'تحديثه' بسبب تعارض في الجلسة أو انتهاء صلاحية الـ Token الأمني. اطلب من الدعم تحديث العنوان يدوياً من لوحة التحكم، وأبلغ المطورين بوجود '403 Forbidden' أو '500 Internal Error' في صفحة الملف الشخصي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le client voit des prix différents selon qu'il est connecté ou non. Est-ce un bug ?",
+    "output": "Pas forcément. Cela peut être une fonctionnalité de 'Tarification Segmentée' (ex: prix réservés aux membres). Cependant, si le prix au panier change brusquement sans raison, c'est un bug de 'Calcul de Taxe' ou de 'Localisation IP'. Le système détecte votre emplacement réel seulement au moment du paiement et ajuste la TVA, ce qui peut créer une confusion sur le prix final.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is an 'Edge Case' bug in the context of order cancellations?",
+    "output": "An edge case is a bug that only happens under very specific, rare conditions. For example: 'A customer tries to cancel an order that contains exactly 3 items, uses a specific gift card, and does it exactly at midnight when the server reboots.' Because these conditions rarely align, the bug is hard to find in testing but causes a crash for that specific user.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف إذا كان 'البق' (Bug) من جهازي أنا أم من موقع المتجر؟",
+    "output": "اختبر 'قاعدة الاستبعاد': 1. جرب متصفحاً آخر (مثل Firefox بدلاً من Chrome). 2. جرب 'الوضع الخفي' (Incognito) لتجاوز الكوكيز. 3. جرب استخدام بيانات الجوال بدلاً من Wi-Fi. إذا استمرت المشكلة في كل الحالات، فالخلل يقيناً من 'خادم الموقع' (Server-side bug) ويجب على الدعم الفني التدخل.",
+    "lang": "ar"
+  }
+]

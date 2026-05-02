@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا لا يعمل 'الأنترنت' في التلفاز رغم أن الهاتف يعمل بشكل جيد؟",
+    "output": "أجهزة التلفاز غالباً ما تكون حساسة لنوع التشفير. تأكد أن المودم يستخدم 'WPA2-PSK' فقط وليس 'WPA3'. أيضاً، جرب ضبط 'التاريخ والوقت' في التلفاز بشكل يدوي، لأن الوقت الخاطئ يمنع الاتصال بالإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne ADSL peut supporter 20 Mbps ?",
+    "output": "Vérifiez l'atténuation (Downstream Attenuation) dans l'interface du modem. Si elle est inférieure à 20dB, vous êtes proche du central et pouvez avoir 20 Mbps. Si elle dépasse 40dB, votre ligne est trop longue et sera instable à haut débit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi keeps disconnecting' on an iPhone?",
+    "output": "Disable 'Wi-Fi Assist' in Settings > Cellular (at the very bottom). This feature switches to data if the Wi-Fi is even slightly weak, causing the disconnect. Also, try 'Reset Network Settings' if the issue persists.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تقليل 'البينغ' (Ping) في الألعاب أونلاين.",
+    "output": "1. استخدم كابل إيثرنت بدلاً من الواي فاي. 2. أغلق جميع تطبيقات التحميل في الخلفية. 3. اختر دائماً السيرفرات الأوروبية لأنها الأقرب للجزائر جغرافياً. 4. تأكد أن أحداً لا يستخدم 'IPTV' في نفس الوقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un routeur Wi-Fi 6 avec une box fibre Wi-Fi 5 ?",
+    "output": "Absolument. Branchez le routeur Wi-Fi 6 sur un port LAN de votre box fibre. Vous profiterez alors des avantages du Wi-Fi 6 (meilleure portée, plus d'appareils) même si votre box d'origine est plus ancienne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 1935' for RTMP live streaming (like to Twitch)?",
+    "output": "Yes, Port 1935 is open. It's the standard for RTMP streaming. Most streaming software like OBS uses this port automatically to push your video feed to the streaming platform servers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي عنوان الـ IP الخاص بي في مدينة أخرى؟",
+    "output": "هذا أمر طبيعي في شبكات الإنترنت؛ عنوان الـ IP يعطيك موقع 'مركز البيانات' (Data Center) الذي تخرج منه للإنترنت وليس موقع منزلك بدقة. أحياناً قد يظهر أنك في العاصمة بينما أنت في وهران.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est obsolète ?",
+    "output": "Si votre modem ne supporte que le Wi-Fi 'n' (2.4GHz) et n'a pas de ports Gigabit (10/100/1000), il est obsolète pour les nouvelles offres fibre. Demandez un échange pour un modèle 'Dual Band' Wi-Fi AC ou AX.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Can't connect to this network' on a Windows laptop?",
+    "output": "Go to Device Manager, find your Wi-Fi adapter, right-click and 'Uninstall Device'. Don't delete the driver. Restart your laptop; Windows will reinstall it automatically, which often fixes driver-level glitches.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'توفير البيانات' في المودم.",
+    "output": "المودم نفسه لا يوفر باقة البيانات، ولكن يمكنك تفعيل 'Bandwidth Control' لتحديد سرعة معينة لكل جهاز. هكذا تضمن أن أجهزة الأطفال لا تستهلك اليوتيوب بدقة عالية جداً وتنفد الباقة بسرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Antivirus' directement sur mon routeur ?",
+    "output": "Certains routeurs haut de gamme (Asus, TP-Link) intègrent des protections comme 'AiProtection'. Cela scanne les paquets à l'entrée de votre réseau pour bloquer les malwares avant même qu'ils n'atteignent vos PC.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 5060' for a SIP VoIP phone?",
+    "output": "Yes, but be careful. Many hackers scan Port 5060 to hijack VoIP lines for 'toll fraud'. Ensure your VoIP device has a very strong password and, if possible, restrict access to the IP of your VoIP provider.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع خدمة الإنترنت عند هطول الأمطار الغزيرة؟",
+    "output": "في الـ ADSL، قد تتسرب المياه لعلب التوصيل القديمة في الشارع وتسبب 'قصر دارة'. أما في الألياف البصرية، فهذا لا يحدث عادة. إذا انقطع في الألياف، فقد يكون السبب عطلاً كهربائياً في مركز التوزيع الرئيسي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble fibre est trop long ?",
+    "output": "La fibre optique peut mesurer plusieurs kilomètres sans perte de signal. Chez vous, que le câble fasse 2m ou 20m, cela ne changera strictement rien à votre débit ou à votre ping. Vous pouvez l'allonger sans crainte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Err_Connection_Refused' on a specific device?",
+    "output": "This usually means a firewall or an antivirus is blocking the connection on that device. Check your 'Hosts' file if you're on a PC, or check if you have an active 'Proxy' setting in your browser that shouldn't be there.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية حماية المودم من 'الاختراق' عبر ثغرة WPS.",
+    "output": "الحل بسيط ونهائي: ادخل لإعدادات المودم، اذهب لقسم الأمان (Security) وقم بإيقاف تفعيل 'WPS'. هذا سيجعل أي تطبيق اختراق لا يعمل ضد شبكتك مهما حاول.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je mettre mon modem dans un coffret métallique ?",
+    "output": "C'est une très mauvaise idée ! Le métal bloque totalement les ondes Wi-Fi (effet cage de Faraday). Votre Wi-Fi ne dépassera pas 1 mètre. Utilisez toujours des coffrets en plastique si vous voulez cacher votre matériel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 25565' for a Minecraft server? Is it safe?",
+    "output": "It's perfectly safe and Port 25565 is open. Just remember to only give your IP to friends you trust. If you host a public server, consider using a 'DDoS Protection' service like Cloudflare Spectrum to stay safe.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي 'رصيد غير كافٍ' رغم أنني شحنت الباقة بالأمس؟",
+    "output": "قد يكون هاتفك قد قام بتحديثات في الخلفية استهلكت الباقة، أو أنك لم تقم بتفعيل الباقة فعلياً بل تركت المال كـ 'رصيد مالي' (Credit) فتم استهلاكه بسعر الميغابايت العادي وهو مرتفع جداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est en train de miner des cryptomonnaies ?",
+    "output": "Une box n'a pas assez de puissance pour miner. Par contre, un PC infecté sur votre réseau peut le faire. Si votre connexion est lente et que les ventilos de votre PC tournent à fond sans raison, faites un scan antivirus.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Authentication failed' on my router even with the right password?",
+    "output": "Ensure you're using 'WPA2-PSK (AES)' encryption. Some devices fail to authenticate if the encryption is set to 'TKIP' or 'Auto'. AES is the modern, faster, and more secure standard for all Wi-Fi connections.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية استرجاع رقم الـ 'PUK' الخاص بشريحتي.",
+    "output": "يمكنك العثور عليه مكتوباً خلف البطاقة الكبيرة التي نزعت منها الشريحة. إذا ضاعت منك، يمكنك الاتصال بمصلحة الزبائن (100) أو الدخول لتطبيقنا الرسمي لمعرفته مجاناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I bought a 4K Smart TV but Netflix is blurry. Is my Fiber connection lying to me?",
+    "output": "Your Fiber is likely fine, but your TV's Wi-Fi chip might be pulling a 'snail move.' Most TVs have weak Wi-Fi antennas. Try an Ethernet cable. If you must use Wi-Fi, ensure the TV is connected to the **5GHz** band, not the 2.4GHz one, to feed that 4K stream the data it craves.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني وضع المودم داخل خزانة التلفاز الخشبية لإخفاء الأسلاك؟",
+    "output": "ممكن، لكنها فكرة سيئة للواي فاي! الخشب يمتص الإشارة، وإذا كانت الخزانة مغلقة، سيسخن المودم بسرعة وتنخفض كفاءته. المودم يحب الأماكن المفتوحة والمرتفعة؛ ضعه فوق الخزانة وسيشكرك بهاتفك الذي سيلقط الإشارة من المطبخ!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble RJ11 (téléphone) de 10 mètres pour déplacer mon modem ADSL ?",
+    "output": "C'est possible, mais déconseillé. Plus le câble RJ11 est long avant le modem, plus vous risquez des interférences et une perte de synchronisation. Il vaut mieux laisser le modem près de la prise et utiliser un long câble **RJ45 (Ethernet)** pour brancher votre PC.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm a streamer. How do I stop my family from ruining my 'Ping' when I'm live?",
+    "output": "Time for some 'Digital Dictatorship.' Access your router's **QoS (Quality of Service)** settings and set your PC's MAC address to 'Highest Priority.' This ensures that even if your brother starts downloading a 50GB game, your stream gets the bandwidth first.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحتاج لتغيير كلمة سر 'Admin' للمودم وليس فقط كلمة سر الواي فاي؟",
+    "output": "لأن كلمة سر الواي فاي تمنع الناس من استخدام إنترنتك، لكن كلمة سر 'Admin' تمنعهم من التحكم في المودم نفسه! إذا دخل شخص لصفحة الإعدادات بكلمة السر الافتراضية، يمكنه تغيير إعداداتك، قطع الإنترنت عنك، أو حتى التجسس على الأجهزة المتصلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma caméra de surveillance connectée se déconnecte sans cesse. Pourquoi ?",
+    "output": "Les caméras IP sont souvent installées à l'extérieur ou loin du modem. Le signal doit traverser plusieurs murs, ce qui crée une connexion instable. La solution ? Un **répéteur Wi-Fi extérieur** ou un système Mesh pour stabiliser le signal jusqu'à la caméra.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bridge Mode' and should I use it?",
+    "output": "Bridge Mode turns your ISP modem into a 'dumb pipe,' passing all traffic to a more powerful external router. Use it only if you bought a high-end router (like a Nighthawk or ROG) and want it to handle all the security and routing instead of our standard box.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تقليل استهلاك البيانات في 'يوتيوب' على هاتف أطفالي؟",
+    "output": "في تطبيق يوتيوب، اذهب للإعدادات > توفير البيانات. يمكنك تفعيل 'وضع توفير البيانات' وتحديد جودة الفيديو يدوياً على 480p. هذه الجودة كافية جداً لشاشة الهاتف وستوفر لك نصف حجم البيانات التي يستهلكها الفيديو عالي الدقة.",
+    "lang": "ar"
+  }
+]

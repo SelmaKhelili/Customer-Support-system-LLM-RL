@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ما هي ميزة الـ 'Guest Network' في المودم؟",
+    "output": "تسمح لك بإنشاء شبكة واي فاي ثانية بكلمة سر مختلفة مخصصة للضيوف. الميزة الكبرى هي أن الضيوف يمكنهم تصفح الإنترنت لكنهم لا يستطيعون الدخول لملفات حاسوبك أو رؤية أجهزتك الخاصة. حماية رائعة لخصوصيتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment tester si mon câble fibre est plié ou cassé ?",
+    "output": "Si votre box affiche un voyant rouge 'LOS', le câble est peut-être cassé. Un test simple : utilisez la lampe de votre téléphone à une extrémité du petit câble jaune ; si vous ne voyez pas de lumière sortir de l'autre côté, la fibre est brisée à l'intérieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Hardware Acceleration' in router settings?",
+    "output": "It allows the router to process data packets using a specialized chip instead of the main CPU. This makes the router much faster and cooler during heavy downloads. Never disable this unless you are troubleshooting a very specific bug.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع الإنترنت عندما يرن الهاتف الثابت؟",
+    "output": "هذه مشكلة كلاسيكية في خطوط الـ ADSL. السبب هو تلف أو غياب 'السبليتر' (Splitter). هو المسؤول عن فصل إشارة الهاتف عن الإنترنت. تأكد من وجوده ومن أن الأسلاك مركبة فيه بشكل صحيح (Line, Phone, Modem).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon débit est divisé par deux avec un répéteur ?",
+    "output": "Un répéteur Wi-Fi standard doit 'écouter' puis 'répéter' sur la même fréquence. Il ne peut pas faire les deux en même temps, donc il utilise la moitié du temps pour chaque tâche. En 2026, préférez un système **Mesh** qui utilise une bande dédiée pour la communication.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPS PIN' hacking?",
+    "output": "WPS uses an 8-digit PIN that is very easy for hacking tools to guess. Once they guess the PIN, they get your Wi-Fi password automatically. In 2026, even the cheapest routers have this vulnerability. The only solution is to turn off WPS in the settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة 'باسوورد' الواي فاي من المودم نفسه؟",
+    "output": "في أغلب الأحيان، تكون كلمة السر الافتراضية مكتوبة في ملصق خلف المودم بجانب 'WPA Key'. إذا قمت بتغييرها ونسيتها، يجب أن تدخل لإعدادات المودم عبر كابل إيثرنت لتراها، أو تقوم بعمل ريست للمودم لتعود للكلمة المكتوبة في الخلف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est infectée par un botnet ?",
+    "output": "Si votre box redémarre toute seule sans arrêt, ou si vos voyants clignotent frénétiquement alors qu'aucun de vos appareils n'est utilisé, elle envoie peut-être des attaques à votre insu. Faites un reset d'usine et mettez à jour le firmware immédiatement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic DNS' (DDNS)?",
+    "output": "Most home internet IPs change every time you reboot. DDNS gives you a permanent 'name' (like myhouse.no-ip.com) that always points to your router, no matter how many times the IP changes. It’s essential for accessing your home security cameras from outside.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على جودة ضعيفة في 'نيتفليكس' رغم أن عندي 20 ميغا؟",
+    "output": "تأكد من إعدادات حسابك في نيتفليكس؛ قد تكون مضبوطة على 'Auto' أو 'Low'. أيضاً، إذا كان هناك شخص آخر يشاهد يوتيوب في نفس الوقت، الـ 20 ميغا ستنقسم ولن تكفي للجودة العالية (Ultra HD) التي تتطلب 25 ميغا ثابتة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi 5GHz ne traverse pas deux murs ?",
+    "output": "C'est de la physique pure : plus la fréquence est haute (5GHz), plus la longueur d'onde est courte, et moins elle peut contourner ou traverser les obstacles denses. Le 5GHz est pour la vitesse dans la même pièce ; le 2.4GHz est pour la couverture globale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Rule of 3' for Wi-Fi placement?",
+    "output": "1. **Centralize** it in the house. 2. **Elevate** it (at least 1.5m high). 3. **Avoid** metal and water. Follow these three rules and your Wi-Fi coverage in 2026 will improve by at least 40% without spending a cent.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف رقم 'الفي دي أس أل' (VDSL) الخاص بي؟",
+    "output": "رقم الـ VDSL هو نفسه رقم هاتفك الثابت مسبوقاً برمز الولاية (مثلاً 021 للجزائر). إذا لم تكن تعرفه، يمكنك الاتصال بـ 100 من أي هاتف ثابت أو رؤيته في عقد الاشتراك الخاص بك. ستحتاجه دائماً لتعبئة الرصيد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Peut-on brancher une imprimante USB sur ma box ?",
+    "output": "Beaucoup de box modernes ont un port USB qui supporte le 'Print Server'. Une fois branchée, vous pouvez imprimer depuis n'importe quel PC de la maison sans laisser un ordinateur allumé en permanence. Vérifiez l'onglet 'USB Application' dans votre box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'ISP Throttling'?",
+    "output": "It’s when your provider intentionally slows down certain types of traffic (like Torrents or IPTV) during busy hours. You can test this by using a VPN; if your speed suddenly increases while the VPN is on, your ISP is likely throttling that specific activity.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي مواقع بلغة غريبة عند تشغيل الـ VPN؟",
+    "output": "لأن المواقع تتعرف على موقعك من خلال الـ 'IP'. إذا اتصلت بسيرفر في ألمانيا، سيظن جوجل أنك في ألمانيا ويعرض لك النتائج بالألمانية. يمكنك تغيير هذا من إعدادات البحث في جوجل أو باختيار سيرفر VPN في بلد يتحدث لغتك المفضلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment optimiser sa box pour le télétravail ?",
+    "output": "Pour Zoom ou Teams, la stabilité est reine. Si vous ne pouvez pas utiliser de câble, restez sur la bande 5GHz. Désactivez les mises à jour automatiques de Windows pendant vos heures de bureau pour éviter les pics de lag en pleine réunion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7' Puncturing?",
+    "output": "It’s a clever Wi-Fi 7 trick. If part of a high-speed channel is busy (interference), instead of blocking the whole channel, the router 'punctures' a hole in it and uses the rest. It’s like a car driving around a single pothole instead of the whole road being closed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر طول كابل الإيثرنت على سرعة الإنترنت؟",
+    "output": "طالما أن الطول أقل من **100 متر**، فلن تلاحظ أي فرق في السرعة. لكن إذا استخدمت كابلاً طويلاً جداً (مثلاً 150 متر) أو كابلاً ذا جودة سيئة، فستبدأ البيانات بالضياع وستنخفض السرعة بشكل كبير. للمنازل العادية، الطول لا يشكل أي عائق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléphone chauffe en partage de connexion 5G ?",
+    "output": "Le modem 5G consomme énormément d'énergie pour capter le signal, et l'émetteur Wi-Fi du téléphone travaille double pour diffuser internet à vos autres appareils. En 2026, c'est l'activité la plus 'énergivore' pour un smartphone. Ne le laissez pas sous un oreiller pendant ce temps !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Port Triggering'?",
+    "output": "It's a smarter version of Port Forwarding. It only opens the 'doors' (ports) when a device inside your network asks for them, and closes them when the task is finished. It’s more secure than leaving ports open all the time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يجب أن أغير 'قناة' الواي فاي من 'Auto' إلى رقم محدد؟",
+    "output": "لأن خاصية 'Auto' أحياناً تختار قنوات مزدحمة بجيرانك. في الجزائر، البيوت قريبة من بعضها والتشويش عالٍ جداً. اختيار قناة ثابتة (مثل 1 أو 6) بعد فحص الشبكات المحيطة يضمن لك استقراراً أكبر وسرعة ثابتة طوال اليوم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Wi-Fi Sensing' technology found in 2026 routers?",
+    "output": "It’s a futuristic feature where the router uses Wi-Fi waves to detect movement in a room without cameras. It can sense if someone fell (for elderly care) or if an intruder is moving. It’s cool, but if you’re private, you might want to turn it off in the 'Security' tab.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استبدال محول الطاقة (Transfo) 12V 1A بمحول 12V 3A؟",
+    "output": "نعم، وبأمان تام. الفولت (12V) يجب أن يكون متطابقاً، أما الأمبير (A) فالمودم سيأخذ فقط ما يحتاجه. استخدام 3A لجهاز يحتاج 1A يشبه وضع خزان ماء كبير؛ لن ينفجر الجهاز، بل سيعمل براحة أكبر ولن يسخن المحول.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléchargement est plus rapide sur Steam que sur mon navigateur ?",
+    "output": "Steam utilise des connexions 'multi-threads' (il télécharge plusieurs morceaux du fichier en même temps) et possède des serveurs de cache locaux très performants. Votre navigateur télécharge souvent en un seul flux. En 2026, utilisez un gestionnaire comme **IDM** pour égaler la vitesse de Steam sur votre navigateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it safe to leave my router on during a thunderstorm in Algiers?",
+    "output": "Statistically? No. Algiers' power grid can have massive surges during storms. Fiber cables don't carry electricity, but your power outlet does. If lightning hits nearby, it can fry your router through the power brick. Unplug it—5 minutes of no internet is better than 5 days waiting for a replacement.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'WPA2' و 'WPA2-Enterprise'؟",
+    "output": "الـ **WPA2-Personal** يستخدم كلمة سر واحدة للجميع. أما الـ **Enterprise** فيتطلب اسماً وكلمة سر لكل شخص (مثل شبكات الجامعات أو الشركات الكبرى). هو أكثر أماناً لأنه يسمح للمدير بإلغاء وصول شخص واحد دون تغيير كلمة السر للجميع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment transformer mon vieux PC en routeur ultra-puissant ?",
+    "output": "Utilisez un système comme **pfSense** ou **OPNsense**. Avec une vieille tour et deux cartes réseau, vous aurez un routeur plus puissant que n'importe quelle box à 200€. C'est parfait pour le filtrage avancé, le VPN maison et le contrôle total de votre fibre en 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'BSS Coloring' and why should I care in an apartment?",
+    "output": "If you live in a crowded building in Oran or Algiers, your neighbors' Wi-Fi is shouting over yours. BSS Coloring 'tags' your data packets so your devices ignore the noise from the apartment next door. It’s like wearing noise-canceling headphones for your internet connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يختفي خيار الـ 5GHz في هاتفي القديم؟",
+    "output": "لأن هاتفك قد لا يدعم قنوات الـ **DFS**. بعض الراوترات تنتقل تلقائياً للقنوات العالية (مثل 100+). إذا كان هاتفك قديماً أو موجهاً لسوق آخر، فلن يرى هذه القنوات. ثبت قناة الـ 5GHz يدوياً على **36 أو 44** وسيعود للظهور فوراً.",
+    "lang": "ar"
+  }
+]

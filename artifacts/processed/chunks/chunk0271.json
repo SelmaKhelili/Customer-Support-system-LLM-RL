@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I fix the 'Invalid MMI Code' error when checking my balance?",
+    "output": "This error often happens due to a temporary network glitch or weak signal. Try toggling 'Airplane Mode' on and off. If it persists, go to Network Settings and ensure your 'Network Mode' is set to Auto (LTE/3G/2G).",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على 'تخفيض' للمتقاعدين في فاتورة الهاتف.",
+    "output": "نوفر عروضاً خاصة لفئات معينة. يرجى التوجه للوكالة التجارية ومعك 'بطاقة المتقاعد' وآخر فاتورة مسددة لتقديم طلب استشهاد بالوضعية والحصول على الخصم المتاح ضمن اتفاقياتنا الحالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer l'accès à internet pour un appareil spécifique sans changer le mot de passe ?",
+    "output": "Utilisez la fonction 'Access Control' ou 'Blacklist' dans l'interface du modem. Sélectionnez l'appareil dans la liste des clients connectés et cliquez sur 'Block'. Il restera connecté au Wi-Fi mais n'aura plus d'accès à internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I request a 'Fiber Cable Re-routing' if I am renovating my house?",
+    "output": "Yes, but this requires a technical intervention. Do not attempt to move the fiber cable yourself as it is extremely fragile. Contact us to schedule a 'Relocation' visit; a fee will apply for the technician and new materials.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي 'تنبيه أمني' عند الدخول لموقع البنك عبر الواي فاي؟",
+    "output": "هذا قد يعني أن 'تاريخ الهاتف' غير صحيح، أو أن هناك تطبيقاً مشبوهاً يحاول اعتراض الاتصال. تأكد من أن عنوان الموقع يبدأ بـ HTTPS ومن أنك لا تستخدم 'بروكسي' أو VPN غير موثوق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Onduleur' (UPS) pour mon modem fibre ?",
+    "output": "C'est fortement recommandé. Un petit onduleur protégera votre modem contre les micro-coupures et les surtensions, prolongeant ainsi sa durée de vie et garantissant internet même pendant une panne de courant brève.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I enable 'IGMP Snooping' and why should I care?",
+    "output": "You can find IGMP Snooping in Advanced > Network settings. It is essential if you use IPTV services; it prevents the TV multicast traffic from flooding your entire Wi-Fi network, which keeps your other devices running smoothly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الإنترنت' في شريحة ثانية (Multi-SIM).",
+    "output": "خدمة Multi-SIM تسمح لك بمشاركة نفس باقة الإنترنت على هاتفين أو هاتف وجهاز لوحي. يمكنك طلب تفعيلها من الوكالة التجارية؛ سيتم منحك شريحة ثانية مرتبطة بنفس حسابك وباقة بياناتك الأساسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma zone est saturée en fréquences 2.4GHz ?",
+    "output": "Utilisez une application comme 'Wi-Fi Analyzer'. Si vous voyez des dizaines de réseaux se chevaucher sur les canaux 1, 6 et 11, votre zone est saturée. Passer au 5GHz est la seule solution efficace pour retrouver de la vitesse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Wake-on-LAN' (WoL) to turn on my PC via your router?",
+    "output": "Yes. Enable WoL in your PC's BIOS and network card settings. In the router, forward UDP port 9 to your PC's IP and ensure 'IP-MAC Binding' is active so the router remembers where to send the 'Magic Packet'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصلني 'رسائل تفعيل' التطبيقات (مثل تلغرام) على شريحتي؟",
+    "output": "تأكد من عدم وجود حظر على 'الأرقام القصيرة' في هاتفك. أيضاً، إذا كنت قد نقلت رقمك حديثاً من مشغل آخر، قد يستغرق وصول رسائل الأنظمة الدولية بضعة أيام حتى يتحدث التوجيه العالمي للرقم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le 'MTU' de ma connexion pour réduire le lag ?",
+    "output": "Le MTU par défaut (1492 pour PPPoE) est optimal pour la majorité des cas. Réduire le MTU à 1450 peut parfois aider si vous avez des problèmes de fragmentation de paquets sur certains jeux en ligne, mais cela peut aussi ralentir le débit global.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I report a 'Phone Line Noise' that only happens when it rains?",
+    "output": "Rain-related noise usually means water is getting into an outdoor junction box. Please report this as a 'Line Quality' issue through our app. Mention specifically that it's weather-dependent so the technician knows to check the outdoor cabling.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة إنترنت' لمدة 3 أشهر دفعة واحدة.",
+    "output": "نوفر باقات 'ربع سنوية' (90 يوماً) بأسعار توفيرية. يمكنك تفعيلها عبر تطبيقنا في قسم 'الباقات الطويلة'، وهي ممتازة لمن لا يريد شحن رصيده كل شهر ويحصل على حجم بيانات مضاعف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est configuré en 'Mode Router' ou 'Mode Bridge' ?",
+    "output": "Si vos appareils obtiennent des IP comme 192.168.x.x, vous êtes en mode Router. Si votre appareil branché obtient directement une IP publique et que vous devez lancer une connexion manuelle, vous êtes en mode Bridge.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use a 'USB-to-Ethernet' adapter on your Android TV box?",
+    "output": "Most of our Android TV boxes support 'Plug and Play' for USB-Ethernet adapters. This is a great way to get a stable wired connection if your Wi-Fi signal is weak and the box's built-in Ethernet port is occupied.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتم استهلاك رصيد الإنترنت بسرعة عند مشاهدة 'تيك توك'؟",
+    "output": "تطبيق تيك توك يقوم بتحميل الفيديوهات التالية في الخلفية وبجودة عالية تلقائياً. ننصح بتفعيل ميزة 'Data Saver' داخل إعدادات تيك توك لتقليل حجم البيانات المستهلكة بنسبة تصل لـ 50%.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un téléphone IP (SIP) directement sur ma ligne fibre ?",
+    "output": "Nos comptes fibre résidentiels sont verrouillés sur le port TEL du modem (RJ11). Pour utiliser un téléphone SIP natif (RJ45), vous devez souscrire à une offre 'Business VoIP' qui vous fournira les identifiants de connexion nécessaires.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Internal Server Error' when trying to pay on your website?",
+    "output": "Clear your browser cache and cookies, or try a different browser like Firefox or Edge. This error is often caused by expired session data in your browser. If it persists, the payment gateway may be undergoing maintenance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الإنترنت' في الساعات الأولى من الصباح (باقة الفجر).",
+    "output": "نوفر باقات ليلية تبدأ من الساعة 1 صباحاً حتى 8 صباحاً بأسعار زهيدة جداً وبحجم بيانات كبير. يمكنك تفعيلها قبل النوم عبر الكود *444# لتستفيد منها في التحميلات الضخمة ليلاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma prise murale est 'T' ou 'RJ11' ?",
+    "output": "La prise 'T' est le gros bloc rectangulaire classique (français). La prise RJ11 est un petit carré plus moderne. Si vous avez une prise T, vous aurez besoin d'un adaptateur T-RJ11 pour brancher votre modem actuel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I request a 'Billing Holiday' for my business during seasonal closure?",
+    "output": "We offer a 'Contract Suspension' for up to 3 months for business clients. You will pay a minimal maintenance fee instead of the full subscription price. This must be requested 15 days in advance via your corporate portal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي 'إعلانات' كثيرة عند تصفح الإنترنت عبر الواي فاي؟",
+    "output": "الإعلانات تأتي من المواقع التي تزورها وليس من خدمة الإنترنت لدينا. للتخلص منها، يمكنك استخدام متصفحات تدعم حجب الإعلانات، أو تغيير الـ DNS في المودم إلى AdGuard DNS (94.140.14.14) لحجبها تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon numéro de téléphone fixe tout en restant à la même adresse ?",
+    "output": "Oui, c'est possible. Vous devez en faire la demande en agence. Des frais de changement de numéro s'appliqueront et votre ancien numéro sera libéré après un délai de carence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check if my 'Ping' is stable for competitive gaming?",
+    "output": "Open Command Prompt and type 'ping google.com -t'. Watch the 'time=' value. If it stays consistent (e.g., 30ms, 31ms, 30ms), your connection is stable. If it jumps to 100ms or says 'Request timed out', you have jitter/instability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خدمة الرقم المختصر' (Short Code) لشركتي.",
+    "output": "هذه خدمة مخصصة للمؤسسات (مثل 4xxx). تتطلب سجلاً تجارياً وموافقة من سلطة ضبط البريد والاتصالات الإلكترونية. يرجى التواصل مع قسم 'كبار العملاء' لدينا لتزويدك بالملف المطلوب والتعريفات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM a été désactivée pour non-utilisation ?",
+    "output": "Si votre téléphone affiche 'SIM non enregistrée' et que vous ne pouvez plus recevoir d'appels, et que votre dernier rechargement date de plus de 7 mois, la ligne est probablement résiliée définitivement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 21' for FTP sharing with my friends?",
+    "output": "Yes, Port 21 is open, but FTP is an unencrypted protocol. For better security, we recommend using SFTP (Port 22) or FTPS (Port 990) to protect your files and passwords from being intercepted.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع مشاهدة 'فيديوهات 4K' رغم أن سرعتي 50 ميجا؟",
+    "output": "مشاهدة 4K تحتاج لسرعة مستقرة تزيد عن 25 ميجا. إذا كان هناك أشخاص آخرون يستخدمون الشبكة، أو كنت متصلاً عبر واي فاي ضعيف، فستقل السرعة الفعلية. جرب استخدام كابل إيثرنت أو تردد 5 جيجا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Splitter' pour brancher deux modems sur la même ligne ?",
+    "output": "Non, une ligne physique ne peut supporter qu'une seule session ADSL/VDSL/Fibre à la fois. Si vous branchez deux modems, ils entreront en conflit et aucun des deux ne pourra se connecter à internet.",
+    "lang": "fr"
+  }
+]

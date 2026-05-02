@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je utiliser ma box avec une batterie de voiture 12V ?",
+    "output": "Oui, c'est techniquement possible car la plupart des box tournent en 12V continu. Mais attention : une batterie de voiture peut monter à 14V en charge, ce qui peut griller la box. Il faut impérativement un régulateur de tension 12V entre les deux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi doesn't have a valid IP configuration' after a power cut?",
+    "output": "The power cut probably desynced your router's clock. 1. Turn off the router. 2. Turn off the PC. 3. Turn on the router first and wait 5 minutes. 4. Turn on the PC. This order ensures the router is ready to give an IP as soon as the PC asks for it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'VCI' والـ 'VPI' ولم يعد أحد يتحدث عنهما؟",
+    "output": "هذه القيم (0/38) كانت مهمة جداً لإعدادات الـ ADSL القديمة. في عصر الألياف البصرية (Fiber)، لم نعد نستخدمها. تم استبدالها بـ **VLAN ID**، وهو نظام أحدث وأسرع لتنظيم البيانات داخل شبكة الألياف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment limiter le nombre d'appareils connectés à ma box ?",
+    "output": "Dans les paramètres DHCP, vous pouvez réduire la plage d'adresses (IP Pool). Par exemple, réglez-la de 192.168.1.2 à 192.168.1.5. Seuls 4 appareils pourront se connecter. Le 5ème recevra une erreur, même s'il a le bon mot de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DNS Leak' and why is it bad for my VPN?",
+    "output": "A DNS leak is when your VPN is active, but your computer still asks your ISP's servers for website addresses. Your ISP can still see what sites you visit! Check for leaks at 'dnsleaktest.com'. If you have one, manually set your DNS to 1.1.1.1.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تعمل 'سرعة 20 ميغا' كاملة في الـ ADSL رغم قربي من السنترال؟",
+    "output": "حتى لو كنت قريباً، جودة الأسلاك النحاسية داخل منزلك تلعب دوراً كبيراً. الأسلاك القديمة أو الملحومة يدوياً تسبب ضياعاً في السرعة. تأكد من أن الكابل القادم من الخارج يتصل مباشرة بالسبليتر دون أي 'ديفيات' (Deviations).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un switch Ethernet avec ma box Idoom ?",
+    "output": "Bien sûr ! Si vous n'avez plus de ports LAN libres sur votre box, un switch 5 ou 8 ports (Gigabit de préférence) vous permettra de brancher toutes vos consoles, téléviseurs et PC. C'est du 'Plug & Play', aucune configuration requise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'ERR_CONNECTION_TIMED_OUT' on only one specific site?",
+    "output": "This usually means that site's server has blocked your IP (shared with many others in Algeria). Use a VPN or wait for your IP to change. If it still doesn't work, clear your browser cache; it might be trying to load an old, broken version of the site.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'Band Steering' في المودمات الجديدة؟",
+    "output": "هي ميزة تجعل المودم ذكياً؛ إذا كنت قريباً منه يشبكك في تردد 5GHz السريع، وإذا ابتعدت يحولك تلقائياً لتردد 2.4GHz الذي يصل لمسافات أبعد. هي تريحك من عناء تغيير الشبكة يدوياً كلما تحركت في المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer l'antenne de mon routeur pour une plus grande ?",
+    "output": "Oui, si elles sont amovibles (connecteur SMA). Mais attention, une antenne plus longue n'augmente pas la 'puissance' d'émission, elle change juste la forme du signal (plus plat et plus large). Ça peut aider dans une grande villa, mais pas à traverser des murs épais.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPS PIN' and why should I never use it?",
+    "output": "The WPS PIN is an 8-digit code that is very easy for hackers to 'guess' using software. Once they have the PIN, they get your Wi-Fi password even if you change it later! Always disable 'WPS PIN' in your security settings and use a standard password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينقطع الإنترنت عند استخدام الهاتف الثابت (في الـ ADSL)؟",
+    "output": "هذا دليل على أن 'السبليتر' (Splitter) معطل أو غير مركب. السبليتر يمنع ترددات صوت الهاتف من التداخل مع ترددات الإنترنت. إذا كان قديماً، استبدله بآخر جديد؛ فثمنه رخيص جداً وسيفصل بين الخدمتين بوضوح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma fibre est endommagée sans voir de coupure ?",
+    "output": "Allez dans les statistiques 'Optical' du modem. Si le taux d'erreur (Bit Error Rate - BER) est élevé ou si le 'Tx Power' fluctue trop, votre fibre est peut-être pliée ou écrasée quelque part. Un technicien peut vérifier cela avec un réflectomètre (OTDR).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I prioritize my Work Laptop for high-speed internet?",
+    "output": "Login to your router, find 'QoS' (Quality of Service). Add your laptop's MAC address and set its priority to 'High' or 'Gaming/Work'. This tells the router: 'Even if the kids are on YouTube, give this laptop the bandwidth first'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Bridge Mode' ومتى يجب استخدامه؟",
+    "output": "وضع 'الجسر' يحول مودم اتصالات الجزائر إلى مجرد 'ممر' للبيانات. تستخدمه إذا كان لديك راوتر قوي جداً (مثل Asus أو TP-Link Archer) وتريد أن يقوم هو بكل المهام. في هذا الوضع، الواي فاي في مودم اتصالات الجزائر يتم إطفاؤه نهائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le Wi-Fi 5GHz ne capte pas dans ma cuisine ?",
+    "output": "Le 5GHz est très sensible aux obstacles. Si entre la box et la cuisine il y a un frigo (métal) ou un four (métal), le signal est bloqué. Pour la cuisine, le 2.4GHz est souvent obligatoire car il contourne mieux les appareils électroménagers.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MU-MIMO 4x4' vs '2x2'?",
+    "output": "4x4 means the router has 4 antennas to talk to 4 devices simultaneously, while 2x2 only talks to 2. In a house with 10+ devices (phones, TVs, tablets), a 4x4 router is much more stable and prevents the 'laggy' feeling when everyone is online.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إيقاف تشغيل الواي فاي 'WLAN' من زر المودم؟",
+    "output": "معظم المودمات بها زر مكتوب عليه 'WLAN' أو 'Wi-Fi' في الخلف أو الجانب. اضغط عليه لمدة 3 إلى 5 ثوانٍ حتى تنطفئ لمبة الواي فاي. هذه الطريقة أسرع من الدخول للإعدادات إذا أردت قطع الاتصال لاسلكياً بسرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser ma box contre les orages en Algérie ?",
+    "output": "Le plus sûr est de la débrancher totalement (secteur et câble fibre/téléphone). Si vous ne pouvez pas, achetez une multiprise avec **parasurtenseur**. Les orages peuvent envoyer une décharge qui grille non seulement la box, mais aussi votre PC via le câble Ethernet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi has no valid IP configuration' on iPhone?",
+    "output": "Go to Settings > Wi-Fi. Tap the 'i' next to your network. Tap 'Renew Lease'. If that fails, scroll down and set 'IP Address' to Manual. Use 192.168.1.50, Subnet 255.255.255.0, and Router 192.168.1.1. This bypasses the router's DHCP failure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني لمبة 'PON' عندما تومض بسرعة؟",
+    "output": "تعني أن المودم يحاول التعرف على الشبكة (Handshake). إذا استمر الوميض ولم تثبت، فهناك مشكلة في 'برمجة' المودم من طرف الشركة أو أن الإشارة الضوئية ضعيفة جداً. اتصل بالدعم التقني ليقوموا بتفعيل الـ ONT الخاص بك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble Ethernet de 100 mètres ?",
+    "output": "Oui, 100 mètres est la limite théorique pour un câble Cat6 sans perte de vitesse. Au-delà, le signal électrique s'affaiblit et la vitesse chute drastiquement. Pour une distance pareille, assurez-vous que le câble est de bonne qualité (100% cuivre, pas d'aluminium).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DNS over TLS' (DoT)?",
+    "output": "It's a security protocol that encrypts your DNS queries. It prevents 'Man-in-the-Middle' attacks where someone tries to redirect you to a fake website. Most modern Android phones (Android 9+) have this in 'Private DNS' settings. Use 'dns.google' or '1dot1dot1dot1.cloudflare-dns.com'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تفتح بعض المواقع إلا إذا استخدمت VPN؟",
+    "output": "قد يكون السبب 'تصفية' (Filtering) من طرف المزود، أو أن الموقع نفسه يحظر عناوين IP القادمة من الجزائر بسبب هجمات سابقة. الـ VPN يغير هويتك الرقمية وموقعك، مما يسمح بتجاوز هذا الحظر بسهولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin pirate mon Wi-Fi avec son téléphone ?",
+    "output": "Vérifiez la liste des appareils connectés. Si vous voyez un nom comme 'Redmi-Note-10' ou 'iPhone-de-Mouloud' et que vous n'avez pas ces modèles chez vous, changez immédiatement votre mot de passe et désactivez le WPS. C'est la porte d'entrée favorite des pirates.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam download speed is 0 bytes'?",
+    "output": "Go to Steam Settings > Downloads and change the 'Download Region' to something else (e.g., Italy or France). Also, clear your 'Download Cache'. Sometimes the Steam server assigned to you is down, and manual switching fixes it instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Beamforming' وهل مودم اتصالات الجزائر يدعمها؟",
+    "output": "هي تقنية توجه إشارة الواي فاي 'كالحزمة' نحو جهازك بدلاً من نشرها في كل اتجاه. المودمات الحديثة (Wi-Fi 6) التي توزعها الشركة حالياً تدعمها. هي تحسن التغطية والسرعة في الأماكن البعيدة عن المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma télé intelligente ne voit pas le réseau 5GHz ?",
+    "output": "Toutes les Smart TV ne sont pas compatibles 5GHz, surtout les modèles d'entrée de gamme ou un peu anciens. Elles ne voient que le 2.4GHz. Dans ce cas, assurez-vous que votre box diffuse bien les deux bandes séparément pour que la télé puisse se connecter au 2.4GHz.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3' and why is it better for my family?",
+    "output": "WPA3 is the latest security standard. It makes it nearly impossible for hackers to crack your password even if it's simple. It also encrypts each device's connection separately, so if one device is hacked, the others stay safe. Use it if your 2026 devices support it!",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة إذا كان 'الميكرو-أوند' (Micro-onde) يشوش على الواي فاي؟",
+    "output": "شغل فيديو على يوتيوب بجانب الميكرو-أوند، ثم شغله (الميكرو-أوند). إذا انقطع الفيديو أو رصنت الإنترنت، فهناك تسريب موجات. الحل هو تغيير قناة الواي فاي أو الانتقال لتردد 5GHz الذي لا يتأثر بالميكرو-أوند إطلاقاً.",
+    "lang": "ar"
+  }
+]

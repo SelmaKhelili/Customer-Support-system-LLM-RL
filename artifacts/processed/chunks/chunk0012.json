@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف يمكنني حماية كاميرات المراقبة المنزلية من الاختراق؟",
+    "output": "أهم خطوة هي تعطيل خاصية **P2P** أو **UPnP** في إعدادات الكاميرا، لأنها تفتح ثغرة في جدار الحماية. ثانياً، قم بتغيير كلمة السر الافتراضية (مثل admin/admin) فوراً. والأفضل من ذلك، اجعل الكاميرات تعمل على 'شبكة ضيف' (Guest Network) منفصلة عن أجهزتك الشخصية وحواسيبك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le mode 'Économie d'énergie' de mon iPhone ralentit mon débit 5G ?",
+    "output": "Oui, absolument. Pour économiser la batterie, le mode économie d'énergie désactive souvent la **5G** (sauf pour le streaming vidéo lourd) et repasse en 4G. Il bride aussi les performances du processeur qui traite les données. Si vous faites un test de vitesse, désactivez ce mode pour voir le vrai potentiel de votre connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I found a 'SFP' port on my switch. What do I plug into that?",
+    "output": "The SFP (Small Form-factor Pluggable) port is for **fiber optic modules**. It’s not meant for a standard Ethernet cable. You insert an SFP transceiver into it, which then allows you to connect a fiber optic cable to link two switches over a long distance (up to several kilometers) without the speed loss you'd get with copper cables.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني الفني عدم ثني كابل الألياف البصرية (الفايبر) بقوة؟",
+    "output": "لأن الكابل من الداخل ليس سلكاً نحاسياً مرناً، بل هو **زجاج**. إذا قمت بثنيه بزاوية حادة، فإن الضوء الذي يحمل البيانات سيتسرب للخارج أو سينكسر الزجاج داخلياً. تخيل الأمر كخرطوم مياه؛ إذا قمت بطيّه بقوة، سيتوقف تدفق الماء. في الفايبر، 'طيّ' الكابل ينهي اتصالك بالإنترنت فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai branché ma console en Ethernet mais elle dit 'NAT Strict'. Que faire ?",
+    "output": "Le NAT Strict bloque vos parties multijoueurs. La solution la plus propre est d'activer l'**UPnP** dans les réglages de votre Box. Cela permet à la console d'ouvrir automatiquement les ports dont elle a besoin. Si cela ne fonctionne pas, vous devrez fixer l'adresse IP de votre console et faire une redirection de ports manuelle (Port Forwarding).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my Wi-Fi disappear every time I use my wireless home phone?",
+    "output": "Old cordless phones use the **2.4GHz** frequency, just like Wi-Fi. If your phone is using a technology called DECT 6.0 on an overlapping frequency, it creates massive 'noise' that drowns out your Wi-Fi signal. To fix this, you either need a 5GHz-capable router or a newer cordless phone that operates on a different frequency band like 1.9GHz.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'Firmware Update' للراوتر ضروري فعلاً أم أنه قد يفسده؟",
+    "output": "هو ضروري جداً. التحديثات لا تجلب فقط ميزات جديدة، بل تغلق ثغرات أمنية خطيرة تسمح للمخترقين بالسيطرة على شبكتك. طالما أنك لا تفصل الكهرباء عن الراوتر أثناء التحديث، فهو آمن تماماً. فكر فيه كـ 'تلقيح' للراوتر ضد الفيروسات والهجمات الجديدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la différence entre un 'Modem' et une 'Passerelle' (Gateway) ?",
+    "output": "Un modem transforme le signal extérieur en internet. Un routeur distribue cet internet à vos appareils. Une **Passerelle**, c'est simplement le nom technique pour l'appareil 'tout-en-un' que votre opérateur vous donne : il fait à la fois modem, routeur et point d'accès Wi-Fi dans un seul boîtier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My internet speed is fine, but websites take forever to 'resolve' and start loading. Why?",
+    "output": "Your **DNS response time** is likely the culprit. Your computer is waiting too long for an answer from the phonebook of the internet. Instead of using your ISP's default DNS, switch to **1.1.1.1** (Cloudflare). It is consistently the fastest DNS service in the world, and you'll notice that websites start popping up almost instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أين يجب أن أضع 'أنتينات' (Antennas) الراوتر؟ للأعلى أم للجنب؟",
+    "output": "للحصول على أفضل تغطية في منزل من طابق واحد، اجعل الأنتينات تشير **لأعلى مباشرة** بشكل عمودي. موجات الواي فاي تخرج من الأنتينا بشكل دائري (مثل 'الدونات'). إذا كان لديك طابق ثانٍ، فقم بإمالة إحدى الأنتينات بزاوية 45 درجة لتوجيه بعض الإشارة للأعلى وللأسفل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma batterie fond quand j'utilise la 5G par rapport au Wi-Fi ?",
+    "output": "La puce 5G de votre téléphone consomme beaucoup plus d'énergie pour scanner les fréquences et maintenir une connexion stable avec une antenne qui peut être à des kilomètres. Le Wi-Fi, lui, ne communique qu'avec votre box à quelques mètres, ce qui demande beaucoup moins de puissance d'émission. Pour économiser votre batterie, restez en Wi-Fi dès que possible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I’m thinking of getting Starlink. Will the dish work if there are trees in my yard?",
+    "output": "Starlink is very 'picky' compared to old satellite TV. Because the satellites are moving fast overhead, the dish needs a 110-degree clear view of the sky. Even a single tree branch can cause a 'micro-dropout' every few minutes, which will kick you out of Zoom calls or online games. Use the 'Check for Obstructions' tool in the Starlink app before you drill any holes!",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'تم تسجيل الدخول في جهاز آخر' في تطبيق الشركة؟ هل تم اختراقي؟",
+    "output": "ليس بالضرورة. غالباً ما يحدث هذا إذا كنت تستخدم VPN، حيث يظن التطبيق أنك في بلد آخر، أو إذا قمت بتغيير هاتفك مؤخراً. لكن للأمان: قم بتغيير كلمة سر الحساب وفعل 'التحقق بخطوتين' (2FA). تأكد أيضاً أنك لا تشارك حسابك مع صديق، لأن معظم تطبيقات الاتصالات تسمح بجلسة نشطة واحدة فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le voyant 'Internet' de ma box est blanc fixe, mais je n'ai accès à aucun site. Pourquoi ?",
+    "output": "C'est un problème de 'bail DHCP'. Votre box est connectée au réseau, mais elle n'a pas réussi à attribuer une adresse IP valide à vos appareils. Essayez de débrancher électriquement votre box pendant 30 secondes. Au redémarrage, elle forcera une demande de nouvelle IP auprès du serveur central de l'opérateur, ce qui règle le problème dans 95% des cas.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi Isolation' and why can't I see my printer anymore?",
+    "output": "Wi-Fi Isolation (or AP Isolation) is a security feature often found on Guest Networks. It prevents wireless devices from 'talking' to each other. It’s great for security because a virus on one phone can't spread to your laptop, but it’s bad for printers or Chromecasts. If you can't find your printer, make sure 'AP Isolation' is turned OFF in your router settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر وضع المودم داخل خزانة خشبية على السرعة؟",
+    "output": "نعم، الخشب يمتص جزءاً من طاقة الموجات، لكن المشكلة الأكبر هي 'الحرارة'. المودم يحتاج لتهوية؛ وضعه في مكان مغلق يرفع درجة حرارة المعالج الداخلي، مما يجعله يبطئ السرعة تلقائياً لتجنب الاحتراق. اجعل المودم دائماً في مكان مفتوح لتضمن ثبات الأداء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon téléphone affiche '4G' mais avec un petit point d'exclamation (!). Qu'est-ce que ça veut dire ?",
+    "output": "Cela signifie que vous êtes bien connecté à l'antenne relais (le signal est bon), mais que l'antenne elle-même n'a plus de retour internet. C'est comme avoir un téléphone branché à une prise murale, mais avec le fil coupé plus loin. C'est généralement une panne temporaire chez l'opérateur ou un problème de configuration de votre APN.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is there a difference between a 'Static IP' and a 'Dynamic IP' for a normal user?",
+    "output": "For 99% of people, Dynamic is fine. It means your IP address changes every time your router reboots. A Static IP never changes, which is like having a permanent street address. You only need it if you're running a home server, hosting a website, or have a very specific security camera system that requires a constant direct link.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تسريع 'الرفع' (Upload) في سناب شات وإنستغرام؟",
+    "output": "تطبيقات التواصل الاجتماعي تضغط الفيديو بقوة. لتسريع الرفع، تأكد من إغلاق أي تطبيقات تقوم بـ 'النسخ الاحتياطي' للصور في الخلفية (مثل Google Photos). أيضاً، استخدام تردد 5GHz في الواي فاي يوفر قناة رفع أكثر استقراراً من 2.4GHz، مما يمنع فشل الرفع في المنتصف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma tablette ne voit pas mon Wi-Fi alors que mon PC le voit très bien ?",
+    "output": "Votre routeur est peut-être sur le 'Canal 13'. Certaines tablettes (surtout les modèles importés des USA) ne sont pas configurées pour détecter les canaux 12 et 13, qui sont autorisés en Europe mais pas là-bas. Allez dans les réglages de votre Box et fixez manuellement le canal Wi-Fi sur le 1, 6 ou 11 pour une compatibilité universelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Ping Spiking' and how do I fix it while my roommate is watching Netflix?",
+    "output": "That is 'Bufferbloat.' When your roommate starts a 4K stream, it floods the router with data, and your small gaming packets get stuck in the queue. The best fix is a router feature called **QoS (Quality of Service)**. You can set it to prioritize 'Gaming Traffic' so your packets jump to the front of the line, keeping your ping stable even if the bandwidth is full.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام كابل هاتف عادي لتوصيل المودم بالكمبيوتر؟",
+    "output": "لا، كابل الهاتف (RJ11) يحتوي على 2 أو 4 أسلاك فقط وهو مصمم للصوت. كابل الإنترنت (RJ45/Ethernet) يحتوي على 8 أسلاك وهو أضخم قليلاً. إذا حاولت وضعه بالقوة، قد تكسر سنون المدخل في الكمبيوتر. تأكد دائماً من وجود كلمة 'Ethernet' أو 'Cat' على الكابل قبل استخدامه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Cloud Gaming' et quelle connexion faut-il avoir ?",
+    "output": "Le Cloud Gaming (Xbox Cloud, GeForce Now) fait tourner le jeu sur un super-ordinateur à distance et vous envoie l'image. Pour que ce soit jouable, il ne faut pas seulement de la vitesse (minimum 25 Mbps), mais surtout une latence ultra-faible (moins de 30ms). Si vous êtes en ADSL, l'expérience sera médiocre ; la Fibre est quasiment obligatoire pour cela.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My laptop says 'Unidentified Network' when I plug in the Ethernet cable. Help!",
+    "output": "This usually means your laptop failed to get an IP address from the router. Try this 'magic' trick: Open Command Prompt as Administrator, type `ipconfig /release` then press Enter, then type `ipconfig /renew`. This forces the network card to drop its current 'confusion' and ask the router for a fresh start.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة الإنترنت عند استخدام 'توصيلة' (Extension) لكابل الفايبر؟",
+    "output": "كل نقطة التقاء (Connector) في كابل الفايبر تسبب فقداً بسيطاً في الضوء. إذا كانت التوصيلة غير ملحومة بدقة أو بها غبار مجهري، فستنخفض جودة الإشارة بشكل حاد. الفايبر ليس مثل النحاس؛ أي اتساخ في رأس الكابل كفيل بقطع الخدمة تماماً. يفضل دائماً استخدام كابل واحد طويل بدلاً من وصلتين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser mon propre routeur derrière ma Box Orange ou SFR ?",
+    "output": "Oui, mais attention au 'Double NAT'. L'idéal est de mettre votre propre routeur en mode 'Point d'Accès' pour qu'il gère juste le Wi-Fi, ou alors d'activer le mode 'DMZ' sur la Box de l'opérateur vers votre nouveau routeur. Cela permet à votre routeur de gérer toute la sécurité et le trafic sans conflit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I see 'WPA3' in my security settings. Should I switch from WPA2?",
+    "output": "If your devices are from 2021 or newer, yes! WPA3 provides much stronger protection against 'Brute Force' attacks (where hackers try millions of passwords). However, some older devices (like old printers or cheap smart bulbs) can't connect to WPA3. A safe middle ground is 'WPA3/WPA2 Mixed Mode' if your router supports it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو 'وضع التوفير' في شريحة البيانات (Data Saver)؟",
+    "output": "هذا الوضع يمنع التطبيقات من استخدام الإنترنت 'خلسة' في الخلفية. مثلاً، لن يقوم إنستغرام بتحميل الفيديوهات مسبقاً قبل أن تفتحها، ولن يتم رفع صورك للسحابة إلا يدوياً. هو ممتاز جداً إذا كنت في نهاية الشهر وتريد الحفاظ على ما تبقى من الجيجا بايتات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion est-elle plus lente le dimanche soir ?",
+    "output": "C'est l'effet 'autoroute des vacances'. Le dimanche soir, tout le monde rentre chez soi et se connecte en même temps pour streamer des films ou télécharger des mises à jour pour la semaine. Dans les zones denses, le réseau de l'opérateur arrive à saturation. C'est un phénomène de 'congestion de voisinage' contre lequel vous ne pouvez pas faire grand-chose à part attendre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is an 'ONT' box and why shouldn't I unplug it?",
+    "output": "The ONT (Optical Network Terminal) is the device that converts light from the fiber cable into electrical signals your router understands. If you unplug it, you lose internet, phone, and TV instantly. Also, never look into the fiber cable end with your eyes—the laser light is invisible but can permanently damage your retina.",
+    "lang": "en"
+  }
+]

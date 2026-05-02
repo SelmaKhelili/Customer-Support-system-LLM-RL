@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je utiliser un 'Splitter' pour ma TV et mon PC sur un seul port Ethernet ?",
+    "output": "Non, un simple splitter physique ne marchera pas pour l'Ethernet. Vous avez besoin d'un 'Switch' (petit boîtier avec 5 ports). Cela permettra à vos deux appareils de partager la connexion du port LAN sans perte de signal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 2048' for my custom game server?",
+    "output": "Yes, Port 2048 is not a standard reserved port and is free to use. Just remember to add a firewall rule in your router and your Windows/Linux OS to allow incoming traffic on this specific port.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'تنبيه المكالمات' أثناء إغلاق الهاتف.",
+    "output": "هذه خدمة 'صدى' أو 'تنبيه المكالمات الفائتة'. اطلب الكود *21*550# لتفعيلها. ستصلك رسالة نصية فور فتح هاتفك تخبرك من اتصل بك والوقت بالضبط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est 'Full-Stack IPv6' ?",
+    "output": "Allez sur un site comme 'test-ipv6.com'. Si vous obtenez une note de 10/10, votre modem et notre réseau sont parfaitement configurés en IPv6. Sinon, vérifiez que l'IPv6 est activé dans l'onglet 'WAN' de votre routeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Ping of Death' or DoS protection blocking my own gaming?",
+    "output": "Some routers have over-sensitive 'DoS Protection'. If you get disconnected during fast-paced gaming, try lowering the firewall level to 'Medium' or 'Low' in the router settings to prevent it from mistaking game traffic for an attack.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع 'إلغاء' باقة الإنترنت بعد تفعيلها؟",
+    "output": "الأنظمة لا تسمح بإلغاء الباقات واسترجاع المبلغ بمجرد البدء في الاستهلاك. يمكنك فقط انتظار انتهاء مدة الباقة أو استهلاك حجم البيانات بالكامل، ثم اختيار باقة أخرى مختلفة للشهر القادم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Module SFP' directement dans mon routeur perso sans ONT ?",
+    "output": "Techniquement oui, mais c'est très complexe car vous devez cloner les identifiants et le numéro de série de l'ONT fourni. Pour une stabilité garantie, nous recommandons de garder notre ONT et de brancher votre routeur derrière en Ethernet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 993' for IMAP email sync?",
+    "output": "Yes, Port 993 is the standard for secure IMAP (SSL/TLS). It's fully supported on our network and is much safer than the old Port 143. Ensure your email client (Outlook/Mail) is set to use SSL for this port.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الإنترنت المجاني' الخاص بالطلاب.",
+    "output": "نوفر باقات 'محتوى تعليمي' مجانية لبعض المواقع الجامعية. كل ما عليك هو الدخول لتلك المواقع وستجد أنها تفتح حتى لو لم يكن لديك رصيد إنترنت كافٍ، طالما أن شريحتك مفعلة وصالحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma vitesse est bridée par mon navigateur ?",
+    "output": "Si vous avez beaucoup d'extensions (Adblockers, VPNs, thèmes), elles peuvent ralentir le rendu des pages. Faites un test de vitesse en 'Mode Navigation Privée' (sans extensions). Si c'est plus rapide, faites le ménage dans vos extensions !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Network Discovery is turned off' on Windows Pro?",
+    "output": "Go to 'Advanced Sharing Settings' in the Control Panel. Turn on 'Network Discovery' and 'File and Printer Sharing'. This allows your PC to see other devices (like your NAS or printer) on your local Wi-Fi network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'خطأ في الخادم' عند محاولة الدخول لموقع الشركة؟",
+    "output": "قد يكون الموقع تحت الصيانة الدورية. جرب مسح 'ذاكرة التخزين المؤقت' للمتصفح أو الدخول من جهاز آخر. إذا استمر المشكلة، يمكنك استخدام تطبيقنا فهو غالباً ما يظل يعمل حتى لو كان الموقع متوقفاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm setting up a 4G/5G failover on my dual-WAN router. Should I use 'Load Balancing' or 'Failover' mode?",
+    "output": "If you want high reliability, use 'Failover'. The router will stay on fiber and only switch to the 4G SIM if the fiber goes down. 'Load Balancing' splits traffic between both, but since mobile data is often metered and has higher latency, it might make your browsing feel inconsistent.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة كمية البيانات التي يستهلكها تطبيق 'يوتيوب أطفال' تحديداً؟",
+    "output": "في أندرويد، انتقل إلى الإعدادات > الاتصالات > استخدام البيانات > استخدام بيانات المحمول. ابحث عن 'YouTube Kids' في القائمة؛ سيظهر لك بالضبط حجم البيانات المستهلكة في المقدمة (أثناء الاستخدام) وفي الخلفية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un câble Ethernet Cat 7 pour mon installation domestique ?",
+    "output": "C'est possible, mais un peu excessif (Overkill). Le Cat 6a est amplement suffisant pour du 10 Gbps. Le Cat 7 utilise des connecteurs différents (GG45) et nécessite une mise à la terre rigoureuse pour éviter les interférences. Restez sur du Cat 6 pour plus de simplicité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I lost my PUK code and entered the wrong PIN 3 times. Am I locked out forever?",
+    "output": "Not forever, but your SIM is currently disabled. You can find your PUK code on the back of the original SIM card holder. If you threw it away, log into our app from another phone or call 100 to get it after verifying your identity.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينقطع الإنترنت عندما يرن جرس الباب الذكي (Ring/Nest)؟",
+    "output": "هذا يحدث غالباً بسبب 'تداخل الترددات'. الأجراس الذكية القديمة قد تسبب ضجيجاً كهرومغناطيسياً يؤثر على إشارة الواي فاي 2.4 جيجا. جرب تغيير قناة الواي فاي في المودم إلى قناة ثابتة (1 أو 11) بدلاً من 'تلقائي'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je souscrire à une offre fibre pour un local commercial en cours de construction ?",
+    "output": "Oui, mais l'installation ne pourra être finalisée que lorsque le local aura une porte sécurisée et une arrivée électrique stable. Vous pouvez toutefois lancer l'étude technique dès maintenant pour que le câblage soit prévu dans vos travaux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I forward 'Port 1194' for my OpenVPN server? Is it safer than PPTP?",
+    "output": "Yes, Port 1194 (UDP) is standard for OpenVPN and it is significantly safer than PPTP. OpenVPN uses SSL/TLS for encryption, making it very robust against modern hacking attempts. Just ensure you use a strong certificate.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني دفع فاتورة جاري عبر حسابي في 'بريدي موب'؟",
+    "output": "نعم، يمكنك ذلك بسهولة. اطلب 'رقم الفاتورة' و'رقم الهاتف' الخاص بجارك، ثم من تطبيق بريدي موب اختر خدمة 'دفع الفواتير' وأدخل البيانات. ستصل رسالة تأكيد بالدفع لك ولصاحب الخط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon débit chute drastiquement le soir à partir de 20h. Est-ce une saturation ?",
+    "output": "C'est probable. C'est l'heure de pointe où tout le monde utilise le streaming. Si vous êtes en ADSL, la qualité de la ligne peut se dégrader avec le nombre d'utilisateurs actifs. En fibre, ce phénomène est beaucoup moins marqué. Faites un test de mire locale pour confirmer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Limited Connectivity' on my Windows 10 PC when connected via Wi-Fi?",
+    "output": "Try the 'Network Reset' feature: Settings > Network & Internet > Status > Network Reset. This will reinstall your network adapters and set everything back to default. It's the most effective 'nuclear option' for software-based connection bugs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'تنبيه المكالمات' عندما أكون في مكالمة أخرى.",
+    "output": "هذه خدمة 'انتظار المكالمات'. اطلب الكود *43# ثم اتصال لتفعيلها. بمجرد تفعيلها، ستسمع نغمة خفيفة إذا اتصل بك شخص آخر وأنت تتحدث، ويمكنك التنقل بين المكالمتين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je installer mon propre serveur DNS (Pi-hole) avec votre modem ?",
+    "output": "Oui, c'est une excellente pratique. Vous devez entrer l'adresse IP de votre Pi-hole dans les paramètres DHCP du modem (DNS Primaire). Cela permettra de bloquer les publicités au niveau du réseau pour tous vos appareils connectés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm getting 'Error 503 Service Unavailable' only on your customer portal. Why?",
+    "output": "Error 503 means our server is temporarily overloaded or down for maintenance. It's usually fixed within an hour. In the meantime, you can try using the mobile app or USSD codes (*100#) for basic tasks like checking your balance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر لي شبكة الـ 5GHz في لابتوب قديم نوعاً ما؟",
+    "output": "اللابتوبات القديمة تحتوي على بطاقات شبكة تدعم تردد 2.4 جيجا فقط (بمعيار 802.11n). للاستفادة من الـ 5GHz، يمكنك شراء 'لاقط واي فاي USB' (Wi-Fi Dongle) يدعم معيار AC أو AX وتركيبه في اللابتوب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est éligible au VDSL2 ?",
+    "output": "Le VDSL2 nécessite d'être à moins de 1200 mètres du central (MSAN). Vous pouvez vérifier cela via notre test d'éligibilité en ligne ou en agence. Si vous avez déjà l'ADSL, vérifiez votre atténuation : si elle est inférieure à 20dB, le VDSL fonctionnera très bien.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 8080' for a web proxy? Is it monitored?",
+    "output": "Port 8080 is open and commonly used for secondary web services. We do not monitor the content of your traffic, but keep in mind that using unencrypted proxies is insecure. It's better to use an SSH tunnel or a proper VPN.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إيقاف خدمة 'رنتي' (نغمة الانتظار) التي تخصم من رصيدي؟",
+    "output": "لإلغاء خدمة رنتي، أرسل كلمة 'إلغاء' أو 'STOP' في رسالة نصية للرقم المخصص للخدمة (مثلاً 600)، أو اطلب الكود *163# واتبع التعليمات لإيقاف الاشتراك فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux changer ma Box ADSL contre une Box Fibre si je déménage ?",
+    "output": "Absolument. Lors de votre demande de déménagement, si votre nouvelle adresse est couverte par la fibre, nous procéderons à une résiliation de l'ADSL et à une nouvelle installation fibre avec un modem adapté.",
+    "lang": "fr"
+  }
+]

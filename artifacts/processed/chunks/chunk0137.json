@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "My data is incredibly slow, but I have full bars.",
+    "output": "Full bars indicate a strong connection to the tower, but the tower itself might be congested with too many users right now. Also, check if you've exceeded your monthly premium data cap, which triggers deprioritization.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I paid my bill yesterday, why is my service still suspended?",
+    "output": "I apologize for the delay! If you paid via your bank account, processing can take up to 48 hours. However, since you have the receipt, I will manually restore your service right now.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I change my billing due date?",
+    "output": "Yes, we can adjust your billing cycle to better align with your payday. Just note that your next bill will be prorated to reflect the shift in dates. What date works best for you?",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is there a $35 activation fee on my first bill?",
+    "output": "The activation fee is a standard one-time charge that covers the administrative cost of provisioning your new line on our network. However, since you set up service online, I can issue a credit for half of that fee.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I dispute a movie rental on my bill?",
+    "output": "I can certainly look into that. If a VOD movie was purchased accidentally by a child, I can refund it for you this time. I also recommend setting up a Purchase PIN on your TV box to prevent this in the future.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you offer discounts for seniors or military?",
+    "output": "We do! We proudly offer a 15% discount on monthly plans for active military, veterans, and seniors over 65. You just need to upload a valid ID through your online portal to apply it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to cancel my account. How do I do that?",
+    "output": "I'm sorry to see you go. To process a full cancellation, I'll need to transfer you to our Retention team who will close the account and generate the return labels for your equipment.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I put the account in my spouse's name?",
+    "output": "Yes, this is called a Transfer of Billing Responsibility. You can initiate this from your account dashboard. Your spouse will receive an email to accept the transfer and run a quick credit check.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What happens to my service if I file for bankruptcy?",
+    "output": "I'm sorry you're going through a tough time. If you provide us with your bankruptcy case number, we will freeze any collections activity and work with you to keep your essential services active.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why was I charged a late fee? I was only one day late.",
+    "output": "Our system automatically generates a late fee at midnight on the due date. I know life happens, so as a one-time courtesy for a loyal customer, I have waived that fee for you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How can I check how much I owe?",
+    "output": "You can quickly check your balance by dialing *225# from your mobile phone, by logging into our app, or simply by asking me right now. Would you like me to pull up your current balance?",
+    "lang": "en"
+  },
+  {
+    "instruction": "My fiber internet was just installed but the router has a red light.",
+    "output": "Let's fix that! Sometimes the technician provisions the wrong serial number. Please read me the MAC address on the back of your router so I can sync it with our network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What's the difference between a modem and an ONT?",
+    "output": "Great question! A modem translates electrical signals from copper cable lines. An ONT (Optical Network Terminal) translates light pulses from fiber optic lines into electrical internet for your router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My dog chewed the yellow fiber cable, what do I do?",
+    "output": "Oh no! Please don't look directly into the broken cable as the laser can harm your eyes. I'll need to dispatch a technician to splice or replace that fiber line. Let's find a time that works for you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use a third-party router with your fiber service?",
+    "output": "Yes, you can plug your own router directly into the ONT's Ethernet port. You'll just need to configure your router's WAN settings to use DHCP or PPPoE depending on your region.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my upload speed faster than my download speed?",
+    "output": "That's quite rare! It usually means there is heavy local congestion on the download frequencies in your neighborhood, while the upload frequencies are free. I'll flag your local node for a health check.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I have 1 Gig internet, but my PS5 only gets 400 Mbps.",
+    "output": "Sony's PlayStation Network servers often cap individual download speeds to manage their global server load. Even with a 1 Gig connection, you are limited by how fast Sony's servers will send you the file.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does 'IPv6 enabled' mean for my connection?",
+    "output": "IPv6 is the latest internet protocol. Enabling it means your devices get direct, unique addresses rather than sharing one via NAT. This can slightly improve latency in some modern games and apps.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My neighbor is stealing my Wi-Fi, how do I kick them off?",
+    "output": "That's frustrating! The best way to secure your network is to change your Wi-Fi password immediately and switch the security protocol to WPA3. This will instantly disconnect all unauthorized devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do weather conditions affect my satellite internet?",
+    "output": "Yes, satellite internet is susceptible to 'rain fade'. Heavy rain or snow can physically block the radio signals traveling between your dish and the satellite in orbit, causing temporary slowdowns or drops.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I bury the outdoor internet cable myself?",
+    "output": "We prefer you let our teams handle it to ensure it's buried at the correct depth according to city codes and marked properly. We provide this service for free shortly after your installation.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My TV box says 'No Signal'.",
+    "output": "This usually means your TV is on the wrong input. Use your original TV remote (not our cable remote) and press the 'Input' or 'Source' button until you see our welcome screen on HDMI 1 or 2.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I program my cable remote to control my TV volume?",
+    "output": "It's easy! Hold the 'Setup' button until the light turns green, then enter the 4-digit manufacturer code for your TV brand found in our manual. Then test the volume.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is the picture on my sports channels pixelated?",
+    "output": "Pixelation or 'macroblocking' usually indicates a weak signal reaching the box. Make sure the coax cable is screwed on tightly. If it persists, the cable might be degraded and need replacing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I watch my DVR recordings on my phone?",
+    "output": "Yes! If you have our cloud DVR service, you can download our TV app, log in, and stream all your recorded shows from anywhere with an internet connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What happened to my local news channel?",
+    "output": "If a local channel is missing, it means our contract with the broadcaster has expired and they pulled their feed while we negotiate new rates. We are fighting to get it back for you without raising your bill.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I turn on subtitles for the deaf?",
+    "output": "You can enable Closed Captioning (CC) quickly by pressing the 'Down' arrow on your remote while watching a show, navigating to the CC icon, and pressing OK.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is 4K content available on your TV service?",
+    "output": "Yes! We offer a dedicated 4K channel for select live sports, and many VOD movies are in 4K. You just need our latest set-top box and a compatible 4K television.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is there an audio delay when I watch movies?",
+    "output": "Audio sync issues often happen if you use an external soundbar. Go into your TV box settings under 'Audio' and look for the 'Lip Sync' or 'Audio Delay' slider to manually adjust the timing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I block adult channels from showing in the guide?",
+    "output": "Absolutely. Go to Settings > Parental Controls. Create a 4-digit PIN, and you can hide adult titles from the guide entirely, and require the PIN to watch anything rated TV-MA or R.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الإنترنت' في شريحة ثانية (Multi-SIM).",
+    "output": "يمكنك طلب شريحة 'Multi-SIM' من الوكالة التجارية لتعمل بنفس باقة بياناتك الأساسية. هي مثالية لاستخدامها في 'تابلت' أو مودم متنقل دون الحاجة لدفع اشتراكين منفصلين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon adresse IP en redémarrant ma box ?",
+    "output": "Oui, dans la plupart des cas, éteindre votre box pendant 5 minutes suffit pour que le réseau vous attribue une nouvelle adresse IP dynamique au redémarrage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 5900' for VNC Remote Desktop? Is it secure?",
+    "output": "Port 5900 is open. However, VNC is not encrypted by default. We strongly recommend setting up an 'SSH Tunnel' or using a VPN to wrap your VNC traffic, otherwise someone could see your screen as you work.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'خطأ في بطاقة SIM' بشكل مفاجئ؟",
+    "output": "قد يكون هناك غبار على الشريحة أو تحركت من مكانها. جرب إخراجها ومسحها برفق وإعادتها. إذا تكرر الأمر، فربما الشريحة قديمة وبدأت تتلف؛ يمكنك استبدالها بنفس الرقم في الوكالة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est compatible Wi-Fi 6 ?",
+    "output": "Vérifiez l'étiquette sous le modem. Si vous voyez '802.11ax' ou le logo 'Wi-Fi 6', vous avez la dernière technologie. Sinon, vous êtes probablement en Wi-Fi 5 (802.11ac), ce qui reste très performant pour la plupart des usages.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'High Ping' only in Valorant or League of Legends?",
+    "output": "Check if your PC is using a VPN, as this adds extra hops to the game server. Also, try disabling 'IPV6' in your network card settings; some game servers struggle with IPV6 routing and work much better on IPV4.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة إنترنت' عبر الكود *100#.",
+    "output": "اطلب *100# واتبع القائمة: اختر 'إنترنت' ثم 'الباقات الشهرية' (أو اليومية). اختر الحجم الذي يناسبك وأكد العملية. تأكد من وجود رصيد كافٍ قبل البدء، وستصلك رسالة تأكيد فورية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Splitter' HDMI pour ma Box TV ?",
+    "output": "Oui, un splitter HDMI fonctionne très bien si vous voulez afficher l'image de votre décodeur sur deux écrans en même temps (par exemple dans le salon et la cuisine). Vous verrez par contre la même chaîne sur les deux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 5060' for a custom SIP/VoIP phone?",
+    "output": "Yes, but be careful. Many of our modems use Port 5060 for their internal landline service. If you have a problem, try using Port 5061 or 5070 for your custom phone to avoid any internal conflict with the modem.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع 'شحن' بطاقة التعبئة عبر الكاميرا في التطبيق؟",
+    "output": "تأكد من وجود إضاءة جيدة وأن الأرقام واضحة وغير مخدوشة. إذا لم ينجح الأمر، يمكنك دائماً إدخال الأرقام يدوياً عبر الكود *101* [الرقم] # وسيعمل الشحن فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma connexion est bridée par mon antivirus ?",
+    "output": "Désactivez temporairement la fonction 'Analyse du trafic Web' ou 'Web Shield' de votre antivirus et refaites un test de vitesse. Certains antivirus ralentissent le chargement des pages car ils scannent chaque kilo-octet de données.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'DNS_PROBE_FINISHED_BAD_CONFIG' on Android?",
+    "output": "This usually means your 'Private DNS' settings are wrong. Go to Settings > Network > Private DNS and set it to 'Automatic' or 'Off'. If you had a custom provider like AdGuard and their server is down, your internet will stop working.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الإنترنت' في لابتوب عبر وصلة USB من الهاتف.",
+    "output": "هذه تسمى 'USB Tethering'. صل هاتفك باللابتوب عبر الكابل، اذهب لإعدادات الهاتف > نقطة الاتصال والتوصيل > فعل 'ربط USB'. سيظهر الإنترنت في اللابتوب وكأنه موصول بكابل شبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon adresse mail de contact pour mes factures ?",
+    "output": "Oui, vous pouvez le faire directement dans votre Espace Client sur notre site web ou via l'application. Une fois modifiée, vous recevrez vos prochaines factures PDF directement sur votre nouvelle adresse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 8888' for my development server? Is it open?",
+    "output": "Port 8888 is open and very common for Python, Node.js, or Java development servers. It's unrestricted on our network, so you can share your work-in-progress projects with your colleagues easily.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يختفي 'رصيد الإنترنت' بسرعة عند مشاهدة 'ستوري' انستغرام؟",
+    "output": "الانستغرام يقوم بتحميل الفيديوهات مسبقاً بجودة عالية. اذهب لإعدادات انستغرام > الحساب > استخدام بيانات الخلوي > وفعل 'استخدام بيانات أقل'. سيوفر لك هذا الكثير من الميغابايتات!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne fixe est sur écoute ?",
+    "output": "C'est un mythe urbain ! Les bruits de fond ou les échos sont presque toujours dus à de l'humidité dans les câbles ou à un filtre ADSL défectueux. Changez votre filtre et si le bruit persiste, appelez-nous pour un nettoyage de ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Could not communicate with your Google Home'?",
+    "output": "Ensure your phone and Google Home are on the same Wi-Fi frequency (both on 2.4GHz or both on 5GHz). Also, check if 'Local Network Access' is enabled for the Google Home app in your phone's privacy settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة إنترنت' إضافية قبل انتهاء الشهر.",
+    "output": "إذا نفدت بياناتك، يمكنك تفعيل باقة 'Top-up' صغيرة لتكمل بها الشهر. اطلب *100# واختر 'باقات إضافية'. سيتم تفعيلها فوراً دون أن تفقد تاريخ تجديد باقتك الأساسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Routeur Gaming' derrière votre modem ?",
+    "output": "Absolument. Un routeur gaming vous donnera plus de contrôle sur la priorité du trafic (QoS). Pour un résultat optimal, branchez-le sur le port LAN 1 de notre modem et mettez-le en DMZ.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 25' to send emails from my own mail server?",
+    "output": "Port 25 is often restricted to prevent spam. We recommend using Port 587 (Submission) or Port 465 (SMTPS) for sending emails. They are more secure and are not blocked by modern network security policies.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع 'تحويل' رصيد المكالمات لشخص آخر؟",
+    "output": "خدمة 'سلكني' تسمح بتحويل الرصيد. اطلب الكود *610# واتبع التعليمات. ستحتاج لإدخال رقم المستلم والمبلغ ورقمك السري (الافتراضي هو 0000 إذا لم تقم بتغييره).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est en mode 'Pont' (Bridge) ?",
+    "output": "En mode Bridge, votre modem ne diffuse plus de Wi-Fi et vous ne pouvez plus accéder à 192.168.1.1 sans un reset. C'est votre propre routeur qui prend alors l'adresse IP publique directement. C'est réservé aux utilisateurs avancés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Connected, no internet' only on Windows Laptop?",
+    "output": "Go to Device Manager, find your Wi-Fi adapter, right-click and 'Uninstall device'. Restart your laptop. Windows will automatically reinstall the driver on reboot, which fixes 90% of local configuration errors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على 'نسخة' من عقد اشتراكي.",
+    "output": "يمكنك تحميل نسخة رقمية من عقدك عبر 'فضاء الزبون' في موقعنا الرسمي. إذا كنت تريد نسخة ورقية مصدق عليها، يجب زيارة الوكالة التجارية التي فتحت فيها الخط ومعك بطاقة هويتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I just got the new 2.5Gbps fiber modem. Why is my PC still showing a 1Gbps limit in the network settings?",
+    "output": "To hit 2.5Gbps, you need the 'Holy Trinity' of hardware: a Cat6 or Cat6a cable, a 2.5GbE network card in your PC, and you must be plugged into the specific 'LAN1/2.5G' port on the modem. If any link in that chain is 1Gbps, the whole connection will throttle down to 1000Mbps.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط 'كاميرا مراقبة' ذكية مباشرة عبر منفذ USB الموجود في المودم؟",
+    "output": "منفذ USB في المودم مخصص عادةً لمشاركة الملفات (Samba/DLNA) أو طابعات الشبكة. لتشغيل كاميرا المراقبة، يجب وصلها بالواي فاي أو بكابل LAN، واستخدام شاحنها الخاص للطاقة لأن منفذ المودم لا يوفر طاقة كافية لتشغيل الكاميرات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que l'option 'WPA3' est vraiment nécessaire pour mon Wi-Fi domestique ?",
+    "output": "Le WPA3 est beaucoup plus sécurisé contre les attaques par 'brute-force'. Si tous vos appareils sont récents (post-2020), activez-le. Sinon, utilisez le mode 'WPA2/WPA3 Mixed' pour ne pas bloquer vos anciens gadgets tout en protégeant les nouveaux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm travelling to the UK for a week. Can I use my local data there?",
+    "output": "By default, no. You'll need to activate a 'Roaming Pass' via the app before you leave. Without it, you'll be charged international rates which are quite steep. Pro tip: keep 'Data Roaming' OFF until your pass is confirmed via SMS.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المودم 'تغيير كلمة السر' في كل مرة أدخل فيها للإعدادات؟",
+    "output": "هذا إجراء أمني لحمايتك. المودم يكتشف أنك لا تزال تستخدم كلمة السر الافتراضية المكتوبة خلف الجهاز، وهي سهلة الاختراق. بمجرد اختيار كلمة سر خاصة بك وحفظها، ستتوقف هذه الرسالة عن الظهور.",
+    "lang": "ar"
+  }
+]

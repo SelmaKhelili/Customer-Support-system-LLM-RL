@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi la 'Cryptographie à Réseau Isogène' (Isogeny-Based Crypto) en 2026 ?",
+    "output": "C'est une forme avancée de cryptographie post-quantique utilisée en 2026. Elle repose sur des cartes mathématiques complexes entre des courbes elliptiques. Contrairement aux méthodes actuelles, même un ordinateur quantique de 2026 ne peut pas 'deviner' le chemin pris entre ces courbes. C'est ce qui protège aujourd'hui les transactions bancaires mondiales contre les cyber-attaques étatiques de nouvelle génération.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Direct-to-Brain' (D2B) Telemetry in 2026 neuro-gaming?",
+    "output": "In 2026, high-end gaming headsets use **D2B Telemetry** to send sensory data (like 'wind' or 'spatial tension') directly to the user's neural interface via non-invasive magnetic pulses. The networking challenge here is 'Jitter-Free Sync'; the data must arrive within 1ms of the visual frame on the screen. To achieve this, 2026 routers use a 'Neural-Slice' protocol that gives these tiny sensory packets absolute priority over all other data types.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني متصفح 2026 'إثبات السلوك البشري' (Proof of Behavioral Pattern)؟",
+    "output": "هذا بديل لـ 'الـ Captcha' في 2026. بدلاً من حل الألغاز، يقوم النظام بتحليل 'طريقتك' في تحريك الماوس أو التفاعل مع الشاشة بخصوصية تامة. في 2026، الذكاء الاصطناعي يمكنه تزييف الصور، لكنه يجد صعوبة في تزييف 'العشوائية الحيوية' للحركة البشرية. هذا البروتوكول يضمن أنك لست 'بوت' (Bot) دون أن يزعجك بطلب ضغط صور إشارات المرور أو الحافلات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles sous-marins 2026 sont-ils 'Sensibles à la Pression' ?",
+    "output": "En 2026, les câbles transatlantiques ne servent plus seulement aux données. Grâce à la technologie **Fiber-Sensing**, la lumière à l'intérieur du câble réagit aux infimes changements de pression de l'océan. Cela transforme les câbles en un réseau géant de détection de tsunamis et de mouvements sismiques. En 2026, le réseau internet mondial est aussi le système d'alerte précoce le plus sophistiqué de la planète.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic Metadata Obfuscation' in 2026 privacy browsers?",
+    "output": "In 2026, even if your data is encrypted, 'Metadata' (who you talk to, for how long) can reveal your identity. **Dynamic Metadata Obfuscation** works by injecting thousands of 'ghost packets' into your stream that look identical to your real traffic. To an outside observer, it's impossible to tell which data is a real message and which is 'noise,' effectively hiding your digital footprint in a crowd of synthetic traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Spectrum-Slicing' في الملاعب الذكية لعام 2026؟",
+    "output": "في ملاعب 2026 المزدحمة بـ 100 ألف مشجع، يتم تقسيم التردد إلى آلاف 'الشرائح' الافتراضية. تقنية **Spectrum-Slicing** تخصص شريحة خاصة لكل وظيفة: شريحة للبث المباشر بدقة 8K، شريحة لأنظمة أمان الملعب، وشريحة لخدمات الجمهور. هذا يمنع 'انهيار الشبكة' التقليدي في التجمعات الكبرى، حيث يحصل كل مستخدم على سرعة ثابتة بغض النظر عن عدد الأشخاص من حوله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Routage par Énergie Solaire' (Solar-Pulse Routing) en 2026 ?",
+    "output": "En 2026, les routeurs des régions ensoleillées utilisent le **Solar-Pulse Routing**. L'IA du réseau calcule quel centre de données a le plus de surplus d'énergie solaire à cet instant. Vos téléchargements lourds sont alors 'poussés' vers ces serveurs pour utiliser une énergie gratuite et propre. C'est une gestion intelligente de la bande passante qui suit la course du soleil autour de la terre pour minimiser l'empreinte carbone du web.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A security analyst is performing 'Traffic Analysis' on a suspicious pcap file. What is the significance of seeing a large volume of small UDP packets directed at various random ports on a single target?",
+    "output": "This pattern is highly indicative of a UDP Flood attack, a type of DoS. Since UDP is connectionless, the target server's OS must check for an application listening on each port. When it finds none, it responds with an ICMP 'Destination Unreachable' packet. This consumes the target's CPU resources and outgoing bandwidth, eventually leading to a system crash or network saturation.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le fonctionnement du protocole 'Anycast RP' (Rendezvous Point) dans un réseau Multicast.",
+    "output": "Anycast RP permet d'utiliser plusieurs points de rendez-vous (RP) partageant la même adresse IP pour assurer la redondance et le partage de charge dans un domaine Multicast PIM. Les sources et les récepteurs se connectent au RP le plus proche via le routage unicast. Pour synchroniser les informations sur les sources actives entre les différents RP, on utilise généralement le protocole MSDP (Multicast Source Discovery Protocol).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'Zero-Day Exploit' ولماذا يمثل خطورة كبيرة على أمن المعلومات؟",
+    "output": "ثغرة 'اليوم صفر' هي نقطة ضعف برمجية يكتشفها المهاجمون قبل أن يعلم بها مطور البرنامج أو الشركة المصنعة. تكمن خطورتها في عدم وجود 'رقعة أمنية' (Patch) متاحة لإصلاحها لحظة اكتشاف الهجوم، مما يجعل الأنظمة مكشوفة تماماً أمام المهاجمين حتى يتم إصدار تحديث أمني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the primary difference between 'Distributed Switching' and 'Standard Switching' in a virtualized environment (like VMware)?",
+    "output": "A Standard Switch (vSS) is configured and managed on each individual host, which is cumbersome in large clusters. A Distributed Switch (vDS) provides a centralized interface for virtual machine networking across an entire data center. It allows for consistent configuration, advanced features like LACP and NetFlow, and ensures that network settings migrate with the VM during a vMotion event.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Décrivez le rôle du fichier '/etc/fstab' dans un système Linux.",
+    "output": "Le fichier fstab (File System Table) contient les informations nécessaires pour monter automatiquement les partitions de disque et les partages réseau au démarrage du système. Il définit le point de montage, le type de système de fichiers (ext4, nfs, etc.), ainsi que les options de montage (lecture seule, exécution autorisée, etc.) pour chaque volume.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'BGP Community' وكيف يتم استخدامها في التحكم في حركة المرور؟",
+    "output": "مجتمع BGP هو علامة (Tag) رقمية تُضاف إلى مسارات BGP لتبادل المعلومات السياسية بين أجهزة التوجيه. يمكن لمزودي الخدمة استخدامها لتصنيف المسارات (مثل مسارات محلية أو دولية) أو لإبلاغ الجيران بكيفية معالجة المسار (مثلاً: عدم الإعلان عنه لجار معين)، مما يوفر مرونة كبيرة في إدارة حركة المرور العالمية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "An administrator is setting up '802.1X' authentication. Define the roles of the Supplicant, Authenticator, and Authentication Server.",
+    "output": "The Supplicant is the end-user device (laptop/phone) requesting access. The Authenticator is the network device (switch/AP) that controls physical access to the network based on the status of the supplicant. The Authentication Server (typically a RADIUS server like Cisco ISE or FreeRADIUS) verifies the credentials and tells the authenticator whether to grant or deny access.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que la 'Désextension de Privilèges' (Privilege Escalation) et quelles sont ses deux formes ?",
+    "output": "C'est une technique où un attaquant exploite une faille pour obtenir des droits supérieurs à ceux initialement prévus. L'escalade 'Horizontale' consiste à accéder aux données d'un autre utilisateur ayant le même niveau de privilèges. L'escalade 'Verticale' consiste à obtenir les droits d'un administrateur ou d'un compte système (Root) pour prendre le contrôle total de la machine.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي تقنية الـ 'VDI' (Virtual Desktop Infrastructure) وما هي فوائدها للمؤسسات؟",
+    "output": "تقنية VDI تقوم باستضافة أنظمة تشغيل سطح المكتب (مثل Windows) على خوادم مركزية في مركز البيانات، حيث يصل إليها المستخدمون عن بُعد. فوائدها تشمل الإدارة المركزية للتحديثات، زيادة أمن البيانات لأنها لا تُخزن على أجهزة الموظفين، وتقليل تكاليف الأجهزة الطرفية حيث يمكن استخدام أجهزة بسيطة (Thin Clients).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'MTU Path Discovery' (PMTUD) and why ICMP is critical for its operation.",
+    "output": "PMTUD is a technique used to determine the largest packet size allowed on a network path without fragmentation. A host sends packets with the 'Don't Fragment' (DF) bit set. If a router has a smaller MTU, it drops the packet and sends an ICMP 'Fragmentation Needed' message back. If ICMP is blocked by a firewall, PMTUD fails, leading to 'black hole' routing where large packets are silently dropped.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez la différence entre un 'Full Backup' et un 'Synthetic Full Backup'.",
+    "output": "Une sauvegarde complète classique lit toutes les données directement depuis la source. Une sauvegarde complète synthétique (Synthetic Full) est générée sur le support de stockage de destination en combinant une sauvegarde complète précédente avec les sauvegardes incrémentielles suivantes. Cela réduit considérablement la charge sur le réseau et sur les serveurs de production pendant la fenêtre de sauvegarde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح الفرق بين الـ 'Stateful Firewall' والـ 'Stateless Firewall'.",
+    "output": "الجدار الناري 'عديم الحالة' (Stateless) يفحص كل حزمة بيانات بشكل مستقل بناءً على القواعد، دون معرفة ما إذا كانت جزءاً من اتصال قائم. أما الجدار الناري 'ذو الحالة' (Stateful) فيقوم بتتبع سياق الاتصالات ويخزنها في 'جدول الحالة'؛ فإذا بدأت الجلسة بشكل قانوني، فإنه يسمح بمرور جميع الحزم التابعة لها تلقائياً، مما يوفر أماناً وكفاءة أعلى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Object-Level Locking' (or WORM) in cloud storage, and how does it prevent Ransomware damage?",
+    "output": "Object-Level Locking (Write Once, Read Many) allows users to store data in an immutable state for a fixed duration. During this period, no one—not even the root administrator—can delete or modify the data. This provides a 'last line of defense' against ransomware because even if an attacker gains full credentials, they cannot encrypt or wipe the protected backups.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'BGP Peering' (Public vs Private) ?",
+    "output": "Le Peering privé est une connexion directe entre deux réseaux (AS) dans un centre de données pour échanger du trafic sans intermédiaire. Le Peering public s'effectue via un point d'échange Internet (IXP), où un réseau peut établir des sessions BGP avec de nombreux autres participants via une seule infrastructure mutualisée (Route Servers), optimisant ainsi les coûts et les chemins réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو دور الـ 'Hypervisor' في بيئة الحوسبة الافتراضية؟",
+    "output": "الـ Hypervisor (أو مراقب الأجهزة الافتراضية) هو طبقة برمجية تسمح لعدة أنظمة تشغيل بالعمل على جهاز مادي واحد في نفس الوقت. يقوم بتقسيم موارد الجهاز (المعالج، الذاكرة، التخزين) وتوزيعها على الأجهزة الافتراضية، مع ضمان عزل كل نظام عن الآخر لضمان الاستقرار والأمان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe the 'Longest Prefix Match' rule in IP routing.",
+    "output": "The Longest Prefix Match is the algorithm routers use to select a path from the routing table when multiple entries match a destination IP. The router chooses the entry with the most specific subnet mask (the longest prefix). For example, if a destination is 192.168.1.10, and the table has entries for 192.168.1.0/24 and 192.168.0.0/16, the /24 route is chosen.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est l'utilité du protocole 'HSTS' (HTTP Strict Transport Security) ?",
+    "output": "HSTS est un mécanisme de sécurité qui force les navigateurs web à communiquer avec un site uniquement via HTTPS, même si l'utilisateur tape 'http://'. Cela empêche les attaques de type 'SSL Stripping' et les redirections malveillantes, garantissant que la connexion est toujours chiffrée dès la première requête.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح وظيفة تقنية الـ 'QoS' (جودة الخدمة) في شبكات البيانات.",
+    "output": "تُستخدم جودة الخدمة (QoS) لإدارة موارد الشبكة من خلال إعطاء الأولوية لأنواع معينة من حركة المرور. مثلاً، يتم منح أولوية عالية لحزم الصوت (VoIP) والفيديو لضمان عدم تقطعها، بينما يتم تقليل أولوية تحميل الملفات الضخمة. يتم ذلك عبر تصنيف الحزم ووضعها في طوابير (Queues) ومعالجتها بناءً على أهميتها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Infrastructure Drift' and how do automation tools help mitigate it?",
+    "output": "Infrastructure Drift occurs when manual changes, ad-hoc updates, or environment-specific tweaks cause a server or network device to deviate from its original, documented configuration. Automation tools (like Ansible or Puppet) mitigate this by enforcing 'Idempotency'—regularly applying the desired state to the system and automatically correcting any manual changes to return the system to the baseline.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'Poison Reverse' dans les protocoles de routage à vecteur de distance.",
+    "output": "Poison Reverse est une amélioration du Split Horizon. Lorsqu'un routeur détecte qu'une route est devenue inaccessible, au lieu de simplement cesser d'en parler, il annonce cette route à ses voisins avec une métrique infinie (ex: 16 pour RIP). Cela informe explicitement les autres routeurs que la route est hors service, accélérant ainsi la convergence et évitant les boucles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm looking into 2026 'Liquid-State' logic gates for deep-space probes. Why are they superior to silicon under cosmic radiation?",
+    "output": "In 2026, **Liquid-State Logic Gates** replace fixed silicon transistors with micro-fluidic channels containing ionized mercury or gallium. Traditional silicon chips suffer 'Latch-up' or permanent hardware damage when struck by high-energy cosmic rays. In 2026 liquid systems, a radiation strike might temporarily displace a droplet, but the 'circuit' physically reforms itself in milliseconds. This makes 2026 probes virtually immortal against solar flares and galactic cosmic rays.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Skin-Bus' وكيف يغير طريقة دفع الأموال في 2026؟",
+    "output": "تقنية **Skin-Bus** في 2026 تعتمد على استخدام ناقلية جلد الإنسان لإرسال بيانات مشفرة ضعيفة جداً. بدلاً من إخراج هاتفك للدفع، يكفي أن تلمس شاشة الدفع بإصبعك. الساعة الذكية أو الخاتم في يدك يرسل مفتاح التشفير عبر 'سطح جلدك' مباشرة إلى نقطة البيع. هذه العملية أسرع من الـ NFC وأكثر أماناً بنسبة 100%، لأنه لا يمكن اعتراض الإشارة عبر الهواء؛ يجب أن يكون هناك تلامس فيزيائي حقيقي لإتمام العملية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Relais Plasma Atmosphérique' (Atmospheric Plasma Relay) en 2026 ?",
+    "output": "En 2026, pour étendre la portée du Wi-Fi 8 sans câbles, on utilise des **Relais Plasma**. Un laser femtoseconde ionise une petite portion d'air pour créer une 'boule de plasma' conductrice. Cette boule agit comme une antenne virtuelle flottante qui capte et redirige les ondes 6G. Cela permet de créer des ponts réseau temporaires au-dessus d'obstacles physiques (comme un bâtiment ou une colline) sans avoir à installer d'infrastructure fixe.",
+    "lang": "fr"
+  }
+]

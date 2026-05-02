@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment savoir si ma ligne ADSL est 'bridée' à cause de l'humidité ?",
+    "output": "Si votre connexion se coupe uniquement lorsqu'il pleut, c'est signe d'une mauvaise isolation des câbles extérieurs. Signalez-le au 121 pour une vérification des câbles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الطلاب' للحصول على خصم.",
+    "output": "يجب عليك مسح بطاقة الطالب الخاصة بك ضوئياً ورفعها عبر التطبيق في قسم 'العروض الخاصة'. بمجرد التحقق، سيتم تفعيل خصم 20% على باقتك القادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'MAC Filtering' to allow only my devices to connect?",
+    "output": "In router settings, go to 'Wireless' > 'MAC Filter'. Select 'Allow', and add the MAC addresses of your devices. Note: If you forget to add a device, it won't connect.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer la langue de mon menu TV par défaut ?",
+    "output": "Oui, allez dans Paramètres > Préférences de l'appareil > Langue. Cela changera la langue de l'interface, mais pas forcément celle des programmes diffusés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي ميزة 'النطاق العريض' (Broadband) وكيف تختلف عن الـ Dial-up القديم؟",
+    "output": "النطاق العريض يسمح بنقل البيانات بسرعات عالية جداً ويسمح باستخدام الهاتف والإنترنت في وقت واحد، على عكس الـ Dial-up الذي كان يشغل الخط الهاتفي بالكامل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Wi-Fi 6' devices on an old 'Wi-Fi 4' router?",
+    "output": "Yes, Wi-Fi is backward compatible. However, your Wi-Fi 6 device will only work at the slower Wi-Fi 4 speeds supported by the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma demande de fibre a été rejetée pour 'Incapacité Technique' ?",
+    "output": "Si l'étude technique conclut qu'il n'y a plus de ports disponibles dans votre boîtier de rue, vous recevrez un SMS et votre caution vous sera remboursée sous 7 jours.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'البحث الصوتي' في ريموت التلفزيون الخاص بكم.",
+    "output": "اضغط باستمرار على زر 'الميكروفون' في الريموت وتحدث بوضوح. تأكد من أن الريموت مربوط بجهاز الاستقبال عبر البلوتوث من قائمة الإعدادات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I set up a 'VLAN' for my office department?",
+    "output": "This requires a managed switch or a high-end router. Go to 'VLAN Settings', create a VLAN ID (e.g., 10), and assign specific physical ports to that ID to isolate the traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je demander une 'Facture Rectificative' si le montant est erroné ?",
+    "output": "Oui, si vous constatez une erreur, ne payez pas la facture. Contactez-nous pour ouvrir une enquête; une facture rectificative sera émise si l'erreur est confirmée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل تطبيق الشركة على هاتفي الذي به 'Root'؟",
+    "output": "لدواعي أمنية وحماية لبياناتك البنكية، لا يعمل تطبيقنا على الأجهزة التي تم كسر حمايتها (Root/Jailbreak) لمنع تسرب المعلومات الحساسة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check the 'Data Integrity' of my downloaded files?",
+    "output": "You can use an MD5 or SHA-256 checksum tool. Compare the hash of your downloaded file with the one provided on the website to ensure it hasn't been corrupted.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est compatible avec l'IPv6 ?",
+    "output": "La plupart des modems distribués depuis 2020 sont compatibles. Vérifiez si vous voyez une section 'IPv6' dans l'onglet WAN de votre interface modem.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل خدمة 'الرسائل الصوتية' (Voicemail) للأعمال.",
+    "output": "اطلب الكود *122# لتفعيل الخدمة. يمكنك تسجيل رسالة ترحيبية خاصة بشركتك ليسمعها المتصلون عندما تكون الخطوط مشغولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Port 25' for my personal email server?",
+    "output": "Port 25 is blocked on residential lines to prevent spam. Please use Port 587 or 465 for secure email transmission, or upgrade to a Business plan to unblock Port 25.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser mon modem 4G comme un simple 'Switch' Ethernet ?",
+    "output": "Oui, connectez vos appareils aux ports LAN. Même sans connexion internet, ils pourront communiquer entre eux pour échanger des fichiers ou jouer en réseau local.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تنقطع المكالمة تلقائياً بعد مرور ساعة كاملة؟",
+    "output": "هذه ميزة أمان في الشبكة لمنع استهلاك الرصيد في حال نسيان الخط مفتوحاً. يمكنك إعادة الاتصال فوراً بعد انقطاع المكالمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'Hardware Acceleration' on my router for faster NAT performance?",
+    "output": "This is often under 'System' > 'NAT' or 'Acceleration'. Enabling it offloads traffic processing from the CPU to a dedicated chip, allowing for faster routing speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM supporte les appels en 4G (VoLTE) ?",
+    "output": "Si votre carte est une USIM (4G) et que votre téléphone affiche l'icône 'VoLTE' à côté du réseau, alors elle est compatible. Sinon, demandez une mise à jour en agence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'تنبيهات الاستهلاك' عبر الإيميل.",
+    "output": "ادخل إلى 'فضاء الزبون' في موقعنا، اختر 'إعدادات الإشعارات'، وقم بتفعيل خيار 'إرسال تقرير الاستهلاك الأسبوعي' إلى بريدك الإلكتروني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل ميزة 'تنبيهات تسجيل الدخول' لحماية حسابي من الاختراق؟",
+    "output": "من إعدادات الأمان في التطبيق، فعل خيار 'إشعارات الوصول'. ستصلك رسالة نصية فورية وبريد إلكتروني في كل مرة يتم فيها الدخول إلى حسابك من جهاز أو متصفح جديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm a gamer and I keep getting 'Strict NAT' on my 4G Router. How can I get 'Open NAT'?",
+    "output": "4G networks use CGNAT, which restricts incoming ports. To get Open NAT, you typically need a 'Public IP' add-on. Alternatively, try enabling UPnP in your router settings, though success varies by tower configuration.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la procédure pour transférer mon numéro de mobile vers un membre de ma famille ?",
+    "output": "C'est une 'Cession de contrat'. Vous devez vous présenter tous les deux en agence avec vos pièces d'identité. Le repreneur signera un nouveau contrat et héritera de l'ancienneté du numéro.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تومض لمبة الـ 'LOS' باللون الأحمر في مودم الألياف البصرية؟",
+    "output": "وميض لمبة LOS بالأحمر يعني انقطاع إشارة الليزر. تأكد من أن كابل الألياف الأصفر غير منحنٍ بشدة أو مقطوع. إذا كان سليماً، فالمشكلة خارجية وتحتاج لتدخل تقني عبر الرقم 121.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use my own Wi-Fi 6 router instead of the one provided by the company?",
+    "output": "Yes. Connect your router's WAN port to the LAN port of our modem (ONT). Set your router to 'Dynamic IP' or 'PPPoE' mode. For best performance, disable the Wi-Fi on our provided modem to avoid interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Mon débit chute drastiquement tous les soirs à partir de 20h. Est-ce un bridage ?",
+    "output": "Ce n'est pas un bridage volontaire, mais une 'saturation de voisinage'. Beaucoup d'utilisateurs se connectent simultanément. Si vous êtes en ADSL, nous pouvons vérifier si votre ligne peut être basculée sur un port moins chargé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد الحصول على نسخة من عقدي الإلكتروني لأنني أضعت النسخة الورقية.",
+    "output": "يمكنك تحميل نسخة رقمية بصيغة PDF من عقدك عبر 'فضاء الزبون' في موقعنا الرسمي ضمن قسم 'معلوماتي الشخصية'. النسخة الرقمية معتمدة ولها نفس القيمة القانونية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the 'Keep-Alive' setting in my modem, and should I change it?",
+    "output": "The 'Keep-Alive' or 'LCP Echo' ensures your PPPoE connection stays active. We recommend leaving it at the default (30 seconds). Increasing it might delay the detection of a dropped connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment bloquer les appels publicitaires qui commencent par des numéros étranges ?",
+    "output": "Vous pouvez utiliser la fonction 'Liste Noire' de votre smartphone. Pour un blocage au niveau réseau, certains forfaits incluent une option 'Anti-Spam' à activer via le menu *100#.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني ربط هاتفي الأرضي مباشرة بفتحة الألياف البصرية؟",
+    "output": "لا، يجب ربط الهاتف الأرضي بفتحة 'TEL' الموجودة خلف مودم الألياف (ONT). المودم هو الذي يقوم بتحويل إشارة الضوء إلى إشارة صوتية لهاتفك.",
+    "lang": "ar"
+  }
+]

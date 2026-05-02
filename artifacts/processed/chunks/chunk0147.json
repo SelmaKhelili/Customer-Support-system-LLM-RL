@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف يمكنني إلغاء حسابي بالكامل وحذف بياناتي؟",
+    "output": "لإغلاق الحساب كلياً: يجب أولاً إلغاء وتصفية جميع الأرقام والخدمات النشطة عبر زيارة الفرع أو الاتصال بمركز الخدمة. بعد إنهاء الخدمات بـ 30 يوماً، يمكنك إرسال طلب مسح البيانات عبر نموذج الخصوصية في موقعنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هاتفي ضاع، كيف أستخرج شريحة بدل فاقد كشريحة إلكترونية (eSIM)؟",
+    "output": "لاستخراج eSIM بدل فاقد: 1. حمل تطبيقنا على هاتفك الجديد. 2. اختر 'طلب شريحة بدل فاقد'. 3. وثق هويتك وادفع الرسوم. 4. سيتم إرسال QR Code لبريدك الإلكتروني، امسحه بكاميرا الهاتف لتفعيل خطك فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أقوم بنقل الـ eSIM من آيفون قديم إلى آيفون جديد؟",
+    "output": "لنقل الـ eSIM: 1. ضع الهاتفين بالقرب من بعضهما. 2. في الآيفون الجديد، اذهب لـ إعدادات > خلوي > إضافة خط خلوي. 3. اختر 'نقل من آيفون قريب'. 4. اتبع التعليمات على الشاشتين لإتمام النقل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الشريحة العادية (Physical SIM) لا تقرأ في هاتفي.",
+    "output": "لحل مشكلة قراءة الشريحة: 1. أخرج الشريحة وامسح الجزء النحاسي برفق بقطعة قماش جافة. 2. تأكد من وضعها في الاتجاه الصحيح. 3. أعد تشغيل الهاتف. إذا استمرت المشكلة، ستحتاج لاستخراج بدل تالف من أقرب فرع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أغير رمز الـ PIN لشريحتي؟",
+    "output": "لتغيير رمز PIN: 1. في الآيفون: إعدادات > خلوي > PIN الخاص بـ SIM. 2. في الأندرويد: إعدادات > المقاييس الحيوية والحماية > إعدادات قفل بطاقة SIM. 3. أدخل الرمز القديم ثم اختر رمزاً جديداً واحفظه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني استخدام شريحتين (SIM و eSIM) في نفس الوقت؟",
+    "output": "لاستخدام شريحتين: 1. ضع الشريحة العادية وقم بتنزيل الـ eSIM. 2. اذهب لإعدادات الشبكة الخلوية، سترى الخطين. 3. حدد الخط الأساسي للمكالمات والرسائل، والخط المخصص لبيانات الجوال للتبديل بينهما بسلاسة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الرقم التسلسلي لجهازي (IMEI) مطلوب، كيف أجده؟",
+    "output": "لمعرفة رقم IMEI الخاص بجهازك: 1. افتح لوحة مفاتيح الاتصال. 2. اطلب الرمز *#06#. 3. ستظهر شاشة تعرض أرقام الـ IMEI الخاصة بجهازك والـ EID. يمكنك أخذ لقطة شاشة لحفظها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أقوم بفك تشفير الراوتر ليعمل على جميع الشبكات؟",
+    "output": "لفك التشفير بشكل رسمي: 1. تأكد من انتهاء فترة العقد الإلزامي لجهازك. 2. تواصل مع الدعم الفني وزودنا برقم الـ IMEI الخاص بالراوتر. 3. سنرسل لك رمز فك التشفير مع تعليمات إدخاله في صفحة إعدادات الراوتر مجاناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد معرفة إن كان هاتفي يدعم الشحن اللاسلكي أم لا.",
+    "output": "للتحقق من الشحن اللاسلكي: 1. ابحث عن اسم وموديل هاتفك في الإنترنت أو في موقع الشركة المصنعة. 2. ابحث في المواصفات عن ميزة 'Qi Wireless Charging'. إذا كانت مدرجة، فهاتفك يدعم الشحن اللاسلكي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أقوم بتنظيف منافذ الشحن في هاتفي بأمان؟",
+    "output": "لتنظيف المنفذ بأمان: 1. أطفئ الهاتف. 2. استخدم عود أسنان خشبي أو بلاستيكي (تجنب الإبر المعدنية). 3. بلطف شديد، قم بإخراج الغبار والوبر من المنفذ. 4. استخدم هواءً مضغوطاً لإزالة البقايا الدقيقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "شاشة الهاتف لا تستجيب للمس في بعض الزوايا.",
+    "output": "إذا كان اللمس جزئياً: 1. قم بإزالة لاصق الحماية (Screen protector) فقد يكون السبب. 2. نظف الشاشة جيداً. 3. أعد تشغيل الهاتف إجبارياً. إذا استمرت المشكلة، فهذا عطل في الهاردوير (Digitizer) ويحتاج لصيانة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أفعل ميزة حظر المكالمات الاحتيالية من التطبيق؟",
+    "output": "لتفعيل الحظر: 1. افتح التطبيق وانتقل إلى 'خدمات الحماية والأمان'. 2. اختر 'مكافحة الاحتيال' (Scam Block). 3. قم بتشغيل الزر. سيقوم النظام تلقائياً بفلترة وحظر الأرقام المشبوهة قبل أن تصل إليك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "وصلتني رسالة برابط يطلب تحديث بياناتي البنكية باسم شركتكم!",
+    "output": "هذا احتيال واضح (Phishing). 1. لا تضغط على الرابط ولا تدخل أي بيانات. 2. قم بتصوير الشاشة وأرسل الصورة إلى رقم مكافحة الاحتيال الخاص بنا (مثلاً 8000). 3. احذف الرسالة واعمل حظر للرقم المرسل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أخفي رقمي عند الاتصال بشخص ما؟",
+    "output": "لإخفاء هويتك لمكالمة واحدة: 1. افتح تطبيق الهاتف. 2. اطلب الرمز #31# متبوعاً برقم الشخص الذي تريد الاتصال به (مثال: #31#0501234567). 3. اضغط اتصال. سيظهر رقمك كـ 'رقم خاص' (Private Number).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد وضع كلمة مرور للراوتر من الهاكرز، غير كلمة مرور الواي فاي.",
+    "output": "لحماية الراوتر نفسه: 1. ادخل لإعدادات الراوتر (192.168.1.1). 2. اذهب إلى 'إدارة النظام' (System Management) ثم 'كلمة مرور الدخول' (Login Password). 3. أدخل الرمز القديم، ثم أنشئ رمزاً جديداً معقداً واضغط حفظ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني تأمين حسابي في التطبيق بخطوتين (2FA)؟",
+    "output": "لتفعيل التحقق بخطوتين: 1. في التطبيق، اذهب إلى 'الإعدادات' ثم 'الأمان'. 2. اختر 'تفعيل المصادقة الثنائية' (2FA). 3. يمكنك ربطها بتطبيق مصادقة (مثل Google Authenticator) أو تفعيل استلام كود SMS عند كل دخول.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "تأتيني مكالمات دولية برنة واحدة متكررة، ما العمل؟",
+    "output": "هذا نوع من الاحتيال يسمى 'Wangiri' لجبرك على إعادة الاتصال. 1. لا تعاود الاتصال بتلك الأرقام أبداً. 2. قم بحظر الرقم من سجل المكالمات في هاتفك. 3. يمكننا تفعيل ميزة 'حظر الاتصال الدولي الصادر' من طرفنا لمنعك من الاتصال بها بالخطأ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أقوم بتشفير النسخة الاحتياطية لمحادثات الواتساب الخاصة بي؟",
+    "output": "لتشفير النسخة: 1. افتح الواتساب > الإعدادات > الدردشات > نسخ احتياطي للدردشات. 2. اختر 'النسخ الاحتياطي المشفر تماماً بين الطرفين' وقم بتشغيله. 3. قم بإنشاء كلمة مرور قوية واحتفظ بها في مكان آمن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أطفالي يدخلون مواقع غير مناسبة، كيف أحظرها من الراوتر؟",
+    "output": "لحظر المواقع: 1. سجل الدخول لإعدادات الراوتر. 2. اذهب إلى Parental Controls أو Access Control. 3. فعّل الخدمة وأضف الكلمات المفتاحية أو روابط المواقع (URLs) التي تريد حجبها ضمن الـ Blocklist.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أتأكد أن جهازي لم يتم اختراقه عبر البلوتوث؟",
+    "output": "لتعزيز أمان البلوتوث: 1. اجعل هاتفك 'غير مرئي' (Non-discoverable) من إعدادات البلوتوث عندما لا تستخدمه. 2. احذف أي أجهزة مقترنة لا تعرفها. 3. لا تقبل طلبات الاقتران من مصادر مجهولة في الأماكن العامة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أبلغ عن شريحة أجدها مسجلة باسمي ولم أستخرجها؟",
+    "output": "إذا وجدت رقماً مجهولاً باسمك: 1. اتصل بخدمة العملاء أو قم بزيارة الفرع فوراً. 2. اطلب تقديم بلاغ 'اعتراض على رقم' وإلغاءه الفوري. 3. قم بتحديث بصمتك وتغيير رموز المرور لجميع حساباتك لضمان هويتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I log into my router's admin panel?",
+    "output": "To log in: 1. Connect your device to the Wi-Fi. 2. Open a browser and type 192.168.1.1 (or 10.0.0.1) in the address bar. 3. Press Enter. 4. Use the default 'admin' username and password printed on the sticker under the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How can I update my router's firmware?",
+    "output": "To update firmware: 1. Log into your router's web interface. 2. Navigate to 'Administration' or 'System Tools'. 3. Select 'Firmware Update'. 4. Click 'Check for Updates' and then 'Apply'. Do not power off the router during this process.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My Wi-Fi keeps dropping randomly during the day.",
+    "output": "To fix dropping Wi-Fi: 1. Check for physical obstructions around the router. 2. Log into the router settings and change the Wi-Fi channel from 'Auto' to a fixed channel (like 1, 6, or 11 for 2.4GHz) to reduce interference. 3. Save and reboot.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I split my 2.4GHz and 5GHz networks?",
+    "output": "To separate bands: 1. Log into the router's admin page. 2. Go to 'Wireless Settings'. 3. Disable 'Smart Connect' or 'Band Steering'. 4. Assign a unique name (SSID) to the 5GHz network, like 'MyNetwork-5G'. 5. Save changes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I disable WPS on my router for better security?",
+    "output": "To disable WPS: 1. Log into your router's settings. 2. Navigate to 'Wireless' or 'Security' settings. 3. Find the 'WPS' (Wi-Fi Protected Setup) option and toggle it to 'Off' or 'Disabled'. 4. Click Save and Apply.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to reboot my router remotely using the app.",
+    "output": "To reboot remotely: 1. Open our ISP mobile app and log in. 2. Go to the 'Network' or 'Equipment' tab. 3. Select your router from the list of devices. 4. Tap 'Restart Router' and confirm. It will take about 3 minutes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I block a specific device from my Wi-Fi?",
+    "output": "To block a device: 1. Open the router management app. 2. Tap on 'Connected Devices' to see the list. 3. Select the device you want to block. 4. Tap 'Pause Device' or 'Block Access'. This stops it from using the internet instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I check the optical signal strength on my fiber ONT?",
+    "output": "To check fiber signal: 1. Log into your ONT/Router interface. 2. Go to 'Status' > 'Optical Information'. 3. Look for 'Rx Optical Power'. A good signal should generally be between -15 dBm and -25 dBm. If it's worse (e.g., -30), the cable might be bent.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change the DNS servers on my home router?",
+    "output": "To change DNS: 1. Log into your router interface. 2. Go to 'Network' > 'LAN Settings' or 'DHCP Server'. 3. Enter your preferred DNS addresses (like 8.8.8.8 and 8.8.4.4 for Google DNS) in the Primary and Secondary DNS fields. 4. Save and reboot.",
+    "lang": "en"
+  }
+]

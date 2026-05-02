@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Why is WireGuard considered better than OpenVPN?",
+    "output": "OpenVPN is older, extremely complex, and heavily burdens a router's CPU, limiting speeds. WireGuard is a modern protocol built into the kernel; it uses state-of-the-art cryptography, has very few lines of code, connects instantly, and provides vastly superior speeds on mobile devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can my employer see my HTTPS traffic on the corporate Wi-Fi?",
+    "output": "If you are on a personal device, no, they only see the domains you visit. However, if you are using a company-issued laptop, they may have installed a root certificate that performs 'HTTPS Inspection,' allowing their firewall to decrypt and read everything you do.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What happens during a TLS handshake?",
+    "output": "When connecting to an HTTPS site, your browser and the server perform a handshake: they verify the server's certificate, agree on which encryption algorithm to use, and generate a unique shared secret key to encrypt the rest of the session.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do businesses use IPsec instead of SSL VPNs for site-to-site connections?",
+    "output": "SSL VPNs are great for individual remote workers using web browsers. IPsec operates at a lower network layer, creating a persistent, invisible, and highly secure tunnel that connects two entire office networks together as if they were in the same building.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does the /24 mean in 192.168.1.0/24?",
+    "output": "It is CIDR notation representing the subnet mask (255.255.255.0). It means the first 24 bits of the IP address identify the network, leaving the last 8 bits for devices. This allows for 254 usable IP addresses on your local network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do some routers use 192.168.x.x and others use 10.x.x.x?",
+    "output": "Both are reserved 'Private IP' blocks that don't exist on the public internet. 192.168 is common for homes because it's a small block. 10.x.x.x is a massive block with millions of addresses, preferred by large enterprises, but some home routers use it to avoid IP conflicts.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does IPv6 have privacy issues since it doesn't use NAT?",
+    "output": "Initially, IPv6 addresses were generated using your device's permanent MAC address, which was a tracking risk. Now, modern devices use 'IPv6 Privacy Extensions', which generate a randomized, temporary IPv6 address for web browsing that changes daily to prevent tracking.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why isn't there NAT on IPv6 networks?",
+    "output": "NAT was invented solely to save addresses because IPv4 ran out of them. IPv6 has 340 undecillion addresses, so every device on earth can have its own unique public IP. This restores end-to-end connectivity, though you still need a firewall for security.",
+    "lang": "en"
+  },
+  {
+    "instruction": "When should I use a DHCP Reservation?",
+    "output": "Use it for devices like network printers or NAS drives. Instead of configuring a static IP directly on the device (which can cause conflicts), you tell the router's DHCP to always give that specific device the exact same IP every time it connects.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is the DHCP lease time usually set to 24 hours?",
+    "output": "24 hours is a good balance. If guests come to your house, they get an IP. When they leave, the router reclaims that IP after 24 hours to give to someone else. In public cafes, the lease time is often set to 1 hour to prevent running out of IPs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does the ARP protocol do on my local network?",
+    "output": "Your computer knows the local IP address it wants to reach, but switches only understand MAC addresses. Address Resolution Protocol (ARP) shouts to the network: 'Who has IP 192.168.1.5?'. The target replies with its MAC address, allowing the data frame to be delivered.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is MAC spoofing?",
+    "output": "It's a technique where you change your device's software to broadcast a fake MAC address. It's often used to bypass hotel Wi-Fi time limits, circumvent router parental controls, or hide your identity on public networks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do internet outages involving BGP happen?",
+    "output": "BGP (Border Gateway Protocol) is how ISPs tell each other the best routes to websites. If a major ISP accidentally publishes a bad BGP update, it can tell the whole world 'route all traffic to Facebook into this dead end,' causing global outages until reversed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do some hops in a traceroute show 'Request timed out'?",
+    "output": "Traceroute relies on routers sending back an ICMP error message when the 'Time to Live' expires. Many major backbone routers are configured to simply drop these ICMP packets to save CPU power, so they route your data fine but refuse to reply to the traceroute.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between a modem and a router?",
+    "output": "A modem translates the analog signal from your ISP (cable/DSL/fiber) into a digital ethernet signal. A router takes that single internet connection and shares it securely among all your devices, providing Wi-Fi and firewall protection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why shouldn't I buy an Ethernet Hub anymore?",
+    "output": "Hubs are obsolete. A hub receives data and blindly repeats it to every single port, causing data collisions and massive slowdowns. A Switch is intelligent; it reads the destination MAC address and sends the data only to the specific port that needs it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between an Unmanaged and Managed switch?",
+    "output": "An unmanaged switch is plug-and-play; it just expands your ethernet ports. A managed switch has a web interface allowing you to configure advanced enterprise features like VLANs, Port Mirroring, and QoS.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is VLAN tagging?",
+    "output": "VLANs logically separate one physical switch into multiple virtual networks. Tagging (802.1Q) adds a small label to the data packet so a router knows which virtual network it belongs to, keeping your security cameras isolated from your personal laptops on the same switch.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does the Default Gateway setting do on my PC?",
+    "output": "It's the IP address of your router. When your PC wants to send data to an IP address that isn't on your local network (like a website), it sends it to the Default Gateway, knowing the router will figure out how to pass it out to the internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is the MTU size always 1500?",
+    "output": "Maximum Transmission Unit (MTU) is the largest size a single data packet can be on standard Ethernet. 1500 bytes was chosen decades ago as the optimal balance between packet overhead and transmission speed. Exceeding it causes fragmentation and packet loss.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do video games use UDP instead of TCP?",
+    "output": "TCP guarantees delivery by asking for read receipts, which takes time. UDP just fires data packets as fast as possible without checking if they arrived. In gaming, if you lose a packet showing a player's position, you want the newest position, not a delayed old one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is TCP Window Scaling?",
+    "output": "TCP requires acknowledgments. If ping is high, waiting for acknowledgments kills speed. Window scaling tells the sender 'You can send a massive amount of data before I have to acknowledge it', which allows fast gigabit downloads even over long physical distances.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my ping test to a website sometimes fail even though the site loads fine?",
+    "output": "Ping uses the ICMP protocol. Many website administrators intentionally configure their firewalls to block incoming ICMP traffic to prevent DDoS attacks and network mapping, while leaving port 443 open so the website still loads normally.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between Broadcast and Multicast?",
+    "output": "Broadcast sends data to absolutely every device on the local network, which can cause congestion. Multicast sends data only to a specific group of devices that actively subscribed to receive it, which is how IPTV systems efficiently stream video.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my network crash when I plug in my ISP's TV box to my switch?",
+    "output": "ISP TV boxes use Multicast to stream video. If your switch doesn't support 'IGMP Snooping', it doesn't know how to handle Multicast, so it converts the massive video stream into a Broadcast, flooding every single port and crashing the entire network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my Smart TV constantly lose its Wi-Fi connection?",
+    "output": "Smart TVs have notorious, cheaply made Wi-Fi chips placed right behind metal screens, causing interference. If it drops frequently, it's struggling to maintain the signal. Always use a wired Ethernet connection for TVs if possible.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can my microwave really kill my Wi-Fi?",
+    "output": "Yes. Microwaves heat food using 2.4 GHz radio waves. Older or poorly shielded microwaves leak a massive amount of 'noise' on the exact same frequency as 2.4 GHz Wi-Fi, completely drowning out your router's signal while the microwave is running.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do my Bluetooth headphones stutter when I download large files on Wi-Fi?",
+    "output": "Both Bluetooth and standard Wi-Fi share the crowded 2.4 GHz spectrum. If you are maxing out your Wi-Fi bandwidth on that frequency, the interference can cause your Bluetooth audio to drop packets. Switching your phone to 5 GHz Wi-Fi fixes this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do smart home devices use Zigbee instead of Wi-Fi?",
+    "output": "Wi-Fi is power-hungry and designed for high bandwidth. Zigbee is a low-power mesh protocol designed for tiny data (like 'turn on light'). A Zigbee sensor can run on a coin battery for two years, whereas Wi-Fi would drain it in weeks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why did my router stop letting new smart bulbs connect after 30 devices?",
+    "output": "Cheap consumer routers have limited CPU power and RAM. While they claim to support 50+ devices, handling the constant background chatter of 30 active 2.4 GHz IoT devices often maxes out the router's memory, causing it to reject new connections.",
+    "lang": "en"
+  }
+]

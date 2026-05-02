@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "The technician missed my fiber installation appointment.",
+    "output": "I am so sorry for the missed appointment. It looks like the tech was held up at an emergency repair. I have rescheduled you for first thing tomorrow morning and added a $50 credit to your account.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My cat chewed through the fiber optic cable inside my house.",
+    "output": "Fiber cables are very fragile. I will need to dispatch a technician to splice or replace the damaged line. Since it's inside wiring damage, there will be a standard $75 repair fee.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I rollback my router's firmware? The new one is buggy.",
+    "output": "For security reasons, our gateways do not allow manual firmware rollbacks. However, I can push a patch update to your router right now that fixes the bugs reported in the latest release.",
+    "lang": "en"
+  },
+  {
+    "instruction": "One of my mesh pods shows as offline in the app.",
+    "output": "Please unplug the pod, wait 30 seconds, and plug it back into a wall outlet closer to the main router. If the light stays red after 5 minutes, the pod may need to be replaced.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I forgot the custom admin password for my router.",
+    "output": "You will need to perform a factory reset. Press and hold the reset button on the back of the router for 15 seconds. You can then log in using the default admin password printed on the sticker.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I turn on audio descriptions for the visually impaired?",
+    "output": "Press the 'Options' button on your TV remote, navigate to 'Accessibility Settings', and toggle 'Video Description' to ON. A narrator will now describe the visual action on supported channels.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am missing my local ABC and CBS channels.",
+    "output": "We are currently in a contract dispute with the local broadcaster that owns those channels, which has forced a temporary blackout. We are working hard to resolve this and restore your channels soon.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My DVR will no longer let me pause live TV.",
+    "output": "This usually indicates the internal hard drive is failing or completely full. Please try deleting some old recordings. If that doesn't work, we will need to swap out your DVR box.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The batteries leaked inside my TV remote.",
+    "output": "Please safely dispose of that remote, as battery acid is corrosive and toxic. You can pick up a free replacement remote at any of our local stores, or I can mail one to you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I pay for Netflix through my cable bill?",
+    "output": "Yes! Just launch the Netflix app on your cable box, sign in or create an account, and select 'Bill through Provider'. The monthly fee will be added to your telecom invoice.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use an Apple TV instead of renting your cable box?",
+    "output": "Absolutely! You can download our official streaming app directly on your Apple TV. This allows you to watch all your live channels and cloud DVR recordings without renting our hardware.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The 4K sports broadcast keeps stuttering.",
+    "output": "4K streaming requires a very stable connection. If your TV box is connected via Wi-Fi, try switching to a 5GHz network, or better yet, connect an Ethernet cable directly to the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I ordered a Pay-Per-View fight but my power went out.",
+    "output": "I'm sorry you missed the fight due to the outage! I can see the lack of signal from your box during the event time. I have fully refunded the $75 PPV charge back to your account.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My series recordings keep cutting off the last minute.",
+    "output": "Networks often run shows slightly over schedule. You can fix this by going to 'Series Options' for that show and changing the 'Stop Recording' setting to '5 minutes late'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My TV shows Error Code 771, searching for satellite.",
+    "output": "Error 771 means your dish is not communicating with the satellite. This is usually caused by severe weather or a physical obstruction like a tree branch. Is it storming in your area?",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to add my son as an authorized user.",
+    "output": "I can certainly do that. I just need his full name and a contact number. Once added, he will be able to make changes to the account, but he cannot cancel the service entirely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change the name on my account after getting married?",
+    "output": "Congratulations! To update the account holder name, please upload a copy of your marriage certificate or your updated driver's license through the secure portal on our website.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My father passed away and I need to close his account.",
+    "output": "I am so sorry for your loss. To process the account closure and waive any remaining device balances, please email a copy of the death certificate to our bereavement team.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I merge my account with my wife's account?",
+    "output": "Yes, this is called a Transfer of Billing Responsibility. You will authorize the release of your number, and your wife will accept it onto her account. I can email you both the link to start.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to update the tax ID for my business account.",
+    "output": "To update your EIN or Tax ID, please submit a copy of your IRS Form W-9 through the business portal. Once verified, the new tax ID will reflect on your next billing cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to cancel the line for my iPad.",
+    "output": "I can process the cancellation for your tablet line. Please note that the cancellation will take effect at the end of your current billing cycle, so you can continue using it until then.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Am I eligible for a phone upgrade yet?",
+    "output": "Yes! You have successfully paid off 50% of your current device, making you eligible for our 'Early Upgrade' program as long as you trade in your current phone in good working condition.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I never received the return kit for my trade-in.",
+    "output": "I apologize for the delay. The shipping kit might have gotten lost in the mail. I am dispatching a new prepaid return box to your address with expedited shipping today.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My number port-in is taking longer than expected.",
+    "output": "I checked the status, and your previous carrier rejected the port request because the Account PIN provided was incorrect. Please verify your PIN with them and we can resubmit it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My device unlock request was denied.",
+    "output": "The unlock request was denied because the device has not been active on our network for the required 60 days. You can resubmit the request once that time frame has passed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "J'ai été prélevé deux fois ce mois-ci.",
+    "output": "Je vous présente mes excuses pour cette erreur informatique. Le double prélèvement a été identifié et le remboursement a déjà été initié. Il apparaîtra sur votre compte bancaire sous 3 à 5 jours.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment appliquer la réduction étudiante sur ma box ?",
+    "output": "Pour bénéficier de la remise étudiante de 10%, il vous suffit de vous rendre dans votre espace client, rubrique 'Mes avantages', et de télécharger votre certificat de scolarité de l'année en cours.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi j'ai des frais de mise en service sur ma première facture ?",
+    "output": "Les frais de mise en service de 49€ sont des frais uniques liés à l'activation de votre ligne sur le réseau. Ils ne seront facturés qu'une seule fois lors de la souscription.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai eu une panne d'internet de 3 jours, aurai-je un remboursement ?",
+    "output": "Absolument. Suite à l'incident sur votre ligne, j'applique immédiatement un avoir au prorata des jours de coupure. Cet avoir viendra en déduction de votre prochaine facture mensuelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai du hors-forfait pour un numéro en 08, c'est quoi ?",
+    "output": "Les numéros commençant par 08 sont des numéros spéciaux surtaxés (jeux, services clients). Si vous souhaitez éviter cela à l'avenir, je peux activer l'option de blocage des appels surtaxés.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I want to physically split my optical fiber cable to share the connection with my next door neighbor",
+    "output": "Tampering with the main optical termination point is illegal and extremely dangerous due to invisible high power lasers. Sharing a residential connection across different properties also violates our terms of service.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does the fiber cable carry electricity?",
+    "output": "No, fiber optic cables are made of thin strands of glass that carry pulses of light. Unlike old copper phone lines, they do not carry an electrical current, which is why they are immune to lightning strikes and power surges.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I found a weird silver box in my basement, is that the internet?",
+    "output": "That is likely the Optical Network Terminal or ONT. It is the translator that turns the light signals from the fiber cable into a digital signal your router can understand. Please do not unplug the green cable attached to it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my WiFi signal disappear when I go into the bathroom?",
+    "output": "Bathrooms are filled with mirrors and ceramic tiles. Mirrors have a thin metallic backing that reflects WiFi signals like a wall of solid steel, while water in the pipes and tiles absorbs the signal, creating a dead zone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I hide the router inside a wooden cabinet?",
+    "output": "You can, but it will reduce your signal strength. While wood is better than metal, every layer the signal has to penetrate weakens it. It also risks overheating the router due to poor airflow inside a closed cupboard.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is a double NAT and why is it ruining my gaming?",
+    "output": "Double NAT happens when you connect a second router to the one we provided without putting the first one in bridge mode. This creates two layers of security that confuse game servers, leading to lobby connection errors and high lag.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is it okay to use a 20 meter long ethernet cable?",
+    "output": "Yes, standard ethernet cables like Cat6 can run up to 100 meters without any loss in speed or quality. A 20 meter cable is perfectly fine and will be much more stable than trying to use WiFi over that same distance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my internet slow down when it rains?",
+    "output": "If you have fiber, it should not happen. If you have older copper ADSL, rain can seep into damaged underground joints, causing electrical shorts and noise on the line that forces your modem to drop its speed to stay connected.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use my router to charge my phone via the USB port?",
+    "output": "The USB port on most routers is designed for sharing printers or hard drives. It usually provides very low power, so while it might technically charge your phone, it will be extremely slow and could cause the router to overheat.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my 5G phone faster than my home fiber WiFi?",
+    "output": "Your 5G phone uses a direct cellular connection to a massive tower. Your home WiFi might be slow because you are using an old 2.4GHz frequency or your phone is struggling to talk to the router through several walls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the small Reset button for?",
+    "output": "That button wipes all your custom settings and returns the router to factory defaults. Only use it as a last resort, as you will have to set up your WiFi name and password all over again from scratch.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My smart scale wont connect to my network",
+    "output": "Many smart scales use very basic chips that cannot see the 5GHz band. You may need to temporarily split your WiFi into two separate names in the settings so the scale can find the 2.4GHz signal it requires.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my WiFi name have a -5G at the end?",
+    "output": "That indicates you are seeing the 5GHz frequency band. It offers much higher speeds for streaming and gaming, but it has a shorter range. Use that one when you are in the same room as the router for the best experience.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is there a limit to how many people can watch Netflix at once?",
+    "output": "Technically no, but your bandwidth is shared. If your plan is 100Mbps and four people watch 4K movies at 25Mbps each, the next person to start a video will cause everyone to experience buffering or lower quality.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do I need to turn off the modem during a thunderstorm?",
+    "output": "It is a good safety measure. While our fiber network is glass, a lightning strike on a nearby power line can send a surge through your home electrical outlets and fry the power adapter of your router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is ping and why does it matter for Zoom calls?",
+    "output": "Ping is the time it takes for your voice to reach the other person. High ping causes that awkward delay where you both start talking at the same time because you haven't heard the other person stop yet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I move my modem to the upstairs bedroom?",
+    "output": "Only if there is an active fiber or phone wall jack in that room. You cannot just unplug it and move it to a regular power outlet in another room and expect the internet signal to follow it wirelessly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do I have to log in every time I go to a coffee shop but not at home?",
+    "output": "Coffee shops use a captive portal for security and tracking. Your home network uses WPA2 or WPA3 encryption, which remembers your device hardware address so it connects automatically once the key is saved.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does my router know which websites I visit?",
+    "output": "The router processes the requests but typically does not keep a detailed history of your browsing. However, your Internet Service Provider does keep logs of the domains you connect to for legal and technical reasons.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does the WPS button do?",
+    "output": "WPS allows you to connect devices like printers without typing a password. You press the button on the router and then the button on the device. Note that it is often considered a security risk and many experts suggest disabling it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my laptop faster than my iPad on the same WiFi?",
+    "output": "Laptops usually have larger, more powerful internal WiFi antennas than tablets. Your laptop might also support a newer standard like WiFi 6E while your older iPad might be limited to WiFi 5.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط جهازين مودم بخط واحد لتسريع الانترنت؟",
+    "output": "لا يمكنك ذلك. الخط الهاتفي أو الليفي يدعم اشتراكا واحدا فقط وجهازا واحدا للاتصال بالشبكة الخارجية. إذا كنت بحاجة لسرعة أكبر، يجب عليك ترقية باقتك الحالية بدلا من محاولة إضافة مودم ثان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا يسخن المودم الخاص بي كثيرا؟",
+    "output": "السخونة طبيعية لأن المعالج يعمل باستمرار، لكن إذا كان الجهاز ساخنا جدا للمس، تأكد أنه ليس مغطى بقطعة قماش أو موضوعا في مكان ضيق بلا تهوية. الحرارة الزائدة قد تسبب انقطاعا مفاجئا في الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل سلك الانترنت الأصفر يختلف عن الأبيض؟",
+    "output": "الألوان هي مجرد غطاء بلاستيكي ولا تعني شيئا تقنيا في الغالب. المهم هو الفئة المكتوبة على السلك، مثل كات 6 أو كات 7. كلاهما سيعملان بنفس الكفاءة إذا كانا من نفس الفئة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "جاري لديه انترنت وأنا في نفس العمارة لا يوجد عندي، لماذا؟",
+    "output": "قد يكون الصندوق الموزع في عماركم ممتلئا أو أن شقتك لم يتم توصيلها بعد بالشبكة الداخلية. يرجى تزويدنا برقم الشقة لنقوم بفحص التوفر التقني لمنزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أعرف أن أحدا يسرق الواي فاي الخاص بي؟",
+    "output": "إذا لاحظت بطئا مفاجئا في الليل أو رأيت أضواء الواي فاي في المودم تومض بسرعة رغم أنك لا تستخدم أجهزتك. يمكنك الدخول لصفحة المودم ورؤية قائمة الأجهزة المتصلة حاليا، وإذا وجدت اسما غريبا، قم بتغيير كلمة المرور فورا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني وضع المودم خلف التلفاز؟",
+    "output": "لا ننصح بذلك. التلفاز يحتوي على أجزاء معدنية كبيرة ودوائر إلكترونية تسبب تداخلا كهرومغناطيسيا، مما يحجب إشارة الواي فاي ويضعفها قبل أن تصل لبقية غرف المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ماذا يعني أن اشتراكي غير محدود؟",
+    "output": "يعني أنه يمكنك تحميل ورفع البيانات قدر ما تشاء دون دفع رسوم إضافية. لكن في بعض الحالات، قد تطبق سياسة الاستخدام العادل إذا تجاوز الاستهلاك حدا خرافيا يؤثر على جودة الشبكة في منطقتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا يطلب مني تغيير القناة (Channel) في إعدادات المودم؟",
+    "output": "تخيل القنوات كحارات في طريق سريع. إذا كان كل جيرانك يستخدمون القناة 6، سيحدث ازدحام وبطء. تغيير القناة إلى واحدة فارغة يشبه الانتقال إلى حارة خالية، مما يجعل تصفحك أسرع وأكثر استقرارا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل تقنية الـ 5G في المودم تسبب السرطان؟",
+    "output": "هذه مجرد إشاعة غير علمية. ترددات الواي فاي والجيل الخامس هي موجات راديو غير مؤينة، وهي أضعف بآلاف المرات من ضوء الشمس، ولم تثبت أي دراسة رسمية وجود أي خطر صحي منها ضمن المعايير العالمية.",
+    "lang": "ar"
+  }
+]

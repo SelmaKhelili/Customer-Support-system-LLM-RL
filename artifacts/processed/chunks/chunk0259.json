@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I enable 'Beamforming' for better range on my Wi-Fi 6 router?",
+    "output": "Beamforming is usually 'On' by default in the Advanced Wireless settings. It allows the router to focus the signal directly towards your devices instead of broadcasting in all directions.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية حظر المواقع الإباحية من 'جهاز الأندرويد' الخاص بابني.",
+    "output": "أفضل طريقة هي استخدام تطبيق 'Google Family Link'. يتيح لك حظر المواقع وتحديد وقت استخدام الهاتف ومراقبة التطبيقات التي يتم تحميلها بشكل كامل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer la langue de l'interface de mon modem ?",
+    "output": "La plupart de nos modems supportent l'Arabe, le Français et l'Anglais. Vous pouvez changer cela dans le menu 'System Tools' > 'Language Settings' de l'interface 192.168.1.1.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My internet is very slow only when it's raining. Is this normal?",
+    "output": "For Fiber, rain shouldn't matter. For ADSL, it means water is getting into the copper wires or junctions. This is a physical fault. I'm opening a repair ticket for a line technician to check your external wiring.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لمبة 'WLAN' مطفأة رغم أنني لم أضغط على أي زر؟",
+    "output": "قد يكون المودم قد تعرض لـ 'إعادة تشغيل' مفاجئة أو خلل برمجى. اضغط على زر WLAN خلف المودم لمدة 3 ثوانٍ. إذا لم تشتعل، جرب إعادة ضبط المصنع للمودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma demande de fibre a été rejetée ?",
+    "output": "Vous recevrez un SMS ou un appel si l'étude technique conclut que votre domicile est hors zone de couverture. Vous pouvez aussi suivre l'état de votre demande dans l'onglet 'Mes Commandes' sur notre site.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I disable 'IPv6'? I think it's causing issues with my streaming.",
+    "output": "Go to the WAN settings in your router and set the IP Protocol to 'IPv4 Only'. Some older streaming apps struggle with IPv6 headers, so this often helps fix buffering or connection errors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الإنترنت' الأسبوعية.",
+    "output": "اطلب الكود *444# واختر 'الباقات الأسبوعية'. ستظهر لك عدة خيارات (مثلاً 2 جيجا بـ 500 دج). اختر المناسبة لك وسيتم تفعيلها فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Switch' pour augmenter le nombre de ports LAN ?",
+    "output": "Oui, absolument. Branchez un port du Switch sur l'un des ports LAN du modem. Vous pourrez alors connecter plusieurs PC ou consoles via câble Ethernet sans perte de performance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I block a MAC address from my Wi-Fi using the mobile app?",
+    "output": "Open the app, go to 'Connected Devices'. Tap on the device you want to block and select 'Restrict Access' or 'Block'. The router will immediately disconnect that device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتم فصل المكالمة بعد مرور 30 ثانية بالضبط؟",
+    "output": "هذا يشير إلى خلل في 'مصادقة الشبكة' أو تفعيل خاصية 'توفير الرصيد'. تأكد من وجود رصيد كافٍ وجرب وضع الشريحة في هاتف آخر للتأكد من أن المشكلة ليست في إعدادات جهازك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem a été grillé par la foudre ?",
+    "output": "Si aucune lumière ne s'allume après avoir changé de prise électrique, ou si vous sentez une odeur de brûlé provenant des ports LAN, le modem est probablement hors service suite à une surtension.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I request a 'Detailed Call Log' for my home landline?",
+    "output": "Yes. This request must be made in person at our commercial agency by the account holder. You will receive a printed list of all outgoing calls, including timestamps and durations.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'رصيد المكافأة' (Points).",
+    "output": "التفعيل يتم تلقائياً عند الشحن. لاستبدال نقاطك، اطلب الكود *555#. يمكنك تحويل النقاط إلى رصيد مكالمات أو إنترنت أو رسائل نصية مجانية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le canal Wi-Fi pour éviter les interférences ?",
+    "output": "Oui, dans l'interface 192.168.1.1, allez dans 'Wireless Settings'. Changez le 'Channel' de 'Auto' à un numéro fixe (1, 6 ou 11 sont les meilleurs pour le 2.4GHz).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Packet Loss' during online video meetings?",
+    "output": "Packet loss is usually caused by unstable Wi-Fi. Try moving closer to the router or using an Ethernet cable. If the issue persists on cable, it could be a line noise problem that we need to investigate.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع الدخول إلى 'إعدادات المودم' رغم كتابة الباسورد الصحيح؟",
+    "output": "تأكد من إغلاق زر 'Caps Lock'؛ كلمة السر حساسة لحالة الأحرف. إذا لم تنجح، فربما قام شخص بتغييرها. ستحتاج لعمل 'إعادة ضبط المصنع' (Reset) للعودة للباسورد الافتراضي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma consommation de données est normale ?",
+    "output": "Vous pouvez comparer votre consommation actuelle avec l'historique des 3 derniers mois dans l'application. Une hausse soudaine peut indiquer un virus sur un PC ou une mise à jour système lourde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port Triggering' for my BitTorrent client?",
+    "output": "Yes, Port Triggering is a dynamic form of port forwarding. It opens the required ports only when the torrent client is active, making it slightly more secure than permanent port forwarding.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خدمة التجوال' قبل السفر للخارج.",
+    "output": "يجب تفعيل 'Roaming' بطلب الكود *600# قبل مغادرة البلاد. تأكد من وجود رصيد كافٍ في حسابك لاستقبال المكالمات والرسائل أثناء تواجدك في الخارج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser mon propre routeur Wi-Fi 6 à la place du vôtre ?",
+    "output": "Oui, vous pouvez brancher votre routeur sur un port LAN de notre modem. Nous recommandons de désactiver le Wi-Fi de notre modem pour éviter les interférences avec votre nouveau routeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I report a 'Phishing SMS' claiming to be from your company?",
+    "output": "Please forward the suspicious SMS to the number 333 (our fraud department). Do not click on any links or provide personal information. We never ask for your password or credit card details via SMS.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة الإنترنت عند هطول الأمطار الغزيرة؟",
+    "output": "في تقنيات النحاس (ADSL)، قد تتسرب الرطوبة للأسلاك الخارجية وتسبب 'تشويشاً' (Noise). إذا كنت في الألياف البصرية، فلا تتأثر السرعة بالأمطار إلا في حال حدوث قطع مادي للكابل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon modem 4G par un modem 'Fibre' ?",
+    "output": "Non, ce sont des technologies différentes. Pour passer à la Fibre, vous devez souscrire à un nouvel abonnement 'FTTH'. Un technicien viendra installer une nouvelle prise et vous fournira le modem adéquat.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm at the airport and see your 'Public Wi-Fi' hotspot. How do I log in?",
+    "output": "Connect to the 'Telecom_Public_WiFi' SSID. A captive portal will pop up. Enter your mobile number to receive a verification code via SMS. Once entered, you will have 30 minutes of free high-speed access.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصلني رسائل الـ 'OTP' من البنك على شريحتي؟",
+    "output": "قد يكون السبب هو تفعيل خاصية 'حظر الرسائل الدعائية' التي تشتبه أحياناً في رسائل الأنظمة. تأكد أيضاً من أن ذاكرة الرسائل في هاتفك ليست ممتلئة، أو جرب إعادة تشغيل الهاتف لتحديث الاتصال بالشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment transférer mon profil E-Sim de mon ancien iPhone vers le nouveau ?",
+    "output": "Pour des raisons de sécurité, une E-Sim ne peut pas être scannée deux fois. Vous devez vous rendre en agence ou utiliser l'application pour générer un nouveau QR Code après avoir supprimé le profil de l'ancien téléphone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I need the 'Corporate APN' settings for my company's fleet management devices.",
+    "output": "For corporate M2M/Fleet devices, use APN: 'business.telecom', Username: 'corp', Password: 'pwd'. Please ensure your SIM cards have the 'Static IP' service active to allow remote tracking.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خدمة الرصيد الإضافي' (Credit SOS) عندما ينتهي رصيدي.",
+    "output": "يمكنك طلب الكود *150# للحصول على رصيد طوارئ (مكالمات أو إنترنت). سيتم خصم المبلغ لاحقاً من أول عملية شحن رصيد تقوم بها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'VPN' sur mon décodeur TV pour voir des contenus étrangers ?",
+    "output": "Notre décodeur TV est optimisé pour nos services locaux. L'installation d'un VPN peut ralentir le flux vidéo ou bloquer l'accès aux chaînes nationales. Nous ne garantissons pas le support technique pour les applications tierces de ce type.",
+    "lang": "fr"
+  }
+]

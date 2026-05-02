@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi mon répéteur Wi-Fi divise ma vitesse par deux ?",
+    "output": "C'est mécanique : un répéteur classique doit recevoir le signal puis le renvoyer. Comme il ne peut pas faire les deux simultanément sur la même radio, il utilise 50% du temps pour écouter et 50% pour parler. Résultat : vitesse divisée par deux. Le **Mesh** règle ce souci.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'UPnP' and should I disable it for security?",
+    "output": "UPnP allows devices to automatically open ports. It’s convenient for gaming, but it's a security hole. A virus could open a 'backdoor' to your network. In 2026, the safest way is to **disable UPnP** and open only the ports you actually need manually.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط 'رسيفر' القنوات بالإنترنت عبر الـ USB؟",
+    "output": "نعم، باستخدام قطعة تسمى 'Wi-Fi Dongle'. تأكد من أنها متوافقة مع نوع الرسيفر (غالبها يعمل برقاقة RT5370). لكن للنصيحة، كابل الإيثرنت يبقى الخيار الأفضل لتفادي 'التقطعات' المملة أثناء مشاهدة المباريات المهمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment augmenter la portée de ma box sans acheter de matériel ?",
+    "output": "1. Placez la box en hauteur (pas au sol). 2. Mettez-la au centre de la maison. 3. Éloignez-la des miroirs et du métal. Si vous avez des antennes externes, inclinez-les à 45 degrés. Ces petits ajustements physiques peuvent gagner 20% de portée gratuitement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Target Wake Time' (TWT) in Wi-Fi 6?",
+    "output": "It’s a battery-saver for your phone. The router and phone 'agree' on when the phone should wake up to receive data. This means your phone's Wi-Fi chip stays asleep for longer, which can save up to 30% of battery usage compared to older Wi-Fi standards.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني رقم الـ 'SNR' في إعدادات الـ ADSL؟",
+    "output": "هو 'نسبة الإشارة إلى الضجيج'. كلما كان الرقم أعلى (فوق 10dB)، كانت خطك مستقراً. إذا كان الرقم منخفضاً (مثلاً 5dB)، فهذا يعني أن هناك تشويشاً كبيراً في الأسلاك النحاسية، مما سيسبب انقطاعاً مستمراً للإنترنت. في الألياف البصرية، هذا المفهوم مختلف تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma télé connectée ne trouve pas mon réseau 5GHz ?",
+    "output": "Beaucoup de Smart TV bon marché n'ont que des puces Wi-Fi 2.4 GHz. Si votre télé est un modèle de 2020 ou avant, il est fort probable qu'elle ne 'voie' tout simplement pas le signal 5GHz. Utilisez un câble Ethernet pour avoir le meilleur débit pour vos films en 4K.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Double NAT' and why is it bad for gaming?",
+    "output": "It happens when you connect a router to another router. Your data has to go through two 'gatekeepers', which adds lag and breaks multiplayer games. To fix it, put the first router in 'Bridge Mode' so the second one handles everything.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يجب تغيير اسم الشبكة (SSID) الافتراضي؟",
+    "output": "لأن الاسم الافتراضي (مثل Idoom-XXXX) يخبر الهاكر بنوع المودم الذي تملكه بالضبط، مما يسهل عليه معرفة الثغرات الخاصة به. تغيير الاسم لشيء عشوائي واستخدام كلمة سر قوية هو أول خطوة في تأمين منزلك رقمياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment tester la qualité de ma fibre sans Speedtest ?",
+    "output": "Faites un 'Ping prolongé'. Sur Windows, tapez `ping 8.8.8.8 -t`. Regardez si le temps (ms) est stable. Si vous voyez des 'Délai d'attente dépassé' ou des sauts de 40ms à 300ms, votre ligne a un problème de stabilité, même si le débit affiché par Speedtest semble bon.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MU-MIMO' and how does it help?",
+    "output": "It stands for Multi-User Multiple-Input Multiple-Output. Older routers talk to one device at a time (very fast). MU-MIMO allows the router to talk to multiple devices simultaneously. It’s like having 4 cashiers at a supermarket instead of just one fast one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'بينغ' يتأثر بنوع الكابل المستعمل؟",
+    "output": "نعم، الكابلات التالفة أو ذات الجودة الرديئة تسبب ضياعاً في البيانات (Packet Loss)، مما يضطر الجهاز لإعادة إرسالها، وهذا يرفع البينغ فوراً. كابل إيثرنت أصلي من نوع **Cat6** يضمن لك أقل بينغ ممكن وثباتاً تاماً أثناء اللعب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon routeur chauffe énormément ?",
+    "output": "C'est normal s'il traite beaucoup de données (téléchargements, streaming 4K). Cependant, assurez-vous qu'il n'est pas enfermé dans un meuble ou posé sur un tapis. En 2026, les puces fibre travaillent fort ; elles ont besoin d'air pour ne pas s'user prématurément.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'DMZ' in router settings?",
+    "output": "DMZ stands for Demilitarized Zone. It places one device (like a console) completely 'outside' the firewall. It fixes all NAT issues, but it's dangerous for PCs because they become totally exposed to hackers. Use it for your PS5, but never for your Windows PC.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة استهلاك الإنترنت لكل جهاز في منزلي؟",
+    "output": "هذا يتطلب راوتر يدعم خاصية 'Traffic Monitor' (مثل موديلات Asus أو TP-Link الاحترافية). المودم العادي لا يعطيك هذه التفاصيل. عبر هذه الخاصية، يمكنك رؤية أن حاسوبك مثلاً استهلك 50 جيجا اليوم بينما هاتفك استهلك 2 جيجا فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Peut-on hacker une box fibre en 2026 ?",
+    "output": "Rien n'est inviolable, mais c'est très difficile par rapport à l'ADSL. La plupart des 'hacks' aujourd'hui passent par l'ingénierie sociale (quelqu'un vous demande votre code) ou par le bouton WPS resté activé. Si votre WPA3 est activé et le WPS coupé, vous êtes tranquille.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wireless Isolation'?",
+    "output": "It’s a security feature that prevents Wi-Fi devices from seeing each other. For example, if your friend connects to your Wi-Fi, they can’t browse your computer's shared folders. It’s a must-have for guest networks to keep your private data safe.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني التقني تغيير 'الخيط الأسود' بخيط 'أصفر'؟",
+    "output": "الخيط الأسود هو كابل ألياف خارجي (Drop Cable) مخصص لتحمل العوامل الجوية خارج البيت. أما الأصفر (Patch Cord) فهو رقيق ومخصص للداخل. التقني يقصد غالباً استبدال الجزء التالف داخل المنزل لضمان أفضل إشارة ممكنة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi l'IPTV coupe pendant les grands matchs ?",
+    "output": "Ce n'est pas votre internet ! C'est le serveur de l'IPTV qui sature car des milliers de personnes se connectent en même temps. Pour vérifier, lancez une vidéo YouTube 4K. Si elle marche bien, alors votre fibre est innocente : c'est votre fournisseur IPTV qui a besoin d'un meilleur serveur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic DNS' (DDNS)?",
+    "output": "Most home internet connections change their IP address every day. DDNS gives you a permanent address (like `myhome.no-ip.org`) that always points to your router. It's essential if you want to access your security cameras or home server from anywhere in the world.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقوية إشارة الواي فاي بتغيير 'الدولة' في الإعدادات؟",
+    "output": "نعم، بعض الدول (مثل الولايات المتحدة) تسمح ببث واي فاي أقوى من غيرها. تغيير الإعداد لـ 'United States' قد يرفع قوة الإشارة قليلاً. لكن كن حذراً، فقد يجعل هذا بعض الأجهزة القديمة المصنعة لأوروبا تفشل في العثور على الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer un site spécifique pour tous les appareils ?",
+    "output": "Allez dans 'Access Control' ou 'URL Filter' sur votre routeur. Entrez l'adresse du site (ex: facebook.com) et activez la règle. Cela coupera l'accès au site pour tous les membres de la famille connectés au Wi-Fi. Radical, mais très efficace pour les révisions !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'OFDMA' in Wi-Fi 6?",
+    "output": "It stands for Orthogonal Frequency Division Multiple Access. Instead of sending one big box of data to one device at a time, it splits the signal into smaller 'parcels' to deliver data to many devices at once. It’s why Wi-Fi 6 feels so much faster in busy homes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Gateway'؟",
+    "output": "هو ببساطة عنوان المودم الخاص بك (غالباً 192.168.1.1). هو 'البوابة' التي تمر عبرها كل بياناتك للوصول إلى عالم الإنترنت. إذا فقد جهازك هذا العنوان، فلن يستطيع الخروج من الشبكة المحلية ولن تفتح معك أي صفحة ويب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le CPL (Powerline) est mieux que le Wi-Fi ?",
+    "output": "Ça dépend de votre installation électrique ! Si vos câbles sont récents, le CPL offre une stabilité proche du câble Ethernet, surtout pour le ping. Si l'installation est vieille, le Wi-Fi 5GHz sera plus performant. C'est du cas par cas, mais le câble direct reste le roi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' and why does it matter for Zoom calls?",
+    "output": "Latency is the split-second delay between when you speak and when the other person hears you. High latency (lag) causes people to talk over each other. For smooth calls in 2026, you need low latency more than you need high download speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'Privacy Warning' في أجهزة آيفون؟",
+    "output": "تظهر لأن شبكتك لا تستخدم بروتوكول أمان حديث (مثل WPA3) أو لأن ميزة 'MAC Address' الخاصة بالآيفون مفعلة. هي مجرد تنبيه من آبل بأن الشبكة قد تسمح بتعقب جهازك. لا تقلق، هي لا تعني أنك مخترق، بل هي دعوة لرفع مستوى الأمان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment redémarrer ma box à distance ?",
+    "output": "Si vous avez un routeur récent avec une application mobile (Tether, Asus Router), vous pouvez le redémarrer depuis votre bureau via la 4G. Sinon, vous pouvez programmer un 'Auto-Reboot' dans les réglages système pour qu'elle redémarre seule chaque nuit à 4h du matin.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Broadband' vs 'Fiber'?",
+    "output": "Broadband is a general term for high-speed internet. Fiber (FTTH) is a specific type of broadband that uses light in glass tubes. Fiber is much faster and more reliable than the old 'Broadband' that used copper phone lines (ADSL).",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني الرمز 'ONT' في مودم الألياف؟",
+    "output": "هو اختصار لـ **Optical Network Terminal**. هو الجزء المسؤول عن تحويل إشارات الضوء القادمة من كابل الألياف إلى بيانات يفهمها حاسوبك وهاتفك. في الجزائر، نطلق عليه ببساطة 'مودم الفايبر' ولكنه تقنياً هو جهاز ONT.",
+    "lang": "ar"
+  }
+]

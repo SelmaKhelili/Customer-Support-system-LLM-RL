@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Why do some routers have huge external antennas and others look like simple white boxes?",
+    "output": "It's mostly design philosophy vs. function. Routers with 8 massive external antennas (like gaming routers) allow you to physically aim the Wi-Fi signal toward specific zones in your house. The simple white boxes (like mesh nodes or ISP hubs) use 'internal' fractal antennas. They look cleaner for home decor and use software algorithms to shape the signal, but lack the physical directional tuning of external antennas.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد منع ابني من تضييع الوقت، هل يمكنني حظر هاتفه من الواي فاي دون تغيير كلمة السر للجميع؟",
+    "output": "نعم، يمكنك استخدام ميزة 'MAC Address Filtering' في إعدادات المودم. كل هاتف يمتلك 'بصمة' شبكية فريدة تسمى MAC Address. يمكنك أخذ هذه البصمة من إعدادات هاتف ابنك، وإضافتها إلى 'القائمة السوداء' (Blacklist) في المودم. سيظل الهاتف يرى شبكة الواي فاي ويعرف كلمة السر، لكن المودم سيرفض إعطاءه إنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je suis en télétravail et mon VPN d'entreprise coupe tout le temps. Est-ce la faute de mon opérateur ?",
+    "output": "Pas forcément. Si votre navigation internet normale (YouTube, Google) fonctionne bien au même moment, la faute incombe souvent au serveur VPN de votre entreprise qui est peut-être saturé, ou à votre pare-feu local. Essayez de vous connecter en câble Ethernet au lieu du Wi-Fi : les micro-coupures du Wi-Fi sont souvent fatales pour les tunnels VPN très sécurisés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I pay for 200 Megabits per second, but when I download a game on Steam, it peaks at 25 Megabytes per second. Am I being cheated?",
+    "output": "No, you're just looking at two different metrics! ISPs advertise in Mega**bits** (Mbps, little 'b'), while programs like Steam measure in Mega**bytes** (MBps, big 'B'). There are 8 bits in 1 Byte. So, a 200 Megabit connection divided by 8 equals a maximum download speed of exactly 25 Megabytes per second. You are getting exactly what you pay for.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين كابل Cat5e وكابل Cat6؟ أيهما أشتري؟",
+    "output": "الفرق يكمن في السرعة وعزل التشويش. كابل Cat5e يدعم سرعات حتى 1 جيجابيت في الثانية، وهو كافٍ لمعظم الاستخدامات المنزلية. أما كابل Cat6، فيدعم سرعات تصل إلى 10 جيجابيت ويحتوي على عازل بلاستيكي بالداخل يفصل الأسلاك النحاسية لمنع التداخل الكهرومغناطيسي. إذا كنت تمدد الكابلات داخل الجدران لمسافات طويلة، استثمر في Cat6 للمستقبل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la différence entre l'IPv4 et l'IPv6 ?",
+    "output": "C'est un problème d'espace. L'IPv4 utilise des adresses courtes (ex: 192.168.1.1), mais on a épuisé les 4,3 milliards d'adresses disponibles sur Terre ! L'IPv6 a été créé pour le remplacer. Il utilise des adresses très longues avec des lettres et des chiffres, offrant un nombre d'adresses quasi infini pour que chaque frigo, montre et PC dans le futur puisse avoir sa propre identité sur internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I’m getting a 'DNS Probe Finished No Internet' error on Chrome. What does that even mean?",
+    "output": "It means your computer found the 'road' to the internet, but the 'GPS' (DNS) is broken. Your browser can't translate a name like 'google.com' into the IP address it needs. To fix it, don't call your ISP yet—just go to your network settings and manually set your DNS to **8.8.8.8** (Google) or **1.1.1.1** (Cloudflare). It usually clears the error instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ترفض شاشة التلفاز الذكية الاتصال بالإنترنت رغم أن الهاتف متصل بجانبها؟",
+    "output": "الشاشات الذكية غالباً ما تحتوي على شرائح واي فاي أضعف من الهواتف. إذا كان المودم بعيداً، قد يرى الهاتف الإشارة بينما تعجز الشاشة. جرب تغيير 'قوة التشفير' في المودم من WPA3 إلى **WPA2**، لأن العديد من الشاشات (حتى موديلات 2024) لا تزال تواجه مشاكل في التوافق مع بروتوكولات الحماية الأحدث.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Latence' et pourquoi c'est plus important que le débit pour mon télétravail ?",
+    "output": "Le débit (Mbps), c'est la taille du tuyau. La latence (ms), c'est le temps que met l'eau pour arriver. Pour Zoom ou Teams, vous n'avez pas besoin d'un tuyau géant, mais d'une réponse instantanée. Si votre latence est élevée, votre voix sera décalée et l'image se figera, même si vous avez la fibre à 1 Gbps. C'est le 'ping' qui compte ici.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I just bought a 'Tri-band' router. What is the third band for?",
+    "output": "Most routers have two bands (2.4GHz and 5GHz). A Tri-band router adds a **second 5GHz band** (or a 6GHz band if it's Wi-Fi 6E/7). Think of it as adding an extra lane to a highway. It doesn't make one car go faster, but it allows more devices to run at high speeds simultaneously without slowing each other down. Great for heavy households with multiple 4K streams and gamers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة الـ 'VoLTE' التي ظهرت فجأة في أعلى شاشة هاتفي؟",
+    "output": "هذه تعني **Voice over LTE**. في السابق، عندما كنت تجري مكالمة، كان الهاتف ينزل تلقائياً من شبكة 4G إلى 3G لإتمام المكالمة، مما يقطع الإنترنت. مع VoLTE، مكالمتك تمر عبر شبكة 4G كبيانات رقمية، مما يجعل صوت المكالمة نقياً جداً (HD Voice) ويسمح لك بتصفح الإنترنت بسرعة عالية أثناء التحدث.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon répéteur Wi-Fi affiche une lumière orange au lieu de verte. Je dois le rapprocher de la box ?",
+    "output": "Exactement. La lumière orange indique que le répéteur est trop loin de la source pour 'capter' un signal de qualité. S'il capte un mauvais signal, il ne pourra que répéter un mauvais signal. Placez-le à mi-chemin entre votre Box et la zone morte. Il doit être dans une zone où le Wi-Fi de la Box est encore très solide pour être efficace.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my 5G connection keep switching back to LTE (4G) even in the middle of the city?",
+    "output": "This is likely due to 'Adaptive Connectivity' or a weak 5G signal penetration. 5G signals (especially high-frequency ones) are easily blocked by thick walls or even trees. Your phone's software is programmed to prioritize a stable 4G connection over a shaky, battery-draining 5G one. It's perfectly normal behavior to save power and keep you online.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استبدال مودم الشركة بمودم احترافي من السوق؟",
+    "output": "نعم، ولكن الأمر يعتمد على نوع اتصالك. في الألياف البصرية (Fiber)، ستحتاج غالباً لإبقاء جهاز الشركة (ONT) وتحويله لوضع 'Bridge Mode'، ثم ربط المودم الخاص بك به عبر كابل LAN. ستحتاج أيضاً للحصول على معلومات 'VLAN ID' واسم المستخدم من الشركة. المودم الاحترافي سيعطيك تحكماً أفضل في الألعاب وتغطية واي فاي أوسع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon débit est-il bridé à 100 Mbps alors que j'ai payé pour 1 Gbps ?",
+    "output": "Vérifiez votre câble Ethernet ! Si le câble porte l'inscription **Cat5** (sans le 'e'), il est physiquement limité à 100 Mbps. C'est comme essayer de faire passer un fleuve dans une paille. Il vous faut un câble **Cat5e** ou **Cat6** pour débloquer la vitesse Gigabit. Vérifiez aussi que votre port PC n'est pas configuré en mode 'Économie d'énergie'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is there a limit to how many devices I can connect to my home Wi-Fi?",
+    "output": "Technically, yes. Most standard ISP routers start to 'choke' after 20–30 devices. Every smart bulb, phone, and laptop takes a small slice of the router's processor power. If you have a 'Smart Home' with 50+ devices, you need a **Mesh System** or a high-end router designed to handle the 'Airtime Fairness' and large device counts.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping' المثالي للألعاب عبر الإنترنت مثل Valorant أو PUBG؟",
+    "output": "للألعاب التنافسية: أقل من **20ms** هو 'احترافي'. من **20ms إلى 50ms** ممتاز جداً. من **50ms إلى 100ms** مقبول لكنك ستشعر بتأخر بسيط أمام الخصوم السريعين. فوق **150ms**، ستواجه ما يسمى بـ 'Teleporting' حيث يقفز اللاعبون من مكان لآخر. الألياف البصرية هي الوحيدة التي تضمن لك بينغ مستقر تحت 20ms.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon Wi-Fi fonctionne, mais mon voyant 'Internet' sur la box est rouge clignotant. Pourquoi ?",
+    "output": "Le voyant Wi-Fi indique que votre réseau *local* est actif (vos appareils se parlent entre eux). Le voyant Internet rouge signifie que votre Box a perdu la connexion avec le réseau extérieur de l'opérateur. Cela peut être dû à une coupure de ligne dans votre rue ou à un problème d'authentification sur votre compte. Tentez un redémarrage électrique de 2 minutes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I found a 'Console' port on the back of my router. Can I plug my PlayStation into it?",
+    "output": "No! Don't do that. That port is for technicians to access the router's low-level operating system via a serial cable for manual programming. It doesn't transmit internet data. Plug your PlayStation into the **LAN** or **Ethernet** ports (usually yellow or numbered 1-4).",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر طول كابل الإيثرنت (Ethernet) على سرعة الإنترنت؟",
+    "output": "ليس في الاستخدام المنزلي العادي. كابلات الإيثرنت (من نوع Cat6) تحافظ على كامل سرعتها حتى طول **100 متر**. إذا كان الكابل الذي تستخدمه أقل من 100 متر، فلن تلاحظ أي فرق في السرعة أو البينغ. التأثير الحقيقي يظهر فقط إذا كان الكابل تالفاً أو يمر بجانب أسلاك كهربائية مكشوفة تسبب تشويشاً مغناطيسياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser mon Wi-Fi pour que personne ne puisse hacker ma connexion ?",
+    "output": "Trois étapes simples : 1. Changez le nom du réseau (SSID) pour ne pas afficher le modèle de votre Box. 2. Utilisez le protocole **WPA3** (ou WPA2-AES). 3. Désactivez le **WPS**, qui est une porte dérobée souvent utilisée par les applications de piratage. Et surtout, choisissez un mot de passe qui n'est pas votre date de naissance ou '12345678'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I pay for 1Gbps fiber, but speed tests on my phone only show 400Mbps. Am I being scammed?",
+    "output": "Not at all! You are testing the limits of your phone's Wi-Fi chip, not your fiber line. Most smartphones (even flagships) physically max out around 400-600Mbps over Wi-Fi due to their internal antenna size and battery constraints. To see that true 1Gbps speed, you need to run the speed test on a computer plugged directly into the router with an Ethernet cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة ما إذا كان أحدهم يسرق شبكة الواي فاي الخاصة بي؟",
+    "output": "أسهل طريقة هي استخدام تطبيق لإدارة الشبكة المنزلية (مثل تطبيق مزود الخدمة الخاص بك أو تطبيقات مثل Fing). ستقوم هذه التطبيقات بعمل مسح شامل للشبكة وإظهار قائمة بكل الأجهزة المتصلة. إذا رأيت جهازاً غريباً (مثلاً هاتف Samsung وأنت وعائلتك تستخدمون أجهزة iPhone فقط)، قم بتغيير كلمة سر الواي فاي فوراً لاختراقه وطرد المتطفل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le débit 'symétrique' pour la fibre, ça veut dire quoi exactement ?",
+    "output": "C'est la magie de la fibre optique ! En ADSL, votre connexion est 'asymétrique' : vous téléchargez vite (Download), mais vous envoyez des fichiers très lentement (Upload). Avec un débit symétrique, votre vitesse d'envoi est exactement la même que votre vitesse de réception. C'est parfait si vous envoyez de grosses vidéos sur YouTube, faites du télétravail ou sauvegardez des tonnes de photos sur le Cloud.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet drop exactly at midnight every single night?",
+    "output": "This is almost certainly an IP lease renewal issue or an automated maintenance schedule. Some internet providers force a very brief disconnection to assign you a new dynamic IP address, often scheduling it at midnight when traffic is lowest. Alternatively, your router might have a 'reboot schedule' enabled in its settings. Check your router's admin panel to see if automated maintenance is turned on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لشبكة VPN (الشبكة الافتراضية الخاصة) أن تزيد من سرعة الإنترنت لدي؟",
+    "output": "في 99% من الحالات، العكس هو الصحيح؛ الـ VPN سيقلل من سرعتك لأنه يضيف طبقة تشفير ثقيلة ويجبر بياناتك على السفر لمسافة أطول إلى خادم وسيط. الاستثناء الوحيد الذي قد 'يزيد' فيه الـ VPN من سرعتك هو إذا كانت شركة الاتصالات الخاصة بك تقوم بخنق (Throttling) خدمة معينة عمداً (مثل إبطاء نتفليكس وقت الذروة). حينها، الـ VPN يخفي نشاطك، فتتجنب هذا الخنق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je veux acheter un câble Ethernet de 30 mètres pour relier ma console. Lequel choisir : Cat5e, Cat6 ou Cat7 ?",
+    "output": "Pour une console de jeux, le Cat5e ou le Cat6 sont parfaits et très abordables. Ils gèrent tous les deux 1 Gigabit/seconde (le maximum de votre console). Ne gaspillez pas votre argent avec du Cat7 ou Cat8. Ces câbles coûtent très cher, sont très rigides (difficiles à cacher sous un tapis), et sont conçus pour les datacenters d'entreprises, pas pour une PlayStation ou une Xbox !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is a Static IP better than a Dynamic IP for normal home use?",
+    "output": "For normal home use (Netflix, browsing, regular gaming), a Dynamic IP is perfectly fine and standard. You only need a Static IP (an address that never changes) if you are running a server from your house, hosting a website, or accessing remote security cameras that require a permanent, unchanging address to dial into. Otherwise, save your money!",
+    "lang": "en"
+  },
+  {
+    "instruction": "لدي نظام أمان وكاميرات تعمل بالواي فاي، هل هذا آمن؟",
+    "output": "الكاميرات اللاسلكية مريحة جداً، لكنها تعتمد على استقرار الواي فاي والكهرباء. إذا انقطع الإنترنت، أو قام لص محترف باستخدام جهاز تشويش (Wi-Fi Jammer)، ستفقد الاتصال بكاميراتك. للأنظمة الأمنية شديدة الحساسية، يُفضل دائماً استخدام كاميرات سلكية (PoE) لأنها تنقل البيانات والكهرباء عبر كابل واحد ولا يمكن التشويش عليها لاسلكياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je couper les antennes de mon routeur car elles sont laides ?",
+    "output": "Surtout pas ! Les antennes ne sont pas de simples morceaux de plastique décoratifs. Elles contiennent les fils métalliques qui diffusent les ondes radio. Si vous les coupez, vous détruisez physiquement la capacité de votre routeur à émettre du Wi-Fi. Vous n'aurez plus du tout d'internet sans fil.",
+    "lang": "fr"
+  }
+]

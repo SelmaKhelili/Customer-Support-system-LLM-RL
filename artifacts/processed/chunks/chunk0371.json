@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'CGNAT' and why is it making my security cameras stop working?",
+    "output": "CGNAT is when an ISP shares one public IP address between hundreds of customers to save money. In 2026, this makes 'Port Forwarding' impossible. If you can't access your home cameras from outside, you're likely behind CGNAT. You’ll usually need to request a 'Real IP' from your provider to fix it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني 'الواي فاي' في المطار تسجيل الدخول عبر صفحة ويب؟",
+    "output": "هذه تسمى **Captive Portal**. هي وسيلة لوجستية ليضمن المطار أنك وافقت على شروط الاستخدام، أو لجمع بياناتك، أو لعرض إعلانات. في 2026، كن حذراً؛ هذه الصفحات هي المكان المفضل للهاكرز لسرقة كلمات المرور عبر شبكات وهمية. استخدم دائماً VPN.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les adresses IPv6 sont-elles indispensables en 2026 ?",
+    "output": "Parce qu'on a épuisé toutes les adresses IPv4 (environ 4 milliards). Avec l'explosion des objets connectés (frigos, montres, voitures), chaque appareil a besoin d'une identité unique. IPv6 offre des milliards de milliards d'adresses, assez pour donner une IP à chaque grain de sable sur Terre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Last Mile' problem in internet logistics?",
+    "output": "It's the hardest and most expensive part of the network. You can have a 10,000 km undersea cable, but if the last 500 meters from the street to your house is old, rusty copper, your internet will still be slow. In 2026, the global race is to replace that 'last mile' with fiber optic cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'بينغ' (Ping) يتأثر بحالة الطقس في الألياف البصرية؟",
+    "output": "لا، وهذا هو جمال الألياف. الضوء لا يتأثر بالمطر أو البرق أو الرطوبة مثل أسلاك النحاس القديمة. في 2026، إذا انقطعت الإنترنت أثناء عاصفة، فالمشكلة غالباً سقوط شجرة على الكابل أو انقطاع الكهرباء في السنترال، وليست 'تشويشاً' من المطر نفسه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Traceroute' et comment ça aide à diagnostiquer un lag ?",
+    "output": "C'est une commande qui montre chaque 'escale' de votre paquet de données. Si votre jeu lag en 2026, le traceroute vous dira si le bouchon est chez vous, chez votre opérateur à Alger, ou sur un serveur à Francfort. C'est le GPS du diagnostic réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Multi-Link Operation' (MLO)?",
+    "output": "MLO is a game-changer for 2026. Normally, your phone picks either 2.4GHz or 5GHz. With MLO, it connects to **both** simultaneously. It’s like driving on two lanes at once; if one gets congested, the data instantly flows through the other without a single millisecond of interruption.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تختلف سرعة الإنترنت في 'سبيد تست' عن سرعة التحميل الحقيقية؟",
+    "output": "لأن 'سبيد تست' يختار أقرب سيرفر لك (غالباً في الجزائر) ليقيس أقصى قدرة لخطك. أما عندما تحمل ملفاً من أمريكا، فأنت تخضع لقيود السيرفر البعيد وزحام الكابلات الدولية. في 2026، السرعة هي 'سلسلة'، وقوتها تعتمد على أضعف حلقة فيها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon routeur chauffe-t-il autant en été ?",
+    "output": "Un routeur 2026 est un petit ordinateur puissant qui traite des millions de données par seconde. Sans ventilateur, il compte sur la dissipation passive. En Algérie, avec 40°C à l'ombre, s'il est enfermé dans un meuble, il va 'throttler' (ralentir) pour ne pas griller. Donnez-lui de l'air !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and how does it feel in 2026?",
+    "output": "Packet loss is when 'pieces' of your data disappear in transit. In a video call, it feels like the other person is skipping words. In gaming, it’s 'rubber-banding'—you run forward, but suddenly teleport back. It's usually caused by bad Wi-Fi signal or a damaged cable, and it's much worse than high ping.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ 'Hub' والـ 'Switch'؟ (وهل ما زال الناس يستخدمون الـ Hub؟)",
+    "output": "الـ Hub غبي؛ يرسل البيانات لكل الأجهزة المتصلة ويسبب زحاماً. الـ **Switch** ذكي؛ يعرف مكان كل جهاز ويرسل البيانات له فقط. في 2026، الـ Hub انقرض تقريباً، وأي جهاز تشتريه اليوم هو Switch يضمن لك لوجستيات بيانات نظيفة وسريعة داخل منزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'DNS Leak' et pourquoi est-ce dangereux ?",
+    "output": "C'est quand vous utilisez un VPN pour être anonyme, mais que votre ordinateur continue d'envoyer des requêtes à votre fournisseur d'accès pour trouver l'adresse des sites. En 2026, cela signifie que votre opérateur sait toujours ce que vous regardez, même si votre trafic est crypté. C'est une faille de vie privée majeure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic DNS' (DDNS) for home servers?",
+    "output": "Most home IPs change every time you reboot. DDNS gives you a permanent name (like `myhouse.ddns.com`). In 2026, if you want to access your smart home cameras or a private file server while traveling abroad, DDNS is the bridge that keeps you connected regardless of IP changes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقوية الواي فاي عبر تغيير 'القناة' (Channel) يدوياً؟",
+    "output": "نعم! تخيل الواي فاي كطريق سريع. إذا كان كل جيرانك يستخدمون القناة 6، سيحدث ازدحام. في 2026، استخدم تطبيق 'WiFi Analyzer' وابحث عن قناة فارغة (غالباً 1 أو 11 في تردد 2.4). هذا التغيير البسيط قد يضاعف سرعتك في المناطق السكنية المزدحمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles Ethernet ont-ils des catégories (Cat5, Cat6, Cat8) ?",
+    "output": "Chaque catégorie définit la 'vitesse limite' et l'isolation du câble. En 2026, le **Cat6** est le standard pour 1 Gbps. Le **Cat8** est une bête de course pour les centres de données (40 Gbps). Utiliser un vieux câble Cat5 sur une fibre de 300 Mbps, c'est comme conduire une Formule 1 sur une route de terre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency Compensation' in 2026 online games?",
+    "output": "It's a coding trick. The game server tries to predict where you are going based on your last movement to hide your lag. This is why sometimes you get shot 'behind a wall.' The server thought you were still in the open because your data packet hadn't arrived yet. It's a logistical lie to keep the game smooth.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يصر المبرمجون على استخدام كابل الـ 'إيثرنت' بدلاً من الواي فاي؟",
+    "output": "لأن المبرمج يكره العشوائية. الواي فاي قد ينهار لثانية بسبب جدار أو هاتف جارك. الكابل يوفر 'بيئة معزولة' وثباتاً بنسبة 100%. في 2026، إذا كنت تقوم برفع كود حساس أو تحديث سيرفر، فالثبات أهم بكثير من حرية الحركة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Point d'Accès' (AP) ?",
+    "output": "C'est un appareil qui transforme une connexion filaire en signal Wi-Fi. En 2026, si votre maison est grande, ne mettez pas des répéteurs (qui sont lents) ; tirez un câble Ethernet jusqu'à l'autre bout de la maison et installez un AP. C'est la solution logistique pro pour avoir du Wi-Fi parfait partout.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Anycast' in 2026 web logistics?",
+    "output": "Anycast allows multiple servers around the world to have the same IP address. When you type `google.com`, the network automatically routes you to the server physically closest to you. In 2026, this is why global services feel so fast—you're actually talking to a machine just a few kilometers away.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'فايبر' (Fiber) آمن من التجسس أكثر من النحاس؟",
+    "output": "نعم. أسلاك النحاس تصدر موجات كهرومغناطيسية يمكن التقاطها عن بعد. الألياف البصرية تنقل 'نبضات ضوئية' داخل زجاج محكم. من الصعب جداً 'التنصت' على كابل ألياف دون كسر الزجاج وإطفاء الإشارة تماماً. في 2026، هي الوسيلة الأكثر أماناً لنقل البيانات الحساسة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi 'disparaît' quand j'utilise mon casque Bluetooth ?",
+    "output": "Parce que le Bluetooth et le Wi-Fi 2.4GHz partagent la même fréquence. En 2026, c'est un problème de 'pollution hertzienne'. Si votre casque est de mauvaise qualité, il 'bave' sur les fréquences voisines. La solution ? Passez votre Wi-Fi en 5GHz, là où le Bluetooth n'a pas le droit d'aller.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Network Neutrality' and why should I care in 2026?",
+    "output": "Net Neutrality means your ISP must treat all data equally. They shouldn't slow down Netflix to make their own TV service faster. In 2026, it’s a major logistical and political debate. You want an internet where the ISP is just a 'dumb pipe' and doesn't decide which sites load faster based on who paid them.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'Guest Network' في راوتر البيت؟",
+    "output": "هي شبكة واي فاي معزولة لضيوفك. هي تمنحهم الإنترنت، لكنها تمنعهم من رؤية ملفاتك الشخصية أو الدخول للطابعة أو التحكم في أجهزة البيت الذكية. في 2026، هي ضرورة أمنية؛ لا تعطي باسوورد شبكتك الأساسية لأي شخص، حتى لو كان صديقك المقرب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Firewall' (Pare-feu) matériel ?",
+    "output": "C'est un boîtier physique dédié qui examine chaque miette de donnée entrant chez vous. En 2026, les entreprises et les gamers sérieux les utilisent pour bloquer les attaques DDoS et les malwares avant même qu'ils n'atteignent l'ordinateur. C'est la douane privée de votre connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Starlink' and is it better than Algerian Fiber in 2026?",
+    "output": "Starlink uses thousands of low-orbit satellites. It's a logistical miracle for rural areas or the Sahara desert where cables don't exist. However, in 2026, Fiber in Algiers is still faster, cheaper, and has lower latency. Satellite is for 'where no one goes'; Fiber is for 'where everyone lives.'",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينصح دائماً بوضع الراوتر في 'منتصف' البيت؟",
+    "output": "لأن الواي فاي يبث بشكل دائري (مثل المظلة). إذا وضعت الراوتر عند النافذة، فأنت ترسل نصف الإشارة للشارع لكي يستفيد منها العصافير. في 2026، التوزيع اللوجستي الصحيح للإشارة يبدأ من المركز، بعيداً عن الجدران الخرسانية السميكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma Smart TV lag alors que mon PC est rapide ?",
+    "output": "Les Smart TV ont souvent des processeurs Wi-Fi très bas de gamme pour réduire les coûts. En 2026, même une télé 4K peut avoir un récepteur Wi-Fi moins performant qu'un smartphone de 2020. Si possible, branchez votre télé en Ethernet pour éviter les frustrations pendant vos films.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Symmetrical Bandwidth'?",
+    "output": "It means your Upload speed is the same as your Download speed. In the old ADSL days, upload was 1/10th of download. In 2026, professional fiber plans are symmetrical, which is vital if you're a YouTuber uploading 4K videos or an architect sending huge 3D files to clients.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني 'وضع الجسر' (Bridge Mode) في المودم؟",
+    "output": "يعني أنك تعطل وظيفة 'الراوتر' في جهاز اتصالات الجزائر وتجعله مجرد 'ممر' للبيانات. ثم تربط معه راوتر احترافياً (مثل ASUS أو TP-Link) ليقوم هو بكل العمل الذكي. في 2026، هذا هو الخيار الأول لكل شخص يريد تحكماً كاملاً في شبكته وقوة واي فاي حقيقية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Propagation par Multitrajet' ?",
+    "output": "C'est quand le signal Wi-Fi rebondit sur les murs et arrive à votre téléphone via plusieurs chemins différents. Autrefois, c'était un problème. En 2026, avec la technologie **MIMO**, le routeur utilise ces rebonds pour renforcer le signal au lieu de le brouiller. C'est de la magie logistique.",
+    "lang": "fr"
+  }
+]

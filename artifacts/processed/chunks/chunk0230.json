@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I'm receiving too many 'Missed Call' alerts from international scammers.",
+    "output": "We recommend not calling back unknown international numbers. You can activate our 'Spam Shield' via the app to filter these calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je suspendre mon abonnement pendant une hospitalisation ?",
+    "output": "Oui, sur présentation d'un justificatif médical, nous pouvons suspendre les frais d'abonnement pour une durée allant jusqu'à 2 mois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة كمية البيانات المستهلكة في 'اليوتيوب' فقط؟",
+    "output": "في تطبيقنا، انتقل إلى 'تفاصيل الاستهلاك'؛ ستجد رسماً بيانياً يوضح توزيع استهلاكك على التطبيقات (يوتيوب، تيك توك، إلخ).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check if a website is blocked by our national firewall?",
+    "output": "If you see a 'Connection Reset' page only on specific local sites, it may be restricted. You can contact our support to verify the status.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux avoir une facture détaillée des SMS envoyés ?",
+    "output": "Oui, le relevé détaillé affiche l'heure et le destinataire de chaque SMS, mais le contenu du message reste strictement confidentiel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني دفع اشتراك الإنترنت لعام كامل مقدماً؟",
+    "output": "نعم، وعند الدفع المسبق لـ 12 شهراً، ستحصل على شهرين إضافيين مجاناً كهدية من الشركة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I have a public business; can I install your fiber for my customers?",
+    "output": "Yes, we have a 'Business Wi-Fi' plan that allows you to provide a splash page for customers and separate the network from your office traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment désactiver le renouvellement automatique d'un pass roaming ?",
+    "output": "Les pass roaming ne se renouvellent jamais automatiquement. Une fois expirés, vous devez en acheter un nouveau manuellement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي الأجهزة المتوافقة مع تقنية الـ eSIM حالياً؟",
+    "output": "تشمل القائمة أجهزة آيفون (من XS فما فوق)، وسامسونج فئة S و Z، وجوجل بيكسل، وبعض ساعات آبل وسامسونج الذكية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I change the language of the automated voice menu (IVR)?",
+    "output": "Call 100, then press 9 for 'Settings'. You can then choose between Arabic, French, and English for all future system prompts.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser mon téléphone comme répéteur Wi-Fi ?",
+    "output": "La plupart des smartphones modernes permettent le 'Wi-Fi Bridge' ou 'Partage de connexion' pour étendre le signal à un autre appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'رصيد الطوارئ'؟",
+    "output": "إذا كان رصيدك أقل من 5 دج، اطلب الكود *112# للحصول على رصيد طوارئ بقيمة 30 دج مكالمات أو 50 ميجابايت إنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to block a specific MAC address from my Wi-Fi. How?",
+    "output": "Go to 'Security' > 'MAC Filtering' in your router settings. Add the MAC address of the device you want to block and set the rule to 'Deny'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quels sont les horaires d'ouverture du support technique par chat ?",
+    "output": "Notre équipe de support technique par chat est disponible 7j/7 de 08h00 à 22h00 pour vous aider en temps réel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني تتبع استهلاك الموظفين في شركتي؟",
+    "output": "نعم، عبر 'منصة مدير الأعمال' يمكنك الحصول على تقارير دورية حول استهلاك كل شريحة مرتبطة بعقد الشركة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I cancel my application for a new fiber line?",
+    "output": "You can cancel your request within 48 hours of submission by calling 121 or visiting the agency where you applied.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM supporte les paiements mobiles ?",
+    "output": "Toutes nos cartes SIM récentes sont compatibles. Il vous suffit d'ouvrir un compte chez un partenaire bancaire agréé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد شراء شريحة سياحية (Tourist SIM) لمدة 15 يوماً.",
+    "output": "نوفر باقة 'مرحباً' للسياح؛ تمنحك 20 جيجابايت ومكالمات دولية مخفضة صالحة لمدة 15 يوماً بسعر 1500 دج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm moving to a flat with no phone line. Can I still get internet?",
+    "output": "Yes, we recommend our 'Fixed 4G/5G' service which uses a high-power outdoor modem and does not require a physical phone line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser des points de fidélité pour payer ma facture ADSL ?",
+    "output": "Oui, vous pouvez convertir vos points en 'Bon de réduction' applicable directement sur le montant de votre prochaine facture.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تحويل شريحتي من مسبقة الدفع إلى دفع بعدي؟",
+    "output": "يجب أن يكون رقمك نشطاً منذ 3 أشهر على الأقل. توجه للوكالة مع بطاقة الهوية لتمضية عقد الـ Postpaid الجديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I factory reset my Mi-Fi device?",
+    "output": "Open the battery cover and locate the small 'Reset' hole. Press it with a pin for 5 seconds while the device is on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment activer le service de conférence à 3 ?",
+    "output": "Pendant un appel, composez le numéro du deuxième correspondant, puis appuyez sur 'Grouper' ou 'Conférence' sur votre écran.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يتم شحن رصيدي عند استخدام الكود التقليدي؟",
+    "output": "تأكد من إدخال الأرقام الـ 14 الموجودة على بطاقة التعبئة بشكل صحيح. إذا تكرر الخطأ، جرب الشحن عبر التطبيق باستخدام الكاميرا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خدمة 'الرقم المفضل' للحصول على تخفيضات في المكالمات؟",
+    "output": "يمكنك إضافة رقمك المفضل عبر طلب الكود *140# واختيار 'إضافة رقم'. ستحصل على تخفيض 50% على جميع المكالمات الصادرة لهذا الرقم مقابل رسوم شهرية قدرها 100 دج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I suspect my fiber modem has been hacked because there are many unknown devices in the list. What should I do?",
+    "output": "Immediately perform a factory reset, change the SSID, and use a strong WPA3 password. You should also disable WPS and remote management in the 'Security' tab of your router settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser mon forfait 4G pour regarder Netflix en HD ?",
+    "output": "Oui, mais soyez prudent : le streaming en HD consomme environ 3 Go par heure. Nous vous conseillons d'activer le 'Mode Économie' dans l'application Netflix pour optimiser votre data.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر لي فاتورة 'استهلاك إضافي' رغم أنني مشترك في باقة غير محدودة؟",
+    "output": "الباقات غير المحدودة تشمل البيانات فقط عادةً. الاستهلاك الإضافي قد يكون ناتجاً عن مكالمات دولية، رسائل نصية قصيرة، أو خدمات القيمة المضافة (مثل المسابقات) التي لا تغطيها الباقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I configure my Outlook email using your professional mail server settings?",
+    "output": "Use imap.telecom.dz (Port 993, SSL) for incoming and smtp.telecom.dz (Port 465, SSL) for outgoing. Ensure 'My outgoing server requires authentication' is checked.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Le voyant 'Internet' de mon modem est orange au lieu de vert, qu'est-ce que cela signifie ?",
+    "output": "Un voyant orange signifie que la connexion physique est établie mais que l'authentification a échoué. Vérifiez que votre nom d'utilisateur et mot de passe de connexion sont correctement saisis.",
+    "lang": "fr"
+  }
+]

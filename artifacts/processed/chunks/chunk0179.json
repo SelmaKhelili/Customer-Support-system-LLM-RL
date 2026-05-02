@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I host a server at home?",
+    "output": "Yes but you need a static IP address. We offer this feature for an additional monthly fee.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استضافة خادم في المنزل؟",
+    "output": "نعم ولكنك تحتاج إلى عنوان شبكة ثابت. نحن نقدم هذه الميزة مقابل رسوم شهرية إضافية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je peux heberger un serveur a la maison?",
+    "output": "Oui mais vous devez avoir une adresse IP statique. Nous proposons cette option pour un prix mensuel supplementaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "WiFi does not reach my bedroom.",
+    "output": "Large homes need a mesh network. These devices work together to blanket your entire house with strong signals.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الواي فاي لا يصل إلى غرفة نومي.",
+    "output": "المنازل الكبيرة تحتاج إلى شبكة متداخلة. تعمل هذه الأجهزة معا لتغطية منزلك بالكامل بإشارات قوية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le WiFi ne capte pas dans ma chambre.",
+    "output": "Les grandes maisons necessitent un reseau maille. Ces appareils travaillent ensemble pour couvrir toute votre maison avec un signal fort.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My Xbox says strict NAT.",
+    "output": "This happens when two routers conflict. Enable bridge mode on your provider modem to fix multiplayer issues.",
+    "lang": "en"
+  },
+  {
+    "instruction": "يقول جهازي أن نوع الاتصال صارم.",
+    "output": "يحدث هذا عندما يتعارض جهازا توجيه. قم بتمكين وضع الجسر على مودم المزود الخاص بك لإصلاح مشاكل اللعب الجماعي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma console affiche un NAT strict.",
+    "output": "Cela se produit quand deux routeurs entrent en conflit. Activez le mode pont sur le modem de votre fournisseur pour regler vos problemes multijoueurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I pay my internet bill?",
+    "output": "Log into our customer portal. You can use your credit card or set up automatic monthly payments.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أدفع فاتورة الإنترنت الخاصة بي؟",
+    "output": "سجل الدخول إلى بوابة العملاء الخاصة بنا. يمكنك استخدام بطاقتك الائتمانية أو إعداد مدفوعات شهرية تلقائية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment payer ma facture internet?",
+    "output": "Connectez vous sur notre portail client. Vous pouvez utiliser votre carte bancaire ou configurer des paiements automatiques mensuels.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I am moving to a new apartment.",
+    "output": "Provide us your new address two weeks before moving. We will transfer your landline number and fiber service.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أنا أنتقل إلى شقة جديدة.",
+    "output": "زودنا بعنوانك الجديد قبل أسبوعين من الانتقال. سنقوم بنقل رقم هاتفك الأرضي وخدمة الألياف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je demenage dans un nouvel appartement.",
+    "output": "Donnez nous votre nouvelle adresse deux semaines avant de demenager. Nous allons transferer votre ligne fixe et votre service fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How to hide my wireless network name?",
+    "output": "Access your router settings. Uncheck the broadcast option for your SSID and save the changes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أخفي اسم شبكتي اللاسلكية؟",
+    "output": "قم بالوصول إلى إعدادات جهاز التوجيه الخاص بك. قم بإلغاء تحديد خيار البث لاسم شبكتك واحفظ التغييرات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment cacher le nom de mon reseau sans fil?",
+    "output": "Accedez aux parametres de votre routeur. Decochez la case de diffusion de votre nom de reseau et sauvez les modifications.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I activate an eSIM?",
+    "output": "Scan the barcode provided in our welcome email using your phone camera. Follow the prompt to download your profile.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أقوم بتفعيل الشريحة الإلكترونية؟",
+    "output": "امسح الرمز الشريطي المقدم في بريدنا الإلكتروني الترحيبي باستخدام كاميرا هاتفك. اتبع التعليمات لتنزيل ملف التعريف الخاص بك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer une carte eSIM?",
+    "output": "Scannez le code barre fourni dans notre email de bienvenue avec la camera de votre telephone. Suivez les instructions pour telecharger votre profil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I receive too many spam calls.",
+    "output": "You can register your number on the national do not call list. Also enable the spam filter inside your phone settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أتلقى الكثير من المكالمات غير المرغوب فيها.",
+    "output": "يمكنك تسجيل رقمك في القائمة الوطنية لعدم الاتصال. قم أيضا بتمكين مرشح البريد المزعج داخل إعدادات هاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je recois trop de appels indesirables.",
+    "output": "Vous pouvez inscrire votre numero sur la liste nationale contre le demarchage. Activez aussi le filtre anti spam dans les reglages de votre telephone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How much mobile data do I have left?",
+    "output": "Dial the short code star one two three hash to see your remaining balance directly on your screen.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كم تبقى لدي من بيانات الهاتف المحمول؟",
+    "output": "اطلب الرمز القصير نجمة واحد اثنان ثلاثة مربع لرؤية رصيدك المتبقي مباشرة على شاشتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Combien de donnees mobiles me reste il?",
+    "output": "Composez le code court etoile un deux trois diese pour voir votre solde restant directement sur votre ecran.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How many devices can my router handle?",
+    "output": "Standard models manage around twenty devices smoothly. If you connect smart home devices consider a premium gaming router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كم عدد الأجهزة التي يمكن لجهاز التوجيه الخاص بي التعامل معها؟",
+    "output": "تدير النماذج القياسية حوالي عشرين جهازا بسلاسة. إذا قمت بتوصيل أجهزة المنزل الذكي ففكر في جهاز توجيه متميز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Combien de appareils mon routeur peut gerer?",
+    "output": "Les modeles standards gerent environ vingt appareils sans probleme. Si vous connectez des accessoires de maison intelligente prenez un routeur premium.",
+    "lang": "fr"
+  }
+]

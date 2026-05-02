@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Do router antennas need to point straight up?",
+    "output": "It depends on where you need the signal. Antennas radiate a signal outwards, like a donut shape around the antenna. If you want horizontal coverage across one floor, point them straight up. If you need coverage on a floor above or below, angle one or more antennas flat (horizontally).",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يجب أن تكون هوائيات المودم موجهة للأعلى بشكل مستقيم؟",
+    "output": "هذا يعتمد على المكان الذي تريد تغطيته. الهوائيات تبث الإشارة على شكل دائرة (مثل كعكة الدونات) حول الهوائي. لتغطية أفقية في طابق واحد، وجهها للأعلى. أما إذا كنت تريد تغطية طابق علوي أو سفلي، قم بإمالة أحد الهوائيات ليكون أفقياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Faut-il pointer les antennes du routeur vers le haut ?",
+    "output": "Cela dépend d'où vous avez besoin de signal. Les antennes diffusent le signal en forme de beignet autour d'elles. Pour une couverture horizontale sur un seul étage, pointez-les vers le haut. Pour couvrir un étage supérieur ou inférieur, inclinez une ou plusieurs antennes à l'horizontale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why can't I find my 5GHz network on my older laptop?",
+    "output": "Your older laptop likely has a Wi-Fi card that only supports the 2.4GHz band (like 802.11b/g/n). It physically lacks the hardware to 'see' or connect to a 5GHz frequency. You can fix this by buying a cheap USB Wi-Fi adapter that supports dual-band or Wi-Fi 5/6.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر شبكة 5GHz في حاسوبي المحمول القديم؟",
+    "output": "حاسوبك القديم يحتوي غالباً على بطاقة شبكة تدعم فقط تردد 2.4GHz. إنه يفتقر فيزيائياً للعتاد اللازم لـ 'رؤية' أو الاتصال بتردد 5GHz. يمكنك حل هذا المشكل بشراء محول واي فاي USB رخيص يدعم التردد المزدوج (Dual-band).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon vieux PC portable ne voit-il pas le réseau 5GHz ?",
+    "output": "Votre vieux PC possède probablement une carte Wi-Fi qui ne supporte que la bande 2.4GHz. Il lui manque physiquement le matériel pour capter la fréquence 5GHz. Vous pouvez régler cela en achetant un petit adaptateur Wi-Fi USB compatible double bande.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Are powerline adapters (CPL) better than Wi-Fi repeaters?",
+    "output": "In most cases, yes. Powerline adapters use your home's electrical wiring to transmit data, creating a pseudo-wired connection. This bypasses thick walls that block Wi-Fi signals. However, their performance depends heavily on the age and quality of your home's electrical wiring.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل أجهزة نقل الإنترنت عبر الكهرباء (CPL) أفضل من مقويات الواي فاي؟",
+    "output": "نعم، في معظم الحالات. تستخدم أجهزة CPL الأسلاك الكهربائية في منزلك لنقل البيانات، مما يخلق اتصالاً يشبه السلكي. هذا يتجاوز الجدران السميكة التي تحجب إشارة الواي فاي. ومع ذلك، يعتمد أداؤها بشكل كبير على جودة وعمر التمديدات الكهربائية في المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Les boîtiers CPL sont-ils meilleurs que les répéteurs Wi-Fi ?",
+    "output": "Dans la plupart des cas, oui. Les CPL utilisent le réseau électrique de votre maison pour transmettre les données, créant une pseudo-connexion filaire. Cela contourne les murs épais qui bloquent le Wi-Fi. Cependant, leurs performances dépendent de la qualité de votre installation électrique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does hiding my Wi-Fi name (SSID) make it safe from hackers?",
+    "output": "Not at all. Hiding your SSID only stops casual users from seeing it in their network list. Anyone using free, basic scanning tools can still detect a hidden network in seconds. Instead of hiding it, focus on using a strong password and WPA3 encryption.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل إخفاء اسم شبكة الواي فاي (SSID) يحميها من الاختراق؟",
+    "output": "إطلاقاً. إخفاء الشبكة يمنع فقط المستخدمين العاديين من رؤيتها في قائمة هواتفهم. أي شخص يستخدم برامج فحص شبكات بسيطة ومجانية يمكنه اكتشاف الشبكة المخفية في ثوانٍ. بدلاً من إخفائها، ركز على استخدام كلمة سر قوية وتشفير WPA3.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Cacher le nom de mon Wi-Fi (SSID) le protège-t-il des hackers ?",
+    "output": "Pas du tout. Cacher votre SSID empêche juste les utilisateurs lambdas de le voir. Toute personne utilisant des logiciels de scan gratuits peut détecter un réseau masqué en quelques secondes. Concentrez-vous plutôt sur un mot de passe fort et le chiffrement WPA3.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the WPS button on my router, and should I use it?",
+    "output": "WPS (Wi-Fi Protected Setup) lets you connect devices by pressing a button instead of typing a password. While convenient, it's a known security risk because the PIN system it uses is easily crackable by hackers. We strongly recommend disabling WPS in your router's settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو زر WPS في المودم، وهل يجب أن أستخدمه؟",
+    "output": "تقنية WPS تسمح لك بتوصيل الأجهزة عبر ضغطة زر دون كتابة كلمة السر. رغم سهولتها، إلا أنها تشكل ثغرة أمنية معروفة لأن نظام الـ PIN الذي تستخدمه يسهل اختراقه. ننصح بشدة بتعطيل ميزة WPS من إعدادات المودم الخاص بك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "À quoi sert le bouton WPS sur mon routeur, dois-je l'utiliser ?",
+    "output": "Le WPS permet de connecter des appareils en appuyant sur un bouton au lieu de taper le mot de passe. Bien que pratique, c'est une faille de sécurité connue car son système de code PIN est facilement piratable. Nous recommandons de désactiver le WPS dans vos paramètres.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My game lags terribly whenever someone else watches Netflix. Why?",
+    "output": "This is called 'Bufferbloat'. Your router is prioritizing the massive chunks of video data for Netflix over the tiny, but time-sensitive, data packets for your game. To fix this, look for a feature called QoS (Quality of Service) in your router settings to prioritize gaming traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لعبتي تتقطع بشكل رهيب عندما يشاهد شخص آخر نتفليكس. لماذا؟",
+    "output": "هذا ما يسمى بـ 'Bufferbloat'. المودم الخاص بك يعطي الأولوية لبيانات الفيديو الضخمة لنتفليكس على حساب بيانات اللعبة الصغيرة ولكن الحساسة للوقت. لحل هذه المشكلة، ابحث عن ميزة تسمى QoS في إعدادات المودم لإعطاء الأولوية لبيانات الألعاب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon jeu lagge énormément dès que quelqu'un regarde Netflix. Pourquoi ?",
+    "output": "C'est ce qu'on appelle le 'Bufferbloat'. Votre routeur donne la priorité aux gros paquets vidéo de Netflix plutôt qu'aux petits paquets urgents de votre jeu. Pour corriger ça, activez l'option QoS (Qualité de Service) dans votre routeur pour prioriser le jeu.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Should I create a separate Guest Network for visitors?",
+    "output": "Absolutely. A Guest Network gives visitors internet access but isolates them from your main network. This means if a friend's phone has malware, it can't spread to your PC or smart home devices. Plus, you don't have to share your main password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يجب أن أقوم بإنشاء شبكة ضيوف منفصلة للزوار؟",
+    "output": "بالتأكيد. شبكة الضيوف تمنح الزوار اتصالاً بالإنترنت لكنها تعزلهم عن شبكتك الرئيسية. هذا يعني أنه إذا كان هاتف صديقك مصاباً بفيروس، فلن ينتقل إلى حاسوبك أو أجهزتك الذكية. كما أنك لن تضطر لمشاركة كلمة السر الرئيسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Dois-je créer un réseau invité (Guest Network) séparé pour mes visiteurs ?",
+    "output": "Absolument. Un réseau invité donne accès à internet mais isole les visiteurs de votre réseau principal. Si le téléphone d'un ami a un virus, il ne pourra pas infecter votre PC ou vos appareils domotiques. De plus, vous gardez votre mot de passe privé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My Wi-Fi is slow at night. Would changing the channel help?",
+    "output": "Yes! If you live in an apartment, your neighbors' routers are likely on the same default channels (1, 6, or 11 for 2.4GHz). When everyone is home at night, the airwaves get congested. Changing your router to a less crowded channel can significantly improve stability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الواي فاي بطيء في الليل. هل تغيير القناة (Channel) سيساعد؟",
+    "output": "نعم! إذا كنت تسكن في عمارة، فغالباً أجهزة الجيران تستخدم نفس القنوات الافتراضية (1 أو 6 أو 11 لتردد 2.4GHz). في الليل، يحدث ازدحام كبير في الإشارات. تغيير قناة المودم إلى قناة أقل ازدحاماً يمكن أن يحسن الاستقرار بشكل كبير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon Wi-Fi est lent le soir. Changer de canal (Channel) peut-il aider ?",
+    "output": "Oui ! Si vous êtes en appartement, les box des voisins utilisent souvent les mêmes canaux par défaut (1, 6 ou 11 pour le 2.4GHz). Le soir, les ondes sont saturées. Changer de canal pour un autre moins encombré peut grandement améliorer la stabilité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I tape the fiber optic cable sharply around the corners of my wall?",
+    "output": "No, never! Fiber optic cables contain actual glass strands. If you bend them at a sharp 90-degree angle, the glass will fracture, or the light signal will bounce back and fail. Always maintain a gentle curve (at least the size of a tennis ball) when routing fiber.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تثبيت كابل الألياف البصرية بشكل حاد حول زوايا الجدار؟",
+    "output": "لا، أبداً! كابلات الألياف البصرية تحتوي على زجاج حقيقي. إذا قمت بثنيها بزاوية 90 درجة حادة، سينكسر الزجاج أو سترتد إشارة الضوء وتفشل. حافظ دائماً على منحنى لطيف (بحجم كرة التنس على الأقل) عند تمرير الكابل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je plier le câble en fibre optique à 90 degrés dans les coins de mon mur ?",
+    "output": "Non, jamais ! Les câbles en fibre optique contiennent du vrai verre. Si vous les pliez à angle droit, le verre se brisera ou la lumière ne passera plus. Maintenez toujours une courbe douce (au moins la taille d'une balle de tennis) lors de l'installation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I still use 'admin' as my router's password. Is that a problem?",
+    "output": "It is a massive security risk. Leaving the default 'admin' password means any malware that slips into your network can easily log into your router, change your DNS settings, and redirect your banking traffic to fake websites. Change it immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما زلت أستخدم كلمة 'admin' ككلمة سر لدخول إعدادات المودم. هل هذه مشكلة؟",
+    "output": "هذه مخاطرة أمنية هائلة. ترك كلمة السر الافتراضية يعني أن أي فيروس يدخل شبكتك يمكنه تسجيل الدخول بسهولة للمودم، وتغيير إعدادات DNS، وتوجيه بياناتك البنكية لمواقع مزيفة. قم بتغييرها فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'utilise toujours 'admin' comme mot de passe de mon routeur. Est-ce grave ?",
+    "output": "C'est un risque de sécurité majeur. Laisser 'admin' permet à n'importe quel malware d'accéder à votre routeur, de modifier vos paramètres DNS et de rediriger vos connexions bancaires vers de faux sites. Changez-le immédiatement.",
+    "lang": "fr"
+  }
+]

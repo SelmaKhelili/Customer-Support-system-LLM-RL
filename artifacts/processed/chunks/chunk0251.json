@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je installer mon propre serveur DNS (Pi-hole) avec votre modem ?",
+    "output": "Oui. Installez Pi-hole sur un Raspberry Pi, puis allez dans les paramètres DHCP du modem et changez le 'Primary DNS' par l'adresse IP de votre Pi-hole. Cela bloquera les pubs sur tout votre réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل الواي فاي في الطابق العلوي رغم أن الإشارة تظهر 'كاملة'؟",
+    "output": "قد تكون الإشارة 'وهمية' بسبب تداخل الترددات. جرب تغيير 'قناة الواي فاي' (Channel) يدوياً إلى 1 أو 6 أو 11 في تردد 2.4GHz، أو استخدم جهاز 'Mesh' لضمان تغطية حقيقية وسريعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'USB Tethering' from my phone to your 4G router for backup?",
+    "output": "Most 4G routers do not support 'USB WAN' input. The USB port on the router is usually for file sharing. To use your phone as backup, you would need to use its 'Mobile Hotspot' feature directly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM est compatible avec le service 'E-Sim' ?",
+    "output": "L'E-Sim n'est pas liée à votre carte physique, mais à votre smartphone. Si votre téléphone est compatible (iPhone 11+, Samsung S20+), vous pouvez convertir votre numéro en agence sans avoir besoin de puce physique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية حظر أرقام معينة من الاتصال بهاتفي الأرضي.",
+    "output": "يمكنك تفعيل خدمة 'حظر المكالمات الواردة' لبعض الأرقام عبر الكود *35*رمز السر# (الرمز الافتراضي 0000). لإضافة رقم للقائمة السوداء، يرجى مراجعة دليل استخدام جهاز الهاتف الخاص بك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I fix 'Double NAT' issues when using my own Google Nest Wi-Fi?",
+    "output": "To fix Double NAT, you should set our provided modem to 'Bridge Mode'. If the modem doesn't support it, place the Google Nest IP in the 'DMZ' section of our modem to bypass its firewall.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer le mot de passe de mon compte 'E-Facture' ?",
+    "output": "Oui, sur le portail de facturation, cliquez sur 'Mot de passe oublié'. Un lien de réinitialisation sera envoyé à votre adresse e-mail de contact enregistrée lors de la signature du contrat.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة الإنترنت عند استخدام 'جهاز الميكروويف' في المطبخ؟",
+    "output": "الميكروويف يعمل على تردد 2.4GHz وهو نفس تردد الواي فاي القديم. لتجنب هذا التداخل، ننصح بالتبديل إلى تردد 5GHz في إعدادات المودم، فهو لا يتأثر بالأجهزة المنزلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I request an 'Audit' of my data usage for the last 7 days?",
+    "output": "We can provide a daily summary of data consumed (MB/GB). However, for privacy reasons, we cannot see 'what' you were browsing (websites/apps). You can check this locally in your phone's data settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est éligible au 'VDSL' (100 Mbps) ?",
+    "output": "L'éligibilité dépend de la distance entre votre maison et l'armoire technique (MSAN). Si vous êtes à moins de 800 mètres, vous pouvez demander le passage au VDSL gratuitement en agence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'رصيد المكافأة' (Points Bonus) بعد كل عملية شحن.",
+    "output": "التفعيل تلقائي. كلما شحنت رصيدك، تجمع نقاطاً في برنامج 'نقاطي'. يمكنك تحويل هذه النقاط إلى رصيد مكالمات أو إنترنت عبر الكود *555# واختيار 'استبدال النقاط'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check the 'Signal-to-Noise Ratio' (SNR) on my 4G Router?",
+    "output": "Go to Status > Device Information. Look for 'SINR' or 'SNR'. A value above 10dB is good. If it's below 0dB, you are in a high-interference zone and should move the router closer to a window.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser ma connexion internet pour faire de la 'Domotique' (Smart Home) ?",
+    "output": "Absolument. Nos modems supportent jusqu'à 32 appareils simultanés. Nous recommandons de créer un SSID séparé en 2.4GHz pour vos objets connectés afin de ne pas encombrer la bande 5GHz.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا أستطيع الدخول إلى 'فضاء الزبون' رغم أن معلوماتي صحيحة؟",
+    "output": "تأكد من عدم وجود مسافات زائدة قبل أو بعد اسم المستخدم. إذا نسيت كلمة السر، استخدم خيار 'استرجاع'؛ سيصلك رمز التحقق على رقم الهاتف المرتبط بالعقد حصراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I block my kids from using the internet during 'School Hours'?",
+    "output": "Yes, use the 'Time Schedule' under Parental Controls. You can set a rule to disable internet access for their specific devices from Sunday to Thursday, between 08:00 and 16:00.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon adresse IP est 'Blacklistée' par certains sites web ?",
+    "output": "Si vous n'arrivez plus à accéder à un site spécifique, visitez 'WhatIsMyIP' et vérifiez votre IP sur un site comme 'Spamhaus'. Si elle est bloquée, redémarrez votre modem pour changer d'IP.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تحويل مكالمات الهاتف الثابت إلى هاتفي النقال عند الخروج.",
+    "output": "اطلب الكود *21*رقم_هاتفك_النقال# من الهاتف الثابت. سيتم تحويل جميع المكالمات الواردة للأرضي إلى نقالك (تطبق تعريفة المكالمة العادية من الثابت إلى النقال).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'IPv6' on my home network? Is it better for gaming?",
+    "output": "IPv6 can reduce lag in games that support it (like Fortnite/Call of Duty) as it removes the need for NAT. Enable 'IPv6' in the WAN settings of your router and set it to 'Auto-Config/DHCPv6'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je demander un 'Remboursement' si ma fibre a été coupée par des travaux de voirie ?",
+    "output": "Oui. Une fois la connexion rétablie, déposez une réclamation avec la durée de l'interruption. Un avoir sera crédité sur votre prochaine facture au prorata des jours de coupure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'الشبكة غير متوفرة' عند محاولة إجراء مكالمة فيديو؟",
+    "output": "مكالمات الفيديو تتطلب سرعة رفع (Upload) مستقرة. إذا كنت تستخدم 4G، تأكد من وجود إشارة 4G+ كاملة. إذا كنت في الألياف، تأكد من عدم وجود تحميل ملفات ضخمة في الخلفية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Port 25' for my home email server?",
+    "output": "For security reasons, Port 25 is blocked on all residential plans to prevent spam. We recommend using secure ports like 587 or 465, or upgrading to a Professional Business plan.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma consommation de données est 'HORS FORFAIT' ?",
+    "output": "Dès que vous atteignez 90% de votre forfait, vous recevez un SMS d'alerte. Si vous continuez, la connexion se coupe ou bascule en débit réduit selon votre offre. Vous ne paierez jamais plus sans votre accord.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل خدمة 'الرصيد الاحتياطي' (Reserve) لحالات الطوارئ.",
+    "output": "هذه الميزة تتيح لك تخصيص جزء من رصيدك كـ 'رصيد مخفي' لا يستهلك إلا عند تفعيله يدوياً. يمكن ضبطها عبر تطبيق الهاتف في قسم 'إدارة المحفظة المالية'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check the 'Uptime' of my router? It seems to be restarting daily.",
+    "output": "Go to System Tools > System Log or Status. Look for 'System Uptime'. If it shows only a few hours despite being on all day, you may have a faulty power adapter or a firmware bug.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer mon modem ADSL actuel par un modem 'Fibre' ?",
+    "output": "Non, les technologies sont différentes. Pour passer à la Fibre, vous devez souscrire à un nouvel abonnement 'FTTH'. Un technicien viendra alors installer une prise optique et un nouveau modem ONT.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل كود تفعيل الإنترنت *100# على شريحتي الجديدة؟",
+    "output": "الشرائح الجديدة تحتاج أحياناً إلى 24 ساعة للتفعيل الكامل في النظام. إذا استمرت المشكلة، تأكد من أنك قمت بشحن رصيد كافٍ لتفعيل الباقة المختارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use a 'Wifi Range Extender' from another brand with your router?",
+    "output": "Yes, standard extenders are universal. However, we recommend using a 'Universal Repeater' mode during setup for the best compatibility with our provided hardware.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon téléphone supporte la 'VoLTE' sur votre réseau ?",
+    "output": "Si vous voyez l'icône 'VoLTE' ou '4G+' pendant que vous passez un appel, c'est que le service est actif. Cela permet d'avoir une voix HD et de surfer sur internet en même temps que l'appel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية استرجاع 'رقم الهاتف' إذا ضاعت الشريحة ولم أشحنها منذ أشهر.",
+    "output": "إذا مرت أكثر من 90 يوماً دون شحن، قد يتم سحب الرقم وإعادة طرحه للبيع. توجه فوراً لأقرب وكالة ببطاقة هويتك؛ إذا كان الرقم لا يزال متاحاً، يمكنك استعادته بدفع رسوم تجديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I set my 'MTU Size' for optimal gaming performance on Fiber?",
+    "output": "For Fiber (FTTH), the optimal MTU is usually 1500. For VDSL/ADSL, 1492 is better. Setting it correctly prevents 'Packet Fragmentation' which causes stuttering in online games.",
+    "lang": "en"
+  }
+]

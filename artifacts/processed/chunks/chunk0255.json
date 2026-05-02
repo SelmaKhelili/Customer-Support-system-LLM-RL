@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "My laptop has no Ethernet port. How can I get the full speed of my 1Gbps Fiber?",
+    "output": "You should buy a 'USB-C to Gigabit Ethernet Adapter'. This will allow you to connect a cable directly and bypass the speed limitations of older Wi-Fi cards.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je avoir un deuxième décodeur TV pour ma chambre ?",
+    "output": "Oui, c'est l'option 'Multi-TV'. Cela implique un supplément sur votre abonnement mensuel et l'achat d'un deuxième boîtier. Notez qu'une connexion Fibre est recommandée pour une qualité fluide sur deux écrans.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يطلب مني كود 'PIN' في كل مرة أشغل فيها الهاتف؟",
+    "output": "هذا يعني أن 'قفل الشريحة' مفعل. لإلغائه، اذهب إلى إعدادات الأمان > قفل بطاقة SIM، وأدخل الكود (الافتراضي 0000) ثم اختر 'إيقاف'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I update the 'Firmware' of my 4G Router?",
+    "output": "In the router web page, go to System > Firmware Update. Click 'Check for updates'. If a new version is found, click 'Update'. DO NOT turn off the power during this process or you might break the device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma consommation est 'HORS FORFAIT' ?",
+    "output": "Dès que votre forfait principal est épuisé, la navigation s'arrête ou bascule en 'débit réduit' gratuitement selon votre offre. Vous ne serez jamais facturé en plus sans avoir acheté une rallonge (Top-up).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الألعاب' (Gaming Pack).",
+    "output": "هذه الباقة تتوفر عبر تطبيقنا ضمن قسم 'العروض الخاصة'. هي تقوم بتحسين 'المسارات' (Routing) نحو خوادم الألعاب العالمية لتقليل الـ Ping وضمان استقرار الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use a 'VPN' directly on my router?",
+    "output": "Only if your router supports 'VPN Client' mode (common in Asus or TP-Link, rare in standard provided modems). If supported, you can enter your VPN credentials to protect all devices at home automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi 5GHz a une portée plus courte que le 2.4GHz ?",
+    "output": "C'est une loi physique : les hautes fréquences (5GHz) transportent plus de données mais traversent moins bien les obstacles comme les murs. Le 2.4GHz est plus lent mais va plus loin.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير 'كود الـ Wifi' من هاتفي؟",
+    "output": "افتح المتصفح، اكتب 192.168.1.1، سجل الدخول (admin/admin)، اذهب لـ WLAN > Security. قم بتغيير 'Pre-shared Key' ثم اضغط حفظ. ستحتاج لإدخال الكود الجديد في هاتفك فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I fix the 'Strict NAT' error on my PlayStation 5?",
+    "output": "Enable 'UPnP' in your router settings. If that doesn't work, give your PS5 a static IP and place it in the 'DMZ'. This is usually necessary on 4G connections due to CGNAT limitations.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser ma carte SIM dans une clé USB 4G d'un autre opérateur ?",
+    "output": "Seulement si la clé est 'Désimlockée' (Open). Sinon, elle refusera la carte. Vous pouvez vérifier cela en insérant la puce; si elle demande un 'Code de déverrouillage', la clé est bloquée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية حظر المواقع 'الإباحية' من المودم.",
+    "output": "أسهل طريقة هي تغيير الـ DNS في المودم إلى DNS عائلي مثل (1.1.1.3) و (1.0.0.3). سيقوم هذا بحجب المواقع غير اللائق تلقائياً عن جميع أجهزة المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Port Forwarding' with my smart home hub (Home Assistant)?",
+    "output": "Yes, but for better security, we recommend using 'WireGuard VPN' or 'Nabu Casa' cloud instead of opening ports. If you must, forward port 8123 to your hub's internal IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est en 'Dérangement' ou si c'est mon modem qui est en panne ?",
+    "output": "Si le voyant 'ADSL' ou 'PON' clignote, c'est la ligne. Si tous les voyants sont normaux mais que vous n'avez pas d'internet et que vous ne pouvez pas accéder à 192.168.1.1, le modem est probablement en panne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يتم استهلاك الرصيد بسرعة عند تفعيل 'نقطة الاتصال' (Hotspot)؟",
+    "output": "لأن الأجهزة المتصلة (مثل اللابتوب) تعتبر الشبكة 'واي فاي' مفتوح وتبدأ بتحميل التحديثات ومزامنة الملفات الضخمة. تأكد من ضبط إعدادات 'الاستهلاك المحدود' في الأجهزة المتصلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check my fiber optic 'Signal Power' (dBm)?",
+    "output": "In the modem interface, go to Status > Optical Information. Look for 'RX Optical Power'. A good signal should be between -15 dBm and -25 dBm. If it's -28 dBm or lower, your internet will be unstable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je demander un 'Remboursement' si j'ai payé deux fois ma facture ?",
+    "output": "Le surplus sera automatiquement déduit de votre prochaine facture. Vous n'avez pas besoin de faire de demande, le système créditera votre compte pour le mois suivant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'المكالمات عبر الجيل الرابع' (VoLTE).",
+    "output": "تأكد من أن هاتفك يدعم التقنية، ثم اذهب لإعدادات الشبكة وفعل 'VoLTE'. ستحصل على صوت عالي الدقة (HD Voice) وستتمكن من استخدام الإنترنت أثناء المكالمة دون انقطاع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Double NAT' and why is it bad for my gaming router?",
+    "output": "Double NAT happens when you connect your router to our modem without putting the modem in Bridge Mode. It causes lag and prevents ports from opening correctly. It's like having two locked doors instead of one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon adresse IP est 'Blacklistée' ?",
+    "output": "Si vous n'arrivez pas à accéder à certains sites sécurisés ou bancaires, vérifiez votre IP sur un site comme 'Spamhaus'. Si elle est bloquée, redémarrez votre modem pour obtenir une nouvelle adresse IP.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل الواي فاي في 'الغرف البعيدة' رغم أن المودم في الصالون؟",
+    "output": "الجدران والزوايا تضعف الإشارة. ننصح باستخدام 'مكرر إشارة' (Repeater) أو جهاز 'Mesh' في منتصف المسافة بين المودم والغرف البعيدة لضمان تغطية كاملة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'IPv6' on my home network?",
+    "output": "In the WAN settings of your router, change the IP Protocol from 'IPv4' to 'IPv4/IPv6'. Use 'SLAAC' for addressing. This allows your devices to use the modern internet protocol for better performance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer mon adresse e-mail de contact pour les factures ?",
+    "output": "Oui, vous pouvez le faire directement depuis votre E-Espace Client dans la rubrique 'Mon Profil'. Vous recevrez un lien de confirmation sur votre nouvelle adresse pour valider le changement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'وضع الطيران' في المودم.",
+    "output": "المودم لا يحتوي على وضع طيران، ولكن يمكنك إيقاف 'بث الواي فاي' بالضغط على زر WLAN خلف الجهاز. سيبقى الإنترنت يعمل عبر الكابل فقط ولن تصدر أي إشارات لاسلكية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Remote Desktop' (RDP) to access my home PC from outside?",
+    "output": "Yes. Forward port 3389 to your PC's IP. However, RDP is insecure. We strongly suggest using 'Chrome Remote Desktop' or a VPN instead to avoid your PC being hacked.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM a expiré ?",
+    "output": "Si votre téléphone affiche 'Aucun service' et que vous ne pouvez plus appeler le 100, et que votre dernier rechargement date de plus de 7 mois, la SIM est désactivée et le numéro a été récupéré.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر لمبة 'WPS' تومض باستمرار؟",
+    "output": "هذا يعني أن المودم يبحث عن أجهزة جديدة للاتصال بها بدون كلمة سر. إذا لم تقم أنت بضغط الزر، ننصح بتعطيل خاصية WPS من الإعدادات فوراً لأنها تشكل ثغرة أمنية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I fix 'Bufferbloat' on my ADSL line during video calls?",
+    "output": "Bufferbloat happens when your upload is saturated. Enable 'QoS' in your router and limit your total bandwidth to 90% of your max speed. This leaves 'breathing room' for ping-sensitive traffic like Zoom.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer le nom de mon Wi-Fi pour chaque bande (2.4 et 5GHz) ?",
+    "output": "Oui, désactivez l'option 'Smart Connect' ou 'Band Steering'. Vous pourrez alors nommer l'une 'Maison_Fast' and l'autre 'Maison_Slow' pour choisir manuellement votre connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة 'الرقم التسلسلي' لشريحتي (ICCID) دون نزعها؟",
+    "output": "في أندرويد، اذهب إلى الإعدادات > حول الهاتف > الحالة > معلومات شريحة SIM. في آيفون، اذهب إلى الإعدادات > عام > حول، وستجد رقم الـ ICCID المكون من 19 رقمًا.",
+    "lang": "ar"
+  }
+]

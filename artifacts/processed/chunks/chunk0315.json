@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "هل وضع المودم في 'المطبخ' فكرة جيدة؟",
+    "output": "أسوأ مكان! المطبخ مليء بالأجهزة المعدنية (ثلاجة، غسالة) التي تعكس الإشارة، والميكروويف الذي يشوش عليها تماماً. بالإضافة للرطوبة والزيوت التي قد تدخل للمودم وتفسد دوائره الإلكترونية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment limiter le nombre de personnes connectées à mon Wi-Fi ?",
+    "output": "Allez dans les paramètres DHCP et réduisez la 'Pool' d'adresses IP. Si vous mettez de 192.168.1.2 à 192.168.1.6, seulement 5 appareils pourront se connecter en même temps. Les autres resteront à la porte !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi has no valid IP configuration' on Windows 11?",
+    "output": "Go to Settings > Network & Internet > Advanced network settings > Network reset. This will remove and reinstall your network adapters and set everything back to default. It's the most reliable 'nuke' option for fixing IP bugs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لمبة 'WLAN' تومض بسرعة كبيرة؟",
+    "output": "هذا يعني أن هناك تبادلاً كثيفاً للبيانات عبر الواي فاي. لا تقلق، فهذا يعني أن المودم يعمل بشكل جيد وهناك شخص ما يحمل ملفاً أو يشاهد فيديو. إذا كنت وحدك واللمبة تومض هكذا، فربما هناك تحديثات في الخلفية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher un Switch sur ma box fibre ?",
+    "output": "Absolument ! Si vous manquez de prises Ethernet, un Switch est comme une multiprise pour internet. Branchez-le sur un port LAN de la box, et vous aurez 4 ou 8 ports de plus pour vos consoles et PC. C'est simple et efficace.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and how do I test for it?",
+    "output": "Bufferbloat is when your router builds up a 'traffic jam' of data, causing high ping while downloading. Test it on 'waveform.com/tools/bufferbloat'. If you have a bad grade, you need to enable 'Smart Queue Management' (SQM) in your router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يحدث إذا قمت بـ 'قفل' المودم من الزر الخلفي كل ليلة؟",
+    "output": "لا بأس بذلك، بل هو يحميه من الصدمات الكهربائية ويوفر الطاقة. المودم لن يفقد إعداداته لأنه يحفظها في ذاكرة دائمة. العيب الوحيد هو أنك ستنتظر دقيقتين كل صباح حتى يقلع المودم وتعود الإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le Wi-Fi traverse les miroirs ?",
+    "output": "Très mal. Les miroirs ont une fine couche métallique pour la réflexion, et le métal est le pire ennemi du Wi-Fi. Un grand miroir peut bloquer presque tout le signal vers la pièce située de l'autre côté.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I disable 'Band Steering'?",
+    "output": "Band Steering combines 2.4GHz and 5GHz into one name. To disable it, log into your router and look for 'Smart Connect' or 'Band Steering' and turn it OFF. You can then give your 5GHz network a separate name like 'MyWifi_5G'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقوية الويفي باستخدام 'ألمنيوم' المطبخ؟",
+    "output": "نعم، إذا وضعت قطعة ألمنيوم مقوسة خلف الهوائيات، ستقوم بعكس الإشارة نحو الأمام وتقليل ضياعها خلف المودم. هي 'خطة بديلة' جيدة إذا كنت تريد تركيز الإنترنت في اتجاه غرفة الجلوس فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I bought a smart bulb but it won't connect to my Idoom Fiber Wi-Fi. Why?",
+    "output": "Most smart bulbs only speak '2.4GHz'. If your router has 'Smart Connect' enabled, it merges both signals and the bulb gets confused. Disable it temporarily, connect the bulb to the 2.4GHz band, then turn it back on. Your lightbulb isn't broken, it's just a bit picky!",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط 'جهاز إنذار' بمودم الألياف البصرية؟",
+    "output": "نعم، إذا كان جهاز الإنذار يعمل عبر الإنترنت (IP Alarm). يمكنك ربطه بكابل LAN أو بالواي فاي. ميزة الألياف أنها مستقرة جداً، مما يضمن أنك ستتلقى تنبيهاً على هاتفك فوراً إذا حدث أي طارئ في منزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon débit chute à 1 Mbps quand j'utilise mon micro-ondes ?",
+    "output": "C'est parce que le micro-ondes et le Wi-Fi 2.4GHz vibrent à la même fréquence. Si votre four est vieux ou mal blindé, il 'hurle' sur votre Wi-Fi. Solution : passez vos appareils importants sur la bande 5GHz, elle est totalement immunisée contre la cuisine !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'UPnP' and is it safe to keep it enabled for gaming?",
+    "output": "UPnP lets games open ports automatically so you get 'Open NAT'. It's convenient for PlayStation/Xbox users. However, it's a minor security risk because malware could also open ports. If you are a casual gamer, leave it on; if you are a security nut, forward ports manually.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'WPS' الزر و 'WPS' الكود؟",
+    "output": "الزر آمن نسبياً لأنه يتطلب وجودك الفعلي أمام المودم. أما الكود (PIN) فهو خطر جداً لأنه ثابت ويمكن لبرامج الاختراق تخمينه. نصيحتي: عطل خاصية الـ PIN فوراً في إعدادات الأمان واترك الزر فقط إذا كنت تحتاجه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le câble de fibre optique noir à l'extérieur est solide ?",
+    "output": "Il est renforcé avec de l'acier ou du kevlar pour résister au vent et au soleil d'Algérie. Mais attention : il déteste les angles droits ! Si vous le pliez trop fort, la fibre de verre à l'intérieur casse net. Traitez-le avec douceur, c'est du verre, pas du cuivre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam content servers unreachable' in Algeria?",
+    "output": "This is often a DNS or routing hiccup. Go to Steam Settings > Downloads > Clear Download Cache. If that fails, change your download region to 'Marseille' or 'Frankfurt'. It forces Steam to use a different path that might be cleaner.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني المودم تحديث 'Firmware' وكيف أفعل ذلك؟",
+    "output": "التحديث يحسن الأداء ويغلق الثغرات. في مودمات اتصالات الجزائر، التحديث عادة يكون تلقائياً من طرفهم. لا تحاول تحميل ملفات من مواقع غير رسمية لأنها قد تؤدي لتوقف المودم نهائياً (Brick).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble RJ11 pour la fibre ?",
+    "output": "Non ! Le RJ11 est pour le téléphone fixe classique. Pour la fibre (ONT vers PC), il vous faut impérativement un câble **RJ45** (Ethernet). Utiliser le mauvais câble, c'est comme essayer de brancher un tuyau d'arrosage sur une prise électrique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My Wi-Fi signal is full, but pages take 10 seconds to start loading. Why?",
+    "output": "This sounds like a 'DNS Latency' issue. Your phone knows it's connected, but it's waiting for the ISP to tell it where 'google.com' is. Switch your DNS to **1.1.1.1** (Cloudflare) in your router settings for an instant 'snappy' feeling.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إخفاء شبكة الواي فاي عن الجيران؟",
+    "output": "ادخل للإعدادات، اذهب إلى 'Wireless' وابحث عن خيار 'Hide SSID' أو 'Broadcast SSID' واجعله 'Disabled'. الشبكة ستختفي من القائمة، وسيكون عليك كتابة اسمها يدوياً في هاتفك للاتصال بها لأول مرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box clignote rouge sur 'ALM' ?",
+    "output": "ALM signifie 'Alarme'. C'est le signe d'un problème matériel ou d'un signal optique trop faible. Vérifiez que le petit câble jaune est bien clipsé. Si oui, et que ça reste rouge, appelez le 12 ou le 100, la fibre est peut-être coupée dans la rue.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it okay to put my router on the floor?",
+    "output": "Technically yes, but practically no. Wi-Fi signals spread downward and outward. Placing it on the floor means half your signal goes into the tiles. Put it on a wooden shelf at chest height for the best coverage across the house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Bridge Mode' ومتى أحتاجه؟",
+    "output": "وضع الجسر يحول مودم اتصالات الجزائر إلى مجرد 'وسيط' صامت، ويسمح لك باستخدام راوتر احترافي (مثل ASUS أو TP-Link) للقيام بكل العمل. مفيد جداً إذا كنت تريد تحكماً كاملاً بالشبكة أو تغطية أقوى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher mon PC en Ethernet et mon téléphone en Wi-Fi en même temps ?",
+    "output": "Bien sûr ! C'est même l'idéal. Le PC aura une connexion ultra-stable pour le travail ou le jeu, tandis que le téléphone profite de la mobilité. La box gère les deux flux sans aucun problème.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'An internal error occurred' when logging into the router?",
+    "output": "Clear your browser cache or try 'Incognito' mode. Sometimes old login data gets stuck and confuses the router's simple web server. If that fails, a 10-second 'unplug and plug back in' usually clears the internal memory.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تؤثر الرطوبة العالية في الشتاء على سرعة الإنترنت؟",
+    "output": "في الـ ADSL نعم، لأن الماء قد يتسرب لعلب التوصيل النحاسية القديمة ويسبب تشويشاً. في الألياف البصرية (Fiber) لا، لأن الإشارة تنتقل عبر الضوء والأسلاك مغلفة بإحكام. الألياف هي الصديق الصدوق في جو الجزائر المتقلب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si quelqu'un utilise mon Wi-Fi pour télécharger des torrents ?",
+    "output": "Si votre 'Ping' monte en flèche et que les voyants de la box clignotent comme une guirlande de Noël alors que vous ne faites rien, c'est suspect. Regardez la liste des 'Connected Devices' dans l'interface de la box pour repérer l'intrus.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DMZ' and should I put my PlayStation in it?",
+    "output": "DMZ (Demilitarized Zone) opens all ports for one device. It fixes NAT issues instantly for gaming. It's safe for a console because they are hard to hack, but **NEVER** put a Windows PC in DMZ. That's like leaving your front door wide open in a storm.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Airtime Fairness' في المودمات الحديثة؟",
+    "output": "تمنع الأجهزة القديمة والبطيئة من 'تعطيل' الأجهزة الحديثة. بدونها، المودم ينتظر الجهاز البطيء لينتهي، مما يبطئ الجميع. بتفعيلها، يحصل كل جهاز على وقت محدد، مما يحسن السرعة العامة في البيت.",
+    "lang": "ar"
+  }
+]

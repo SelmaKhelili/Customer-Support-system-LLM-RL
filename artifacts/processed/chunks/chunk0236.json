@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment savoir si mon débit internet est bridé par mon ordinateur ?",
+    "output": "Testez votre connexion avec un autre appareil. Si seul votre PC est lent, vérifiez les programmes en arrière-plan ou mettez à jour les pilotes de votre carte réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل ميزة 'تنبيهات الفاتورة' عبر الواتساب؟",
+    "output": "يمكنك الاشتراك في خدمة 'إشعار واتساب' عبر موقعنا. ستصلك قيمة فاتورتك ورابط الدفع مباشرة على حسابك في واتساب كل شهر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use my telecom reward points to pay for a parking ticket?",
+    "output": "Currently, reward points can only be used for our services and selected retail partners. Parking payments are not yet supported.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux demander une pause de mon abonnement Fibre pendant mes vacances ?",
+    "output": "Oui, nous proposons une 'Option Vacances' qui permet de suspendre la ligne pendant 1 mois par an pour seulement 500 DA, sans perdre votre numéro.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'الرقم غير موجود في الخدمة' عند الاتصال بصديقي؟",
+    "output": "تأكد من إدخال الرقم كاملاً مع رمز الولاية. إذا كان الرقم صحيحاً، فقد يكون الصديق قد ألغى الخط أو انتقل لشبكة أخرى مع الحفاظ على الرقم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the difference between a 'Fiber' and 'Satellite' internet connection?",
+    "output": "Fiber is much faster and stable with low ping. Satellite is for very remote areas; it has higher latency (lag) and is usually more expensive.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est infecté par un malware ?",
+    "output": "Si vous voyez une activité intense des voyants alors qu'aucun appareil n'est utilisé, ou si vous êtes redirigé vers des sites étranges, réinitialisez votre modem immédiatement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'المكالمات عبر الواي فاي' (Wi-Fi Calling) في سامسونج.",
+    "output": "اذهب إلى إعدادات الاتصال > اختر 'المكالمات عبر الواي فاي' وقم بتفعيلها. تأكد أن هاتفك متصل بشبكة واي فاي قوية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I accidentally paid my bill twice. How do I get a refund for the extra payment?",
+    "output": "The extra payment will automatically stay as a 'Credit balance' in your account and will be deducted from next month's bill. You don't need to do anything.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer le nom du propriétaire de la ligne sans changer de carte SIM ?",
+    "output": "Oui, c'est une procédure de 'Cession de ligne'. Les deux personnes doivent signer un formulaire en agence pour mettre à jour les informations de propriété.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة كم بقي لي من 'النقاط' في برنامج الولاء؟",
+    "output": "اطلب الكود *555# أو افتح تطبيقنا وانتقل إلى قسم 'نقاطي' لمشاهدة رصيدك الحالي وتاريخ انتهاء صلاحيتها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I update the APN for an Apple Watch with Cellular support?",
+    "output": "Apple Watch shares the APN settings of your iPhone automatically. Just ensure 'Cellular' is enabled in the Watch app on your iPhone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment résilier mon abonnement si je quitte définitivement le pays ?",
+    "output": "Vous devez présenter votre billet d'avion ou certificat de changement de résidence en agence pour résilier sans préavis et solder votre compte final.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ماذا يحدث إذا قمت بقطع كابل الألياف البصرية داخل منزلي؟",
+    "output": "يجب ألا تلمسه بيديك لأن الضوء الليزري قد يضر عينيك. اتصل بنا فوراً؛ سيقوم فريق الصيانة بـ 'لحم' الكابل بجهاز خاص مقابل رسوم صيانة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use my mobile data to download a 50GB game on my PC?",
+    "output": "Yes, but it will consume a huge part of your pack. We recommend using a fixed Fiber or ADSL connection for large downloads to avoid extra costs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le service 'Blacklist' et comment l'utiliser ?",
+    "output": "Le service Blacklist vous permet de bloquer jusqu'à 20 numéros indésirables. Activez-le via *200# et ajoutez les numéros que vous ne voulez plus recevoir.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يتم تغيير كلمة سر الواي فاي تلقائياً في بعض الأحيان؟",
+    "output": "كلمة السر لا تتغير تلقائياً إلا إذا قمت بعمل 'إعادة ضبط المصنع' (Reset) للمودم، حيث تعود كلمة السر لما هو مكتوب على الملصق خلف الجهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check if my area is affected by a planned power outage that might hit the towers?",
+    "output": "We usually post alerts on our social media or app if a major power cut affects our service. Most towers have batteries that last 4-8 hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je demander une facture papier par courrier postal ?",
+    "output": "Oui, mais c'est une option payante (100 DA/mois). L'e-facture par e-mail reste gratuite et plus écologique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تفعيل خدمة 'الرسائل الجماعية' لشركتي لإرسال عروض للزبائن.",
+    "output": "هذه الخدمة تسمى 'Bulk SMS'. يمكنك التعاقد عليها عبر بوابة الأعمال؛ تمنحك لوحة تحكم لإرسال آلاف الرسائل دفعة واحدة بأسعار تنافسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am getting a 'Network Busy' error when making calls on New Year's Eve. Why?",
+    "output": "This is due to extreme network congestion. Millions of people are calling at the same time. Try sending an SMS or using data-based calls (WhatsApp) instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est compatible avec l'offre 100 Mbps ?",
+    "output": "Pour le 100 Mbps, il faut un modem VDSL ou Fibre. Si vous avez un vieux modem ADSL blanc, vous devrez l'échanger en agence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني إيقاف خدمة 'سلفني' (SOS Credit) لكي لا يقترض أطفالي رصيداً؟",
+    "output": "يمكنك قفل هذه الميزة بوضع 'رمز حماية' على خدمات القيمة المضافة عبر تطبيقنا في قسم 'إدارة الرصيد'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I bridge two 4G modems to double my internet speed?",
+    "output": "You can do this using a 'Load Balancing Router'. It combines two WAN inputs, but remember it doesn't truly double the speed of a single download.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser ma carte Edahabia pour recharger le téléphone d'un ami ?",
+    "output": "Absolument. Sur notre site de recharge, il suffit d'entrer le numéro de votre ami et vos coordonnées de carte Edahabia pour valider le paiement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تنخفض جودة المكالمة عندما أتحرك بالسيارة؟",
+    "output": "هذا يحدث بسبب عملية 'Handover' حيث ينتقل هاتفك من برج إلى آخر. في السرعات العالية، قد يحدث تقطيع بسيط في الصوت أثناء هذا الانتقال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I block all marketing SMS from the telecom company itself?",
+    "output": "Send 'STOP ALL' to 770. You will no longer receive any promotional SMS, but you will still receive important service alerts and billing info.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la durée de vie moyenne d'une carte SIM ?",
+    "output": "Une carte SIM peut durer 5 à 10 ans. Cependant, si vous changez souvent de téléphone, les contacts physiques s'usent et elle peut devenir défectueuse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل باقة 'الإنترنت المنزلي' وأنا في مكان لا يوجد فيه كوابل.",
+    "output": "في هذه الحالة، نوفر لك خدمة '4G Fixed' التي تعمل عبر مودم خارجي يلتقط إشارة البرج ويوفر إنترنت عالي السرعة لمنزلك لاسلكياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I cannot find the '5G' option in my iPhone settings. What's wrong?",
+    "output": "Ensure you have an iPhone 12 or newer, and that your iOS is updated. Also, check if your SIM is a 5G-ready USIM. If all are okay, you might be out of 5G range.",
+    "lang": "en"
+  }
+]

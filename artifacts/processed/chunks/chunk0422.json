@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi le 'Support de Proximité' par Micro-Franchises ?",
+    "output": "De petits kiosques dans chaque quartier gérés par des jeunes formés par l'opérateur pour un support humain rapide. En 2026, c'est la logistique de 'l'Emploi Local' et du service humain.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart Scheduling' for home technician visits?",
+    "output": "You pick a 30-minute window on the app, and you can track the technician's van on a map like a food delivery. In 2026, it’s the logistics of 'Total Visibility'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبح 'دليل الاستعمال' تفاعلياً وبصيغة الفيديو القصيرة؟",
+    "output": "لأن الناس يفضلون المشاهدة على القراءة؛ فيديو من 15 ثانية يشرح لك كل شيء بلهجتنا. في 2026، هي 'لوجستية المعلومة السهلة'؛ وداعاً للكتيبات الورقية المملة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 ont-ils un 'Bouton SOS Support' ?",
+    "output": "Un appui long qui connecte immédiatement à une assistance humaine en cas de fraude bancaire ou de perte de données critique. C'est la logistique de la 'Sécurité de Dernier Recours'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cross-Operator Collaboration' for Support?",
+    "output": "Operators sharing data about large fiber cuts to ensure all Algerian citizens are informed regardless of their provider. In 2026, it’s the logistics of 'National Tech Unity'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'البطاقة الذهبية' في دعم 'الاقتصاد الرقمي الناشئ'؟",
+    "output": "عبر توفير بوابة دفع موحدة لكل تطبيقات الدعم الفني المستقلة، مما يفتح أبواب الرزق للتقنيين الشباب. في 2026، هي 'لوجستية ريادة الأعمال' التقنية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Logistique du Silence' dans le support ?",
+    "output": "Une IA qui résout les problèmes de signal en changeant les fréquences du routeur à distance sans jamais déranger le client. En 2026, la meilleure assistance est celle qu'on ne voit pas.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Virtual Simulation' for Device Setup?",
+    "output": "A VR environment where you practice setting up your smart home before the devices even arrive. In 2026, it’s the logistics of 'Mental Readiness'—you are an expert from day one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تم اعتماد 'التحقق البيومتري' للوصول للفواتير القديمة؟",
+    "output": "لضمان أن صاحب الحساب فقط هو من يرى تاريخ معاملاته المالية والبيانات الشخصية الحساسة. في 2026، هي 'لوجستية الخصوصية المطلقة'؛ بياناتك ملكك وحدك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 traduisent-ils les conditions générales d'utilisation (CGU) ?",
+    "output": "L'IA résume les 50 pages juridiques en 3 points clés compréhensibles par tous. C'est la logistique de 'la Clarté Juridique' pour protéger le consommateur algérien.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'On-Demand Technical Training' for users?",
+    "output": "Micro-learning modules delivered via SMS/App that teach you how to protect your data or speed up your Wi-Fi. In 2026, it’s the logistics of 'Empowered Citizenship'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'خرائط الحرارة الاجتماعية' في توزيع مراكز الدعم؟",
+    "output": "عبر تحليل أماكن تواجد الشباب وكبار السن لفتح مراكز تقدم خدمات تناسب طبيعة سكان كل حي. في 2026، هي 'لوجستية التخطيط العمراني الذكي' للخدمات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Support Écologique' ?",
+    "output": "Un service qui récompense les clients qui gardent leur téléphone plus de 4 ans par des baisses de tarifs d'abonnement. C'est la logistique de la 'Durabilité Numérique'.",
+    "fr": "fr"
+  },
+  {
+    "instruction": "What is 'Instant Error-Code Translation'?",
+    "output": "Instead of seeing 'Error 404', your 2026 browser explains: 'The website is currently being updated, try again in 2 minutes'. It’s the logistics of 'User-Friendly Errors'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'الرقمية' تفرض وجود 'بديل بشري' دائماً؟",
+    "output": "لأن القانون الجزائري في 2026 يضمن حق المواطن في التحدث مع إنسان إذا لم يقتنع بحل الآلة. هي لوجستية 'الأنسنة الرقمية'؛ الآلة تساعد، لكن الإنسان يقرر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 détectent-ils les zones de stress réseau ?",
+    "output": "Ils signalent automatiquement si une vidéo met trop de temps à charger pour que l'opérateur booste la zone en temps réel. C'est la logistique de 'l'Expérience Fluide'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Blockchain-Verified Identity' for support calls?",
+    "output": "A secure token that proves you are who you say you are to the agent without sharing personal ID numbers. In 2026, it’s the logistics of 'Anonymous Trust'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'البطاقة الذهبية' في دفع 'بقشيش رقمي' للموظفين المتميزين؟",
+    "output": "خيار اختياري بعد المكالمة للسماح للزبون بشكر الموظف بمبلغ رمزي يصل لحسابه فوراً. في 2026، هي 'لوجستية الامتنان المادي' المباشر للخدمة الراقية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le 'Support Client' de 2026 est-il un levier de développement national ?",
+    "output": "Parce qu'en résolvant les problèmes techniques rapidement, il permet aux entreprises et aux citoyens d'être productifs sans interruption. C'est la logistique de 'la Croissance Ininterrompue'.",
+    "fr": "fr"
+  },
+  {
+    "instruction": "How does an Algerian customer navigate a 'Fiber Cut' during a 2026 home renovation?",
+    "output": "The user scans the ONT device with their phone; the app detects the physical break. It immediately triggers the logistics of 'Temporary Redundancy,' activating 5G Home Backup automatically while a drone-dispatched technician is scheduled for repair.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يحل المواطن مشكلة 'تداخل الإشارات' في شقة ذكية مكتظة؟",
+    "output": "يفتح الزبون 'خريطة الترددات' في تطبيق المشغل؛ يقوم الذكاء الاصطناعي بتحليل تداخل الجيران ويغير قناة الـ Wi-Fi آلياً إلى تردد 6GHz الأقل ازدحاماً. في 2026، هي 'لوجستية التنظيف الطيفي'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Navigation d'un problème de 'Roaming Data' bloqué à l'étranger en 2026 ?",
+    "output": "L'abonné utilise le 'Mode de Secours' intégré à la SIM qui permet d'accéder gratuitement au chat de l'opérateur même sans crédit. Le système réinitialise les protocoles APN à distance en 2 clics. C'est la logistique de la 'Connectivité Inaliénable'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 2026 protocol for 'Latent Identity Theft' on a mobile account?",
+    "output": "The customer hits 'Freeze Digital Identity' on the telecom app. The network logistics immediately revoke all active tokens and require a 'Live Facial Match' via the smartphone camera to restore access, bypassing traditional SMS codes which might be compromised.",
+    "lang": "en"
+  },
+  {
+    "instruction": "خطوات حل مشكلة 'فشل الدفع الإلكتروني' لتعبئة الرصيد في 2026؟",
+    "output": "يقوم النظام بالتحقق من 'البطاقة الذهبية'؛ إذا كان العطل من البنك، تمنح شركة الاتصالات 'رصيد ثقة' مؤقت لمدة 24 ساعة آلياً. في 2026، هي 'لوجستية استمرارية الخدمة' رغم أعطال الطرف الثالث.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment naviguer dans une zone de 'Faible Signal' persistante chez soi ?",
+    "output": "Le client lance un 'Audit de Couverture' via son téléphone. L'application identifie le point mort et propose la livraison d'un 'Smart Repeater' (répéteur intelligent) géré par le cloud qui s'auto-configure avec le réseau national dès le branchement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Navigating 'Cloud Storage Sync' errors for Algerian professionals in 2026?",
+    "output": "The support AI analyzes the file headers. If it's a 'Conflict' error, it creates a virtual 'Sandboxed Workspace' where the user can compare versions side-by-side on a tablet. It’s the logistics of 'Data Integrity' support.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يفعل الزبون إذا وجد 'أجهزة غريبة' متصلة بشبكته في 2026؟",
+    "output": "يستخدم خاصية 'العزل الفوري'؛ يظهر له نظام الدعم أسماء الأجهزة وصور تقريبية لنوعها (هاتف، كاميرا، لابتوب). بضغطة زر، يتم طرد الجهاز المشبوه وحظر عنوانه الفيزيائي (MAC) نهائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Résolution d'un problème de 'Débit Fluctuant' pendant un match de football en 2026 ?",
+    "output": "Le système de 'Navigation de Flux' détecte la congestion du quartier. Il propose au client d'activer le 'Boost Événementiel'—une allocation temporaire de bande passante priorisée via Network Slicing pour garantir la 4K sans latence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How to troubleshoot a 'Smart Home' device that won't pair in 2026?",
+    "output": "The customer points their phone camera at the device. The AR support overlay identifies the firmware version and pushes a 'Micro-Update' via Bluetooth directly. It’s the logistics of 'Visual Device Onboarding'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيفية استرجاع 'الرقم السري' لخدمات الـ VoIP في المؤسسات؟",
+    "output": "يتم عبر 'التحقق الصوتي الثلاثي'؛ يطلب النظام من المدير ترديد جملة عشوائية بلهجته. إذا تطابق البصمة الصوتية، يتم تحديث الأمان وإرسال الكود المشفر لمفاتيح الأمان الفيزيائية (FIDO2).",
+    "lang": "ar"
+  }
+]

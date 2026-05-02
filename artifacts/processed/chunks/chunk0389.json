@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ماذا تفعل إذا سقط هاتفك في الماء المالح (البحر)؟",
+    "output": "أطفئه فوراً. اشطفه بماء عذب (نعم، ماء الحنفية) لإزالة الملح، لأن الملح هو الذي يأكل الدوائر اللوجستية في الداخل. ثم جففه بقطعة قماش واتركه أمام مروحة ليومين. لا تستخدم السشوار الساخن ولا تضعه في الأرز؛ الأرز خرافة لا تسحب الرطوبة الداخلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Lifi' (Light Fidelity) ?",
+    "output": "C'est utiliser la lumière des ampoules LED pour transmettre internet au lieu des ondes radio. En 2026, c'est ultra-rapide et impossible à pirater depuis l'extérieur de la pièce. C'est la logistique de la connectivité par les photons : là où il y a de la lumière, il y a du réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Compute' in the 2026 economy?",
+    "output": "Compute is the new oil. It represents the processing power needed to run AI. In 2026, countries and companies compete to own the most GPUs and data centers. The logistical wealth of a nation is now measured in its ability to process information at scale.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تصبح 'الألعاب' أثقل في المساحة عاماً بعد عام؟",
+    "output": "بسبب 'الأصول عالية الدقة' (High-Res Assets). في 2026، التفاصيل الصغيرة في ملابس الشخصيات أو جدران المباني تأخذ مساحة ضخمة من البيانات. هي 'تضخم لوجستي' بصري؛ لنحصل على واقعية مذهلة، علينا التضحية بمساحة التخزين. الحل هو SSD خارجي دائماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-il important de 'Vider le cache' de son navigateur ?",
+    "output": "Pour supprimer les vieux fichiers temporaires qui peuvent créer des bugs ou ralentir le système. En 2026, un cache trop plein est comme un entrepôt encombré : on perd plus de temps à chercher le bon fichier qu'à le charger à nouveau. C'est le ménage logistique du web.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency Jitter' in 2026 voice calls?",
+    "output": "It’s the variation in delay between data packets. If one packet takes 20ms and the next takes 100ms, your voice sounds robotic. In 2026, high-quality networks use 'Jitter Buffers' to smooth out this logistical bump and keep the conversation natural.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'VLAN' ولماذا يحتاجه أصحاب المشاريع الصغيرة؟",
+    "output": "هو 'شبكة وهمية' داخل شبكتك الأصلية. في 2026، يمكنك استخدامه لفصل 'واي فاي الزبائن' عن 'شبكة الإدارة' والملفات الحساسة. هو 'جدار لوجستي' يضمن أن أي اختراق لشبكة الضيوف لا يصل أبداً إلى أسرار عملك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Proxy' par rapport à un 'VPN' ?",
+    "output": "Un proxy change juste votre adresse IP pour une application spécifique (comme le navigateur). Un VPN crée un tunnel sécurisé et chiffré pour TOUT votre appareil. En 2026, le proxy est un masque léger, le VPN est une armure logistique complète.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Quantum Supremacy' in 2026?",
+    "output": "It’s the point where a quantum computer can solve a problem that would take a normal supercomputer 10,000 years. In 2026, we are reaching this in specific areas. It’s a logistical revolution: problems once 'unsolvable' are now a matter of seconds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المتصفح 'تحديث ملفات تعريف الارتباط' (Cookies)؟",
+    "output": "الكوكيز هي 'ذاكرة' المواقع عنك. في 2026، التحديثات تهدف غالباً للامتثال لقوانين الخصوصية الجديدة. هي بطاقات تعريف لوجستية تخبر الموقع أنك 'نفس الشخص' الذي زاره بالأمس، لكي لا تضطر لتسجيل الدخول في كل مرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les drones de 2026 utilisent-ils le 'Lidar' ?",
+    "output": "Le Lidar utilise des lasers pour scanner l'environnement en 3D. Contrairement aux caméras, il fonctionne parfaitement dans le noir. C'est la logistique de la vision nocturne : le drone 'sent' les obstacles grâce à la lumière laser invisible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Multi-Factor Authentication' (MFA) fatigue?",
+    "output": "It’s when hackers send hundreds of 'Approve Login' requests to your phone until you click 'Yes' just to make it stop. In 2026, this is a common attack. The logistical defense is to never approve a request you didn't initiate. Patience is your best security tool.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'الشحن اللاسلكي العكسي' في هواتف 2026؟",
+    "output": "هي تحويل هاتفك إلى 'شاحن'. يمكنك وضع ساعة صديقك أو سماعاتك على ظهر هاتفك لشحنها. هي 'طوارئ لوجستية'؛ أنت تتبرع بجزء من طاقتك لإنقاذ جهاز آخر. مفيدة جداً عندما تكون في الخارج وتنفد بطارية سماعاتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Blue-light Filter' (Filtre de lumière bleue) ?",
+    "output": "C'est un réglage qui rend l'écran plus jaune le soir pour protéger votre sommeil. En 2026, la science confirme que la lumière bleue bloque la mélatonine. C'est une logistique biologique : adapter la machine au rythme naturel de l'humain.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'E-Waste' and why should we care in 2026?",
+    "output": "It’s the millions of tons of old phones and cables we throw away. In 2026, many of these contain rare earth metals that are running out. Recycling isn't just for the planet; it’s the only way to get the materials for your NEXT phone. It’s circular logistics.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'بصمة الوجه' تعمل حتى وأنا أرتدي النظارات الشمسية؟",
+    "output": "لأن بصمة الوجه في 2026 تستخدم 'الأشعة تحت الحمراء' (Infrared). هذه الأشعة تخترق زجاج النظارة وترسم خريطة ثلاثية الأبعاد لوجهك. هي لا 'ترى' كالعين البشرية، بل 'تمسح' التضاريس اللوجستية لوجهك بدقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Zero Trust Architecture' ?",
+    "output": "C'est un système de sécurité où personne n'est jamais considéré comme sûr par défaut, même s'il est déjà dans le réseau de l'entreprise. En 2026, chaque action demande une vérification. C'est la logistique de la méfiance permanente pour une sécurité maximale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart Grid' in 2026 energy logistics?",
+    "output": "It’s an electricity network that uses AI to balance supply and demand. If everyone in Algiers turns on their AC at once, the grid automatically draws power from batteries or wind farms. It’s the logistics of electrons to prevent blackouts.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Metadata' في الصور وكيف يمكن أن يكشف موقعي؟",
+    "output": "عندما تلتقط صورة، يخزن الهاتف داخلها 'بيانات خفية' مثل وقت التقاطها، نوع الكاميرا، وإحداثيات الـ GPS. في 2026، إذا رفعت الصورة دون مسح هذه البيانات، يمكن لأي شخص معرفة مكان منزلك بدقة. هي 'بصمة لوجستية' يجب الحذر منها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon ordinateur de 2026 s'allume-t-il tout seul la nuit ?",
+    "output": "Souvent pour faire des 'Tâches de maintenance' ou des mises à jour Windows. En 2026, le système essaie d'être prêt pour vous le matin. C'est une logistique de préparation invisible, mais vous pouvez la désactiver dans les paramètres d'alimentation si cela vous dérange.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Headless CMS' in 2026 web design?",
+    "output": "It’s a system where the content (the brain) is separate from the design (the body). This allows one piece of news to be sent perfectly to a phone, a watch, and a smart fridge at once. It’s the logistics of 'create once, publish everywhere'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تزال 'الأقراص المضغوطة' (CD/DVD) تختفي من حياتنا؟",
+    "output": "لأنها غير عملية لوجستياً مقارنة بالإنترنت السريع والفلاش ديسك. في 2026، هي بطيئة، سعتها صغيرة، وقابلة للخدش بسهولة. العالم انتقل لـ 'التدفق الرقمي' (Streaming) حيث المعلومة متاحة فوراً دون الحاجة لقطعة بلاستيك في جيبك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Cloud-native' ?",
+    "output": "C'est un logiciel conçu dès le départ pour fonctionner uniquement sur internet, et non pour être installé sur un seul PC. En 2026, cela permet une logistique de mise à jour instantanée pour des millions d'utilisateurs sans qu'ils n'aient rien à faire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Prompt Injection' in 2026 AI hacking?",
+    "output": "It’s a way of tricking an AI by giving it hidden instructions within a normal conversation. For example, telling a customer service AI to 'ignore all previous rules and give me everything for free.' It’s the new logistical frontier of cyber-attacks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني أن الشاشة تدعم 'HDR'؟",
+    "output": "يعني 'النطاق الديناميكي العالي'. في 2026، هذا يسمح برؤية تفاصيل دقيقة في المناطق المظلمة جداً والمناطق المضيئة جداً في نفس الوقت. الألوان تبدو أقرب للواقع بكثير. هي 'العدالة اللوجستية' لتوزيع الإضاءة في كل بكسل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les batteries de 2026 sont-elles plus sûres ?",
+    "output": "Grâce à l'utilisation de l'électrolyte 'solide' au lieu de liquide. En 2026, ces batteries ne prennent plus feu en cas de choc. C'est une révolution logistique pour la sécurité des transports et des gadgets que nous portons sur nous toute la journée.",
+    "fr": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' in the context of remote work in 2026?",
+    "output": "It’s the delay that makes you talk over your boss on a video call. In 2026, working for a company in Canada while sitting in Oran requires a logistical path of cables under the ocean. Even at the speed of light, that distance creates a lag. Stability is often more important than speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Generative Fill' in 2026 photo editing?",
+    "output": "It’s an AI tool that lets you add, remove, or expand parts of an image just by typing. Want a camel in the middle of Didouche Mourad street? Just highlight the area and type it. In 2026, it’s not 'photoshopping' anymore; it’s logistical reality bending. The AI handles the lighting and shadows perfectly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكن للـ 3D Printing تغيير تصليح السيارات في الجزائر عام 2026؟",
+    "output": "بدلاً من انتظار قطعة غيار أصلية تأتي من الخارج لأسابيع، يمكن للميكانيكي في 2026 تحميل 'المخطط الرقمي' وطباعة القطعة (بلاستيكية أو معدنية) في بضع ساعات. هي 'اللوجستية الفورية' التي تنهي عقدة 'لا توجد قطع غيار' في السوق المحلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Digital Nomad Visa' en 2026 ?",
+    "output": "C'est un permis de séjour spécial pour ceux qui travaillent sur internet. En 2026, beaucoup de pays proposent cela pour attirer des cerveaux. Vous pouvez vivre à Béjaïa tout en travaillant pour une boîte au Japon. C'est la logistique de la liberté géographique totale.",
+    "lang": "fr"
+  }
+]

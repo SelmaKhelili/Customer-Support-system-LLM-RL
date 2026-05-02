@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Dynamic Range' in 2026 HDR screens?",
+    "output": "It’s the distance between the darkest black and the brightest white. In 2026, high dynamic range means you can see details in a dark cave AND the bright sun at the same time. It’s the logistical management of light to match what the human eye sees in reality.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المودم 'باسوورد' معقد جداً في 2026؟",
+    "output": "لأن برامج 'التخمين' أصبحت سريعة جداً بفضل الذكاء الاصطناعي. الباسوورد البسيط (مثل 123456) يمكن كسرُه في جزء من الثانية. الباسوورد المعقد هو 'قفل لوجستي' يحتاج الهاكر لسنوات لكسره. حمايتك تبدأ من اختيار كلمات صعبة التوقع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Cloud Gaming' ?",
+    "output": "C'est jouer à un jeu vidéo puissant sur un vieux téléphone ou une télé. Le jeu tourne sur un serveur géant à des milliers de kilomètres et vous n'envoyez que les images. En 2026, avec la fibre, c'est la fin de la logistique des consoles physiques pour beaucoup de gens.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Overscan' on 2026 smart TVs?",
+    "output": "It’s a leftover setting from old TVs that crops the edges of the picture. In 2026, it often makes your PC desktop look cut off. Turning it off (usually called 'Just Scan' or '1:1') is the logistical fix to see every pixel of your 4K content.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Blockchain' بعيداً عن العملات الرقمية؟",
+    "output": "هو 'سجل' لا يمكن مسحه أو تعديله. تخيل كتاباً يكتب فيه الجميع، وكل صفحة مرتبطة بالتي قبلها بقفل. في 2026، يُستخدم في لوجستيات الشحن لتتبع الحاويات؛ الكل يعرف أين الشحنة ولا يمكن لأحد تزوير التوقيع. شفافية مطلقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-il utile de 'Partitionner' son disque dur ?",
+    "output": "Pour séparer le système (C:) de vos données (D:). En 2026, si Windows plante et que vous devez le réinstaller, vous ne perdez pas vos photos et documents. C'est une organisation logistique de survie pour ne pas mettre tous ses œufs dans le même panier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bitrot' in 2026 digital archiving?",
+    "output": "It’s the slow decay of data on a hard drive or CD over many years. Even digital things don't last forever. In 2026, the logistical solution is 'Data Scrubbing'—a process where your NAS checks and repairs tiny errors before they become permanent. Nothing is truly immortal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني الرمز 'NFC' وكيف يغير حياتنا؟",
+    "output": "يعني 'التواصل قريب المدى'. هو ما يسمح لك بالدفع في المتجر بمجرد تقريب هاتفك من الآلة. في 2026، هو 'المفتاح اللوجستي' السريع لكل شيء: فتح الأبواب، تبادل جهات الاتصال، أو حتى اقتران السماعات بلمسة واحدة. سرعة وأمان في سنتيمترات معدودة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Deepfake' en 2026 ?",
+    "output": "C'est une vidéo où l'IA remplace le visage d'une personne par une autre de façon parfaite. En 2026, c'est un danger logistique majeur pour l'information. On ne peut plus croire ce qu'on voit. Il faut toujours vérifier la source et utiliser des outils de détection de fraude visuelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Multi-Access'?",
+    "output": "It allows a single device to use multiple 'Resource Units' to send one piece of data. In 2026, this makes your connection much more resilient to noise. It’s like sending a message through five different couriers; even if four get stuck in traffic, the message still arrives. Pure logistical reliability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب بعض التطبيقات 'الوصول للميكروفون' وهي لا تحتاجه؟",
+    "output": "غالباً للتنصت على 'الكلمات المفتاحية' لتعطيك إعلانات مستهدفة. في 2026، أنظمة التشغيل أصبحت تحذرك بنقطة خضراء عند عمل الميكروفون. كن 'مديراً لوجستياً' صارماً لخصوصيتك؛ أي تطبيق يطلب إذناً غير منطقي، احذفه فوراً. الخصوصية أغلى من أي تطبيق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le format 'WebP' remplace-t-il le 'JPEG' ?",
+    "output": "Parce qu'il offre la même qualité d'image mais pèse 30% de moins. En 2026, c'est crucial pour la logistique du web : les sites chargent plus vite et consomment moins de data mobile. Un petit changement de format pour un gain immense en vitesse mondiale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Ethernet Loop' and why does it crash networks?",
+    "output": "It’s when you accidentally plug both ends of a cable into the same switch. The data goes around in a circle forever, creating a 'broadcast storm'. In 2026, good switches stop this automatically, but on cheap ones, it’s a logistical heart attack for your entire internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'PWM Flickering' on 2026 smartphone screens?",
+    "output": "PWM (Pulse Width Modulation) is how screens dim by turning the pixels on and off very fast. In 2026, sensitive users notice this 'flicker,' which causes headaches. High-end phones now use 'DC Dimming' or high-frequency PWM to fix it. It’s the logistical management of light to save your eyes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يسخن الهاتف عند استخدام الـ 5G أكثر من الواي فاي؟",
+    "output": "لأن مودم الـ 5G يحتاج لبذل جهد جبار للبحث عن الإشارات المتغيرة والتعامل مع ترددات عالية جداً. في 2026، الواي فاي يعتبر 'راحة' للهاتف لأن الإشارة قريبة ومستقرة. الـ 5G هو سباق ماراثون لوجستي للبطارية والمعالج، مما يولد حرارة كأثر جانبي طبيعي لهذا المجهود.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Pixel Shifting' sur les écrans OLED de 2026 ?",
+    "output": "C'est une technique de survie pour l'écran. L'image se déplace de quelques pixels de manière invisible pour éviter que les logos statiques (comme celui d'une chaîne info) ne 'brûlent' la dalle définitivement. C'est une logistique de mouvement préventive pour prolonger la vie de votre TV.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Input Lag' vs 'Response Time'?",
+    "output": "Response time is how fast a pixel changes color; Input lag is the delay between you clicking the mouse and the action happening on screen. In 2026 gaming, you can have a 'fast' monitor with terrible input lag. It’s the difference between a fast car (pixel) and a slow driver (processing).",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Vsync' وهل يجب أن أفعله دائماً في الألعاب؟",
+    "output": "هو أداة تنسيق بين كرت الشاشة والشاشة لمنع 'تمزق الصورة' (Tearing). في 2026، إذا كان جهازك قوياً جداً، الـ Vsync قد يسبب تأخراً (Input Lag). الحل الأفضل هو استخدام تقنيات مثل **G-Sync** أو **FreeSync** التي تقوم بضبط الإيقاع اللوجستي للصورة دون التضحية بالسرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon PC redémarre-t-il tout seul parfois ?",
+    "output": "En 2026, c'est souvent une sécurité thermique ou une erreur critique de la RAM. Si le processeur détecte qu'il va 'fondre', il coupe tout par instinct de survie logistique. Un coup de bombe à air sec pour enlever la poussière d'Alger règle souvent 80% de ces redémarrages mystérieux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'GaN' technology in 2026 chargers?",
+    "output": "GaN (Gallium Nitride) is a material that replaces silicon in chargers. It’s more efficient and handles more heat. This is why a 100W charger in 2026 is the size of an old 20W brick. It’s a logistical miracle of miniaturization: more power, less plastic, and way less heat.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف أن 'البطارية' بدأت تموت فعلياً؟",
+    "output": "راقب 'القفزات'. إذا انتقل شحن هاتفك من 20% إلى 5% في دقيقة واحدة، فهذا يعني أن الكيمياء الداخلية أصبحت غير مستقرة. في 2026، الهواتف تعطيك نسبة 'صحة البطارية' (Battery Health)؛ إذا نزلت تحت 80%، فقد حان الوقت لتغييرها لوجستياً قبل أن تنتفخ وتؤذي الشاشة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Smart Home Bridge' en 2026 ?",
+    "output": "C'est un traducteur universel. Vos ampoules parlent peut-être Zigbee, mais votre routeur parle Wi-Fi. Le Bridge fait le pont entre les deux. En 2026, avec le standard **Matter**, ces ponts deviennent moins nécessaires car tout le monde commence enfin à parler la même langue logistique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Multi-RU Puncturing' for gamers?",
+    "output": "Imagine your Wi-Fi channel is a 16-lane highway. If someone puts a barrier in lane 4, old Wi-Fi would close all 16 lanes. In 2026, Wi-Fi 7 just drives around the barrier in lane 4 and keeps the other 15 open. It’s the ultimate logistical workaround for interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تزال 'البصمة' أسرع من 'بصمة الوجه' في بعض الهواتف؟",
+    "output": "بصمة الوجه تحتاج لمعالجة صورة ثلاثية الأبعاد ومقارنتها، وهذا يأخذ أجزاء من الثانية. البصمة (خاصة الموجات فوق الصوتية) تقرأ النتوءات مباشرة. في 2026، الاختيار لوجستي: البصمة أفضل وأنت ترتدي الكمامة أو في الظلام الدامس، والوجه أسهل وأنت تقود السيارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les mises à jour logicielles sont-elles si fréquentes en 2026 ?",
+    "output": "Parce que le code est devenu trop complexe pour être parfait du premier coup. Chaque mise à jour est une 'réparation en plein vol'. En 2026, c'est aussi une course contre les IA de piratage qui trouvent des failles chaque jour. La logistique logicielle est un combat permanent, pas un produit fini.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Optical Zoom' vs 'Digital Zoom' in 2026?",
+    "output": "Optical zoom uses physical lenses to move closer to the subject (zero quality loss). Digital zoom just 'crops and stretches' the image (loses quality). In 2026, we have 'Periscope' lenses that offer 10x optical zoom by folding the light inside the phone like a submarine. Pure logistical physics.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Cache' في المعالج ولماذا يفتخر به المصنعون؟",
+    "output": "هو 'المكتب الصغير' الملتصق بالمعالج. بدلاً من الذهاب للرام (المستودع البعيد) في كل مرة، يضع المعالج البيانات التي يحتاجها بكثرة في الكاش. في 2026، كاش أكبر يعني سرعة جنونية في معالجة المهام المتكررة. هو الفرق بين وجود الأوراق في جيبك أو وجودها في الطابق السفلي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Latence de mouvement' en VR ?",
+    "output": "C'est le délai entre le moment où vous bougez la tête et le moment où l'image bouge dans le casque. En 2026, si cette latence dépasse 20ms, votre cerveau croit que vous êtes empoisonné et vous donne la nausée. C'est le défi logistique le plus dur pour la réalité virtuelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Passkey' and why is it replacing passwords?",
+    "output": "A Passkey uses your phone’s biometrics (Face/Fingerprint) to log you into websites. No more 'I forgot my password'. In 2026, it’s safer because there is no password to steal from a database. Your face is the key, and it stays on your device. Logistical security at its simplest.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'هارد ديسك' (HDD) لا يزال مفيداً في 2026؟",
+    "output": "نعم، للأرشفة فقط. هو مثل 'المخزن الكبير' في ريف الجزائر؛ رخيص ومساحته شاسعة لكن الوصول إليه بطيء. لا تضع عليه نظام التشغيل أو الألعاب، بل ضع فيه صورك القديمة وأفلامك التي لا تشاهدها يومياً. التخزين اللوجستي الذكي يحتاج لـ SSD للسرعة و HDD للمساحة.",
+    "lang": "ar"
+  }
+]

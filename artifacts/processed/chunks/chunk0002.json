@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "My neighbor gave me their Wi-Fi password. If I download illegal torrents, who gets in trouble?",
+    "output": "Your neighbor does. On the internet, an IP address is like a license plate on a car. Since you are using their router, all your traffic goes out under their IP address. If copyright authorities track the illegal download, the warning letters and legal consequences will be sent directly to your neighbor's mailbox.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لدي هاتف حديث يدعم Wi-Fi 6، لكن التغطية لا تزال سيئة في غرفتي، لماذا؟",
+    "output": "الـ Wi-Fi 6 رائع في زيادة السرعة وإدارة العديد من الأجهزة، لكنه لا يخترق الجدران بشكل أفضل من الأجيال السابقة! في الواقع، يعتمد بشكل كبير على تردد 5GHz الذي يعاني مع العوائق المادية. إذا كانت التغطية معدومة، فلن يساعدك Wi-Fi 6 أو 7؛ أنت بحاجة إلى نظام Mesh أو نقطة وصول (Access Point) قريبة من غرفتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la fibre optique est-elle asymétrique (vitesse d'envoi plus faible que la réception) ?",
+    "output": "Techniquement, la fibre peut être symétrique (1Gbps en envoi et réception). Cependant, les FAI grand public réservent plus de 'bande passante' pour la réception, car 99% des utilisateurs téléchargent des données (streaming, jeux, web) plutôt qu'ils n'en envoient. Les offres symétriques existent, mais sont souvent réservées aux forfaits professionnels (Pro).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm moving to a new apartment. Can I just unplug my fiber router and plug it in at the new place?",
+    "output": "Unfortunately, no. The fiber terminal in your new apartment is completely different and needs to be provisioned (assigned) to your specific account in our systems. Also, we have to verify that the physical line at the new address is active. You'll need to schedule a 'change of address' with our support team first.",
+    "lang": "en"
+  },
+  {
+    "instruction": "شريحة الهاتف لا تقرأ، وتظهر رسالة 'No SIM'. هل احترقت؟",
+    "output": "الشرائح لا تحترق عادة بدون سبب، لكنها تتسخ أو تتعرض للخدش. أولاً، أخرج الشريحة وامسح الجزء النحاسي برفق باستخدام قطعة قماش جافة (أو ممحاة قلم رصاص نظيفة). أعد إدخالها. إذا استمرت المشكلة، جربها في هاتف آخر لتتأكد إذا كان الخلل في الشريحة أم في قارئ الشرائح بهاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il possible de bloquer YouTube uniquement sur la tablette de mes enfants depuis la Box ?",
+    "output": "Oui, de nombreuses Box modernes offrent un contrôle parental intégré dans leur interface d'administration (souvent accessible via 192.168.1.1). Vous pouvez cibler l'adresse MAC (l'identifiant unique) de la tablette et créer une règle pour bloquer les domaines 'youtube.com' ou restreindre les heures de connexion à internet pour cet appareil précis.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I bought a router from overseas, but the plug is different. Can I use a travel adapter permanently?",
+    "output": "While a travel adapter will technically make it fit, it's not recommended for a device that runs 24/7. Travel adapters can be flimsy and cause micro-disconnects, leading to router reboots. Check the power brick's label: if it says '100-240V', it's safe to use with a permanent, high-quality plug converter, but buying a local power adapter with the same output (Volts and Amps) is best.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ Ping ولماذا يهتم به لاعبو الفيديو أكثر من سرعة التحميل؟",
+    "output": "الـ Ping (أو زمن الوصول) هو الوقت الذي تستغرقه نقرة الزر في وحدة التحكم الخاصة بك للوصول إلى خادم اللعبة والعودة. يقاس بالميلي ثانية (ms). في ألعاب إطلاق النار، إذا كان الـ Ping لديك 100ms، ولدى خصمك 20ms، فإن خادم اللعبة سيسجل إطلاق النار الخاص به قبلك، حتى لو كنت تملك سرعة أنترنت 1 جيجابايت! لذلك هو أهم من السرعة للـ Gamers.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma connexion internet coupe systématiquement à minuit, est-ce une mise à jour ?",
+    "output": "Si cela arrive tous les jours à la même heure, c'est ce qu'on appelle le renouvellement du 'bail DHCP'. En gros, votre box demande une nouvelle adresse IP à notre réseau, ce qui prend quelques secondes. Normalement, c'est invisible, mais si votre box gère mal la transition, ça coupe. Un redémarrage forcé en pleine journée peut décaler cette coupure à une heure moins gênante.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I know if someone is stealing my Wi-Fi?",
+    "output": "Log into your router’s admin interface (usually an IP address printed on the back of the router) and look for the 'Connected Devices' or 'DHCP Client List' section. It will show every phone, TV, and smart fridge connected. If you see a 'Galaxy S23' and you only own iPhones, you have a freeloader. Change your password to kick them out!",
+    "lang": "en"
+  },
+  {
+    "instruction": "I just got a new phone, how do I physically move my eSIM from the old one?",
+    "output": "You can't physically move an eSIM because the 'e' stands for embedded—it's a chip permanently soldered into your phone! To move it, you need to delete the eSIM profile from your old phone while connected to Wi-Fi, and then scan a new QR code from us (or use our app) on the new phone to download your number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل شبكة الألياف البصرية (Fibre) تتأثر بانقطاع الكهرباء في الحي؟",
+    "output": "كابلات الألياف البصرية نفسها لا تنقل الكهرباء، بل تنقل الضوء، لذا فهي لا تتأثر. ولكن! الجهاز المستقبل في منزلك (المودم/ONT) يحتاج إلى كهرباء. إذا كان لديك جهاز UPS (بطارية احتياطية) لتشغيل المودم أثناء انقطاع الكهرباء، فستبقى الإنترنت تعمل لديك وكأن شيئاً لم يكن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi je paie des frais de 'Roaming' alors que je n'ai même pas utilisé internet à l'étranger ?",
+    "output": "C'est le piège classique des smartphones modernes ! Même si vous n'ouvrez pas votre navigateur, vos applications (WhatsApp, météo, emails) tournent en arrière-plan et téléchargent des données en permanence. À l'étranger, le réseau partenaire facture chaque mégaoctet au prix fort. La prochaine fois, désactivez les 'Données à l'étranger' dans vos réglages avant même que l'avion ne se pose !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My Smart TV buffers on Netflix even though I have a 500Mbps connection. Is my internet broken?",
+    "output": "Your internet is a Ferrari, but your TV's Wi-Fi chip is a bicycle. Most TV manufacturers use incredibly cheap, outdated Wi-Fi components to save money. Even on a 500Mbps plan, the TV might only physically be capable of receiving 20Mbps. The ultimate fix? Spend $5 on an Ethernet cable and plug the TV directly into the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "نسيت كلمة السر للدخول إلى إعدادات المودم (Admin)، ماذا أفعل؟",
+    "output": "لا تقلق، المودم ليس خزنة بنكية لا يمكن فتحها! يوجد زر صغير جداً مخفي في الخلف مكتوب عليه 'Reset' (يحتاج إلى دبوس للضغط عليه). استمر بالضغط عليه لمدة 10 ثوانٍ والمودم يعمل. سيعود المودم إلى حالة المصنع، وستصبح كلمة السر هي الكلمة الافتراضية المكتوبة على الملصق خلف الجهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma console affiche une erreur 'Double NAT' et je ne peux pas jouer en ligne. C'est quoi ?",
+    "output": "Le NAT, c'est le trieur de courrier de votre routeur. Un 'Double NAT' arrive quand vous branchez un deuxième routeur (ou un système Mesh) sur la box de votre opérateur, et que les deux essaient de trier le courrier en même temps. Ça crée une confusion totale pour les jeux. Il faut mettre la box de l'opérateur en mode 'Bridge' (pont) pour qu'elle laisse le nouveau routeur faire tout le travail.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Are the 5G towers near my house going to microwave my brain?",
+    "output": "Not unless you physically climb the tower and hug the antenna for a few years! 5G uses non-ionizing radiation, just like your Wi-Fi router, TV remote, and FM radio. It doesn't have enough energy to damage DNA or cells. The sun outputs more harmful radiation in a minute than a 5G tower does in a year. You're completely safe.",
+    "lang": "en"
+  },
+  {
+    "instruction": "جاري يملك نفس المودم الذي أملكه، لكن تغطية الواي فاي عنده أفضل، هل جهازي معيب؟",
+    "output": "الاحتمال الأكبر أن جهازك سليم، لكنكما تستخدمان نفس 'القناة' (Channel). إشارات الواي فاي مثل قنوات الراديو؛ إذا كان كل الجيران يستخدمون القناة رقم 6، سيحدث تداخل وتشويش يضعف الإشارة. ادخل إلى إعدادات المودم وغير قناة الواي فاي (إلى 1 أو 11) لتتجنب 'الازدحام' المروري في الهواء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je vis à la campagne, l'internet par satellite (Starlink) est-il meilleur que l'ADSL ?",
+    "output": "En termes de vitesse, c'est le jour et la nuit ! L'ADSL rural plafonne souvent à 5-10 Mbps, alors que le satellite basse orbite offre plus de 100 Mbps. Cependant, il y a un hic : le 'ping' (latence). Même si les nouveaux satellites sont très bas, les données doivent toujours faire un aller-retour dans l'espace. C'est parfait pour le streaming 4K, mais un peu frustrant pour les jeux vidéo très compétitifs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between a Wi-Fi Extender and a Mesh network?",
+    "output": "An Extender is like a guy standing in the hallway shouting your messages to the living room: it works, but it's slow and creates a separate network name (like 'MyWiFi_EXT'). A Mesh network is like a team of synchronized walkie-talkies. They talk to each other seamlessly, use the exact same network name, and automatically hand your phone off to the strongest signal as you walk around the house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد أن أبدأ البث المباشر (Streaming) للألعاب، هل سرعة التحميل (Download) هي الأهم؟",
+    "output": "في عالم البث المباشر، سرعة التحميل (Download) لا تهم أبداً! الأهم هو سرعة الرفع (Upload). أنت لا تأخذ بيانات من الإنترنت، أنت ترسل فيديو عالي الدقة إلى سيرفرات Twitch أو YouTube. للبث بدقة 1080p، تحتاج إلى سرعة رفع مستقرة لا تقل عن 10 إلى 15 ميغابت في الثانية. إذا كان اتصالك ADSL، للأسف لن ينجح الأمر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi on me parle de passer à l'IPv6, l'IPv4 ne marche plus ?",
+    "output": "L'IPv4 fonctionne encore, mais il est victime de son succès ! L'IPv4, c'est comme des plaques d'immatriculation avec 4 chiffres : on a épuisé toutes les combinaisons possibles (environ 4,3 milliards). L'IPv6 utilise un format beaucoup plus long, permettant des milliards de milliards d'adresses. Passer à l'IPv6 garantit simplement que vos nouveaux appareils auront toujours une adresse pour se connecter à l'avenir.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does pointing my router's antennas towards my laptop make the internet faster?",
+    "output": "Actually, it's the opposite! Router antennas broadcast the signal out from their sides, like a donut shape, not out of the tip like a laser pointer. If you point the tip directly at your laptop, you're putting it in the 'dead zone' of the donut hole. Stand the antennas straight up so the signal spreads horizontally across your house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام مقويات الإشارة عبر الكهرباء (CPL) بدلاً من تمرير كابلات طويلة؟",
+    "output": "نعم، تقنية CPL (Powerline Adapters) عبقرية، فهي تحول أسلاك الكهرباء في جدران منزلك إلى كابلات إنترنت! لكن هناك شرط أساسي لنجاحها: يجب أن يكون القابس الأول (عند المودم) والقابس الثاني (في غرفتك) على نفس 'العداد' أو الطبلون الكهربائي. إذا كانت التمديدات الكهربائية قديمة جداً، قد تفقد بعض السرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'hésite entre une Box 4G et la Fibre, c'est quoi le plus stable ?",
+    "output": "La Fibre, sans aucune hésitation ! Une Box 4G dépend des ondes radio, de la météo, et surtout du nombre de personnes connectées à l'antenne-relais de votre quartier. Le soir, la 4G peut ralentir considérablement. La Fibre, elle, vous est dédiée. C'est un câble de verre qui arrive directement chez vous, offrant une vitesse constante à 10h du matin comme à 21h.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have 'Unlimited' data on my phone, so why is my internet crawling at 2G speeds right now?",
+    "output": "Ah, the fine print! You have unlimited *access* to data, but not unlimited *high-speed* data. Most 'unlimited' plans have a soft cap (like 50GB or 100GB). Once you download enough movies to hit that limit, the system automatically 'throttles' your speed for the rest of the billing cycle. You won't be charged extra, but loading an image will feel like it's 2005.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني الحصول على NAT Type 1 في البلايستيشن؟",
+    "output": "لا تسعَ للحصول على NAT Type 1! هذا يعني أن البلايستيشن متصل مباشرة بالإنترنت بدون أي جدار حماية (Firewall)، مما يجعله عرضة للهجمات. ما تحتاجه للعب بسلاسة وتجنب مشاكل 'البارتي' هو NAT Type 2. يمكنك الحصول عليه بفتح المنافذ (Port Forwarding) في المودم أو وضع IP البلايستيشن في خانة الـ DMZ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon chat a mordu le petit câble blanc de la fibre optique, est-ce que je peux mettre du scotch ?",
+    "output": "Malheureusement, le scotch ne fera pas de miracles ici. Ce n'est pas un fil de cuivre électrique, c'est de la fibre de verre ultra-fine qui transporte de la lumière. Si le câble est croqué et plié, le verre à l'intérieur est brisé, et la lumière ne passe plus. Il faut faire intervenir un technicien pour couper, ressouder (cliver) la fibre avec un appareil spécial, et changer la jarretière optique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the difference between a modem and a router? My box just looks like one thing.",
+    "output": "Your box is actually a 'combo' unit doing two jobs. The **modem** is the translator: it takes the raw signal from the street (fiber, cable, or phone line) and translates it into internet your house can understand. The **router** is the traffic cop: it takes that internet and shares it securely via Wi-Fi or cables to your phone, TV, and laptop.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لدي سرعة 100 ميجا، لكن عندما يتصل الضيوف (حوالي 15 هاتفاً) يتجمد المودم وأضطر لإعادة تشغيله، لماذا؟",
+    "output": "السرعة ليست المشكلة، بل 'المعالج' و'الذاكرة العشوائية' الخاصة بالمودم نفسه. أجهزة المودم التي توفرها شركات الاتصالات مجاناً غالباً ما تحتوي على عتاد بسيط يتحمل 10-15 جهازاً كحد أقصى. عندما يتصل عدد كبير من الأجهزة، ينهار معالج المودم تحت الضغط (مثل محاولة تشغيل لعبة ثقيلة على هاتف قديم). لحل هذا، تحتاج لشراء 'راوتر' خارجي قوي وربطه بالمودم.",
+    "lang": "ar"
+  }
+]

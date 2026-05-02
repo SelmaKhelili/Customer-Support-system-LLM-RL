@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "القنوات الرياضية المشفرة تظهر شاشة سوداء.",
+    "output": "هذا يحدث أحياناً إذا ترك الجهاز مغلقاً لفترة طويلة. سأرسل إشارة تنشيط للبطاقة الذكية الآن. يرجى ترك الرسيفر يعمل على قناة رقم 1 لمدة 15 دقيقة حتى تعود القنوات للعمل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد الاشتراك في نتفلكس عبر فاتورة الهاتف.",
+    "output": "يمكنك ربط حساب نتفلكس الخاص بك ليتم الدفع عبر فاتورة جوالك المفوترة. افتح تطبيقنا، اذهب إلى 'الترفيه'، اختر نتفلكس، وقم بربط الحساب بكل سهولة وأمان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني حذف قنوات من قائمة التلفزيون؟",
+    "output": "لا يمكن حذف القنوات نهائياً من المصدر، لكن يمكنك إنشاء 'قائمة مفضلة' (Favorite List). اذهب لإعدادات القنوات، واختر القنوات التي تتابعها فقط لتظهر لك كقائمة مستقلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني أخذ الرسيفر معي إلى الاستراحة؟",
+    "output": "رسيفر التلفزيون التفاعلي (IPTV) مبرمج ليعمل فقط على شبكة الألياف الضوئية الخاصة بمنزلك. ولن يعمل إذا تم توصيله بأي شبكة إنترنت خارجية في مكان آخر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل التجوال في دول الخليج مجاني؟",
+    "output": "استقبال المكالمات والرسائل النصية مجاني في جميع دول الخليج. ولكن استخدام الإنترنت والمكالمات الصادرة يتطلب الاشتراك في 'باقة دول مجلس التعاون' لتجنب الرسوم الإضافية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "قمت بالاشتراك في باقة تجوال ولم تعمل البيانات.",
+    "output": "لتفعيل باقة التجوال، تأكد من تشغيل خيار 'تجوال البيانات' (Data Roaming) في إعدادات هاتفك. تأكد أيضاً أنك متصل بشبكة أحد المشغلين الشركاء لنا في تلك الدولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why is internet slow at night?",
+    "output": "Network congestion happens when neighbors stream videos. Upgrading to fiber helps.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا الانترنت بطيء في الليل؟",
+    "output": "يحدث ازدحام الشبكة عندما يشاهد الجيران مقاطع الفيديو. الترقية إلى الألياف تساعد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi internet est lent la nuit?",
+    "output": "La congestion du reseau arrive quand vos voisins regardent des videos. Passer a la fibre aide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does the red light on my router mean?",
+    "output": "A red light means a broken fiber cable. Please check your cables before calling support.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني الضوء الأحمر في جهاز التوجيه؟",
+    "output": "الضوء الأحمر يعني وجود كابل ألياف مكسور. يرجى التحقق من كابلاتك قبل الاتصال بالدعم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Que signifie le voyant rouge sur mon routeur?",
+    "output": "Un voyant rouge indique un cable fibre casse. Verifiez vos cables avant de appeler le support.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I change my wireless password?",
+    "output": "Log into your router configuration page. Go to security settings and type your new password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أغير كلمة المرور اللاسلكية؟",
+    "output": "سجل الدخول إلى صفحة إعدادات جهاز التوجيه. انتقل إلى إعدادات الأمان واكتب كلمة المرور الجديدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment changer mon mot de passe sans fil?",
+    "output": "Connectez vous a la page de configuration de votre routeur. Allez dans les parametres de securite et tapez le nouveau mot de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does 5G use more battery?",
+    "output": "Yes 5G requires your phone to work harder. Switch to 4G if you need longer battery life.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يستهلك الجيل الخامس بطارية أكثر؟",
+    "output": "نعم الجيل الخامس يتطلب من هاتفك العمل بجهد أكبر. قم بالتبديل إلى الجيل الرابع إذا كنت بحاجة إلى عمر بطارية أطول.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le reseau 5G utilise plus de batterie?",
+    "output": "Oui la 5G demande a votre telephone de travailler plus. Passez en 4G pour economiser la batterie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do I have extra charges after traveling?",
+    "output": "Connecting to foreign networks adds roaming fees. Buy a travel pass next time to save money.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لدي رسوم إضافية بعد السفر؟",
+    "output": "الاتصال بشبكات أجنبية يضيف رسوم التجوال. اشتر باقة سفر في المرة القادمة لتوفير المال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi je dois payer des frais supplementaires apres un voyage?",
+    "output": "Se connecter a des reseaux etrangers ajoute des frais de roaming. Achetez un pass voyage la prochaine fois pour economiser.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I forgot my SIM code and it is locked.",
+    "output": "You need the PUK code printed on your plastic SIM frame. Enter it carefully to unlock your phone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "نسيت رمز شريحتي وتم قفلها.",
+    "output": "أنت بحاجة إلى رمز فك القفل المطبوع على إطار الشريحة البلاستيكي. أدخله بعناية لإلغاء قفل هاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma carte SIM est bloquee suite a un mauvais code.",
+    "output": "Vous avez besoin du code PUK imprime sur le support plastique de votre carte SIM. Tapez ce code doucement pour debloquer votre telephone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My router feels very hot.",
+    "output": "Routers get warm during use. Keep your device away from sunlight and do not cover its cooling vents.",
+    "lang": "en"
+  },
+  {
+    "instruction": "جهاز التوجيه الخاص بي ساخن جدا.",
+    "output": "تسخن أجهزة التوجيه أثناء الاستخدام. أبق جهازك بعيدا عن أشعة الشمس ولا تغطي فتحات التبريد الخاصة به.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon routeur est tres chaud.",
+    "output": "Les routeurs chauffent durant leur fonctionnement. Gardez votre appareil loin du soleil et ne couvrez pas les grilles de ventilation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is my game lagging?",
+    "output": "Wireless connections cause lag spikes. Use a wired ethernet cable connecting your console directly to the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تتقطع لعبتي؟",
+    "output": "تسبب الاتصالات اللاسلكية ارتفاعات في زمن الاستجابة. استخدم كابل إيثرنت سلكي يربط وحدة التحكم الخاصة بك مباشرة بجهاز التوجيه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon jeu subit des ralentissements?",
+    "output": "Les connexions sans fil causent des pics de latence. Utilisez un cable reseau reliant votre console directement au routeur.",
+    "lang": "fr"
+  }
+]

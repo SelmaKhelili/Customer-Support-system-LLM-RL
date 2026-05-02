@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use a 100-meter Ethernet cable to connect my garden office?",
+    "output": "Standard Ethernet (Cat5e/Cat6) is rated for up to 100 meters. However, for a distance that long, we recommend using a high-quality shielded cable (SFTP) to avoid signal degradation. Beyond 100 meters, you would need a network switch in the middle or a fiber optic link.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'اسم المستخدم' الخاص بالواي فاي واسم المستخدم الخاص بالإنترنت (PPPoE)؟",
+    "output": "اسم مستخدم الواي فاي (SSID) هو ما تراه عند البحث عن شبكات اللاسلكي. أما اسم مستخدم PPPoE فهو الكود الخاص باشتراكك (مثل 213... @idoom) ويستخدمه المودم للاتصال بالسنترال وتفعيل الخدمة؛ لا تقم بتغييره يدوياً دون علمنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux brancher mon décodeur TV en Wi-Fi plutôt qu'en Ethernet ?",
+    "output": "Nos derniers modèles de décodeurs supportent le Wi-Fi, mais pour une qualité d'image 4K sans coupures, le câble Ethernet reste la solution la plus fiable. Si vous choisissez le Wi-Fi, assurez-vous que le décodeur est sur la bande 5GHz pour éviter les interférences.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I enable 'Wi-Fi Calling' (VoWiFi) on my iPhone 15?",
+    "output": "Go to Settings > Phone > Wi-Fi Calling and toggle it ON. This allows you to make and receive calls over your home Wi-Fi network when the cellular signal is weak. Note that your plan must support this feature for it to activate.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر لي شبكة الـ 5GHz في قائمة الشبكات بهاتفي؟",
+    "output": "هناك احتمالان: إما أن هاتفك لا يدعم تردد 5GHz (يدعم 2.4GHz فقط)، أو أن ميزة 'التردد المزدوج' (Smart Connect) مفعلة في المودم، حيث يدمج المودم الترددين في اسم واحد ويختار الأفضل لهاتفك تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est victime d'une attaque 'DDoS' ?",
+    "output": "Si votre voyant Internet clignote frénétiquement et que votre connexion devient totalement inutilisable sans raison technique, débranchez le modem pendant 10 minutes pour changer d'adresse IP. Si cela persiste, contactez notre support technique pour une analyse de trafic.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I lost the 'Admin Password' for my modem. Can I recover it without resetting the device?",
+    "output": "For security reasons, the admin password cannot be recovered. If the default password (often printed on the sticker) doesn't work, you must perform a factory reset by holding the 'Reset' button for 10 seconds. Note: this will erase all your settings and Wi-Fi password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية حجب 'قناة يوتيوب' معينة عن أطفالي من خلال المودم.",
+    "output": "المودم يمكنه حجب مواقع كاملة (مثل youtube.com) ولكنه لا يستطيع حجب قنوات أو فيديوهات محددة داخل التطبيق. للتحكم في قنوات معينة، يجب استخدام ميزة 'الإشراف العائلي' (Parental Controls) داخل تطبيق يوتيوب نفسه أو استخدام Google Family Link.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que l'humidité dans les murs peut ralentir mon ADSL ?",
+    "output": "Absolument. L'humidité peut oxyder les contacts dans votre prise téléphonique murale, ce qui crée des parasites (bruit sur la ligne). Si vous entendez des grésillements sur votre téléphone fixe, cela confirme un problème de câblage qui impacte aussi votre débit internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check my 'Fiber Optical Power' levels? What is a good reading?",
+    "output": "In your modem's web interface, look for 'Optical Information' or 'PON Status'. A good 'RX Optical Power' should be between -8 dBm and -27 dBm. If it's -28 dBm or lower, your connection will be unstable and you should request a technician to check the fiber splice.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتم فصل الإنترنت عني في الساعة 12 ليلاً بالضبط كل يوم؟",
+    "output": "تحقق من إعدادات 'التحكم الأبوي' (Parental Control) أو 'جدولة الواي فاي' (WLAN Schedule) في المودم. من المحتمل وجود ضبط مسبق يقوم بإيقاف بث الإشارة في وقت النوم. إذا لم يكن كذلك، فقد يكون هناك تحديث تلقائي للنظام من طرفنا في منطقتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Convertisseur de média' pour transformer ma fibre en Ethernet à l'entrée de ma maison ?",
+    "output": "Non, vous devez obligatoirement utiliser l'ONT (Optical Network Terminal) fourni par nos soins, car il contient vos identifiants de connexion certifiés. Vous pouvez ensuite brancher n'importe quel routeur ou commutateur Ethernet à la sortie de cet ONT.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm receiving 'Spam SMS' from unknown numbers. How can I stop this?",
+    "output": "You can block individual numbers via your phone's messaging app. To report and block broader marketing campaigns, send the word 'STOP' to the sender's short-code. You can also contact us to opt-out of our partner marketing lists.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تغيير 'قناة الواي فاي' (Wi-Fi Channel) لتقليل التداخل.",
+    "output": "ادخل إلى إعدادات المودم (192.168.1.1)، اذهب إلى قسم WLAN. في خيار 'Channel'، غيره من 'Auto' إلى رقم محدد (لتردد 2.4 جيجا، القنوات 1، 6، أو 11 هي الأفضل عادةً). اضغط حفظ وسيتم تحديث الإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM est une puce 'NFC' ?",
+    "output": "Regardez la surface de votre carte SIM. Si vous voyez le logo NFC (ondes stylisées) ou la mention 'NFC' imprimée à côté de la puce, elle est compatible. Cela vous permet d'utiliser des services de paiement sans contact ou de transport via votre smartphone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 1194' for my OpenVPN home server?",
+    "output": "Yes, Port 1194 (UDP) is standard for OpenVPN and is generally open on our network. For better performance and to avoid potential filtering, we recommend using UDP instead of TCP for your VPN tunnel.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع شحن رصيدي باستخدام 'بطاقة الذهبية' في وقت متأخر من الليل؟",
+    "output": "أحياناً تقوم البنوك بعمليات صيانة لمنصات الدفع الإلكتروني بين الساعة 2 و 4 صباحاً. إذا فشلت العملية، جرب مجدداً بعد فترة قصيرة، أو استخدم تطبيق 'بريدي موب' (BaridiMob) فهو أكثر استقراراً في هذه الأوقات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je demander un changement de 'Passerelle' (Gateway) pour améliorer mon routage vers l'Asie ?",
+    "output": "Le routage est géré de façon dynamique par nos serveurs de cœur de réseau (Core Network). Il n'est pas possible d'attribuer une passerelle spécifique à un utilisateur individuel. Cependant, redémarrer votre modem peut parfois vous assigner une plage d'IP avec un routage différent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I setup 'Email Notifications' for when my data balance is low?",
+    "output": "You can enable this feature in the 'Notifications' tab of our mobile app. Enter your preferred email address and toggle 'Low Balance Alert'. You will receive an automated email when your data drops below 10% of your total bundle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خاصية الأمان' (DMZ) لجهاز الـ Xbox الخاص بي.",
+    "output": "أولاً، قم بتثبيت عنوان IP لجهاز الـ Xbox من إعداداته. ثم في المودم، اذهب إلى Security > DMZ، فعل الخيار وأدخل الـ IP الخاص بالجهاز. هذا سيفتح جميع المنافذ للجهاز ويحل مشاكل الـ NAT تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment résilier mon option 'IP Fixe' tout en gardant mon abonnement ?",
+    "output": "L'option IP Fixe est un service additionnel. Vous pouvez demander sa suppression en envoyant un e-mail à votre conseiller client pro ou en vous rendant en agence. La suppression sera effective lors du prochain cycle de facturation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have an old 'ADSL Splitter'. Can I use it for my new VDSL line?",
+    "output": "Technically yes, but VDSL uses higher frequencies that an old ADSL splitter might filter out, causing lower speeds or frequent drops. For VDSL, we strongly recommend using a 'VDSL2' certified splitter for maximum stability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'الشبكة مشغولة' عند محاولة الاتصال برقم 100؟",
+    "output": "هذا يعني وجود ضغط كبير على مركز الاتصال في هذه اللحظة. يمكنك تجربة التواصل معنا عبر 'الدردشة المباشرة' في التطبيق أو عبر صفحتنا الرسمية على فيسبوك للحصول على رد سريع دون انتظار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je déplacer ma 'Box' de l'entrée au salon avec un câble Ethernet de 30 mètres ?",
+    "output": "C'est la solution idéale. Gardez l'ONT (petit boîtier fibre) près de l'arrivée de la fibre et tirez un câble Ethernet jusqu'au salon pour y placer votre routeur Wi-Fi. Cela évite de manipuler la fibre fragile tout en optimisant la couverture Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check my 'Call History' from 3 months ago for a specific number?",
+    "output": "Detailed call logs for the past 6 months are available for download in PDF format from the 'Billing' section of our online portal. It lists every outgoing call, duration, and exact cost.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الإنترنت' لشخص آخر كهدية.",
+    "output": "يمكنك ذلك عبر تطبيقنا: اختر 'شراء باقة'، ثم فعل خيار 'رقم آخر'. أدخل رقم هاتف الشخص وسوف يتم خصم قيمة الباقة من رصيدك وتفعيلها له فوراً مع وصول رسالة تأكيد له.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma télévision supporte le protocole 'DLNA' pour voir des films depuis mon PC ?",
+    "output": "Consultez le menu 'Source' ou 'Réseau' de votre TV. Si vous voyez une option 'Media Server' ou 'Content Share', elle est compatible. Assurez-vous que votre PC et votre TV sont connectés au même réseau Wi-Fi/Ethernet du modem.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Remote Desktop' (RDP) to access my home PC from my office?",
+    "output": "Yes, but for security, we recommend using a VPN. If you must use direct RDP, you need to forward port 3389 in your router settings to your PC's IP. Be warned: RDP is a common target for hackers, so use a very strong password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة الإنترنت عند استخدام 'البلوتوث' في نفس الوقت؟",
+    "output": "البلوتوث والواي فاي (2.4 جيجا) يعملان على نفس التردد، مما يسبب تداخلاً. الحل الأفضل هو استخدام تردد 5 جيجا للواي فاي، أو إبعاد أجهزة البلوتوث عن المودم بمسافة لا تقل عن مترين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je installer une antenne 'Yagi' sur mon modem 4G pour capter un pylône à 10km ?",
+    "output": "Oui, si votre modem possède des connecteurs SMA à l'arrière. Une antenne Yagi extérieure peut considérablement améliorer le signal dans les zones rurales. N'oubliez pas de configurer le modem sur 'Antenne Externe' dans les réglages système.",
+    "lang": "fr"
+  }
+]

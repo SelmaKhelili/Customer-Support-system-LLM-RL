@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is Band Steering?",
+    "output": "Band steering is a smart feature that combines your 2.4GHz and 5GHz networks under one name. The router then automatically connects your device to the fastest available band based on how far away you are.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you provide fixed IP addresses for home users?",
+    "output": "We do offer Static IP addresses for residential customers for a small additional monthly fee. This is useful if you are hosting a server or need stable remote access to your home network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my speed test ping show 2ms but my game shows 60ms?",
+    "output": "The speed test selects a server very close to your city, resulting in a low ping. Game servers are often located hundreds of miles away in another state or country, which naturally increases the travel time (ping).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I paint the fiber wire on my wall?",
+    "output": "Yes, you can lightly paint over the indoor fiber wire to match your walls. However, be extremely careful not to paint over the connectors or ports, and do not use staples to secure it to the baseboard.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I clear my router's cache?",
+    "output": "Routers store temporary data like IP leases and routing tables. The easiest way to clear this cache and resolve minor routing glitches is simply to unplug the router's power cord for 30 seconds and plug it back in.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is fiber optic latency compared to cable?",
+    "output": "Fiber optics transfer data at the speed of light, resulting in much lower latency (often 1-5ms) compared to traditional copper cable networks (often 15-30ms). This is a massive advantage for real-time applications like gaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My router is blinking blue, what does that mean?",
+    "output": "On our current gateway models, a blinking blue light indicates that the router is attempting to pair with a Wi-Fi Mesh node or is currently updating its firmware. Please do not unplug it while it's blinking blue.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I upgrade to the 1 Gig plan?",
+    "output": "Upgrading is easy! You can log into your customer portal and select 'Change Plan', or I can process the upgrade for you right now. In most cases, it takes effect within 15 minutes without needing a technician.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can a bad Ethernet cable cause packet loss?",
+    "output": "Absolutely. If an Ethernet cable is bent sharply, crushed, or has a loose connector, it will drop data packets. If you are experiencing stuttering in games, swapping the cable is the first troubleshooting step.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is there a limit to how many tabs I can open?",
+    "output": "Your internet connection does not limit the number of browser tabs. That limit is entirely dependent on your computer's RAM (memory). However, if all tabs are playing HD video simultaneously, it might saturate your bandwidth.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does a 'DNS_PROBE_FINISHED_NO_INTERNET' error mean?",
+    "output": "This error means your computer cannot reach the DNS server to load the website. It usually indicates your router has lost connection to the internet. Let's start by restarting the modem to re-establish the connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do I need to buy a modem for fiber internet?",
+    "output": "No, you do not need a traditional modem. We install an ONT (Optical Network Terminal) on your wall which translates the light into an Ethernet connection. You only need a standard Wi-Fi router to plug into it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my 5GHz Wi-Fi network not showing up on my old laptop?",
+    "output": "Older devices built before 2013 often only have 2.4GHz Wi-Fi chips installed. Your laptop physically lacks the hardware to 'see' or connect to the 5GHz frequency. You can buy a cheap USB Wi-Fi adapter to upgrade it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is QOS (Quality of Service)?",
+    "output": "QoS is a feature in your router that lets you prioritize certain types of traffic. For example, you can tell the router to always process Zoom calls and gaming packets first, so they don't lag when someone else downloads a file.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I leave my router on top of my PC tower?",
+    "output": "It's best not to. A PC tower generates a lot of heat, which can cause the router to overheat. Additionally, the large metal case of the PC will block a significant portion of the Wi-Fi signal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My internet speed is fine but web pages load slowly.",
+    "output": "This is often a DNS issue. Your browser takes time to resolve website addresses. You can try changing your router or device's DNS settings to a public server like Google's (8.8.8.8) or Cloudflare's (1.1.1.1) to speed this up.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is fiber internet symmetrical?",
+    "output": "Yes! Unlike cable internet, which has fast downloads but very slow uploads, pure fiber offers symmetrical speeds. A 500Mbps fiber plan gives you 500Mbps for downloading and 500Mbps for uploading.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is CGNAT?",
+    "output": "CGNAT (Carrier-Grade NAT) is a method we use to share public IPv4 addresses among multiple customers because the world has run out of IPv4 addresses. It does not affect browsing, but it can restrict advanced port forwarding.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I block a specific website on my network?",
+    "output": "You can block specific URLs using the Parental Controls section in our router app. However, this only blocks unencrypted HTTP traffic. For robust blocking, we recommend using a DNS filtering service like OpenDNS.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my connection drop at exactly 2 AM every day?",
+    "output": "This is likely your router's 'DHCP lease' renewing. By default, IP addresses renew every 24 hours. I can help you change the lease time in your router settings to a longer period, like 7 days, to prevent daily drops.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I plug a phone directly into the fiber box?",
+    "output": "Yes, if you have a voice plan with us. The fiber ONT usually has a green phone port (POTS). You can plug a standard analog telephone directly into that port to make and receive landline calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does a blinking green light on the Ethernet port mean?",
+    "output": "That's exactly what you want to see! A solid light means the cable is connected, and the rapid blinking indicates that data is actively flowing back and forth between your router and your device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do I get 'Double NAT' when using my Mesh router?",
+    "output": "Double NAT happens when our gateway and your Mesh router are both trying to manage network traffic. To fix this, you must set our gateway to 'Bridge Mode' so your Mesh router can handle everything directly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Je ne me souviens plus de mon mot de passe WiFi.",
+    "output": "Bonjour ! Pas de panique. Vous pouvez retrouver le mot de passe d'origine sur l'étiquette située sous votre box. Si vous l'aviez modifié, vous pouvez le réinitialiser depuis votre espace client ou via notre application mobile.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "La fibre est-elle sensible aux orages ?",
+    "output": "Contrairement au réseau en cuivre de l'ADSL, la fibre optique est en verre et ne conduit pas l'électricité. Elle est donc totalement insensible aux interférences électriques et aux orages.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment savoir si je suis éligible à la fibre ?",
+    "output": "C'est très simple ! Il vous suffit de vous rendre sur notre site web et d'entrer votre adresse postale dans la rubrique 'Test d'éligibilité'. Vous saurez immédiatement si la fibre est déployée dans votre rue.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon voyant Internet clignote en rouge.",
+    "output": "Un voyant rouge clignotant indique que la box n'arrive pas à s'authentifier sur notre réseau. Veuillez vérifier que le câble optique est bien branché. Si le problème persiste, c'est probablement un incident réseau dans votre quartier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je installer la box dans mon armoire électrique ?",
+    "output": "Nous vous le déconseillons fortement. Une armoire fermée, surtout en métal, va bloquer les ondes Wi-Fi et provoquer une surchauffe de la box. Il est préférable de la placer dans une pièce ouverte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi ma connexion est-elle lente le soir ?",
+    "output": "Le soir, il y a plus de personnes connectées simultanément. Cependant, avec la fibre optique, cela ne devrait pas impacter votre débit. Le ralentissement est souvent dû à une saturation des serveurs des sites que vous visitez (comme Netflix).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment connecter mon imprimante en Wi-Fi ?",
+    "output": "La méthode la plus rapide est d'utiliser le bouton WPS. Appuyez sur le bouton WPS de votre box pendant 3 secondes, puis faites de même sur votre imprimante. Les deux appareils vont se connecter automatiquement.",
+    "lang": "fr"
+  }
+]

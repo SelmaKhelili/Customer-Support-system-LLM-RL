@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف يمكنني تقليل استهلاك الكهرباء للمودم في الليل؟",
+    "output": "معظم مودمات ZTE و Huawei الجديدة تحتوي على 'Eco Mode' أو 'WLAN Schedule'. يمكنك ضبط المودم ليطفئ الواي فاي تلقائياً من الواحدة صباحاً إلى السادسة صباحاً. هذا يحمي المودم من الحرارة، يقلل الإشعاع في الغرفة، ويوفر القليل من الطاقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux installer une sonnette connectée (Video Doorbell) avec ma fibre ?",
+    "output": "Absolument, c'est l'usage parfait pour la fibre. Comme la fibre a un bon débit montant (Upload), vous pourrez voir qui sonne chez vous en HD sur votre smartphone, même si vous êtes à l'autre bout d'Alger ou en voyage. Assurez-vous juste que le Wi-Fi capte bien derrière votre porte d'entrée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My ping is 2ms on Speedtest but 80ms in Valorant. Why?",
+    "output": "Speedtest measures the distance to a server in Algiers (very close). Valorant servers are in Frankfurt or Madrid. Data takes time to travel under the Mediterranean Sea! 80ms is actually quite decent for North Africa; just make sure you're using an Ethernet cable to avoid adding 'Wi-Fi lag' to the mix.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل فتحة 'USB' الموجودة في خلفية مودم الألياف؟",
+    "output": "يمكنك تركيب 'فلاش ديسك' أو قرص صلب خارجي فيها وتفعيل خاصية 'Samba' من الإعدادات. سيصبح القرص متاحاً لكل العائلة؛ يمكنكم مشاهدة الأفلام أو الصور المخزنة فيه من التلفاز أو الهاتف مباشرة عبر الواي فاي دون الحاجة لنقل الكابلات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise un 'Wi-Fi Jammer' ?",
+    "output": "Si votre Wi-Fi se déconnecte brutalement alors que vous êtes à côté de la box et que la liste des réseaux devient vide, c'est suspect. Cependant, en Algérie, c'est souvent juste une interférence massive d'un vieux micro-ondes ou d'un moteur électrique. Changez de canal (passez au 5GHz) pour tester.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Optical Power' range for a healthy Fiber connection?",
+    "output": "In your router status, look for 'Rx Optical Power'. It should ideally be between **-8 dBm and -25 dBm**. If it hits -28 or -30, your connection will drop or be extremely slow because the 'light' signal is too faint. Time to call the technician to clean the connector!",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ترفض بعض المواقع الدخول بعنوان IP الخاص بي؟",
+    "output": "اتصالات الجزائر تستخدم تقنية 'CGNAT'، مما يعني أن مئات المستخدمين يشاركون نفس عنوان IP الخارجي. إذا قام أحدهم بمخالفة في موقع ما، قد يتم حظر العنوان للجميع. الحل هو إطفاء المودم لـ 5 دقائق وتشغيله للحصول على عنوان جديد، أو استخدام VPN.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un répétiteur Wi-Fi avec l'offre 100 Mbps ?",
+    "output": "Vous pouvez, mais vous n'aurez probablement que 40 ou 50 Mbps dans la zone répétée. Un répétiteur capte et réémet, ce qui divise la bande passante. Pour garder les 100 Mbps partout, préférez un kit **CPL (Powerline)** ou un système **Mesh Wi-Fi 6**.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix the 'NAT Type: Strict' on my Xbox in Algeria?",
+    "output": "Login to your router, find 'DMZ' settings, and enter your Xbox's static IP. Alternatively, enable 'UPnP'. This opens the necessary 'gates' for Xbox Live. If it stays strict, your ISP might have a carrier-level block, but DMZ usually does the trick.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن للألياف البصرية أن تنكسر داخل الجدار؟",
+    "output": "نعم، الألياف مصنوعة من زجاج رقيق جداً. إذا تم سحب الكابل بقوة أو ثنيه بزاوية حادة (أقل من 90 درجة)، سينكسر الزجاج داخلياً ولن يمر الضوء. تعامل مع الكابل الأصفر بحذر شديد؛ فهو ليس سلكاً نحاسياً مرناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box Idoom 4G est lente au début du mois ?",
+    "output": "Si vous n'avez pas encore consommé votre quota, c'est peut-être une saturation de l'antenne relais (eNodeB) de votre quartier. En 2026, Algérie Télécom déploie de nouvelles stations pour régler ça, mais aux heures de pointe (21h), la 4G reste plus instable que la fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3-SAE' and is it better than WPA2?",
+    "output": "WPA3-SAE is the modern standard for Wi-Fi security. It prevents 'offline' dictionary attacks where hackers capture your handshake and guess your password. If your router and devices support it, turn it on! It’s the digital equivalent of upgrading from a wooden door to a steel one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف أن شخصاً ما يخترق 'الويفي' الخاص بي الآن؟",
+    "output": "ادخل لصفحة المودم (192.168.1.1)، ابحث عن 'DHCP Client List' أو 'Associated Devices'. إذا رأيت أسماء هواتف أو حواسيب لا تعرفها، فلديك ضيوف غير مدعوين. قم بتغيير كلمة السر فوراً واستخدم تشفير WPA2-AES أو WPA3.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon PC n'a pas de port Ethernet, comment profiter des 300 Mbps ?",
+    "output": "Achetez un adaptateur **USB-C vers Gigabit Ethernet**. C'est un petit dongle qui permet de brancher un câble réseau. C'est bien plus rapide et stable que le Wi-Fi, surtout pour les gros téléchargements ou le travail en télétravail.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the best position for router antennas?",
+    "output": "If you have two antennas, put one vertical (pointing up) and one horizontal (pointing sideways). This creates a 'polarized' field that covers both your laptops on the desk and phones being held at different angles. Science!",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل لمبة 'LOS' عندما تشتعل بالأحمر؟",
+    "output": "تعني Loss of Signal. المودم يخبرك: 'أنا لا أرى الضوء!'. تفقد الكابل الأصفر الصغير؛ تأكد أنه راكب جيداً ولم ينزع من مكانه. إذا كان كل شيء سليماً وبقي الضوء أحمر، فالمشكلة خارجية (انقطاع في الشارع) وعليك الاتصال بـ 100.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le 'Smart Connect' est une bonne idée ?",
+    "output": "C'est l'option qui fusionne le 2.4GHz et le 5GHz sous un seul nom. C'est pratique car la box choisit le meilleur pour vous. Mais attention : certains vieux climatiseurs ou ampoules connectées détestent ça et refusent de se connecter. Si c'est le cas, désactivez-le.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I change the Wi-Fi password on a ZTE F660/F680?",
+    "output": "Go to 192.168.1.1 > Local Network > WLAN > WLAN SSID Configuration. Type your new password in 'WPA Passphrase' and click Apply. Note: All your devices will disconnect immediately, so keep the new password handy!",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على سرعة رفع (Upload) منخفضة جداً في الـ ADSL؟",
+    "output": "هذا عيب تقني في الـ ADSL (Asymmetric Digital Subscriber Line)؛ حرف الـ A يعني 'غير متماثل'. التقنية مصممة لتعطيك تحميل سريع ورفع بطيء (غالباً 1 ميغا فقط). إذا كنت تحتاج لرفع فيديوهات أو ملفات كبيرة، عليك بالانتقال للألياف (Fiber).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment protéger mon modem contre les pics de tension (Tréciti) ?",
+    "output": "En Algérie, les variations de tension sont fréquentes. Utilisez un petit régulateur ou, mieux, un **Mini-UPS** pour modem. Ça coûte environ 4000 DA et ça protège non seulement contre les grillades électriques, mais ça garde aussi internet allumé pendant les coupures !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DNS over HTTPS' (DoH) and should I use it?",
+    "output": "DoH encrypts your DNS requests so your ISP or hackers can't see which websites you are visiting. You can enable it in Chrome or Firefox settings. It adds a layer of privacy and can sometimes bypass simple website blocks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر 'المبرد' (Climatiseur) على إشارة الواي فاي؟",
+    "output": "بشكل طفيف جداً بسبب المحرك الكهربائي، لكن المشكلة الأكبر هي 'الجدران'. إذا كان المبرد في غرفة والمودم في أخرى، فالجدار هو العائق. ومع ذلك، يفضل إبعاد المودم عن الأجهزة ذات المحركات القوية لتجنب أي تشويش كهرومغناطيسي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble RJ11 dans un port RJ45 ?",
+    "output": "Non ! Le RJ11 (téléphone) est plus petit. Si vous forcez, vous allez tordre les broches en cuivre du port RJ45 de votre box. C'est une erreur classique qui peut détruire le port Ethernet de votre modem définitivement. Soyez vigilant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Limited Connection' on Windows 11?",
+    "output": "Open Terminal (Admin) and type `netsh int ip reset`. This resets your computer's internet 'brain'. Also, check if you have a VPN or Proxy enabled in settings; often, an old VPN trying to connect in the background blocks your main internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني 'Gpon' المكتوبة على المودم؟",
+    "output": "هي اختصار لـ Gigabit Passive Optical Network. هي التقنية التي تسمح بنقل الإنترنت عبر الألياف البصرية لآلاف المنازل باستخدام موزع واحد دون الحاجة للكهرباء في الشارع. هي السر وراء ثبات وسرعة الإنترنت لديك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer un appareil sans changer mon mot de passe ?",
+    "output": "Allez dans 'Access Control' ou 'MAC Filtering' dans votre modem. Ajoutez l'adresse MAC de l'appareil indésirable à la 'Blacklist'. Il restera connecté au Wi-Fi, mais aucun bit de donnée ne passera. C'est le 'silence radio' total pour lui.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'DFS Channel' in Wi-Fi settings?",
+    "output": "DFS channels are frequencies used by weather radars. Some routers can use them to avoid congestion, but if the router detects a radar nearby, it will kick everyone off for a minute to switch channels. Use them only if you live far from airports or ports.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط 'تلفازين' بمودم واحد لمشاهدة IPTV؟",
+    "output": "نعم، إذا كانت سرعتك 20 ميغا أو أكثر. لكن يفضل ربط التلفاز بكابل Ethernet بدلاً من الواي فاي لضمان عدم حدوث 'تقطيع' (Buffering) خاصة عند مشاهدة مباريات كرة القدم بدقة HD أو 4K.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box fait un petit bruit de sifflement ?",
+    "output": "C'est souvent du 'Coil Whine' (vibration des composants électriques). Ce n'est pas dangereux, mais cela peut indiquer que le bloc d'alimentation commence à vieillir. Si le bruit devient trop fort ou si la box redémarre, changez l'adaptateur secteur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I see who is using my Wi-Fi on my phone?",
+    "output": "Download an app called **Fing**. It scans your network and lists every phone, tablet, and PC connected. It even tells you the brand (Samsung, iPhone, etc.). It’s the easiest way to catch a neighbor who might have 'borrowed' your password.",
+    "lang": "en"
+  }
+]

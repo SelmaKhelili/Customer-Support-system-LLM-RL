@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment activer l'itinérance des données uniquement pour l'Europe ?",
+    "output": "Il n'est pas possible de limiter techniquement l'itinérance par zone sur le téléphone; nous vous conseillons de souscrire à un 'Pass Europe' pour éviter les surcoûts.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'MTU Size' in router settings and should I change it?",
+    "output": "MTU (Maximum Transmission Unit) determines the largest packet size sent. Standard is 1500; only change it if you experience packet fragmentation or specific VPN issues.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حظر المواقع الإباحية من مستوى الراوتر؟",
+    "output": "يمكنك استخدام 'DNS آمن' مثل OpenDNS (208.67.222.123) في إعدادات الراوتر لتصفية المحتوى غير اللائق تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble Cat5 pour une connexion Fibre 1 Gbps ?",
+    "output": "Non, le câble Cat5 est limité à 100 Mbps. Pour profiter de 1 Gbps, vous devez utiliser au minimum un câble Cat5e ou Cat6.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find the IP address of my default gateway?",
+    "output": "On Windows, type 'ipconfig' in Command Prompt; on Mac, go to System Settings > Network > Advanced. It is usually 192.168.1.1 or 192.168.0.1.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تفعيل ميزة 'التنبيهات الذكية' لاستهلاك البيانات.",
+    "output": "يمكنك ضبط تنبيه يصلك عند استهلاك 50% و80% و100% من باقتك عبر قسم 'إدارة الاستهلاك' في تطبيقنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne fixe subit des interférences électromagnétiques ?",
+    "output": "Si vous entendez des grésillements, éloignez votre base de téléphone fixe des autres appareils électriques comme les micro-ondes ou les lampes halogènes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Carrier Billing' and how do I enable it for the Play Store?",
+    "output": "It allows you to pay for apps via your phone bill. In Play Store > Payment Methods, select 'Use [Operator] Billing' and verify your number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تقوية إشارة الموبايل داخل القبو (Souterrain)؟",
+    "output": "أفضل حل هو تفعيل خدمة 'Wi-Fi Calling' التي تتيح لك إجراء واستقبال المكالمات عبر شبكة الواي فاي بدلاً من برج الجوال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le nom (SSID) de ma box internet ?",
+    "output": "Oui, allez dans les paramètres Wi-Fi de votre interface d'administration et modifiez le champ 'Nom du réseau' ou 'SSID'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check my fiber order installation status?",
+    "output": "Log in to the portal and check 'Track My Order'. It will show if the technician has been assigned and the estimated arrival time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'النطاق العريض' المتماثل؟",
+    "output": "هي ميزة توفر سرعة رفع (Upload) مساوية لسرعة التحميل (Download)، وهي مفيدة جداً للمصممين ومن يقومون برفع ملفات كبيرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment réinitialiser les réglages réseau sur un Android ?",
+    "output": "Allez dans Paramètres > Gestion globale > Réinitialiser > Réinitialiser les paramètres réseau. Cela effacera vos mots de passe Wi-Fi enregistrés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I upgrade my plan in the middle of the billing cycle?",
+    "output": "Yes, the new plan price and data will be pro-rated based on the remaining days in your current cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني طلب 'شريحة إلكترونية' (eSIM) بديلة؟",
+    "output": "اطلبها مباشرة عبر التطبيق، وسيصلك رمز QR جديد فوراً على بريدك الإلكتروني المسجل لدينا دون الحاجة لزيارة الفرع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I set up a fixed IP address for my computer within the local network?",
+    "output": "Go to your router's DHCP settings and use the 'Address Reservation' feature to link your computer's MAC address to a specific IP address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين باقة المفوتر وباقة مسبق الدفع؟",
+    "output": "باقة المفوتر تمنحك مميزات أكثر ويتم دفعها شهرياً بعد الاستخدام، بينما مسبق الدفع تتطلب الشحن مسبقاً للتمكن من الاتصال أو استخدام البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon Wi-Fi se déconnecte tout seul quand je change de pièce, pourquoi ?",
+    "output": "Cela est souvent dû à un conflit entre les bandes 2.4GHz et 5GHz. Essayez de donner des noms différents (SSID) à chaque bande pour forcer la connexion sur la plus stable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How can I check the total data usage of my household for the current month?",
+    "output": "Log in to the router's admin page and look for 'Traffic Monitor' or 'Statistics' to see the cumulative data consumed by all devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خدمة 'حظر المكالمات المجهولة'؟",
+    "output": "يمكنك تفعيل الخدمة عبر إرسال الكود 25 إلى الرقم 900، حيث سيتم منع المكالمات التي لا تظهر هوية المتصل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que l'orage peut endommager ma box fibre ?",
+    "output": "Oui, une surtension peut passer par le réseau électrique. Il est fortement conseillé de débrancher la prise électrique de la box pendant un orage violent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'APN Protocol' setting and should I use IPv4 or IPv6?",
+    "output": "Most modern networks use IPv4/IPv6 (Dual Stack). If you experience connection issues, switching to IPv4 only can sometimes resolve compatibility problems.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تحويل نقاط المكافآت الخاصة بي إلى رصيد انترنت.",
+    "output": "ادخل إلى قسم 'برنامج الولاء' في التطبيق، اختر 'استبدال النقاط' ثم اختر باقة البيانات التي تناسب عدد نقاطك المتوفرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer un deuxième routeur en mode 'Point d'Accès' ?",
+    "output": "Désactivez le serveur DHCP sur le deuxième routeur et connectez-le au premier via un câble Ethernet branché sur un port LAN (pas WAN).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I know if my data is being throttled or if it's just a weak signal?",
+    "output": "Run a speed test; if you have full bars but your speed is exactly 128kbps or 256kbps, you are likely being throttled due to high usage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني الاشتراك في خدمة 'المكالمات الجماعية'؟",
+    "output": "الخدمة مفعلة تلقائياً لجميع المشتركين. يمكنك دمج حتى 5 أشخاص في مكالمة واحدة من خلال خيار 'دمج المكالمات' في هاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je commander une adresse IP publique pour ma box 4G ?",
+    "output": "Cette option est généralement réservée aux clients pros. Elle permet d'accéder à vos équipements (NAS, caméras) depuis l'extérieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What should I do if my router's power adapter is making a buzzing sound?",
+    "output": "Unplug it immediately as it may be failing or overheating. Contact our support team to get a certified replacement adapter.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تفعيل ميزة 'البيانات أثناء التجوال' فقط لتطبيقات معينة.",
+    "output": "لا يمكن التحكم بذلك من الشبكة، ولكن يمكنك من إعدادات الآيفون أو الأندرويد اختيار 'البيانات الخلوية' وتعطيل الوصول للتطبيقات التي لا تريدها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment vérifier la version du micrologiciel (firmware) de mon téléphone ?",
+    "output": "Allez dans 'Paramètres' > 'À propos du téléphone' > 'Informations sur le logiciel'. Cherchez 'Version de la bande de base' ou 'Numéro de version'.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is a 'DNS Sinkhole' and can I set one up at home?",
+    "output": "A DNS Sinkhole, like **Pi-hole** or **AdGuard Home**, intercepts ad-tracking requests at the network level. You can set one up using a Raspberry Pi or an old laptop. It blocks ads on every device in your house, including Smart TVs and mobile apps, without installing any software on them.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'فايبر' يحتاج لتعبئة الرصيد مثل الهاتف النقال؟",
+    "output": "لا، الـ 'فايبر' (Idoom Fiber) هو اشتراك شهري. تدفع مبلغاً ثابتاً كل شهر مقابل إنترنت غير محدودة. إذا انتهى الشهر ولم تدفع، ستنقطع الخدمة. يمكنك الدفع عبر تطبيق 'E-Algérie' أو في مكاتب البريد والوكالات التجارية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment améliorer la portée Wi-Fi dans une grande villa ?",
+    "output": "N'utilisez pas de répéteurs Wi-Fi bon marché, ils divisent le débit par deux. Optez pour un **système Mesh** (ex: Deco ou Orbi). Les bornes communiquent entre elles pour créer un seul grand réseau stable partout. C'est l'investissement indispensable pour les grandes maisons en 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check if my Ethernet cable is Cat5 or Cat6?",
+    "output": "Look at the cable's jacket (the plastic skin). It usually has text printed on it like 'TIA/EIA 568-B CAT6'. If the text is rubbed off, Cat6 cables are usually thicker and often have a plastic 'spline' (a cross shape) inside separating the wire pairs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يفضل البعض شراء راوتر 'TP-Link' بدلاً من استخدام مودم اتصالات الجزائر فقط؟",
+    "output": "لأن الراوترات الخارجية توفر معالجات أقوى، هوائيات أفضل، وميزات برمجية متطورة مثل (Parental Control) و(VPN Client) و(Wi-Fi 6/7). مودم الشركة جيد للبداية، لكن للتحكم الكامل والسرعة القصوى، الراوتر الخارجي هو الحل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je installer mon modem dans un placard pour ne pas voir les câbles ?",
+    "output": "Très mauvaise idée ! Le bois et les portes bloquent les ondes Wi-Fi, et le manque d'aération va faire surchauffer le modem. Un modem qui chauffe est un modem qui ralentit. Laissez-le respirer sur un meuble ouvert, il vous le rendra en performance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the best DNS for 2026 in terms of speed and safety?",
+    "output": "For speed: **1.1.1.1** (Cloudflare). For safety/blocking adult content: **1.1.1.3** or **CleanBrowsing**. For pure reliability: **8.8.8.8** (Google). You can mix them: set 1.1.1.1 as primary and 8.8.8.8 as secondary for the best balance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Wi-Fi Guest' ولماذا هي مفيدة؟",
+    "output": "تسمح لك بإنشاء شبكة واي فاي ثانية للضيوف بكلمة سر مختلفة. فائدتها أن الضيوف لا يمكنهم الدخول لملفات حاسوبك أو طابعتك، ويمكنك إغلاق شبكتهم في أي وقت دون تغيير كلمة سر عائلتك الخاصة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne VDSL est stable ?",
+    "output": "Regardez la valeur 'SNR Margin' dans les stats du modem. Si elle est au-dessus de **10 dB**, votre ligne est stable. Si elle descend en dessous de **6 dB**, vous aurez des déconnexions intempestives. Dans ce cas, vérifiez vos branchements internes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the difference between a Modem and a Router?",
+    "output": "A **Modem** brings the internet into your home (converts the signal from the street). A **Router** shares that internet with all your devices (creates the Wi-Fi). In 2026, most boxes from Algeria Telecom are 'Gateways', which means they are a modem and router in one box.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تشغيل الإنترنت عبر 'البارابول' في الجزائر؟",
+    "output": "نعم، توجد إنترنت عبر الأقمار الصناعية (مثل Starlink أو خدمات اتصالات الجزائر الفضائية)، لكنها غالية الثمن ومخصصة للمناطق الصحراوية المعزولة التي لا تصلها الكابلات. للأحياء السكنية، الألياف البصرية أفضل وأرخص بكثير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion bug quand j'utilise mon micro-ondes ?",
+    "output": "C'est parce que le Wi-Fi 2.4GHz et les micro-ondes utilisent la même fréquence (2.45 GHz). Si le blindage de votre four est vieux, il 'fuit' et brouille le signal. La solution ? Passez vos appareils sur la bande **5GHz**, qui n'est pas du tout affectée par les micro-ondes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I factory reset a TP-Link router?",
+    "output": "Locate the small 'Reset' hole on the back. While the router is powered on, use a paperclip to press and hold the button inside for about 10 seconds until the LEDs flash. Warning: This wipes everything, so you'll need your ISP username and password to set it up again.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا لم تشتعل لمبة 'Power' في المودم؟",
+    "output": "1. تأكد من أن المقبس الكهربائي شغال. 2. جرب محولاً (Transformateur) آخر بنفس القوة (غالباً 12V). 3. إذا لم يشتعل المودم رغم تغيير المحول، فمن المحتمل أن الدائرة الكهربائية الداخلية قد احترقت بسبب 'شرارة' كهربائية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment réduire le 'Ping' sur Fortnite en Algérie ?",
+    "output": "1. Utilisez un câble Ethernet (Cat6). 2. Fermez toutes les mises à jour en arrière-plan. 3. Configurez les serveurs DNS de Cloudflare (1.1.1.1). 4. Assurez-vous d'être sur le serveur 'Europe' dans les réglages du jeu. On ne peut pas battre la physique, mais on peut optimiser chaque milliseconde !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA2-AES' and should I use it?",
+    "output": "WPA2-AES is the industry standard for Wi-Fi security (though WPA3 is better if supported). AES is the encryption part—it's very hard to crack. If you see 'TKIP' in your settings, change it to AES immediately, as TKIP is old, insecure, and slows down your Wi-Fi.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على سرعة 40 ميغا فقط في 'Speedtest' رغم أن اشتراكي 100 ميغا؟",
+    "output": "إذا كنت تستخدم الواي فاي بتردد 2.4GHz، فهذه هي أقصى سرعة واقعية يمكن أن تصلك بسبب تداخل الموجات. جرب الفحص وأنت بجانب المودم باستخدام تردد **5GHz** أو كابل إيثرنت، وسترى السرعة الكاملة تصل لـ 100 ميغا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux limiter la vitesse internet de mon petit frère ?",
+    "output": "Oui, si votre routeur possède la fonction **QoS** (Quality of Service) ou 'Bandwidth Control'. Vous pouvez entrer l'adresse MAC de son téléphone et lui allouer un maximum de 5 Mbps. Il pourra regarder ses vidéos sans monopoliser toute la connexion du salon.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find my router's IP address on an Android phone?",
+    "output": "Go to Settings > Wi-Fi. Tap the gear icon next to your connected network. Look for 'Gateway' or 'Router'. It will usually be **192.168.1.1**. You can type this number into your browser to access the admin page.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي وظيفة 'Firewall' (جدار الحماية) في المودم؟",
+    "output": "وظيفته هي فحص البيانات القادمة من الإنترنت ومنع الطلبات المشبوهة أو 'الهجمات' من الوصول لأجهزتك. يفضل دائماً تركه في وضع 'Medium' أو 'Default'. لا تطفئه أبداً إلا إذا كنت خبيراً وتعرف لماذا تفعل ذلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléchargement ralentit quand je regarde Netflix ?",
+    "output": "Parce que les deux se partagent le même 'tuyau'. Netflix en 4K peut consommer jusqu'à 25 Mbps. Si vous avez une connexion de 50 Mbps, il ne reste que la moitié pour votre téléchargement. C'est mathématique !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DMZ' and is it safe for my PC?",
+    "output": "DMZ (Demilitarized Zone) opens all ports for one device. It’s great for getting a 'NAT Open' on consoles, but it is **highly dangerous** for PCs. A PC in DMZ is exposed to the entire internet without protection. Never put your computer in the DMZ.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام 'باور بانك' (Power Bank) لتشغيل المودم؟",
+    "output": "نعم، يمكنك شراء كابل محول من (USB 5V) إلى (DC 12V). هو حل ممتاز جداً في الجزائر للبقاء متصلاً بالإنترنت عند انقطاع الكهرباء، حيث يمكن للباور بانك تشغيل المودم لعدة ساعات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble Ethernet est défectueux ?",
+    "output": "Si votre PC affiche 'Câble réseau non branché' par intermittence, ou si votre vitesse est bridée à 10 Mbps au lieu de 100/1000, le câble est probablement pincé ou un des petits fils à l'intérieur est cassé. Testez avec un autre câble pour confirmer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I change the DNS on a PS5?",
+    "output": "Settings > Network > Settings > Set Up Internet Connection. Press the Options button on your network > Advanced Settings. Change DNS Settings to **Manual**. Enter Primary: 1.1.1.1 and Secondary: 1.0.0.1. This can often help with store loading issues.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا أفعل إذا نسيت كلمة سر 'صفحة الإعدادات' (192.168.1.1)؟",
+    "output": "عليك عمل 'Reset' للمودم بالضغط على الزر الصغير في الخلف بفتحة 'إبرة' لمدة 10 ثوانٍ. سيعود المودم لإعدادات المصنع، وستجد كلمة السر الافتراضية مكتوبة في الملصق خلف الجهاز (غالباً تكون admin).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi est meilleur le matin que le soir ?",
+    "output": "C'est dû à l'encombrement des ondes. Le soir, tous vos voisins allument leurs box, leurs télés et leurs smartphones. Toutes ces ondes se percutent et créent du 'bruit'. Le matin, la plupart des gens dorment ou travaillent, l'air est plus 'propre' pour le Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Beamforming' and how does it improve Wi-Fi?",
+    "output": "Instead of broadcasting Wi-Fi in every direction like a lightbulb, Beamforming focuses the signal directly toward your device like a flashlight. It results in a stronger, faster connection over longer distances. Most Wi-Fi 6 routers have this as a standard feature.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ VPN يقلل من سرعة الإنترنت؟",
+    "output": "نعم، غالباً ما يقلل السرعة بنسبة 10% إلى 20% لأن البيانات يتم تشفيرها وإرسالها لسيرفر بعيد قبل وصولها إليك. لكن مع خدمات الـ VPN القوية وبروتوكولات مثل 'WireGuard'، لن تلاحظ هذا الفرق في الاستخدام اليومي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser mon Wi-Fi sans changer le mot de passe ?",
+    "output": "Désactivez le **WPS** dans les paramètres de sécurité. Le WPS est une faille majeure qui permet à des applications de 'deviner' votre code en quelques minutes. En le désactivant, vous bloquez la porte la plus utilisée par les petits pirates du quartier.",
+    "lang": "fr"
+  }
+]

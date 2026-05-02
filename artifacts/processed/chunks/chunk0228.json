@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I block access to adult websites on my home Wi-Fi?",
+    "output": "You can change your router's DNS settings to 'OpenDNS FamilyShield' (208.67.222.123) to filter inappropriate content at the network level.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la procédure pour un transfert de ligne ADSL vers un nouveau domicile ?",
+    "output": "Rendez-vous en agence avec votre dernière facture et un certificat de résidence de la nouvelle adresse. Le transfert prend généralement 5 à 10 jours ouvrés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ماذا أفعل إذا تم سحب مبلغ التعبئة من بطاقتي البنكية ولم يصل الرصيد؟",
+    "output": "يرجى تزويدنا بالرقم المرجعي للعملية (Transaction ID). سنقوم بالتحقق مع البنك، وإذا تأكد الفشل، سيتم إرجاع المبلغ تلقائياً خلال 72 ساعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use my local data pack while on a cruise ship?",
+    "output": "No, maritime roaming is very expensive and not included in local packs. We recommend keeping your data off or using the ship's Wi-Fi.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment puis-je savoir qui a essayé de m'appeler quand mon téléphone était éteint ?",
+    "output": "Activez le service 'Appels Manqués' gratuitement en composant le *505#. Vous recevrez un SMS détaillé pour chaque tentative d'appel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تفعيل باقة الإنترنت 'الليلي' التي تبدأ من منتصف الليل.",
+    "output": "يمكنك الاشتراك في باقة 'Night Pass' عبر الكود *444#؛ تمنحك 10 جيجابايت صالحة من الساعة 00:00 إلى 06:00 صباحاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I found a bug in your mobile application, where can I report it?",
+    "output": "Thank you for the feedback! Please send a screenshot and a description of the bug to app-support@telecom.com or via the 'Feedback' menu in the app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que le décodeur TV est inclus dans l'offre Fibre ?",
+    "output": "Oui, pour toutes les offres de 50 Mbps et plus, nous fournissons gratuitement un décodeur TV 4K avec accès à plus de 100 chaînes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني إلغاء فاتورة تم إصدارها بالخطأ؟",
+    "output": "يجب تقديم اعتراض رسمي في الوكالة التجارية خلال 15 يوماً من تاريخ صدور الفاتورة. سيقوم فريق التدقيق بمراجعة استهلاكك وتعديلها إذا لزم الأمر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I clear the DNS cache on my computer to fix connection issues?",
+    "output": "Open the Command Prompt (cmd) and type 'ipconfig /flushdns' then press Enter. This clears old records and can resolve many browsing errors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je recharger le compte d'un proche à l'étranger via l'application ?",
+    "output": "Oui, tant que vous utilisez une carte bancaire valide, vous pouvez saisir n'importe quel numéro de notre réseau pour effectuer une recharge.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أواجه تقطيعاً في صوت المكالمات داخل منزلي فقط.",
+    "output": "قد يكون ذلك بسبب تداخل الإشارة مع جدران عازلة. جرب تفعيل ميزة 'Wi-Fi Calling' في هاتفك لتحسين جودة الصوت عبر شبكة الإنترنت المنزلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to buy a vanity number (special sequence). How much does it cost?",
+    "output": "Vanity numbers are categorized as Gold, Silver, and Bronze. Prices start from $50. You can check available sequences on our online portal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment configurer mon routeur pour qu'il s'éteigne automatiquement la nuit ?",
+    "output": "Certains modèles ont une fonction 'Wi-Fi Schedule' dans les paramètres avancés. Vous pouvez y définir des plages horaires d'arrêt automatique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي ميزة 'الدفع المسبق الذكي'؟",
+    "output": "هي ميزة تقوم بتجديد باقتك المفضلة تلقائياً بمجرد شحن الرصيد الكافي، لضمان عدم انقطاع الخدمة عنك أبداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Is my data encrypted when using your public Wi-Fi hotspots?",
+    "output": "Our hotspots use WPA2 encryption, but for maximum security, we always recommend using a VPN when accessing sensitive information on public networks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser ma carte SIM algérienne en France pour recevoir des SMS ?",
+    "output": "Oui, la réception de SMS en roaming est gratuite. Assurez-vous simplement que votre ligne est active et captée par un opérateur partenaire comme Orange ou SFR.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة تاريخ انتهاء التزام عقدي؟",
+    "output": "يمكنك العثور على هذه المعلومة في تطبيقنا تحت قسم 'تفاصيل العقد' أو بإرسال كلمة 'CONTRACT' إلى الرقم 100.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "The fiber cable outside my house is hanging too low. Who should I contact?",
+    "output": "Please provide your address and a photo of the cable. We will dispatch a maintenance team within 24 hours to secure the line safely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quels sont les documents nécessaires pour ouvrir une ligne au nom d'une association ?",
+    "output": "Il nous faut l'agrément de l'association, le PV de nomination du président, et une copie de sa pièce d'identité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني تمديد فترة صلاحية الرصيد دون شراء باقة إنترنت؟",
+    "output": "نعم، يمكنك شراء 'صلاحية فقط' عبر الكود *105#؛ مثلاً 100 دج تمنحك 15 يوماً إضافية لصلاحية استقبال المكالمات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How can I block my IMEI if my phone was stolen?",
+    "output": "You must provide a police report containing your IMEI number. Once submitted to us, we will blacklist the device across all national networks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer mon forfait au milieu du mois ?",
+    "output": "Oui, mais le changement sera effectif au 1er du mois suivant. Votre consommation actuelle sera calculée au prorata.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'غير مسجل في الشبكة' (Not Registered on Network)؟",
+    "output": "جرب اختيار الشبكة يدوياً من الإعدادات. إذا لم ينجح الأمر، قد تكون الشريحة قديمة جداً وتحتاج لتحديث إلى شريحة USIM الجديدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I accidentally deleted my eSIM profile. Can I get a new QR code?",
+    "output": "For security reasons, a QR code can only be used once. You will need to request an eSIM replacement via the app or in person for a small fee.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment désactiver les notifications de fin de session data ?",
+    "output": "Vous pouvez gérer ces alertes dans les paramètres de notification de l'application ou en envoyant 'NOTIF OFF' au 662.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو كود 'تحويل المكالمات' في حال كان الخط مشغولاً فقط؟",
+    "output": "اطلب الكود *67*الرقم# لتفعيل التحويل عند الانشغال، وللإلغاء اطلب #67#.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Does your 4G modem support external antennas for better signal?",
+    "output": "Most of our Huawei and ZTE modems have two SMA ports on the back for external antennas. This can significantly improve speed in rural areas.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'arrive-t-il à mon crédit si ma carte SIM est bloquée par le code PUK ?",
+    "output": "Votre crédit reste intact sur votre compte. Une fois la carte débloquée ou remplacée, vous retrouverez l'intégralité de votre solde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد شراء 'مودم متنقل' (Mi-Fi)، هل لديكم عروض لهذا الجهاز؟",
+    "output": "نعم، لدينا جهاز 'Pocket Wi-Fi' يأتي مع شريحة بيانات تحتوي على 50 جيجابايت مجانية للشهر الأول بسعر 4500 دج.",
+    "lang": "ar"
+  }
+]

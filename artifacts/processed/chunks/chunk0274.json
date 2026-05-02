@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا لا يعمل 'الواي فاي' في زوايا البيت البعيدة؟",
+    "output": "الجدران الخرسانية تعيق الإشارة. يمكنك حل هذه المشكلة باستخدام 'مكرر إشارة' (Wi-Fi Repeater) أو نظام 'Mesh' الذي يغطي مساحات واسعة ويضمن انتقالاً سلساً بين الغرف دون انقطاع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre le débit 'Ascendant' et 'Descendant' ?",
+    "output": "Le débit descendant (Download) est la vitesse pour recevoir des fichiers (Netflix, sites web). Le débit ascendant (Upload) est la vitesse pour envoyer des fichiers (emails, vidéos sur YouTube). En général, le download est plus élevé que l'upload.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I request a 'Detail of Calls' for my prepaid SIM?",
+    "output": "For prepaid SIMs, we can only provide a summary of usage. Detailed call logs (every number called) are usually only available for postpaid contracts or by official request from legal authorities for security reasons.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية 'حجز' موعد مسبق في الوكالة التجارية.",
+    "output": "يمكنك استخدام تطبيقنا واختيار خدمة 'حجز موعد'. اختر الوكالة الأقرب إليك والوقت المناسب؛ ستحصل على تذكرة إلكترونية (QR Code) تسمح لك بالمرور دون انتظار عند وصولك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'VPN' pour accéder à des contenus géo-bloqués sur ma Smart TV ?",
+    "output": "Oui, si votre Smart TV permet l'installation d'applications VPN. Sinon, vous pouvez configurer le VPN directement sur certains routeurs compatibles. Cela changera votre localisation virtuelle pour accéder à d'autres catalogues de streaming.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Mobile Data' not working after an iOS update?",
+    "output": "Go to Settings > General > Transfer or Reset iPhone > Reset > Reset Network Settings. This will clear saved Wi-Fi passwords and refresh your connection with our towers. It often fixes data bugs after system updates.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتم تغيير 'كلمة سر الواي فاي' تلقائياً في المودم الخاص بي؟",
+    "output": "كلمة السر لا تتغير تلقائياً. إذا حدث هذا، فمن المحتمل أن شخصاً آخر لديه صلاحية الدخول لصفحة المودم، أو أنك قمت بعمل 'Reset' للمودم فعاد لكلمة السر الافتراضية المكتوبة خلفه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je payer avec ma carte bancaire étrangère (Visa/Mastercard) sur votre site ?",
+    "output": "Actuellement, notre portail de paiement accepte principalement les cartes locales CIB et Edahabia. Pour les cartes étrangères, il est préférable d'utiliser nos partenaires de recharge internationaux agréés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I setup 'Call Forwarding' if my phone is busy?",
+    "output": "Dial *67* [Destination Number] # and press call. Now, whenever you are on another call, the new incoming call will be sent to that number. To cancel this, simply dial #67#.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الرصيد الاحتياطي' عندما ينتهي رصيدي المالي.",
+    "output": "يمكنك طلب الكود *150# للحصول على رصيد طوارئ (مكالمات أو إنترنت) يمنحك مهلة حتى تتمكن من الشحن مجدداً. سيتم خصم هذا المبلغ تلقائياً من عملية الشحن القادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est infecté par un botnet ?",
+    "output": "Si vous remarquez un trafic sortant massif même quand vos PCs sont éteints, ou si vous recevez des alertes de sécurité de sites web, faites un reset usine du modem et changez immédiatement tous les mots de passe (Admin et Wi-Fi).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use an 'Outdoor CPE' for my home fiber connection?",
+    "output": "No, Outdoor CPEs are for long-range 4G/5G or Point-to-Point Wi-Fi. Fiber connections use indoor ONT boxes that connect directly to the underground or overhead optical cable via a wall socket.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع شحن رصيدي ببطاقة 'تعبئة' قديمة؟",
+    "output": "تأكد من تاريخ صلاحية البطاقة المكتوب في الخلف. إذا كان التاريخ سارياً، تأكد من إدخال الأرقام الـ 16 بشكل صحيح. إذا تم إدخال الكود بشكل خاطئ 5 مرات، سيتم قفل ميزة الشحن مؤقتاً لحمايتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer la langue des messages système (Balance, Info) ?",
+    "output": "Oui, vous pouvez choisir entre l'Arabe et le Français en appelant le 100 ou via le menu des paramètres dans l'application mobile. Cela affectera les SMS de notification et les menus USSD (*100#).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find the 'IMEI' of my phone if the screen is broken?",
+    "output": "The IMEI is usually printed on the original box of the phone or on the SIM tray. You can also find it in your Google or Apple account under 'Find My Device' settings where your registered devices are listed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية 'إلغاء' خدمة تحويل المكالمات تماماً.",
+    "output": "لإلغاء كافة أنواع تحويل المكالمات (عند الانشغال، عدم الرد، أو التحويل الدائم)، اطلب الكود #002# ثم اضغط زر الاتصال. ستظهر لك رسالة تفيد بنجاح الإلغاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma consommation de data est 'normale' pour du streaming ?",
+    "output": "Une heure de vidéo en HD consomme environ 2 à 3 Go. En 4K, cela peut monter à 7 Go par heure. Si vous regardez beaucoup de vidéos, privilégiez la qualité 'Auto' ou 'SD' pour faire durer votre forfait.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I request a 'Static IP' for my gaming server on a 4G plan?",
+    "output": "Static IPs are generally not available on residential 4G plans due to network architecture (CGNAT). You would need a 'Business' 4G plan or a Fiber connection to get a dedicated public Static IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يختفي 'رصيد الإنترنت' عند تبديل الشريحة لهاتف آخر؟",
+    "output": "الرصيد مرتبط بـ 'الشريحة' وليس بالهاتف. إذا وضعت الشريحة في هاتف آخر، يجب أن يظهر الرصيد كما هو. تأكد من ضبط إعدادات الإنترنت (APN) في الهاتف الجديد ليعمل الإنترنت بشكل صحيح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Switch' pour connecter plusieurs décodeurs TV ?",
+    "output": "Oui, mais cela dépend de votre abonnement. Chaque décodeur doit avoir une licence active. Techniquement, un switch Gigabit fonctionnera parfaitement pour distribuer le flux IPTV vers plusieurs pièces.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'No Signal' after inserting a new SIM card?",
+    "output": "Ensure the SIM is correctly placed in the slot. Sometimes it needs a 'Hard Restart' (power off, then on). If it's a new line, it might take 2-4 hours to be fully activated on the network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'حماية الواي فاي' عبر إخفاء اسم الشبكة (SSID).",
+    "output": "في إعدادات المودم (WLAN Settings)، ابحث عن خيار 'Hide SSID' أو 'Broadcast SSID' وقم بإلغاء تفعيله. ستحتاج بعدها لإدخال اسم الشبكة يدوياً في أجهزتك للاتصال بها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est en 'Débit Réduit' ?",
+    "output": "Si vous arrivez à ouvrir Google mais que les vidéos ne chargent pas et que vous avez reçu un SMS de fin de forfait, vous êtes en débit réduit. Vous pouvez continuer à utiliser les messageries (WhatsApp) mais à une vitesse très basse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 443' for my personal VPN (WireGuard)?",
+    "output": "Yes, using Port 443 for a VPN is a common trick to bypass firewalls that only allow web traffic. It works well and is generally not blocked on our residential fiber or 4G connections.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع 'تحميل' التطبيقات من متجر آب ستور (App Store)؟",
+    "output": "تأكد من أن هاتفك متصل بالإنترنت وأن لديك مساحة كافية. أحياناً يتطلب المتجر اتصال واي فاي للتحميلات الكبيرة (أكثر من 200 ميجا). يمكنك تغيير هذا من إعدادات المتجر في هاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon modem contre un modèle plus récent avec le Wi-Fi 6 ?",
+    "output": "Nous proposons des modems Wi-Fi 6 pour nos clients Fibre. Vous pouvez demander un échange en agence; selon votre ancienneté et votre forfait, cela peut être gratuit ou nécessiter un petit supplément.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'VoIP' issues on my landline? I can't hear the other person.",
+    "output": "This 'One-way Audio' is often a NAT issue. Restart your modem to refresh the SIP session. If it persists, ensure your phone cable is plugged into 'TEL 1' and not 'TEL 2' at the back of the modem.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية 'استرجاع' الصور المحذوفة من شريحة الهاتف.",
+    "output": "الصور لا تُخزن عادةً على 'شريحة الهاتف' (SIM) بل على ذاكرة الهاتف أو بطاقة الذاكرة (SD). يمكنك محاولة استرجاعها باستخدام برامج استعادة الملفات أو عبر النسخ الاحتياطي في 'جوجل صور' أو 'iCloud'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma vitesse internet est limitée par mon PC ?",
+    "output": "Si vous avez une fibre 100 Mbps mais que votre PC est vieux et n'a qu'une carte réseau '10/100', vous ne dépasserez jamais les 90 Mbps. Vérifiez les propriétés de votre carte réseau pour voir sa capacité maximale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I request a 'Physical Statement' of my payments for my visa application?",
+    "output": "Yes, you can visit any of our agencies and request a 'Payment Certificate' or 'Historical Invoice' stamped by the company. This is a common document used for administrative procedures like visa applications.",
+    "lang": "en"
+  }
+]

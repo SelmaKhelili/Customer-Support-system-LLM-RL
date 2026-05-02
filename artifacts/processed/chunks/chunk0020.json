@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Est-ce qu'un vieux câble coaxial TV peut ralentir ma connexion internet par câble (DOCSIS) ?",
+    "output": "Oui, les vieux câbles ou répartiteurs (splitters) TV sont la première cause de problèmes sur ce type de réseau ! S'ils sont de mauvaise qualité, corrodés, ou non prévus pour les hautes fréquences, ils créent du 'bruit' électromagnétique sur la ligne. Votre modem doit alors renvoyer les paquets de données plusieurs fois pour corriger les erreurs, ce qui fait chuter la vitesse et monter le ping.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does 'AP Isolation' (or Client Isolation) do on a router, and should I use it?",
+    "output": "AP Isolation is a strict security feature. When enabled, every device connected to the Wi-Fi gets internet access, but they are completely blind to each other. Your phone won't be able to cast to your Smart TV, and your laptop can't print to your wireless printer. It is an excellent feature for public networks (like a cafe) to stop hackers from scanning other users, but it is terrible for a standard home network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن أن تتأثر سرعة الألياف البصرية (الفايبر) بالحرارة الخارجية العالية في فصل الصيف؟",
+    "output": "كابلات الألياف البصرية نفسها لا تتأثر إطلاقاً بالحرارة؛ لأنها تنقل البيانات كنبضات ضوئية عبر الزجاج، ولا تعاني من المقاومة الكهربائية مثل الأسلاك النحاسية القديمة. ومع ذلك، الأجهزة الإلكترونية هي التي تتأثر! إذا ارتفعت حرارة 'العلبة الخارجية' (الكابينة) الخاصة بالشركة في الشارع، أو ارتفعت حرارة المودم داخل منزلك بشكل كبير، فإن المعالجات الإلكترونية بداخلها ستخفض أدائها لتجنب الاحتراق، مما يسبب بطء الإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Que signifie 'FTTH' par rapport aux autres offres fibre optique ?",
+    "output": "FTTH signifie 'Fiber To The Home' (Fibre jusqu'au domicile). C'est la 'vraie' fibre, la meilleure possible : le câble en verre optique arrive de la rue directement jusque dans votre salon. D'autres offres comme le FTTB (Fiber To The Building) amènent la fibre jusqu'en bas de l'immeuble, mais utilisent ensuite de vieux câbles en cuivre ou coaxiaux pour monter jusqu'à votre appartement, ce qui bride fortement la connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My ISP says I have an 'Outage' in my area. Does that always mean a physical cable was cut?",
+    "output": "Not at all! While physical outages happen (like a truck snapping an aerial line or a severe storm knocking out power to a neighborhood routing node), many outages are logical. They are often caused by a botched software update at the ISP's regional data center, a faulty hardware switch, or even a massive DDoS attack overwhelming their DNS servers, preventing traffic from routing properly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لدي كاميرا مراقبة خارجية، هل الأفضل ربطها بالواي فاي أم بكابل إيثرنت (شبكة)؟",
+    "output": "كابل الإيثرنت يتفوق دائماً وبلا نقاش! كاميرات المراقبة تحتاج إلى نقل فيديو مستمر على مدار الساعة، مما يشكل عبئاً هائلاً على الواي فاي وقد يسبب بطء الشبكة بالكامل. الأهم من ذلك، يمكن للصوص استخدام أجهزة 'تشويش' (Wi-Fi Jammers) رخيصة لقطع اتصال الكاميرا اللاسلكية في ثوانٍ قبل تنفيذ السرقة. الكابل يضمن استقرار الصورة، واستحالة التشويش عليها لاسلكياً، ويمكنه تزويد الكاميرا بالطاقة (PoE) عبر نفس السلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm hearing about 'Quantum-Safe' Wi-Fi passwords in 2026. Do I need a new router?",
+    "output": "In 2026, most flagship routers now support **PQC (Post-Quantum Cryptography)**. While you don't 'need' it for today's hackers, it protects your data from being 'harvested now and decrypted later' by future quantum computers. It's a firmware-level update for some Wi-Fi 7 routers, but older Wi-Fi 5/6 models will likely need a hardware replacement to handle the complex encryption math.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ambient IoT' الذي يتحدث عنه الخبراء في 2026؟",
+    "output": "الـ **Ambient IoT** هو ثورة في 2026 تسمح للأجهزة بالعمل 'بدون بطارية'. هذه المستشعرات تستمد طاقتها من موجات الراديو المحيطة بها (مثل الواي فاي أو 5G). تُستخدم بكثرة في تتبع الشحنات والمنتجات الغذائية حيث تعمل لسنوات دون الحاجة لشحن أو تبديل بطارية، مما يجعل الشبكة 'تتحدث' مع كل شيء حولك حرفياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma Box 2026 utilise-t-elle le protocole 'QUIC' au lieu du TCP classique ?",
+    "output": "Le protocole **QUIC** (développé initialement par Google) est devenu le standard en 2026 car il est beaucoup plus résilient. Contrairement au TCP, si vous changez de réseau (par exemple, vous sortez de chez vous et passez du Wi-Fi à la 5G), votre appel vidéo ne coupe plus. QUIC 'répare' la connexion instantanément sans avoir à recommencer l'échange de données.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Digital Twin' of a network and why does my ISP keep mentioning it?",
+    "output": "In 2026, ISPs use **Digital Twins**—a perfect virtual copy of their entire fiber and tower network. Before a technician even leaves the office, they run a simulation on the 'Twin' to see exactly where a wire is broken or which tower is congested. This allows them to fix network issues 50% faster because they've already solved the problem in the virtual world first.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لشبكة الـ 5G في 2026 تحديد موقعي بدقة داخل 'المول'؟",
+    "output": "نعم، بفضل تقنية **5G Positioning** في إصدار (Release 18). في 2026، أصبحت الشبكة قادرة على تحديد موقعك بدقة تصل لـ 20 سم داخل المباني دون الحاجة لـ GPS. هذا يساعدك في العثور على محل معين داخل مركز تجاري ضخم أو يساعد الروبوتات في توصيل الطلبات داخل الفنادق بدقة متناهية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Latence Déterministe' sur mon forfait Fibre Gaming ?",
+    "output": "En 2026, on ne parle plus de latence moyenne, mais de **Latence Déterministe**. Cela signifie que l'opérateur vous garantit que votre ping ne dépassera *jamais* un certain seuil (par exemple 5ms). Grâce au Network Slicing, vos paquets de jeu sont protégés des 'pics de lag' causés par les autres utilisateurs. C'est la fin du lag imprévisible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I found a 'Satellite-as-a-Backup' setting in my business router. How does it work?",
+    "output": "This is a 2026 hybrid standard. If a construction worker accidentally cuts your physical fiber line, the router automatically switches to an integrated **LEO (Low Earth Orbit) satellite link** within milliseconds. Your office won't even notice the switch. Once the fiber is repaired, it silently switches back. It’s the ultimate 100% uptime solution for 2026.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التوفير الجماعي للطاقة' (Collaborative Power Saving) في هواتف 2026؟",
+    "output": "هي تقنية ذكية حيث يتواصل هاتفك مع الهواتف القريبة منه ومع البرج لتنسيق مواعيد 'الاستيقاظ' لاستقبال البيانات. بدلاً من أن يبحث كل هاتف عن الإشارة بشكل منفرد ومستنزف للبطارية، يتم تنظيم العملية في 'مجموعات'، مما يطيل عمر بطارية جميع المستخدمين في المنطقة المزدحمة بنسبة تصل لـ 15%.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon smartphone est compatible avec la 'Voix Ultra-HD' de 2026 ?",
+    "output": "Regardez si votre appareil supporte le codec **EVS (Enhanced Voice Services)** ou le nouveau **IVAS** pour la 5G-Advanced. Ces technologies permettent de passer des appels avec une clarté identique à un podcast professionnel, et même en 'audio spatial' (vous entendez la position de la personne). La plupart des smartphones premium sortis après 2024 le gèrent nativement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Semantic Networking' and how does it make AI agents faster?",
+    "output": "Semantic Networking is a 2026 concept where the network doesn't just move 'bits,' it understands the **intent**. If you ask an AI agent to 'Summarize this video,' the network recognizes this is a high-priority AI task and optimizes the data path specifically for large language model (LLM) processing, cutting response times by nearly 40%.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ترفض بعض المواقع دخولي عند استخدام 'المتصفح المشفر' في 2026؟",
+    "output": "بعض المواقع تستخدم أنظمة حماية قديمة لا تتعرف على بروتوكول **ECH (Encrypted Client Hello)** الذي أصبح قياسياً في 2026. هذا البروتوكول يخفي 'اسم الموقع' الذي تزوره حتى عن مزود الإنترنت الخاص بك. إذا واجهت مشكلة، قد تحتاج لتعطيل 'التشفير المتقدم' مؤقتاً، لكن الأفضل هو مراسلة الموقع لتحديث أنظمتهم لدعم خصوصية 2026.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Smart Surface' (RIS) pour améliorer le Wi-Fi ?",
+    "output": "Les **RIS (Reconfigurable Intelligent Surfaces)** sont des films transparents que l'on colle sur les vitres ou les murs en 2026. Ils agissent comme des miroirs intelligents pour les ondes Wi-Fi ou 5G, les 'reflétant' vers les zones mortes de votre maison sans consommer d'électricité. C'est une alternative passive et écologique aux répéteurs classiques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'eSIM Quick Transfer' between Android and iPhone in 2026?",
+    "output": "Yes! While it was difficult in the past, the 2026 **GSMA Cross-Platform eSIM Standard** has finally enabled seamless transfers. You can now move your digital SIM from an Android flagship to an iPhone (and vice-versa) directly through the 'Settings' menu using a secure Bluetooth handshake, without needing to contact your carrier for a new QR code.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Edge Cloud' ولماذا هو مهم لسيارتي الذكية في 2026؟",
+    "output": "الـ **Edge Cloud** هو تقريب السحابة لسيارتك. بدلاً من أن ترسل السيارة بيانات الحوادث لسيرفر في قارة أخرى، ترسلها لـ 'ميكرو-سيرفر' موجود عند إشارة المرور أو برج الحي. هذا يسمح للسيارة باتخاذ قرار 'التوقف المفاجئ' في أقل من 2 ميلي ثانية، وهو أمر مستحيل في السحابة التقليدية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon débit montant (Upload) est-il soudainement passé à 2 Gbps ?",
+    "output": "Vous avez probablement été basculé sur la technologie **XGS-PON** par votre opérateur. En 2026, la fibre symétrique devient la norme. Cela signifie que vous pouvez envoyer des fichiers sur le Cloud aussi vite que vous les téléchargez. C'est un changement majeur pour les créateurs de contenu, les streameurs et le télétravail en réalité virtuelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi Sensing' and how does it turn off my lights automatically?",
+    "output": "In 2026, your router doesn't just send data; it acts as a motion sensor. By analyzing how Wi-Fi waves bounce off your body (**Wi-Fi Sensing**), the router knows when you enter or leave a room. It then tells your 'Matter' smart home system to turn lights on or off. No cameras or infrared sensors needed—just pure radio wave analysis.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت تطبيقات الـ VPN في 2026 توصف بأنها 'AI-Optimized'؟",
+    "output": "لأنها تستخدم الذكاء الاصطناعي لاختيار السيرفر ليس بناءً على المسافة فقط، بل بناءً على 'حالة الازدحام اللحظية' ونوع البيانات. إذا كنت تشاهد فيلماً، سيختار الـ VPN مساراً يدعم البث المستمر، وإذا كنت تلعب، سيختار مساراً بأقل بينغ ممكن، مع تغيير المسارات 'ديناميكياً' أثناء الاستخدام دون انقطاع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Green Networking' et pourquoi mon routeur s'éteint-il à 2h du matin ?",
+    "output": "Le **Green Networking** est une initiative de 2026 pour réduire l'empreinte carbone. Votre routeur apprend vos habitudes et, s'il détecte qu'aucun appareil n'est actif la nuit, il passe en 'Deep Sleep' (basse consommation), ne laissant actif que le signal minimal pour vos alarmes ou capteurs. Il se réveille instantanément dès que vous touchez votre téléphone au réveil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I found an 'AI-PoE' port on my 2026 switch. What does it do?",
+    "output": "AI-PoE (Power over Ethernet) intelligently manages power delivery to your connected devices (like cameras or VoIP phones). If a device freezes, the switch recognizes the 'pattern of failure' and automatically power-cycles (restarts) that specific port to fix the device before you even notice it’s down. It’s automated hardware maintenance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ '5G RedCap' يغني عن الواي فاي في المنزل في 2026؟",
+    "output": "ليس تماماً. الـ **RedCap** مخصص للأجهزة الصغيرة التي تحتاج لاستهلاك طاقة ضئيل (ساعات، حساسات حرارة). هو ممتاز لجعل هذه الأجهزة 'مستقلة' عن الواي فاي وتعمل في أي مكان، لكن للأجهزة الثقيلة مثل التلفاز واللابتوب، سيظل الواي فاي والـ 5G الكامل هما الخيار الأسرع والأفضل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the difference between a 'Ping' and a 'Traceroute' command?",
+    "output": "Ping sends a simple echo request to a specific server to see if it is alive and measures the total round-trip time. Traceroute (or tracert) does that too, but it also lists every single router (hop) your data passes through along the way. If your game is lagging, Traceroute helps you see exactly which ISP or server along the path is causing the bottleneck.",
+    "lang": "en"
+  },
+  {
+    "instruction": "حاسوبي المكتبي ينطفئ فجأة أثناء اللعب رغم أن المواصفات عالية. هل هذا فيروس؟",
+    "output": "غالباً ليس فيروساً، بل مشكلة حرارة! تراكم الغبار داخل الحاسوب، خاصة على مراوح المعالج وبطاقة الشاشة، يعمل كبطانية عازلة تمنع التبريد. عندما ترتفع الحرارة لمستويات خطيرة (أكثر من 90 درجة مئوية)، تقوم اللوحة الأم بقطع الطاقة وإطفاء الجهاز فوراً لحماية القطع من الاحتراق. افتح الغطاء ونظف الغبار باستخدام هواء مضغوط، وستنتهي المشكلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Split Tunneling' proposé par mon application VPN ?",
+    "output": "Le Split Tunneling (tunnel fractionné) est une fonctionnalité géniale qui vous permet de choisir quelles applications passent par le VPN et lesquelles utilisent votre connexion internet normale. Par exemple, vous pouvez configurer votre VPN pour chiffrer uniquement votre navigateur web pour la sécurité, tout en laissant votre jeu vidéo en ligne utiliser votre connexion directe pour éviter d'augmenter votre Ping.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do I need a DDNS (Dynamic DNS) service for my home server?",
+    "output": "Most home internet connections have a 'Dynamic IP', meaning your public IP address changes randomly every few weeks. If you are trying to access your home security cameras from work, you won't know the new IP address! DDNS fixes this by giving you a permanent, easy-to-remember domain name (like myhouse.ddns.net). Your router constantly updates the DDNS service with its latest IP behind the scenes.",
+    "lang": "en"
+  }
+]

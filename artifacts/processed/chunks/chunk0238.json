@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I request a public Static IP for my home security cameras?",
+    "output": "Yes, Static IP is available as an add-on service. You can apply for it through the 'Value Added Services' section on our web portal for a monthly fee.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser un VPN sur mon décodeur TV pour accéder à d'autres catalogues ?",
+    "output": "Nous n'interdisons pas l'usage de VPN, mais cela peut ralentir la qualité du flux et nous ne pouvons pas garantir le fonctionnement des services tiers via VPN.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر سرعة الإنترنت ضعيفة جداً في الليل فقط؟",
+    "output": "هذا يعود عادة لضغط الشبكة (Peak Hours) حيث يزداد عدد المستخدمين. إذا كنت تستخدم ADSL، فقد يكون هناك تداخل كهربائي مع أعمدة الإنارة القريبة من الكابلات الأرضية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I reset the Wi-Fi name and password to the factory defaults?",
+    "output": "Press and hold the 'Reset' button on the back of the modem for 10 seconds using a pin. The password will revert to the one printed on the sticker underneath the device.",
+    "en": "en"
+  },
+  {
+    "instruction": "Comment résilier mon option 'Musique Illimitée' ?",
+    "output": "Envoyez 'STOP MUSIC' au 660 ou désactivez l'option directement depuis l'application dans la rubrique 'Mes Abonnements Services'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني دفع اشتراك الإنترنت لستة أشهر مقدماً والحصول على خصم؟",
+    "output": "نعم، عند الدفع المسبق لـ 6 أشهر، ستحصل على خصم بنسبة 5% من القيمة الإجمالية، أو شهر واحد مجاني عند الدفع لعام كامل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My phone supports 5G, but I only see '4G+' in the city center. Why?",
+    "output": "4G+ (LTE-Advanced) is used when the 5G signal is weak or when the network is balancing the load. Ensure 5G is set to 'On' rather than 'Auto' in your cellular settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que le modem consomme beaucoup d'électricité s'il reste allumé 24h/24 ?",
+    "output": "Non, un modem consomme environ 5 à 10 Watts, ce qui représente un coût très faible (quelques dinars par mois). Il est conçu pour rester allumé en permanence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية حظر الرسائل المزعجة التي تصلني من أرقام أجنبية.",
+    "output": "ننصح باستخدام تطبيقات مثل 'Truecaller' أو تفعيل خاصية 'Spam Protection' في تطبيق الرسائل الخاص بجوجل لحظر هذه الرسائل تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I lost my Fiber optic termination box (ONT) power adapter. Can I use a generic one?",
+    "output": "You must match the Voltage (usually 12V) and Amperage (usually 1A or 2A) exactly. Using the wrong adapter can burn the modem's internal circuits.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne fixe est en dérangement ou si c'est mon téléphone qui est en panne ?",
+    "output": "Branchez un autre appareil téléphonique sur la prise. Si vous n'avez toujours pas de tonalité, le problème vient de notre ligne. Appelez le 121 pour signaler le dérangement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل مفتاح الـ 4G الخاص بي على الكمبيوتر المكتبي؟",
+    "output": "تأكد من تثبيت 'التعريفات' (Drivers) التي تظهر عند توصيل المفتاح لأول مرة. إذا كان الكمبيوتر قديماً، قد تحتاج لتحديث نظام التشغيل ليتعرف على الجهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I set a 'Maximum Speed' for the guest Wi-Fi to save bandwidth for myself?",
+    "output": "Yes, in most routers under 'Guest Network', there is a 'Bandwidth Control' option where you can limit the guest speed to 2 or 4 Mbps.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le service 'Call Waiting' et comment l'activer ?",
+    "output": "Ce service vous permet de recevoir un deuxième appel pendant que vous êtes déjà en ligne. Activez-le en composant le *43#.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل توجد تطبيقات مجانية يمكنني تصفحها بدون رصيد إنترنت؟",
+    "output": "نعم، يمكنك تصفح تطبيقنا الرسمي وموقع 'ويكيبيديا' مجاناً (بدون خصم من الباقة) عبر شبكتنا في إطار مبادرة التعليم الرقمي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I update my billing address after moving to a new city?",
+    "output": "You must visit an agency with your new residency certificate. We need to verify the physical address to ensure future paper bills (if requested) reach you correctly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser mon forfait data pour faire du 'Cloud Gaming' (comme Xbox Cloud) ?",
+    "output": "C'est possible, mais cela consomme énormément de data (jusqu'à 7 Go par heure). Nous recommandons une connexion Fibre illimitée pour cette activité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة الأجهزة المتصلة حالياً بالواي فاي الخاص بي؟",
+    "output": "افتح تطبيق 'مدير المودم' أو ادخل لصفحة الإعدادات 192.168.1.1؛ ستجد قائمة تحت اسم 'Connected Devices' أو 'DHCP Client List' تظهر جميع الأجهزة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I found a charge for 'Premium SMS' on my bill. I didn't send any. Why?",
+    "output": "This usually happens when you enter your number on a website for a quiz or download. These are subscription services. Send 'STOP' to the shortcode to cancel immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer mon modem ADSL pour un modem Fibre sans changer de contrat ?",
+    "output": "Le passage à la Fibre nécessite un nouveau contrat car la technologie et les tarifs diffèrent. Cependant, nous pouvons transférer votre ancien numéro vers la nouvelle ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الحد الأقصى لعدد الرسائل النصية التي يمكنني إرسالها في اليوم؟",
+    "output": "لا يوجد حد تقني، ولكن في حال إرسال أكثر من 500 رسالة في ساعة واحدة، قد يتم حظر الشريحة تلقائياً للاشتباه في استخدامها لأغراض البريد العشوائي (Spam).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'Bridge Mode' on my ZTE router?",
+    "output": "Go to 'Network' > 'WAN Connection'. Change the link type from 'IP Routing' to 'Bridge'. Note: This will disable the router features of the modem.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon forfait roaming est actif une fois arrivé à l'étranger ?",
+    "output": "Vous recevrez un SMS de bienvenue dès que votre téléphone se connectera à un réseau partenaire. Si vous avez du signal, le roaming est actif.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تفعيل ميزة 'إخفاء شبكة الواي فاي' لزيادة الأمان.",
+    "output": "من إعدادات اللاسلكي، فعل خيار 'Hide SSID'. تذكر أنك ستحتاج لإدخال اسم الشبكة يدوياً في كل جهاز جديد تريد توصيله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I accidentally blocked my own phone's MAC address in the router. How do I fix it?",
+    "output": "You must connect a different device (like a laptop via cable) to the router to access the settings and remove your phone from the blacklist.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quels sont les avantages de la Fibre par rapport à l'ADSL ?",
+    "output": "La Fibre offre une vitesse 10 à 100 fois supérieure, une latence très faible pour les jeux, et n'est pas affectée par la pluie ou l'humidité des câbles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يتم فصل الإنترنت عندما أرفع سماعة الهاتف الأرضي؟",
+    "output": "هذا يعني أن 'الفلتر' (Splitter) تالف أو غير موجود. يجب التأكد من توصيل المودم والهاتف عبر الفلتر بشكل صحيح لفصل الإشارات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check the signal strength (RSRP) of my 4G modem?",
+    "output": "In the modem interface, go to 'Status' > 'Device Information'. Look for RSRP; a value between -70dBm and -90dBm is excellent, while -110dBm is very poor.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser ma carte SIM dans un iPad avec option cellulaire ?",
+    "output": "Oui, les iPads utilisent des Nano-SIM ou eSIM standards. Une fois insérée, configurez l'APN sur 'internet.telecom' pour activer la data.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني الحصول على 'رصيد مجاني' بمناسبة عيد ميلادي؟",
+    "output": "نقوم بإرسال هدايا مفاجئة (رصيد أو بيانات) لمشتركينا الأوفياء في ذكرى انضمامهم لشبكتنا. تأكد من أن بياناتك الشخصية محدثة لدينا.",
+    "lang": "ar"
+  }
+]

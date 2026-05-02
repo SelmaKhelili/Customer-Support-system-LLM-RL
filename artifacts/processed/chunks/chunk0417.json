@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 scannent-ils les nitrates dans les fruits ?",
+    "output": "Pour permettre aux parents de vérifier la sécurité chimique du produit avant l'achat. En 2026, c'est la logistique du 'Pouvoir Consommateur' : la transparence totale au bout des doigts.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Desalination Brine' recycling for farming?",
+    "output": "Extracting minerals from the waste of water plants to create liquid fertilizers for the desert. In 2026, it’s the logistics of 'Waste Valorization'—turning a pollutant into a growth engine.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف غيرت 'الطباعة ثلاثية الأبعاد' قطع غيار الجرارات؟",
+    "output": "أصبح الفلاح يطبع قطعة الغيار المكسورة في ورشة القرية بدلاً من انتظار استيرادها. في 2026، هي 'لوجستية الاستقلال التقني'؛ لا توقف للعمل في موسم الحصاد بسبب برغي أو ترس.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Logistique de la Seconde Vie' du Pain ?",
+    "output": "Un système de collecte du pain sec pour le transformer en aliments pour bétail hautement nutritifs. En 2026, c'est la logistique du 'Zéro Gaspillage' de notre ressource la plus sacrée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Managed Irrigation' in Adrar?",
+    "output": "Systems that water the roots only at the exact minute evaporation is lowest, guided by real-time wind sensors. In 2026, it’s the logistics of 'Precision Hydration'—making every drop count in the sand.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'الزراعة الملحية' (Halophytes) منتشرة في السواحل؟",
+    "output": "لأننا نزرع نباتات تتحمل ملوحة البحر لإنتاج الأعلاف والزيوت. في 2026، هي 'لوجستية استغلال الهوامش'؛ تحويل الأراضي السبخة وغير الصالحة لزراعة تقليدية إلى مساحات منتجة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Cités AADL' de 2026 ont-elles des potagers sur les balcons ?",
+    "output": "Grâce à des kits d'hydroponie connectés qui gèrent l'arrosage automatiquement. En 2026, c'est la logistique de 'l'Autosuffisance Urbaine' : chaque famille produit une partie de ses herbes et légumes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cloud-Connected Beekeeping'?",
+    "output": "Hives that tell the beekeeper through an app when the honey is ready or if the queen is missing. In 2026, it’s the logistics of 'The Smart Hive'—increasing honey yield while protecting bee health.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'الأقمار الصناعية' في مكافحة الجراد؟",
+    "output": "عبر رصد أماكن رطوبة التربة التي يفضلها الجراد للتكاثر وتوجيه فرق المكافحة قبل فقس البيض. في 2026، هي 'لوجستية الهجوم الاستباقي'؛ حماية محاصيل القارة الإفريقية من الدمار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Logistique de l'Exportation Verte' ?",
+    "output": "Des plateformes logistiques qui certifient que les produits ont été transportés avec une empreinte carbone minimale. En 2026, c'est le ticket d'entrée des produits algériens dans les rayons 'Premium' d'Europe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Mobile Grain Mills' in 2026?",
+    "output": "Trucks that travel to small farms to grind wheat into flour on the spot, saving transport costs to distant factories. In 2026, it’s the logistics of 'On-Demand Processing'—fresher flour, lower prices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تم دمج 'تربية المائيات' مع زراعة النخيل؟",
+    "output": "لأن فضلات الأسماك في أحواض السقي تعتبر أفضل سماد طبيعي للنخيل. في 2026، هي 'لوجستية الإنتاج المزدوج'؛ تمر وحوت من نفس المزرعة وبنفس كمية الماء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 identifient-ils les maladies des plantes ?",
+    "output": "Il suffit de prendre une photo de la feuille pour que l'IA donne le diagnostic et le remède bio. En 2026, c'est la logistique du 'Savoir Partagé' : chaque paysan a un expert en agronomie dans sa poche.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Emission Cold Storage' in 2026?",
+    "output": "Cold rooms built with high-tech insulation materials that stay cool with zero electricity using passive physics. In 2026, it’s the logistics of 'Natural Preservation'—safety during any power outage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'البطاقة الذهبية' في تقليل هدر الطعام في المطاعم؟",
+    "output": "عبر منح تخفيضات لمن يطلب 'نصف وجبة' أو ينهي طبقه تماماً. في 2026، هي 'لوجستية السلوك الرشيد'؛ التكنولوجيا تكافئ الوعي البيئي والاجتماعي للمواطنين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Robotique de Désherbage' au laser ?",
+    "output": "Des robots qui parcourent les champs et brûlent les mauvaises herbes avec un laser sans toucher aux cultures. En 2026, c'est la logistique du 'Zéro Pesticide' : une agriculture pure et technologique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bio-Fuel from Cactus' in 2026?",
+    "output": "Using the juice of prickly pears (Hendi) to produce fuel for farm machinery. In 2026, it’s the logistics of 'The Energy Cactus'—turning our hardiest plant into our greenest fuel.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تم اعتماد 'المخازن التحت أرضية' للتمور؟",
+    "output": "لأنها توفر برودة طبيعية ثابتة تحافظ على جودة 'دقلة نور' لسنوات دون استهلاك طاقة. في 2026، هي 'لوجستية التخزين الاستراتيجي'؛ نحن نحفظ ثروتنا بذكاء أجدادنا وتقنية أحفادنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Drones' de 2026 mesurent-ils la chlorophylle des forêts ?",
+    "output": "Pour surveiller la santé des poumons de l'Algérie et détecter le stress hydrique avant les incendies. En 2026, c'est la logistique de la 'Vigilance Forestière' pour préserver notre patrimoine vert.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Driven Price Forecasting' for farmers?",
+    "output": "An app that tells a farmer: 'Don't sell your potatoes today, the price will rise by 15% next Tuesday'. In 2026, it’s the logistics of 'Fair Profit'—preventing farmers from being cheated by market spikes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف غيرت 'الطباعة الحيوية' (Bio-printing) مستقبل التغذية؟",
+    "output": "أصبح بإمكاننا طباعة 'شرائح لحم نباتية' بنفس طعم وقيمة اللحم الحقيقي باستخدام ألياف الخضروات. في 2026، هي 'لوجستية بدائل البروتين'؛ حل ذكي لمواجهة غلاء اللحوم التقليدية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Logistique de l'Eau Recyclée' pour les parcs ?",
+    "output": "Un réseau de tuyaux gris qui ramène l'eau des douches urbaines filtrée vers les jardins publics. En 2026, c'est la logistique de 'l'Eau Circulaire' : on ne jette plus une goutte qui peut encore servir.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart Mulching' in 2026?",
+    "output": "Using biodegradable mats made of alpha grass to cover soil and prevent water evaporation. In 2026, it’s the logistics of 'Traditional Tech'—upgrading our local materials to solve modern drought.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'التعاونيات الفلاحية الرقمية' هي الحل للشباب؟",
+    "output": "لأنها تسمح لـ 10 شباب بمشاركة جرار واحد ودرون واحدة عبر تطبيق حجز ذكي. في 2026، هي 'لوجستية الملكية المشتركة'؛ التكنولوجيا تجعل البدء في مشروع زراعي متاحاً للجميع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 servent-ils de balances de précision ?",
+    "output": "Grâce à des capteurs de pression sous l'écran, ils pèsent les épices ou les graines au milligramme près. En 2026, c'est la logistique de la 'Précision de Poche' pour le petit commerce et la cuisine.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Carbon-Capturing Soil' additives?",
+    "output": "New organic materials added to the ground that trap CO2 from the air while feeding the plants. In 2026, it’s the logistics of 'Climate-Positive Farming'—every farm is a tool against global warming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'خرائط الحرارة' في حماية الدواجن؟",
+    "output": "تنبيه المربي فوراً إذا ارتفعت حرارة 'الكوري' لتفعيل نظام التبريد الآلي ومنع موت الطيور. في 2026، هي 'لوجستية الأمان الحيواني'؛ حماية استثماراتنا الغذائية من موجات الحر المفاجئة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Logistique de la Fraîcheur Absolue' ?",
+    "output": "Une promesse que votre poisson acheté à Alger a été pêché il y a moins de 6 heures, certifié par un capteur de temps sur l'emballage. En 2026, c'est le luxe de la qualité accessible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Edible Packaging' for 2026 snacks?",
+    "output": "Wrappers made of potato starch that you can eat or drop on the ground as plant food. In 2026, it’s the logistics of 'Invisible Waste'—the package is part of the nutrition cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تم اعتماد 'الزراعة بالضباب' (Aeroponics) في المناطق الجبلية؟",
+    "output": "لأنها لا تحتاج لتربة وتستخدم 95% ماء أقل عبر رش الجذور برذاذ مغذٍ. في 2026، هي 'لوجستية زراعة المرتفعات'؛ تحويل القمم الصخرية إلى بساتين معلقة ومنتجة.",
+    "lang": "ar"
+  }
+]

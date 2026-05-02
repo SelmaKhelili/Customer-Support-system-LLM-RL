@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Est-ce que je peux utiliser mon forfait en France sans frais ?",
+    "output": "Si vous avez le forfait 'Platinum', vous bénéficiez de 5Go de data en roaming Europe inclus chaque mois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تحديث بياناتي الشخصية المسجلة لديكم؟",
+    "output": "يجب زيارة الوكالة مع بطاقة الهوية لتحديث البيانات الرسمية، أما البريد الإلكتروني فيمكن تحديثه عبر التطبيق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the warranty period for a new smartphone bought from your store?",
+    "output": "All new smartphones come with a 12-month official manufacturer warranty. Please keep your receipt as proof of purchase.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer le nom de mon réseau Wi-Fi ?",
+    "output": "Oui, connectez-vous à 192.168.1.1, allez dans 'Paramètres Sans Fil' et changez le champ 'SSID'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تفعيل تنبيهات انخفاض الرصيد.",
+    "output": "هذه الخدمة مفعلة تلقائياً؛ ستصلك رسالة نصية عندما يصل رصيدك إلى أقل من 20 دج لتذكيرك بالشحن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I noticed an unknown charge on my bill called 'Value Added Service'.",
+    "output": "This usually refers to a subscription to games or horoscope services. I can cancel it for you right now.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma zone est couverte par la 5G ?",
+    "output": "Vérifiez la carte interactive sur notre site web. Les zones en bleu foncé indiquent une couverture 5G complète.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني استخدام نقاط المكافآت لشراء باقة إنترنت؟",
+    "output": "نعم، يمكنك استبدال نقاط 'ولاء' بطلب الكود *555# واختيار 'تحويل النقاط إلى إنترنت'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My phone is locked to your network, how can I use another SIM?",
+    "output": "If your contract has ended, you can request an 'Unlock Code' (SIM Lock) for free by calling customer service.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Que faire si mon crédit est épuisé et que j'ai une urgence ?",
+    "output": "Utilisez le service 'SOS Crédit' en composant le *102# pour emprunter 50 DA qui seront déduits de votre prochaine recharge.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تم إلغاء شريحتي رغم وجود رصيد فيها؟",
+    "output": "قد يكون ذلك بسبب عدم استخدام الشريحة (إجراء مكالمة أو إرسال رسالة) لمدة تزيد عن 6 أشهر متواصلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to receive my bills via email instead of paper.",
+    "output": "You can enable 'E-Billing' in the app settings. This is faster, more secure, and helps protect the environment.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que le service de conférence téléphonique est payant ?",
+    "output": "Le service lui-même est gratuit, mais vous payez le prix normal de l'appel pour chaque participant ajouté à la conférence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل حماية الأطفال من المواقع الضارة؟",
+    "output": "نحن نوفر خدمة 'إنترنت آمن' مجاناً. يمكنك تفعيلها من لوحة تحكم حسابك لفلترة المحتوى غير المناسب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني إعداد خدمة الرد التلقائي على المكالمات الواردة؟",
+    "output": "يمكنك تفعيل خدمة 'البريد الصوتي' أو 'الرد الآلي' عبر إعدادات المكالمات في هاتفك، أو عبر طلب الكود *133# لاختيار رسالة صوتية مسجلة مسبقاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am unable to send SMS, but I can receive them. What is the problem?",
+    "output": "This is usually caused by an incorrect SMS Center (SMSC) number in your settings. Please ensure your SMSC is set to +213XXXXXXXXX (our network center number).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment puis-je obtenir une facture proforma pour mon entreprise ?",
+    "output": "Veuillez envoyer votre demande avec votre registre de commerce à l'adresse pro@telecom.dz ou téléchargez-la directement depuis l'espace 'Client Business'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني ربط شريحة بيانات واحدة بجهازي مودم في نفس الوقت؟",
+    "output": "لا، الشريحة يمكن أن تعمل في جهاز واحد فقط في نفس الوقت. للقيام بذلك، ستحتاج إلى طلب خدمة 'الشريحة المزدوجة' (Multi-SIM) إذا كانت متوفرة في عرضك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "The internet speed on my ADSL is much lower than the 20Mbps I pay for.",
+    "output": "Please check the 'SNR Margin' in your modem settings. If it's below 6dB, your copper line might be noisy. We can log a line stability check for you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le service 'Jibly' et comment ça marche ?",
+    "output": "Le service 'Jibly' vous permet de commander une nouvelle carte SIM ou un smartphone en ligne et de vous le faire livrer à domicile en moins de 24h.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تفعيل ميزة التنبيه عبر البريد الإلكتروني عند صدور الفاتورة الجديدة.",
+    "output": "يمكنك تفعيل 'الفاتورة الإلكترونية' من قسم الإعدادات في التطبيق؛ أدخل بريدك الإلكتروني وستصلك نسخة PDF فور صدور الفاتورة كل شهر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to set a data limit on my phone to avoid extra charges.",
+    "output": "You can set a 'Data Warning' and 'Data Limit' in your Android or iPhone settings under 'Cellular Data Usage'. We also offer a 'Hard Limit' service via *444#.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-il possible de récupérer un numéro de téléphone résilié depuis un an ?",
+    "output": "Une fois qu'un numéro est résilié depuis plus de 6 mois, il est remis en vente. Vous pouvez vérifier sa disponibilité en agence pour le racheter.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل تطبيق الشركة على هاتفي بعد التحديث الأخير؟",
+    "output": "يرجى مسح ذاكرة التخزين المؤقت (Cache) للتطبيق أو إعادة تثبيته. تأكد أيضاً أن إصدار أندرويد الخاص بك هو 9.0 أو أحدث.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the difference between a Dynamic IP and a Static IP for my fiber?",
+    "output": "A Dynamic IP changes every time you restart your router, while a Static IP remains the same. Static IPs are better for hosting servers or CCTV systems.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer mon adresse de facturation sans me déplacer ?",
+    "output": "Oui, vous pouvez soumettre un justificatif de domicile (quittance d'électricité ou certificat de résidence) via le chat en ligne pour mise à jour.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تحويل نقاط مكافآت 'نجوم' إلى رصيد مكالمات؟",
+    "output": "اطلب الكود *600#، اختر 'استبدال النقاط'، ثم اختر 'رصيد مكالمات'. سيتم إضافة الرصيد إلى حسابك الفرعي فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I have a high latency (Ping) during online gaming on my 4G modem.",
+    "output": "High ping is common on wireless networks. Try using an Ethernet cable instead of Wi-Fi and ensure no other devices are streaming video while you play.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment activer le filtrage d'appels pour les numéros masqués ?",
+    "output": "Activez le service 'Call Screen' via *212#. Les appels masqués seront automatiquement redirigés vers un message leur demandant de s'identifier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يدعم المودم الخاص بي تقنية Wi-Fi 6؟",
+    "output": "إذا كان موديل المودم هو 'ZLT-X21' أو أحدث، فهو يدعم Wi-Fi 6. يمكنك التأكد من وجود شعار 'Wi-Fi 6' على ملصق الجهاز الخلفي.",
+    "lang": "ar"
+  }
+]

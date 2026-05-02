@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I'm trying to download my invoice for taxes, but I can't find the PDF anywhere on the portal.",
+    "output": "I can certainly guide you to that. Our portal was recently updated, so things have moved slightly. 1. Log into your account online. 2. Click on 'Billing & Payments' in the left-hand menu. 3. Select 'Payment History'. 4. Next to each past month, you will see a small downward-facing arrow icon. Click that arrow to immediately download the official PDF invoice.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What are the steps to factory reset my cable box? It's completely glitching out.",
+    "output": "A factory reset is a great troubleshooting step for a glitchy box, though please note it will erase your customized guide settings. 1. Ensure the TV and cable box are on. 2. Press the 'Menu' button on your remote. 3. Navigate to 'Settings' > 'Device Settings' > 'System'. 4. Select 'Restore Defaults' and enter your PIN (the default is 0000). The box will reboot and reinstall its software.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I bought a new Android phone and my texts aren't coming through. I came from an iPhone.",
+    "output": "Ah, this is a very common issue! Your phone number is likely still tied to Apple's iMessage system, so other iPhones are trying to send you iMessages instead of standard SMS texts. Here is how to fix it: 1. Go to Apple's official 'Deregister iMessage' website. 2. Scroll down to 'No longer have your iPhone?'. 3. Enter your phone number and the confirmation code they text you. Your texts should start working on the Android within an hour.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can you walk me through setting up a hotspot? My home internet is down and I need my laptop online.",
+    "output": "Absolutely, let's get your laptop connected via your phone. 1. On your phone, go to Settings and tap 'Personal Hotspot' (or 'Mobile Hotspot'). 2. Toggle the switch to 'ON'. 3. Note the Wi-Fi password displayed on that screen. 4. On your laptop, open the Wi-Fi menu, look for your phone's name, and connect using that password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "This remote is garbage! It won't control the TV volume anymore. Just changes channels.",
+    "output": "I understand the frustration of having to use two different remotes! It sounds like the remote lost its pairing with your specific TV brand. Let's re-pair it. 1. Hold down the 'Setup' button on the remote until the light at the top flashes twice. 2. Press the 'TV' button. 3. Point the remote at the TV and press and hold the 'OK' button until the TV turns off. 4. Once it turns off, release the button. The volume should now work.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I hide my caller ID so my number shows up as 'Private' when I call someone?",
+    "output": "You can easily block your caller ID on a per-call basis or permanently. If you just want to do it for one call: 1. Open your phone dialer. 2. Type *67. 3. Type the number you want to call immediately after (e.g., *675551234). For all calls: Go to Settings > Phone > Show My Caller ID, and turn the switch off.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to know how to enable Wi-Fi calling. I have no signal in my basement.",
+    "output": "Wi-Fi calling is the perfect solution for basements. Here is how to turn it on: 1. Make sure you are connected to your home Wi-Fi. 2. Go to your phone's Settings. 3. Tap on 'Cellular' (or 'Connections' on Android). 4. Tap 'Wi-Fi Calling' and toggle it ON. 5. You will be prompted to enter your emergency 911 address; fill that out and save. You should now see 'Wi-Fi' next to your carrier name at the top.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I update my payment method for AutoPay? I got a new credit card.",
+    "output": "Updating your AutoPay is quick and ensures you keep your monthly discount. 1. Open our mobile app and tap the 'Billing' icon at the bottom. 2. Tap 'Manage AutoPay'. 3. Select 'Change Payment Method'. 4. Enter your new credit card details and hit 'Save'. Your next bill will automatically pull from the new card.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am so lost. How do I scan a QR code to activate my eSIM?",
+    "output": "Don't worry, it's a very straightforward process once you know where to look. 1. Ensure your phone is connected to Wi-Fi. 2. Go to Settings > Cellular (or Mobile Data). 3. Tap 'Add eSIM' or 'Add Data Plan'. 4. Choose 'Use QR Code'. The camera will open. Simply point the camera at the QR code we emailed you, and follow the on-screen prompts to finish the download.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone battery is draining so fast since the update. How do I check what's eating it?",
+    "output": "Battery drain after an update is frustrating. Let's pinpoint the culprit. 1. Go to your phone's Settings. 2. Scroll down and tap on 'Battery'. 3. Scroll down again to see the 'Battery Usage by App' list. This will show you exactly which apps are consuming the most power. If an app you rarely use is near the top, I recommend updating or reinstalling that specific app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أقوم بتغيير الرقم السري للواي فاي؟ جيراني يستخدمون الإنترنت الخاص بي!",
+    "output": "أتفهم انزعاجك، حماية شبكتك أمر ضروري. يمكنك تغيير الرقم السري بسهولة لتسجيل خروج الجميع. 1. افتح تطبيق إدارة الراوتر الخاص بنا من هاتفك. 2. اذهب إلى 'إعدادات الشبكة' (Wi-Fi Settings). 3. امسح كلمة المرور القديمة واكتب كلمة مرور جديدة قوية (حروف وأرقام). 4. اضغط 'حفظ'. سيقوم الراوتر بإعادة التشغيل وسيحتاج الجميع لإدخال الرمز الجديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أرجوكم، شاشة هاتفي سوداء تماماً ولا يستجيب لأي زر، رغم أنه مشحون!",
+    "output": "لا تقلق، هذا تعليق في النظام (Software Crash) ويمكننا إجباره على إعادة التشغيل دون فقدان بياناتك. إذا كان هاتفك آيفون: 1. اضغط زر رفع الصوت واتركه بسرعة. 2. اضغط زر خفض الصوت واتركه بسرعة. 3. اضغط مع الاستمرار على زر التشغيل الجانبي لمدة 15 ثانية حتى يظهر شعار آبل. سيعمل الهاتف بعدها بشكل طبيعي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف ألغي خدمة البريد الصوتي؟ كلما اتصل بي أحد ولم أرد، يتم خصم رصيد منه!",
+    "output": "يسعدني مساعدتك في ذلك. لإلغاء تحويل المكالمات إلى البريد الصوتي بشكل نهائي، يرجى اتباع هذه الخطوات البسيطة: 1. افتح لوحة الاتصال في هاتفك. 2. اكتب الرمز ##002# (من اليسار لليمين). 3. اضغط على زر الاتصال. ستظهر لك رسالة تفيد بأنه تم مسح جميع تحويلات المكالمات بنجاح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "التطبيق يرفض تسجيل الدخول ويقول 'البيانات غير متطابقة'، ماذا أفعل؟",
+    "output": "هذا الخطأ يعني أن التطبيق يحتفظ ببيانات تسجيل دخول قديمة في الذاكرة المؤقتة. دعنا نقوم بمسحها: 1. اذهب إلى 'الإعدادات' في هاتفك ثم 'التطبيقات'. 2. ابحث عن تطبيقنا واضغط عليه. 3. اختر 'مكان التخزين' (Storage). 4. اضغط على 'مسح البيانات' (Clear Data). بعد ذلك، افتح التطبيق وسجل دخولك برقمك الجديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني إخفاء شبكة الواي فاي الخاصة بي حتى لا تظهر للآخرين؟",
+    "output": "إخفاء الشبكة خطوة أمنية ممتازة. للقيام بذلك: 1. ادخل إلى صفحة إعدادات الراوتر عبر المتصفح (غالباً 192.168.1.1). 2. سجل الدخول باستخدام اسم المستخدم وكلمة المرور الموجودة خلف الراوتر. 3. اذهب إلى قسم WLAN أو Wi-Fi Settings. 4. قم بإزالة علامة الصح من خيار 'Broadcast SSID' أو فعّل خيار 'Hide Network'. 5. اضغط حفظ (Save).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لو سمحت، أريد طريقة لتحويل رصيد من هاتفي إلى هاتف ابني.",
+    "output": "أهلاً بك! يمكنك تحويل الرصيد بسهولة وفي ثوانٍ عبر رسالة نصية. 1. افتح تطبيق الرسائل في هاتفك. 2. اكتب رسالة بالتنسيق التالي: رقم هاتف ابنك*المبلغ (مثال: 0501234567*50). 3. أرسل هذه الرسالة إلى الرقم 1700. ستصلك رسالة تطلب منك تأكيد التحويل، أرسل 'نعم' للتأكيد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أقوم بتفعيل ميزة التجوال الدولي قبل سفري غداً؟",
+    "output": "رحلة موفقة! لتفعيل خدمة التجوال وتجنب انقطاع الخط: 1. سجل الدخول إلى تطبيقنا على هاتفك. 2. اذهب إلى قسم 'الخدمات والإضافات'. 3. اختر 'التجوال الدولي' (Roaming). 4. اضغط على 'تفعيل الخدمة الأساسية'. أنصحك أيضاً بشراء إحدى باقات الإنترنت التجوال من نفس الصفحة لتجنب الرسوم المرتفعة للاستهلاك العادي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "جهاز التحكم (الريموت) الخاص بالتلفزيون التفاعلي لا يستجيب، غيرت البطاريات وما زال لا يعمل!",
+    "output": "يبدو أن جهاز التحكم فقد الاقتران بجهاز الاستقبال (الرسيفر). لإعادة ربطهما: 1. قف أمام جهاز الاستقبال مباشرة. 2. اضغط مع الاستمرار على زري (OK) و (رقم 1) معاً في الريموت لمدة 5 ثوانٍ. 3. سيومض الضوء الأحمر في الريموت، ثم تظهر رسالة على شاشة التلفزيون تؤكد نجاح الاقتران.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أعرف عنوان الـ IP والـ MAC Address الخاص بالبلايستيشن لإضافته في الراوتر؟",
+    "output": "للحصول على هذه المعلومات من جهاز البلايستيشن الخاص بك: 1. اذهب إلى 'الإعدادات' (Settings) في الشاشة الرئيسية. 2. اختر 'الشبكة' (Network). 3. اختر 'عرض حالة الاتصال' (View Connection Status). 4. قم بالتمرير لأسفل، وستجد عنوان الـ IP Address وعنوان الـ MAC Address (سواء للواي فاي أو للكابل) مكتوبين بوضوح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هاتفي الاندرويد يستهلك الإنترنت بشكل مخيف في الخلفية! كيف أوقفه؟",
+    "output": "الاستهلاك في الخلفية يكون غالباً بسبب التحديثات التلقائية للتطبيقات والمزامنة. لإيقاف ذلك: 1. افتح متجر Google Play واضغط على صورتك الشخصية. 2. اختر 'الإعدادات' ثم 'إعدادات الشبكة المفضلة'. 3. اضغط على 'التحديث التلقائي للتطبيقات' واختر 'عدم التحديث التلقائي'. 4. اذهب لإعدادات الهاتف > الحسابات > وأوقف 'المزامنة التلقائية للبيانات'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني فتح بورت (Port Forwarding) في الراوتر لأجل كاميرات المراقبة؟",
+    "output": "لفتح منفذ للكاميرات: 1. ادخل لإعدادات الراوتر (192.168.1.1) وسجل الدخول. 2. اذهب إلى قسم Advanced Setup ثم اختر NAT أو Port Forwarding. 3. اضغط على Add Rule (إضافة قاعدة). 4. أدخل رقم البورت المطلوب في خانات External & Internal Port، وضع عنوان الـ IP الخاص بجهاز تسجيل الكاميرات (DVR) في خانة Internal IP. 5. احفظ الإعدادات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد دفع الفاتورة عن طريق التطبيق باستخدام بطاقتي البنكية الجديدة، ما هي الخطوات؟",
+    "output": "الدفع عبر التطبيق سهل وآمن جداً: 1. افتح التطبيق واضغط على زر 'دفع الفاتورة' في الشاشة الرئيسية. 2. ستظهر لك قيمة الفاتورة، اضغط 'متابعة الدفع'. 3. اختر 'إضافة بطاقة جديدة' بدلاً من البطاقة القديمة المحفوظة. 4. أدخل رقم البطاقة المكون من 16 رقماً، تاريخ الانتهاء، والرمز السري (CVV)، ثم اضغط 'دفع'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير لغة واجهة الراوتر من الصينية إلى الإنجليزية؟ لم أعد أفهم شيئاً!",
+    "output": "أتفهم حيرتك! لحسن الحظ، مكان تغيير اللغة ثابت في معظم الراوترات. 1. ادخل لصفحة الراوتر عبر المتصفح. 2. انظر إلى أعلى يمين الشاشة، ستجد قائمة منسدلة أو زر بجانبه أيقونة 'كرة أرضية' أو حروف. 3. اضغط عليه واختر 'English'. ستتحدث الصفحة تلقائياً وتتحول للغة الإنجليزية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I need to configure a static IP on my Windows PC for my home lab. How do I do that?",
+    "output": "Configuring a static IP on Windows takes just a few steps in the control panel. 1. Press the Windows key + R, type 'ncpa.cpl' and hit Enter. 2. Right-click your active network adapter and select 'Properties'. 3. Double-click 'Internet Protocol Version 4 (TCP/IPv4)'. 4. Select 'Use the following IP address' and enter your desired Static IP, Subnet Mask (usually 255.255.255.0), and Default Gateway (your router's IP). 5. Click OK to save.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My kids are buying Robux through the carrier billing on their phones! How do I stop this?",
+    "output": "Carrier billing can definitely lead to surprise charges if left unchecked. Let's block it account-wide. 1. Log into your account management portal on your computer. 2. Go to 'Profile & Settings' > 'Usage Controls'. 3. Select your child's phone line. 4. Find the section for 'Premium Carrier Billing' and toggle it to 'Blocked'. This will immediately prevent any app store purchases from being billed to your phone account.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I check if my phone is locked or unlocked? I want to use it internationally.",
+    "output": "You can easily check the lock status directly in your iPhone's settings. 1. Go to Settings. 2. Tap on 'General', then 'About'. 3. Scroll down until you see a section called 'Carrier Lock' or 'Network Provider Lock'. 4. If it says 'No SIM restrictions', your phone is fully unlocked and ready for international SIM cards. If it says 'SIM Locked', you will need to submit an unlock request through us.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أقوم بحظر رقم مزعج يتصل بي باستمرار على هاتفي الأندرويد؟",
+    "output": "يمكنك حظر هذا الرقم المزعج مباشرة من سجل المكالمات في هاتفك. 1. افتح تطبيق 'الهاتف' (سجل المكالمات). 2. ابحث عن الرقم المزعج واضغط مطولاً عليه. 3. ستظهر لك قائمة منسدلة، اختر منها 'حظر الرقم' أو 'Block/Report Spam'. 4. قم بتأكيد الحظر. لن تتلقى أي مكالمات أو رسائل من هذا الرقم بعد الآن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خاصية 'الاتصال عبر الواي فاي' (VoWiFi)؟ الإرسال ضعيف في غرفتي.",
+    "output": "تفعيل هذه الخاصية سيحل مشكلة التغطية لديك تماماً. 1. اذهب إلى 'الإعدادات' في هاتفك. 2. اختر 'الشبكة والإنترنت' أو 'الاتصالات' (Connections). 3. ابحث عن خيار 'الاتصال عبر Wi-Fi' (Wi-Fi Calling) وقم بتفعيله. 4. قد يطلب منك إدخال عنوان الطوارئ الخاص بك. بعد إتمام ذلك، ستمر مكالماتك عبر شبكة الواي فاي بجودة عالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أعرف إن كان جهازي يدعم الشريحة الإلكترونية (eSIM) أم لا؟",
+    "output": "للتحقق من دعم هاتفك للـ eSIM: 1. افتح لوحة الاتصال في هاتفك. 2. اكتب الرمز *#06# (نجمة شباك صفر ستة شباك). 3. ستظهر لك شاشة بها معلومات الجهاز. إذا رأيت رقم تسلسلي يحمل اسم 'EID' (وهو رقم طويل جداً)، فهذا يعني أن هاتفك يدعم الشريحة الإلكترونية بالتأكيد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I forgot my account PIN and I need to authenticate with you. How do I reset it?",
+    "output": "No worries, we can securely reset your PIN using your device. 1. Open our mobile app and tap 'Log In'. 2. Enter your phone number and tap 'Forgot PIN'. 3. The system will send a one-time authorization code via SMS to your phone. 4. Enter that code into the app, and you will be prompted to create a brand new 4-digit PIN. Once done, let me know what it is so we can proceed.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا يجب تفعيل ميزة التوجيه بالبث المتعدد (IGMP Snooping) عند تركيب أنظمة كاميرات المراقبة الشبكية الكبيرة؟",
+    "output": "إذا كانت الكاميرات ترسل فيديو عبر البث المتعدد (Multicast) إلى عدة شاشات، فإن محول الشبكة العادي سيتعامل معها كرسائل بث عامة (Broadcast) ويغرق جميع المنافذ بالفيديو الثقيل، مما يشل الأجهزة الأخرى. ميزة IGMP Snooping تجعل المحول يراقب حركة المرور بذكاء ليرسل فيديو الكاميرات فقط للمنافذ المتصلة بالشاشات التي طلبت المشاهدة، ويحمي باقي الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is Network Slicing in 5G standalone networks?",
+    "output": "Network slicing allows operators to divide a single physical 5G network into multiple isolated virtual networks. Each slice can be customized with different speeds, latency, and security settings. For example, one slice can be dedicated to autonomous vehicles requiring ultra-low latency, while another handles millions of low-bandwidth smart city sensors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو بروتوكول الشجرة الممتدة (Spanning Tree Protocol) في المحولات (Switches)؟",
+    "output": "بروتوكول STP يمنع حدوث 'حلقات البث' (Broadcast Loops) المدمرة في الشبكات المحلية. عندما يتم توصيل محولات الشبكة ببعضها بأكثر من كابل لتوفير مسارات بديلة، يقوم STP باكتشاف هذه الحلقات ويقوم برمجياً بتعطيل أحد الكابلات. وإذا انقطع الكابل الرئيسي، يقوم البروتوكول بتفعيل الكابل المعطل تلقائياً لإعادة الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que la vectorisation (Vectoring) sur les lignes VDSL2 ?",
+    "output": "Le vectoring est une technologie d'annulation de bruit pour les fils de cuivre. Lorsque plusieurs lignes VDSL sont regroupees dans le meme cable, elles creent des interferences electromagnetiques (diaphonie) qui ralentissent le debit. Le vectoring calcule et injecte un signal anti-bruit en temps reel, ce qui permet d'atteindre des vitesses de 100 Mbps meme sur de longs cables en cuivre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do some Wi-Fi 5 GHz channels have DFS (Dynamic Frequency Selection) labels?",
+    "output": "DFS channels share the same radio frequencies as military and weather radar systems. By law, consumer Wi-Fi routers can use these channels, but they must constantly listen for radar pulses. If the router detects a nearby radar, it must immediately stop transmitting and switch your Wi-Fi network to a different channel to prevent interference with critical systems.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تعمل تقنية تجميع الحوامل (Carrier Aggregation) في شبكات الجيل الرابع 4G LTE؟",
+    "output": "تجميع الحوامل يشبه دمج عدة طرق سريعة ضيقة لإنشاء طريق سريع واسع. يتيح للهاتف المحمول الاتصال بنطاقات ترددية مختلفة من برج الاتصال (مثل نطاق 1800 ميجاهرتز و 2100 ميجاهرتز) وتنزيل البيانات منها جميعاً في نفس الوقت، مما يضاعف سرعة الإنترنت بشكل هائل مقارنة باستخدام تردد واحد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la difference entre un OLT et un ONT dans un reseau fibre optique GPON ?",
+    "output": "L'OLT (Optical Line Terminal) est l'equipement maitre situe dans le central telephonique de l'operateur. Il diffuse le signal lumineux vers de multiples abonnes. L'ONT (Optical Network Terminal) est le petit boitier installe chez vous. Il recoit la lumiere, la convertit en signal electrique Ethernet pour votre routeur domestique, et envoie vos donnees vers l'OLT.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between TCP and UDP transport protocols?",
+    "output": "TCP is a reliable, connection-oriented protocol that guarantees delivery by requiring the receiver to acknowledge every packet, making it ideal for web browsing and file transfers. UDP is a connectionless protocol that sends packets as fast as possible without waiting for acknowledgments. If a UDP packet is lost, it is never resent, which is perfect for real-time video calls and online gaming where speed matters more than perfection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي هجمات انتحال ARP (ARP Spoofing) في الشبكات المحلية؟",
+    "output": "يستخدم بروتوكول ARP لربط عناوين IP بعناوين MAC المادية. في هذا الهجوم، يرسل المخترق رسائل مزيفة إلى أجهزة الشبكة يدعي فيها أن جهاز الكمبيوتر الخاص به هو الموجه (Router) الرئيسي. هذا يخدع الأجهزة ويجعلها ترسل جميع بياناتها وتصفحها إلى جهاز المخترق بدلاً من الإنترنت، مما يسمح له بالتجسس على حركة المرور (Man-in-the-Middle).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment le protocole QUIC (HTTP/3) ameliore-t-il la navigation web ?",
+    "output": "Contrairement a HTTP/2 qui utilise TCP, QUIC est base sur UDP. Il reduit drastiquement le temps de latence en combinant la negociation de la connexion et du chiffrement TLS en une seule etape. De plus, si vous passez du Wi-Fi a la 4G, QUIC maintient la connexion active grace a un identifiant unique, evitant ainsi les coupures de telechargement lors des transitions de reseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does a Subnet Mask (like 255.255.255.0) actually do?",
+    "output": "A subnet mask is a filter that helps your computer determine which part of an IP address represents the network and which part represents a specific device. It allows your computer to know immediately if the destination IP is on the same local network (which it can reach directly) or on a different network (which must be sent through the default gateway router).",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يجب تفعيل علامات DSCP (Quality of Service) لمكالمات بروتوكول الإنترنت (VoIP)؟",
+    "output": "مكالمات الصوت حساسة جداً للتأخير وفقدان الحزم. علامة DSCP هي ختم أولوية يُضاف إلى حزم البيانات الصوتية. عندما تصل هذه الحزم إلى موجه شبكة مزدحم يحمل أيضاً بيانات تحميل ملفات ثقيلة، يرى الموجه علامة DSCP ويقوم بتمرير الحزم الصوتية فوراً قبل أي بيانات أخرى، مما يمنع تقطيع الصوت أثناء المكالمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le mode Bridge sur un modem/routeur fourni par le FAI ?",
+    "output": "Le mode Bridge desactive completement les fonctions de routage, de pare-feu et de Wi-Fi de la box de l'operateur. L'appareil devient un simple pont qui convertit le signal (fibre ou cable) et transmet l'adresse IP publique externe directement a votre propre routeur personnel, evitant ainsi les problemes de double NAT et vous donnant un controle total sur votre reseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between an Active and Passive RFID tag?",
+    "output": "Passive RFID tags have no internal power source; they absorb radio energy emitted by the scanner to power their chip and bounce a signal back, which limits their range to a few feet. Active RFID tags contain a built-in battery and actively broadcast their ID signal, allowing them to be read from hundreds of feet away, useful for tracking vehicles or shipping containers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يعمل الانعكاس الداخلي الكلي (Total Internal Reflection) في الألياف الضوئية؟",
+    "output": "الألياف الضوئية مكونة من قلب زجاجي نقي جداً محاط بطبقة زجاجية خارجية ذات معامل انكسار أقل. عندما يتم حقن نبضة ليزر داخل القلب الزاوية المناسبة، بدلاً من أن يخترق الضوء الزجاج ويخرج، فإنه ينعكس بالكامل عن الطبقة الخارجية مثل المرآة. هذا الانعكاس المتكرر يسمح للضوء بالسفر لمسافات شاسعة عبر الانحناءات دون أن يتسرب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A quoi sert le protocole SNMP (Simple Network Management Protocol) ?",
+    "output": "Le SNMP est utilise par les administrateurs pour surveiller la sante de centaines d'equipements reseau (routeurs, serveurs, onduleurs) depuis un seul ecran. Les equipements envoient des alertes (traps) au serveur central s'ils detectent une anomalie, comme une temperature de processeur trop elevee, un port deconnecte ou une utilisation de bande passante depassant un seuil critique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What causes 'Bufferbloat' and how does it affect online gaming?",
+    "output": "Bufferbloat happens when a router's memory buffers are too large and lack smart queue management. If someone on your network starts a massive file upload, the router queues hundreds of data packets in its buffer. Your tiny gaming packets get stuck at the end of this long line, causing your in-game ping to skyrocket wildly even if you have a fast internet connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين قنوات البث العادية وإطارات الإرشاد (Beacon Frames) في الواي فاي؟",
+    "output": "إطارات الإرشاد هي رسائل بث مستمرة (حوالي 10 مرات في الثانية) يرسلها الموجه اللاسلكي ليعلن عن وجوده واسم شبكته (SSID) ومعايير التشفير والسرعات المدعومة. بدون هذه الإطارات، لن تظهر الشبكة في قائمة الواي فاي على هاتفك. الأجهزة تستمع لهذه الإطارات لتقرر ما إذا كانت الشبكة مناسبة للاتصال بها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les adresses MAC ont-elles 48 bits et comment sont-elles structurees ?",
+    "output": "Une adresse MAC (ex: 00:1A:2B:3C:4D:5E) est l'identifiant physique unique d'une carte reseau. Les 24 premiers bits constituent l'OUI (Organizationally Unique Identifier), qui identifie le fabricant officiel du materiel (comme Apple ou Cisco). Les 24 derniers bits sont assignes par le fabricant pour garantir que deux cartes reseau dans le monde n'aient jamais la meme adresse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is WebRTC and why is it used for browser-based video calls?",
+    "output": "Web Real-Time Communication (WebRTC) is an open-source protocol built directly into modern web browsers. It allows audio, video, and data to be transferred peer-to-peer directly between two users' browsers without requiring any plugins, software downloads, or routing the heavy video streams through a centralized server.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يختلف تسليم المكالمات (Handover) بين أبراج 4G وتجوال الواي فاي؟",
+    "output": "في شبكات 4G، يتم التحكم في تسليم المكالمة من قبل البرج نفسه؛ حيث يقوم البرج بقياس قوة إشارتك ويسلم اتصالك بسلاسة إلى البرج التالي دون انقطاع الصوت. في شبكات الواي فاي العادية، الهاتف هو من يقرر متى يقطع الاتصال بالمودم الأول للبحث عن مودم ثانٍ، مما يسبب انقطاعاً ملحوظاً، إلا إذا كانت الشبكة تدعم بروتوكولات التجوال السريع (802.11r).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le protocole PPPoE et pourquoi les fournisseurs fibre l'utilisent-ils encore ?",
+    "output": "Le Point-to-Point Protocol over Ethernet (PPPoE) necessite un nom d'utilisateur et un mot de passe pour etablir la connexion internet. Bien qu'il ajoute un leger overhead, beaucoup de FAI continuent de l'utiliser car il s'integre parfaitement a leurs anciens systemes de facturation RADIUS, facilitant le controle d'acces, l'attribution d'IP et le bridage de vitesse par abonne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the function of the Core Network (EPC/5GC) compared to the Radio Access Network (RAN)?",
+    "output": "The Radio Access Network (RAN) consists of the cell towers and antennas that communicate wirelessly with your phone. The Core Network (EPC in 4G, 5GC in 5G) is the brain located in data centers. It handles subscriber authentication, connects your data to the internet, routes voice calls to other networks, and tracks your billing data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو تشتت الإشارة (Dispersion) في الألياف الضوئية لمسافات طويلة؟",
+    "output": "التشتت يحدث عندما تسافر نبضة ضوئية مسافة طويلة فتتسع وتفقد شكلها الحاد. نظراً لأن الضوء يتكون من أطوال موجية مختلفة، فإن بعضها يسافر أسرع من الآخر قليلاً. على مسافات تتجاوز 80 كيلومتراً، تتداخل هذه النبضات المتسعة مع بعضها البعض، مما يجعل جهاز الاستقبال غير قادر على قراءة البيانات (0 أو 1)، لذلك يتم استخدام ألياف تعويض التشتت لحل هذه المشكلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment l'encapsulation GRE (Generic Routing Encapsulation) fonctionne-t-elle pour les tunnels VPN ?",
+    "output": "Le protocole GRE prend un paquet de donnees (par exemple, un paquet multicast interne qui ne peut normalement pas traverser Internet) et l'enveloppe entierement dans un nouveau paquet IP standard. Il cree ainsi un tunnel virtuel entre deux routeurs distants. Cependant, GRE ne chiffre pas les donnees par defaut, c'est pourquoi il est presque toujours combine avec IPsec pour la securite.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is an IPsec tunnel split into Phase 1 (IKE) and Phase 2 (IPsec)?",
+    "output": "Phase 1 creates a secure, encrypted management channel between two routers using extremely complex and slow cryptography to safely exchange secret keys. Once this secure channel is established, Phase 2 uses it to quickly negotiate the faster, lighter encryption algorithms that will be used to encrypt the actual massive flow of user data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يعمل هجوم KRACK على بروتوكول WPA2 للواي فاي؟",
+    "output": "هجوم إعادة التثبيت الرئيسي (KRACK) يستغل ثغرة في 'المصافحة الرباعية' (4-Way Handshake) التي تتم عند اتصال هاتفك بالشبكة. يقوم المخترق باعتراض عملية المصافحة وإجبار هاتفك على إعادة استخدام مفتاح تشفير قديم بدلاً من إنشاء مفتاح جديد. هذا يسمح للمخترق بفك تشفير جزء من البيانات المرسلة وسرقة كلمات المرور غير المشفرة، وتم حله بتحديثات الأمان لاحقاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que la gigue (Jitter) et pourquoi est-elle pire qu'un ping eleve ?",
+    "output": "Le ping est le temps moyen d'aller-retour d'un paquet. La gigue est la variation de ce temps. Si votre ping est stable a 150ms, les logiciels de voix et de jeux peuvent s'adapter et predire le delai. Mais si votre ping saute constamment entre 20ms et 200ms (haute gigue), les paquets arrivent dans le desordre, provoquant des voix robotiques et un fort lag saccade.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the purpose of DHCP Option 82 in ISP networks?",
+    "output": "DHCP Option 82 is inserted by the ISP's local switch when a customer's router requests an IP address. It includes physical information, such as the exact switch port the customer is plugged into. The central DHCP server uses this physical port information to assign the correct static IP address or enforce specific speed profiles based on that specific apartment's subscription.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي شبكات المنطقة الشخصية (PAN) وكيف تختلف عن LAN؟",
+    "output": "الشبكة المحلية (LAN) تغطي مساحة مبنى أو مكتب وتستخدم كابلات إيثرنت أو واي فاي لربط أجهزة الكمبيوتر بالإنترنت. أما شبكة المنطقة الشخصية (PAN)، فهي تغطي مساحة صغيرة جداً حول شخص واحد (بضعة أمتار)، وتستخدم تقنيات مثل بلوتوث للاتصال المباشر بين الأجهزة الشخصية، مثل ربط ساعة ذكية بهاتف محمول أو توصيل سماعات رأس لاسلكية.",
+    "lang": "ar"
+  }
+]

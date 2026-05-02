@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I'm setting up a small business network. Should I use a 'VLAN' (Virtual Local Area Network)?",
+    "output": "Yes, VLANs are essential for business security. They allow you to segment your network—for example, keeping your accounting data, guest Wi-Fi, and security cameras on separate virtual networks. This prevents a visitor on your guest Wi-Fi from accessing your private company servers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خاصية 'التحكم الأبوي' في راوتر منزلي؟",
+    "output": "ادخل إلى صفحة إعدادات الراوتر، ابحث عن قسم 'Parental Controls'. يمكنك تحديد أجهزة أطفالك عبر عنوان الـ MAC، ثم وضع جدول زمني لإيقاف الإنترنت تلقائياً في أوقات النوم أو حظر مواقع معينة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne la technologie 'Li-Fi' par rapport au Wi-Fi ?",
+    "output": "Le Li-Fi (Light Fidelity) utilise les ondes lumineuses des ampoules LED pour transmettre des données au lieu des ondes radio du Wi-Fi. C'est beaucoup plus rapide et sécurisé (car la lumière ne traverse pas les murs), mais cela nécessite une ligne de vue directe entre l'ampoule et l'appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'BGP Hijacking' and why is it a major security threat?",
+    "output": "BGP Hijacking occurs when an attacker (or a misconfigured ISP) falsely claims to own a range of IP addresses. This reroutes internet traffic to the wrong destination, allowing attackers to intercept data, perform man-in-the-middle attacks, or cause massive outages.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تحسين جودة 'الألعاب السحابية' (Cloud Gaming).",
+    "output": "للحصول على أفضل تجربة، استخدم كابل Ethernet بدلاً من الواي فاي، وتأكد من استخدام تردد 5GHz إذا كنت مضطراً للواي فاي. قم بتفعيل 'Game Mode' في الراوتر لتقليل الـ Jitter، وتأكد من إغلاق أي برامج تحميل في الخلفية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre 'TCP' et 'UDP' ?",
+    "output": "Le TCP est un protocole 'fiable' qui vérifie que chaque paquet est bien arrivé (idéal pour le web et les emails). L'UDP est plus rapide car il envoie les données sans vérification (idéal pour le streaming vidéo et les jeux en ligne où la vitesse prime sur la perfection).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I setup 'Dynamic DNS' (DDNS) and why would I need it?",
+    "output": "DDNS gives your home network a permanent web address (like home.net) even if your ISP changes your IP address. You need it if you want to access your home security cameras, VPN, or media server from outside your house reliably.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'STP' (Spanning Tree Protocol) في المحولات (Switches)؟",
+    "output": "هو بروتوكول يمنع حدوث 'حلقات' (Loops) في الشبكة عند توصيل المحولات ببعضها بأكثر من كابل. يقوم STP بتعطيل المسارات الزائدة تلقائياً ويقوم بتفعيلها فقط في حال تعطل المسار الأساسي لضمان استمرارية الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment diagnostiquer une 'collision de paquets' sur un réseau Ethernet ?",
+    "output": "Sur les réseaux modernes avec des switchs, les collisions sont rares car chaque port est un domaine de collision séparé. Si vous en voyez, vérifiez si un appareil est en mode 'Half-Duplex' au lieu de 'Full-Duplex' ou si un câble est défectueux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dark Fiber' and who typically uses it?",
+    "output": "Dark Fiber refers to installed fiber optic cables that are currently unused ('unlit'). Large enterprises or ISPs lease this 'dark' infrastructure to gain total control over their network equipment and bandwidth without relying on a provider's active service.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل ميزة 'VoWi-Fi' في هاتفي؟",
+    "output": "اذهب إلى إعدادات الاتصال > شبكات الجوال، وابحث عن 'Wi-Fi Calling' أو 'اتصال الواي فاي'. فعل الخيار لتتمكن من إجراء مكالمات صوتية نقية عبر شبكة الواي فاي المنزلية في حال كان إرسال الجوال ضعيفاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la fonction d'un 'Reverse Proxy' ?",
+    "output": "Un Reverse Proxy se place devant un serveur web et gère les requêtes des clients. Il améliore la sécurité, gère le chiffrement SSL, et peut servir de cache pour accélérer le chargement des pages pour les visiteurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix the 'DNS Server Not Responding' error on Windows?",
+    "output": "1. Restart your router. 2. Run ipconfig /flushdns in Command Prompt. 3. Manually set your DNS to 8.8.8.8 (Google) or 1.1.1.1 (Cloudflare) in your Network Adapter settings to bypass your ISP's potentially faulty DNS.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'تثبيت التردد' (Band Locking) في راوترات الـ 5G؟",
+    "output": "هي ميزة تتيح لك إجبار الراوتر على الاتصال بتردد معين (مثل N41 أو N78) بدلاً من التنقل التلقائي. هذا مفيد جداً إذا كان هناك تردد سريع ولكن إشارته أضعف قليلاً، مما يضمن لك ثبات السرعة العالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'VPN' directement sur mon routeur ?",
+    "output": "Oui, si votre routeur supporte les clients VPN (comme OpenVPN ou WireGuard). Cela permet de protéger automatiquement tous les appareils de votre maison (Smart TV, consoles, etc.) sans avoir à installer d'application sur chaque appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' and how is it different from 'Bandwidth'?",
+    "output": "Bandwidth is how much data can be sent at once (the width of the pipe), while Latency is how fast a single piece of data travels (the speed of the flow). For gaming, low latency is more important than high bandwidth.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية منع الجيران من 'اختراق' شبكتي حتى لو عرفوا كلمة السر.",
+    "output": "يمكنك تفعيل 'تصفية العناوين الفيزيائية' (MAC Address Filtering). من إعدادات الراوتر، أضف عناوين الـ MAC الخاصة بأجهزتك فقط إلى القائمة المسموح بها؛ عندها لن يتمكن أي جهاز غريب من الاتصال حتى لو ملك كلمة السر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne le 'PoE' (Power over Ethernet) ?",
+    "output": "Le PoE permet de faire passer l'alimentation électrique et les données dans un seul câble Ethernet. C'est idéal pour installer des caméras IP ou des bornes Wi-Fi au plafond sans avoir besoin d'une prise de courant à proximité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check if my 'Cat6' cable is actually performing at Gigabit speeds?",
+    "output": "Check the 'Network and Sharing Center' in Windows; it should show a connection speed of '1.0 Gbps'. You can also perform a file transfer between two PCs on your network; if it peaks at ~113 MB/s, you are getting full Gigabit performance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Gateway' وكيف أجده؟",
+    "output": "البوابة الافتراضية هي عنوان الراوتر الذي يربط شبكتك بالإنترنت. يمكنك إيجاده بكتابة ipconfig في شاشة الأوامر (CMD)؛ العنوان الموجود بجانب 'Default Gateway' (غالباً 192.168.1.1) هو المطلوب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm setting up a small home network with multiple floors. Should I use 'Powerline' (PLC) adapters or a 'MoCA' setup?",
+    "output": "If your home has coaxial (cable TV) wiring, MoCA is far superior. It offers near-Gigabit speeds and much lower latency than Powerline, which is susceptible to electrical noise from appliances. MoCA effectively turns your existing cable outlets into high-speed Ethernet ports.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ 'Hub' والـ 'Switch' في الشبكات القديمة؟",
+    "output": "الـ Hub يقوم بإرسال البيانات لكل الأجهزة المتصلة به في نفس الوقت، مما يسبب بطئاً وتصادماً للبيانات. أما الـ Switch فهو 'ذكي'، حيث يرسل البيانات فقط للجهاز المقصود، مما يحسن السرعة والأمان بشكل كبير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer un 'DMZ' (Demilitarized Zone) pour ma console de jeux ?",
+    "output": "Identifiez l'adresse IP de votre console, puis dans les paramètres de votre routeur, entrez cette IP dans la section DMZ. Cela expose la console directement à Internet, éliminant tout problème de NAT, mais ne le faites jamais pour un PC car c'est un risque de sécurité majeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Anycast' routing and how does it benefit DNS services like Cloudflare?",
+    "output": "Anycast allows multiple globally distributed servers to share the same IP address. When you make a request, the network automatically routes you to the geographically closest server, reducing latency and providing built-in DDoS protection by spreading traffic across nodes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تحويل شريحة الجوال العادية إلى 'eSIM'؟",
+    "output": "يمكنك ذلك عبر تطبيق مشغل الخدمة الخاص بك؛ اختر 'تبديل الشريحة إلى eSIM'، وبعد دفع الرسوم (إن وجدت)، سيظهر لك رمز QR. قم بمسحه من إعدادات الهاتف 'إضافة خطة خلوية' وسيتم تفعيل الرقم فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre le 'Chiffrement de bout en bout' et le chiffrement standard ?",
+    "output": "Le chiffrement standard protège les données entre vous et le serveur. Le chiffrement de bout en bout garantit que seuls l'expéditeur et le destinataire peuvent lire les messages; même l'entreprise qui fournit le service (comme WhatsApp) ne peut pas y accéder.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I use 'Quality of Service' (QoS) to stop my sister's Netflix from lagging my Valorant game?",
+    "output": "Log into your router, find 'QoS' settings, and set your PC's MAC address or the 'Gaming' traffic category to 'Highest Priority'. Set 'Video Streaming' to 'Normal' or 'Low'. This ensures gaming packets skip the line ahead of video data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'الرنين المتعدد' (Multi-Ring) في الهواتف الذكية؟",
+    "output": "هي ميزة تتيح لك ربط رقمك بعدة أجهزة (ساعة، تابلت، هاتف آخر) بحيث ترن جميعها في نفس الوقت عند استقبال مكالمة، ويمكنك الرد من أي جهاز منها باستخدام نفس الرقم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne le 'Carrier Aggregation' (4G+/5G+) ?",
+    "output": "C'est une technique qui permet à votre téléphone de combiner plusieurs bandes de fréquences simultanément (ex: 800MHz + 1800MHz) pour augmenter le débit total. C'est comme passer d'une route à une seule voie à une autoroute à plusieurs voies.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Deep Packet Inspection' (DPI) and how is it used for network security?",
+    "output": "DPI is a method of filtering that examines not just the header but the actual data content of a packet. It allows firewalls to block specific malware, detect prohibited protocols, or prevent sensitive data leaks by 'looking inside' the traffic in real-time.",
+    "lang": "en"
+  }
+]

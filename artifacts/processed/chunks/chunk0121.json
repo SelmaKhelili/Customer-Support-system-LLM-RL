@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Is it better to leave the router on the floor or a shelf?",
+    "output": "Always place it on an elevated shelf! Wi-Fi signals broadcast downwards and outwards. Placing it on the floor means half your signal is being absorbed by the ground or blocked by furniture legs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my game have high 'latency'?",
+    "output": "Latency, or ping, is the time it takes for data to travel from your console to the game server. High latency is often caused by using Wi-Fi instead of an Ethernet cable, or connecting to a game server in a different country.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does IPv6 mean for my home network?",
+    "output": "IPv6 is the newest internet addressing system. It provides a practically infinite number of IP addresses, improving routing efficiency and reducing the need for NAT. Our network fully supports IPv6 for future-proof connectivity.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My kids are staying up late. Can I turn off their Wi-Fi?",
+    "output": "Absolutely! Our mobile app includes Parental Controls. You can select your children's devices and set a schedule to automatically pause their internet access at bedtime without affecting your own devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does the 'LAN' light on the router mean?",
+    "output": "The LAN (Local Area Network) light indicates that a device is physically connected to one of the yellow ports on the back of the router using an Ethernet cable. If it's blinking, data is actively transferring.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is an unmanaged switch okay for home use?",
+    "output": "Yes, an unmanaged switch is perfect for a home. It's essentially a power strip for the internet. Just plug one cable from your router into the switch, and you instantly get more ports for your TVs and consoles.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my upload speed important?",
+    "output": "Upload speed dictates how fast you can send data out to the internet. It's crucial for crisp Zoom video calls, uploading large files to the cloud, live streaming to Twitch, or backing up photos from your phone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I install the router in a metal cabinet?",
+    "output": "We strongly advise against it. Metal completely blocks radio waves. Placing your router in a metal cabinet or a structured wiring box will severely degrade your Wi-Fi range. It needs to be in open air.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is a 'dynamic IP'?",
+    "output": "A dynamic IP address means your internet address changes periodically. This is standard for residential connections as it helps us manage our network efficiently. It will not affect your normal browsing or streaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My Wi-Fi analyzer shows I'm on a 'crowded channel'.",
+    "output": "If many neighbors are using the same Wi-Fi channel, it causes interference. You can log into your router settings and change the channel selection from 'Auto' to a specific, less crowded channel (like 1, 6, or 11 for 2.4GHz).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do I need a static IP for gaming?",
+    "output": "No, a static IP is not required for gaming. It is only necessary if you are hosting complex web servers from your home. Standard port forwarding on a dynamic IP works perfectly for all modern gaming consoles.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my connection fail when I connect to a VPN?",
+    "output": "Some work VPNs require strict firewall permissions. If you cannot connect, try lowering the firewall setting in your router from 'High' to 'Medium' or 'Low', which usually allows IPSec and PPTP traffic to pass freely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can a power outage damage my router?",
+    "output": "When power is restored, power surges can sometimes fry electronic components. We highly recommend plugging your router and ONT into a surge protector or a UPS (battery backup) to prevent hardware damage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I factory reset my router?",
+    "output": "To reset the router to its original factory settings, locate the small pinhole on the back labeled 'Reset'. Use a paperclip to press and hold the button inside for 10 seconds until the lights flash.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Will a Wi-Fi extender slow down my speed?",
+    "output": "Traditional Wi-Fi extenders cut your bandwidth in half because they use the same radio to listen and broadcast simultaneously. A Mesh system is a much better alternative as it has dedicated backhaul radios.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my 2.4GHz Wi-Fi slower than 5GHz?",
+    "output": "The 2.4GHz band is an older technology that is highly congested and has a lower maximum speed limit by design. However, it excels at traveling through thick walls, whereas 5GHz is faster but has a shorter range.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does DNS do?",
+    "output": "DNS (Domain Name System) is the phonebook of the internet. It translates human-friendly names like 'google.com' into the IP addresses computers use. Changing to a faster DNS server can sometimes speed up web browsing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I replace the fiber cable myself?",
+    "output": "The indoor fiber patch cord can be replaced if you buy the correct one (usually SC/APC). However, we advise against it as the ends are highly sensitive to dust and scratches. It's safer to let a technician handle it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is 100Mbps enough for a family of four?",
+    "output": "100Mbps is enough for basic browsing and one or two HD streams. However, if multiple people are streaming 4K video, downloading large games, and taking video calls simultaneously, you would benefit from a 500Mbps or Gigabit plan.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My laptop keeps disconnecting from Wi-Fi but my phone is fine.",
+    "output": "If only one device is struggling, the issue is likely with that device. Try updating your laptop's Wi-Fi adapter drivers, or go into your network settings and click 'Forget this network' and reconnect.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is port forwarding?",
+    "output": "Port forwarding is a router setting that opens a direct pathway from the internet to a specific device inside your home. It's often used to allow outside friends to join a game server you are hosting locally.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does the router feel warm to the touch?",
+    "output": "It is completely normal for routers to feel warm. They have powerful processors inside managing thousands of data packets per second. Just ensure it is not covered by objects so the vents can release the heat.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I check my data usage?",
+    "output": "If your plan has a data cap, you can monitor your monthly usage by logging into your account portal on our website or by using our official mobile app, which updates your consumption daily.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between CAT5e and CAT6?",
+    "output": "CAT5e supports speeds up to 1 Gigabit over 100 meters. CAT6 has better shielding and supports up to 10 Gigabits over shorter distances. For a modern home network, CAT6 is the recommended standard.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use two routers in the same house?",
+    "output": "Yes, but you must configure the second router as an 'Access Point'. If you just plug it in normally, it will create a 'Double NAT' scenario, causing conflicts, slow speeds, and strict NAT types for gaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my internet drop when the home phone rings?",
+    "output": "If you are on an older DSL line, this means your ADSL microfilter is missing or broken. The phone signal is interfering with the DSL signal. Replacing the small filter on your wall jack will solve this instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I stop my neighbors from guessing my Wi-Fi password?",
+    "output": "Ensure you are using WPA3 encryption if available, and create a strong password using a mix of letters, numbers, and symbols. Avoid using phone numbers or simple words, and disable WPS if you don't use it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does a 'Strict NAT' mean on Xbox?",
+    "output": "A Strict NAT means your router's firewall is blocking the ports Xbox needs to connect to other players. Enabling UPnP in your router settings usually fixes this and changes it to an 'Open NAT'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use my router as a NAS (Network Attached Storage)?",
+    "output": "Many of our advanced routers have a USB port. You can plug in an external hard drive and configure it in the router settings to share files or stream movies to all devices on your local network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my Wi-Fi range suddenly so short?",
+    "output": "If the range dropped suddenly, an antenna inside the router may be damaged, or a new source of interference (like a new appliance or a neighbor's strong router) has appeared. Try rebooting and changing the Wi-Fi channel.",
+    "lang": "en"
+  }
+]

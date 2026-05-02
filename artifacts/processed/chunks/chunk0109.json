@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What happens when a router's CPU is overloaded?",
+    "output": "When the CPU hits 100% (often from processing heavy VPN encryption or QoS rules on gigabit speeds), it cannot process routing tables fast enough. Packets get dropped, your ping spikes dramatically, and your internet speed plummets.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is a buffer overflow in networking?",
+    "output": "If a hacker sends more data to a network application than its memory buffer was programmed to hold, the excess data overwrites adjacent memory. This can crash the system or, worse, allow the hacker to execute malicious code on the device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How does a DDoS attack take down a massive website?",
+    "output": "A Distributed Denial of Service attack uses thousands of hacked computers worldwide to simultaneously send garbage traffic to a single server. The server's internet pipe gets clogged, and its CPU maxes out trying to reply, blocking real users from accessing it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is a Botnet?",
+    "output": "A botnet is a network of thousands of infected devices (often cheap IoT cameras and routers with default passwords). A hacker controls them remotely and commands them to act as an army to perform DDoS attacks or mine cryptocurrency.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between Phishing and Spoofing?",
+    "output": "Phishing is psychological manipulation, like an email tricking you into clicking a fake login link. Spoofing is a technical trick, like forging an IP address or caller ID to make the system believe the traffic is coming from a trusted source.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is a Man-in-the-Middle (MitM) attack?",
+    "output": "In a MitM attack, a hacker secretly intercepts communications between you and a website (often on public Wi-Fi). You think you are talking to the bank, but you are talking to the hacker, who reads your password and then forwards it to the bank.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is DNS Spoofing (Cache Poisoning)?",
+    "output": "A hacker corrupts a local DNS server so that when you type 'paypal.com', the DNS server gives you the IP address of the hacker's fake replica site instead of the real PayPal site, allowing them to steal your credentials.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How does Cloudflare protect against DDoS?",
+    "output": "Cloudflare acts as a massive reverse proxy. Instead of users connecting directly to a website's server, they connect to Cloudflare's global network. Cloudflare's massive bandwidth absorbs the junk DDoS traffic and only forwards legitimate user requests to the real server.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is a CDN and why do websites use them?",
+    "output": "A Content Delivery Network copies website images and videos to servers all over the world. If you are in Tokyo, you download the video from a server in Tokyo, not the main server in New York. This reduces latency and speeds up load times.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My VPN was on, but a website still saw my real IP. What is a WebRTC leak?",
+    "output": "WebRTC is a browser feature for voice/video chats. It communicates directly with other peers and sometimes bypasses the VPN tunnel to find the fastest path, accidentally revealing your true ISP IP address to the website. You must disable it in browser settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is a Symmetric NAT and why do gamers hate it?",
+    "output": "Symmetric NAT maps a new external port for every single connection to a different external IP. If a gaming console tries to establish a peer-to-peer lobby, the ports constantly change, making it impossible for other players to connect to you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do I need Hairpin NAT (NAT Loopback) to view my own server?",
+    "output": "If you host a website at home and type your public IP while on your home Wi-Fi, the router gets confused by internal traffic trying to hit its external face. Hairpin NAT catches this and instantly loops the connection back inside to the server.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is Double NAT and why is it bad?",
+    "output": "Double NAT happens when you plug a router into another router. Your data gets translated twice. While web browsing works, port forwarding breaks completely, peer-to-peer gaming fails, and smart home remote access becomes unreliable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can putting a splitter on my Coax cable slow down my internet?",
+    "output": "Yes. Every time you split a coaxial cable to feed a TV and a modem, the signal strength drops by half (-3.5 dB). Too many splitters will degrade the signal so much that the modem will suffer packet loss and disconnects.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is DOCSIS 3.1?",
+    "output": "It is the standard that allows cable companies to provide Gigabit speeds over old copper TV lines. It uses advanced modulation techniques (OFDM) to cram vastly more data into the existing coaxial frequency spectrum.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why did old ADSL need microfilters on the phones?",
+    "output": "ADSL transmitted internet data on the same copper line as your voice, just at higher, inaudible frequencies. The microfilter blocked those high frequencies from reaching the telephone handset; otherwise, you would hear a loud, screeching static noise during calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does the ONT box do for my fiber internet?",
+    "output": "Your router doesn't understand light pulses. The Optical Network Terminal (ONT) takes the fiber optic light signal from the street and translates it into an electrical Ethernet signal that your personal router can plug into.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why shouldn't I bend my fiber optic cable sharply?",
+    "output": "Fiber cables contain a microscopic glass core. If bent past its 'minimum bend radius', the light pulses escape the glass cladding causing signal loss. If bent too hard, the glass simply snaps, destroying the cable permanently.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is an SFP port on a network switch?",
+    "output": "Small Form-factor Pluggable (SFP) ports are empty slots. Instead of a fixed copper port, you can slide in different modules depending on your needs, such as a module for a 10 Gigabit fiber line or a module for a standard copper ethernet line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between RJ45 and RJ11 connectors?",
+    "output": "RJ45 is the wide, 8-pin connector used for Ethernet network cables. RJ11 is the narrower, 4-pin connector used for traditional landline telephones and DSL modems. You should never force an RJ11 into an RJ45 port.",
+    "lang": "en"
+  },
+  {
+    "instruction": "When did we stop using Ethernet Crossover cables?",
+    "output": "In the past, connecting two PCs directly required a crossover cable to swap the transmit and receive pins. Today, all modern Gigabit network cards feature Auto-MDIX, which digitally detects the connection and crosses the pins internally, making crossover cables obsolete.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is Auto-MDIX?",
+    "output": "Automatic Medium-Dependent Interface Crossover is a technology on modern network ports. It senses whether a straight-through or crossover cable is plugged in, and automatically configures the transmit and receive pins to match, preventing wiring errors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between Half-Duplex and Full-Duplex?",
+    "output": "Half-duplex is like a walkie-talkie; only one device can transmit at a time, or the data collides. Full-duplex is like a telephone; devices can transmit and receive simultaneously. All modern Ethernet is full-duplex, while Wi-Fi is strictly half-duplex.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How does Wake-on-LAN (WoL) work?",
+    "output": "Even when a PC is 'off', its network card stays slightly powered. If you send a specific 'Magic Packet' containing the PC's MAC address over the network, the card recognizes it and sends a hardware signal to the motherboard to turn the computer on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does the fiber optic cable emit radiation like a cell tower?",
+    "output": "Not at all. Fiber optics use infrared light contained within a glass core. There are no radio frequency (RF) emissions from the cable itself. It is essentially just a very long, very fast flashlight beam inside a straw.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I found a 'Console' port on the back of my router. Can I plug my TV into it?",
+    "output": "No, that port is for low-level system management. It uses a serial protocol to allow technicians to talk to the router's brain if the software crashes. Plugging a TV or computer into it won't give you a picture or internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my WiFi speed drop when I sit near my big saltwater fish tank?",
+    "output": "Water is extremely effective at absorbing 2.4GHz and 5GHz radio waves. Saltwater is even more conductive, making it a 'liquid wall' for your signal. Your fish are essentially swimming in a WiFi-blocking shield.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use the fiber optic light to see if the cable is working?",
+    "output": "NEVER look directly into a fiber optic cable or port. The laser used is infrared, meaning it is invisible to the human eye, but it is powerful enough to cause permanent retinal burns before you even realize you're looking at it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my router have two different 'MAC' addresses on the sticker?",
+    "output": "One is for the physical WAN port (the internet coming in), and the other is for the LAN/WiFi bridge. This allows the router to keep its 'outside' identity separate from its 'inside' identity for security and routing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تمديد سلك الفايبر تحت السجادة؟",
+    "output": "لا ينصح بذلك أبداً. كابل الألياف البصرية حساس جداً للضغط. إذا مر شخص فوق السجادة أو وضعت قطعة أثاث عليها، فقد ينكسر الزجاج الداخلي للسلك، مما يتسبب في انقطاع الخدمة فوراً.",
+    "lang": "ar"
+  }
+]

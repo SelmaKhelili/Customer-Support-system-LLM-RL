@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi la 'Maintenance Cognitive' des employés ?",
+    "output": "Ce sont des pauses obligatoires suggérées par une IA qui détecte votre fatigue mentale. En 2026, c'est la logistique de la 'Durabilité Humaine' : on traite le cerveau du travailleur avec le même soin qu'une machine précieuse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Gig-Security' in 2026?",
+    "output": "Portable benefits (health insurance, pension) that follow a freelancer regardless of which platform they work for. It’s the logistics of 'Social Protection' for the modern, flexible workforce in the digital age.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يعمل 'نظام الاقتراحات الذكي' في المصانع الجزائرية؟",
+    "output": "يسمح للعامل في خط الإنتاج بإرسال فكرة تحسين عبر صوته، فتقوم الـ IA بتحليلها وتقدير تكلفتها فوراً. في 2026، هي 'لوجستية الابتكار القاعدي'؛ حيث يشارك الجميع في تطوير شركتهم بذكاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Sièges Sociaux' deviennent-ils des 'Hubs de Rencontre' ?",
+    "output": "Parce qu'on n'y va plus pour travailler (on le fait chez soi), mais pour se voir et créer du lien. En 2026, la logistique immobilière pro change : moins de bureaux individuels, plus de cafés et d'espaces créatifs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Synthetic Data' for business testing?",
+    "output": "AI-generated customer data that looks real but isn't, allowing companies to test products without using real private info. In 2026, it’s the logistics of 'Privacy-Safe Innovation'—testing the future without risking the present.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبح 'التدريب المستمر' جزءاً من الراتب في 2026؟",
+    "output": "لأن المهارات تموت بسرعة. الشركات تمنحك 5 ساعات أسبوعياً مدفوعة للتعلم عبر الـ AI. في 2026، هي 'لوجستية البقاء المهني'؛ فالموظف الذي لا يتطور هو خسارة للشركة على المدى البعيد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Recrutement par Simulation' ?",
+    "output": "Au lieu d'un entretien, vous passez une heure dans un jeu vidéo pro qui teste vos réactions. En 2026, la logistique RH est basée sur la 'Preuve de Compétence' en action, pas sur le beau discours du candidat.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Hyper-Local Outsourcing' in Algeria?",
+    "output": "Large Algiers firms sending digital work to specialized teams in Setif or Bechar instead of foreign countries. In 2026, it’s the logistics of 'National Synergy'—keeping the wealth and talent inside the borders.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'البطاقة الذهبية' في دفع أجور العمال الموسميين؟",
+    "output": "عبر تحويل الأجر فوراً لهواتفهم بمجرد انتهاء يوم العمل في الحقول أو الورشات. في 2026، هي 'لوجستية العدالة المالية'؛ تنهي عهد 'الكريدت' والانتظار الطويل للأجر البسيط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la 'Cybersécurité' est-elle l'affaire de tous les employés ?",
+    "output": "Parce qu'un seul clic sur un mauvais lien peut bloquer toute l'IA de l'entreprise. En 2026, la logistique de la défense est collective : chaque employé est formé comme un 'soldat numérique' pour protéger ses outils de travail.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic Salary' in 2026?",
+    "output": "Pay that adjusts slightly based on real-time market demand for your skills or your specific contribution to a project's success. It’s the logistics of 'Performance-Based Rewards' powered by transparent AI analytics.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو 'التوأم الرقمي' للموظف (Digital Employee Twin)؟",
+    "output": "هو نموذج AI يتدرب على أسلوبك في العمل ليقوم بالرد على الإيميلات الروتينية أو تنظيم جدولك نيابة عنك. في 2026، هو 'مساعدك اللوجستي الشخصي' الذي يمنحك وقتاً أكثر للإبداع الحقيقي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Low-Code' pour les entrepreneurs algériens ?",
+    "output": "C'est la possibilité de créer son application mobile sans savoir coder, juste en assemblant des blocs. En 2026, c'est la logistique de la 'Création Démocratique' : si vous avez une idée de business, vous pouvez la lancer en 2 jours.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Emotional Analytics' in remote teams?",
+    "output": "Tools that analyze the tone of Slack or Teams messages (anonymously) to tell the boss if the team is stressed or happy. In 2026, it’s the logistics of 'Atmosphere Management'—fixing the vibe before people quit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'الاستشارات التقنية' تتم عبر 'أفاتارز' خبيرة؟",
+    "output": "لأن الـ AI يمكنه استيعاب ملايين القوانين والبيانات وتقديم نصيحة دقيقة في ثوانٍ. في 2026، هي 'لوجستية المعرفة الرخيصة'؛ حتى التاجر الصغير يمكنه الحصول على نصيحة قانونية أو اقتصادية احترافية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Espaces de Co-working' s'installent-ils dans les gares ?",
+    "output": "Pour permettre aux voyageurs de travailler entre deux trains sans perdre de temps. En 2026, la logistique du travail est 'Intermodale' : on travaille là où on se trouve, optimisant chaque minute de déplacement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Audit' for gender pay gap?",
+    "output": "Algorithms that scan payrolls to ensure men and women in the same role are paid exactly the same. In 2026, it’s the logistics of 'Equality-by-Design'—using code to enforce fairness where humans sometimes fail.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف ساهم 'الواقع المعزز' في تدريب ميكانيكيي السيارات بالجزائر؟",
+    "output": "عبر ارتداء نظارات تظهر له 'فوق المحرك الحقيقي' الخطوات الواجب اتباعها والبراغي التي يجب فكها. في 2026، هي 'لوجستية التعلم الميداني'؛ حيث تتعلم المهنة ويدك تعمل في المعدن، لا في الكتب فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Résilience Numérique' d'une PME ?",
+    "output": "C'est sa capacité à continuer de fonctionner même si l'internet mondial est coupé, grâce à des serveurs locaux et des backups hors-ligne. En 2026, c'est une logistique de survie économique pour ne jamais arrêter de servir le client.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bio-Metric Check-in' for secure labs?",
+    "output": "No more badges; your face and your heartbeat rhythm grant you access. In 2026, it’s the logistics of 'Body-as-Key'—high security that is impossible to steal or lose, ensuring only authorized staff enter.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'الثقافة العامة حول الـ AI' أهم شرط للتوظيف؟",
+    "output": "لأن الموظف الذي لا يعرف كيف يوجه الآلة سيصبح عبئاً على الفريق. في 2026، هي 'لوجستية الذكاء المشترك'؛ نحن لا نبحث عن 'موسوعات بشرية' بل عن ناس يعرفون كيف 'يتعاونون' مع الذكاء الاصطناعي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Freelances' préfèrent-ils les paiements en Stablecoins ?",
+    "output": "Pour éviter les frais bancaires et l'inflation. En 2026, la logistique monétaire est globale : on travaille à Alger et on est payé dans une monnaie stable utilisable partout. C'est la fin des frontières financières pour le talent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Contextual Onboarding' for new hires?",
+    "output": "An AI that pops up only when a new employee uses a tool for the first time, giving them a 30-second tip. In 2026, it’s the logistics of 'Frictionless Integration'—no 3-day boring training, just learning on the fly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف غيرت 'الدرونز' مهنة مسح الأراضي في الجزائر؟",
+    "output": "أصبح المسح الذي كان يستغرق أسبوعاً يتم في ساعة واحدة بدقة مليمترية من الجو. في 2026، هي 'لوجستية البيانات الجغرافية' التي سرعت مشاريع البناء والطرقات بشكل غير مسبوق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Hiérarchie Plate' assistée par IA ?",
+    "output": "C'est une entreprise sans 'petits chefs' où les décisions sont prises par consensus basé sur les données de l'IA. En 2026, c'est la logistique de la 'Responsabilité Partagée' : chaque employé est un mini-entrepreneur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Predictive Hiring' in 2026?",
+    "output": "AI that looks at your hobbies and gaming skills to predict if you'd be a good logistics manager. It’s the logistics of 'Hidden Potential'—finding talent in places traditional resumes never look.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تعتبر 'الأمن السيبراني العاطفي' صيحة جديدة في 2026؟",
+    "output": "لأنه يحمي الموظفين من 'التزييف العميق' (Deepfakes) الذي يقلد صوت المدير ليطلب تحويلات مالية. هي 'لوجستية الشك الصحي'؛ حيث يتعلم الجميع التأكد من الهوية الرقمية قبل أي قرار حساس.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le 'Coaching par IA' est-il plus efficace ?",
+    "output": "Parce qu'il est disponible 24h/24 et qu'il n'a pas de préjugés. En 2026, votre coach IA analyse vos erreurs de la journée et vous propose un exercice de respiration ou une astuce de code. Logistique du progrès personnel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Job Sharing' in the 2026 digital economy?",
+    "output": "Two people sharing one full-time role, coordinated by an AI that ensures no task is dropped. It’s the logistics of 'Work-Life Balance'—allowing parents or students to keep a high-level job while working part-time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'المنصات الوطنية' في تنظيم سوق الحرفيين (الدهان، السباك)؟",
+    "output": "عبر توفير نظام تقييم شفاف ودفع إلكتروني يضمن حق الطرفين. في 2026، هي 'لوجستية الثقة الحضرية'؛ لم تعد تبحث عن سباك في 'الفيسبوك'، بل تجده في منصة رسمية تضمن جودة عمله.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Optical Power' in a Fiber connection?",
+    "output": "It's the 'brightness' of the laser light. Technicians in 2026 measure it in dBm. If the power is too low (like a dim flashlight), the modem can't read the data. If it's too high, it can actually damage the receiver. There's a 'sweet spot' for perfect internet performance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب بعض التطبيقات 'تحديثاً إجبارياً' للعمل؟",
+    "output": "غالباً لأن النسخة القديمة بها ثغرة أمنية أو لأن 'بروتوكولات' التواصل مع السيرفر تغيرت. في 2026، التحديثات تضمن أن 'لغة الحوار' بين هاتفك والسيرفر متوافقة لوجستياً. تجاهل التحديث قد يعرض بياناتك للخطر أو يجعل التطبيق يتوقف فجأة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-il risqué de faire ses achats sur un Wi-Fi public ?",
+    "output": "Parce que n'importe qui sur le même réseau peut potentiellement 'écouter' ce que vous envoyez. En 2026, les attaques de type 'Man-in-the-Middle' sont automatisées. Un pirate peut intercepter vos coordonnées bancaires en une seconde. Si vous devez acheter, utilisez votre 5G ou un VPN solide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Symmetrical Fiber' for 2026 content creators?",
+    "output": "It means 300 Mbps Down AND 300 Mbps Up. For a YouTuber in 2026, upload speed is more important than download. Uploading a 20GB video on a 10 Mbps line takes 5 hours; on a symmetrical fiber line, it takes 10 minutes. It's a massive logistical boost for creativity.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Gateway' وكيف أجده؟",
+    "output": "هو 'عنوان البوابة' الذي يربط شبكتك المحلية بالعالم، وغالباً ما يكون هو عنوان الراوتر نفسه (مثل `192.168.1.1`). في 2026، تجده عبر كتابة `ipconfig` في الـ CMD. هو الرقم السحري الذي يفتح لك أبواب التحكم في كل شيء داخل المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Switch Gigabit' ?",
+    "output": "C'est un répartiteur qui permet de connecter plusieurs appareils par câble sans perdre de vitesse. En 2026, un switch 'Fast Ethernet' (100 Mbps) est devenu un goulot d'étranglement. Le Gigabit (1000 Mbps) est le minimum syndical pour une maison moderne et rapide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Load Balancing' in a 2026 dual-WAN setup?",
+    "output": "It's using two internet connections (like Fiber + 5G) simultaneously. If the fiber cable gets cut by a construction worker, your router instantly shifts all traffic to the 5G without you even noticing. It's the ultimate 'fail-safe' logistics for remote work.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تختفي إشارة الـ '5GHz' عندما أذهب للغرفة المجاورة؟",
+    "output": "لأن تردد 5GHz 'سريع ولكنه ضعيف' في اختراق الجدران الخرسانية. في 2026، الموجات عالية التردد تتصرف مثل الضوء؛ أي عائق صلب يمتصها. تردد 2.4GHz 'بطيء ولكنه صبور'، يلتف حول الجدران ويصل لمسافات أبعد. اختر السرعة للقرب، والتغطية للبعد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon PC redémarre tout seul après une mise à jour ?",
+    "output": "Certaines modifications système (comme le noyau de Windows ou les pilotes réseau) ne peuvent pas être appliquées pendant que le PC fonctionne. En 2026, c'est le seul moyen pour l'ordinateur de 'repartir à neuf' avec les nouveaux fichiers de sécurité. C'est une maintenance logistique nécessaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'BSS Coloring' in Wi-Fi 6/7?",
+    "output": "It's a way for your router to 'tag' its own packets with a color. If your neighbor is using the same Wi-Fi channel, your devices will ignore their 'color' and focus on yours. In 2026 apartment buildings, this is what stops your Wi-Fi from feeling slow when everyone is online.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'فلاش ديسك' (USB) يمكن أن ينقل الفيروسات للمودم؟",
+    "output": "نعم، إذا كان المودم يحتوي على منفذ USB وتستخدمه لمشاركة الملفات أو كـ Media Server. الفيروسات المصممة لاستهداف 'أنظمة الراوتر' (Linux-based) يمكن أن تنتقل عبر الـ USB. في 2026، دائماً افحص الفلاش ديسك قبل توصيله بأي جهاز مركزي في بيتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Honeypot' (Pot de miel) en cybersécurité ?",
+    "output": "C'est un serveur factice, volontairement mal protégé, pour attirer les hackers. En 2026, les experts s'en servent pour étudier les méthodes des pirates sans mettre en danger les vraies données. C'est un piège logistique pour voir qui essaie de vous attaquer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wired Backhaul' for 2026 Mesh systems?",
+    "output": "It's the secret to perfect Mesh Wi-Fi. Instead of the Mesh units talking to each other wirelessly (which is slow), you connect them with an Ethernet cable. This leaves the entire wireless band free for your devices. It's the 'Gold Standard' for home networking logistics.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا سقط المودم في 'الماء'؟",
+    "output": "1. افصل الكهرباء فوراً. 2. لا تحاول تشغيله (هذا ما يقتله). 3. جففه بهواء بارد واتركه 48 ساعة في مكان جاف. في 2026، المودمات حساسة جداً؛ أي رطوبة داخلية مع الكهرباء ستؤدي لـ 'Short Circuit' وتنهي حياة الجهاز تماماً. الصبر هو مفتاح النجاة هنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les adresses MAC peuvent-elles être 'aléatoires' sur iPhone ?",
+    "output": "C'est une fonction de confidentialité. Pour éviter que les magasins ou les réseaux publics ne vous tracent partout où vous allez, l'iPhone génère une adresse MAC bidon différente pour chaque réseau. En 2026, c'est un bouclier logistique contre le marketing invasif.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Spectrum Analysis' in high-end routers?",
+    "output": "It's a visual graph that shows every single wave in the air. In 2026, high-end routers use this to see if your neighbor's baby monitor or a nearby radar is interfering with your Wi-Fi. It helps the router decide to jump to a cleaner frequency automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب أن أضع 'المزهريات' أو 'الأحواض المائية' بجانب الراوتر؟",
+    "output": "لأن الماء هو العدو اللدود لموجات الواي فاي؛ هو يمتصها بشراهة. وضع حوض سمك أمام الراوتر في 2026 يعني أنك قتلت الإشارة في ذلك الاتجاه. التخطيط اللوجستي للبيت الرقمي يتطلب إبعاد السوائل والمعادن عن 'قلب' الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Convergence Numérique' en 2026 ?",
+    "output": "C'est le fait que votre téléphone, votre voiture, votre frigo et votre PC partagent tous les mêmes réseaux et services. La logistique de vos données devient transversale. Un seul compte, une seule connexion, mais une infinité d'usages. C'est le futur où tout est lié par la fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Half-Duplex' vs 'Full-Duplex'?",
+    "output": "Half-Duplex is like a walkie-talkie (only one person can talk at a time); older Wi-Fi works like this. **Full-Duplex** is like a phone call (both can talk at once); Ethernet and modern 2026 systems work like this. It’s why cables feel so much more 'responsive'—there's no waiting for your turn.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل كابل الألياف البصرية 'يسخن' عند الاستخدام المكثف؟",
+    "output": "لا، إطلاقاً. الألياف تنقل الضوء، والضوء لا يولد حرارة تذكر داخل الزجاج. في 2026، يمكنك نقل تيرابايت من البيانات وسيبقى الكابل بارداً كالثلج. ما يسخن هو 'المودم' الذي يحول ذلك الضوء إلى كهرباء، وليس الكابل نفسه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-il impossible de supprimer internet ?",
+    "output": "Parce qu'internet n'est pas un endroit central, c'est une toile de millions de réseaux interconnectés. En 2026, c'est une infrastructure aussi décentralisée que les routes. Même si un pays se déconnecte, le reste de la planète continue de fonctionner. C'est la résilience logistique ultime.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' in 2026 AR/VR glasses?",
+    "output": "It's the most critical factor. If you turn your head and the image takes 50ms to follow, you'll get motion sickness. In 2026, AR glasses need 'sub-10ms' latency to feel natural. This requires ultra-fast local Wi-Fi 7 or a direct cable to a processing unit. Lag isn't just annoying here; it's physical.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is an 'IP Address Conflict' and why does it happen in 2026?",
+    "output": "An IP conflict is the digital equivalent of two people trying to use the same seat in a theater. It happens when two devices are manually assigned the same local address (e.g., 192.168.1.10). In 2026, your router usually prevents this, but a rogue smart bulb or a misconfigured 'static IP' can still crash your connection. The fix? Let the router (DHCP) do its job.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل الواي فاي في 'المطبخ' جيداً رغم أن المسافة قريبة؟",
+    "output": "المطبخ هو 'برمودا' الإشارات اللاسلكية. الثلاجة، الميكروويف، وحتى جدران السيراميك والماء في الأنابيب كلها تمتص الإشارة أو تعكسها. في 2026، إذا كنت تريد مشاهدة وصفة طبخ في المطبخ دون 'تقطيع'، فالحل هو وضع نقطة وصول (Access Point) صغيرة هناك؛ لا تتوقع من الأمواج أن تخترق طبقات الفولاذ والماء بسهولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Ping de la mort' (Ping of Death) ?",
+    "output": "C'est une relique du passé, une attaque où on envoyait un paquet de données malformé pour faire planter un serveur. En 2026, ce n'est plus qu'une anecdote pour les historiens de l'informatique, car les systèmes modernes ignorent ces paquets 'monstrueux'. C'est comme essayer de faire dérailler un train avec un caillou : ça ne marche plus.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Fiber Splicing' and why is it so expensive in 2026?",
+    "output": "Fiber splicing is the surgical process of joining two glass fibers together with an electric arc. It requires a machine called a 'fusion splicer' that costs thousands of dollars and a technician with steady hands. In 2026, if you break your fiber cable, you aren't just paying for a wire; you're paying for high-precision laser alignment logistics.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني وجود 'كلمة سر' تحت المودم باسم 'WPA2-PSK'؟",
+    "output": "الـ **WPA2** هو بروتوكول الحماية، والـ **PSK** تعني 'Pre-Shared Key' أو المفتاح المشترك مسبقاً. ببساطة، هي كلمة السر التي تعرفها أنت والراوتر فقط. في 2026، بدأنا ننتقل للـ **WPA3** لأنه أقوى، لكن WPA2 لا يزال هو 'الحارس الشخصي' الأكثر شهرة لشبكتك المنزلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléchargement s'arrête-t-il à 99% ?",
+    "output": "C'est souvent le moment où votre antivirus scanne le fichier avant de le libérer, ou quand votre navigateur essaie de fusionner les morceaux téléchargés séparément. En 2026, ce dernier 1% est le test de patience ultime. Si ça bloque vraiment, c'est peut-être un problème de droits d'écriture sur votre disque dur ou un cache plein.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Network Jitter' and why does it make 2026 VOIP calls sound like robots?",
+    "output": "Jitter is the 'shakiness' of your connection. If your ping is 20ms now, 100ms later, and 40ms after that, your voice packets arrive out of order. In 2026, your brain can't stitch the sounds back together correctly, making the other person sound like a glitchy robot. High speed doesn't fix jitter; only a stable fiber line does.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'روبوت مكنسة' (Robot Vacuum) يستهلك الكثير من الإنترنت؟",
+    "output": "بالكاد. هو يرسل 'خرائط' صغيرة لمنزلك ويستقبل أوامر التشغيل. في 2026، المشكلة ليست في حجم البيانات، بل في الأمان. إذا تم اختراقه، يمكن للهاكر معرفة تفاصيل منزلك. نصيحة لوجستية: ضعه في شبكة 'ضيوف' (Guest Network) معزولة ليبقى بعيداً عن ملفاتك الشخصية.",
+    "lang": "ar"
+  }
+]

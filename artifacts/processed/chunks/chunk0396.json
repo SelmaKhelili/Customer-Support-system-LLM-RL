@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi le 'Métavers' utilitaire en 2026 ?",
+    "output": "Ce n'est pas un jeu, mais un espace virtuel pour tester des prototypes industriels ou s'entraîner à des gestes techniques complexes. C'est la logistique de l'apprentissage par l'échec virtuel pour une réussite réelle parfaite.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Battery Swapping' for electric scooters in 2026?",
+    "output": "Instead of waiting 4 hours to charge, you drop your empty battery in a kiosk and pick up a full one in 30 seconds. In 2026, this is the logistical engine of urban delivery in Algiers: constant movement, zero downtime.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'تطبيقات الرصد' في حماية الثروة السمكية بالجزائر؟",
+    "output": "عبر مراقبة قوارب الصيد بالأقمار الصناعية لضمان عدم الصيد في المناطق المحظورة أو في مواسم التكاثر. في 2026، هي 'لوجستية البيئة البحرية' التي تضمن استدامة الموارد الغذائية للأجيال القادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 sont-ils plus lourds ?",
+    "output": "À cause de nouveaux systèmes de refroidissement et de batteries plus denses pour supporter l'IA constante. En 2026, le poids est un signe de puissance logistique interne : on sacrifie la finesse pour la performance brute et l'autonomie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Context-Aware' Notification Management?",
+    "output": "An AI that knows you are driving or in a meeting and filters only URGENT calls to your screen. In 2026, it’s the logistics of peace: the machine serves you by knowing when to be quiet and when to speak.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تعتبر 'الأمن السيبراني العائلي' ضرورة في 2026؟",
+    "output": "لأن كل طفل يملك جهازاً وكل بيت مليء بالكاميرات. تعليم العائلة كيفية حماية الباسورد وتجنب الروابط المشبوهة هو 'الدفاع اللوجستي الأول'. الأمان يبدأ من الوعي قبل البرامج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Maintenance à distance' via HoloLens en 2026 ?",
+    "output": "Un expert à Paris peut guider un technicien à Hassi Messaoud en dessinant en 3D sur son champ de vision. C'est la logistique de l'expertise instantanée : on ne déplace plus les hommes, on déplace leurs yeux et leurs mains.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Ambient Computing' in 2026?",
+    "output": "The idea that tech is everywhere but invisible—no screens, just voice or gestures. Your house 'knows' you are cold and adjusts the heat without you asking. It’s the logistics of invisible assistance: tech that serves without demanding attention.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساعد 'تطبيقات الخصم' في تقليل الهدر الغذائي؟",
+    "output": "تطبيقات تربط بين المخابز والمطاعم وبين الزبائن لبيع 'الفائض' بأسعار مخفضة في نهاية اليوم. في 2026، هي 'لوجستية التكافل والذكاء'؛ لا شيء يرمى في القمامة، والجميع يستفيد من صفقات جيدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le '6G' va-t-il au-delà de la vitesse ?",
+    "output": "La 6G permettra une intégration totale entre le monde physique, biologique et numérique. En 2026, on parle de communication par 'pensée' assistée ou de détection d'objets sans caméras. C'est la logistique ultime de la connectivité totale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Digital Sovereignty' for an individual in 2026?",
+    "output": "The right to move all your photos, chats, and history from one platform to another with one click. In 2026, you are not a 'hostage' of any app. It’s the logistics of digital freedom: you own your data, the companies just borrow it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'السيارات ذاتية القيادة' أكثر أماناً من البشر في 2026؟",
+    "output": "لأنها لا تتعب، لا تنشغل بالهاتف، وترى بـ 360 درجة في كل الأوقات. في 2026، رد فعل السيارة هو 0.01 ثانية بينما الإنسان يحتاج لثانية كاملة. هي 'اللوجستية الوقائية' التي ستقضي على حوادث المرور تماماً مستقبلاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Green Data' ?",
+    "output": "C'est optimiser la taille des fichiers et la fréquence des transferts pour consommer moins de bande passante. En 2026, la logistique de la donnée est devenue sobre : on ne transfère que le strict nécessaire pour sauver l'énergie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Powered Disaster Response'?",
+    "output": "Using AI to analyze satellite images of a flood and instantly coordinate rescue drones to the most critical areas. In 2026, it’s the logistics of survival: using speed and data to win the race against time during natural catastrophes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Digital Identity' (e-ID) in Algeria 2026?",
+    "output": "It’s a secure digital version of your national ID card stored on your phone. In 2026, you use it to sign bank documents, access 'Bled-IT' government services, and even pick up prescriptions. It’s the logistical backbone of a paperless administration.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تضمن تقنية 'سلسلة الكتل' (Blockchain) سلامة الغذاء في 2026؟",
+    "output": "يمكنك مسح كود على علبة تمر 'دقلة نور' لتعرف بالضبط من أي مزرعة خرجت، ومتى تم تعليبها، وكيف نُقلت. هي 'الشفافية اللوجستية' التي تضمن للمستهلك أن المنتج أصلي وطازج وغير متلاعب بتاريخ صلاحيته.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Smart Contract' pour une location immobilière ?",
+    "output": "En 2026, c'est un contrat numérique qui s'exécute tout seul. Si vous payez votre loyer, la serrure connectée de l'appartement reste active. Si le propriétaire ne répare pas une fuite signalée, le loyer peut être bloqué automatiquement. C'est la logistique de la confiance sans intermédiaires.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI Governance' in 2026 companies?",
+    "output": "It’s the set of rules that prevent AI from being biased or unfair. For example, an AI hiring tool in 2026 must be audited to ensure it doesn't favor one gender over another. It’s the logistics of 'Moral Tech'—making sure machines follow human values.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تعتبر 'السيادة الرقمية' قضية أمن قومي في 2026؟",
+    "output": "لأن الاعتماد على تطبيقات وسيرفرات أجنبية يجعل الدولة عرضة للابتزاز أو التجسس. في 2026، الجزائر تستثمر في مراكز بيانات محلية وبرمجيات وطنية لضمان أن 'المعلومات اللوجستية' للمواطنين تبقى داخل الحدود وتحت السيطرة الكاملة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Algorithmes de prix' sont-ils surveillés en 2026 ?",
+    "output": "Pour éviter 'l'entente illicite numérique'. Si deux plateformes de livraison utilisent la même IA pour augmenter les prix en même temps, c'est illégal. En 2026, la logistique de la concurrence loyale nécessite des inspecteurs qui comprennent le code informatique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Deepfake Detection' for news agencies?",
+    "output": "In 2026, newsrooms use AI to check the 'digital DNA' of a video. If the pixels have been manipulated by another AI, it gets flagged as fake. It’s the logistical fight for the truth in an era of perfect digital lies.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف غيرت 'المحفظة الرقمية' حياة التجار الصغار في الجزائر؟",
+    "output": "سمحت لهم بقبول المدفوعات من الهاتف مباشرة دون الحاجة لأجهزة TPE غالية. في 2026، حتى بائع 'المحاجب' يملك كود QR. هي 'السيولة اللوجستية' التي أدخلت الجميع في الدورة الاقتصادية الرسمية وحمتهم من مخاطر حمل الكاش.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Preuve de Réserve' (Proof of Reserves) ?",
+    "output": "C'est une méthode pour les banques numériques de prouver en temps réel qu'elles ont bien l'argent de leurs clients dans leurs coffres. En 2026, cette logistique de la transparence évite les faillites surprises et rassure les épargnants.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Personal Data Portability'?",
+    "output": "It’s the law in 2026 that allows you to take all your music playlists, chat history, and health data from one app and move it to a competitor. It’s the logistics of 'User Power'—you own your history, not the corporation.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يفضل الشباب الجزائري 'العمل الحر الرقمي' (Freelancing) في 2026؟",
+    "output": "لأنه يوفر 'لوجستية الحرية'؛ يمكنك العمل من 'جيجل' مع شركة في كندا وقبض راتبك بالعملة الصعبة عبر منصات الدفع الدولية. التكنولوجيا ألغت الحدود الجغرافية وجعلت المهارة هي المعيار الوحيد للتوظيف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le 'Droit à la Réparation' est-il une loi majeure en 2026 ?",
+    "output": "Parce que les fabricants sont obligés de vendre des pièces détachées et de fournir des manuels. En 2026, jeter un téléphone parce que l'écran est cassé est considéré comme un échec logistique et écologique. Réparer est devenu un acte citoyen.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Privacy by Design' in 2026 software?",
+    "output": "It means building an app so that it literally *cannot* see your private data, even if it wanted to. In 2026, this is the gold standard for trust. It’s the logistics of 'Zero Knowledge'—serving the user without spying on them.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو 'التأمين الذكي' على السفر في 2026؟",
+    "output": "إذا تأخرت طائرتك في مطار 'هواري بومدين' لأكثر من ساعتين، النظام يرسل لك تعويضاً مالياً لهاتفك فوراً دون تقديم أي طلب. هي 'لوجستية العدالة التلقائية'؛ البيانات تؤكد التأخير، والبرنامج ينفذ التعويض.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Sobriété Numérique' ?",
+    "output": "C'est l'art d'utiliser la technologie de manière rationnelle : supprimer ses mails inutiles, éviter la 8K sur un petit écran, et éteindre ses serveurs la nuit. En 2026, c'est une logistique de survie pour réduire l'impact environnemental du web.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Audit' for government spending?",
+    "output": "Using AI to scan every dinar spent by the government to detect corruption or waste in real-time. In 2026, this logistical 'Watchdog' ensures that taxes go where they are supposed to—improving hospitals and schools, not disappearing into thin air.",
+    "lang": "en"
+  }
+]

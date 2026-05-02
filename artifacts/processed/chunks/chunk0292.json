@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use 'Port 25565' for a Minecraft server?",
+    "output": "Absolutely! 25565 is the default Minecraft port and it's open on our network. Just set the port forward in your router and give your friends your public IP—they'll be able to join your world instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي تنبيه 'قد يكون الموقع غير آمن' عند الدخول لموقعكم؟",
+    "output": "هذا يحدث إذا كان تاريخ هاتفك غير صحيح، أو إذا كنت تحاول الدخول لنسخة قديمة من الموقع. تأكد من تحديث المتصفح وتأكد أنك تدخل عبر الرابط الرسمي الذي يبدأ بـ 'https' لضمان تشفير بياناتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon adresse mail de contact pour les factures ?",
+    "output": "Oui, connectez-vous à votre espace client sur notre site web. Dans la rubrique 'Mon Profil', vous pourrez mettre à jour vos coordonnées et votre adresse mail pour recevoir vos factures numériques chaque mois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam Download Slower than Web Browsing'?",
+    "output": "Steam downloads are compressed and encrypted. If your PC has a slow hard drive or weak CPU, Steam will throttle the download to keep up with the processing. Try changing your 'Download Region' in Steam settings to a different server.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على 'تعويض' عن انقطاع الإنترنت.",
+    "output": "في حال حدوث انقطاع طويل، يمكنك تقديم طلب تظلم في الوكالة التجارية. إذا تبين أن الخلل من طرفنا، سيتم تعويضك بأيام إضافية تضاف لاشتراكك أو خصم من فاتورتك القادمة كإجراء تجاري.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est compatible avec la fibre 100 Mbps ?",
+    "output": "Toutes les box 'ONT' fournies pour la fibre supportent au minimum 100 Mbps. Cependant, pour en profiter en Wi-Fi, vous devez utiliser la fréquence 5GHz, car la fréquence 2.4GHz plafonne souvent autour de 40-50 Mbps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 5900' for VNC Remote Access?",
+    "output": "Yes, Port 5900 is open. It's great for remote desktop work, but like RDP, it's safer to use it through a VPN tunnel. If you must use it directly, make sure your VNC password is extremely strong.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع تفعيل 'باقة الإنترنت' عبر تطبيق بريدي موب؟",
+    "output": "تطبيق 'بريدي موب' يستخدم لشحن الرصيد المالي فقط. بعد شحن الرصيد، يجب عليك تفعيل الباقة يدوياً عبر الكود *100# أو عبر تطبيق شركتنا الرسمي باستخدام الرصيد الذي شحنته.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Convertisseur de média' pour rallonger ma fibre ?",
+    "output": "Il est plus simple d'utiliser une 'Jarrettière Optique' plus longue (le câble jaune). On en trouve facilement de 10, 20 ou 30 mètres. C'est plus fiable et moins cher qu'un convertisseur électronique.",
+    "fr": "fr"
+  },
+  {
+    "instruction": "How do I fix 'DNS_PROBE_FINISHED_NO_INTERNET'?",
+    "output": "This means your computer can't talk to the DNS servers at all. Check if your Wi-Fi is actually connected. If it is, try the command 'netsh winsock reset' in an admin Command Prompt and reboot. This clears the network stack.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خدمة التجوال' (Roaming) قبل السفر.",
+    "output": "خدمة التجوال تفعّل تلقائياً في معظم الباقات الحديثة. لكننا ننصحك بشراء 'جواز سفر إنترنت' (Roaming Pass) من تطبيقنا قبل المغادرة للحصول على أسعار مخفضة جداً، وتجنب المفاجآت في الفاتورة عند العودة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box a été piratée par mon voisin ?",
+    "output": "Si vous voyez des câbles Ethernet partir de votre box vers l'extérieur ou si votre Wi-Fi est saturé alors que vous n'utilisez rien, méfiez-vous. Vérifiez l'historique des connexions dans l'interface de la box et changez vos accès.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 514' for Syslog monitoring?",
+    "output": "Yes, Port 514 (UDP) is open. It's perfect for sending logs from your router or servers to a centralized monitoring station. It's a key tool for keeping your home network healthy and secure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الإنترنت' في التلفاز الذكي رغم أنه موصول بالكابل؟",
+    "output": "تأكد من أن التلفاز مضبوط على وضع 'إعدادات الشبكة السلكية' وليس الواي فاي. أيضاً، جرب تغيير الكابل أو المنفذ في المودم (جرب منفذ LAN 2 أو 3). أحياناً يحتاج التلفاز لإعادة تشغيل كاملة (نزع القابس) ليتعرف على الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I’m seeing a lot of 'Packet Loss' in my gaming telemetry. I'm on Fiber. How is this possible?",
+    "output": "Fiber is stable, but your Wi-Fi might not be. Packet loss usually happens because of local interference or a 'bufferbloat' issue where your router's memory gets overwhelmed. Switch to an Ethernet cable; if the loss drops to 0%, your Wi-Fi channel is congested.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة إذا كان كابل الألياف البصرية (الخيط الأصفر) قد تعرض لكسر داخلي؟",
+    "output": "إذا لاحظت أن ضوء 'LOS' في المودم يومض باللون الأحمر، فهذا يعني انقطاع الإشارة. كابل الألياف حساس جداً؛ أي ثنية حادة (أكثر من 90 درجة) قد تكسر الزجاج الداخلي. الحل هو استبدال الكابل الأصفر الواصل بين المقبس والمودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un routeur 4G comme 'secours' (failover) si ma fibre coupe ?",
+    "output": "Absolument. Si vous avez un routeur performant (type Asus ou Mikrotik), vous pouvez brancher votre box 4G sur le port WAN2. Le routeur basculera automatiquement sur la 4G en cas de coupure de la fibre, garantissant une connexion ininterrompue.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I want to host a private 'TeamSpeak' server. Which port should I open?",
+    "output": "You need to forward Port 9987 (UDP) for voice, 10011 (TCP) for queries, and 30033 (TCP) for file transfers. Ensure your server has a static local IP so the rules don't break after a reboot.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصلني رسائل التفعيل من تطبيق 'تويتر' (X) على رقمي؟",
+    "output": "تأكد من إلغاء خاصية حظر الرسائل الدعائية في هاتفك. أحياناً، قد يتأخر وصول الرسائل الدولية بسبب ضغط الشبكة. جرب طلب الرمز عبر 'اتصال هاتفي' إذا كان الخيار متاحاً، فهو أكثر موثوقية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer le 'WPS' sur mon modem ? Est-ce dangereux ?",
+    "output": "Le WPS permet de se connecter sans mot de passe via un bouton. C'est pratique mais risqué car vulnérable aux attaques par 'brute-force'. Il est fortement recommandé de le laisser désactivé et d'utiliser une clé WPA2/WPA3 classique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 123' for NTP? My security cameras are showing the wrong time.",
+    "output": "Yes, Port 123 (UDP) is open. Security cameras use it to sync with global time servers. If they still show the wrong time, check if your router's firewall is blocking 'Outbound' UDP traffic on that port.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تقوية إشارة الواي فاي في الطابق العلوي بدون كابلات. ما هو الحل؟",
+    "output": "أفضل حل هو نظام 'Wi-Fi Mesh'. هو عبارة عن قطعتين أو أكثر تعمل كشبكة واحدة موحدة. على عكس المكرر (Repeater) العادي، الـ Mesh لا يقلل السرعة للنصف ويضمن لك تنقلاً سلساً بين الطوابق بدون انقطاع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon débit fibre est de 300 Mbps, mais mon iPhone 8 ne dépasse pas 150 Mbps. Pourquoi ?",
+    "output": "C'est une limitation matérielle. Les anciens modèles de smartphones ont des puces Wi-Fi qui ne gèrent pas les débits très élevés, même sur la bande 5GHz. Pour tester la pleine puissance de votre ligne, utilisez un PC récent branché en Ethernet Gigabit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I forward 'Port 8000' for my radio streaming software?",
+    "output": "In your modem settings, go to 'Port Forwarding' or 'Virtual Server'. Add a rule for Port 8000 (TCP), pointing to the local IP of your PC. This will allow listeners to connect to your stream from outside your network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على نتيجة 'NAT Type: Moderate' في لعبة 'وارزون'؟",
+    "output": "هذا يعني أن 'UPnP' غير مفعل أو أن هناك جدار حماية يراقب الاتصال. لتجعلها 'Open'، قم بتفعيل UPnP في المودم، أو قم بتوجيه المنافذ (Port Forwarding) الخاصة بـ Call of Duty (مثل UDP 3074).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il possible d'avoir deux abonnements internet différents sur la même adresse ?",
+    "output": "Oui, mais cela nécessite l'installation d'une deuxième ligne physique (une deuxième paire de cuivre pour l'ADSL ou un deuxième câble fibre). C'est une solution utilisée par les professionnels pour avoir une redondance totale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I’m setting up a VPN on my router. Should I use TCP or UDP for 'OpenVPN'?",
+    "output": "UDP is significantly faster and better for streaming or gaming because it doesn't wait for packet confirmation. Only use TCP if you are on a very unstable network or trying to bypass strict firewalls that block standard UDP ports.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو 'رقم المسار' (VPI/VCI) الصحيح لإعداد مودم ADSL في الجزائر؟",
+    "output": "الإعدادات القياسية لمعظم مناطق الجزائر هي VPI: 0 و VCI: 38. تأكد أيضاً من اختيار 'PPPoE' كنوع للاتصال وإدخال اسم المستخدم وكلمة السر الموجودين في عقدك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher un ventilateur USB sur ma box pour la refroidir ?",
+    "output": "Oui, c'est une astuce très efficace en été ! Le port USB de la box fournit assez de courant pour un petit ventilateur, ce qui peut éviter les plantages dus à la surchauffe lors d'une utilisation intensive.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 500' and 'Port 4500' for an IPsec VPN tunnel?",
+    "output": "Yes, these are standard ports for IKEv2/IPsec. Both are open. If you're having trouble connecting, ensure 'IPsec Passthrough' is enabled in the 'Security' or 'ALG' tab of your modem settings.",
+    "lang": "en"
+  }
+]

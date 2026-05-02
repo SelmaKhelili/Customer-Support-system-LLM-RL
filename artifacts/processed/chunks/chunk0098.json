@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Why does my WiFi signal drop when I'm under a ceiling fan?",
+    "output": "The rotating metal or wooden blades can scatter and reflect the WiFi signal, causing a 'choppy' connection. Try moving your device a few feet away from the direct line of the fan.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Latentcy' and is it the same as speed?",
+    "output": "Speed is how much water fits through the pipe. Latency is how long it takes the first drop to reach the other side. You need speed for big downloads, but you need low latency for gaming and video calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use an ethernet cable to connect my phone to the router?",
+    "output": "Yes, if you buy a 'USB to Ethernet' adapter for your phone. It's not common, but it will give your phone a rock-solid, very fast connection for things like large system updates.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm seeing a lot of 'Error 404'. Did my internet break?",
+    "output": "An Error 404 means you reached the website's server, but the specific page you wanted doesn't exist anymore. Your internet connection is working fine; the website just has a broken link.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does my ONT support XGS-PON or just GPON?",
+    "output": "Standard GPON ONT devices support up to 2.5Gbps down/1.25Gbps up shared. If you are on a 10Gbps plan, your ONT uses XGS-PON technology, which provides symmetrical 10Gbps speeds. You can check the model number on the sticker to confirm.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I bypass the ISP router using a VLAN 10 tag on my own gear?",
+    "output": "Yes, if your local exchange uses VLAN tagging for traffic separation. You would set your own router's WAN interface to use VLAN ID 10 (or the specific ID for your region) and use PPPoE or DHCP to pull a public IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why am I seeing high bufferbloat on my fiber connection?",
+    "output": "Bufferbloat occurs when your router's memory gets saturated during high-load tasks. Even on fiber, a router without effective 'Smart Queue Management' (SQM) can cause latency spikes. Enabling SQM or fq_codel in your settings can fix this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does this router support MU-MIMO 4x4 or just 2x2?",
+    "output": "The provided gateway supports 4x4 MU-MIMO on the 5GHz band. This means it can communicate with four devices (or one 4x4 device) simultaneously, significantly improving throughput in a dense household compared to 2x2 models.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is my fiber line using an APC or UPC connector?",
+    "output": "Most residential FTTH deployments use SC/APC connectors (identifiable by the green plastic tip). The angled polish prevents 'back reflection' which can damage the laser at the local exchange. Never plug a blue UPC cable into a green APC port.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my MTU size affecting my VPN performance?",
+    "output": "Standard MTU is 1500 bytes. VPNs add 'overhead' (extra headers), which can exceed this limit and cause fragmentation. Lowering your router or PC MTU to 1400 or 1458 often resolves connection drops or slow loading in tunnels.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use an SFP+ module to plug the fiber directly into my switch?",
+    "output": "Technically yes, if you have a compatible SFP+ ONT module and your ISP allows 'MAC Cloning' or doesn't lock the OLT to a specific Serial Number. However, we recommend using the provided ONT as it is pre-authenticated with our network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does my router support DFS channels for 5GHz WiFi?",
+    "output": "Yes, it supports Dynamic Frequency Selection. This allows the router to use 'military/radar' frequencies (channels 52-144). It provides a cleaner signal in crowded areas, but the router may temporarily drop the signal if it detects a weather radar.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the optical power level (dBm) at my ONT?",
+    "output": "A healthy fiber signal usually sits between -14 dBm and -25 dBm. If your ONT interface shows a value lower than -27 dBm (e.g., -30 dBm), it indicates a 'dirty' connector or a micro-bend in the fiber that needs cleaning or repair.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is my IPv6 address static or dynamic?",
+    "output": "We typically assign a dynamic /56 or /64 prefix. While the prefix can change if the router is off for a long time, it is generally 'sticky' and stays the same across most reboots. Static IPv6 is usually reserved for business-class accounts.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يدعم المودم خاصية الـ Beamforming؟",
+    "output": "نعم، المودم يدعم الـ Explicit Beamforming. بدلاً من بث الواي فاي في كل اتجاه، يقوم الجهاز بتوجيه الإشارة مباشرة نحو هاتفك أو لابتوبك، مما يحسن من استقرار الاتصال وسرعته في المسافات البعيدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ Fast Path والـ Interleaved في خطي؟",
+    "output": "في خطوط الـ DSL، الـ Fast Path يقلل البنج للألعاب لكنه حساس للأخطاء. الـ Interleaved يضيف تأخيراً بسيطاً (10-20ms) لكنه يجعل الخط أكثر استقراراً ضد التشويش الكهربائي. خطوط الفايبر لا تحتاج لهذه التقسيمات لأنها مستقرة بطبيعتها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا لا أحصل على سرعة 1 جيجا كاملة على منفذ الـ LAN؟",
+    "output": "سرعة الـ 1Gbps هي سرعة 'الطبقة الفيزيائية'. بعد خصم الـ Overhead (بيانات التحكم في البروتوكولات)، ستصلك سرعة فعلية حوالي 940 ميجابت. إذا كانت أقل، تأكد من أن كابل الـ Ethernet من نوع Cat5e أو Cat6 حصراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني تفعيل خاصية الـ IPv6 Passthrough؟",
+    "output": "نعم، إذا كان لديك راوتر خاص خلف مودم الشركة، يمكنك تفعيل Passthrough ليحصل الراوتر الخاص بك على عناوين IPv6 مباشرة من سيرفراتنا بدلاً من عمل NAT داخلي، مما يحسن الأداء في بعض التطبيقات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني تقليل الـ Jitter في اتصالي؟",
+    "output": "الـ Jitter هو التذبذب في قيمة البنج. لتقليله، تجنب الواي فاي تماماً واستخدم الكابل. تأكد أيضاً من عدم وجود تحميل (Upload) عالي في الخلفية، لأن ضغط الرفع هو المسبب الأول للـ Jitter في الشبكات المنزلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل المودم يدعم تقنية الـ Wi-Fi 6E (تردد 6 جيجاهرتز)؟",
+    "output": "المودم الحالي يدعم Wi-Fi 6 (تردد 2.4 و 5 جيجاهرتز). تقنية 6E تتطلب هاردوير مختلف تماماً للوصول لتردد 6 جيجاهرتز. إذا كنت بحاجة لتردد 6 جيجاهرتز، ستحتاج لتركيب Access Point يدعم هذه التقنية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو الـ SNR Margin المناسب لخط الـ VDSL؟",
+    "output": "لضمان استقرار الخط، يفضل أن يكون الـ SNR Margin فوق 6dB. إذا نزل عن هذه القيمة، سيبدأ الخط بالانقطاع المتكرر. كلما ارتفع هذا الرقم، زادت قدرة الخط على تحمل التشويش الخارجي دون فقدان الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا أحصل على NAT Type 3 في البلايستيشن؟",
+    "output": "هذا يعني وجود جدار حماية مزدوج أو أنك خلف CGNAT. يمكنك حل المشكلة بتفعيل خاصية UPnP في الراوتر، أو وضع IP البلايستيشن في منطقة الـ DMZ، أو طلب خدمة IP حقيقي (Public IP) من الشركة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل المودم يستخدم بروتوكول TR-069 للتحكم عن بعد؟",
+    "output": "نعم، نستخدم TR-069 لتحديث السوفتوير وحل المشاكل التقنية عن بعد دون الحاجة لزيارة فني. هذا البروتوكول آمن ويتم من خلال سيرفرات الشركة المشفرة فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هي ميزة الـ OFDMA في الواي فاي الجديد؟",
+    "output": "هي ميزة في Wi-Fi 6 تسمح للراوتر بتقسيم القناة الواحدة إلى أجزاء صغيرة لخدمة عدة أجهزة في نفس الوقت بدلاً من انتظار كل جهاز لدوره، مما يقلل التأخير (Latency) بشكل كبير عند وجود أجهزة كثيرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que ma box supporte l'agregation de liens (LACP) ?",
+    "output": "La plupart des box residentielles ne supportent pas le LACP sur leurs ports LAN. Pour beneficier de plus de 1Gbps sur un seul appareil, vous devez utiliser une box equipee d'un port 2.5GbE ou 10GbE natif.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi l'atténuation sur ma ligne fibre ?",
+    "output": "L'atténuation en fibre est la perte de puissance du signal lumineux, mesurée en dB. Contrairement à l'ADSL, elle ne dépend pas de la distance de l'abonné mais de la qualité des soudures et de la propreté des connecteurs optiques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je forcer ma box en mode 'Full Stack' pour avoir tous les ports ?",
+    "output": "Si votre opérateur utilise le partage d'IP (IPv4 par exemple), vous ne disposez que d'une plage de ports. Vous pouvez demander une 'IP Full Stack' via votre espace client pour recuperer l'accès aux 65535 ports pour votre serveur ou NAS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box utilise-t-elle le protocole DOCSIS ou le FTTH ?",
+    "output": "Si votre cable est un cable coaxial vissant, c'est du DOCSIS (souvent appelé FTTLa). Si c'est un fil tres fin avec un connecteur vert, c'est du FTTH (Fiber to the Home). Le FTTH offre generalement un meilleur debit montant (Upload).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi le 'Lease Time' de mon DHCP est-il de seulement 24h ?",
+    "output": "Un Lease Time de 24h est un standard qui permet de recycler les adresses IP des appareils qui ne sont plus chez vous. Si vous voulez qu'un appareil garde toujours la meme IP interne, utilisez une 'Reservation DHCP' via l'adresse MAC.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que je peux desactiver le Firewall de la box ?",
+    "output": "C'est possible mais tres dangereux. Le Firewall SPI de la box bloque les tentatives d'intrusion automatisées depuis internet. Si vous avez besoin d'ouvrir un acces, utilisez plutot la redirection de ports (Port Forwarding).",
+    "lang": "fr"
+  }
+]

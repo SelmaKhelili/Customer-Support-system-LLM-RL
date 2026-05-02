@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'FQ-CoDel' and why do pro gamers love it?",
+    "output": "It's an advanced algorithm for managing internet traffic. It ensures that small, urgent packets (like your 'shot' in a game) aren't stuck behind a massive Netflix download. If your router supports it, enable it immediately—it's the best cure for lag in 2026.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تركيب 'أنتينا' (Antenna) خارجية لمودم الألياف؟",
+    "output": "لا، مودمات الألياف البصرية (ONT) غالباً ما تملك هوائيات داخلية أو خارجية ملحومة. تقوية الإشارة لا تكون بتغيير الهوائي، بل بإضافة **Access Point** أو نظام **Mesh**. الألياف تنقل الضوء، والواي فاي ينقل الموجات؛ تغيير الهوائي لن يجعل 'الضوء' أسرع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon VPN est plus lent sur ma Smart TV que sur mon PC ?",
+    "output": "Le chiffrement VPN demande beaucoup de puissance de calcul. Le processeur de votre Smart TV est souvent bien plus faible que celui d'un PC ou d'un téléphone. En 2026, la solution est d'installer le VPN directement sur le **routeur** pour que la télé reçoive internet déjà 'prêt et crypté'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi Roaming' and how do I make it seamless?",
+    "output": "Roaming is when your phone moves from the living room router to a bedroom extender. For it to be seamless in 2026, you need a **Mesh System**. Standard extenders make you 'drop' the signal for a second; Mesh 'hands you over' like a relay race without you noticing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'MTU' وما هو الرقم المناسب لاتصالات الجزائر؟",
+    "output": "الـ MTU هو حجم 'طرد' البيانات. لاتصالات الجزائر (ADSL/VDSL/Fiber)، الرقم السحري هو غالباً **1492**. إذا كان الرقم غير صحيح، ستواجه مشاكل في فتح مواقع معينة (مثل فيسبوك) أو فشل في تحميل الصور رغم أن الإنترنت تعمل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble fibre est de bonne qualité ?",
+    "output": "Un bon câble fibre (patch cord) ne doit pas avoir de plis marqués. S'il est de couleur jaune vif et qu'il est souple, c'est bon. En 2026, évitez les câbles sans marque à 200 DA ; un mauvais connecteur peut augmenter votre 'Atténuation' et diviser votre débit par deux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I power my router using a solar panel in Algeria?",
+    "output": "Technically, yes! Most routers run on 12V. You need a small 20W solar panel and a 12V voltage regulator. In sunny Algeria, this is a great DIY project to have 'free' internet during the day or in a remote farm/cabin where there's no grid.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحتاج لـ 'باسوورد' معقد للواي فاي إذا كان جيراني لا يفهمون في التكنولوجيا؟",
+    "output": "لأن الأمر لا يتعلق بجيرانك فقط! في 2026، هناك 'بوتات' (برامج آليه) تمر في الشوارع أو عبر الإنترنت وتحاول تخمين كلمات السر السهلة (مثل 12345678). بمجرد دخولهم، يمكنهم استخدام شبكتك لهجمات إلكترونية، وستظهر هويتك أنت في التحقيقات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Ping d'un serveur' ?",
+    "output": "C'est le temps (en millisecondes) que met un 'coucou' envoyé par votre PC pour aller au serveur et revenir. Plus c'est bas, plus c'est réactif. Pour jouer à Call of Duty en Algérie, un ping de **40ms** vers l'Europe est le Saint Graal. Au-dessus de **100ms**, vous êtes déjà mort avant d'avoir tiré.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'NAT Type 1, 2, and 3' on PlayStation?",
+    "output": "Type 1 is 'Open' (direct connection), Type 2 is 'Moderate' (normal router), and Type 3 is 'Strict' (Firewall issues). In 2026, you want **Type 2**. Type 3 means you can't hear friends in party chat or join matches. Fix it by enabling **UPnP** or **DMZ** for your console.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا أفعل إذا نسيت كلمة سر دخول إعدادات المودم (admin)؟",
+    "output": "إذا لم تنفع 'admin' أو 'password'، تفقد الملصق خلف المودم؛ أحياناً يكون هناك كود عشوائي فريد لكل جهاز. إذا غيرتها ونسيتها، فالحل الوحيد هو عمل **Hard Reset** والبدء من جديد. نصيحة: اكتب الباسوورد الجديد على ملصق وألصقه تحت المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi est plus lent sur mon canapé que sur ma chaise ?",
+    "output": "Vérifiez ce qu'il y a entre vous et la box. Un gros miroir, un pilier en béton armé ou même une pile de magazines peut bloquer les ondes 5GHz. En 2026, le Wi-Fi est comme la lumière : s'il ne 'voit' pas l'appareil, le signal s'affaiblit par rebond.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPS' and why do security experts hate it?",
+    "output": "WPS lets you connect by pressing a button. Sounds easy, right? But the PIN system it uses is incredibly weak. A simple script can crack it in minutes. In 2026, the first rule of network security in Algeria is: **Disable WPS immediately**.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر شبكة الـ 5GHz في قائمة الشبكات بهاتفي؟",
+    "output": "إما أن هاتفك قديم ولا يدعم هذا التردد، أو أن المودم مبرمج على قناة (Channel) لا يراها هاتفك. جرب الدخول للإعدادات وتغيير قناة الـ 5GHz إلى **36 أو 40**. ستظهر الشبكة فجأة وكأنها سحر!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser deux box fibre sur la même ligne ?",
+    "output": "Non, une ligne physique = un abonnement = un ONT. Par contre, vous pouvez brancher un **deuxième routeur** sur la box principale via un câble Ethernet pour étendre votre réseau ou gérer vos appareils différemment. Mais vous n'aurez pas deux fois plus de débit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Ethernet Backhaul' in a Mesh system?",
+    "output": "It's the ultimate upgrade. Instead of Mesh nodes talking to each other via Wi-Fi (which loses speed), you connect them with a physical cable. This ensures **100% of your Fiber speed** reaches every corner of your house. If you are building a house in 2026, put cables in every wall!",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Band Steering' وهل هو جيد؟",
+    "output": "هي ميزة تدمج ترددي 2.4 و 5 جيجاهرتز في اسم شبكة واحد. المودم يقرر أي تردد يعطيك. هي مريحة، لكن في 2026 يفضل المحترفون فصلهما (اسم لكل تردد) لأن المودم قد يرميك في التردد البطيء وأنت جالس بجانبه!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon débit chute quand mon frère allume sa PlayStation ?",
+    "output": "Parce que la PlayStation télécharge des mises à jour de 50 Go en arrière-plan en utilisant toute la bande passante disponible. La solution ? Le **QoS** (Quality of Service). Configurez votre routeur pour limiter la console à 50% du débit afin de pouvoir continuer à travailler tranquillement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the '6GHz band' in Wi-Fi 6E/7?",
+    "output": "Think of it as a brand new, empty 10-lane highway. The 2.4GHz is a dirt road, and the 5GHz is a busy city street. In 2026, the 6GHz band is only for the newest devices, meaning **zero interference** and speeds that feel like you're plugged directly into the fiber.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أحمي المودم من 'الصواعق' في الشتاء؟",
+    "output": "أفضل حماية هي فصل قابس الكهرباء وكابل الهاتف/الألياف تماماً أثناء العواصف الرعدية القوية. الصواعق يمكن أن تنتقل عبر الأسلاك النحاسية وتحرق المودم في ثانية. إذا كنت لا تريد فصله، اشترِ 'مأخذ كهربائي' مزوداً بمانع صواعق (Surge Protector).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment changer les DNS sur Android en 2026 ?",
+    "output": "C'est devenu très simple : Allez dans Paramètres > Connexion > Plus de paramètres de connexion > **DNS Privé**. Entrez `dns.google` ou `1dot1dot1dot1.cloudflare-dns.com`. Cela sécurise vos requêtes et peut même accélérer le chargement des pages web.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and how does it feel?",
+    "output": "Packet loss is when data gets lost on its way to you. It feels like 'teleporting' in a game or seeing blocky squares in a video call. It’s usually caused by a bad Wi-Fi signal or a damaged cable. Speed doesn't matter if the data never arrives!",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على 90 ميغا فقط بينما اشتراكي 100 ميغا؟",
+    "output": "هذا طبيعي جداً. هناك ما يسمى بـ 'Overhead'؛ أي أن جزءاً من السرعة يُستخدم لإدارة عملية نقل البيانات نفسها (مثل أجور الشحن). إذا كنت تحصل على 92-95 ميغا في اختبار السرعة، فأنت تحصل على العلامة الكاملة فعلياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi ne marche plus quand j'allume le micro-ondes ?",
+    "output": "Le micro-ondes fuit des ondes sur la fréquence 2.4 GHz, qui est la même que le vieux Wi-Fi. C'est comme essayer de chuchoter à côté d'un moteur d'avion. Passez au **5 GHz**, qui utilise une fréquence totalement différente et ne sera jamais perturbé par votre pop-corn.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it worth buying a 'Gaming Router' in 2026?",
+    "output": "Only if you have a busy house. A gaming router won't make your 'internet' faster, but it has a faster CPU to handle 20 devices at once and better software to prioritize your games. If you live alone, a standard high-quality router is 99% the same experience.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة الـ 'DMZ' وهل هي خطيرة؟",
+    "output": "الـ DMZ تفتح جميع المنافذ لجهاز معين. هي رائعة للألعاب (PlayStation) لحل مشاكل الاتصال. لكنها **خطيرة جداً** للحواسيب؛ لأنها تتركها 'عارية' تماماً أمام المخترقين في الإنترنت. استخدمها فقط لأجهزة الألعاب وليس لأجهزة العمل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si quelqu'un a piraté mon Wi-Fi ?",
+    "output": "Regardez la liste des clients (Client List) dans l'interface de votre box. Si vous voyez 'iPhone de Samy' et que vous ne connaissez pas de Samy, vous avez un intrus. En 2026, la plupart des pirates ne volent pas vos fichiers, ils volent juste votre connexion pour ne pas payer la leur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'IPv6' and do I need to care in Algeria?",
+    "output": "IPv6 is the new address system for the internet. In 2026, Algeria is slowly moving toward it. For now, you don't need to do anything. It won't make you faster, but eventually, it will be the only way to connect. Your modern router already handles it in the background.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يجب وضع المودم في مكان مرتفع؟",
+    "output": "لأن موجات الواي فاي تنتشر للأسفل وللجوانب أكثر مما تنتشر للأعلى. وضعه على الأرض يجعل نصف الإشارة يمتصها السيراميك والخرسانة. وضعه فوق خزانة خشبية في وسط المنزل يضمن وصول الإشارة لكل الغرف بأقل مجهود.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la durée de vie d'une box fibre ?",
+    "output": "Environ 3 à 5 ans. En 2026, les composants chauffent beaucoup et la technologie évolue vite. Si votre box commence à redémarrer sans raison ou si le Wi-Fi devient instable après quelques années, demandez un remplacement à votre agence ; le matériel vieillit aussi !",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Qu'est-ce qu'une carte eSIM ?",
+    "output": "Une eSIM est une carte SIM electronique directement soudee a la carte mere de votre telephone lors de sa fabrication. Au lieu d'inserer une puce en plastique, vous scannez simplement un code QR fourni par l'operateur pour telecharger votre profil et activer la ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment le GPS fonctionne-t-il meme sans connexion Internet ?",
+    "output": "Le recepteur GPS de votre telephone ecoute les signaux radio envoyes par les satellites en orbite. Il n'a besoin d'aucune donnee cellulaire pour calculer sa position. Cependant, sans Internet, vous ne pourrez pas telecharger la carte de la route (comme sur Google Maps) pour afficher cette position visuellement, a moins de l'avoir telechargee a l'avance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Qu'est-ce que le mode 'Pass-through' sur un routeur VPN ?",
+    "output": "Le VPN Pass-through est une fonctionnalite qui permet a un appareil de votre reseau local (comme un ordinateur portable pro) d'etablir son propre tunnel VPN securise avec le bureau, en le laissant traverser le pare-feu du routeur domestique sans etre bloque par les regles de securite.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A quoi sert le cache DNS sur mon ordinateur ?",
+    "output": "Pour eviter d'interroger le serveur DNS a chaque fois que vous cliquez sur une page web, votre ordinateur enregistre localement (en cache) les adresses IP des sites recemment visites. Si le site change d'IP, vous devrez vider (flush) ce cache pour obtenir la nouvelle adresse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi ma television connectee a du mal a lire Netflix en 4K en Wi-Fi ?",
+    "output": "La 4K demande beaucoup de bande passante continue. Si votre TV est loin du routeur ou connectee a la bande 2,4 GHz, les interferences ou une mauvaise reception provoqueront du buffering. Pour le streaming 4K, il est toujours recommande de brancher la TV avec un cable Ethernet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Que signifie 'Perte de paquets' (Packet Loss) ?",
+    "output": "Les donnees sur Internet voyagent sous forme de petits morceaux appeles 'paquets'. La perte de paquets survient quand certains de ces morceaux n'arrivent jamais a destination a cause de cables defectueux, de routeurs satures ou de Wi-Fi perturbe. Cela provoque des freezes dans les jeux et des voix robotiques en appel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment fonctionne un repeteur Wi-Fi (Wi-Fi Repeater) ?",
+    "output": "Un repeteur Wi-Fi capte le signal de votre box internet, l'amplifie et le rediffuse pour etendre la zone de couverture. Cependant, comme il utilise la meme radio pour recevoir et reemettre, il divise generalement votre vitesse Wi-Fi par deux par rapport a la box principale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi le protocole FTP ?",
+    "output": "Le FTP (File Transfer Protocol) est une ancienne norme d'Internet concue specifiquement pour telecharger ou envoyer de gros fichiers vers un serveur. Il est de plus en plus remplace par SFTP, qui fait la meme chose mais en chiffrant les donnees pour eviter qu'elles ne soient interceptees.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi les operateurs parlent de 'Data illimitee' avec un asterisque ?",
+    "output": "Beaucoup de forfaits dits 'illimites' ont une politique d'utilisation equitable (Fair Use). Une fois que vous avez consomme une certaine quantite massive de donnees (ex: 200 Go), l'operateur ne vous coupe pas l'Internet, mais bride votre vitesse drastiquement (par exemple a 1 Mbps) pour eviter de saturer le reseau pour les autres.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une attaque 'Man-in-the-Middle' sur un reseau Wi-Fi public ?",
+    "output": "Dans un Wi-Fi de cafe, un pirate peut se positionner virtuellement entre votre ordinateur et le routeur. Toutes les donnees que vous envoyez passent d'abord par son ordinateur. Si le site n'est pas securise (sans HTTPS), il peut lire vos messages et mots de passe en clair avant de les faire suivre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A quoi sert l'UPnP (Universal Plug and Play) sur ma box ?",
+    "output": "L'UPnP permet aux applications (comme les jeux video sur Xbox ou PlayStation) d'ouvrir automatiquement les ports du routeur dont elles ont besoin pour fonctionner en ligne sans que vous ayez a configurer le 'Port Forwarding' manuellement. C'est pratique, mais c'est un leger risque de securite si un virus l'utilise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Quelle est la difference entre HTTP et HTTPS ?",
+    "output": "HTTP transmet vos donnees (comme les mots de passe) en texte clair. N'importe qui sur le reseau peut les lire. HTTPS ajoute un 'S' pour Secure : il chiffre entierement la communication entre votre navigateur et le site web a l'aide du protocole TLS, rendant les donnees illisibles en cas d'interception.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Qu'est-ce que le FTTC par rapport au FTTH ?",
+    "output": "FTTH (Fiber To The Home) amene la fibre jusqu'a l'interieur de votre salon, offrant des vitesses maximales. FTTC (Fiber To The Cabinet) arrete la fibre a une armoire dans la rue. Le reste du trajet jusqu'a votre maison se fait via les vieux cables en cuivre (VDSL), ce qui reduit grandement la vitesse finale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment fonctionne le mode Avion ?",
+    "output": "Le mode avion coupe l'alimentation de toutes les puces de transmission radio de votre appareil : cellulaire, Wi-Fi, Bluetooth et GPS. Cela empeche toute emission d'ondes qui pourrait interferer avec les systemes de navigation des avions.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi est-ce que je capte la 4G de mon operateur, mais je n'arrive pas a charger une page web ?",
+    "output": "Avoir un bon signal (les barres reseau) signifie juste que vous etes proche de l'antenne. Mais si cette antenne (ou la fibre qui la relie a Internet) est saturee par des milliers de personnes lors d'un concert ou dans un embouteillage, les donnees ne passeront pas, meme avec un signal au maximum.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi un masque de sous-reseau (Subnet Mask) ?",
+    "output": "Un masque de sous-reseau (comme 255.255.255.0) indique a votre ordinateur quelle partie de l'adresse IP identifie le reseau global et quelle partie identifie l'appareil specifique. Cela permet a l'ordinateur de savoir si l'appareil a qui il veut parler est sur le meme Wi-Fi ou sur Internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une adresse IP Statique ?",
+    "output": "Contrairement a une IP dynamique qui change, une IP statique est une adresse fixe qui ne changera jamais. C'est indispensable pour les serveurs d'entreprise ou les cameras de securite afin que les autres appareils ou utilisateurs sachent toujours a quelle adresse exacte les trouver.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Que signifie le terme 'Firewall' (Pare-feu) ?",
+    "output": "Un pare-feu est un logiciel ou un equipement qui inspecte toutes les donnees qui entrent et sortent de votre reseau. En se basant sur des regles de securite strictes, il bloque les connexions entrantes non sollicitees (comme les tentatives de piratage) tout en laissant passer vos requetes web legitimes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment fonctionne la technologie NFC pour les paiements ?",
+    "output": "Le NFC est une norme de transmission radio a tres courte portee. Quand vous approchez votre telephone du terminal, le terminal emet un petit champ magnetique qui reveille la puce NFC du telephone et permet l'echange securise des donnees bancaires en une fraction de seconde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi certaines cles USB ont un port bleu et d'autres noir ?",
+    "output": "Le plastique bleu a l'interieur du connecteur indique qu'il s'agit d'une cle USB 3.0 (ou version superieure), qui est beaucoup plus rapide. Le noir indique l'ancienne norme USB 2.0, plus lente. Pour profiter de la vitesse, il faut brancher la cle bleue dans un port bleu de l'ordinateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A quoi sert le filtre ADSL qu'on mettait sur les prises telephoniques ?",
+    "output": "L'ADSL fait passer Internet sur le meme cable que le telephone fixe, mais a des frequences sonores tres elevees (inaudibles). Le filtre ADSL separe ces hautes frequences des basses frequences de la voix. Sans filtre, le signal Internet creerait des gresillements insupportables lors d'un appel telephonique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi un modem ?",
+    "output": "Un Modem (MOdulateur-DEModulateur) est l'appareil qui traduit le signal analogique arrivant du mur (par cable, ADSL ou fibre) en signal numerique (des 0 et des 1) que votre ordinateur peut comprendre, et vice versa.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi les cables fibres optiques sous-marins sont-ils si importants ?",
+    "output": "Pres de 99% du trafic Internet mondial transite par d'immenses cables en fibre optique poses au fond des oceans, et non par des satellites. Si un cable sous-marin entre deux continents est coupe (par une ancre de bateau par exemple), la connexion entre ces continents peut etre fortement ralentie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Que veut dire l'acronyme LAN ?",
+    "output": "LAN (Local Area Network) designe le reseau informatique local prive de votre maison ou de votre bureau. Tous les appareils (PC, TV, telephones) connectes au meme routeur font partie de ce LAN.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un WAN ?",
+    "output": "WAN (Wide Area Network) est un reseau etendu qui relie plusieurs reseaux LAN entre eux a travers de grandes distances. L'Internet lui-meme est le plus grand reseau WAN du monde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi certains emails tombent-ils dans les spams ?",
+    "output": "Les serveurs de messagerie (comme Gmail) utilisent des algorithmes pour verifier la reputation de l'envoyeur, les mots cles du message et si les protocoles d'authentification (SPF, DKIM) sont respectes. Si un email echoue a ces tests ou ressemble a une pub agressive, il est classe comme spam.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Qu'est-ce que le protocole SMTP ?",
+    "output": "Le Simple Mail Transfer Protocol est la regle standard utilisee sur Internet pour ENVOYER des courriers electroniques d'un serveur a un autre. Pour RECEVOIR ces emails sur votre telephone, vous utilisez generalement d'autres protocoles comme l'IMAP ou le POP3.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi un reseau P2P (Peer-to-Peer) ?",
+    "output": "Dans un reseau classique, tout le monde telecharge un fichier depuis un serveur central. Dans un reseau P2P (comme BitTorrent), il n'y a pas de serveur. Chaque utilisateur qui telecharge le fichier l'envoie egalement en meme temps aux autres utilisateurs, creant un reseau decentralise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment marche le chiffrement de bout en bout (End-to-End Encryption) ?",
+    "output": "Sur WhatsApp par exemple, votre message est brouille avec une cle mathematique complexe directement sur votre telephone. Il reste brouille pendant son voyage sur Internet et sur les serveurs de WhatsApp. Seul le telephone du destinataire possede la cle correspondante pour le debrouiller et le lire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi est-il dangereux d'utiliser le meme mot de passe partout ?",
+    "output": "Si un petit site peu securise sur lequel vous etes inscrit se fait pirater, les pirates recuperent votre adresse email et ce mot de passe. Ils vont ensuite tester cette meme combinaison sur des sites importants comme Gmail, votre banque ou PayPal pour y acceder illegalement.",
+    "lang": "fr"
+  }
+]

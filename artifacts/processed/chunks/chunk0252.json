@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je utiliser ma propre 'Android TV Box' avec votre service IPTV ?",
+    "output": "Oui, vous pouvez télécharger notre application sur n'importe quel appareil Android. Cependant, pour une expérience fluide et un support technique garanti, nous recommandons notre décodeur officiel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر رسالة 'خطأ في الشبكة' عند محاولة تعبئة الرصيد بالبطاقة الذهبية؟",
+    "output": "قد يكون هناك صيانة في بوابة الدفع الإلكتروني لبريد الجزائر، أو أن رصيد بطاقتك غير كافٍ. جرب المحاولة مرة أخرى لاحقاً أو استخدم تطبيق 'بريدي موب' مباشرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I block 'P2P/Torrent' traffic on my router to save bandwidth?",
+    "output": "Yes, some routers have 'Application Filtering' or 'DPI' (Deep Packet Inspection). You can enable it under Security settings to block 'BitTorrent' protocols for all users on the network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est victime d'un 'court-circuit' ?",
+    "output": "Si votre téléphone fixe est totalement muet (pas de tonalité) et que l'internet est coupé, il y a probablement un court-circuit sur votre installation. Vérifiez vos prises et vos filtres ADSL.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'تنبيه الرسائل النصية' عند صدور الفاتورة.",
+    "output": "الخدمة مفعلة تلقائياً لجميع المشتركين. بمجرد صدور فاتورتك الشهرية، ستصلك رسالة نصية تحتوي على المبلغ المستحق ورابط الدفع الإلكتروني لتسهيل العملية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'Beamforming' on my router? Does it help with range?",
+    "output": "Beamforming is usually enabled by default in 'Advanced Wireless' settings. It helps the router 'focus' the Wi-Fi signal toward your device rather than broadcasting it everywhere, improving stability at long distances.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je demander une 'Facture Détaillée' de mes appels vers l'étranger ?",
+    "output": "Oui, cette option est disponible sur demande en agence ou via l'E-Espace Client. Vous verrez l'heure, la durée et le coût exact de chaque appel international effectué.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا أستطيع إرسال رسائل 'SMS' رغم وجود رصيد كافٍ؟",
+    "output": "تأكد من إعدادات 'مركز الرسائل' (SMS Center) في هاتفك. الرقم الصحيح لشبكتنا هو +213XXXXXXXXX. إذا كان الرقم المدخل مختلفاً، فلن تتمكن من إرسال أي رسالة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Port Triggering' instead of Port Forwarding for my game console?",
+    "output": "Yes. Port Triggering is safer because it only opens ports when the console is actually playing, and it closes them when finished. It’s ideal for games like Destiny or Call of Duty.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est trop chaud (Surchauffe) ?",
+    "output": "Si le boîtier est brûlant au toucher et que l'internet se coupe sans raison, le modem surchauffe. Placez-le dans un endroit aéré et évitez de le couvrir avec des objets ou des nappes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة التواصل الاجتماعي' الأسبوعية.",
+    "output": "اطلب الكود *444# واختر 'الباقات الأسبوعية' ثم 'تواصل'. ستمنحك باقة غير محدودة لفيسبوك وإنستغرام وواتساب لمدة 7 أيام بسعر مخفض جداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check the 'Data Integrity' of my downloads? My files are often corrupted.",
+    "output": "Corruption is usually a sign of 'Packet Errors' on the line. Check your modem's DSL status for 'CRC Errors'. If the count is high, your copper cable might be damaged and needs replacing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer mon numéro de téléphone tout en gardant ma carte SIM ?",
+    "output": "Techniquement, non. Chaque numéro est lié physiquement à une carte SIM. Pour changer de numéro, vous devez acheter une nouvelle carte SIM 'Vierge' en agence et y associer votre nouveau choix.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر شبكة الواي فاي 'مخفية' رغم أنني لم أقم بإخفائها؟",
+    "output": "قد يكون المودم قد تعرض لإعادة ضبط تلقائية (Reset). حاول البحث عن الشبكة بالاسم الافتراضي الموجود خلف المودم، أو ادخل للإعدادات وتأكد من تفعيل خيار 'SSID Broadcast'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Google Public DNS' (8.8.8.8) on your 4G network?",
+    "output": "Yes, you can configure it manually in your device's Wi-Fi settings. It often improves reliability if our default DNS servers are under heavy load or maintenance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma demande de 'Migration vers la Fibre' a été acceptée ?",
+    "output": "Une fois l'étude technique terminée, vous recevrez un SMS vous invitant à passer en agence pour signer le nouveau contrat. Un technicien vous appellera ensuite pour fixer un rendez-vous d'installation.",
+    "fr": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'وضع الطيران' في المودم (إيقاف البث اللاسلكي فقط).",
+    "output": "يمكنك الضغط على زر 'Wi-Fi' أو 'WLAN' الموجود خلف المودم لمدة ثوانٍ. ستنطفئ لمبة الواي فاي وسيبقى الإنترنت يعمل فقط عبر كابل الـ Ethernet للحفاظ على الخصوصية وتقليل الإشعاع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'WPS' temporarily to connect my new printer?",
+    "output": "Press the physical 'WPS' button on the back of the router for 2 seconds until the WPS light blinks. You then have 2 minutes to press the WPS button on your printer to pair them automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser ma connexion pour faire du 'Mining' de Bitcoin ?",
+    "output": "Oui, mais le mining consomme énormément d'électricité et très peu de data. Assurez-vous simplement que votre connexion est stable car une déconnexion peut vous faire perdre votre 'part' de calcul (Share).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر رسالة 'البطاقة غير صالحة' عند وضع الشريحة في هاتف آيفون جديد؟",
+    "output": "هذا يعني غالباً أن الآيفون 'مقفل' (Locked) على شبكة خارجية (مثل شبكات أوروبا أو أمريكا). ستحتاج لفك قفل الهاتف لكي يعمل على شريحتنا المحلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I block 'Ads' at the router level without installing extensions?",
+    "output": "Yes, by using an 'Ad-blocking DNS' like AdGuard DNS (94.140.14.14) in your router settings. This will automatically block ads on all apps, including YouTube and games, for everyone at home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem ADSL est compatible avec la 'VDSL2' ?",
+    "output": "Regardez sous le modem ou dans l'interface. S'il supporte le profil '17a' ou '30a', il est compatible VDSL2. Si c'est un ancien modem ADSL2+, il sera limité à 24 Mbps maximum.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'المكالمات الجماعية' (Conference Call) لثلاثة أشخاص.",
+    "output": "اتصل بالشخص الأول، بمجرد الرد اضغط 'إضافة مكالمة' واتصل بالثاني، ثم اضغط 'دمج المكالمات' (Merge). يمكنك الآن التحدث مع الشخصين في وقت واحد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check if my 'Fiber Cable' is bent too much (Signal Loss)?",
+    "output": "Fiber cables are fragile. If the yellow cable is bent at a sharp 90-degree angle, it will cause 'Light Leakage'. Ensure all bends have a radius of at least 3cm to avoid speed drops.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je demander un 'Transfert de Ligne' vers ma nouvelle maison ?",
+    "output": "Oui, c'est le service 'Déménagement'. Déposez une demande en agence avec votre nouvelle adresse. Si la zone est couverte, nous transférerons votre abonnement et votre numéro sans frais supplémentaires.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا أستطيع الدخول لصفحة المودم 192.168.1.1 من متصفح الهاتف؟",
+    "output": "تأكد من أنك متصل بالواي فاي الخاص بالمودم وليس ببيانات الهاتف. أيضاً، جرب كتابة العنوان كاملاً: http://192.168.1.1 لضمان عدم توجيهك لنتائج بحث جوجل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Wi-Fi Calling' (VoWiFi) while I am on a plane with Wi-Fi?",
+    "output": "Yes, if the airline's Wi-Fi doesn't block VPN/VoIP traffic. Your phone will show 'Telecom Wi-Fi Calling' and you can send/receive SMS and calls using your local home rates.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est en 'Dérangement' ou si c'est une coupure générale ?",
+    "output": "Si vos voisins qui ont le même opérateur ont toujours internet, le problème est local (votre ligne). Si tout le quartier est coupé, c'est une panne réseau générale en cours de réparation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الألعاب' (Gaming Pack) لتقليل اللاغ.",
+    "output": "الباقة متوفرة عبر تطبيقنا الرسمي. عند تفعيلها، يتم إعطاء 'أولوية' (Priority) لحزم بيانات الألعاب على شبكتنا، مما يقلل البينغ ويجعله أكثر استقراراً في ألعاب مثل PUBG و Free Fire.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'Band Steering' to combine 2.4GHz and 5GHz SSIDs?",
+    "output": "In Wireless Settings, enable 'Band Steering' or 'Smart Connect'. This creates a single Wi-Fi name. The router will then automatically move devices to the best band based on their distance.",
+    "lang": "en"
+  }
+]

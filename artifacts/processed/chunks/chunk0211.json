@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف يمكنني تفعيل خاصية 'التنبيهات عند استهلاك 80% من الباقة'؟",
+    "output": "هذه الخاصية مفعلة تلقائياً لجميع المشتركين؛ ستصلك رسالة نصية قصيرة فور وصول استهلاكك إلى 80% ثم 100% من حجم البيانات المتاحة لضمان عدم احتساب مبالغ إضافية خارج الباقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un 'DNS' et pourquoi changer pour celui de Cloudflare (1.1.1.1) ?",
+    "output": "Le DNS est l'annuaire d'Internet qui convertit les noms de sites (https://www.google.com/search?q=google.com) en adresses IP. Passer à Cloudflare peut accélérer la navigation, améliorer la confidentialité (pas de revente de données) et contourner certains blocages imposés par votre FAI.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the '5G Standalone' (SA) vs '5G Non-Standalone' (NSA) architecture?",
+    "output": "5G NSA uses an existing 4G core to manage connections, making it faster to deploy but limited in latency. 5G SA uses a dedicated 5G core, enabling ultra-low latency, better coverage, and 'Network Slicing' for specific industrial uses.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة الفرق بين شريحة 'eSIM' والشريحة التقليدية.",
+    "output": "الشريحة التقليدية هي قطعة بلاستيكية تُدخل في الهاتف، أما eSIM فهي شريحة مدمجة داخل لوحة أم الجهاز يتم تفعيلها برمجياً عبر كود QR، مما يسهل التنقل بين الأرقام دون الحاجة لتبديل القطع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer le 'VPN Passthrough' sur mon routeur domestique ?",
+    "output": "Allez dans les paramètres de sécurité ou de pare-feu de votre routeur et cochez les options 'PPTP Passthrough' ou 'L2TP Passthrough'. Cela permet au trafic VPN de traverser votre routeur sans être bloqué par le NAT.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check my 'Signal Strength' in dBm on an Android phone?",
+    "output": "Go to Settings > About Phone > Status > SIM Status (or Network). Look for 'Signal Strength'. A value of -50 dBm to -70 dBm is excellent, while -110 dBm or lower indicates very poor reception.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'الرصيد الاحتياطي' وكيف يمكنني استخدامه؟",
+    "output": "هي خدمة تمنحك رصيداً طارئاً عند نفاد رصيدك الأساسي؛ يمكنك تفعيلها بإرسال كود الخدمة المخصص، وسيتم خصم المبلغ تلقائياً عند قيامك بعملية الشحن القادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est l'utilité du protocole 'UPnP' et est-il sécurisé ?",
+    "output": "L'UPnP permet aux appareils (consoles, caméras) d'ouvrir automatiquement les ports nécessaires sur le routeur. Ce n'est pas totalement sécurisé car un logiciel malveillant pourrait aussi ouvrir des ports sans votre permission.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MU-MIMO' and how does it help multiple users on one Wi-Fi network?",
+    "output": "MU-MIMO (Multiple User, Multiple Input, Multiple Output) allows a router to communicate with multiple devices simultaneously rather than waiting in turns. This significantly improves network efficiency when many people are streaming or gaming at once.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إيقاف 'تحديثات النظام' من استهلاك بيانات الشريحة؟",
+    "output": "انتقل إلى إعدادات متجر التطبيقات (App Store أو Play Store) واضبط 'تحديث التطبيقات تلقائياً' على 'عبر Wi-Fi فقط'، وكذلك في إعدادات النظام تأكد من إيقاف 'تنزيل التحديثات عبر البيانات الخلوية'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment créer un 'Pont' (Bridge Mode) avec ma box opérateur ?",
+    "output": "Activez le 'Mode Bridge' dans l'interface de votre box pour désactiver ses fonctions de routage. Connectez ensuite votre propre routeur personnel au port LAN 1 de la box pour qu'il gère seul l'intégralité du réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I perform a 'Ping Test' to a specific server in Windows?",
+    "output": "Open Command Prompt and type 'ping' followed by the address (e.g., ping 8.8.8.8). It will show you the round-trip time in milliseconds and whether any packets were lost during transmission.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'حظر الأرقام غير المعروفة' في هاتفي.",
+    "output": "في تطبيق الهاتف، اذهب إلى الإعدادات > حظر الأرقام، وفعّل خيار 'حظر المتصلين المجهولين'. سيقوم النظام تلقائياً برفض أي مكالمة من رقم ليس مسجلاً في قائمة جهات اتصالك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre le Wi-Fi 2.4 GHz et le Wi-Fi 5 GHz ?",
+    "output": "Le 2.4 GHz a une meilleure portée et traverse mieux les murs mais est plus lent. Le 5 GHz est beaucoup plus rapide et moins encombré mais sa portée est plus courte et il est plus sensible aux obstacles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Network Congestion' and why does my internet slow down at night?",
+    "output": "Network congestion occurs when too many users in your neighborhood use the same bandwidth simultaneously (peak hours). It's common with Cable and 4G/5G connections where the local node's capacity reaches its limit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير 'اسم شبكة الواي فاي' (SSID) من هاتفي؟",
+    "output": "اتصل بالشبكة، افتح المتصفح وأدخل عنوان الراوتر (غالباً 192.168.1.1)، سجل الدخول، ثم انتقل إلى قسم 'Wireless' وقم بتعديل حقل 'SSID Name' واضغط حفظ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Répéteur Wi-Fi' pour mon garage extérieur ?",
+    "output": "Oui, mais le répéteur doit être placé à mi-chemin entre le routeur et le garage, là où il reçoit encore un bon signal. S'il est trop loin, il répétera un signal de mauvaise qualité et instable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set a 'Static IP' for my printer so it doesn't lose connection?",
+    "output": "Go to your router's DHCP settings and find 'Address Reservation'. Link the printer's MAC address to a specific IP address (like 192.168.1.50). Now the printer will always receive the same IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي فائدة تفعيل 'بروتوكول IPv6' في إعدادات الإنترنت؟",
+    "output": "IPv6 هو الإصدار الأحدث من عناوين الإنترنت الذي يوفر عدداً غير محدود من العناوين؛ تفعيله يحسن الأداء في بعض الألعاب والتطبيقات الحديثة ويقلل الحاجة لتقنيات معقدة مثل NAT.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Packet Inspection' (DPI) and how is it used by ISPs?",
+    "output": "Deep Packet Inspection (DPI) allows ISPs to examine the data part of a packet as it passes a checkpoint. It's used for network management, security, and sometimes for 'Throttling' specific types of traffic like P2P or streaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إعداد 'تنبيه استهلاك البيانات' على هواتف الآيفون؟",
+    "output": "الآيفون لا يدعم تحديد حد أقصى للبيانات بشكل تلقائي مثل الأندرويد، ولكن يمكنك مراقبة الاستهلاك في 'الإعدادات > خلوي' وإعادة تعيين الإحصاييات يدوياً بداية كل شهر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني تحسين سرعة 'الرفع' (Upload) في شبكة الفايبر؟",
+    "output": "تأكد من استخدام كابل إيثرنت بدلاً من الواي فاي، وتجنب استخدام تطبيقات الـ VPN التي قد تحد من سرعة الرفع، وتأكد من عدم وجود أجهزة أخرى تقوم برفع ملفات ضخمة في نفس الوقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm setting up a small home office. Should I use a 'Mesh' system or 'Access Points' with Ethernet backhaul?",
+    "output": "For professional stability, Access Points (APs) with Ethernet backhaul are superior. Each AP has a dedicated wired connection to the switch, ensuring full speed and lower latency. Mesh systems are easier to install but often rely on wireless signals between nodes, which can be degraded by distance and obstacles.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Anycast' and how does it improve DNS response times?",
+    "output": "Anycast is a routing method where multiple servers share the same IP address. The network automatically routes your request to the geographically closest server, significantly reducing latency and providing automatic failover if one node goes down.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la différence entre une IP publique fixe et une IP dynamique ?",
+    "output": "Une IP fixe ne change jamais, ce qui est idéal pour héberger des serveurs. Une IP dynamique change périodiquement (souvent à chaque redémarrage), ce qui est la norme pour les connexions résidentielles classiques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and why is it a problem for gaming?",
+    "output": "Double NAT happens when you connect a personal router to a router provided by your ISP. This creates two layers of address translation, which often blocks incoming connections and causes 'Strict NAT' issues in online games.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة كمية البيانات المتبقية في باقتي؟",
+    "output": "يمكنك معرفة الرصيد المتبقي بإرسال رسالة نصية تحتوي على كود الاستعلام الخاص بمزودك (مثل '1' إلى 900) أو ببساطة عبر فحص العداد المباشر في الصفحة الرئيسية لتطبيقنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'WPA3' and is it worth enabling on my router?",
+    "output": "WPA3 is the latest Wi-Fi security standard. It offers much stronger encryption than WPA2 and protects against password guessing attacks. If your router and devices support it, you should definitely enable it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up a 'Guest Network' and why is it safer?",
+    "output": "In your router settings, enable the 'Guest Network' option. This creates a separate Wi-Fi name for visitors, preventing them from accessing your private files, computers, or IoT devices on your main network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'BGP' (Border Gateway Protocol) and why is it called the 'glue' of the internet?",
+    "output": "BGP is the protocol used to exchange routing information between different networks (Autonomous Systems) on the internet. It is the 'glue' because it determines the most efficient path for data to travel across the global web of interconnected networks.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use 'Port 3389' for Remote Desktop (RDP)?",
+    "output": "It's open, but exposing 3389 to the internet is like leaving your front door wide open. Hackers constantly scan for it. Use a VPN to connect home first, or at the very least, change the external port to something obscure like 58932.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع إجراء مكالمات دولية من هاتفي؟",
+    "output": "المكالمات الدولية قد تكون مغلقة افتراضياً في بعض الباقات لتجنب المصاريف المفاجئة. يمكنك تفعيلها عبر تطبيقنا أو بزيارة الوكالة. تأكد أيضاً من وجود رصيد كافٍ لأن الباقات المحلية لا تشمل الدولي عادة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux demander un remboursement si internet ne fonctionne pas pendant 3 jours ?",
+    "output": "Oui, si la panne est due à un incident technique de notre côté, vous pouvez demander un geste commercial ou un prorata sur votre prochaine facture en vous présentant en agence après le rétablissement du service.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Lag Spikes' in online games like Valorant or CS:GO?",
+    "output": "Lag spikes are often caused by 'Bufferbloat'. This happens when someone else on your Wi-Fi starts a download or uploads a photo. Use an Ethernet cable and enable 'Smart Queue Management' (SQM) or QoS in your router to prioritize game traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة رقم هاتفي الثابت إذا نسيته؟",
+    "output": "بسيطة! ارفع سماعة الهاتف واطلب الرقم '1500' أو اتصل بهاتفك المحمول ليرن ويظهر الرقم. يمكنك أيضاً العثور عليه في تطبيقنا الرسمي أو في فاتورة الاشتراك الشهرية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer la langue des SMS de notification ?",
+    "output": "Oui, vous pouvez choisir entre l'Arabe et le Français. Pour cela, accédez à votre espace client en ligne ou demandez le changement directement au conseiller lors de votre prochain passage en agence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 8080' for an alternative web port?",
+    "output": "Yes, Port 8080 is open and commonly used for development servers (like Node.js or Python) or proxy management. It's a safe and standard alternative to Port 80.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة الإنترنت عند استخدام 'البلوتوث'؟",
+    "output": "البلوتوث والواي فاي (بتردد 2.4 جيجا) يعملان على نفس التردد اللاسلكي. هذا يسبب تداخلاً. الحل الأفضل هو استخدام تردد الـ 5 جيجا للواي فاي، فهو لا يتأثر بالبلوتوث إطلاقاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si quelqu'un utilise mon Wi-Fi sans permission ?",
+    "output": "Connectez-vous à l'interface de votre box (192.168.1.1) et regardez la liste des 'Clients connectés' ou 'DHCP Lease'. Si vous voyez un appareil inconnu, changez immédiatement votre mot de passe Wi-Fi et utilisez le chiffrement WPA2.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Server Connection Timed Out' on a PlayStation?",
+    "output": "Check your MTU settings. By default it's 1500, but try lowering it to 1450 or 1473 in the PSN network settings. This helps data packets pass through complex network routes without getting fragmented or lost.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد الحصول على 'عنوان IP' جزائري وأنا في السفر. كيف؟",
+    "output": "ستحتاج لإعداد سيرفر VPN في منزلك (على راوتر يدعم ذلك أو على حاسوب). عند سفرك، اتصل بهذا السيرفر، وسيبدو للإنترنت وكأنك تتصفح من داخل منزلك في الجزائر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher ma console de jeux en USB sur la box pour avoir internet ?",
+    "output": "Non, les ports USB de la box servent uniquement au partage de fichiers ou d'imprimantes. Pour avoir internet sur votre console, vous devez utiliser soit un câble Ethernet (RJ45), soit le Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 25' for my own mail server?",
+    "output": "Port 25 is often blocked by ISPs to prevent spam bots. We recommend using Port 587 (Submission) or Port 465 (SMTPS) for sending emails. They are more secure and much more likely to be open.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي تنبيه 'بيانات الهاتف منخفضة' رغم أنني شحنت اليوم؟",
+    "output": "هذا تنبيه من هاتفك وليس من الشبكة. هاتفك يراقب استهلاكك الشخصي بناءً على حد معين أنت وضعته في الإعدادات. اذهب لإعدادات 'استخدام البيانات' في هاتفك وارفع الحد أو قم بإلغائه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que l'exposition au Wi-Fi est dangereuse pour la santé ?",
+    "output": "Selon les normes internationales actuelles (OMS), les ondes Wi-Fi sont considérées comme non ionisantes et sans danger aux niveaux d'exposition domestique. Si vous êtes inquiet, vous pouvez éteindre le Wi-Fi la nuit ou éloigner la box des lits.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'DNS_PROBE_FINISHED_NXDOMAIN' on Chrome?",
+    "output": "This means the DNS can't find the website. Try flushing your DNS: open Command Prompt as admin and type 'ipconfig /flushdns'. If that doesn't work, clear your browser's 'Host Cache' or check for typos in the URL.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على 'مودم ألياف' إضافي.",
+    "output": "الألياف البصرية تعمل بنظام جهاز واحد (ONT) لكل خط. لا يمكنك إضافة مودم ألياف آخر بنفس الطريقة، ولكن يمكنك شراء 'نقطة وصول' (Access Point) ووصلها بالمودم الأول لتوسيع التغطية في البيت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est infecté par un virus ?",
+    "output": "C'est rare, mais un modem peut être piraté pour changer ses DNS. Si vous êtes redirigé vers des sites bizarres ou si internet ralentit sans raison, faites un 'Reset' d'usine et changez le mot de passe 'admin' par défaut.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 5060' for a VoIP phone? My router is blocking it.",
+    "output": "Port 5060 is often used by the router's own internal VoIP system. If you want to use your own VoIP device, try using an alternative port like 5061 or 5070, or disable 'SIP ALG' in the router's security settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتم استهلاك باقة الإنترنت بسرعة عند استخدام 'تيك توك'؟",
+    "output": "تيك توك تطبيق 'شره' للبيانات لأنه يحمل الفيديوهات بدقة عالية تلقائياً. ننصحك بتفعيل وضع 'توفير البيانات' داخل إعدادات تيك توك، وتقليل جودة الفيديو لتوفير ما يصل إلى 50% من استهلاكك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble Ethernet de 50 mètres pour mon PC ?",
+    "output": "Oui, sans problème. Les câbles Ethernet supportent des distances allant jusqu'à 100 mètres sans perte de signal ou de vitesse sensible. C'est bien plus efficace qu'un répéteur Wi-Fi pour les longues distances.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'One-way audio' on my VoIP calls?",
+    "output": "This is almost always caused by 'SIP ALG' in your router's firewall. Log into your router, find the SIP settings under 'Security' or 'Advanced', and disable 'SIP ALG'. This allows voice packets to flow correctly in both directions.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'إنترنت الأشياء' (IoT) في بيتي.",
+    "output": "تحتاج أولاً لمودم يدعم عدداً كبيراً من الأجهزة. ننصحك باستخدام شبكة 2.4 جيجا للأجهزة الذكية (مثل المصابيح والمكيفات) لأن مداها أطول. تأكد من عزل هذه الأجهزة في شبكة ضيوف (Guest Network) لزيادة الأمان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box surchauffe ?",
+    "output": "Si le boîtier est brûlant au toucher et que vous remarquez des déconnexions fréquentes, elle surchauffe. Ne la posez pas sur un tapis ou derrière une TV. Placez-la verticalement dans un endroit dégagé pour laisser l'air circuler.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 9000' for my self-hosted cloud software?",
+    "output": "Yes, Port 9000 is open and commonly used for apps like Portainer or Minio. It's a clean port and shouldn't interfere with standard web or system services.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع إرسال رسائل 'MMS'؟",
+    "output": "رسائل الـ MMS تتطلب إعدادات 'نقطة وصول' خاصة وتفعيل بيانات الهاتف (حتى لو لم يكن لديك باقة إنترنت). تأكد من صحة إعدادات الـ APN في هاتفك، علماً أن معظم الناس الآن يفضلون استخدام واتساب لنفس الغرض مجاناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser ma propre box à la place de celle fournie ?",
+    "output": "En ADSL, oui, n'importe quel modem-routeur fonctionne. En Fibre, c'est plus compliqué car l'ONT doit être enregistré sur notre réseau. La meilleure solution est de garder notre box et de brancher votre propre routeur derrière en mode 'Bridge'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi Signal Strong but No Internet' on an iPhone?",
+    "output": "Go to Settings > Wi-Fi, tap the 'i' next to your network, and toggle 'Private Wi-Fi Address' to OFF. Some routers get confused by Apple's randomized MAC addresses and block them for security. This fix works in seconds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على 'شريحة SIM' ثانية بنفس الرقم.",
+    "output": "تتوفر لدينا خدمة 'Multi-SIM' التي تتيح لك الحصول على شريحة ثانية (للبيانات فقط عادة) لتستخدمها في التابلت أو المودم المحمول، مع تقاسم نفس باقة الإنترنت الموجودة في شريحتك الأساسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon débit est limité par mon processeur ?",
+    "output": "Faites un test de débit tout en surveillant le 'Gestionnaire des tâches'. Si votre processeur (CPU) monte à 100% pendant le test, c'est votre PC qui n'arrive pas à traiter les données assez vite, et non la ligne qui est lente.",
+    "lang": "fr"
+  }
+]

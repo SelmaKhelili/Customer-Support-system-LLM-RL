@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ما هو الـ 'Bitrate' في فيديوهات اليوتيوب؟",
+    "output": "هو 'كمية البيانات' في كل ثانية من الفيديو. جودة 1080p بـ Bitrate عالٍ تبدو أفضل من 4K بـ Bitrate منخفض. إذا كانت الإنترنت عندك ضعيفة، خفض الجودة لـ 720p سيقلل الـ Bitrate ويجعل الفيديو يعمل دون تقطيع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi Windows me demande 'Réseau public ou privé' ?",
+    "output": "Si vous choisissez **Privé**, votre PC se laisse voir par les autres (imprimantes, partage de fichiers). Si vous choisissez **Public**, il se 'cache'. Choisissez toujours 'Public' dans les hôtels ou les cafés pour rester invisible aux yeux des curieux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' vs 'Bandwidth' (The Truck Analogy)?",
+    "output": "Bandwidth is how big the truck is (how much data it carries). Latency is how fast the truck drives (how long it takes to arrive). For downloading a movie, you want a BIG truck. For gaming, you want a FAST truck. Fiber gives you both.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'SSL Error' عند فتح بعض المواقع؟",
+    "output": "غالباً لأن 'تاريخ ووقت' حاسوبك غير صحيحين. التشفير يعتمد على الوقت لمطابقة شهادات الأمان. تأكد من ضبط الساعة في جهازك وستختفي المشكلة فوراً. إذا استمرت، فقد يكون الموقع نفسه يملك شهادة أمان منتهية الصلاحية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est piratée ?",
+    "output": "Si vous voyez des réglages que vous n'avez pas changés, ou si votre débit est anormalement lent même en Ethernet, vérifiez la liste des appareils connectés. Si un intrus est là, changez immédiatement le mot de passe Wi-Fi ET le mot de passe 'admin' de la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic DNS' (DDNS)?",
+    "output": "Since your home IP changes every day, DDNS gives you a permanent link (like `myserver.no-ip.com`) that always points to your router. It's essential if you want to access your home security cameras from your phone while you are at work.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Airtime Fairness' في الرواتر الحديثة؟",
+    "output": "تخيل أن عندك جهازاً قديماً وبطيئاً وجهازاً حديثاً. المودم العادي سينتظر الجهاز البطيء حتى ينهي كلامه، مما يبطئ الجميع. 'Airtime Fairness' تعطي كل جهاز وقتاً متساوياً؛ البطيء يتحدث في وقته، والحديث ينطلق بسرعة في وقته. الجميع يربح!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi saute quand j'utilise mon casque Bluetooth ?",
+    "output": "Le Bluetooth et le Wi-Fi 2.4GHz habitent dans la même 'rue'. En 2026, si vous utilisez beaucoup d'accessoires sans fil, passez absolument votre internet sur la bande **5GHz** ou **6GHz** pour éviter ces embouteillages d'ondes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Target Wake Time' (TWT)?",
+    "output": "It's a power-saving feature for IoT devices (like smart locks or sensors). Instead of being 'always on', the device wakes up at scheduled times to talk to the router. This can make batteries in smart home gadgets last for years instead of months.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط 'رسيفر' قديم بالألياف البصرية؟",
+    "output": "نعم، الرسيفر يحتاج فقط للإنترنت سواء عبر كابل إيثرنت أو قطعة 'Wi-Fi USB'. نوع التكنولوجيا (ألياف أو نحاس) لا يهم الرسيفر، ما يهمه هو توفر اتصال مستقر لتشغيل القنوات المشفرة بسلاسة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Ping' de Google (8.8.8.8) ?",
+    "output": "C'est le test de référence. Si vous pinguez 8.8.8.8 et que vous avez 40ms, votre connexion est excellente. Si vous avez 200ms, il y a un problème sur la ligne internationale. C'est l'outil n°1 pour savoir en 2 secondes si le problème vient de vous ou du fournisseur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 6E' and how is it different from Wi-Fi 6?",
+    "output": "The 'E' stands for **Extended**. Wi-Fi 6 uses 2.4 and 5GHz. Wi-Fi 6E adds a whole new **6GHz band**. It’s like discovering a secret, empty island where there is no interference from neighbors. If you live in a dense apartment building, it’s a game-changer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Splitter' في مودم الـ ADSL؟",
+    "output": "هو 'موزع' صغير يفصل إشارة الهاتف عن إشارة الإنترنت. بدونه، ستسمع 'وشوشة' قوية عند رفع سماعة الهاتف، وقد تنقطع الإنترنت بمجرد ورود مكالمة. في الألياف البصرية، لم نعد نحتاجه لأن الهاتف أصبح يعمل بتقنية الـ VoIP عبر المودم مباشرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'DNS Prefetching' and does it make my internet faster?",
+    "output": "It’s a sneaky trick! Your browser looks up the IP addresses of all the links on a page *before* you even click them. It doesn't increase your raw fiber speed, but it makes the web feel 'instant.' In 2026, it's enabled by default in most browsers to shave milliseconds off your browsing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل ورق القصدير (المنيوم) خلف المودم يقوي الإشارة فعلاً؟",
+    "output": "نعم، لكنه ليس سحراً. هو يعمل كـ 'عنكبوت عاكس'؛ يمنع الإشارة من الضياع خلف المودم (باتجاه الحائط) ويوجهها للأمام. إذا كان المودم في زاوية المنزل، ضع القصدير خلفه لترسل الإشارة لوسط الغرف. ستحصل على 'بار' إضافي، لكنك لن تكسر قوانين الفيزياء!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la différence entre 'WPA3-Personal' et 'WPA3-Enterprise' ?",
+    "output": "Le 'Personal' utilise un mot de passe unique pour tout le monde (comme chez vous). Le 'Enterprise' demande un nom d'utilisateur et un mot de passe par personne (via un serveur RADIUS). En 2026, pour votre maison à Alger, le 'Personal' est largement suffisant et bien moins galère à configurer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my Wi-Fi drop when I start a heavy download on my PC?",
+    "output": "Your router's 'brain' (CPU) might be overheating or maxing out. Processing a 500Mbps stream while managing 10 other devices is hard work. If your router is old, it might just 'choke.' In 2026, the fix is usually a router with a better processor or enabling **Flow Control** in your settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يصر التقني على عدم طي كابل الألياف البصرية (Fiber) بقوة؟",
+    "output": "لأن الكابل من الداخل عبارة عن 'زجاج' رقيق جداً. إذا قمت بطيّه بزاوية حادة (مثل طي الورقة)، سينكسر الزجاج داخلياً ويتوقف الضوء عن المرور. عامل كابل الألياف وكأنه 'أنبوب ماء زجاجي'؛ الانحناءات يجب أن تكون دائرية وواسعة دائماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble Ethernet est un 'vrai' Cat6 ou une contrefaçon ?",
+    "output": "Vérifiez l'épaisseur et la rigidité. Un vrai Cat6 a souvent une structure en plastique en forme de '+' à l'intérieur pour séparer les paires de fils. Si le câble est tout mou et très fin, c'est probablement un vieux Cat5e déguisé. En 2026, un mauvais câble est le premier suspect en cas de débit instable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'VLAN tagging' and why is it used for IPTV?",
+    "output": "It’s a way to segment your internet 'pipe' into virtual lanes. Algeria Telecom often uses **VLAN 881** for internet and **882** for VOD/IPTV. It ensures your TV stream has its own dedicated path so a big download on your phone doesn't make the football match skip or freeze.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أحمي المودم من 'السبيطار' (انقطاع الكهرباء المتكرر)؟",
+    "output": "أفضل استثمار في 2026 هو جهاز **Mini UPS**. هو بطارية صغيرة توضع بين الشاحن والمودم. عند انقطاع الكهرباء، يبقى المودم يعمل لـ 4 إلى 6 ساعات. الإنترنت لا تنقطع بانقطاع الكهرباء لأن مراكز الشركة تملك مولدات ضخمة، لذا ستبقى متصلاً بينما الجيران في الظلام!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma télé connectée rame alors que mon téléphone capte bien au même endroit ?",
+    "output": "Les antennes Wi-Fi des Smart TV sont souvent de très basse qualité par rapport à celles d'un iPhone ou d'un Samsung. En plus, la télé est souvent collée au mur, ce qui bloque le signal. Solution 2026 : tirez un câble Ethernet jusqu'à la télé, vous me remercierez plus tard.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cloudflare Warp' and is it a real VPN?",
+    "output": "It's a 'VPN-lite.' It encrypts your DNS and optimizes your routing, but it doesn't hide your IP as strictly as a full VPN like Nord or Express. It's fantastic for speeding up slow Algerian routes to European servers without the heavy battery drain of a traditional VPN.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'SNR Margin' وكيف أعرف أن خطي الـ ADSL ممتاز؟",
+    "output": "هو 'هامش الضجيج'. كلما كان الرقم أعلى، كان ذلك أفضل. إذا كان فوق **10dB**، فخطك مستقر. إذا نزل تحت **6dB**، فستبدأ الإنترنت بالانقطاع. في 2026، إذا كان الرقم منخفضاً، ابحث عن 'خروشة' في أسلاك الهاتف أو صدأ في العلبة الخارجية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Roaming Threshold' sur mon routeur Mesh ?",
+    "output": "C'est la limite de signal à laquelle votre routeur décide de 'jeter' votre téléphone pour qu'il se connecte à une borne plus proche. Si c'est mal réglé, votre téléphone reste accroché à la box du salon alors que vous êtes déjà dans la chambre avec un signal pourri. Réglez-le à **-70dBm** pour un basculement fluide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use an old router as a 'Switch' to add more ports?",
+    "output": "Yes! Disable the 'DHCP Server' on the old router, give it a local IP (like 192.168.1.254), and connect it to your main router via a LAN port. Boom: you've just recycled old tech into a 4-port switch for your gaming consoles and PC.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب أن أترك 'الواي فاي' مفتوحاً بدون كلمة سر؟",
+    "output": "ليس فقط لأن الجيران سيستهلكون حصتك، بل لأن أي 'جريمة إلكترونية' ترتكب عبر شبكتك ستسجل باسمك أنت. في 2026، القوانين صارمة؛ إذا استخدم أحدهم شبكتك المفتوحة لإرسال تهديدات أو اختراق بنوك، ستحقق الشرطة مع صاحب الخط (أنت). احمِ نفسك بباسوورد معقد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment nettoyer les connecteurs d'un câble fibre ?",
+    "output": "Attention : n'utilisez jamais votre t-shirt ou un mouchoir ! La moindre poussière bloque le laser. Utilisez un stylo de nettoyage spécial (Fiber Cleaner) ou de l'alcool isopropylique à 99% avec un coton-tige non pelucheux. Mais le mieux, c'est de ne jamais les toucher avec les doigts (le gras de la peau est l'ennemi du laser).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'PUN' (Physical Unit Number) in GPON Fiber?",
+    "output": "In 2026 logistics, your PUN identifies your specific port at the neighborhood splitter. If your internet is dead but your neighbors' is fine, a technician might have accidentally 'unplugged' your PUN to give the port to someone else. It's a common 'oops' in busy urban areas.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'UPnP' وهل هي خطيرة حقاً؟",
+    "output": "هي ميزة تسمح للأجهزة (مثل البلايستيشن) بفتح 'أبواب' في المودم تلقائياً لتسهيل اللعب أونلاين. هي مريحة، لكنها خطيرة لأن البرامج الخبيثة يمكنها أيضاً فتح أبواب لحاسوبك دون علمك. في 2026، يفضل المحترفون إطفاءها وفتح 'البورتات' يدوياً للأجهزة التي يحتاجونها فقط.",
+    "lang": "ar"
+  }
+]

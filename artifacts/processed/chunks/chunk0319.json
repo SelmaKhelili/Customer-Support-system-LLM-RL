@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Why does my internet work on Google and Facebook but not on other sites?",
+    "output": "This is almost always a DNS issue. Google and FB often bypass standard DNS or use IPv6. Change your router's DNS to **8.8.8.8** and **1.1.1.1**. It’s like updating your internet's GPS so it can find all the addresses correctly again.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تركيب راوتر 'TP-Link' وتقوية إشارة مودم اتصالات الجزائر؟",
+    "output": "نعم، اربط الـ TP-Link بمودم اتصالات الجزائر عبر كابل LAN. في إعدادات الراوتر الجديد، اختر 'Access Point Mode'. ستحصل على واي فاي أقوى بمرتين وتغطية أفضل في أرجاء البيت بفضل الهوائيات الخارجية القوية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box fibre a une lumière rouge 'LOS' qui clignote ?",
+    "output": "LOS signifie 'Loss Of Signal'. Le signal lumineux ne parvient plus à votre box. Vérifiez si le câble jaune est plié ou débranché. Si tout semble correct, le problème est dans la rue ou au répartiteur. Vous devez appeler le service technique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it safe to leave my router on during a thunderstorm in Algiers?",
+    "output": "No. While Fiber optic cables don't carry electricity, the power lines in your house do. A lightning strike nearby can cause a surge that fries the router's power supply or the motherboard through the outlet. Unplug it until the storm passes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Guest Network' ولماذا هي مفيدة؟",
+    "output": "تسمح لك بإنشاء شبكة واي فاي ثانية للضيوف بكلمة سر مختلفة. الضيوف يمكنهم تصفح الإنترنت، لكن لا يمكنهم الدخول لملفاتك الشخصية، أو طابعتك، أو صفحة إعدادات المودم. هي جدار حماية لخصوصيتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir combien de personnes sont connectées à mon Wi-Fi ?",
+    "output": "Allez dans l'interface du modem (192.168.1.1) sous l'onglet 'Status' ou 'Local Network'. Cherchez 'DHCP Client List' ou 'Associated Devices'. Vous verrez la liste de tous les téléphones et PCs connectés. Si vous voyez un intrus, changez le mot de passe !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and why is it bad for my PlayStation?",
+    "output": "Double NAT happens when you plug a router into another router. It's like having two checkpoints on one road. It causes lag and prevents you from hosting games. Fix it by putting your second router in 'Bridge Mode' or 'Access Point Mode'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصلني سرعة 20 ميغا كاملة في الـ ADSL رغم أنني مشترك فيها؟",
+    "output": "الـ ADSL يعتمد على المسافة. إذا كنت تسكن بعيداً عن مركز الهاتف (السنترال) بأكثر من 2 كلم، فستضيع السرعة في الطريق بسبب مقاومة النحاس. الألياف البصرية (Fiber) هي الوحيدة التي تضمن لك السرعة كاملة مهما كانت المسافة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que poser ma box sur le sol réduit la portée du Wi-Fi ?",
+    "output": "Absolument. Le sol absorbe une partie du signal et les obstacles (meubles) bloquent le reste. Pour une couverture idéale, placez votre box à environ 1m50 du sol, sur un meuble en bois, loin des murs en béton armé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix the 'DNS Server Not Responding' error on Windows?",
+    "output": "1. Restart your router. 2. Open Command Prompt as Admin and type `ipconfig /flushdns`. 3. If that fails, manually set your DNS to 1.1.1.1 in the Network Adapter settings. This usually clears the 'digital fog' blocking your path.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين تردد 2.4GHz و 5GHz في المودم؟",
+    "output": "الـ 2.4GHz يصل لمسافات بعيدة ويخترق الجدران لكن سرعته محدودة. الـ 5GHz سريع جداً (مثالي للفايبر) لكن مداه قصير جداً ولا يحب الجدران. استخدم 5GHz وأنت في نفس الغرفة، و 2.4GHz إذا كنت بعيداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion est instable quand j'utilise mon micro-ondes ?",
+    "output": "Le micro-ondes fonctionne sur la fréquence 2.4GHz, tout comme le Wi-Fi. S'il est mal blindé, il 'étouffe' le signal internet quand il tourne. Passez votre Wi-Fi sur la bande 5GHz pour régler le problème définitivement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use an old ADSL modem as a Wi-Fi extender?",
+    "output": "Yes! Disable DHCP on the old modem, change its local IP to 192.168.1.2, and connect it to your main router via a LAN cable. It will act as a 'dumb' switch and Wi-Fi broadcaster, giving new life to old hardware.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أحمي المودم من الاختراق عبر ثغرة الـ 'WPS'؟",
+    "output": "ادخل للإعدادات وابحث عن 'WPS' وقم بإيقافه (Disabled). هذه الخاصية تسمح بفتح الشبكة بضغطة زر أو كود بسيط، وهي أسهل طريق للمخترقين. الاعتماد على كلمة سر قوية (WPA2-AES) هو الحل الأكثر أماناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que la pluie peut ralentir ma connexion fibre optique ?",
+    "output": "Non. La fibre utilise de la lumière dans du verre, totalement insensible à l'humidité. Si votre connexion ralentit quand il pleut, c'est peut-être que les serveurs du site que vous visitez sont surchargés car tout le monde reste chez soi !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MTU' and should I change it for Algeria Telecom?",
+    "output": "MTU defines the size of data packets. For Fiber, 1500 is standard. For ADSL, 1492 is often better. Don't change it unless you're having trouble opening specific sites or seeing constant 'packet loss' in games.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع الإنترنت عندما يتصل شخص ما بالهاتف الثابت؟",
+    "output": "هذا دليل قاطع على أن 'السبليتر' معطل أو أنك لم تركبه أصلاً. تأكد من أن خط الهاتف القادم من الجدار يدخل أولاً في السبليتر، ثم يخرج منه خيط للمودم وخيط للهاتف. إذا كان التركيب صحيحاً، فاستبدل السبليتر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment cacher mon nom de réseau Wi-Fi (SSID) ?",
+    "output": "Dans les paramètres WLAN, cochez 'Hide SSID'. Votre réseau n'apparaîtra plus dans la liste des voisins. Pour vous connecter, vous devrez entrer le nom exact manuellement sur vos appareils. C'est une petite couche de sécurité supplémentaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My PC shows 'Limited Access'. What does that mean?",
+    "output": "It means your PC is talking to the router, but the router isn't giving it a valid IP address or has no internet access itself. Try assigning a 'Static IP' (like 192.168.1.50) in your Windows network settings to bypass the router's confusion.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف أن علبة الألياف البصرية وصلت لحيي؟",
+    "output": "ابحث عن علب بيضاء أو رمادية صغيرة مثبتة على جدران العمارات أو أعمدة الهاتف، مكتوب عليها 'Algerie Telecom' وبها كابلات سوداء رقيقة. إذا رأيتها، يمكنك التوجه للوكالة التجارية لطلب الاشتراك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le DNS directement sur ma Smart TV ?",
+    "output": "Oui, et c'est recommandé ! Allez dans les paramètres réseau de votre télé, choisissez 'Manuel' pour l'IP/DNS, et entrez 8.8.8.8. Cela aide souvent à charger Netflix ou YouTube plus rapidement si les serveurs par défaut rament.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' in a speed test and why should I care?",
+    "output": "Jitter is the 'wobble' in your ping. If your ping is 40ms then suddenly 200ms, that's high jitter. It makes voice calls stutter and games feel 'laggy' even if your speed is high. Fiber usually has very low jitter compared to 4G or ADSL.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل الواي فاي في الغرف البعيدة رغم أن المودم جديد؟",
+    "output": "الجدران في الجزائر غالباً ما تكون مبنية بالآجر والأسمنت المسلح، وهو عدو لدود للإشارة. المودم لوحده لا يكفي للمساحات الكبيرة. الحل هو استخدام 'Repeater' أو الأفضل 'Mesh Wi-Fi' لتوزيع الإشارة بذكاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la durée de vie moyenne d'un modem Idoom ?",
+    "output": "En moyenne 3 à 5 ans. Comme il reste allumé 24h/24, les condensateurs finissent par fatiguer, surtout avec la chaleur l'été. Si votre box redémarre toute seule sans raison, elle est probablement en fin de vie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I forward a port for my security cameras?",
+    "output": "Find 'Port Forwarding' or 'Virtual Server' in your router menu. Enter the internal IP of your DVR (e.g., 192.168.1.10) and the port (usually 80 or 8080). Now you can see your cameras from your phone using your public IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'VPI' والـ 'VCI' الصحيح لإعداد مودم ADSL في الجزائر؟",
+    "output": "القيم الموحدة هي: VPI = 0 و VCI = 38. إذا أدخلت قيم سارحة فلن تتصل بالإنترنت أبداً حتى لو كانت كل الإعدادات الأخرى صحيحة. لا تنسَ أيضاً اختيار 'PPPoE' كنظام للاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment limiter la vitesse Wi-Fi d'un utilisateur spécifique ?",
+    "output": "Certains modems ZTE ont une option 'Bandwidth Control'. Vous identifiez l'appareil par son adresse MAC et vous lui allouez une limite (ex: 2 Mbps). C'est parfait pour éviter que quelqu'un ne sature tout avec des téléchargements.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is my 4G phone faster than my Home Fiber at night?",
+    "output": "Saturation. At night, everyone in your neighborhood is using the Fiber node. 4G uses a different infrastructure (towers). However, Fiber is more reliable for gaming because it doesn't suffer from 'atmospheric interference' like 4G does.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر طول خيط الهاتف الأصفر على سرعة الإنترنت؟",
+    "output": "في الألياف البصرية، لا يؤثر الطول (طالما أنه تحت 20 متراً). أما في الـ ADSL، فكلما كان الكابل النحاسي طويلاً ورديئاً، زاد التشويش ونقصت السرعة. حاول دائماً تقصير المسافة بين مأخذ الجدار والمودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma box est très chaude, est-ce normal ?",
+    "output": "Les modems chauffent, mais ils ne doivent pas être brûlants. Assurez-vous qu'elle n'est pas enfermée dans un placard ou posée sur un autre appareil chaud (comme un démo). Surélevez-la un peu pour que l'air circule en dessous.",
+    "lang": "fr"
+  }
+]

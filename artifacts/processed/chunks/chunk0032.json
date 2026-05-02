@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا يطلب مني نظام الملاحة في سيارتي 2026 تفعيل ميزة 'V2I'؟",
+    "output": "تقنية **V2I (Vehicle-to-Infrastructure)** تسمح لسيارتك بـ 'التحدث' مع أعمدة الإنارة وإشارات المرور. في 2026، هذا يعني أن السيارة تعرف متى ستتحول الإشارة للون الأخضر بالضبط، مما يسمح لها بضبط سرعتها تلقائياً لتجنب الوقوف (الموجة الخضراء). كما تتلقى تحذيرات فورية عن وجود أشغال طريق أو حوادث خلف المنعطف قبل أن تراها عينك، مما يرفع مستوى الأمان بشكل هائل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la 'Latence Neuronale' est-elle critique pour les interfaces cerveau-machine en 2026 ?",
+    "output": "Pour les implants cérébraux ou les casques EEG de 2026, une latence supérieure à 10ms crée un décalage entre la pensée et l'action (comme bouger un bras robotisé), ce qui peut provoquer une fatigue mentale intense ou des erreurs de précision. Ces appareils utilisent des protocoles réseau ultra-spécialisés comme le **Short-Burst 6G** pour garantir que le signal nerveux est transmis et traité presque instantanément par l'ordinateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Fragmented Spectrum Access' and how does it help 2026 IoT devices?",
+    "output": "In 2026, the airwaves are crowded. **Fragmented Spectrum Access** allows a device to take tiny, unused 'slivers' of frequency from different bands (like 900MHz, 2.4GHz, and 3.5GHz) and stitch them together into one single data pipe. It’s like a car that can split into three tiny bikes to weave through traffic and then reform into a car once the road is clear, ensuring your smart devices stay connected in congested cities.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'O-RAN' ولماذا يقلل من تكلفة باقات الإنترنت في 2026؟",
+    "output": "تقنية **O-RAN (Open Radio Access Network)** تسمح لشركات الاتصالات باستخدام قطع هاردوير من شركات مختلفة وتجميعها معاً (مثل تجميع الكمبيوتر الشخصي). قبل 2026، كان لزاماً على الشركة شراء كل المعدات من مورد واحد وبسعر مرتفع. هذا الانفتاح زاد المنافسة وقلل تكلفة بناء الأبراج، مما سمح للشركات بتقديم باقات إنترنت بأسعار أرخص وسرعات أعلى للمستهلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Digital Twin Network' (DTN) et comment ça aide mon entreprise en 2026 ?",
+    "output": "Un **DTN** est une réplique virtuelle exacte de votre infrastructure réseau physique. En 2026, avant de déployer une mise à jour critique ou de changer la configuration de vos serveurs, vous testez tout sur le jumeau numérique. Cela permet de prédire les pannes ou les ralentissements avant qu'ils n'arrivent dans le monde réel, garantissant un taux de disponibilité de 99,9999% pour vos services.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Semantic Header Compression' in 2026 networking?",
+    "output": "In 2026, as we move toward trillions of IoT devices, the 'header' (the address and routing info) of a data packet can sometimes be larger than the data itself. **Semantic Compression** uses AI to predict the header info based on the context of the conversation. Instead of sending the full address every time, it sends a tiny 'context ID,' saving up to 80% of bandwidth on small sensor transmissions, making the entire network more efficient.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر رسالة 'تحذير من تداخل الموجات الميليمترية' في هاتفي عند هطول الأمطار الغزيرة؟",
+    "output": "في 2026، تعتمد سرعات الـ 5G الفائقة (mmWave) على ترددات عالية جداً. المشكلة أن قطرات المطر حجمها قريب من طول هذه الموجات، مما يسبب تشتتها وامتصاصها (Rain Fade). هاتفك يحذرك لأنه سيقوم بالتحول تلقائياً لترددات أقل (Sub-6GHz)؛ ستنخفض السرعة قليلاً لكن الاتصال سيصبح أكثر استقراراً ولن ينقطع أثناء العاصفة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles sous-marins de 2026 intègrent-ils des 'Capteurs Sismiques' ?",
+    "output": "En 2026, les nouveaux câbles de fibre optique transatlantiques ne servent plus seulement à internet. En utilisant une technologie appelée **DAS (Distributed Acoustic Sensing)**, les chercheurs utilisent les vibrations de la fibre pour détecter les séismes et les tsunamis au fond de l'océan avec une précision inégalée. Votre connexion internet participe désormais activement à la surveillance climatique et à la sécurité mondiale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cooperative Multipoint' (CoMP) in 2026 mobile networks?",
+    "output": "In 2026, when you are at the edge of two different cell towers, instead of your phone jumping back and forth (causing lag), both towers talk to you simultaneously. **CoMP** coordinates the signals from multiple towers so they work together as one giant 'virtual' tower. This eliminates 'cell-edge' signal drops and ensures a smooth, high-speed experience even when you are far from a main antenna.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Zero-Energy Media' ولماذا يتحدث عنه مطورو 2026؟",
+    "output": "المقصود به هو نقل المحتوى الرقمي دون استهلاك طاقة إضافية من الجهاز المستقبِل. في 2026، تم تطوير شاشات 'ورق إلكتروني' متقدمة تستقبل بيانات الصور عبر موجات الراديو المحيطة وتقوم بتحديث الصورة باستخدام الطاقة المستمدة من تلك الموجات نفسها. هذا يعني لوحات إعلانية أو لافتات شوارع ذكية لا تحتاج لأسلاك كهرباء أو بطاريات إطلاقاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Gigue de Réseau' (Jitter) et pourquoi est-ce pire que le Ping pour mon robot chirurgien ?",
+    "output": "Le Ping est le temps de trajet, mais la **Gigue** est l'instabilité de ce temps. Si une commande arrive en 2ms et la suivante en 50ms, le mouvement du robot sera saccadé et dangereux. En 2026, pour la chirurgie à distance, on utilise des réseaux à 'latence déterministe' qui garantissent que chaque paquet arrive avec exactement le même intervalle, assurant une fluidité chirurgicale parfaite.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm setting up a 2026 'Micro-Cloud' in my basement. Do I need a special cooling system for the edge-nodes?",
+    "output": "In 2026, most consumer-grade Edge-Nodes use **Liquid-to-Air heat exchangers** which are virtually silent. However, if you are running heavy AI-inference models locally, you should ensure your basement has a dedicated humidity-controlled intake. Unlike traditional servers, 2026 hardware is designed for 'warm-aisle' operation, meaning they can safely run at ambient temperatures up to 30°C without performance throttling.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Brain-Computer Interface' (BCI) وكيف يؤثر على ضغط الشبكة في 2026؟",
+    "output": "تقنيات **واجهة الدماغ والحاسوب** في 2026 تولد كميات هائلة من البيانات الخام (الإشارات العصبية). التحدي ليس في 'حجم' البيانات فقط، بل في 'الاستجابة اللحظية'؛ فأي تأخير يزيد عن 5 ملي ثانية يسبب صداعاً للمستخدم. لذا، تعتمد هذه الأجهزة على بروتوكولات **Ultra-Low Latency** التي تعالج البيانات في 'عقدة الحي' القريبة منك بدلاً من إرسالها للسحابة، لضمان استجابة فورية لأوامرك العصبية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon nouveau badge de bureau 2026 utilise-t-il la 'Communication par le Corps' (BCC) ?",
+    "output": "La **BCC (Body Coupled Communication)** utilise les propriétés conductrices naturelles de la peau humaine pour transmettre des données à très courte portée. En 2026, au lieu de scanner un badge NFC, il suffit de toucher la poignée de porte. Le signal crypté passe de votre montre connectée à travers votre bras vers la serrure. C'est beaucoup plus sûr que le Bluetooth car le signal ne peut pas être intercepté à distance par un hacker.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Mesh-Swarm' in 2026 logistics and how do the delivery drones talk to each other?",
+    "output": "A **Mesh-Swarm** is a decentralized network where delivery drones act as moving Wi-Fi/5G nodes. In 2026, if one drone loses signal from the main tower, it 'hops' its data through three other nearby drones until it finds a clear path. This creates a self-healing 'cloud' of drones that can navigate dense urban canyons or forests where satellite and cellular signals are often blocked.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب مني ساعة 2026 الذكية تفعيل ميزة 'تشفير ضربات القلب' (ECG-ID) للدخول للشبكة؟",
+    "output": "في 2026، أصبحت بصمة ضربات القلب (ECG) وسيلة فريدة للتحقق من الهوية. على عكس بصمة الإصبع، لا يمكن 'نسخ' نمط ضربات قلبك. عندما تلمس أي جهاز في منزلك الذكي، تقوم الساعة بإرسال شفرة مبنية على إيقاع قلبك الحالي للراوتر، مما يثبت أنك الشخص الحقيقي الموجود مادياً داخل المنزل، وهي أعلى درجات الأمان في بروتوكولات 'Zero Trust'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Résilience Solaire' pour les infrastructures réseau de 2026 ?",
+    "output": "En 2026, alors que nous approchons du maximum solaire, les infrastructures critiques utilisent des **protocoles durcis (Solar-Hardened)**. Cela signifie que les routeurs et les câbles longue distance sont équipés de blindages contre les impulsions électromagnétiques et de systèmes de 're-routage prédictif'. Si une tempête solaire perturbe les satellites, le réseau bascule automatiquement sur des fibres optiques terrestres protégées pour éviter une coupure mondiale d'internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Managed Spectrum Auctioning' in 2026 telecom?",
+    "output": "In 2026, radio spectrum is no longer sold in 20-year blocks. Instead, AI systems conduct **Micro-Auctions** every millisecond. If a local hospital suddenly needs more bandwidth for a remote surgery, its network 'outbids' nearby gaming consoles for the frequency space in real-time. Once the surgery is over, the spectrum is instantly released back to the general public, ensuring maximum efficiency of our invisible resources.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'الألياف البصرية المجوفة' (Hollow Core Fiber) التي بدأت تظهر في 2026؟",
+    "output": "الألياف التقليدية تنقل الضوء عبر الزجاج، مما يبطئه بنسبة 30%. أما **الألياف ذات النواة المجوفة** في 2026، فتنقل الضوء عبر 'الفراغ' أو الهواء. النتيجة هي سرعة انترنت تقترب من سرعة الضوء الحقيقية، وهو أمر حيوي جداً للبنوك وتطبيقات التداول عالي السرعة حيث يمثل كسر 'الميكرو-ثانية' فرقاً بملايين الدولارات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma Box 2026 me propose-t-elle de louer ma 'Bande Passante Inutilisée' ?",
+    "output": "C'est le concept du **Web3 Networking** de 2026. Si vous avez une connexion Fibre 10 Gbps mais que vous n'en utilisez que 10%, votre routeur peut servir de 'nœud de cache' pour vos voisins. En échange, vous recevez des jetons numériques ou une réduction sur votre facture. Tout est crypté et anonymisé : vos voisins ne voient pas vos données, ils utilisent simplement la puissance brute de votre connexion qui dormait.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Hyper-Local Caching' and how does it make Netflix 8K instant in 2026?",
+    "output": "In 2026, streaming services don't send data from a central server for every user. Instead, they use **Hyper-Local Caching** where the most popular 8K movies are pre-stored in a small server inside your actual apartment building or street cabinet. When you press play, the data only travels 100 meters to your TV, resulting in a 'Zero-Buffer' experience that feels like playing a local file.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر سرعة الإنترنت في 2026 أبطأ عند استخدام 'تشفير الخصوصية المطلق'؟",
+    "output": "عند تفعيل **'التشفير المتماثل كلياً' (Fully Homomorphic Encryption)**، يقوم جهازك والشبكة بإجراء عمليات رياضية معقدة جداً لحماية بياناتك حتى من السيرفر نفسه. في 2026، هذا يوفر خصوصية 100% لكنه يتطلب قوة معالجة هائلة؛ لذا قد تلاحظ انخفاضاً بنسبة 10-20% في السرعة كـ 'ضريبة' مقابل حماية بياناتك من أي تجسس، حتى من قبل موفر الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Réseau Auto-Réparateur' (Self-Healing Network) dans une Smart City 2026 ?",
+    "output": "C'est un réseau piloté par une IA décentralisée. Si un camion arrache un câble de fibre optique dans une rue, les antennes 5G/6G aux alentours détectent la coupure en une microseconde et créent automatiquement un **pont hertzien temporaire** avec les bâtiments voisins. Internet ne coupe jamais ; le réseau se réorganise tout seul le temps que l'équipe technique intervienne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Knowledge Proof' (ZKP) in 2026 Wi-Fi logins?",
+    "output": "ZKP is a 2026 security breakthrough where you can prove you have the correct Wi-Fi password to the router without actually *sending* the password over the air. This makes it impossible for hackers to 'sniff' the password during the login process. You prove you know the secret by solving a mathematical puzzle that only someone with the password could solve, keeping your credentials 100% private.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Terahertz Imaging' وكيف مكنت راوترات 2026 من 'رؤية' الأجسام؟",
+    "output": "ترددات الـ **Terahertz** المستخدمة في بدايات الـ 6G في 2026 لها خصائص تشبه الأشعة السينية لكنها آمنة تماماً. الراوتر يمكنه استخدام انعكاسات هذه الموجات لرسم خريطة ثلاثية الأبعاد للغرفة؛ وهذا يساعد في تحسين الإشارة وتوجيهها بدقة حول الأثاث، كما يمكن استخدامه في تطبيقات الأمان للكشف عن أي تحركات مشبوهة داخل المنزل دون الحاجة لكاميرات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles Ethernet de 2026 sont-ils 'Actifs' (Active Optical Cables) ?",
+    "output": "Pour dépasser les 40 Gbps sur de longues distances sans interférences, on n'utilise plus de simples fils de cuivre. Les câbles **AOC** de 2026 intègrent des minuscules puces de conversion laser à chaque extrémité. Ils ressemblent à des câbles normaux, mais transforment l'électricité en lumière à l'intérieur de la gaine pour garantir un débit parfait de 100 Gbps entre votre Box et votre ordinateur, sans aucune perte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm setting up a 2026 'Bio-Server' using DNA data storage. How do I interface it with my local 100Gbps network?",
+    "output": "In 2026, **DNA Storage Interfaces** act as high-latency, massive-density archives. You cannot 'stream' directly from DNA; instead, you use a **Digital-Biological Bridge (DBB)**. This hardware sequences (reads) the DNA and caches the data into a high-speed NVMe tier. To integrate it, connect the DBB via a QSFP112 port to your switch. The network treats the DNA tier as a 'Cold Storage' mount, optimized for petabyte-scale backups rather than active file usage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التشفير القائم على الهوية' (IBE) في بروتوكولات البريد الإلكتروني لعام 2026؟",
+    "output": "تقنية **(Identity-Based Encryption)** في 2026 تسمح لك بتشفير رسالة لشخص ما باستخدام 'عنوان بريده الإلكتروني' فقط كمفتاح عام، دون الحاجة لتبادل مفاتيح مشفرة مسبقاً أو شهادات رقمية معقدة. النظام يقوم بتوليد المفتاح الخاص للمستلم بناءً على هويته الموثقة لدى خادم مركزي آمن، مما يجعل التشفير 'من طرف إلى طرف' سهلاً ومتاحاً للمستخدم العادي دون أي خبرة تقنية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'HAPS' (High Altitude Platform Station) et comment ça remplace les satellites en 2026 ?",
+    "output": "Les **HAPS** sont des drones solaires ou des ballons stratosphériques stationnés à 20 km d'altitude. En 2026, ils complètent les satellites car ils sont beaucoup plus proches de la Terre, ce qui réduit la latence à moins de 1 ms. Un seul HAPS peut couvrir une ville entière avec un débit 6G massif. C'est la solution idéale pour les zones sinistrées ou les grands festivals où les réseaux terrestres sont saturés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'In-Network Computing' (INC) and why is my 2026 switch running Python scripts?",
+    "output": "**In-Network Computing** allows the switch hardware (ASIC) to process data while it is still in flight. In 2026, programmable switches use **P4 runtime** or lightweight scripts to perform tasks like data aggregation, telemetry analysis, or even running parts of an AI model's neural network directly on the packets. This eliminates the need to send data to a CPU, reducing processing latency by 95%.",
+    "lang": "en"
+  }
+]

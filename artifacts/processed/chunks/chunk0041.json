@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is the role of a 'Certificate Authority' (CA) in a Public Key Infrastructure (PKI)?",
+    "output": "A CA is a trusted third-party entity that issues digital certificates. It verifies the identity of an applicant and signs their public key with the CA's private key. This signature allows other parties to verify that the public key indeed belongs to the holder, forming the basis of trust for HTTPS and secure email.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'Latence' et de 'Gigue' (Jitter) dans un réseau.",
+    "output": "La latence est le temps total nécessaire pour qu'un paquet voyage de la source à la destination. La gigue est la variation de ce délai entre différents paquets d'un même flux. Une latence élevée ralentit les transferts, tandis qu'une gigue élevée dégrade la qualité des communications en temps réel comme la voix ou la vidéo.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A company is migrating to a 'Cloud-First' strategy. What is the difference between a Site-to-Site VPN and AWS Direct Connect / Azure ExpressRoute?",
+    "output": "A Site-to-Site VPN uses the public internet to create an encrypted tunnel (IPsec), making it cost-effective but subject to internet latency and jitter. AWS Direct Connect or Azure ExpressRoute provides a dedicated physical fiber connection between the customer's data center and the cloud provider, offering consistent performance, higher bandwidth, and bypasses the public internet entirely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le rôle du protocole BGP (Border Gateway Protocol) dans le cadre de l'Internet.",
+    "output": "BGP est le protocole de routage externe (EGP) qui relie les différents Systèmes Autonomes (AS) constituant Internet. Contrairement aux protocoles internes qui cherchent le chemin le plus court, BGP est un protocole à 'vecteur de chemin' qui prend des décisions basées sur des politiques administratives, des accords de peering et des attributs comme l'AS_PATH pour router le trafic mondial.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي هجمات 'SQL Injection' وكيف يمكن للمبرمجين منعها؟",
+    "output": "هجوم SQL Injection يحدث عندما يقوم المهاجم بإدخال أوامر SQL خبيثة في حقول الإدخال لتنفيذها في قاعدة البيانات. لمنع ذلك، يجب على المبرمجين استخدام 'الاستعلامات المُجهزة' (Prepared Statements) أو (Parameterized Queries)، والتحقق من صحة المدخلات، وتطبيق مبدأ الصلاحيات الأقل لقاعدة البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the purpose of a 'Virtual IP' (VIP) in a Load Balancer configuration?",
+    "output": "A Virtual IP is a single IP address assigned to a load balancer that represents a cluster of backend servers. Clients send their requests to the VIP instead of individual servers. The load balancer then terminates the connection and forwards the traffic to an available backend node, allowing for seamless scaling and high availability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la fonction d'un enregistrement DNS 'PTR' (Pointer Record) ?",
+    "output": "L'enregistrement PTR est l'opposé de l'enregistrement 'A'. Il permet d'effectuer une résolution inverse (Reverse DNS), c'est-à-dire de trouver le nom de domaine associé à une adresse IP donnée. Il est principalement utilisé par les serveurs de messagerie pour vérifier la légitimité d'un expéditeur et réduire le spam.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'Containers' (مثل Docker) وكيف تختلف عن الأجهزة الافتراضية (VMs).",
+    "output": "الحاويات تقوم بمشاركة نواة نظام التشغيل (Host OS Kernel) مع المضيف، مما يجعلها خفيفة وسريعة التشغيل. أما الأجهزة الافتراضية (VMs) فتتضمن نظام تشغيل كامل خاص بها (Guest OS) يعمل فوق الـ Hypervisor، مما يوفر عزلاً أقوى ولكن باستهلاك أكبر لموارد الذاكرة والمعالج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A network security audit reveals 'Cleartext' protocols in use. Which secure alternatives should replace Telnet, HTTP, and FTP?",
+    "output": "Telnet should be replaced by SSH (Secure Shell) for remote management. HTTP should be replaced by HTTPS (TLS/SSL) for web traffic. FTP should be replaced by SFTP (SSH File Transfer Protocol) or FTPS (FTP over TLS) to ensure that credentials and data are encrypted during transit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Décrivez le mécanisme du 'Three-Way Handshake' du protocole TCP.",
+    "output": "Le Three-Way Handshake établit une connexion fiable en trois étapes : 1. Le client envoie un segment SYN (Synchronize). 2. Le serveur répond avec un segment SYN-ACK (Synchronize-Acknowledge). 3. Le client renvoie un segment ACK (Acknowledge). Ce processus permet de synchroniser les numéros de séquence et de confirmer la disponibilité des deux hôtes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو دور بروتوكول الـ 'Spanning Tree' (STP) في الشبكات التي تحتوي على مسارات مكررة؟",
+    "output": "يعمل STP على منع حدوث حلقات (Loops) في الطبقة الثانية من نموذج OSI. يقوم البروتوكول بتعطيل المنافذ الزائدة منطقيًا مع إبقائها في حالة استعداد، بحيث إذا تعطل المسار الأساسي، يتم تفعيل المسار البديل تلقائيًا، مما يضمن وجود مسار واحد فقط نشط في أي وقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "An administrator sees high 'Output Drops' on a router interface. What are the common causes?",
+    "output": "Output drops typically occur when the traffic rate directed out of an interface exceeds its bandwidth capacity (congestion). This causes the egress buffers (queues) to overflow. Common causes include micro-bursts of traffic, speed mismatches between incoming and outgoing interfaces, or inefficient QoS (Quality of Service) configurations.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une 'VLAN Access Control List' (VACL) et en quoi diffère-t-elle d'une ACL standard ?",
+    "output": "Une VACL est appliquée directement au sein d'un VLAN pour filtrer tout le trafic (bridgé ou routé) circulant à l'intérieur de ce VLAN. Contrairement à une ACL standard appliquée sur une interface de couche 3 (Routage), la VACL permet un contrôle granulaire du trafic 'intra-VLAN' (couche 2), ce qui est crucial pour la sécurité interne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما معنى مصطلح 'Dark Fiber' في عالم الاتصالات؟",
+    "output": "الألياف الضوئية المظلمة (Dark Fiber) هي كابلات ألياف ضوئية تم مدها ولكنها غير مستخدمة حاليًا (لا توجد إشارات ضوئية تمر عبرها). تقوم الشركات باستئجارها أو شرائها لتركيب أجهزتها الخاصة والتحكم في كامل النطاق الترددي والبروتوكولات دون الاعتماد على خدمات مزود الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the difference between 'Control Plane' and 'Data Plane' in a router?",
+    "output": "The Control Plane is the 'brain' of the router, responsible for making routing decisions, maintaining routing tables, and running protocols like OSPF/BGP. The Data Plane (or Forwarding Plane) is responsible for the actual movement of packets from an input interface to an output interface based on the instructions provided by the Control Plane.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept d'IdP (Identity Provider) dans le cadre du SSO (Single Sign-On).",
+    "output": "Un IdP est un système qui crée, maintient et gère les informations d'identité des utilisateurs. Dans un flux SSO, l'IdP authentifie l'utilisateur et émet des jetons de sécurité (SAML, OIDC) vers les fournisseurs de services (SP). Cela permet à l'utilisateur de se connecter une seule fois pour accéder à de multiples applications sans ressaisir ses identifiants.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يعمل بروتوكول الـ IPSec في وضع النقل (Transport Mode) مقارنة بوضع النفق (Tunnel Mode)؟",
+    "output": "في وضع النقل، يتم تشفير حمولة البيانات (Payload) فقط مع الاحتفاظ برأس الـ IP الأصلي، ويُستخدم عادة للاتصال من نقطة لنقطة (Host-to-Host). أما في وضع النفق، فيتم تشفير الحزمة الأصلية بالكامل (الرأس والحمولة) وتوضع داخل حزمة IP جديدة، وهو المستخدم لربط الشبكات (Site-to-Site VPN).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe 'Port Mirroring' (SPAN) and its common uses in network monitoring.",
+    "output": "Port Mirroring, or Switch Port Analyzer (SPAN), copies network traffic from one or more source ports to a destination port where a monitoring device (like a packet sniffer or IDS) is connected. It is used for troubleshooting, security analysis, and performance monitoring without interrupting the production traffic flow.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la principale différence entre IPv4 'Broadcast' et IPv6 'Anycast' ?",
+    "output": "Le Broadcast (IPv4) envoie un paquet à tous les hôtes d'un même segment réseau, ce qui peut saturer le réseau. L'Anycast (IPv6) permet d'envoyer un paquet à l'adresse la plus 'proche' (selon le routage) parmi un groupe d'hôtes partageant la même adresse IP, optimisant ainsi la distribution des services comme le DNS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'Root Kit' وكيف يختلف عن الفيروسات العادية؟",
+    "output": "الـ Rootkit هو نوع خبيث من البرمجيات مصمم لإخفاء وجوده وعمليات المهاجم داخل نظام التشغيل بأعلى صلاحيات (Root/Admin). بخلاف الفيروسات التي تهدف للانتشار أو التدمير، يهدف الـ Rootkit إلى الحفاظ على وصول دائم وخفي للمهاجم عبر التلاعب بملفات النظام الأساسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A VoIP call is choppy and dropping audio. The network monitoring tool shows high 'Packet Loss'. What are typical fixes?",
+    "output": "Typical fixes include implementing Quality of Service (QoS) to prioritize Voice traffic (EF Class) over data, checking for hardware issues like bad cables or failing switch ports, and investigating duplex mismatches. Additionally, reducing network congestion and jitter through bandwidth upgrades or traffic shaping can resolve the issue.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez la différence entre une adresse IP publique statique et dynamique.",
+    "output": "Une IP statique est assignée de manière permanente à un appareil et ne change pas, ce qui est idéal pour héberger des serveurs. Une IP dynamique est attribuée temporairement par un serveur DHCP (souvent par le FAI) et peut changer à chaque reconnexion, ce qui est plus économique et courant pour les utilisateurs résidentiels.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm setting up a 2026 industrial warehouse. Why should I use 'Programmable Meta-Surfaces' (PMS) instead of just adding more Wi-Fi 7 repeaters?",
+    "output": "In 2026, **Programmable Meta-Surfaces** are passive-active wall coverings that can 'steer' radio waves without being a power-hungry router. Instead of repeaters that add latency and noise, a PMS tile physically changes its electromagnetic reflection properties to bounce the signal around metal shelving or corners. This creates a 'Smart Radio Environment' where the walls themselves help the signal reach 'shadow zones' with near-zero power consumption and zero added latency.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Lattice-Based Handshake' ولماذا هو ضروري لراوترات 2026؟",
+    "output": "تقنية **(Lattice-Based Handshake)** هي نوع من التشفير 'ما بعد الكمي' (Post-Quantum) المستخدم في 2026. المصافحة الرقمية التقليدية (مثل RSA) يمكن كسرها بواسطة الحواسيب الكمية القوية، لكن المشكلات الرياضية القائمة على 'الشبكات المشبكية' (Lattices) تعتبر مستحيلة الحل حتى بالنسبة لأقوى الأجهزة الكمية. في 2026، هذا البروتوكول يضمن أن اتصال هاتفك بالراوتر سيظل آمناً لسنوات قادمة ضد أي هجمات كمية مستقبلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Relais Drone Filaire' (Tethered Drone Relay) pour les événements de 2026 ?",
+    "output": "En 2026, pour les festivals en plein air, on utilise des **Drones Filaires**. Contrairement aux drones classiques, ils sont reliés au sol par un câble de fibre optique qui fournit également l'électricité. Cela permet au drone de rester en l'air indéfiniment à 50 mètres de haut, agissant comme une tour 6G mobile ultra-puissante. Le câble garantit une bande passante stable de 100 Gbps vers le backbone, offrant une couverture parfaite à des milliers d'utilisateurs simultanés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bio-Acoustic Networking' for 2026 implantable sensors?",
+    "output": "In 2026, **Bio-Acoustic Networking** uses ultrasonic vibrations instead of radio waves to transmit data from medical implants. Radio waves (RF) are often absorbed by body tissue and can cause slight heating. Ultrasonic waves, similar to those used in sonograms, travel much more efficiently through the human body. This allows for long-term, high-speed monitoring of internal organs with extremely low battery drain and zero thermal impact on the surrounding tissue.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يستخدم عمال الغابات في 2026 'شبكات التواصل عبر الأشجار' (Arboreal Mesh)؟",
+    "output": "شبكة **(Arboreal Mesh)** في 2026 تستخدم مستشعرات متناهية الصغر مثبتة على الأشجار تعمل كعقد إعادة توجيه (Relay Nodes). بدلاً من بناء أبراج مكلفة، تستخدم هذه العقد ترددات منخفضة تخترق أوراق الشجر الكثيفة. يتم شحن هذه المستشعرات عبر 'الفرق الحراري' بين الشجرة والجو، مما يوفر شبكة اتصال وتحديد مواقع دائمة لعمال الغابات والإنقاذ دون الحاجة لأي بنية تحتية تقليدية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les ordinateurs 2026 intègrent-ils une 'Preuve de Localisation' (Proof of Location) matérielle ?",
+    "output": "La **Preuve de Localisation** en 2026 est une puce qui certifie que votre appareil est physiquement là où il prétend être. Elle utilise la triangulation par 'temps de vol' (Time-of-Flight) des signaux 6G locaux avec une précision de 1 cm. Cela remplace les VPN pour l'accès aux serveurs d'entreprise ultra-sécurisés : même si vous avez le bon mot de passe, l'accès est refusé si la puce ne prouve pas que vous êtes assis dans votre bureau physique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Copy Networking' in 2026 server architecture?",
+    "output": "**Zero-Copy Networking** is a 2026 technique where the Network Interface Card (NIC) writes data directly into the application's memory (RAM) without the CPU having to 'copy' it from the kernel space. At the 800 Gbps speeds of 2026, traditional data copying would melt the CPU with overhead. Zero-copy allows for near-instant data processing, which is essential for the real-time AI training clusters driving the 2026 digital economy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Dynamic Sub-Carrier Allocation' في شبكات الـ 6G لعام 2026؟",
+    "output": "في 2026، لم تعد الترددات ثابتة. تقنية **تخصيص الموجات الحاملة الفرعية** تسمح للبرج بتقسيم 'الموجة الواحدة' إلى آلاف المسارات الصغيرة جداً. إذا كان هاتفك يحمل فيديو، يحصل على مسارات عريضة؛ وإذا كان يرسل رسالة نصية، يحصل على مسارات ضيقة جداً. هذا التوزيع يتغير كل ميكرو ثانية، مما يرفع كفاءة استخدام الطيف الترددي بنسبة 500% مقارنة بالجيل الخامس.",
+    "lang": "ar"
+  }
+]

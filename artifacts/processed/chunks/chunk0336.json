@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi ma tablette ne capte pas le Wi-Fi dans la chambre ?",
+    "output": "Les tablettes ont souvent des antennes Wi-Fi plus petites que les PC. Si vous avez des murs en béton armé (très courant en Algérie), le signal est bloqué. Pensez à un **répéteur Wi-Fi** ou, mieux, à un système **Mesh** pour couvrir toute la maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SSID Isolation' and should I use it?",
+    "output": "It prevents devices on your Wi-Fi from 'seeing' or attacking each other. It’s excellent for a **Guest Network** to protect your privacy, but don't use it on your main network, or you won't be able to use a wireless printer or Chromecast.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني رقم 'SNR Margin' في إعدادات الـ ADSL/VDSL؟",
+    "output": "هذا الرقم يمثل مدى 'نقاء' الإشارة من الضجيج. كلما كان الرقم أعلى (مثلاً فوق 10dB) كان الخط مستقراً. إذا نزل تحت 6dB، ستعاني من تقطعات مستمرة. السبب غالباً يكون أسلاكاً قديمة أو متآكلة في المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble Ethernet de 50 mètres ?",
+    "output": "Oui, sans problème ! Un câble Cat6 peut aller jusqu'à 100 mètres sans aucune perte de débit. C'est la solution la plus stable et la plus économique pour ramener internet d'un étage à un autre sans perte de ping.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'High Jitter' in my connection?",
+    "output": "Jitter is the 'wobble' in your ping. It’s usually caused by a poor Wi-Fi signal or an overloaded router. Switch to an Ethernet cable and check if your router is overheating. Stable ping is much more important for gaming than high download speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب وضع المودم خلف التلفاز؟",
+    "output": "لأن التلفاز يحتوي على قطع معدنية ولوحات إلكترونية كبيرة تعمل كدرع يمتص ويحجب إشارة الواي فاي. وضع المودم في مكان مكشوف ومرتفع قليلاً سيحسن مدى التغطية في منزلك بنسبة كبيرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est piratée ?",
+    "output": "Si vous remarquez des sites web bizarres qui s'ouvrent tout seuls, ou si votre débit sature alors que personne n'utilise internet, c'est suspect. Vérifiez la liste des appareils connectés dans l'interface de la box. En cas de doute, faites un 'Reset' et changez tous les mots de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latent Lag' and how do I avoid it?",
+    "output": "It’s when your ping looks low (40ms) but you still experience delays. This is usually due to **Packet Loss**. Your data is reaching the server, but some pieces are getting lost on the way. Check your cables and avoid using Wi-Fi while gaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ VPN يحميني من الفيروسات؟",
+    "output": "لا، هذه معلومة خاطئة شائعة. الـ VPN يشفر اتصالك ويخفي موقعك، لكنه لا يمنعك من تحميل ملف خبيث. أنت لا تزال بحاجة لوعي أمني وبرنامج حماية (أو الاعتماد على Windows Defender المحدث) للبقاء آمناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse de téléchargement chute le soir ?",
+    "output": "C'est l'effet 'Heure de pointe'. Tout le monde rentre chez soi et se connecte en même temps, ce qui sature les liaisons internationales. En fibre, l'impact est moindre qu'en ADSL, mais il peut y avoir un léger ralentissement vers les serveurs étrangers (YouTube, Netflix).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find my 'PPPoE' username and password?",
+    "output": "These are the credentials provided by your ISP (e.g., username@idoom.dz). They are usually written on the contract you signed. If you lost them, you must visit an Algeria Telecom branch with your ID to retrieve them—they won't give them over the phone for security.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Beamforming' في الراوترات الحديثة؟",
+    "output": "بدلاً من بث الواي فاي في كل الاتجاهات كالمصباح العادي، تقوم هذه الميزة بتركيز الإشارة وتوجيهها مباشرة نحو هاتفك كالكشاف. هذا يزيد من قوة الاستقبال وسرعة البيانات حتى لو كنت بعيداً عن الراوتر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher ma console en Wi-Fi 5GHz pour jouer ?",
+    "output": "C'est bien mieux que le 2.4GHz, mais pour le gaming compétitif, rien ne remplace le **câble**. Le 5GHz est rapide mais sensible aux obstacles. Un simple passage de quelqu'un dans la pièce peut créer une micro-coupure de signal qui vous fera 'lagger'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Wireless Bridge'?",
+    "output": "It’s a setup where two routers connect to each other wirelessly to join two different wired networks. For example, if you have a workshop in the garden, you can use a bridge to send the house internet there without digging a trench for a cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا احترق محول الكهرباء (Transformateur) الخاص بالمودم؟",
+    "output": "يمكنك شراء واحد جديد من محلات الإليكترونيات، لكن تأكد من أمرين: 1. الجهد (غالباً 12V). 2. التيار (مثلاً 1.5A أو 2A). استخدام محول بتيار أقل سيجعل المودم غير مستقر وينطفئ باستمرار عند الضغط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment optimiser ma box pour le télétravail ?",
+    "output": "Privilégiez le câble Ethernet pour vos réunions Zoom. Si vous devez être en Wi-Fi, placez-vous dans la même pièce que la box. Enfin, demandez aux autres membres de la famille d'éviter les gros téléchargements pendant vos heures de bureau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is my 'Upload' speed much lower than my 'Download'?",
+    "output": "Most home internet plans are **Asymmetric** (that's what the 'A' in ADSL stands for). ISPs assume you download more than you upload. Only expensive 'Professional' or 'Symmetric' plans give you equal speeds both ways. For streaming on Twitch, you'll need at least a 20 Mbps upload.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير قناة الواي فاي (Channel) لتحسين السرعة؟",
+    "output": "ادخل للإعدادات، اذهب لـ Wireless، وغير 'Channel' من Auto إلى رقم ثابت. لتردد 2.4GHz، جرب القنوات **1 أو 6 أو 11**. لتردد 5GHz، جرب القنوات **36 أو 44**. استخدم تطبيق 'WiFi Analyzer' لترى القناة الأقل ازدحاماً عند جيرانك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le 'Cloud Gaming' (Xbox Cloud) marche en Algérie ?",
+    "output": "En 2026, avec la fibre 100 Mbps et un ping stable vers l'Europe, c'est enfin jouable ! Le secret est d'utiliser un câble Ethernet et d'avoir un ping inférieur à 60ms. Ce n'est pas encore parfait pour les FPS ultra-rapides, mais pour les jeux d'aventure, c'est bluffant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and how do I fix it?",
+    "output": "Double NAT happens when you plug a second router into your main box and both try to manage the network. It breaks games and VPNs. To fix it, put the second router in **'Access Point Mode'** or 'Bridge Mode'. This lets the first box handle all the 'logic'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني 'Static IP' وهل أحتاج إليه؟",
+    "output": "الـ Static IP هو عنوان ثابت لا يتغير أبداً. لا تحتاجه للاستخدام العادي، لكنه ضروري إذا كنت تريد الوصول لكاميرات المراقبة في منزلك من الخارج، أو تشغيل 'سيرفر' خاص بك. معظم المستخدمين يكتفون بالـ Dynamic IP (المتغير) لأنه أكثر أماناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi Windows me dit 'Pas d'internet, sécurisé' ?",
+    "output": "Cela signifie que vous êtes bien connecté au Wi-Fi du routeur, mais que le routeur n'a pas accès au réseau mondial. Vérifiez si votre abonnement est expiré ou si le câble de la fibre est bien branché à l'arrière du boîtier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check if my phone supports Wi-Fi 6?",
+    "output": "Look at your Wi-Fi icon when connected to a Wi-Fi 6 router; you should see a small number **'6'** next to the signal bars. Alternatively, check your phone's specs for '802.11ax' support. Most mid-range and flagship phones since 2021 have it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط جهازين مودم في خط هاتف واحد؟",
+    "output": "لا، هذا مستحيل تقنياً وسوف يتسبب في تعطل الخدمة عنهما معاً. إذا كنت تريد توسيع التغطية، فالحل هو ربط المودم الأول بـ 'راوتر' ثانٍ عبر كابل إيثرنت، أو استخدام نظام Mesh.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment limiter la vitesse de mon voisin à qui j'ai donné le code ?",
+    "output": "Certains routeurs ont une fonction 'Bandwidth Control'. Vous pouvez entrer l'adresse MAC de son téléphone et limiter son débit à 2 Mbps, par exemple. Il aura internet pour ses messages, mais il ne pourra pas ralentir vos vidéos YouTube 4K.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and how do I test for it?",
+    "output": "Bufferbloat is when your ping spikes only when the network is busy. Test it at **waveform.com/tools/bufferbloat**. If you get a bad grade, it means your router is poorly managing traffic. A router with **SQM (Smart Queue Management)** is the cure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي أفضل دقة لمشاهدة IPTV على إنترنت 10 ميغا؟",
+    "output": "بالنسبة لـ 10 ميغا، من الأفضل اختيار جودة **SD** أو **HD** (720p). جودة الـ Full HD أو 4K ستعاني من تقطعات (Buffering) مستمرة لأنها تتطلب سرعة ثابتة تتجاوز 15 ميغا على الأقل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le nom de mon Wi-Fi ?",
+    "output": "Bien sûr ! C'est même recommandé pour le reconnaître facilement. Allez dans l'onglet 'Wireless' ou 'WLAN' et cherchez 'SSID'. Évitez juste d'utiliser votre nom de famille ou des infos personnelles pour rester discret vis-à-vis du voisinage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cat 6a' and is it better than 'Cat 6'?",
+    "output": "Cat 6a (Augmented) is designed for 10 Gbps speeds at longer distances (up to 100m) and has better shielding against interference. For most homes in 2026, standard **Cat 6** is more than enough, but if you're wiring inside walls for the next 10 years, go for Cat 6a.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب وضع المودم على الأرض؟",
+    "output": "لأن إشارة الواي فاي تنتشر بشكل دائري وللأسفل قليلاً. وضع المودم على الأرض يعني أن نصف الإشارة يمتصه السجاد والبلاط. أفضل مكان هو فوق رف خشبي بارتفاع متر ونصف عن الأرض وفي منتصف المنزل.",
+    "lang": "ar"
+  }
+]

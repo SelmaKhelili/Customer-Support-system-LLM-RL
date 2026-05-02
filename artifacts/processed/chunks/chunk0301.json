@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use 'Port 1194' for my own OpenVPN server?",
+    "output": "Yes, Port 1194 (UDP) is open and is the default for OpenVPN. It's highly recommended for securing your home network access. Just make sure you generate strong 2048-bit keys for your clients.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة قوة إشارة الـ 4G بالدقة (dBm) وليس بالأعمدة؟",
+    "output": "ادخل لصفحة المودم (192.168.8.1 غالباً)، اذهب لـ 'معلومات النظام' (System Info). ابحث عن قيمة **RSRP**. إذا كانت -70 فهي ممتازة، وإذا كانت -110 فالإشارة ضعيفة جداً وستعاني من التقطيع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon filtre ADSL est défectueux ?",
+    "output": "Si vous entendez de la friture ou du bruit sur votre téléphone fixe quand vous naviguez sur internet, ou si internet coupe quand vous décrochez le téléphone, votre filtre est mort. Changez-le, c'est une pièce qui s'use avec le temps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'High Latency Variation' (Jitter) in Discord?",
+    "output": "Discord is sensitive. First, turn off 'Quality of Service High Packet Priority' in Discord settings under 'Voice & Video'. Sometimes routers handle this setting poorly, causing the 'robotic voice' or lag spikes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا أفعل إذا انكسر 'رأس' كابل الألياف البصرية؟",
+    "output": "لا تحاول لصقه! هذا الرأس يحتاج لتنظيف دقيق ومحاذاة ليزرية. يجب عليك الاتصال بالدعم الفني لطلب 'إعادة تركيب الرأس' (Connectorization). العملية سريعة وتتم باستخدام أدوات احترافية لا تتوفر في المحلات العادية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je limiter le nombre d'appareils connectés à ma box ?",
+    "output": "Oui, dans les paramètres Wi-Fi, cherchez 'Max Clients'. Vous pouvez le régler sur 5 par exemple. Même si quelqu'un a votre mot de passe, il ne pourra pas se connecter si 5 appareils sont déjà actifs. C'est radical !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 53' for my own DNS server like Pi-Hole?",
+    "output": "Port 53 is open, but usually, you run Pi-Hole *inside* your network. You don't need to forward it to the internet (which is dangerous as it leads to DNS amplification attacks). Just set your router's DNS to your Pi-Hole's local IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يسخن شاحن المودم كثيراً؟ هل سينفجر؟",
+    "output": "السخونة طبيعية لأن الشاحن يحول الكهرباء باستمرار. لكن إذا أصبح حاراً جداً لدرجة لا يمكنك لمسه، أو ظهرت عليه علامات ذوبان، فقم بتغييره فوراً. تأكد من استخدام شاحن أصلي بنفس 'الفولط' (12V غالباً) لتجنب حرق المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment booster le signal Wi-Fi avec une canette de soda ? Ça marche ?",
+    "output": "C'est une vieille astuce de 'MacGyver'. En découpant une canette en parabole derrière l'antenne, on peut rediriger les ondes vers une direction précise. Ça peut gagner 1 ou 2 barres, mais un vrai répéteur sera toujours plus efficace et plus esthétique !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Google Classroom is not loading' on my home internet?",
+    "output": "Clear your browser cache and cookies first. If that doesn't work, try disabling 'Hardware Acceleration' in Chrome settings. Sometimes the browser's video engine clashes with the web app, especially on older computers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني إطفاء المودم من الهاتف؟",
+    "output": "يمكنك عمل 'Reboot' (إعادة تشغيل) من الهاتف عبر الدخول لصفحة الإعدادات. أما الإطفاء التام (Shut down) فلا يمكن إلا بالضغط على الزر الفعلي، لأنك إذا أطفأته برمجياً، لن تستطيع تشغيله مرة أخرى عبر الواي فاي!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble réseau plat (Flat Cable) sous un tapis ?",
+    "output": "Oui, les câbles plats sont conçus pour cela. Ils sont discrets et parfaits pour passer sous les portes ou les tapis. Assurez-vous simplement que personne ne marche dessus avec des talons aiguilles, car ils sont un peu plus fragiles que les câbles ronds.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 1812' for a RADIUS authentication server?",
+    "output": "Yes, Port 1812 (UDP) is open. This is great for advanced users who want to manage Wi-Fi access with individual usernames and passwords instead of one shared key. It's the 'Enterprise' way to secure your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على سرعة 2 ميغا فقط وأنا مشترك في 10 ميغا؟",
+    "output": "قد يكون السبب 'تشويش' على الخط (Noise). ادخل لصفحة المودم وابحث عن قيمة **SNR Margin**. إذا كانت أقل من 6، فخطك ضعيف جداً ولا يتحمل 10 ميغا. ستحتاج لفحص الأسلاك الداخلية أو طلب خفض السرعة لاستعادة الاستقرار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box supporte la norme Wi-Fi 'ac' ?",
+    "output": "C'est écrit sur l'étiquette ou dans l'interface. Le Wi-Fi 'ac' est le Wi-Fi 5. Il permet des débits allant jusqu'à 1300 Mbps sur la bande 5GHz. Si votre box ne l'a pas, vous ne profiterez pas à 100% d'un abonnement fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'The site ahead contains malware' on my own router page?",
+    "output": "Your browser is being over-protective. Since you are connecting to `192.168.1.1` (your own device), click 'Advanced' and 'Proceed anyway'. This warning happens because the router's login page doesn't have an official SSL certificate.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر 'المغناطيس' الموجود في مكبرات الصوت على المودم؟",
+    "output": "نعم، إذا كان قريباً جداً. المغناطيس القوي يمكنه تشويش الدوائر الإلكترونية للمودم وإضعاف إشارة الواي فاي. يفضل إبعاد المودم عن مكبرات الصوت الكبيرة (Les baffles) بمسافة متر واحد على الأقل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le nom de ma box en quelque chose d'amusant ?",
+    "output": "Bien sûr ! Au lieu de 'Huawei-1234', nommez-la 'Gendarmerie Nationale' ou 'Le Wi-Fi de la mort'. C'est une bonne petite blague pour les voisins, et ça n'affecte en rien la vitesse !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 5000' for my Synology NAS?",
+    "output": "Yes, Port 5000 (HTTP) and 5001 (HTTPS) are open. We strongly recommend only forwarding 5001 to keep your data encrypted. Also, enable '2-Step Verification' on your NAS to prevent unauthorized logins.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض جودة الفيديو في 'يوتيوب' تلقائياً إلى 360p؟",
+    "output": "اليوتيوب يراقب استقرار خطك. إذا حدث تذبذب في السرعة (حتى لثانية)، فإنه يخفض الجودة ليمنع توقف الفيديو. يمكنك إجباره على 1080p من الإعدادات، لكنك قد تواجه بعض التوقفات (Buffering) إذا كان الخط غير مستقر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un vieux modem comme simple Switch ?",
+    "output": "Oui. Désactivez le Wi-Fi et le DHCP sur le vieux modem, puis reliez-le à votre box principale par un câble LAN. Vous aurez alors 3 ports supplémentaires pour vos appareils. C'est du recyclage intelligent !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi doesn't have a valid IP' on a Mac?",
+    "output": "Go to System Settings > Network > Wi-Fi > Details > TCP/IP. Click **'Renew DHCP Lease'**. This tells the router 'Hey, I'm here, give me an IP address!' It usually fixes the connection without needing a reboot.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كم يستهلك 'نتفليكس' من البيانات في الساعة.",
+    "output": "في الجودة العادية (SD) يستهلك حوالي 1 جيغا في الساعة. في الجودة العالية (HD) يصل إلى 3 جيغا، أما في الـ 4K فيمكن أن يستهلك حتى 7 جيغا في الساعة. تأكد من باقتك قبل البدء في 'ماراثون' مسلسلات!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est compatible avec l'IPTV ?",
+    "output": "Toutes les box modernes sont compatibles avec l'IPTV. Ce qui compte, c'est votre débit. Pour une fluidité parfaite en HD, il vous faut au moins 8 Mbps stables. Pour la 4K, comptez 20 Mbps minimum.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 6000' for X11 forwarding?",
+    "output": "Port 6000 is open, but be extremely careful. X11 is an old protocol and very insecure. If you're using it to run graphical apps from a remote Linux server, make sure you're tunneling it through SSH instead of opening the port directly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصلني تنبيهات 'كاميرات المراقبة' وأنا خارج البيت؟",
+    "output": "تأكد من تفعيل 'الخلفية' (Background Data) لتطبيق الكاميرا في هاتفك. أيضاً، تأكد أن المودم في البيت لم ينقطع عنه الإنترنت. إذا كان كل شيء تماماً، فقد تحتاج لتفعيل خاصية **P2P** في إعدادات جهاز الـ DVR.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un répétiteur Wi-Fi dans mon jardin ?",
+    "output": "Oui, mais il doit être abrité de la pluie et de l'humidité. L'idéal est de le placer juste derrière une fenêtre qui donne sur le jardin. Le verre laisse passer les ondes bien mieux que les murs en béton.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Strict NAT' on my Nintendo Switch?",
+    "output": "The Switch is picky. Give it a static IP in settings, then in your router, find 'Port Forwarding' and open UDP ports **1 through 65535** for that IP. It sounds crazy, but it's the only way to get NAT Type A on many routers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني شحن الإنترنت باستخدام 'بطاقة تعبئة' هاتف نقال؟",
+    "output": "لا، باقات الإنترنت الثابت (ADSL/Fiber) لها بطاقات تعبئة خاصة بها أو يتم شحنها عبر البطاقة الذهبية. بطاقات التعبئة الخاصة بالهاتف (موبيليس، جيزي، أوريدو) لا تصلح لتعبئة اشتراك البيت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box clignote en bleu ?",
+    "output": "Sur certains modèles, le bleu signifie qu'une mise à jour est en cours ou que le Wi-Fi est en mode 'Pairing' (WPS). Ne la débranchez pas ! Attendez que la lumière redevienne fixe (généralement verte ou blanche).",
+    "lang": "fr"
+  }
+]

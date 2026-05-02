@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ما هو الفرق بين الكابلات المتقاطعة (Crossover) والكابلات المباشرة (Straight-through) في الشبكات، وهل ما زلنا نحتاجها اليوم؟",
+    "output": "في الماضي، الكابل المباشر (Straight) كان يستخدم لتوصيل أجهزة مختلفة (كمبيوتر إلى راوتر)، بينما الكابل المتقاطع (Crossover) كان يعكس ترتيب الأسلاك لتوصيل أجهزة متشابهة (كمبيوتر إلى كمبيوتر) لكي تتصل دبابيس الإرسال بدبابيس الاستقبال. اليوم، لم نعد نحتاجها لأن جميع الأجهزة الحديثة تدعم ميزة 'Auto-MDIX'، والتي تكتشف نوع الكابل وتقوم بعكس الإشارات إلكترونياً داخلياً بشكل تلقائي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les joueurs competitifs desactivent-ils le Nagle's Algorithm (TCP NoDelay) ?",
+    "output": "L'algorithme de Nagle ameliore l'efficacite du reseau en retardant l'envoi de petits paquets de donnees pour les regrouper dans un paquet plus gros (pour eviter la surcharge des routeurs). Pour le telechargement, c'est super. Mais pour les jeux en ligne, ou chaque milliseconde compte (un clic de souris), retenir un paquet meme pendant 20 ms est fatal. Desactiver Nagle force l'envoi immediat du moindre octet, reduisant le ping percu.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 6E' and is it significantly different from Wi-Fi 6?",
+    "output": "Yes, it is a massive difference! Wi-Fi 6 (802.11ax) improved speed and device handling, but it still operated on the same congested 2.4 GHz and 5 GHz frequency bands that all old devices use. Wi-Fi 6E adds a completely new, massive 6 GHz frequency band. It's like opening a brand new, multi-lane VIP highway that only brand new Wi-Fi 6E devices are allowed to drive on, meaning near-zero interference and incredible speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني مصطلح (Split Tunneling) في برامج الـ VPN الخاصة بالشركات؟",
+    "output": "تقنية النفق المجزأ (Split Tunneling) تتيح لك توجيه جزء معين من بياناتك عبر خوادم الشركة المشفّرة، بينما يمر الجزء الآخر عبر الإنترنت العادي المباشر الخاص بك. مثلاً، إذا كنت تعمل من المنزل وتريد الدخول لنظام الشركة المالي، فإن هذه البيانات تمر عبر الـ VPN لتبدو كأنك في المكتب. لكن في نفس الوقت، إذا فتحت يوتيوب، فإن الفيديو يتم تحميله عبر إنترنت منزلك مباشرة لتوفير استهلاك خوادم الشركة وتجنب البطء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi se coupe-t-il quand j'allume le micro-ondes ?",
+    "output": "Les micro-ondes fonctionnent a une frequence d'environ 2,4 GHz pour chauffer les aliments, ce qui est exactement la meme bande de frequences utilisee par la plupart des routeurs Wi-Fi. Si le micro-ondes n'est pas parfaitement blinde, les fuites d'ondes perturbent totalement le signal Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A quoi sert le bouton WPS sur ma box internet ?",
+    "output": "Le WPS (Wi-Fi Protected Setup) permet de connecter un appareil (comme une imprimante) au Wi-Fi sans avoir a taper le long mot de passe. Il suffit d'appuyer sur le bouton du routeur puis sur celui de l'appareil pour qu'ils s'associent automatiquement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi mon adresse IP publique change-t-elle parfois ?",
+    "output": "La plupart des fournisseurs d'acces internet (FAI) utilisent des adresses IP dynamiques pour les particuliers. Comme ils n'ont pas assez d'adresses IPv4 pour tout le monde, ils les redistribuent periodiquement. Chaque fois que votre routeur redemarre, il peut recevoir une nouvelle IP.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi un reseau invite (Guest Network) sur un routeur ?",
+    "output": "Un reseau invite diffuse un signal Wi-Fi separe avec son propre mot de passe. L'avantage est qu'il donne acces a Internet a vos amis, mais les empeche de voir ou d'acceder a vos appareils personnels (PC, cameras, NAS) connectes sur votre reseau principal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser mon propre routeur au lieu de celui fourni par mon FAI ?",
+    "output": "Oui, dans la plupart des cas. Vous pouvez configurer la box de votre FAI en 'mode Bridge' (ce qui desactive ses fonctions Wi-Fi et routeur) et y brancher votre propre routeur performant pour gerer votre reseau domestique de maniere plus avancee.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi le Wi-Fi 5 GHz est-il plus rapide mais a moins de portee que le 2,4 GHz ?",
+    "output": "Les frequences radio plus elevees (5 GHz) peuvent transporter plus de donnees a la fois, offrant des vitesses plus rapides. Cependant, selon les lois de la physique, les ondes a haute frequence penetrent tres mal les objets solides comme les murs en beton.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment fonctionne l'itinerance des donnees (Roaming) a l'etranger ?",
+    "output": "Lorsque vous voyagez, votre telephone perd le signal de votre operateur. Il se connecte alors au reseau d'un operateur etranger partenaire. Cet operateur etranger achemine vos donnees et facture ensuite votre operateur national, qui vous facture a son tour (si ce n'est pas inclus dans votre forfait).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Qu'est-ce que le VoWiFi (Appels Wi-Fi) sur mon smartphone ?",
+    "output": "Le VoWiFi permet de passer des appels telephoniques normaux en utilisant votre connexion Wi-Fi au lieu de l'antenne 4G/5G. C'est extremement utile dans les maisons aux murs epais ou les caves ou le signal cellulaire ne passe pas.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi mon FAI me propose-t-il une box Wi-Fi 6 si je n'ai que des appareils Wi-Fi 5 ?",
+    "output": "Le Wi-Fi 6 est retrocompatible, donc vos anciens appareils fonctionneront. Cependant, vous ne beneficierez pas des vitesses accrues du Wi-Fi 6 tant que vous n'aurez pas achete de nouveaux smartphones ou PC compatibles avec cette nouvelle norme.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Qu'est-ce que le Tethering (partage de connexion) ?",
+    "output": "Le tethering est le fait d'utiliser les donnees mobiles (4G/5G) de votre smartphone pour donner acces a Internet a un autre appareil, souvent un ordinateur portable, via un cable USB, Bluetooth ou en creant un mini reseau Wi-Fi (Hotspot).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi dit-on que le cable RJ45 est plus securise que le Wi-Fi ?",
+    "output": "Le Wi-Fi diffuse les donnees dans les airs, ce qui signifie qu'un pirate a l'exterieur de votre maison pourrait tenter de les intercepter. Un cable RJ45 confina les donnees a l'interieur du fil physique ; pour pirater la connexion, il faudrait qu'une personne se branche physiquement sur votre routeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A quoi sert un serveur DNS comme 1.1.1.1 ?",
+    "output": "Un DNS est l'annuaire d'Internet. Il traduit un nom de domaine (google.com) en adresse IP (142.250.190.46). Utiliser un serveur DNS tiers comme 1.1.1.1 (Cloudflare) peut souvent resoudre les noms de domaine plus rapidement que le DNS par defaut de votre FAI, accelerant la navigation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Que signifie l'erreur 'Conflit d'adresse IP' sur mon ordinateur ?",
+    "output": "Cela signifie que deux appareils sur votre reseau local (par exemple, votre PC et votre imprimante) ont recu ou ont ete forces d'utiliser exactement la meme adresse IP locale. Le routeur ne sait plus a qui envoyer les donnees, ce qui coupe Internet pour ces appareils.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Qu'est-ce que le protocole DHCP dans un reseau domestique ?",
+    "output": "Le DHCP (Dynamic Host Configuration Protocol) est un service de votre routeur qui distribue automatiquement des adresses IP a chaque nouvel appareil qui se connecte au Wi-Fi. Sans DHCP, vous devriez taper manuellement une adresse IP unique pour chaque telephone ou PC dans la maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi la fibre optique est-elle immunisee contre la foudre ?",
+    "output": "Contrairement aux cables ADSL en cuivre qui conduisent l'electricite, la fibre optique est composee de verre ou de plastique. Elle transmet de la lumiere, pas du courant. Par consequent, elle est totalement insensible aux interferences electromagnetiques et aux coups de foudre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi un Ping, et pourquoi un chiffre bas est-il meilleur ?",
+    "output": "Le ping mesure la latence, c'est-a-dire le temps (en millisecondes) qu'il faut a un paquet de donnees pour aller de votre ordinateur au serveur et revenir. Un ping bas (ex: 15 ms) signifie une reaction tres rapide, cruciale pour les jeux en ligne ou la voix.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une adresse MAC et en quoi differe-t-elle d'une adresse IP ?",
+    "output": "L'adresse MAC est un numero de serie physique grave dans la puce de votre carte reseau en usine, elle ne change jamais. L'adresse IP est votre adresse logique, donnee par le routeur, et elle change selon le reseau auquel vous etes connecte (maison, cafe, travail).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi certains sites sont-ils bloques par mon FAI ?",
+    "output": "Les FAI peuvent bloquer des sites sur ordre de justice (pour piratage, streaming illegal, contenus illicites) en modifiant leurs serveurs DNS pour qu'ils refusent de vous donner l'adresse IP de ces sites. Changer votre DNS permet souvent de contourner ce blocage de base.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Qu'est-ce que le WPA3 sur les nouveaux routeurs ?",
+    "output": "Le WPA3 est la derniere norme de securite pour le Wi-Fi. Il offre un chiffrement beaucoup plus fort que le WPA2 et protege meme les mots de passe simples contre les attaques par dictionnaire, rendant votre reseau domestique presque impossible a pirater de l'exterieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A quoi sert un switch reseau (commutateur) si j'ai deja un routeur ?",
+    "output": "Un routeur de maison n'a generalement que 4 ports Ethernet. Si vous avez une console, une TV, un PC, une alarme et une box TV, vous manquerez de prises. Un switch est une simple 'multiprise intelligente' pour cables Ethernet qui vous permet d'ajouter des dizaines de ports supplementaires.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment mon fournisseur Internet sait-il combien de donnees j'ai consomme sur mon mobile ?",
+    "output": "Toutes vos donnees mobiles passent par le 'Core Network' (cœur de reseau) de votre operateur. Les routeurs specialises de ce cœur comptent chaque octet entrant et sortant associe au numero d'identite de votre carte SIM (IMSI) pour mettre a jour votre facturation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi la vitesse d'upload de la fibre est-elle parfois inferieure au download ?",
+    "output": "Meme si la fibre est capable d'etre symetrique (1 Gbps en descente et 1 Gbps en montee), certains operateurs limitent l'upload a 500 Mbps ou 700 Mbps pour des raisons commerciales. Cela permet de reserver la bande passante totale ou de vendre des forfaits pro plus chers.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un CPL (Courant Porteur en Ligne) ?",
+    "output": "Le CPL utilise les cables electriques deja presents dans les murs de votre maison pour transmettre Internet. Vous branchez un boitier pres du routeur, et un autre dans une chambre eloignee. Cela evite de percer des murs pour passer de longs cables Ethernet, bien que ce soit sensible aux interferences des gros appareils electromenagers.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi la bande passante (Bandwidth) exactement ?",
+    "output": "La bande passante est comme la largeur d'un tuyau d'eau. Plus le tuyau est large (grande bande passante), plus la quantite d'eau (de donnees) qui peut passer en une seconde est importante. Cela ne change pas la vitesse de l'eau, mais le volume total qui arrive d'un coup.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi les cables Ethernet ont-ils des fils torsades a l'interieur ?",
+    "output": "A l'interieur d'un cable Ethernet (Twisted Pair), les fils de cuivre sont torsades deux par deux. Cette torsion annule les champs electromagnetiques que chaque fil cree, ce qui empeche les fils de se perturber entre eux (diaphonie) et protege contre les interferences exterieures.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Que signifie l'icone 'E' ou 'Edge' sur mon telephone ?",
+    "output": "L'icone 'E' signifie EDGE (Enhanced Data rates for GSM Evolution), qui est une technologie 2G amelioree. C'est tres lent (environ 0,3 Mbps). Si vous voyez cela, c'est que la 4G et la 3G ne sont pas disponibles dans votre zone actuelle.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use 'Port 443' for my personal project?",
+    "output": "Port 443 is for HTTPS (secure browsing). You can use it, but your router's login page might also be using it. To avoid a conflict, it's better to use a high-numbered port like **8443** for your personal projects. Stay safe!",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'فايبر' يقلل من استهلاك بطارية الهاتف؟",
+    "output": "نعم، بشكل غير مباشر. عندما تكون الإنترنت سريعة ومستقرة، ينتهي الهاتف من تحميل البيانات بسرعة ويعود لوضع الخمول. في الإنترنت الضعيفة، يظل الهاتف يحاول التحميل ويستهلك طاقة أكبر في البحث عن الإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I just upgraded to 300 Mbps Fiber. Why does my old PC only show 90 Mbps?",
+    "output": "Your PC probably has a 'Fast Ethernet' port, which caps at 100 Mbps. It's like having a Ferrari engine (the Fiber) but using bicycle tires (the old LAN port). To see the full 300 Mbps, you need a 'Gigabit' network card or a modern Wi-Fi 6 adapter.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينقطع الإنترنت عندما يقوم أخي بفتح 'تيك توك'؟",
+    "output": "تيك توك يستهلك الكثير من البيانات دفعة واحدة لتحميل الفيديوهات مسبقاً. إذا كانت سرعتك ضعيفة، فسيقوم بسحب كل 'الحزمة' لنفسه. الحل هو تفعيل خاصية الـ QoS في المودم وتحديد سقف لسرعة الهواتف لكي يتبقى لك نصيب من الإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux cacher ma box dans un tiroir en bois ?",
+    "output": "Le bois est un obstacle pour les ondes, mais le vrai problème est la chaleur. Dans un tiroir, l'air ne circule pas. Votre box va chauffer, ralentir, puis redémarrer. C'est le meilleur moyen de raccourcir sa vie. Laissez-la prendre l'air !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'IPv6' and do I need to enable it on my Idoom router?",
+    "output": "IPv6 is the new system of internet addresses because we ran out of IPv4 numbers. Most routers in Algeria handle it automatically. You don't 'need' to touch it, but enabling it can sometimes slightly improve connection speeds to Google and Facebook services.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'VDSL' أفضل من الـ 'ADSL' في الألعاب؟",
+    "output": "نعم بالتأكيد! الـ VDSL يوفر 'بينغ' أقل واستقراراً أكبر بكثير من الـ ADSL القديم. إذا كنت تسكن قريباً من خزانة الإنترنت، فستشعر بفرق كبير في سرعة الاستجابة في ألعاب مثل Valorant أو CS:GO.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion est stable le matin mais catastrophique le soir ?",
+    "output": "C'est l'effet 'Heure de Pointe'. Le soir, tout le quartier se connecte pour Netflix ou YouTube. Sur une ligne ADSL, si les câbles dans la rue sont saturés, tout le monde ralentit. C'est un problème de voisinage numérique !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Windows was unable to find a certificate to log you on to the network'?",
+    "output": "This happens when your PC thinks the Wi-Fi requires a workplace 'Smart Card' instead of a simple password. Go to Network Properties, 'Security' tab, and make sure the 'Choose a network authentication method' is set to WPA2-Personal (PSK).",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Parental Control' وكيف تحميني من المواقع الإباحية؟",
+    "output": "تسمح لك هذه الميزة بحجب كلمات دلالية أو روابط معينة من المودم مباشرة. بمجرد تفعيلها وإدخال المواقع المرفوضة، لن يتمكن أي جهاز في البيت من فتحها. هي حارس شخصي لشبكتك المنزلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un adaptateur USB-Wi-Fi sur ma télévision ?",
+    "output": "Seulement si le fabricant de la télé a prévu les pilotes. Dans 90% des cas, ça ne marche pas. Il vaut mieux utiliser un petit boîtier Android TV ou un câble Ethernet pour donner internet à une vieille télé 'Smart'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My router has two antennas. Should they be vertical or horizontal?",
+    "output": "The best setup is the 'L' shape: one vertical and one horizontal. This ensures that the Wi-Fi signal covers devices that have antennas in different orientations (like a phone held sideways vs. a laptop screen).",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني المودم إدخال رمز الـ 'PIN' الخاص بالـ WPS؟",
+    "output": "هذا الكود موجود عادة في ملصق خلف المودم. لكن نصيحة تقنية: لا تستخدمه! الـ WPS PIN ثغرة أمنية سهلة الاختراق. عطل الـ WPS تماماً واستخدم كلمة سر قوية (WPA2-AES) فهي أضمن وأكثر أماناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que la pluie peut couper ma fibre optique ?",
+    "output": "Non ! Contrairement à l'ADSL qui utilise du cuivre sensible à l'humidité, la fibre utilise de la lumière dans du verre. À moins qu'une inondation n'emporte le poteau, la pluie n'a aucun impact sur la qualité de votre signal fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I block a specific website only on my kid's tablet?",
+    "output": "Most modern routers have a 'URL Filter' under 'Parental Controls.' You can enter the tablet's MAC address and the website URL. The tablet will be blocked, while your devices can still access that site. Precision filtering!",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل لمبة 'USB' الموجودة في واجهة المودم؟",
+    "output": "تعني أن هناك فلاش ديسك أو هارد ديسك موصول بالمودم. يمكنك استخدامها لمشاركة الملفات أو الأفلام مع كل الأجهزة في البيت، أو حتى لربط طابعة قديمة وجعلها تعمل بالواي فاي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon répéteur Wi-Fi capte bien mais ne donne pas d'internet ?",
+    "output": "C'est souvent un problème de 'passerelle'. Le répéteur est connecté à la box, mais il n'a pas reçu d'adresse IP valide. Redémarrez la box d'abord, puis le répéteur. Si ça persiste, configurez l'IP du répéteur manuellement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I play online games using a 4G hotspot from my phone?",
+    "output": "You can, but the 'Ping' will be unstable. Mobile networks (4G) fluctuate much more than Fiber or VDSL. You might have 60ms one second and 400ms the next (Jitter). Fine for strategy games, painful for shooters.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة عدد الأجهزة المتصلة بمودم ZTE الآن؟",
+    "output": "ادخل لصفحة الإعدادات (192.168.1.1)، اذهب لتبويب 'Local Network' ثم 'Status'. ستجد قائمة بكل الأجهزة المتصلة حالياً بعناوينها وأسمائها. إذا وجدت جهازاً غريباً، فقد حان وقت تغيير كلمة السر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment augmenter la portée du Wi-Fi à travers des murs épais ?",
+    "output": "Pour les murs en béton armé, le Wi-Fi 5GHz est inutile. Forcez vos appareils sur le 2.4GHz. Si ça ne suffit pas, la meilleure solution est le **CPL** (Courant Porteur en Ligne), qui utilise vos câbles électriques pour transporter internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and why does my Xbox complain about it?",
+    "output": "Double NAT happens when you have two routers plugged into each other (like an Idoom modem + a TP-Link router). It creates two firewalls. To fix it, put the second router in 'Access Point' mode or set the first one to 'Bridge'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تغيير 'القناة' (Channel) في تردد 5GHz؟",
+    "output": "نعم، ولكن غالباً لا داعي لذلك لأن زحام الجيران يكون في تردد 2.4GHz. ومع ذلك، إذا كانت هناك تداخلات، جرب القنوات العالية مثل 149 أو 153، فهي توفر قوة إرسال أكبر في بعض المودمات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléphone marque 'Connecté, pas d'internet' ?",
+    "output": "Cela signifie que votre téléphone parle au routeur, mais le routeur ne parle pas au monde extérieur. Vérifiez si votre abonnement est expiré ou si le voyant 'Internet' de la box est rouge. Un simple redémarrage règle souvent le souci.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find my router's IP address if 192.168.1.1 doesn't work?",
+    "output": "Open Command Prompt and type `ipconfig`. Look for 'Default Gateway'. That number (e.g., 192.168.0.1 or 10.0.0.1) is your router's secret door. Type it into your browser to enter the settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين كابل LAN الأصفر والرمادي؟",
+    "output": "غالباً لا يوجد فرق في الألوان، فهي مجرد غلاف بلاستيكي. الفرق الحقيقي مكتوب على الكابل: Cat5e يدعم حتى 100 ميغا، بينما Cat6 (الأفضل) يدعم حتى 1000 ميغا. دائماً اختر Cat6 لمستقبل أسرع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce dangereux de laisser le Wi-Fi allumé toute la nuit ?",
+    "output": "Pour la santé ? Non, les ondes Wi-Fi sont non-ionisantes et très faibles. Pour la sécurité ? Oui, un peu. Éteindre le Wi-Fi la nuit réduit la fenêtre de tir pour un pirate et économise un peu d'énergie (et de chaleur pour la box).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can a bad phone splitter slow down my internet speed?",
+    "output": "Absolutely! A cheap or old splitter can create 'noise' on the line, causing your modem to drop the speed to maintain stability. If you hear static on your phone, replace the splitter immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الريسيفر' بالواي فاي رغم إدخال كلمة السر صحيحة؟",
+    "output": "بعض أجهزة الاستقبال (Démos) لا تدعم تشفير WPA2 الحديث. جرب تغيير نظام الحماية في المودم إلى 'WPA/WPA2 Mixed'. سيتعرف الريسيفر على الشبكة ويتصل بها فوراً. قد تحتاج أيضاً لتغيير القناة إلى رقم تحت 11.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je nettoyer l'embout de la fibre optique avec un t-shirt ?",
+    "output": "SURTOUT PAS ! Les fibres optiques sont microscopiques. Un t-shirt va rayer le verre ou laisser des poussières qui bloquent la lumière. On utilise uniquement de l'alcool isopropylique et des lingettes spéciales 'sans peluches'. Ne touchez jamais l'embout avec les doigts !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the best way to cool down a hot router in summer?",
+    "output": "Avoid putting it on cloth or inside cabinets. Elevate it by putting 4 bottle caps under its feet to increase airflow underneath. If it's really struggling, a small USB fan pointed at its vents will work wonders for stability.",
+    "lang": "en"
+  }
+]

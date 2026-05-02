@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف أعرف أن 'مزود الخدمة' يقوم بخنق سرعتي (Throttling)؟",
+    "output": "استخدم VPN وقم بعمل 'Speed Test'. إذا زادت السرعة عند تشغيل الـ VPN، فهذا يعني أن المزود يتعرف على نوع بياناتك (مثلاً يوتيوب) ويقوم بتبطئتها عمداً. في 2026، الـ VPN يخفي هويتك عن المزود، فيعاملك كبيانات عادية ويمنحك السرعة الكاملة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Firewall applicatif' (WAF) ?",
+    "output": "Contrairement au pare-feu classique qui bloque des adresses IP, le WAF examine le contenu des requêtes. En 2026, il peut détecter si quelqu'un essaie d'injecter un virus dans un formulaire de contact. C'est un inspecteur de douane qui ne se contente pas de voir le passeport, mais ouvre aussi la valise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 320MHz Channels'?",
+    "output": "It’s the widest 'pipe' ever seen in Wi-Fi. Older Wi-Fi used 80MHz or 160MHz. In 2026, a 320MHz channel can carry so much data that you can download a 100GB game in minutes wirelessly. However, you need a clear 6GHz spectrum for this to work without interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني علامة 'التعجب الصفراء' على أيقونة الإنترنت؟",
+    "output": "تعني: 'أنا متصل بالراوتر، لكن الراوتر لا يرى العالم الخارجي'. في 2026، هذا غالباً بسبب خلل في إعدادات الـ IP أو أن اشتراكك انتهى. هي صرخة استغاثة لوجستية من جهازك يخبرك فيها أن الطريق مسدود من جهة الشركة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les serveurs DNS de Google (8.8.8.8) sont-ils si populaires ?",
+    "output": "Parce qu'ils sont incroyablement rapides et rarement en panne. En 2026, utiliser le DNS de Google au lieu de celui de votre opérateur local en Algérie peut réduire le temps de chargement des pages de quelques millisecondes. C'est l'annuaire le plus efficace de la planète.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SFP28' and why should I care in 2026?",
+    "output": "SFP28 is the 25 Gbps standard for high-end networking. While your home might only have 1 Gbps, 2026 data centers and high-end workstations use SFP28 to move massive amounts of data instantly. It’s the logistical bridge between 'Pro' and 'Enterprise' levels.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'بينغ' العالي يعني أن جهازي بطيء؟",
+    "output": "ليس بالضرورة. البينغ العالي يعني أن 'المسافة الرقمية' بينك وبين السيرفر بعيدة أو مزدحمة. قد يكون جهازك أحدث حاسوب في 2026، ولكن إذا كان السيرفر في اليابان، فالبينغ سيكون عالياً بسبب قوانين الفيزياء. البينغ هو 'وقت السفر'، وليس 'قوة المحرك'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Honeypot' en 2026 ?",
+    "output": "C'est un faux serveur, volontairement vulnérable, pour attirer les pirates. C'est un piège logistique : quand le hacker attaque le 'pot de miel', les experts en sécurité peuvent observer ses méthodes sans aucun risque pour les vraies données de l'entreprise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Target Wake Time' (TWT) in Wi-Fi 6/7?",
+    "output": "TWT allows the router to tell your phone: 'Go to sleep for 50 milliseconds, I don't have data for you yet'. In 2026, this saves massive amounts of battery on IoT devices and smartphones because they aren't constantly searching for a signal. It's logistical scheduling for power efficiency.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب بعض التطبيقات 'أذونات' (Permissions) غريبة؟",
+    "output": "لأن البيانات هي نفط 2026. تطبيق 'آلة حاسبة' يطلب الوصول لموقعك الجغرافي هو تطبيق يحاول التجسس عليك لبيع بياناتك للمعلنين. كن حذراً لوجستياً: لا تعطِ أي إذن لا يبدو منطقياً لوظيفة التطبيق الأساسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la technologie 'Li-Fi' n'a-t-elle pas encore percé en 2026 ?",
+    "output": "Le Li-Fi utilise la lumière pour transmettre des données. C'est ultra-rapide mais très contraignant : si vous mettez votre main devant la lampe, internet coupe. La logistique du Wi-Fi (qui traverse les obstacles) reste bien plus pratique pour la vie quotidienne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'BSS Coloring' and how does it stop 'Wi-Fi overlap'?",
+    "output": "BSS Coloring 'tags' your Wi-Fi packets with a specific ID. Even if your neighbor is on the same channel, your router ignores their 'colored' packets and focuses only on yours. In 2026 apartment buildings, this is the only thing keeping Wi-Fi from turning into a chaotic mess.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'MAC Randomization' في هواتف 2026؟",
+    "output": "هي ميزة خصوصية تجعل هاتفك يظهر 'هوية مزيفة' عند الاتصال بشبكات الواي فاي العامة. هذا يمنع المتاجر أو المطارات من تتبع تحركاتك عبر الشبكة. هو 'قناع' لوجستي يلبسه جهازك لحماية خصوصيتك في الأماكن العامة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Load Balancer' ?",
+    "output": "C'est un chef d'orchestre qui répartit les visiteurs d'un site web entre plusieurs serveurs. En 2026, si 1 million de personnes visitent un site algérien, le Load Balancer s'assure qu'aucun serveur ne soit surchargé. C'est la base de la logistique de haute disponibilité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and why is it a nightmare for 2026 gaming?",
+    "output": "Double NAT happens when you have two routers in a row. Your data has to be 'translated' twice, which confuses game servers. It causes issues with voice chat and finding matches. The logistical fix is to put the first router in 'Bridge Mode'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لـ 'جهاز قديم' أن يبطئ كل شبكة البيت؟",
+    "output": "نعم! في بعض الراوترات القديمة، إذا اتصل جهاز يعمل بتقنية قديمة (Wi-Fi 4)، فإن الراوتر يضطر للنزول لسرعته ليفهمه، مما يبطئ الأجهزة الحديثة. في 2026، ميزة 'Airtime Fairness' تحل هذه المشكلة عبر إعطاء كل جهاز وقتاً محدداً بغض النظر عن سرعته.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles Ethernet sont-ils torsadés ?",
+    "output": "Les paires de fils sont torsadées pour annuler les interférences électromagnétiques mutuelles. Sans ces torsades, les données se mélangeraient et créeraient des erreurs. En 2026, la précision de ces torsades détermine si votre câble est Cat6 (1 Gbps) ou Cat8 (40 Gbps).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'PaaS' (Platform as a Service) in 2026?",
+    "output": "PaaS is like renting a fully equipped kitchen instead of just the empty room. You bring the recipe (code), and the provider gives you the stove, gas, and tools (servers, database) to cook it. It’s a logistical shortcut for developers to build apps fast.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما الفرق بين 'الواقع المعزز' (AR) و'الواقع الافتراضي' (VR)؟",
+    "output": "VR يأخذك لعالم آخر تماماً (أنت معزول). AR يضيف أشياء رقمية لعالمك الحقيقي (مثل رؤية أثاث افتراضي في غرفتك عبر الهاتف). في 2026، كلاهما يحتاج لإنترنت فائقة السرعة ولوجستيات معالجة رسومية قوية لتبدو التجربة واقعية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'DSI' (Directeur des Systèmes d'Information) ?",
+    "output": "C'est le commandant en chef de toute la logistique informatique d'une entreprise. En 2026, il ne gère plus seulement des ordinateurs, mais aussi la cybersécurité, le télétravail et l'intégration de l'IA dans les processus métier. C'est le stratège du numérique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi Dead Zone' and how do I kill it?",
+    "output": "A dead zone is a spot in your house where Wi-Fi signals go to die (usually due to thick concrete walls). In 2026, the best way to kill a dead zone is a 'Mesh' node or, even better, a wired 'Access Point'. Don't use cheap extenders; they just create 'Zombies zones'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض جودة الفيديو في 'نتفليكس' فجأة ثم تعود؟",
+    "output": "هذا يسمى 'Adaptive Streaming'. نتفليكس يراقب سرعتك كل ثانية؛ إذا اكتشف زحاماً في شبكتك في 2026، يقلل الجودة فوراً ليتجنب توقف الفيديو (Buffering). هو يفضل صورة 'مغبشة' قليلاً على أن تظهر لك دائرة التحميل المزعجة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les adresses IPv6 sont-elles si longues ?",
+    "output": "Parce qu'on a besoin de milliards de milliards d'adresses pour chaque grain de sable sur terre. IPv4 était trop court. En 2026, avec l'explosion des objets connectés, IPv6 est la seule logistique capable de donner une identité unique à chaque ampoule, montre et voiture du monde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Day Exploit'?",
+    "output": "It’s a security hole that is unknown to the software creator. The term 'Zero-Day' means the creator has had zero days to fix it before hackers started using it. In 2026, these are the 'nuclear weapons' of the internet, used for high-level logistical espionage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني 'التعدين' (Mining) في 2026 وهل لا يزال مربحاً؟",
+    "output": "التعدين هو استخدام قوة الحاسوب لحل معادلات معقدة وتأمين شبكة البلوكشين مقابل مكافأة. في 2026، التعدين الفردي بالمنزل لم يعد مربحاً بسبب تكلفة الكهرباء وصعوبة الشبكة. أصبح الأمر 'لوجستيات كبرى' تقوم بها شركات عملاقة في دول ذات طاقة رخيصة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Proxy' inversé (Reverse Proxy) ?",
+    "output": "C'est un serveur qui se tient devant un site web pour filtrer les demandes et protéger les serveurs réels. En 2026, c'est comme un garde du corps à l'entrée d'un club qui vérifie l'identité de chaque personne avant de la laisser entrer. C'est une sécurité logistique cruciale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' and why does it kill online gaming?",
+    "output": "Jitter is the *variance* in your ping. If your ping is 50ms, then 200ms, then 30ms, that's high jitter. In 2026, high speed doesn't matter if your jitter is high; your character will 'teleport' around. Stable logistics (Fiber) is the only cure for jitter.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المتصفح أحياناً 'تحديث إعدادات الأمان'؟",
+    "output": "لأن شهادة الأمان (SSL) الخاصة بالموقع قديمة أو أن المتصفح اكتشف طريقة جديدة للاختراق في 2026. تجاهل هذا التحذير هو مغامرة لوجستية غير محسوبة؛ أنت تخبر المتصفح 'أنا أعلم أن هذا الطريق خطر، لكنني سأسير فيه على أي حال'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les fichiers 'DLL' sont-ils si importants sous Windows ?",
+    "output": "DLL signifie 'Dynamic Link Library'. Ce sont des boîtes à outils partagées par plusieurs programmes. Au lieu que chaque logiciel ait son propre marteau, ils utilisent tous le même marteau stocké dans une DLL. En 2026, si une DLL manque, toute la logistique logicielle s'effondre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Power over Ethernet' (PoE) and why is it a game-changer?",
+    "output": "PoE allows you to send electricity through a network cable. In 2026, you don't need a power outlet for your security camera or Wi-Fi point; one single Ethernet cable does everything. It simplifies home logistics and makes installations much cleaner and safer.",
+    "lang": "en"
+  }
+]

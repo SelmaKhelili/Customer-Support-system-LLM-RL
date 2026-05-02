@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi ma connexion fibre est plus lente quand mon frère joue à la console ?",
+    "output": "Ce n'est pas le jeu lui-même qui consomme (jouer consomme peu de débit), mais les **mises à jour**. En 2026, un patch de jeu peut faire 50 Go. S'il n'a pas limité sa vitesse de téléchargement, sa console va 'aspirer' toute la bande passante disponible. Activez la **QoS** sur votre routeur pour équilibrer le partage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the '30-30-30' reset rule for routers?",
+    "output": "It’s an old-school trick for stubborn routers: Hold the reset button for 30 seconds while powered on, another 30 seconds while unplugged, and a final 30 seconds after plugging it back in. It clears the NVRAM completely. Use this only as a last resort before throwing the device out the window.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أحمي المودم من 'الصواعق' في الشتاء؟",
+    "output": "أفضل حماية هي نزع كابل الكهرباء وكابل الهاتف/الألياف تماماً عند حدوث عواصف رعدية قوية. الصاعقة يمكن أن تنتقل عبر الشبكة الخارجية وتحرق لوحة المودم الأم. استخدام 'Onduleur' أو (UPS) يساعد أيضاً في تثبيت الجهد الكهربائي وحماية الجهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que l'IPv6 va changer quelque chose à mon quotidien en 2026 ?",
+    "output": "Pour l'utilisateur lambda, non. Mais techniquement, cela réduit la latence car les routeurs n'ont plus besoin de faire du 'NAT' (traduction d'adresse). Vos appareils auront leur propre adresse unique au monde, ce qui facilite la domotique et les jeux en ligne. C'est le passage obligé pour un internet sans limites.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use a Wi-Fi 7 phone with a Wi-Fi 6 router?",
+    "output": "Yes, Wi-Fi is backward compatible. Your Wi-Fi 7 phone will work perfectly, but it will be limited to Wi-Fi 6 speeds and features. It’s like driving a Ferrari on a road with a 60 km/h speed limit; you have the tech, but you can't use its full potential yet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'Authentification Error' في مودم الـ 4G؟",
+    "output": "هذا يعني أن هناك مشكلة في الشريحة (SIM) أو أن رصيدك قد انتهى تماماً. جرب نزع الشريحة وتنظيفها بقطعة قماش جافة وإعادة تشغيل المودم. إذا استمر المشكل، قد تحتاج لتحديث بياناتك في الوكالة التجارية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble Ethernet est 'croisé' ou 'droit' ?",
+    "output": "Regardez les deux fiches transparentes côte à côte. Si les couleurs des petits fils sont dans le même ordre des deux côtés, c'est un câble **droit** (standard). En 2026, cela n'a plus vraiment d'importance car presque tous les appareils sont 'Auto MDI-X' et s'adaptent automatiquement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPS PIN Brute Forcing'?",
+    "output": "It’s a hacking method that tries every possible 8-digit PIN to enter your Wi-Fi. It takes only a few hours. This is why you should **disable WPS** immediately in your router settings. It’s the digital equivalent of leaving a key under the doormat.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة الـ 'DMZ' وهل هي آمنة؟",
+    "output": "الـ DMZ تفتح جميع 'المنافذ' (Ports) لجهاز معين (مثل البلايستيشن) لتجنب مشاكل اللاغ. هي ممتازة للألعاب لكنها **خطيرة جداً** للحواسيب، لأنها تترك جهازك مكشوفاً تماماً أمام الهجمات الإلكترونية. استخدمها فقط للأجهزة التي لا تحتوي على بيانات شخصية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi disparaît quand j'allume le micro-ondes ?",
+    "output": "Le Wi-Fi 2.4 GHz et les vieux micro-ondes partagent la même fréquence (2.45 GHz). Si le four n'est pas bien blindé, il 'étouffe' le signal Wi-Fi. La solution en 2026 : connectez vos appareils importants sur la bande **5 GHz**, qui est totalement immunisée contre les appareils de cuisine.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is a mesh system better than a powerful single router for a big house?",
+    "output": "For a large house with thick walls, **Mesh is king**. A single router, no matter how 'gaming' or 'powerful' it is, still has to follow legal power limits. Mesh nodes act as a team to relay the signal, ensuring you don't lose speed as you move from the kitchen to the bedroom.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة الأشخاص المتصلين بشبكتي من هاتفي؟",
+    "output": "أفضل تطبيق لذلك هو **Fing**. بمجرد فتحه وفحص الشبكة، سيعطيك قائمة كاملة بكل الأجهزة (هواتف، حواسيب، تلفاز) مع عناوين الـ IP والـ MAC الخاصة بها. إذا وجدت جهازاً غريباً، فقد حان وقت تغيير كلمة السر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer le 'Contrôle Parental' sur une box ZTE ?",
+    "output": "Allez dans 'Security' > 'Parental Control'. Vous pouvez créer des profils pour chaque appareil (via l'adresse MAC) et définir des plages horaires d'accès. C'est l'outil parfait pour s'assurer que les enfants dorment au lieu de scroller sur TikTok à 3h du matin.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Ad-blocking DNS'?",
+    "output": "Instead of using Google's DNS, you use a service like **AdGuard DNS** (94.140.14.14). It filters web requests and blocks ad-server domains before they even reach your device. It works on everything, from your phone to your Smart TV, without installing any apps.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على 90 ميغا فقط رغم أن اشتراكي 300 ميغا (عبر الكابل)؟",
+    "output": "تأكد من أن كابل الإيثرنت لديك هو **Cat5e** أو **Cat6**. الكابلات القديمة من نوع **Cat5** (أربع أسلاك داخلية فقط) محدودة تقنياً بـ 100 ميغا كأقصى سرعة. استبدله بكابل حديث وستنفجر السرعة لتصل لـ 300 ميغا فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon routeur a deux prises USB. À quoi servent-elles ?",
+    "output": "Généralement, elles servent à deux choses : 1. Partager un disque dur sur le réseau local (NAS). 2. Brancher une clé 4G de secours en cas de coupure de la fibre. Certains s'en servent aussi pour charger leur téléphone, mais c'est très lent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does changing the DNS really lower my ping in games?",
+    "output": "Directly? No. DNS only translates 'google.com' to an IP. Once the game starts, you communicate directly with the server's IP. However, a good DNS makes the 'handshake' faster and avoids routing errors, which makes the overall connection feel 'snappier'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'VLAN' ولماذا هو مهم لمشتركي الألياف؟",
+    "output": "الـ VLAN هو تقسيم افتراضي للشبكة. اتصالات الجزائر تستخدم الـ VLAN (غالباً رقم 10 للإنترنت) لفصل حركة مرور الإنترنت عن خدمات أخرى كالهاتف. إذا اشتريت راوتر جديد، يجب أن تدعم إعداداته الـ VLAN لكي تعمل الإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléphone chauffe quand j'utilise la 5G ?",
+    "output": "La 5G traite beaucoup plus de données à des fréquences plus élevées, ce qui demande plus de travail au modem de votre téléphone. En 2026, les puces sont mieux optimisées, mais une utilisation intensive (streaming 4K ou jeux) fera toujours grimper la température.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Port Forwarding' and do I need it for Discord?",
+    "output": "Port Forwarding tells your router to send specific traffic to a specific device. You usually **don't** need it for Discord as it uses modern 'hole punching' tech. You only need it if you are hosting a server (like Minecraft) or using old P2P software.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع الإنترنت فجأة ثم تعود بعد دقيقتين؟",
+    "output": "هذا غالباً 'إعادة مزامنة' (Resync). قد يكون بسبب تشويش كهربائي قرب المودم أو مشكلة في كابل الألياف الخارجي. جرب تغيير 'الترانسفو' (المحول الكهربائي) بآخر أصلي، فالمحولات الرخيصة تسبب عدم استقرار في الجهد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le 'Dark Mode' sur mon navigateur économise de la batterie ?",
+    "output": "Uniquement si vous avez un écran **OLED**. Sur l'OLED, le noir signifie que le pixel est éteint (consommation zéro). Sur un écran LCD classique, le rétroéclairage reste allumé même pour afficher du noir, donc l'économie est quasi nulle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update my router's firmware?",
+    "output": "Login to your router (192.168.1.1), go to 'Advanced' > 'System Tools' > 'Firmware Upgrade'. Check the manufacturer's site (TP-Link, Asus, etc.) for your specific model version. Updates fix security holes and can sometimes boost Wi-Fi stability. Never turn off the power during the update!",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تشغيل الإنترنت في منزلي باستخدام بطارية السيارة؟",
+    "output": "نعم، بما أن معظم المودمات تعمل بـ 12 فولت، يمكنك ربطها مباشرة ببطارية السيارة باستخدام كابل مناسب. هذا حل 'كلاسيكي' في المناطق التي تعاني من انقطاع طويل للكهرباء للبقاء على اتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la durée de vie d'un modem fibre ?",
+    "output": "En moyenne 4 à 6 ans. Avec le temps, les composants internes (condensateurs) fatiguent à cause de la chaleur, surtout s'il reste allumé 24h/24. Si votre box commence à redémarrer sans raison, c'est qu'il est temps de demander un remplacement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi Airtime Fairness'?",
+    "output": "It prevents slow, older devices from slowing down your whole network. Instead of waiting for an old 'Wi-Fi 4' laptop to finish sending its slow data, the router gives every device an equal 'slice' of time. This keeps your modern devices fast and responsive.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا كانت لمبة 'PON' تومض بالخضر؟",
+    "output": "وميض لمبة PON يعني أن المودم يحاول الاتصال بالسنترال لكنه لم ينجح بعد. انتظر قليلاً؛ إذا استمر الوميض لأكثر من 10 دقائق، فهذا يعني أن هناك مشكلة في تفعيل خطك من طرف مصلحة التقنية، ويجب الاتصال بهم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser mon Wi-Fi sans changer le mot de passe ?",
+    "output": "Désactivez le **WPS** et activez le **filtrage par adresse MAC**. En enregistrant uniquement les adresses MAC de vos propres appareils, personne d'autre ne pourra se connecter, même s'il découvre votre mot de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my PC show 'Unidentified Network'?",
+    "output": "It means Windows connected to the router but didn't get a valid IP address. Try the 'Network Reset' in settings or open CMD and type `ipconfig /release` then `ipconfig /renew`. It’s like clearing your PC's throat to talk to the router again.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تؤثر الرطوبة على سرعة الألياف البصرية؟",
+    "output": "الألياف نفسها (الزجاج) لا تتأثر بالرطوبة، لكن 'الموصلات' (Connectors) في علبة التوزيع قد تتعرض للتآكل أو الغبار الرطب مما يضعف الإشارة. إذا كنت تسكن في منطقة ساحلية، تأكد من نظافة وجفاف مداخل الكابلات.",
+    "lang": "ar"
+  }
+]

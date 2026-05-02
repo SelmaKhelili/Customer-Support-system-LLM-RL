@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'WPA3-Transition Mode'?",
+    "output": "It’s a 'hybrid' setting that allows new devices to use the secure WPA3 while still letting old laptops and phones connect via WPA2. It's the best setting for 2026 homes because it balances high security with compatibility for older tech.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أجعل 'تحميل' الملفات أسرع في متصفح جوجل كروم؟",
+    "output": "اكتب في شريط العنوان `chrome://flags` وابحث عن خيار اسمه **Parallel Downloading**. قم بتفعيله (Enabled). هذا سيجعل المتصفح يحمل الملف على عدة أجزاء في وقت واحد، مما يرفع السرعة لأقصى حد ممكن يشبه برنامج IDM.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre un Hub et un Switch ?",
+    "output": "En 2026, le Hub n'existe plus (c'est une relique). Il envoyait les données à tout le monde. Le **Switch** est intelligent : il sait quel appareil a demandé quelle donnée et l'envoie uniquement à lui. Pour votre fibre 300 Mbps, assurez-vous d'avoir un switch **Gigabit**.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latent Heat' in Fiber optics?",
+    "output": "Fiber optics don't produce heat from electricity, but the **Laser** inside your ONT (modem) does. If the room is too hot, the laser can lose precision, leading to data errors. Keep your modem in a ventilated area, especially during Algiers' summer heatwaves.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تفتح صفحة الإعدادات 192.168.1.1؟",
+    "output": "1. تأكد أنك متصل بالواي فاي الخاص بالمودم. 2. جرب متصفحاً آخر. 3. أحياناً يكون العنوان مختلفاً (مثل 192.168.0.1 أو 192.168.100.1). 4. إذا كنت تستخدم VPN، أطفئه؛ لأن الـ VPN يمنعك من رؤية الأجهزة المحلية في منزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux cacher mon adresse IP ?",
+    "output": "Oui, en utilisant un **VPN** ou le réseau **Tor**. Cela masque votre IP réelle et la remplace par celle d'un serveur distant. C'est utile pour la vie privée, mais attention : cela ajoute souvent un petit délai (ping) à votre connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic DNS' (DDNS)?",
+    "output": "Since your home IP changes every day, DDNS gives you a name (like `myhouse.hopto.org`) that always follows your IP. This is essential if you want to access your security cameras or home server from your phone while you are outside.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Roaming' في أنظمة الواي فاي Mesh؟",
+    "output": "هو 'التجوال'. يسمح لهاتفك بالانتقال من قطعة Mesh في الصالون إلى أخرى في الغرفة دون أن تنقطع الإنترنت أو تشعر بأي فرق. هو عكس 'المكرر' (Repeater) التقليدي الذي يجبرك على قطع الاتصال والاتصال يدوياً بالشبكة الأقوى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles Ethernet ont-ils des couleurs différentes ?",
+    "output": "En 2026, la couleur n'est qu'esthétique (sauf pour le repérage). Ce qui compte, c'est ce qui est écrit dessus : **Cat6** ou **Cat6a**. Un câble bleu, blanc ou noir fera le même travail tant que la catégorie est la bonne. Ne vous fiez pas au look, fiez-vous à la norme !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi Airtime Fairness'?",
+    "output": "It prevents slow, old devices from slowing down your whole network. Instead of waiting for a slow device to finish, the router gives every device the same amount of 'time'. It keeps your 2026 iPhone fast even if your 2012 laptop is connected.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة 'قوة' إشارة الألياف البصرية؟",
+    "output": "ادخل للإعدادات وابحث عن قسم 'Optical' أو 'PON Status'. الرقم المهم هو **Rx Power**. يجب أن يكون بين **-15 dBm و -27 dBm**. إذا كان مثلاً -30 dBm، فهذا يعني أن هناك ضياعاً كبيراً في الضوء ويجب الاتصال بالتقني لإصلاح الكابل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer l'accès Wi-Fi à mon voisin sans changer le mot de passe ?",
+    "output": "Utilisez le **Filtrage MAC** (Blacklist). Identifiez son appareil dans la liste des clients et ajoutez-le à la liste noire. Son téléphone dira 'Connecté' mais aucune donnée ne passera. C'est discret et très efficace !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SFP' in networking?",
+    "output": "SFP (Small Form-factor Pluggable) is a tiny metal module that turns fiber light into electrical signals. Some pro routers have an SFP port, allowing you to plug the fiber directly into the router without using the ISP's box. It's for the hardcore geeks!",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينطفئ المودم لوحده ثم يشتغل باستمرار؟",
+    "output": "غالباً ما يكون السبب هو 'الشاحن' (Adapter) الذي بدأ يتلف ولا يعطي طاقة كافية، أو أن هناك تذبذباً في كهرباء المنزل. جرب تغيير الشاحن بآخر بنفس الفولت (12V) والأمبير. إذا استمرت المشكلة، فالمودم نفسه قد بدأ 'يموت' داخلياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion fibre est instable quand il y a du vent ?",
+    "output": "Contrairement au signal radio, la fibre est physique. Si le vent fait trop bouger le câble extérieur qui arrive de la rue, cela peut créer des micro-fissures ou des tensions au niveau des soudures. Si ça coupe à chaque rafale, le câble est mal fixé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Target Wake Time' (TWT)?",
+    "output": "It's a feature of Wi-Fi 6/7 that tells your phone's Wi-Fi chip to 'sleep' and wake up only when data is ready. In 2026, this significantly improves the battery life of your smartphones and smart home sensors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو أفضل مكان لوضع المودم في شقة جزائرية (F3/F4)؟",
+    "output": "دائماً في 'الرواق' (Couloir) أو الصالون إذا كان يتوسط المنزل. تجنب وضعه داخل 'خزانة التلفاز' أو خلف المرآة الكبيرة في المدخل. المرآة تعكس الموجات مثل الضوء وتمنعها من الوصول للغرف الخلفية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment réinitialiser son mot de passe administrateur sans Reset ?",
+    "output": "Malheureusement, en 2026, si vous perdez le mot de passe de l'interface admin, il n'y a pas de 'bouton mot de passe oublié'. La seule solution est le **Reset d'usine**. C'est une mesure de sécurité pour éviter qu'un invité ne prenne le contrôle de votre box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jumbo Frames'?",
+    "output": "It's an Ethernet setting that allows for larger data packets. While great for transferring files between two PCs in your house, it **must be disabled** for internet use. It often causes issues with websites and online games in 2026.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'Connected, no internet' في الهاتف؟",
+    "output": "تعني أنك متصل بالراوتر بنجاح، لكن الراوتر لا تصله إنترنت من اتصالات الجزائر. تأكد من أن فاتورتك مدفوعة، أو أن لمبة 'Internet' في المودم مشتعلة. أحياناً يكون السبب هو تعليق بسيط في 'عنوان الـ IP'، وحله هو إطفاء المودم دقيقة ثم إشعاله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les joueurs préfèrent-ils le câble au Wi-Fi ?",
+    "output": "Même avec le Wi-Fi 7 de 2026, le câble reste imbattable pour la **stabilité**. Le Wi-Fi subit des interférences (murs, voisins, micro-ondes) qui créent des pics de lag. Le câble Ethernet offre un flux constant et pur, indispensable pour la compétition.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Port Forwarding'?",
+    "output": "It’s like giving a specific guest a key to a specific door in your house. It tells your router: 'When data for a specific game/app arrives, send it directly to my PC'. It’s used for hosting servers, some older games, and BitTorrent.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة الـ 'QoS' وكيف تمنع الشجار في المنزل؟",
+    "output": "الـ QoS هي 'قاضي' الإنترنت. تسمح لك بتحديد أولوية الأجهزة. يمكنك ضبطها بحيث يكون لـ 'حاسوب العمل' أو 'البلايستيشن' الأولوية الكبرى. هكذا، إذا بدأ أخوك بتحميل فيلم، لن تتقطع مكالمة الفيديو الخاصة بك أو تخسر في لعبتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment protéger mon Wi-Fi contre les logiciels de 'Scanner' ?",
+    "output": "Désactivez la réponse aux 'Pings' ICMP sur l'interface WAN et, si possible, utilisez le mode 'Stealth'. Mais le plus efficace reste de **cacher son SSID**. Si votre réseau n'apparaît pas dans la liste, 99% des scanners passeront leur chemin.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Tri-band' Wi-Fi?",
+    "output": "A tri-band router has one 2.4GHz band and **two** 5GHz bands (or one 6GHz). It’s like adding an extra lane to the highway. It doesn’t make the top speed higher, but it allows more devices to run at full speed without fighting each other.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يجب أن أهتم بنوع كابل الإيثرنت (Cat5e vs Cat6)؟",
+    "output": "الـ **Cat5e** هو كابل قديم يحد من سرعتك عند 100 ميغا في بعض الظروف. الـ **Cat6** يدعم حتى 1000 ميغا (1 جيجا) وهو الخيار القياسي في 2026. إذا اشتريت باقة ألياف سريعة، كابل قديم سيخنق السرعة ولن تستفيد مما تدفع ثمنه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi est plus fort dans la cuisine que dans ma chambre ?",
+    "output": "La disposition des murs ! Le plâtre et la brique absorbent moins les ondes que le béton armé ou les carreaux de faïence. De plus, les tuyaux d'eau dans les murs de la salle de bain (souvent entre la chambre et le salon) agissent comme un bouclier contre le Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'OFDMA'?",
+    "output": "It stands for Orthogonal Frequency Division Multiple Access. It allows the router to send data to multiple devices in the **same transmission**. Imagine a delivery truck that stops at 4 houses on one street instead of going back to the warehouse for each house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Gateway' وكيف أجده؟",
+    "output": "هو 'بوابة الخروج'؛ أي عنوان المودم الخاص بك. في الويندوز، افتح الـ CMD واكتب `ipconfig`. ستجد الرقم بجانب 'Default Gateway'. غالباً ما يكون `192.168.1.1`. بدونه، لا يعرف جهازك أين يرسل البيانات للوصول للإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Peut-on changer l'adresse IP de sa box ?",
+    "output": "L'adresse IP publique (internet) est gérée par votre fournisseur. Par contre, vous pouvez changer l'IP locale (LAN) dans les réglages. Par exemple, passer de `192.168.1.1` à `10.0.0.1`. C'est utile si vous gérez plusieurs routeurs pour éviter les conflits d'adresses.",
+    "lang": "fr"
+  }
+]

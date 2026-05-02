@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi les ports Jack 3.5mm disparaissent-ils vraiment ?",
+    "output": "Ce n'est pas pour nous embêter, c'est pour gagner de la place logistique à l'intérieur du téléphone. Ce port prend beaucoup de volume 'vide'. En le supprimant, les constructeurs de 2026 peuvent mettre une batterie plus grosse ou de meilleurs capteurs photo. C'est un sacrifice de commodité pour de la performance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Thermal Throttling' in 2026 laptops?",
+    "output": "It’s when your laptop gets so hot it intentionally slows down to avoid damage. It’s like a runner slowing down to a walk because they are overheating. In 2026, thin laptops suffer from this often. To fix the logistics of heat, use a cooling pad or clean your fans regularly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني 'تشفير الطرفين' (End-to-End Encryption)؟",
+    "output": "يعني أن الرسالة تخرج من هاتفك كـ 'صندوق مقفل' ولا تفتح إلا عند المستلم. حتى شركة واتساب أو الحكومة لا تملك المفتاح. في 2026، هذا هو المعيار الذهبي للخصوصية اللوجستية؛ البيانات تمر عبر شبكات العالم لكن لا أحد يستطيع قراءتها سوى صاحب الشأن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Root' ou 'Jailbreak' en 2026 ?",
+    "output": "C'est prendre les clés de 'super-utilisateur' de votre téléphone pour supprimer les limites imposées par Google ou Apple. En 2026, c'est devenu très rare car les systèmes sont plus sûrs et les applications bancaires refusent de marcher sur un téléphone 'rooté' pour des raisons de logistique sécuritaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cloud Latency' vs 'Network Speed'?",
+    "output": "Speed is how much data you can carry (a big truck). Latency is how fast a single packet starts moving (a fast bike). In 2026, for cloud gaming, you’d prefer a 10Mbps line with 10ms latency over a 1000Mbps line with 200ms latency. The truck is useless if it takes hours to start driving.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تزال 'الكاميرا' في اللابتوب سيئة مقارنة بالهاتف؟",
+    "output": "بسبب 'السمك'. شاشة اللابتوب في 2026 رقيقة جداً، ولا توجد مساحة فيزيائية لوضع عدسات كبيرة ومستشعرات ضخمة كما في الهواتف. الهاتف 'سميك' بما يكفي ليحتوي على طبقات من العدسات اللوجستية، بينما اللابتوب يضحي بالكاميرا من أجل أناقة التصميم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi est-il instable le soir à Alger ?",
+    "output": "C'est la 'Saturation de voisinage'. Tout le monde rentre, allume Netflix et utilise les mêmes canaux Wi-Fi. En 2026, l'air devient saturé de signaux qui se télescopent. La solution logistique ? Passer au Wi-Fi 6E/7 sur la bande 6GHz, là où il n'y a pas encore de bouchons numériques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic Island' on 2026 smartphones?",
+    "output": "It’s a clever way to hide the camera hole by turning it into a functional software 'island' for notifications. It’s a logistical win for UI design: instead of seeing a 'dead' spot in your screen, you see a living part of the interface that changes shape and purpose.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'NPU' ولماذا أصبح أهم من الـ CPU في 2026؟",
+    "output": "الـ NPU هو معالج مخصص فقط للذكاء الاصطناعي. هو لا يجيد الحسابات العادية، لكنه خارق في تمييز الصور وترجمة الصوت وتحسين الصور. في 2026، الـ NPU هو الذي يجعل هاتفك 'ذكياً' حقاً دون استهلاك طاقة المعالج الأساسي. هو 'المتخصص' في فريق العمل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'VPN Split Tunneling' ?",
+    "output": "C'est une option qui permet de choisir quelles applications passent par le VPN et lesquelles restent sur l'internet normal. En 2026, vous pouvez protéger vos mails avec le VPN tout en gardant votre jeu vidéo sur la connexion locale pour éviter le lag. C'est de la gestion de trafic logistique sélective.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'OLED Burn-in' and is it still a problem?",
+    "output": "It’s when a faint ghost of a static image stays on your screen forever. In 2026, it’s much rarer thanks to better materials and software tricks. However, if you leave a bright image on 100% brightness for 10 hours a day, you will eventually defeat the screen's logistical defenses.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تختفي 'الأيقونات' أحياناً وتظهر بدلها مربعات بيضاء؟",
+    "output": "هذا يعني أن 'ذاكرة الأيقونات' (Icon Cache) في النظام قد فسدت. ويندوز أو أندرويد فقد 'خريطة الطريق' لوصل الأيقونة بملفها الأصلي. في 2026، الحل هو إعادة تشغيل الجهاز أو مسح الكاش يدوياً ليعيد النظام ترتيب مخزنه اللوجستي البصري.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les voitures électriques ont-elles tant besoin d'internet en 2026 ?",
+    "output": "Pour la logistique de la batterie et de la navigation. La voiture télécharge les cartes en temps réel pour optimiser le trajet en fonction des bornes de recharge disponibles. Sans internet, elle devient une voiture 'aveugle' qui ne sait pas gérer son énergie de manière optimale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'eSIM' and can I switch phones easily with it?",
+    "output": "An eSIM is a digital SIM card embedded in your phone. No more tiny plastic pieces. In 2026, switching phones is faster (just scan a QR code), but some carriers make the 'logistics of transfer' annoying to keep you locked in. Once activated, it works just like a physical SIM but takes zero physical space.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما الفرق بين 'الواقع المختلط' (Mixed Reality) والواقع المعزز؟",
+    "output": "الواقع المعزز (AR) يضع ملصقات فوق العالم. الواقع المختلط (MR) يجعل الأشياء الرقمية 'تتفاعل' مع العالم؛ مثلاً، كرة افتراضية تصطدم بطاولتك الحقيقية وتختبئ تحتها. في 2026، MR هو قمة الذكاء اللوجستي المكاني لأنه يفهم أبعاد غرفتك بدقة سنتمترية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Charge Intelligente' nocturne ?",
+    "output": "C'est une fonction qui charge votre téléphone à 80% rapidement, puis attend le petit matin pour finir les 20% restants. En 2026, cela évite que la batterie ne reste sous haute tension toute la nuit. C'est une logistique de préservation chimique pour que votre batterie dure 4 ans au lieu de 2.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DisplayPort' vs 'HDMI' in 2026?",
+    "output": "HDMI is for TVs and general use. DisplayPort is for PC enthusiasts. In 2026, DisplayPort 2.1 offers higher bandwidth for 16K monitors or 4K at 480Hz. If you’re a pro gamer, DisplayPort is the logistical highway you want; for movies on the couch, HDMI is king.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب أن أشتري 'أرخص كابل شحن' في السوق؟",
+    "output": "لأن الكابل ليس مجرد سلك؛ هو نظام توصيل طاقة. في 2026، الكابلات الرخيصة تفتقر لـ 'رقاقة الحماية' (E-Marker) التي تنظم الكهرباء. قد تشحن ببطء، أو الأسوأ، قد تسبب التماس كهربائي يحرق منفذ الشحن الغالي في هاتفك. الإدارة اللوجستية لميزانيتك تبدأ بجودة الكابل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les applications 'Lite' disparaissent-elles en 2026 ?",
+    "output": "Parce que même les téléphones d'entrée de gamme en 2026 sont devenus assez puissants pour faire tourner les versions complètes. La logistique de maintenance de deux versions séparées (Lite et Pro) coûte plus cher aux entreprises que de simplement optimiser l'application principale pour tout le monde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart Mirroring'?",
+    "output": "It’s sending your phone screen to your TV, but in 2026, it’s 'smart' because it only sends the video, allowing you to use your phone for other things simultaneously. It separates the logistical streams: your movie goes to the big screen, your chats stay private in your hand.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني وجود 'مروحة' في هاتف مخصص للألعاب؟",
+    "output": "يعني أن الهاتف مصمم للأداء الأقصى المستمر. في 2026، المعالجات القوية تولد حرارة تخنق الأداء. المروحة هي 'نظام تهوية لوجستي' يطرد الهواء الساخن فوراً ليحافظ المعالج على سرعته الكاملة دون 'Throttling'. هو محرك تيربو في عالم الهواتف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Pixel binning' en photographie mobile ?",
+    "output": "C'est fusionner 4 ou 9 petits pixels pour en former un seul grand. En 2026, un capteur de 200MP utilise cette logistique pour capter plus de lumière la nuit. Le résultat est une photo de 12MP mais incroyablement nette et lumineuse. C'est l'union fait la force pour les photons.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Variable Rate Shading' (VRS)?",
+    "output": "VRS is a 2026 gaming trick where the GPU spends less power rendering things you aren't looking at (like shadows in the corner) and focuses all its power on the main character. It’s the logistical management of processing power: spend where it matters, save where it doesn't.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المتصفح أحياناً 'تحديث الكوديك' (Codec)؟",
+    "output": "لأن هناك طريقة جديدة وأكثر كفاءة لضغط الفيديو ظهرت في 2026. الكوديك هو 'المترجم' الذي يفك ضغط الفيديو لتراه. إذا كان قديماً، لن يفهم الفيديو الجديد. التحديث هو ترقية لوجستية لقدرة جهازك على فهم أحدث صيغ الوسائط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le 'Cloud' ne remplace-t-il pas le stockage local ?",
+    "output": "À cause de la logistique de la dépendance. Si vous n'avez pas internet à Alger, vos fichiers cloud n'existent plus pour vous. En 2026, la règle d'or reste le 'Hybride' : le cloud pour le partage et la mobilité, le stockage local (disque dur) pour la sécurité et l'indépendance totale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Always-On Display' (AOD) impact on battery?",
+    "output": "On OLED screens in 2026, it’s tiny (about 1% per hour) because only a few pixels light up. On LCD screens, it would kill the battery because the whole backlight stays on. It’s a logistical trade-off: you get info at a glance, but you pay a small 'tax' in battery life.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Deadzone' في أذرع التحكم للألعاب؟",
+    "output": "هو المنطقة الصغيرة في وسط 'الأنالوج' التي لا يستجيب فيها المحرك للحركة. في 2026، مع قدم ذراع التحكم، قد تتحرك الشخصية وحدها (Drift). الـ Deadzone هو 'هامش الخطأ اللوجستي' الذي تضبطه في الإعدادات لتجاهل الحركات البسيطة الناتجة عن تآكل القطع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Snapshot' de machine virtuelle ?",
+    "output": "C'est une 'photo' de l'état exact de votre ordinateur virtuel à un instant T. Si vous faites une bêtise ou installez un virus, vous pouvez 'remonter le temps' vers ce snapshot. C'est une sauvegarde logistique instantanée qui sauve des vies en informatique pro en 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'UWB' (Ultra-Wideband) used for in 2026?",
+    "output": "UWB is like a super-accurate radar for short distances. It’s what lets your phone find your keys (AirTags) with centimeter precision or unlock your car as you walk up to it. It’s the logistics of 'spatial awareness' for your personal gadgets.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تزال 'الخوارزميات' تقترح لي أشياء اشتريتها بالفعل؟",
+    "output": "لأن الخوارزمية في 2026 لا تزال 'غبية' أحياناً؛ هي رأت أنك مهتم بالثلاجات، فافترضت أنك تريد شراء ثلاجة ثانية. هي تفتقر للـ 'سياق اللوجستي' الذي يخبر البرمجيات أن هذا النوع من السلع يُشترى مرة كل 10 سنوات. فشل في فهم طبيعة الحاجة البشرية.",
+    "lang": "ar"
+  }
+]

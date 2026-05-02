@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "My router's firewall is blocking a legit PC game server.",
+    "output": "If our advanced security feature is overly aggressive, you can log into the mobile app, go to 'Advanced Security', find the blocked threat, and whitelist the game server's IP address so it won't be blocked again.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I can't reach a specific website, but my friends on other ISPs can.",
+    "output": "This sounds like a BGP routing issue where our network is taking a broken path to that specific server. I will escalate this traceroute data to our Tier 3 NOC engineers to update the routing tables.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is CGNAT and why is it breaking my server?",
+    "output": "Because the world ran out of IPv4 addresses, CGNAT (Carrier-Grade NAT) shares one public IP among many customers. This breaks incoming connections to your home server. Let me remove CGNAT and assign you a dynamic public IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I change my router's DNS to AdGuard to block ads?",
+    "output": "Absolutely! Changing your router's DNS to a service like AdGuard (94.140.14.14) is a great way to block ads and trackers across your entire home network without installing software on every device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up a DMZ for my PlayStation 5?",
+    "output": "You can assign your PS5's IP address to the DMZ in the router's firewall settings. This completely opens all ports for the console. It's safe for consoles, but NEVER put a Windows PC in the DMZ.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My game lags heavily when my brother downloads a file. Is this bufferbloat?",
+    "output": "Yes, that is classic bufferbloat. His download is filling up the router's queue, delaying your game packets. You can fix this by enabling Smart Queue Management (SQM) or QoS in your router settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The fiber ONT box is beeping and showing a red battery light.",
+    "output": "That beeping means the backup battery inside the ONT is dead. This battery keeps your landline active during power outages. You can easily order a replacement 12V 7Ah SLA battery online to stop the beeping.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between ping and jitter?",
+    "output": "Ping is the time it takes data to reach a server. Jitter is the *variation* in that time. If your ping jumps rapidly from 20ms to 90ms and back, you have high jitter, which causes massive stuttering in voice calls and games.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I set up an LTE router to kick in if the fiber fails?",
+    "output": "Yes! We offer a seamless Failover Gateway. If the primary fiber connection drops, the router automatically switches all your home traffic to our 5G cellular network within seconds, so you never go offline.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does your ISP throttle torrent or P2P traffic?",
+    "output": "We do not actively inspect or throttle P2P traffic on our fiber network. However, if copyright holders detect illegal distribution of copyrighted material from your IP address, we are legally required to forward you DMCA notices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I find the MAC address of my smart TV to whitelist it?",
+    "output": "Go to your TV's settings menu, look for 'Network' or 'About Device', and find 'Network Status'. You will see a 12-character alphanumeric code separated by colons (e.g., A1:B2:C3...). That is your MAC address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment activer la messagerie vocale visuelle sur Android ?",
+    "output": "Bonjour ! Pour activer la messagerie vocale visuelle, il vous suffit de télécharger l'application officielle de notre opérateur sur le Google Play Store. Lancez l'application, et elle s'activera automatiquement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai perdu la télécommande de ma box TV, que faire ?",
+    "output": "Ce sont des choses qui arrivent ! Vous pouvez utiliser notre application mobile comme télécommande virtuelle en attendant. Je vous expédie une nouvelle télécommande gratuite qui arrivera sous 48h.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le technicien n'est pas venu à mon rendez-vous d'installation.",
+    "output": "Je suis sincèrement désolé pour ce désagrément. Je vois que le technicien a eu un problème de véhicule. Je vous reprogramme en priorité pour demain matin et je vous offre les frais de mise en service.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment bloquer les appels masqués sur mon téléphone fixe ?",
+    "output": "Vous pouvez rejeter automatiquement les appels masqués en activant le service 'Stop Secret'. Depuis votre espace client, rubrique téléphonie fixe, cochez l'option. Les appelants masqués devront s'identifier vocalement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon débit fibre chute drastiquement tous les soirs à 20h.",
+    "output": "C'est inhabituel pour de la fibre. Cela ressemble à une saturation au niveau du nœud de raccordement de votre quartier pendant l'heure de pointe. Je lance une investigation réseau auprès de nos ingénieurs de niveau 2.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que mon forfait inclut internet en Suisse ?",
+    "output": "Attention, la Suisse ne fait pas partie de l'Union Européenne. Les données y sont facturées en hors-forfait très cher. Je vous conseille de désactiver l'itinérance ou de prendre le 'Pass Évasion' avant votre départ.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box TV affiche une Erreur 81 au démarrage.",
+    "output": "L'Erreur 81 signifie que le décodeur TV n'arrive pas à communiquer avec la box internet. Veuillez vérifier le câble RJ45 entre les deux boîtiers. Si vous utilisez des prises CPL, essayez de les réappairer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je garder mon adresse mail si je résilie mon abonnement ?",
+    "output": "Oui, conformément à la loi, vous conservez l'accès gratuit à votre adresse mail (@notre-operateur.fr) pendant une durée de 6 mois après votre résiliation, ce qui vous laisse le temps de faire la transition.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment payer ma facture par chèque au lieu du prélèvement ?",
+    "output": "Vous pouvez payer par chèque en l'envoyant à l'adresse indiquée au dos de votre facture, accompagné du TIP détachable. Cependant, veuillez noter qu'un dépôt de garantie de 50€ vous sera demandé pour ce mode de paiement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je n'arrive pas à envoyer de MMS avec mon nouveau téléphone.",
+    "output": "C'est un problème de configuration des APN (Access Point Name). Allez dans vos réglages de réseaux mobiles, et ajoutez un nouvel APN avec nos paramètres opérateurs que je viens de vous envoyer par SMS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف أفعل خدمة التجوال الدولي قبل السفر؟",
+    "output": "أهلاً بك! التجوال مفعل مسبقاً لاستقبال الرسائل، ولكن لاستخدام الإنترنت والمكالمات براحة، يمكنك إرسال كلمة 'سفر' متبوعة باسم الدولة إلى رقم الخدمة، وسأقترح عليك الباقة الأنسب لتجنب الرسوم العالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لقد نسيت رمز الـ PIN وتم قفل الهاتف، ماذا أفعل؟",
+    "output": "لا تقلق! لقد دخلت الشريحة الآن في وضع الحماية وتطلب رمز PUK. ستجد هذا الرمز المكون من 8 أرقام مطبوعاً على البطاقة البلاستيكية الأصلية للشريحة، أو يمكنني تزويدك به بعد التحقق من هويتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني تقسيط جهاز ايفون 15 على فاتورتي؟",
+    "output": "نعم بالتأكيد! إذا كان سجلك الائتماني لدينا منتظماً لمدة 6 أشهر على باقة مفوترة، يمكنك استخراج الجهاز بنظام التقسيط الميسر على 12 أو 24 شهراً بدون فوائد إضافية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "سرعة التحميل بطيئة جداً في جهاز البلايستيشن رغم أن الفايبر سريع.",
+    "output": "هذا يعود غالباً إلى خوادم سوني نفسها، ولكن يمكنك تحسين السرعة بربط البلايستيشن بسلك شبكة (Ethernet) بدلاً من الواي فاي، وتغيير إعدادات الـ DNS في الجهاز إلى 8.8.8.8.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الفني تأخر عن موعد التركيب المقرر اليوم.",
+    "output": "أعتذر جداً عن هذا التأخير. سأتواصل الآن مع فريق التوزيع الميداني لمعرفة موقع الفني وتحديثك فوراً. كتعويض عن هذا الإزعاج، سأضيف لك اشتراكاً مجانياً في باقة الأفلام لمدة شهر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد نقل المودم من الصالة إلى الطابق الثاني.",
+    "output": "نقل المودم يحتاج إلى تمديد سلك ألياف بصرية (فايبر) جديد للغرفة العلوية لضمان عدم انكسار السلك الحساس. سأقوم برفع طلب لزيارة فني متخصص بتكلفة رمزية لعمل التمديد بشكل احترافي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أغير باقتي الحالية المفوترة إلى باقة أقل تكلفة؟",
+    "output": "يمكنك تخفيض الباقة في أي وقت عبر تطبيقنا. يرجى العلم أن التغيير سيتم تطبيقه مع بداية دورتك الفوترية القادمة، وإذا كان لديك جهاز بالتقسيط، فقد يتم فوترة المبلغ المتبقي دفعة واحدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "شاشة التلفزيون تظهر رسالة 'لا توجد إشارة' (No Signal).",
+    "output": "هذه الرسالة تصدر من التلفزيون نفسه وليس من جهاز الاستقبال الخاص بنا. يرجى استخدام ريموت التلفزيون الأصلي والضغط على زر 'Source' أو 'Input' واختيار منفذ HDMI الصحيح الموصول به جهازنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الرصيد يختفي بسرعة بدون أن أجري مكالمات كثيرة.",
+    "output": "غالباً يحدث هذا بسبب تطبيقات الهاتف التي تستهلك البيانات في الخلفية (مثل التحديثات والمزامنة) عندما لا تكون متصلاً بالواي فاي. أنصحك بإيقاف 'بيانات الهاتف' أو الاشتراك في باقة إنترنت شهرية لتوفير رصيدك.",
+    "lang": "ar"
+  }
+]

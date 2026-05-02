@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment personnaliser l'annonce de ma messagerie vocale ?",
+    "output": "Appelez le 888 (votre messagerie vocale), appuyez sur la touche 2 pour les options personnelles, puis laissez-vous guider pour enregistrer votre nouvelle annonce d'accueil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment activer les Appels Wi-Fi sur mon iPhone ?",
+    "output": "Allez dans Réglages > Données cellulaires > Appels Wi-Fi, puis activez l'option. Cela vous permettra d'appeler et d'envoyer des SMS même sans réseau mobile, tant que vous avez du Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment recharger ma carte prépayée ?",
+    "output": "Vous pouvez acheter une recharge en bureau de tabac, en supermarché, ou directement sur notre site web. Pour l'activer, appelez le numéro indiqué sur le ticket et tapez les 14 chiffres de la recharge.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "On m'a volé mon téléphone dans le métro !",
+    "output": "Je suis désolé pour vous. Je viens de suspendre votre ligne pour éviter tout hors-forfait. Déposez plainte au commissariat avec votre numéro IMEI, nous pourrons alors bloquer le téléphone sur tous les réseaux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je pars au Canada, dois-je prendre une option ?",
+    "output": "Oui, les données au Canada coûtent très cher hors forfait. Je vous conseille d'activer le 'Pass Amérique' à 20€ qui vous offre 5 Go d'internet et les appels illimités pendant 31 jours.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Les appels vers le Maroc sont-ils inclus ?",
+    "output": "Les appels vers les fixes au Maroc sont inclus dans votre forfait box internet. Cependant, les appels vers les mobiles marocains sont facturés à la minute, sauf si vous souscrivez à l'option Maghreb.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box a grillé suite à un orage hier soir.",
+    "output": "Les surtensions sont fréquentes lors des orages. Je valide immédiatement un échange gratuit de votre matériel en point relais. Vous pourrez récupérer la nouvelle box dès demain après-midi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le voyant PON de ma box fibre est complètement éteint.",
+    "output": "Si le voyant PON est éteint, c'est que la box ne détecte aucun signal optique. Vérifiez que le câble fin à embout vert est bien enfoncé. S'il l'est, le câble a été sectionné à l'extérieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux changer la clé Wi-Fi compliquée de ma box.",
+    "output": "Connectez-vous à l'interface d'administration de la box (192.168.1.1). Allez dans 'Wi-Fi' puis 'Sécurité'. Vous pourrez y définir un mot de passe plus facile à mémoriser pour vos appareils.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon répéteur Wi-Fi clignote en rouge en permanence.",
+    "output": "Le clignotement rouge signifie qu'il est placé trop loin de votre box principale et ne capte pas le signal. Rapprochez-le à mi-distance entre la box et la pièce que vous souhaitez couvrir.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon imprimante ne trouve pas le Wi-Fi de la box.",
+    "output": "Les imprimantes plus anciennes ne voient que les réseaux 2.4 GHz. Sur l'interface de votre box, assurez-vous que les réseaux 2.4 GHz et 5 GHz ont des noms différents, puis connectez l'imprimante au 2.4 GHz.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon chien a mordu la télécommande de la box TV.",
+    "output": "Ça arrive ! Je vous envoie une nouvelle télécommande par la poste. En attendant, vous pouvez télécharger notre application 'Télécommande virtuelle' sur votre smartphone pour contrôler la TV.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment souscrire à Netflix depuis la TV ?",
+    "output": "Allez sur la chaîne 66 (canal Netflix). Appuyez sur OK et laissez-vous guider. Le montant de l'abonnement sera directement prélevé sur votre facture internet, sans avoir à sortir votre carte bleue.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment verrouiller les chaînes pour adultes ?",
+    "output": "Allez dans les Paramètres du décodeur > Contrôle Parental. Activez l'option et choisissez un code PIN à 4 chiffres. Ce code sera demandé pour visionner tout contenu déconseillé aux moins de 18 ans.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "L'image de la télé se fige tout le temps.",
+    "output": "Si le décodeur est connecté en Wi-Fi, des interférences peuvent geler l'image. Essayez de relier le décodeur et la box avec un câble Ethernet, cela stabilisera le flux vidéo instantanément.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le décodeur affiche l'Erreur S04 au démarrage.",
+    "output": "L'Erreur S04 indique un problème d'authentification sur le réseau TV. Éteignez la box et le décodeur, patientez 1 minute, puis rallumez d'abord la box, puis le décodeur TV.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Quels sont les frais si je résilie ma box ?",
+    "output": "Les frais techniques de fermeture de ligne sont de 49€. Si vous êtes encore sous engagement de 12 mois, les mensualités restantes seront également facturées. Si vous déménagez en zone non couverte, ces frais sont offerts.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Où dois-je renvoyer le matériel après résiliation ?",
+    "output": "Vous recevrez un bon de retour prépayé par email dans les 48h suivant votre résiliation. Il vous suffira de déposer le colis avec les équipements dans un point relais de votre choix.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je déménage le mois prochain, que dois-je faire ?",
+    "output": "Contactez-nous au moins 15 jours avant votre déménagement. Nous organiserons le transfert de votre abonnement vers votre nouveau logement, et vérifierons l'éligibilité à la Fibre à votre nouvelle adresse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Il y a un achat multimédia de 4,99€ sur ma facture.",
+    "output": "Cela correspond à un abonnement hebdomadaire souscrit via internet (Internet+). Je le résilie immédiatement pour vous et je mets en place un blocage de ces achats pour éviter que cela se reproduise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon débit fibre est bloqué à 100 Méga sur mon PC.",
+    "output": "Ce blocage est souvent matériel. Vérifiez que votre câble Ethernet est bien de catégorie 5E ou 6. Si le câble est endommagé, la carte réseau de votre PC bride la vitesse à 100 Mbps par sécurité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi la différence entre 2.4 GHz et 5 GHz ?",
+    "output": "Le 2.4 GHz porte plus loin mais offre un débit modéré. Le 5 GHz est beaucoup plus rapide mais traverse mal les murs épais. Privilégiez le 5 GHz pour les appareils proches de la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Peut-on couper le Wi-Fi automatiquement la nuit ?",
+    "output": "Oui, via l'application de gestion de la box, allez dans 'Planification Wi-Fi'. Vous pouvez définir des plages horaires, par exemple pour éteindre le Wi-Fi tous les jours de 23h à 7h.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je voudrais un deuxième décodeur pour la chambre.",
+    "output": "L'option 'Multi-TV' vous permet d'avoir un second décodeur 4K pour 5€/mois. Je peux valider la commande, il sera expédié demain et vous le recevrez d'ici 3 jours ouvrés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Avez-vous une option pour avoir internet sur ma tablette ?",
+    "output": "Oui, l'option Multi-SIM. Pour 2€ par mois, nous vous envoyons une seconde carte SIM (données uniquement) qui utilise l'enveloppe internet de votre forfait mobile principal pour votre tablette.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je cherche un forfait pour mon adolescent qui ne fait pas de hors-forfait.",
+    "output": "Le 'Forfait Bloqué' est idéal. Une fois l'enveloppe de données ou le crédit d'appel épuisés, les communications sortantes sont bloquées. Aucun risque de surprise sur la facture à la fin du mois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment bloquer les appels de numéros masqués ?",
+    "output": "Activez le 'Rejet des Appels Anonymes' depuis votre espace client. Les personnes vous appelant en numéro masqué seront invitées par un message vocal à désactiver leur masque pour vous joindre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment renvoyer mes appels vers mon téléphone fixe ?",
+    "output": "Tapez **21* suivi de votre numéro de téléphone fixe, puis # et appuyez sur la touche d'appel. Tous les appels vers votre mobile sonneront désormais sur votre fixe. Pour annuler, tapez ##21#.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je reçois trop de SMS publicitaires surtaxés.",
+    "output": "Pour stopper cela, répondez 'STOP' au SMS. Vous pouvez également transférer le SMS indésirable au 33700, la plateforme de lutte contre les spams vocaux et SMS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment savoir où j'en suis dans ma consommation ?",
+    "output": "Le moyen le plus rapide est d'ouvrir notre application mobile, le suivi conso s'affiche directement sur l'écran d'accueil. Vous pouvez aussi composer le #123# sur votre clavier téléphonique.",
+    "lang": "fr"
+  }
+]

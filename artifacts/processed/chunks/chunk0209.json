@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment réinitialiser ma box aux paramètres d'usine ?",
+    "output": "Utilisez un trombone pour maintenir enfoncé le bouton 'Reset' (souvent situé dans un petit trou à l'arrière) pendant environ 10 secondes. Attention : cela effacera votre mot de passe Wi-Fi personnalisé et toutes vos configurations.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find the IP address of my router on a Windows PC?",
+    "output": "Open the Command Prompt (cmd) and type 'ipconfig'. Look for the entry labeled 'Default Gateway'; the IP address listed next to it is your router's management address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أواجه تقطيعاً في إشارة الواي فاي داخل غرف النوم، ما الحل؟",
+    "output": "قد يكون السبب وجود عوائق أو تداخل. جرب وضع الراوتر في مكان مرتفع ومركزي في المنزل، أو استخدم أجهزة 'مقوي الإشارة' (Extenders) أو نظام 'Mesh' لتوسيع نطاق التغطية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la fonction du protocole 'DHCP' ?",
+    "output": "Le DHCP (Dynamic Host Configuration Protocol) attribue automatiquement une adresse IP unique à chaque appareil qui se connecte à votre réseau, évitant ainsi d'avoir à configurer chaque appareil manuellement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3' and is it worth enabling on my router?",
+    "output": "WPA3 is the latest Wi-Fi security standard. It offers much stronger encryption than WPA2 and protects against 'brute force' password guessing. If your router and devices support it, you should definitely enable it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تحويل رقمي من مشغل آخر إلى شركتكم، كيف أبدأ؟",
+    "output": "يمكنك طلب التحويل عبر تطبيقنا أو زيارة الفرع. ستحتاج إلى تزويدنا برقمك الحالي وهويتك، وسنقوم ببدء عملية النقل التي تستغرق عادةً أقل من 24 ساعة عمل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je limiter le temps de connexion internet de mes enfants via le routeur ?",
+    "output": "Oui, la plupart des routeurs modernes disposent d'une fonction 'Contrôle Parental' qui permet de définir des plages horaires d'accès pour chaque appareil (par exemple, couper le Wi-Fi après 21h).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set up a 'Guest Network' and why is it safer?",
+    "output": "In your router settings, enable the 'Guest Network' option. This creates a separate Wi-Fi name for visitors, allowing them to access the internet without being able to see or access your private files, computers, or smart home devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'المكالمات عبر الواي فاي' (Wi-Fi Calling)؟",
+    "output": "هي ميزة تتيح لك إجراء واستقبال المكالمات باستخدام شبكة الواي فاي بدلاً من أبراج الجوال، وهي مفيدة جداً في الأماكن التي تكون فيها تغطية الجوال ضعيفة مثل الأدوار الأرضية أو الأقبية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm setting up a small office. Should I use a Mesh system or an Access Point with Ethernet backhaul?",
+    "output": "For a professional office, Access Points (APs) with Ethernet backhaul are superior. They provide a dedicated wired connection to each unit, ensuring full speed and lower latency. Mesh systems are easier to set up but often rely on wireless signals between nodes, which can be slowed down by walls and interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm experiencing high 'Jitter' during online gaming. What can I do to fix it?",
+    "output": "Jitter is the fluctuation in your ping over time. To fix it, switch from Wi-Fi to a wired Ethernet connection, close background applications like BitTorrent or cloud backups, and check for a 'Bufferbloat' issue using a network test tool.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تحويل رصيد من هاتفي إلى رقم آخر في دولة أخرى؟",
+    "output": "خدمة تحويل الرصيد الدولي متاحة عبر تطبيقنا؛ اختر 'تحويل دولي'، أدخل رقم المستلم مع رمز الدولة، وسيتم خصم المبلغ من رصيدك الحالي مضافاً إليه رسوم الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer le filtrage par adresse MAC sur mon routeur ?",
+    "output": "Allez dans 'Sécurité' > 'Filtrage MAC'. Ajoutez les adresses physiques de vos appareils autorisés et activez la 'Liste Blanche' pour bloquer tout autre appareil tentant de se connecter.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je utiliser ma box 4G pour jouer à des jeux de tir en ligne (FPS) ?",
+    "output": "C'est possible, mais la latence (ping) sur une box 4G est souvent moins stable qu'une connexion fibre, ce qui peut causer des 'lags' dans les jeux compétitifs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment forcer mon smartphone à rester en 4G uniquement ?",
+    "output": "Allez dans Paramètres > Connexions > Réseaux mobiles > Mode réseau, et sélectionnez '4G uniquement' pour éviter les bascules vers la 3G dans les zones de faible signal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I suspect someone is stealing my Wi-Fi. How can I confirm this?",
+    "output": "Check the 'Client List' or 'DHCP Table' in your router's admin interface. If you see unfamiliar device names or MAC addresses, someone else is connected.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد الحصول على 'شريحة إضافية' بنفس الرقم، هل هذا ممكن؟",
+    "output": "نعم، عبر خدمة 'Multi-SIM'. يمكنك الحصول على شرائح متعددة تشترك في نفس باقة البيانات والدقائق، وهي مثالية للأجهزة اللوحية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser mon accès à distance (Remote Admin) sur mon routeur ?",
+    "output": "Il est préférable de désactiver l'accès à distance. Si vous en avez besoin, utilisez un port non standard et un mot de passe complexe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' and how is it different from 'Latency'?",
+    "output": "Latency is the delay in data transfer, while Jitter is the variation in that delay over time. High jitter causes stuttering in voice calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل باقة 'التجوال العالمي' قبل السفر؟",
+    "output": "يمكنك إرسال رسالة نصية تحتوي على كود الباقة إلى الرقم 900، أو تفعيلها مباشرة من التطبيق قبل إقلاع رحلتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher un disque dur sur ma box pour faire un serveur de fichiers ?",
+    "output": "Oui, branchez-le sur le port USB de la box et activez le partage 'Samba' ou 'FTP' dans les paramètres de stockage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check the 'Signal-to-Noise Ratio' (SNR) of my DSL line?",
+    "output": "Log into your modem and look at the 'DSL Status' page. An SNR margin above 6dB is generally required for a stable connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أواجه تقطيعاً في صوت المكالمات عند استخدام سماعات البلوتوث.",
+    "output": "قد يكون هناك تداخل بين البلوتوث والواي فاي (2.4 جيجاهرتز). جرب تغيير تردد الواي فاي في منزلك إلى 5 جيجاهرتز لتقليل التداخل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Anycast' routing and how does it benefit Content Delivery Networks (CDNs)?",
+    "output": "Anycast is a routing methodology where a single IP address is shared by multiple servers in different locations. The network automatically routes the user's request to the 'closest' server, reducing latency and providing automatic failover.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm setting up a small home office. Should I use a 'Mesh' system or 'Access Points' with Ethernet backhaul?",
+    "output": "For professional stability, Access Points (APs) with Ethernet backhaul are superior. They provide a dedicated wired connection to each unit, ensuring full speed and lower latency. Mesh systems are easier to install but often rely on wireless signals between nodes, which can be degraded by walls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and how does it affect my video calls?",
+    "output": "Packet loss occurs when data units fail to reach their destination. In video calls, this causes 'frozen' frames, robotic audio, or disconnected sessions. It is usually caused by network congestion or a weak Wi-Fi signal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la différence entre une IP publique fixe et une IP dynamique ?",
+    "output": "Une IP fixe ne change jamais, ce qui est idéal pour héberger des serveurs. Une IP dynamique change périodiquement (souvent à chaque redémarrage de la box), ce qui est la norme pour les connexions résidentielles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update the firmware on my router for better security?",
+    "output": "Log into your router's admin page and look for 'System Tools' or 'Firmware Update'. Many modern routers have a 'Check for Updates' button; otherwise, download the file from the manufacturer's website and upload it manually.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Double NAT' and why is it a problem for gaming?",
+    "output": "Double NAT happens when you connect a router to another router provided by your ISP. This creates two private networks, which can block incoming connections, causing 'Strict NAT' issues in online games.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة كمية البيانات المتبقية في باقتي؟",
+    "output": "يمكنك معرفة الرصيد المتبقي بإرسال رسالة نصية تحتوي على كود الاستعلام الخاص بمزودك (مثل '1' إلى 900) أو ببساطة عبر فحص العداد في الصفحة الرئيسية لتطبيقنا.",
+    "lang": "ar"
+  }
+]

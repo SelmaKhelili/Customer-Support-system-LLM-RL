@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "My smart thermostat says it needs a C-Wire. What is that?",
+    "output": "A C-Wire (Common Wire) provides continuous 24V power to smart thermostats so they can stay connected to Wi-Fi. If your old thermostat didn't have one, you might need to install an adapter kit near your furnace.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do my smart lights respond slowly when I use Alexa?",
+    "output": "If your internet is fine, the delay is usually caused by cloud servers talking to each other. Connecting devices via a local protocol like Matter or Apple HomeKit keeps the commands inside your house, making them instant.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I have 50 smart switches. Do I need a better router?",
+    "output": "Yes. Basic ISP routers often struggle to manage more than 30 concurrent IP addresses. Upgrading to a premium Wi-Fi 6 router or a Mesh system will provide the CPU power needed to manage dozens of IoT devices smoothly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can a hacker access my security cameras?",
+    "output": "It's highly unlikely if you practice good security. Ensure your router uses WPA3, use a strong unique password for your camera account, and absolutely enable Two-Factor Authentication (2FA) in the camera app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My video doorbell is pointing at the street, is that illegal?",
+    "output": "While I am not a lawyer, generally in the US, capturing footage of public areas like a street is legal. However, pointing it directly into a neighbor's window could violate privacy laws. You can draw 'privacy zones' in the app to black out those areas.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is there a limit to how many devices I can connect?",
+    "output": "Technically, a standard home subnet allows for 253 devices. However, depending on your router's hardware, performance usually degrades after 40-50 active wireless devices due to radio channel congestion.",
+    "lang": "en"
+  },
+  {
+    "instruction": "J'ai oublié mon code PUK, comment le récupérer ?",
+    "output": "Bonjour ! Vous trouverez votre code PUK sur le support plastique de votre carte SIM. Si vous l'avez jeté, je peux vous l'envoyer par e-mail immédiatement après une rapide vérification de sécurité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon téléphone indique 'Appels d'urgence uniquement'.",
+    "output": "Cela signifie que votre téléphone ne parvient pas à s'authentifier sur notre réseau. Essayez de retirer et de frotter doucement la puce de la carte SIM. Si cela persiste, la carte SIM est peut-être défectueuse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment bloquer les achats multimédia sur mon forfait ?",
+    "output": "Pour éviter les surprises sur la facture, vous pouvez activer l'option de blocage des achats sur facture (SMS+, Internet+). Je viens de l'activer pour vous, cela prendra effet d'ici 2 heures.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon partage de connexion est lent sur mon ordinateur.",
+    "output": "Vérifiez que votre téléphone capte bien la 4G/5G. Ensuite, dans les paramètres de partage, assurez-vous de choisir 'Maximiser la compatibilité' (qui utilise le 2.4GHz) ou la bande 5GHz selon la distance de votre ordinateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je pars en voyage au Japon, mon forfait marchera-t-il ?",
+    "output": "Oui, mais le Japon n'est pas inclus dans l'enveloppe de base. Les données y sont très coûteuses en hors-forfait. Je vous conseille vivement d'ajouter notre 'Pass Monde' à 29€ pour avoir 10 Go sur place.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "La fibre vient d'être installée mais le voyant LOS clignote rouge.",
+    "output": "Le voyant LOS (Loss of Signal) rouge indique que la box ne reçoit aucune lumière optique. Le câble a dû être mal branché au point de mutualisation ou plié. Je vous renvoie un technicien en urgence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment séparer le réseau Wi-Fi de ma box ?",
+    "output": "Allez sur l'interface de gestion de votre box (192.168.1.1). Dans les paramètres Wi-Fi avancés, désactivez le 'Band Steering' ou 'Réseau unifié' pour pouvoir nommer la 2.4GHz et la 5GHz différemment.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon répéteur Wi-Fi est branché mais internet est lent.",
+    "output": "Si le répéteur est placé dans une zone où le signal est déjà faible, il ne fera que répéter un mauvais signal. Placez-le à mi-chemin entre la box et la zone que vous souhaitez couvrir.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce possible d'avoir une adresse IP fixe pour mon serveur ?",
+    "output": "Oui, l'option IP Fixe est disponible gratuitement pour les abonnés Fibre. Vous pouvez l'activer d'un simple clic dans votre espace client, rubrique 'Ma Box'. Le redémarrage de la box sera nécessaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "La box redémarre toute seule quand il fait chaud.",
+    "output": "C'est un mécanisme de sécurité pour éviter la surchauffe des composants. Assurez-vous que la box n'est pas enfermée dans un meuble, ni exposée au soleil, et qu'elle a de l'espace pour ventiler.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux résilier mon abonnement, y a-t-il des frais ?",
+    "output": "Si vous n'êtes plus sous engagement, les frais de fermeture de service sont fixes et s'élèvent à 49€. Cependant, si vous changez d'opérateur, c'est généralement le nouvel opérateur qui vous rembourse ces frais.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment activer les sous-titres sur le décodeur TV ?",
+    "output": "C'est très simple. Pendant que vous regardez un programme, appuyez sur la touche 'Option' (ou OK) de votre télécommande, allez sur l'icône Langues/Sous-titres, et sélectionnez 'Français pour malentendants'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai été facturé de 5€ pour un film que je n'ai pas vu.",
+    "output": "Je vois qu'il s'agit d'une location en Vidéo à la Demande (VOD) faite hier soir. Si c'est une erreur de manipulation, je vous l'annule exceptionnellement. Pensez à activer le code PIN pour les achats.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le décodeur affiche 'Erreur de connexion au serveur'.",
+    "output": "Cela signifie que le décodeur TV ne reçoit pas internet de la box. Si vous utilisez des boîtiers CPL (prises électriques), débranchez-les puis rebranchez-les pour relancer la synchronisation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Proposez-vous un bouquet avec les chaînes de sport ?",
+    "output": "Absolument ! Nous proposons le bouquet 'Sport Plus' incluant beIN Sports et d'autres chaînes spécialisées pour 15€/mois, sans engagement. Souhaitez-vous que je l'active sur votre téléviseur ?",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة رصيدي المتبقي من الإنترنت؟",
+    "output": "أهلاً بك! يمكنك معرفة رصيد البيانات المتبقي بسهولة عبر تطبيقنا للهواتف الذكية، أو من خلال إرسال رسالة نصية تحتوي على الرقم 1 إلى 900 وستصلك رسالة بالتفاصيل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الشريحة لا تعمل على هاتفي الجديد، وتظهر رسالة 'بطاقة غير صالحة'.",
+    "output": "هذا قد يعني أن الهاتف الجديد 'مغلق' على شبكة أخرى، أو أن الشريحة قديمة جداً وتحتاج إلى تحديث. هل الهاتف مشترى من الخارج؟ يمكننا استبدال الشريحة لك في أقرب فرع كخطوة أولى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أستخرج شريحة eSIM بدلاً من الشريحة العادية؟",
+    "output": "العملية بسيطة جداً ولن تحتاج لزيارة الفرع. ادخل لتطبيقنا، اختر 'إدارة الشريحة' ثم 'ترقية إلى eSIM'. سيظهر لك رمز استجابة سريعة (QR Code) لتمسحه بكاميرا هاتفك وتفعيلها فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني تجميد خطي المفوتر أثناء دراستي في الخارج؟",
+    "output": "نعم بالتأكيد. نقدم خدمة 'الإيقاف المؤقت' للطلاب المبتعثين. يمكنك إيقاف الخط لمدة تصل إلى 12 شهراً برسوم رمزية تحافظ على رقمك وتمنع تراكم الفواتير الكاملة أثناء غيابك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الانترنت بطيء جداً، هل انتهت باقتي الاستخدام العادل؟",
+    "output": "نعم، لقد تجاوزت الحد اليومي للاستخدام العادل (FUP) وهو 6 جيجابايت. تم تخفيض السرعة حالياً، وستعود سرعتك الطبيعية والكاملة تلقائياً بعد منتصف الليل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الواي فاي لا يصل لغرفة نومي، ما الحل؟",
+    "output": "لحل مشكلة التغطية، أنصحك باقتناء جهاز مقوي إشارة (Wi-Fi Extender) أو نظام شبكة (Mesh Wi-Fi) ووضعه في منتصف المسافة بين المودم وغرفة نومك لضمان وصول إشارة قوية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل المودم الخاص بكم يدعم التردد 5 جيجاهرتز؟",
+    "output": "نعم، جميع أجهزة المودم الحديثة التي نقدمها تدعم النطاق المزدوج (2.4Ghz و 5Ghz). يمكنك الاتصال بشبكة 5Ghz للحصول على أقصى سرعة متاحة لأجهزتك القريبة من المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "توجد لمبة حمراء تومض في جهاز الفايبر.",
+    "output": "اللمبة الحمراء (LOS) تعني انقطاع الإشارة الضوئية. يرجى التأكد من أن السلك الأصفر النحيف موصول جيداً ولم يتعرض للثني الشديد. إذا كان سليماً، سأقوم برفع بلاغ للأعطال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أقوم بتغيير الرقم السري للواي فاي الخاص بي؟",
+    "output": "يمكنك تغييره بسهولة عبر تطبيقنا باختيار 'إعدادات المودم' ثم 'تغيير كلمة المرور'. سيقوم المودم بإعادة التشغيل تلقائياً وتطبيق الرقم السري الجديد.",
+    "lang": "ar"
+  }
+]

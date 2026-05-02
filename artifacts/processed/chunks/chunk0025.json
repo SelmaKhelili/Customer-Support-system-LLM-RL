@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "My 2026 router has a 'Zero-Wait DFS' feature. What does it do for 5GHz Wi-Fi?",
+    "output": "Standard 5GHz routers must 'listen' for 60 seconds to ensure they aren't interfering with weather radar before using certain channels. **Zero-Wait DFS** uses a dedicated secondary scanning chip to monitor these channels in the background. In 2026, this means your router can switch to faster, less crowded channels instantly without dropping your connection for a minute.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة ما إذا كان كابل الألياف البصرية داخل منزلي 'مكسوراً'؟",
+    "output": "الألياف البصرية زجاجية، لذا أي انحناء حاد (أكثر من 90 درجة) قد يكسر النواة الداخلية. في 2026، ابحث عن ضوء أحمر خافت يتسرب من غلاف الكابل إذا كنت تستخدم 'قلم فحص الليزر'. إذا كان الكابل سليماً، فلن ترى أي ضوء يخرج من الجوانب. إذا رأيت ضوءاً، فهذا يعني أن هناك كسراً يسبب ضياع البيانات ويجب استبدال الكابل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion 5G est-elle plus rapide que ma Fibre à certains moments ?",
+    "output": "C'est possible en 2026 grâce à la **5G-Advanced (mmWave)**. Si vous êtes très proche d'une petite antenne urbaine, vous pouvez atteindre 3 ou 4 Gbps. Votre Fibre domestique est peut-être limitée par votre matériel (Box ou câble Ethernet Cat5e). Cependant, la Fibre reste plus stable et n'est pas influencée par la météo ou le nombre de personnes dans la rue.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MU-MIMO 8x8' and do I really need it in 2026?",
+    "output": "MU-MIMO 8x8 allows your router to talk to 8 different devices at the exact same time without them waiting in line. In 2026, if you have a family where everyone is using VR headsets, streaming 4K, and on video calls simultaneously, **8x8** is a lifesaver. For a single user or a couple, a standard 4x4 router is usually more than enough and much cheaper.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني نظام التشغيل في 2026 تفعيل 'MAC Randomization'؟",
+    "output": "هذه ميزة خصوصية تمنع الشبكات العامة (مثل واي فاي المطار) من تتبع حركتك. بدلاً من إعطاء الرقم التعريفي الحقيقي لجهازك، يقوم الهاتف بإنشاء **عنوان MAC عشوائي** لكل شبكة تتصل بها. هذا يمنع الشركات من بناء ملف شخصي عن الأماكن التي تزورها وعدد المرات التي تتواجد فيها هناك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'SFP+ Transceiver' et puis-je l'utiliser sur ma Box grand public ?",
+    "output": "Le **SFP+** est un petit module métallique qui permet des connexions jusqu'à 10 Gbps via fibre ou cuivre. La plupart des Box grand public de 2026 commencent à en avoir un port. Cela vous permet de choisir votre type de connexion (Fibre directe ou câble DAC) pour relier votre Box à un switch professionnel ou un serveur NAS ultra-rapide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does upgrading from a 1000 Mbps Cable connection to a 1000 Mbps Fiber connection improve my gaming ping?",
+    "output": "Yes, significantly! While the bandwidth (1000 Mbps) is the same, the underlying technology is entirely different. Cable internet (DOCSIS) takes longer to process electrical signals and manage neighborhood traffic, adding inherent latency. Fiber optics transmit data as light pulses through glass, resulting in near-zero processing delay and a much lower, more stable ping for gaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل زر WPS الموجود خلف الراوتر آمن للاستخدام لتسهيل اتصال الضيوف؟",
+    "output": "لا، من الأفضل تعطيله تماماً! تقنية WPS مصممة لتسهيل الاتصال دون كتابة كلمة المرور، لكنها تحتوي على ثغرة أمنية شهيرة في نظام الـ PIN الخاص بها. يمكن للقراصنة استخدام برامج بسيطة لتجربة الأرقام عشوائياً (Brute Force) واختراق شبكتك في غضون ساعات قليلة، حتى لو كانت كلمة المرور الأساسية للواي فاي قوية جداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon ordinateur affiche l'adresse IP '169.254.x.x' et je n'ai pas d'internet. Qu'est-ce que cela veut dire ?",
+    "output": "Cette adresse spécifique est appelée adresse 'APIPA' (Automatic Private IP Addressing). Elle signifie que votre ordinateur a cherché le routeur (le serveur DHCP) pour obtenir une adresse IP valide, mais n'a reçu aucune réponse. Par conséquent, Windows s'attribue lui-même cette fausse adresse en désespoir de cause. Le problème vient de la connexion physique ou logique entre le PC et le routeur (câble défectueux, Wi-Fi mal configuré, ou routeur planté).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I connect my Apple TV or Smart TV to hotel Wi-Fi that requires a web browser to log in?",
+    "output": "Smart TVs usually don't have web browsers capable of accepting hotel terms. The trick is to 'MAC Spoof'. Connect your laptop to the hotel Wi-Fi and log in through the portal. Then, find your Smart TV's MAC address in its network settings. Temporarily change your laptop's MAC address to match the TV's, connect to the Wi-Fi again, and the hotel system will authorize that MAC. Revert your laptop, turn on the TV, and it will bypass the portal!",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل من الأفضل شراء مصابيح ذكية تعمل بالواي فاي (Wi-Fi) أم بتقنية (Zigbee)؟",
+    "output": "تقنية Zigbee أفضل بكثير للمنازل الذكية! مصابيح الواي فاي تتصل مباشرة بالراوتر، وإذا كان لديك 30 مصباحاً، فستشكل عبئاً هائلاً على الراوتر وتسبب بطء الشبكة وازدحامها. أما أجهزة Zigbee، فهي تتصل بجهاز مركزي صغير (Hub) وتتواصل مع بعضها البعض (Mesh)، ولا يرى الراوتر سوى هذا الجهاز المركزي فقط، مما يحافظ على استقرار شبكة الواي فاي لأجهزتك المهمة كالهواتف والحواسيب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai configuré la redirection de port (Port Forwarding) parfaitement, mais mon serveur reste inaccessible de l'extérieur. Pourquoi ?",
+    "output": "Vous êtes probablement derrière un 'CGNAT' (Carrier-Grade NAT) imposé par votre fournisseur d'accès. Pour économiser des adresses IPv4, de nombreux fournisseurs partagent une seule adresse IP publique entre plusieurs clients. Votre routeur ne reçoit donc qu'une adresse privée du FAI. Dans ce cas, la redirection de port sur votre routeur est inutile car le FAI bloque les requêtes en amont. Vous devez demander à votre FAI une IP publique dédiée (parfois payante).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I found a thick Ethernet cable in my basement labeled 'Cat 5'. Can I use it for my new gigabit internet?",
+    "output": "No, you should ideally replace it. An older standard 'Cat 5' cable is technically only rated for 100 Mbps. Even if it occasionally negotiates higher speeds on short runs, it lacks the proper shielding and tight wire twist rates required for gigabit speeds and will likely cause data errors or packet loss. You need at least 'Cat 5e' (the 'e' stands for enhanced) or 'Cat 6' to reliably handle 1000 Mbps speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما الفرق بين إعادة تشغيل الراوتر (Restart) وإعادة ضبط المصنع (Reset) باستخدام الدبوس؟",
+    "output": "إعادة التشغيل (Restart) تتم بفصل الكهرباء وإعادتها، وهي مجرد 'إنعاش' للذاكرة المؤقتة للراوتر وتحل مشاكل البطء المؤقتة دون مسح أي بيانات أو إعدادات. أما إعادة ضبط المصنع (Reset) بالضغط بالدبوس في الثقب الخلفي، فهي تمحو كل شيء! ستحذف اسم شبكتك، وكلمة المرور، وجميع إعداداتك المخصصة، وتعيد الراوتر إلى حالته الأولى كما خرج من الكرتون، وستضطر لإعداده وإدخال بيانات مزود الخدمة من الصفر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Sur la boîte de mon routeur, il est écrit '802.11ax'. Est-ce que c'est du Wi-Fi 5 ou du Wi-Fi 6 ?",
+    "output": "C'est du Wi-Fi 6 ! '802.11ax' est le nom technique officiel de la norme définie par les ingénieurs (l'IEEE). Pour rendre cela plus simple et compréhensible pour les consommateurs, la Wi-Fi Alliance a décidé de le rebaptiser commercialement 'Wi-Fi 6'. De la même manière, l'ancienne norme '802.11ac' s'appelle désormais 'Wi-Fi 5', et la norme '802.11n' est le 'Wi-Fi 4'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "If a VPN company claims to have a 'Strict No-Logs Policy', does that mean I am 100% anonymous?",
+    "output": "Not exactly. 'No-logs' usually means they don't record *what* websites you visit or what files you download. However, they almost always log some transient meta-data to run their business, such as the time you connected, the amount of bandwidth used, or the server you chose. Furthermore, true anonymity depends heavily on your browser habits, cookies, and whether you logged into personal accounts (like Google or Facebook) while using the VPN.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يجب أن أترك اختيار 'قناة الواي فاي' (Wi-Fi Channel) على الوضع التلقائي (Auto) أم أحددها يدوياً؟",
+    "output": "في معظم أجهزة الراوتر الحديثة والذكية، الوضع التلقائي (Auto) هو الأفضل. الراوتر يقوم باستمرار بفحص المحيط واختيار القناة الأقل ازدحاماً لتجنب تداخل الإشارات مع الجيران. لكن، إذا كان الراوتر الخاص بك قديماً ويقوم باختيار قنوات سيئة، يمكنك استخدام تطبيق مجاني على هاتفك مثل (Wi-Fi Analyzer) لمعرفة القنوات المزدحمة، ثم الدخول لإعدادات الراوتر وتثبيت القناة يدوياً على القناة الأقل استخداماً (يفضل 1 أو 6 أو 11 لشبكة 2.4GHz).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Un répéteur Wi-Fi classique est-il suffisant pour jouer en ligne dans ma chambre éloignée ?",
+    "output": "C'est très déconseillé pour le gaming ! Un répéteur Wi-Fi classique fonctionne généralement en mode 'semi-duplex' sur une seule radio : il reçoit le signal du routeur, s'arrête, puis le renvoie vers votre PC ou console. Cela double instantanément votre ping (latence) et divise la bande passante par deux. Pour jouer en ligne avec une connexion stable, privilégiez un câble Ethernet long, des adaptateurs CPL performants, ou un vrai système Mesh.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I enabled QoS (Quality of Service) on my gigabit router, but now my speed tests only show 400 Mbps. Why?",
+    "output": "QoS requires immense processing power. When QoS is off, your router uses hardware acceleration (NAT acceleration) to quickly pass data, easily hitting gigabit speeds. When you turn QoS on, the router's CPU is forced to deeply inspect every single packet to prioritize traffic. Many consumer router CPUs are simply too weak to inspect packets at full gigabit speeds, causing a severe artificial bottleneck. If your internet is over 500 Mbps, you rarely need QoS anyway.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف إذا كان عنوان الـ IP الخاص بي هو عنوان محلي (Private) أم عنوان عام (Public)؟",
+    "output": "العناوين المحلية (Private) هي التي يوزعها الراوتر على الأجهزة داخل منزلك فقط، ودائماً ما تبدأ بـ 192.168.x.x أو 10.x.x.x أو في النطاق 172.16.x.x إلى 172.31.x.x. هذه العناوين لا يمكن الوصول إليها من الإنترنت الخارجي. أي عنوان IP آخر لا يقع ضمن هذه النطاقات هو عنوان عام (Public) توفره لك شركة الاتصالات، وهو العنوان الذي يظهر للعالم الخارجي وللمواقع التي تزورها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi AirDrop ou le partage de proximité est-il si rapide comparé à l'envoi de fichiers par Bluetooth ?",
+    "output": "C'est parce que ces technologies n'utilisent pas le Bluetooth pour transférer le fichier lourd ! AirDrop (Apple) et Nearby Share (Android) utilisent le Bluetooth uniquement au tout début pour 'découvrir' l'autre appareil proche et négocier la connexion. Une fois connectés, les appareils créent un pont 'Wi-Fi Direct' privé entre eux. Le fichier est ensuite envoyé via ce canal Wi-Fi, qui est des dizaines de fois plus rapide que la vitesse très limitée du Bluetooth.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My ISP recently enabled IPv6. Do I need to turn off IPv4 on my computer to get faster speeds?",
+    "output": "No, do not turn off IPv4! IPv4 and IPv6 run simultaneously in a 'dual-stack' configuration perfectly fine. While IPv6 is the modern standard with infinite IP addresses, a massive portion of the internet (including many older websites, games, and services) still relies exclusively on IPv4. If you disable IPv4, half the internet will simply stop loading for you. Keep both enabled; your devices will automatically prefer IPv6 when it is natively available.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني نقل جهاز مودم الألياف البصرية الصغير (ONT) من غرفة الجلوس إلى غرفة نومي بنفسي؟",
+    "output": "يُحذر بشدة من فعل ذلك بنفسك! جهاز ה- (ONT) متصل بكابل ألياف بصرية (زجاجي) دقيق وحساس جداً يمتد من الشارع إلى منزلك. إزالة الكابل أو سحبه بقوة قد يؤدي إلى كسره بسهولة من الداخل، أو دخول ذرات غبار غير مرئية إلى المنفذ، مما سيقطع الإنترنت تماماً وتتطلب الإصلاحات تكلفة إضافية. نقل هذا الجهاز يتطلب فنيين متخصصين لقطع وإعادة لحام كابل الفايبر بجهاز ليزر خاص.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "À quoi sert le port USB situé à l'arrière de mon routeur Wi-Fi ?",
+    "output": "Il a deux usages principaux très pratiques. Premièrement, vous pouvez y brancher un disque dur externe ou une clé USB ; le routeur le transformera en un mini-serveur de stockage (NAS) rudimentaire, permettant à tous les ordinateurs et TV de la maison d'accéder aux mêmes fichiers. Deuxièmement, vous pouvez souvent y brancher une imprimante USB standard pour la rendre accessible en réseau (imprimante sans fil) par tous vos appareils connectés simultanément.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My Wi-Fi password is very complex and secure. Is it okay if I leave the router admin login as 'admin/password'?",
+    "output": "Absolutely not! The Wi-Fi password only stops strangers from standing outside and connecting. However, if you visit a compromised or malicious website, a hidden script on that site can run on your local network. It can guess 'admin/password', log into your router silently in the background, and change your DNS servers. From then on, your router might redirect you to fake banking sites when you try to log into your real bank.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل برامج (تقليل البنج) أو VPN الألعاب تعمل حقاً في تسريع الألعاب أم أنها مجرد خدعة؟",
+    "output": "في معظم الحالات، هي ليست خدعة، لكنها ليست سحراً أيضاً. إذا كان مزود الإنترنت الخاص بك يوجه بياناتك عبر مسار طويل أو سيء للوصول إلى خوادم اللعبة (سوء توجيه - Bad Routing)، فإن هذه البرامج تعمل كطريق مختصر ومدفوع لتوجيه بياناتك عبر مسارات سيرفراتهم الأقصر والأكثر استقراراً، مما قد يقلل الـ Ping بشكل ملحوظ ويمنع التقطيع. ولكن، إذا كانت مشكلتك هي أنك تستخدم واي فاي ضعيف، أو أنك تعيش في قارة بعيدة جداً عن سيرفرات اللعبة، فلن تفيدك هذه البرامج أبداً في تجاوز قوانين المسافة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Multi-RU Puncturing' and how does it fix my lag in a crowded apartment?",
+    "output": "In older Wi-Fi, if a small part of a high-speed channel (like 320MHz) had interference from a neighbor's baby monitor, the *entire* channel would be blocked or slowed down. **Multi-RU Puncturing** in 2026 allows Wi-Fi 7 to 'punch a hole' specifically in the frequency where the interference is, while keeping the rest of the 320MHz 'highway' open at full speed. It turns a complete roadblock into a small pothole you can drive around.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب مني بعض المواقع في 2026 استخدام 'محفظة الهوية الرقمية' (Digital ID Wallet) للدخول؟",
+    "output": "هذا جزء من معايير **eIDAS 2.0** الجديدة في 2026. بدلاً من إنشاء اسم مستخدم وكلمة سر لكل موقع، تستخدم 'محفظة الهوية' المشفرة على هاتفك لإثبات هويتك دون مشاركة بياناتك الخاصة. الشبكة هنا تعمل كواسطة مشفرة تضمن للموقع أنك شخص حقيقي ومخول بالدخول، مما يقضي تماماً على هجمات 'سرقة الحسابات' التقليدية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Réflexion Intelligente' (RIS) pour booster la 5G à l'intérieur ?",
+    "output": "Les **RIS (Reconfigurable Intelligent Surfaces)** sont des films électromagnétiques que l'on colle sur les murs ou les fenêtres en 2026. Ils n'émettent pas d'ondes, mais ils 'reflètent' les signaux 5G extérieurs vers l'intérieur de votre appartement de manière dirigée. C'est comme placer un miroir pour diriger la lumière du soleil dans une pièce sombre, mais pour les ondes millimétriques de la 5G.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My 2026 router has an 'O-RAN' logo. What does Open Radio Access Network mean for me?",
+    "output": "For you, it means more competition and better coverage. **O-RAN** breaks the monopoly of big telecom hardware providers by allowing different companies to build parts of a cell tower that all work together. In 2026, this has allowed smaller, local internet providers to set up high-speed 5G towers in rural areas much cheaper and faster than before, giving you more choices for your home internet.",
+    "lang": "en"
+  }
+]

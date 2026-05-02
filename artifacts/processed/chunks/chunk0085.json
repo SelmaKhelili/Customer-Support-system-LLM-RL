@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I am moving out of the country can I give the equipment to my friend",
+    "output": "No the hardware equipment is legally registered to your specific personal account and must be returned directly to us to avoid expensive non return penalty fees.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تؤثر الجدران الخرسانية السميكة على مدى الشبكة اللاسلكية في المنزل",
+    "output": "نعم الجدران الخرسانية والمعادن تمتص الإشارات اللاسلكية بشكل كبير جدا مما يقلل من سرعة واستقرار الانترنت في الغرف البعيدة عن جهاز البث.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أحمي شبكتي المنزلية من الاختراق وبرامج التخمين العشوائي",
+    "output": "تأكد من اختيار كلمة مرور طويلة ومعقدة تحتوي على رموز وقم بتعطيل ميزة الإعداد المحمي للشبكة اللاسلكية من لوحة التحكم لتجنب الثغرات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا سرعة التحميل ورفع الملفات أقل بكثير من سرعة التنزيل العادية",
+    "output": "شبكات الكابلات النحاسية التقليدية مصممة هندسيا لتوفير سرعات تنزيل عالية لأن معظم المستخدمين العاديين يستهلكون المحتوى المرئي أكثر بكثير مما يرسلونه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني توصيل أكثر من جهازي تلفاز ذكي بالشبكة في نفس الوقت",
+    "output": "نعم يدعم جهاز التوجيه الحديث الخاص بنا توصيل عشرات الأجهزة الذكية في نفس الوقت دون التأثير على جودة الخدمة بشكل ملحوظ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "سمعت أن الكابل البحري مقطوع هل سيتأثر اتصالي المحلي بالانترنت",
+    "output": "نعم انقطاع الكابلات البحرية الدولية يؤدي حتما إلى بطء عام في تصفح المواقع الخارجية وزيادة ملحوظة في وقت الاستجابة للبيانات الدولية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل توفرون أجهزة حديثة مقوية للإشارة لحل مشكلة التغطية الضعيفة",
+    "output": "نعم يمكنك شراء أو استئجار أجهزة توزيع الشبكة المتداخلة الذكية من فروعنا لتغطية مساحة منزلك بالكامل بشبكة واحدة قوية ومستقرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أمنع أطفالي الصغار من الدخول لمواقع معينة غير مناسبة لعمرهم",
+    "output": "يتيح لك تطبيقنا الذكي تفعيل ميزة الرقابة الأبوية لحظر محتوى محدد بدقة وتحديد ساعات معينة ومقيدة لاستخدام الانترنت لكل جهاز على حدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يؤثر تشغيل الكاميرات الأمنية المستمر على استهلاك بيانات الباقة",
+    "output": "نعم الكاميرات التي تسجل باستمرار على التخزين السحابي تستهلك الكثير من البيانات يمكنك تقليل دقة التسجيل أو التسجيل عند الحركة فقط لتوفير الباقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد إلغاء اشتراكي بالكامل والسفر ماذا أفعل لإنهاء الخدمة",
+    "output": "نأسف لسماع ذلك يمكنك زيارة أقرب فرع لتسليم جميع الأجهزة المتعلقة وتصفية الحساب أو التواصل مع قسم الاحتفاظ بالعملاء للمساعدة في إنهاء الإجراءات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل أستطيع استخدام جهاز توجيه عالي الأداء من شركة أخرى غير شركتكم",
+    "output": "نعم يمكنك ذلك بكل تأكيد ولكن لن نتمكن من تقديم الدعم الفني المتقدم أو دفع تحديثات النظام الأمنية لجهاز لم نقم ببيعه أو برمجته.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon image saute ou freeze sur la television principale",
+    "output": "Les petites coupures d image sont tres souvent causees par une mauvaise reception du flux video continu. Verifiez immediatement le branchement de votre decodeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment savoir exactement qui est connecte a mon reseau personnel",
+    "output": "Notre application de gestion vous montre la liste complete et detaillee de tous les appareils actuellement connectes a votre box en temps reel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est ce que le rayonnement de la fibre est dangereux pour la sante",
+    "output": "Non les cables a fibre optique utilisent uniquement de la lumiere pure confinee et ne declenchent absolument aucune onde electromagnetique nocive dans votre maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux passer mon routeur interne en adresse reseau statique",
+    "output": "Vous pouvez facilement reserver une adresse locale fixe pour un appareil specifique via la page des attributions d adresses dans les reglages de la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le voyant de service internet clignote sans arret depuis une heure",
+    "output": "Un clignotement regulier lent signifie que la box tente actuellement de se synchroniser avec le materiel du central telephonique. Veuillez patienter tranquillement quelques minutes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon vieil ordinateur de bureau na aucune carte reseau sans fil",
+    "output": "Vous pouvez soit acheter un petit adaptateur reseau sans fil USB soit utiliser un simple cable reseau physique classique pour le relier directement a la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Proposez vous des forfaits internet moins chers pour les etudiants",
+    "output": "Nous avons effectivement une offre speciale avec un tarif reduit pour les jeunes sur simple presentation d une carte scolaire ou etudiante en cours de validite.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment ameliorer la qualite de mon signal dans la chambre du fond",
+    "output": "Nous vous conseillons fortement de placer un boitier repeteur de signal a mi chemin ou d opter pour notre solution moderne de couverture totale intelligente.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le gros cable noir de la rue est tombe par terre devant mon garage",
+    "output": "Ne touchez a rien pour des raisons evidentes de securite electrique. Nos equipes techniques sont deja en route et vont securiser la zone tres rapidement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis je decider de changer de forfait en plein milieu de l annee",
+    "output": "Le passage vers une offre superieure plus rapide est totalement possible a n importe quel moment directement depuis votre espace client securise en ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My internet completely drops out only when someone uses the electric treadmill",
+    "output": "The large electric motor in your treadmill is causing severe electromagnetic interference on the electrical wiring which knocks the sensitive modem offline. Put the modem on a completely different power circuit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am seeing extremely weird routing path changes on my network traceroute command",
+    "output": "Route instability at the global backbone level is usually handled dynamically by our edge routers but we will monitor the autonomous system paths closely to ensure long term connection stability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Several generic devices connected to my cheap switch are causing a massive broadcast storm",
+    "output": "A basic unmanaged switch might be looping local data packets indefinitely if you accidentally plugged two ends of the same cable into it. Unplug everything and reconnect them slowly one by one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My custom firewall actively prevents the ISP remote management protocol heartbeats",
+    "output": "If your strict hardware rules block our remote management protocols entirely we cannot push critical security firmware updates or diagnose line faults automatically from our call center.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I heavily suspect my connection is being secretly throttled when I use file sharing networks",
+    "output": "We definitively do not inspect or throttle peer to peer traffic based on content but a massive amount of simultaneous peer connections can easily overwhelm the limited tracking memory on older routers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The optical terminal box is showing a red alarm light but the measured laser level is totally fine",
+    "output": "A false loss of signal alarm despite good light readings usually indicates a permanent hardware logic failure inside the optical terminal itself requiring a full equipment replacement by a technician.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I desperately need a reverse DNS pointer record correctly configured for my home mail server",
+    "output": "We solely configure custom reverse domain entries for enterprise business customers paying for dedicated fiber circuits and officially registered domain names due to spam prevention policies.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My newly purchased smart fridge is executing a local denial of service attack on my own network",
+    "output": "Sometimes poorly programmed smart home appliances get stuck in an aggressive rapid loop trying to reach dead manufacturer servers. Block its hardware address from accessing the internet entirely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The primary routing table on my main gateway device is totally missing the default outgoing route",
+    "output": "If the default gateway address was somehow lost during a failed DHCP renewal process a simple manual reboot will force the router to request a brand new valid routing table from our central servers.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Quelle est la difference entre la bande 80MHz et 160MHz en WiFi 6 ?",
+    "output": "La bande 160MHz double la largeur du canal, permettant des debits theoriques tres elevés (jusqu'a 2.4Gbps). Cependant, elle est plus sensible aux interferences et n'est disponible que sur certains canaux DFS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box supporte-t-elle le WPA3-Personal ?",
+    "output": "Nos dernieres box Wi-Fi 6 supportent le WPA3. Il offre une protection accrue contre les attaques par force brute (dictionnaire). Verifiez que vos anciens appareils sont compatibles avant de l'activer exclusivement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment interpréter les erreurs FEC et CRC sur mon interface ?",
+    "output": "Les erreurs FEC sont corrigées automatiquement par le modem sans impact. Les erreurs CRC indiquent des paquets perdus qui doivent etre renvoyés. Un nombre elevé de CRC signifie un probleme physique sur votre ligne cuivre ou fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi mon ping augmente quand mon voisin utilise son micro-ondes ?",
+    "output": "Le micro-ondes fuit sur la frequence 2.4GHz. Cela crée du 'bruit electromagnetique'. Le WiFi doit alors renvoyer les paquets perdus (retransmissions), ce qui augmente artificiellement votre latence (ping).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between a Public IP and a CGNAT IP?",
+    "output": "A Public IP is unique to your house, allowing you to host servers or cameras. CGNAT (Carrier-Grade NAT) shares one Public IP among hundreds of customers, which can break port forwarding and some online gaming features.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I adjust the Transmit Power (Tx) of my WiFi?",
+    "output": "Most ISP routers lock this setting to 100% to comply with local regulations. However, if you use a secondary router, lowering Tx power can actually reduce interference and improve roaming between multiple access points.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does this router support WPA3 Transition Mode?",
+    "output": "Yes, it allows devices that support WPA3 to use the new security standard while older devices can still connect using WPA2. This is the best setting to ensure maximum compatibility in a mixed-device home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my 'Broadband' light blinking red after a power cut?",
+    "output": "This indicates the ONT has lost its 'Logical Link' with the OLT at the exchange. The power cut might have caused a desync. Try a 'cold boot' by unplugging the power for 5 minutes to force a full re-negotiation.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does my ISP use PPPoE or IPoE (DHCP)?",
+    "output": "Most modern fiber networks are moving to IPoE/DHCP for simplicity and lower overhead. If your router settings show a username and password (e.g., b1xxxx@isp), you are using PPPoE.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'BSS Coloring' in WiFi 6?",
+    "output": "BSS Coloring adds a digital 'tag' to your WiFi packets so your devices can ignore signals from your neighbor's router on the same channel. It reduces 'Co-Channel Interference' and improves speed in dense apartment buildings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use a MoCA adapter with this router?",
+    "output": "Yes, if your house has old Coaxial (TV) cables, you can use MoCA adapters to create a 2.5Gbps backbone. Just plug one adapter into the router's LAN port and the other in the room where you need internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why am I seeing 'IPv6 Temporary Addresses' on my laptop?",
+    "output": "This is a privacy feature called 'Privacy Extensions'. Your device generates a new random IPv6 address every few hours so websites cannot track your hardware's unique ID over long periods.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does my router support Hardware Offloading for NAT?",
+    "output": "Yes, the onboard chipset uses a dedicated 'Network Acceleration' engine. This handles the NAT translation at the hardware level, preventing the main CPU from hitting 100% load during gigabit downloads.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the 'OUI' of my router's MAC address?",
+    "output": "The first six characters of your MAC address (e.g., 00:1A:2B) represent the Organizationally Unique Identifier. It tells you which company manufactured the network card inside the device (e.g., Huawei, Nokia, or Sagemcom).",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خاصية الـ Static Route في الراوتر؟",
+    "output": "تستخدم هذه الخاصية إذا كان لديك شبكة داخلية أخرى (مثل راوتر VPN). يمكنك توجيه حركة البيانات لشبكة معينة (مثلاً 192.168.2.0) عبر عنوان IP محدد للراوتر الثاني من خلال قائمة Advanced Routing.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل المودم يدعم الـ Port Triggering بدلاً من الـ Forwarding؟",
+    "output": "نعم، الـ Port Triggering أكثر أماناً لأنه يفتح المنفذ فقط عندما يحتاجه التطبيق ويغلقه عند الانتهاء، بينما الـ Forwarding يبقي المنفذ مفتوحاً طوال الوقت مما يشكل خطراً أمنياً طفيفاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو الـ MTU المثالي لخدمة الـ IPTV؟",
+    "output": "خدمات القنوات عبر الانترنت (IPTV) حساسة جداً لتقطيع البيانات. يفضل ضبط الـ MTU على 1450 أو 1472 لتجنب الـ Fragmentation الذي قد يسبب 'تعليق' الصورة أو تقطيع الصوت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'DNS Hijacking' في متصفحي؟",
+    "output": "هذا قد يحدث إذا قام الراوتر بتوجيه طلباتك لسيرفرات DNS غير التي اخترتها (غالباً لأغراض إعلانية أو رقابية من المزود). يمكنك حلها بتفعيل DNS over HTTPS (DoH) في متصفحك أو استخدام سيرفرات مثل 1.1.1.1.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني التحكم في الـ DHCP Pool؟",
+    "output": "نعم، يمكنك تحديد نطاق العناوين التي يوزعها المودم (مثلاً من 192.168.1.10 إلى 192.168.1.50). هذا مفيد إذا كنت تريد حجز العناوين الباقية للأجهزة التي تضبطها يدوياً (Static IPs).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو الـ Half-Bridge Mode؟",
+    "output": "هو وضع يسمح للمودم بالحصول على الانترنت، لكنه يمرر عنوان الـ IP العام (Public IP) مباشرة لجهاز واحد فقط متصل به (مثل راوتر متطور خلفه)، مع إبقاء المودم يعمل كبوابة فرعية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل تؤثر تقنية الـ TWT على بطارية جوالي؟",
+    "output": "نعم، بشكل إيجابي! تقنية Target Wake Time في Wi-Fi 6 تسمح للمودم والجوال بالاتفاق على مواعيد محددة لإرسال البيانات، مما يسمح لهاتفك 'بالنوم' لفترات أطول وتوفير البطارية بشكل ملحوظ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أعرف إذا كان هناك 'ماك أدرس' وهمي (Spoofing) على شبكتي؟",
+    "output": "إذا وجدت جهازين في القائمة لهما نفس الـ IP أو اسمين مختلفين لنفس الـ MAC. يمكنك تفعيل خاصية MAC Filtering أو الـ IP-MAC Binding لمنع دخول أي جهاز يحاول انتحال شخصية أجهزتك الموثوقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هي ميزة الـ Airtime Fairness؟",
+    "output": "تمنع الأجهزة القديمة (البطيئة) من استهلاك كل وقت البث. بدلاً من أن ينتظر الراوتر الجهاز البطيء لينتهي، يقوم بإعطاء كل جهاز 'وقتاً' متساوياً، مما يحسن الأداء الكلي للأجهزة السريعة في منزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل المودم يدعم الـ Multicast لتطبيقات البث المباشر؟",
+    "output": "نعم، يدعم بروتوكول IGMP Snooping. هذا يضمن إرسال بيانات البث المباشر فقط للجهاز الذي يطلبها (مثل الرسيفر)، بدلاً من إغراق كل أجهزة البيت ببيانات لا تحتاجها مما يسبب بطء الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le DNS directement dans le serveur DHCP de la box ?",
+    "output": "Certaines box le permettent, d'autres verrouillent le DNS sur celui de l'opérateur. Si c'est bloqué, vous devez configurer manuellement le DNS sur chaque appareil (PC, Console, TV) pour contourner la restriction.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi un 'Bruit de fond' (Noise Floor) sur mon WiFi ?",
+    "output": "C'est le niveau de pollution radio ambiant (autres box, Bluetooth, ondes diverses). Si votre Noise Floor est de -90 dBm et votre signal de -70 dBm, vous avez un SNR de 20 dB, ce qui est correct pour une navigation fluide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box fait du 'ARP Offloading', c'est quoi ?",
+    "output": "Cela permet à la box de repondre aux requetes réseau basiques a la place de vos ordinateurs en veille. Cela evite de reveiller vos appareils inutilement et economise de l'energie tout en maintenant la visibilité sur le réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Quelle est l'utilité du 'Zero-Touch Provisioning' (ZTP) ?",
+    "output": "Le ZTP permet à votre box de se configurer toute seule des qu'elle est branchée. Elle telecharge vos identifiants et les reglages de votre ligne depuis nos serveurs centraux sans aucune intervention de votre part.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box sature en 'Nombre de connexions simultanées' (Table NAT) ?",
+    "output": "Si vous utilisez des logiciels de P2P intensifs, la table NAT peut saturer (souvent vers 2000 ou 4000 entrées). La box devient alors lente ou refuse de nouvelles connexions. Reduisez le nombre de connexions dans vos logiciels.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi mon adresse IP change alors que j'ai demandé une IP Fixe ?",
+    "output": "Verifiez si vous parlez de votre IP Publique (Internet) ou Locale (Maison). Si votre IP Publique change, contactez le support pour verifier que l'option IP Fixe est bien activée techniquement sur votre profil de ligne.",
+    "lang": "fr"
+  }
+]

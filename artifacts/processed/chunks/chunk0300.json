@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Double NAT' and why is it breaking my Xbox party chat?",
+    "output": "Double NAT happens when you plug a router into *another* router. It's like having two front doors—your friends can't find their way in. Fix: Put the first modem in **Bridge Mode**, or put your second router's IP in the first modem's **DMZ**.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة رقم هاتفي الثابت إذا نسيته؟",
+    "output": "يمكنك ببساطة الاتصال بهاتف نقال من هاتفك الثابت وسيظهر الرقم. إذا كان الخط مقطوعاً، تحقق من فاتورة الشهر الماضي أو عقد الاشتراك، أو اتصل بمصلحة الزبائن (100) وسيقدمونه لك بعد التأكد من هويتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box siffle quand je regarde la TV en HD ?",
+    "output": "Cela arrive parfois quand le processeur de la box travaille dur. C'est une résonance électronique inoffensive. Si le bruit devient trop fort, essayez de la placer dans un endroit mieux ventilé ou changez le câble d'alimentation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I change the Wi-Fi 'Bandwidth' from 20MHz to 40MHz?",
+    "output": "In the Wireless settings, look for 'Channel Width.' **20MHz** is more stable and has better range. **40MHz** is faster but more sensitive to interference. If you live in an apartment with 20 neighbors, stick to 20MHz to avoid drops.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Beamforming' الموجودة في المودم الجديد؟",
+    "output": "بدل أن يبث المودم الإشارة في كل الاتجاهات مثل المصباح العادي، الـ Beamforming يقوم بـ 'توجيه' الإشارة مباشرة نحو جهازك مثل كشاف الضوء. هذا يحسن السرعة والمدى بشكل كبير خاصة في الأماكن البعيدة عن المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux installer un serveur NAS sur ma ligne ADSL ?",
+    "output": "Oui, mais vous ne pourrez y accéder de l'extérieur que très lentement à cause du faible débit d'upload. Pour un usage local (films, sauvegardes chez vous), c'est parfait. Pour du streaming depuis l'extérieur, la Fibre est indispensable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet speed drop when I use a Bluetooth mouse?",
+    "output": "Bluetooth and 2.4GHz Wi-Fi share the same 'highway.' They literally bump into each other. Fix: Switch your Wi-Fi to the **5GHz band**. Bluetooth doesn't live there, so your mouse and your internet will finally stop fighting.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد حظر 'تيك توك' عن أطفالي من المودم. هل هذا ممكن؟",
+    "output": "نعم، يمكنك استخدام 'URL Filter' وإضافة نطاقات tiktok.com و tiktokv.com. لكن التطبيق ذكي وقد يستخدم سيرفرات أخرى. الأفضل هو استخدام تطبيق **Family Link** على هواتفهم للتحكم في التطبيقات بشكل أدق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma prise de courant est bien reliée à la terre ?",
+    "output": "Si vous ressentez des petits 'picotements' en touchant le châssis métallique d'un PC branché, la terre est mauvaise. C'est dangereux pour votre box et vos appareils. Faites vérifier votre installation électrique par un pro pour éviter les pannes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam content servers unreachable' in Algeria?",
+    "output": "This is often a local routing glitch. Go to Steam Settings > Downloads and change the 'Download Region' to something like 'Marseille' or 'Italy'. It forces a new path through the undersea cables and usually fixes the block.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط 'جهاز إنذار' بمودم الألياف البصرية؟",
+    "output": "نعم، معظم أجهزة الإنذار الحديثة تدعم الربط عبر كابل LAN أو الواي فاي لإرسال التنبيهات لهاتفك. إذا كان جهاز الإنذار قديماً ويعتمد على خط الهاتف النحاسي، ستحتاج لربطه بمنفذ 'Phone' في مودم الألياف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le voyant 'DSL' clignote sans s'arrêter ?",
+    "output": "Il cherche la synchronisation. Soit le câble est mal branché, soit il y a une coupure sur la ligne à l'extérieur, soit le filtre ADSL est mort. Débranchez tout et rebranchez le modem seul sur la prise murale pour tester.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'DMZ' and is it safe to use for my PC?",
+    "output": "DMZ stands for 'Demilitarized Zone.' It opens EVERY port for one device. It's safe for a PlayStation or Xbox, but **very dangerous for a PC**. Use Port Forwarding instead for specific apps; never put your PC in the DMZ unless you want hackers invited to dinner.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أجعل الواي فاي يصل للطابق الثالث بدون أسلاك؟",
+    "output": "استخدم **'Wi-Fi Extender'** يوضع في الطابق الثاني (في منتصف المسافة). لكن الأفضل هو نظام **Mesh** المكون من 3 قطع؛ قطعة في كل طابق. سيعملون كشبكة واحدة قوية تغطي البيت كاملاً بسلاسة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un adaptateur CPL avec une rallonge électrique ?",
+    "output": "C'est possible mais vous perdrez 50% à 80% de la vitesse. Le CPL déteste les rallonges et les multiprises. Pour un résultat optimal, le boîtier CPL doit être le premier élément branché sur la prise murale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'IPv6 no network access' on Windows?",
+    "output": "Don't panic—most of the internet still runs on IPv4. If everything else works, you can ignore it. If you want it gone, go to Network Settings > Adapter Properties and uncheck **'Internet Protocol Version 6'**. It won't hurt your speed at all.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تغيير 'القناة' (Channel) في تردد 5 جيجا؟",
+    "output": "نعم، ولكن يفضل تركها 'Auto'. تردد 5 جيجا يستخدم تقنية DFS لتجنب رادارات المطارات والأرصاد الجوية. إذا اخترت قناة يدوية مشغولة برادار، قد يقوم المودم بإطفاء الواي فاي تلقائياً لأسباب قانونية وأمنية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est infecté par un 'Botnet' ?",
+    "output": "Si vos voyants LAN clignotent comme des fous alors que tous vos appareils sont éteints, c'est suspect. Faites un 'Factory Reset' et changez immédiatement tous les mots de passe. C'est la seule façon de 'nettoyer' le cerveau du modem.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 443' for my own website? Isn't it used for HTTPS?",
+    "output": "Yes, Port 443 is the standard for HTTPS. If you want to host a secure site at home, you MUST use Port 443. It is open for inbound traffic, but remember you'll need an SSL certificate (like Let's Encrypt) to avoid the 'Unsafe' browser warning.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي 'صفحة تسجيل الدخول' في كل مرة أفتح فيها المتصفح؟",
+    "output": "هذه تسمى 'الرابطة الأسيرة' (Captive Portal). تظهر عادة عندما تنتهي الباقة أو عند وجود عطل تقني في حسابك. تأكد من رصيدك؛ إذا كان كافياً، جرب إطفاء المودم لـ 5 دقائق وإعادة تشغيله لتجديد الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser ma propre box achetée en Europe ?",
+    "output": "Oui, si c'est un modem 'Annex A' (pour l'Algérie). Si c'est un modem 'Annex B' (utilisé en Allemagne par exemple), il ne se synchronisera jamais sur nos lignes ADSL. Vérifiez bien l'étiquette sous l'appareil avant de l'acheter.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set up 'Guest Wi-Fi' with a time limit?",
+    "output": "Most modern routers have a 'Guest Network' tab. Enable it, set a separate password, and look for 'Access Time' or 'Schedule.' You can set it to turn off at midnight so your guests don't stay up all night using your bandwidth!",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني 'كابتشا' (Captcha) كثيراً عند البحث في جوجل؟",
+    "output": "يحدث هذا إذا كان عنوان الـ IP الخاص بك مشتركاً مع مستخدمين آخرين يقومون بعمليات بحث كثيرة (كأنك في مقهى إنترنت)، أو إذا كان أحد أجهزتك مصاباً بفيروس يرسل طلبات آلية. قم بعمل سكان للفيروسات وجرب إعادة تشغيل المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je laisser ma box dans une boîte hermétique pour la protéger de la poussière ?",
+    "output": "SURTOUT PAS ! Une box a besoin de circuler l'air pour refroidir ses puces. Dans une boîte hermétique, elle va 'cuire' en moins d'une heure et tomber en panne définitivement. Utilisez plutôt un petit plumeau pour enlever la poussière régulièrement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 3389' for Remote Desktop (RDP)?",
+    "output": "Yes, Port 3389 is open. However, RDP is a massive target for hackers. Never forward 3389 directly. Instead, use a VPN to get into your network first, or use a tool like Chrome Remote Desktop which is much more secure for home users.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط هاتفين أرضيين بنفس الخط؟",
+    "output": "نعم، باستخدام 'موزع' (T-Splitter) بسيط. لكن تذكر، إذا رفعت السماعتين في نفس الوقت، ستسمع المحادثة من الجهازين. أما في الألياف البصرية، فالمودم يحتوي عادة على مخرجين (Tel 1 و Tel 2) لهذا الغرض.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse est-elle divisée par deux quand j'utilise mon répéteur ?",
+    "output": "C'est normal. Un répéteur doit 'écouter' puis 'répéter' sur la même fréquence. Il utilise donc la moitié du temps pour parler à la box et l'autre moitié pour vous parler. Pour éviter cela, utilisez un **répéteur Dual-Band** ou un système Mesh.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Windows cannot connect to this network' after a password change?",
+    "output": "Windows is trying to use the *old* password saved in its memory. Go to Wi-Fi settings, 'Forget' the network, and click it again. It will ask for the password like it's the first time. Type the new one and you're in.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل الواي فاي في 'بلايستيشن 4' بشكل جيد؟",
+    "output": "النسخة القديمة من PS4 تدعم فقط تردد 2.4 جيجا وهو بطيء ومزدحم. أفضل حل هو استخدام **كابل إيثرنت**. إذا لم تستطع، جرب تغيير 'قناة' الواي فاي في المودم إلى قناة أقل ازدحاماً مثل 1 أو 6.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que l'humidité peut ralentir ma fibre ?",
+    "output": "Non. La fibre optique est faite de verre et de plastique, elle est insensible à l'humidité. Cependant, si de l'eau s'infiltre dans le boîtier de connexion (ONT) et touche les circuits électroniques, cela peut causer une panne totale.",
+    "lang": "fr"
+  }
+]

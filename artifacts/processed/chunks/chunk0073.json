@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "انقطع التيار الكهربائي أثناء تحديث نظام المودم والآن الجهاز لا يعمل إطلاقا.",
+    "output": "انقطاع الطاقة أثناء تحديث البرنامج الثابت أو الفيرموير يؤدي إلى تلف النظام التشغيلي للمودم، ويصبح الجهاز في حالة تعليق. ابحث عن زر إعادة الضبط المخفي خلف الجهاز واستخدم دبوسا للضغط عليه لمدة 30 ثانية متواصلة. إذا لم يعود لبرمجته الأصلية، فسيتطلب الجهاز الاستبدال أو تدخل فني متخصص لإعادة برمجته.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon diagnostic de ligne indique une forte attenuation sur le cuivre.",
+    "output": "L attenuation mesure la perte d intensite du signal electrique sur la distance. Plus vous etes eloigne du central telephonique, plus le signal ADSL faiblit. Une forte attenuation reduit drastiquement votre debit maximum. Malheureusement, a part nettoyer les contacts de votre prise murale, seule la fibre optique resout ce probleme lie a la distance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I typed 192.168.1.1 into my browser but the router admin page will not load.",
+    "output": "Your router might use a different default gateway IP address. Open the command prompt on your computer, type ipconfig, and press enter. Look for the Default Gateway line under your active connection. Type that exact number sequence into your web browser address bar to reach the login page.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قنوات الواي فاي مزدحمة جدا في العمارة التي أسكن بها، ماذا أفعل؟",
+    "output": "في المباني المكتظة، تتداخل إشارات التردد 2.4 جيجاهرتز بشدة لأنها تحتوي على ثلاث قنوات غير متداخلة فقط. أفضل حل هو نقل جميع أجهزتك الحديثة إلى تردد 5 جيجاهرتز الذي يحتوي على قنوات واسعة جدا ونادرا ما تتداخل. بالنسبة للأجهزة القديمة، جرب القنوات 1 أو 6 أو 11 يدويا لاختيار الأقل ازدحاما.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le technicien m a dit que le signal optique de la fibre est trop faible.",
+    "output": "Un signal optique faible signifie que la quantite de lumiere laser qui arrive a votre boitier est insuffisante. Cela se produit generalement si le cable a ete trop plie, si une soudure optique dans la rue a ete mal faite, ou si le connecteur est sale. Seul un technicien equipe d un laser-metre peut localiser et reparer la degradation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use powerline adapters on extension leads or multi-plug strips?",
+    "output": "No, it is highly discouraged. Multi-plug strips often contain surge protectors and noise-filtering components. Since powerline adapters rely on high-frequency signals riding along the electrical waves, the surge protector will treat your network data as electrical noise and block it, destroying the connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بحظر جهاز من الواي فاي بالخطأ عن طريق عنوان MAC، كيف أزيل الحظر؟",
+    "output": "لإزالة الحظر، يجب عليك الدخول إلى صفحة إعدادات المودم باستخدام متصفح ويب من جهاز آخر لا يزال متصلا. انتقل إلى قسم الأمان أو التحكم في الوصول أو فلترة عناوين MAC. ابحث عن قائمة الأجهزة المحظورة، وحدد عنوان الجهاز، ثم اضغط على زر الحذف أو السماح واحفظ الإعدادات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon repeteur Wi-Fi cree un reseau nomme EXT, dois-je m y connecter ?",
+    "output": "Oui, les repeteurs basiques creent un sous-reseau. Pour beneficier du signal amplifie, vous devez selectionner manuellement ce reseau avec l extension EXT dans les parametres de votre telephone et taper le meme mot de passe. Si vous ne voulez pas changer manuellement, vous devez investir dans un systeme Mesh sans faille.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the physical difference between RJ11 and RJ45 connectors?",
+    "output": "RJ11 is the smaller plastic connector used for analog telephone lines and old dial-up or ADSL modems. It typically holds 2 to 4 copper wires. RJ45 is the wider standard Ethernet connector used for computer networking and modern routers, housing exactly 8 internal copper wires for high-speed data transmission.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما الفرق بين إعادة تشغيل المودم وإعادة ضبطه على إعدادات المصنع؟",
+    "output": "إعادة التشغيل تعني إيقاف تشغيل الجهاز وتشغيله مجددا لتفريغ الذاكرة المؤقتة وحل الأخطاء البسيطة مع الاحتفاظ بكلمة المرور الخاصة بك. أما إعادة ضبط المصنع، وتتم غالبا عبر ثقب صغير بإبرة، فتمسح جميع بياناتك بالكامل وتعيد الجهاز برمجيا إلى حالته الأولى عند خروجه من العلبة وتحتاج لإعادة برمجته.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Que signifie faire un ping sur l adresse localhost 127.0.0.1 ?",
+    "output": "C est un test de diagnostic interne. Envoyer un ping a 127.0.0.1 demande a votre propre ordinateur de s envoyer un paquet a lui-meme sans passer par le reseau. Si ce test reussit, cela confirme que la carte reseau et le protocole logiciel de votre machine fonctionnent parfaitement. Si ca echoue, le probleme est materiel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My torrent downloads are incredibly slow and trackers say I am firewalled. I checked CGNAT.",
+    "output": "If your ISP uses Carrier-Grade NAT, you share a public IP address with hundreds of neighbors. Because you do not own the direct IP, no external peer-to-peer client can initiate a direct connection to your machine. You must ask your ISP to opt you out of CGNAT or purchase a dedicated static IP to open ports.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My provider sent me a text saying I reached my roaming fair use limit. What happens now?",
+    "output": "A fair use policy prevents excessive data usage while connected to foreign networks. Once you hit this limit, your carrier will usually throttle your internet to a very slow speed, such as 128 Kbps, which is only enough for basic text messages. You can often purchase a booster add-on to restore full 4G or 5G speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يجب أن أقوم بتغيير عرض النطاق الترددي للواي فاي من 20 إلى 40 ميجاهرتز في المودم؟",
+    "output": "تغيير عرض النطاق إلى 40 ميجاهرتز يضاعف السرعة القصوى النظرية لشبكتك، ولكنه يستهلك مساحة أكبر من الترددات اللاسلكية. في المناطق المزدحمة مثل الشقق السكنية، قد يؤدي هذا إلى تداخل شديد مع شبكات الجيران مما يجعل اتصالك غير مستقر. يفضل استخدام 20 ميجاهرتز للتردد 2.4 لضمان الاستقرار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il possible de plier le cable optique transparent pour le cacher le long des plinthes ?",
+    "output": "Il faut etre extremement prudent. La fibre optique contient un fil de verre tres fin. Si vous la pliez a angle droit pour passer un coin de mur, le verre va se fracturer ou le signal lumineux ne pourra plus rebondir correctement a l interieur du cable. Respectez toujours un rayon de courbure doux et arrondi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my IP address change every few weeks without me doing anything?",
+    "output": "Most residential internet service providers use dynamic IP allocation. Because they have fewer public IP addresses than total customers, their automated DHCP servers lease an address to your router for a specific time. When the lease expires or your router restarts, you are randomly assigned a new available address from their pool.",
+    "lang": "en"
+  },
+  {
+    "instruction": "تطبيق المكالمات الصوتية الخاص بي لا يعمل عندما أكون متصلا ببيانات الهاتف المحمول.",
+    "output": "تقوم بعض شركات الاتصالات بحظر منافذ بروتوكول نقل الصوت عبر الإنترنت أو ما يعرف بـ VoIP على شبكات الهاتف المحمول الخاصة بها لأسباب تجارية أو تنظيمية. هذا يمنع تطبيقات مثل سكايب أو واتساب من إجراء مكالمات صوتية. استخدام شبكة واي فاي منزلية أو تطبيق شبكة افتراضية خاصة يمكن أن يتجاوز هذا الحظر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon smartphone affiche l icone 5G UW. Quelle est la difference avec la 5G normale ?",
+    "output": "L icone 5G UW ou Ultra Wideband indique que vous etes connecte a des frequences millimetriques a tres haute bande. Cette technologie offre des vitesses de telechargement gigabit incroyables, mais sa portee est tres courte. Elle ne fonctionne generalement qu en exterieur, sans aucun obstacle entre vous et l antenne relais.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I changed my router security to WPA3, and now my smart thermostat will not connect.",
+    "output": "WPA3 is the newest and most secure Wi-Fi encryption standard. However, many older smart home devices have physical network chips that simply do not understand this new protocol. To fix this, you need to change your router security settings back to the WPA2/WPA3 mixed mode to allow legacy devices to authenticate.",
+    "lang": "en"
+  },
+  {
+    "instruction": "يوجد ضوء أزرق وامض باستمرار على واجهة جهاز المودم الخاص بي.",
+    "output": "في العديد من أجهزة المودم الحديثة، يشير الضوء الأزرق الوامض إلى أن الجهاز يحاول تحديث نظامه التشغيلي تلقائيا عبر الإنترنت، أو أنه في وضع الاقتران للبحث عن أجهزة تقوية شبكة أخرى. يرجى عدم فصل الطاقة عن الجهاز في هذه الحالة. إذا استمر الوميض لأكثر من نصف ساعة، فقد يكون النظام معلقا ويحتاج لإعادة تشغيل يدوية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser mon telephone comme modem via un cable USB au lieu du Wi-Fi ?",
+    "output": "Oui, c est ce qu on appelle le partage de connexion par USB. C est souvent une excellente solution car elle offre une connexion beaucoup plus stable que le point d acces Wi-Fi, reduit la latence pour les jeux, et recharge la batterie de votre smartphone en meme temps grace a l alimentation de l ordinateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do MoCA adapters provide wired internet over television cables?",
+    "output": "MoCA technology utilizes the existing coaxial cables built into your home walls, which are normally used for cable TV. You connect an adapter at the router and another in a different room. It transmits network data at very high frequencies that do not interfere with TV signals, providing gigabit Ethernet speeds without drilling new holes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينقطع الإنترنت الفضائي الخاص بي دائما عندما تمطر بغزارة؟",
+    "output": "تسمى هذه الظاهرة بتلاشي المطر. تعتمد اتصالات الأقمار الصناعية على موجات الراديو عالية التردد التي يجب أن تنتقل من الفضاء إلى طبق الاستقبال الخاص بك. قطرات الماء الكثيفة في السحب والعواصف المطيرة تمتص هذه الإشارات اللاسلكية وتشتتها، مما يؤدي إلى ضعف الإشارة أو انقطاع الخدمة تماما حتى يصفو الجو.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Que se passe-t-il si je place l adresse IP de mon ordinateur dans la zone DMZ du routeur ?",
+    "output": "La zone demilitarisee ou DMZ expose completement l adresse IP ciblee a internet, en contournant totalement le pare-feu du routeur. Cela resout tous les problemes de ports bloques pour les jeux, mais c est extremement dangereux pour un ordinateur personnel car il devient immediatement vulnerable a toutes les attaques automatiques du web.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I connected an old router to my main network and now none of my devices can access the internet.",
+    "output": "You likely created a rogue DHCP server issue. Both your main router and the old router are actively trying to assign local IP addresses to your devices. This creates mass confusion on the network. You must disable the DHCP server setting on the old router so it acts purely as a dumb network switch.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقسم رسالتي النصية الطويلة إلى عدة رسائل وتكلفني رصيدا إضافيا؟",
+    "output": "الحد الأقصى القياسي لرسالة SMS واحدة هو 160 حرفا باللغة الإنجليزية، و 70 حرفا فقط للغات التي تستخدم ترميزا خاصا مثل اللغة العربية. عندما تتجاوز هذا الحد، يقوم هاتفك تلقائيا بتقسيم النص إلى أجزاء متعددة ليتوافق مع نظام شبكة الاتصالات القديم، وتقوم الشركة بخصم تكلفة كل جزء كرسالة منفصلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu est-ce que l isolation du point d acces ou AP Isolation sur mon reseau invite ?",
+    "output": "L isolation du point d acces est une fonction de securite qui empeche les appareils connectes au meme reseau Wi-Fi de communiquer entre eux. Si un invite se connecte, il aura acces a internet, mais il ne pourra pas voir votre imprimante en reseau, vos dossiers partages ou envoyer des fichiers aux autres telephones connectes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between high latency and packet loss in gaming?",
+    "output": "High latency simply means data is taking a long time to travel back and forth, resulting in delayed actions. Packet loss means some data completely fails to reach the server and disappears. Packet loss is much worse, causing characters to teleport erratically or your inputs to be completely ignored by the game.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تركيب بطارية احتياطية لصندوق الألياف الضوئية ليعمل أثناء انقطاع الكهرباء؟",
+    "output": "نعم، العديد من صناديق الألياف الضوئية أو ONT تدعم تركيب بطاريات طوارئ صغيرة، أو يمكنك استخدام جهاز تزويد طاقة غير منقطع UPS. نظرا لأن شبكة الألياف لا تتطلب طاقة في الشارع مثل الشبكات النحاسية، فإن إبقاء الصندوق والمودم الخاص بك قيد التشغيل سيضمن استمرار عمل الإنترنت والهاتف الأرضي حتى عند انقطاع الكهرباء عن منزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon FAI a active l entrelacement ou Interleaving sur ma ligne DSL, qu est-ce que c est ?",
+    "output": "L entrelacement est une technique de correction d erreurs utilisee sur les vieilles lignes en cuivre instables. Le materiel melange l ordre des paquets de donnees pour eviter qu une perturbation electrique soudaine ne detruise un bloc entier. Cela rend la connexion beaucoup plus stable et evite les deconnexions, mais cela augmente legerement votre ping.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Latency' vs 'Jitter'?",
+    "output": "**Latency** is the delay (ex: 50ms). **Jitter** is the *variation* in that delay. If your ping goes 50, 100, 40, 200, that’s high jitter. For a video call, high jitter is worse than high latency because it makes the audio chop and 'robotic'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني لمبة 'PON' الخضراء في مودم الألياف؟",
+    "output": "تعني **Passive Optical Network**. إذا كانت خضراء ثابتة، فالمودم متصل بنجاح مع السنترال والإشارة ممتازة. إذا كانت تومض، فهو يحاول الاتصال. إذا كانت منطفئة ومعها لمبة LOS حمراء، فالكابل مقطوع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles Ethernet plats sont-ils déconseillés ?",
+    "output": "Ils sont jolis et passent sous les tapis, mais ils n'ont pas de blindage (torsade) interne efficace. Ils sont beaucoup plus sensibles aux interférences électriques que les câbles ronds. Pour du gaming sérieux en 2026, restez sur du **Cat6 rond** classique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DFS Channels' in 5GHz Wi-Fi?",
+    "output": "DFS channels are 'extra' Wi-Fi lanes also used by weather radars. If your router detects a radar, it must jump to a different channel instantly. This is why your 5GHz might disappear for 60 seconds occasionally—it’s just avoiding a collision with a radar!",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حظر المواقع الإباحية من المودم نهائياً؟",
+    "output": "أسهل طريقة في 2026 هي تغيير الـ DNS في إعدادات المودم إلى **OpenDNS Family Shield** (عناوين: `208.67.222.123` و `208.67.220.123`). سيقوم المودم بحجب هذه المواقع تلقائياً عن كل الهواتف والحواسيب في المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Keystone Jack' ?",
+    "output": "C'est la petite prise femelle que l'on installe dans les murs. Au lieu de faire sortir un câble moche du mur, vous clipsez un Keystone. En 2026, c'est indispensable pour une maison moderne à Alger : propre, pro, et facile à remplacer si le port s'abîme.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Preamble Puncturing'?",
+    "output": "Normally, if a part of a 160MHz channel has interference, you lose the whole channel. Preamble Puncturing allows Wi-Fi 7 to 'cut out' the noisy part and use the rest. It's like driving around a single pothole instead of closing the entire highway. A 2026 innovation.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينصح بإطفاء المودم عند حدوث عاصفة رعدية؟",
+    "output": "لأن الصواعق قد تضرب أسلاك الهاتف أو الكهرباء في الشارع، وتنتقل هذه الشحنة العالية عبر الكابلات لتصل للمودم وتحرق دوائره الإلكترونية. الألياف البصرية (الفايبر) أكثر أماناً لأنها زجاج ولا تنقل الكهرباء، لكن 'شاحن المودم' يبقى معرضاً للخطر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un routeur 4G comme répéteur Wi-Fi ?",
+    "output": "La plupart des routeurs 4G ne peuvent pas 'répéter' un signal. Cependant, en 2026, certains modèles haut de gamme ont un mode 'Bridge' ou 'WISP' qui permet de capter un Wi-Fi et de le repartager. Vérifiez bien la notice avant de tenter le coup !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Half-Duplex' vs 'Full-Duplex'?",
+    "output": "**Half-Duplex** is like a walkie-talkie (one speaks at a time). Old Wi-Fi works like this. **Full-Duplex** is like a phone call (both speak simultaneously). Ethernet is full-duplex, which is why it always feels faster and more 'responsive' than Wi-Fi.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'Idoom Fiber' و 'Idoom ADSL' باختصار؟",
+    "output": "الـ ADSL هو تكنولوجيا قديمة عبر أسلاك النحاس (تتأثر بالمطر والمسافة)، وسرعتها محدودة بـ 20 ميغا. الـ Fiber هو ضوء عبر الزجاج، سريع جداً (يصل لـ 1 جيجا)، لا يتأثر بالعوامل الجوية، والبينغ فيه منخفض جداً للألعاب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment réinitialiser son mot de passe 'admin' de box ?",
+    "output": "Si vous l'avez oublié, il n'y a qu'une solution : le **Reset physique**. Appuyez avec un trombone dans le petit trou à l'arrière pendant 10 secondes. Attention : cela effacera aussi vos identifiants de connexion Idoom, vous devrez donc re-paramétrer la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Beamforming' and do I need to enable it?",
+    "output": "Beamforming allows the router to focus the Wi-Fi signal directly toward your phone instead of broadcasting it in a wide circle. You should definitely keep it **ON**. In 2026, it significantly improves signal strength for devices that are far from the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يختفي الواي فاي عند تشغيل 'الميكروويف'؟",
+    "output": "الميكروويف يعمل بتردد 2.45GHz، وهو نفس تردد الواي فاي القديم. إذا كان هناك تسريب بسيط في الميكروويف، فإنه 'يشوش' على الإشارة تماماً. الحل؟ انتقل لتردد **5GHz** في هاتفك ومودمك، فهو محصن ضد أجهزة المطبخ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Patch Panel' ?",
+    "output": "C'est un tableau de bord où arrivent tous les câbles Ethernet de la maison. Au lieu d'avoir des fils qui pendent partout, tout est centralisé et étiqueté. En 2026, c'est la base d'une installation 'Smart Home' propre et évolutive.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SSID Stealth'?",
+    "output": "It’s hiding your Wi-Fi name. While it keeps casual people away, it can actually make your network *less* stable because your laptop has to constantly scan for it. In 2026, a strong password is 100x more effective than hiding your SSID.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني جعل 'البلايستيشن' يحمل الألعاب بسرعة أكبر؟",
+    "output": "1. استخدم كابل إيثرنت (لا تستخدم الواي فاي للأحجام الكبيرة). 2. ضع الجهاز في 'Rest Mode'؛ نظام سوني يعطي أولوية أكبر للتحميل في هذا الوضع. 3. غير الـ DNS في الإعدادات إلى `1.1.1.1` و `1.0.0.1` التابعين لشركة Cloudflare.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma télé connectée ne voit pas mon réseau 5GHz ?",
+    "output": "Certaines Smart TV bon marché ne possèdent qu'une puce Wi-Fi 2.4GHz pour économiser des coûts. Si votre télé est de 2026, vérifiez si vous n'avez pas désactivé la bande 5GHz dans les réglages du routeur ou si le canal utilisé n'est pas trop élevé pour la télé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'PoE' (Power over Ethernet)?",
+    "output": "PoE allows you to send electricity through the same Ethernet cable that carries data. In 2026, this is how pro security cameras and Wi-Fi access points are powered—no more needing a power outlet near every single device!",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Upstream' ولماذا هو ضعيف في الجزائر؟",
+    "output": "الـ Upstream (أو الرفع) هو سرعة إرسال الملفات من جهازك للإنترنت. في أغلب اشتراكات العالم، يكون الرفع أقل من التحميل (Asymmetric) لأن المستخدم العادي يحمل أكثر مما يرفع. في 2026، بدأت الألياف في توفير سرعات رفع محترمة لتناسب صناع المحتوى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce dangereux d'habiter à côté d'une antenne relais ?",
+    "output": "Selon les normes scientifiques de 2026, non. Les ondes radio sont 'non-ionisantes'. Vous recevez beaucoup plus d'ondes de votre propre smartphone (collé à votre oreille) que d'une antenne située à 50 mètres de chez vous. Pas de panique !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic DNS' (DDNS)?",
+    "output": "Since your home IP address changes every time you restart the router, DDNS gives you a permanent address (like `myhouse.hopto.org`). This is essential in 2026 if you want to access your home PC or cameras from your phone while you're outside.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أجعل الإنترنت 'أسرع' دون دفع المزيد؟",
+    "output": "1. غير مكان المودم لوسط المنزل وفي مكان مرتفع. 2. استخدم كابل إيثرنت للحاسوب والألعاب. 3. عطل الواي فاي في الأجهزة التي لا تستخدمها. 4. غير الـ DNS لـ **1.1.1.1**. هذه الخطوات قد تزيد سرعتك 'الملموسة' بنسبة 30% مجاناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Router Hack' ?",
+    "output": "Ce n'est pas forcément illégal. Cela désigne souvent l'installation d'un firmware alternatif comme **OpenWRT**. En 2026, cela permet de débloquer des fonctionnalités professionnelles sur un routeur grand public : meilleur contrôle parental, VPN intégré, et gestion du trafic ultra-précise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MU-MIMO'?",
+    "output": "It stands for Multiple User, Multiple Input, Multiple Output. It allows your router to talk to multiple devices **at the exact same time**. Without it, your router is like a waiter serving one table at a time. With MU-MIMO, the waiter can serve 4 tables at once.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني ويندوز 'إعادة ضبط إعدادات الشبكة'؟",
+    "output": "يحدث هذا عندما تتراكم 'أخطاء' في ملفات تعريف الشبكة أو عند حدوث تعارض في العناوين (IP Conflict). إعادة الضبط في 2026 تمسح كل الإعدادات وتعيدها لحالتها الأصلية، وهي الحل الأخير قبل أن تقرر فورمات الجهاز بسبب مشكلة إنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment limiter la bande passante d'un invité ?",
+    "output": "Cherchez l'option **Bandwidth Control** ou **QoS** dans votre routeur. Vous pouvez limiter la vitesse de la 'Guest Network' à 5 Mbps par exemple. Comme ça, vos invités peuvent consulter Facebook sans ralentir votre partie de Call of Duty en 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPS' and why should I disable it?",
+    "output": "WPS (Wi-Fi Protected Setup) lets you connect by pressing a button. However, it has a massive security flaw in its PIN system. In 2026, a hacker can crack your Wi-Fi in hours if WPS is ON. Disable it and use a QR code to share your Wi-Fi instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi les adresses IP commencent par 192.168 ?",
+    "output": "Ce sont des adresses réservées aux réseaux **privés**. Elles ne sont pas 'routables' sur l'internet public. C'est comme le numéro de votre chambre d'hôtel : tout le monde sait que vous êtes à l'hôtel (IP publique), mais seul l'hôtel sait dans quelle chambre (IP privée) vous êtes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Baud Rate' vs 'Bitrate'?",
+    "output": "Baud rate measures how many 'symbols' are sent per second, while Bitrate measures how many 'bits' (0s and 1s) are sent. In 2026 fiber optics, one symbol can carry many bits, so Bitrate is usually much higher than Baud rate. Bitrate is what determines your download speed.",
+    "lang": "en"
+  }
+]

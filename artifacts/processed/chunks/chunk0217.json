@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف تفرق بين كيبل الـ 'Cat6' والـ 'Cat6a' عند الشراء؟",
+    "output": "كيبل Cat6a (Augmented) يدعم سرعات 10Gbps لمسافات تصل إلى 100 متر، بينما Cat6 يدعمها حتى 55 متراً فقط. فيزيائياً، يكون Cat6a أكثر سمكاً بسبب العزل الإضافي، وغالباً ما تجد كلمة 'Cat6a' مطبوعة بوضوح على غلاف الكيبل الخارجي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une 'DMZ' (Zone Démilitarisée) dans un réseau d'entreprise ?",
+    "output": "Une DMZ est un sous-réseau isolé qui contient les services exposés à l'extérieur (serveurs web, mail). Elle agit comme une zone tampon : si un serveur dans la DMZ est compromis, l'attaquant n'a toujours pas un accès direct au réseau interne privé de l'entreprise, protégé par un second pare-feu.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is '802.11ax' and why is it marketed as Wi-Fi 6?",
+    "output": "802.11ax is the technical IEEE standard for Wi-Fi 6. It focuses on high-efficiency, using technologies like OFDMA to allow a single transmission to carry data for multiple devices at once. This solves the problem of 'network congestion' in environments with many connected gadgets, like smart homes or stadiums.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي وظيفة بروتوكول 'ICMP' وفيمَ يستخدم؟",
+    "output": "بروتوكول ICMP لا يستخدم لنقل البيانات، بل لإرسال رسائل 'التحكم' والأخطاء بين أجهزة الشبكة. أشهر استخداماته هي أدوات التشخيص مثل Ping (للتأكد من اتصال الجهاز) و Traceroute (لتتبع المسار الذي تسلكه البيانات ومعرفة مكان العطل).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne le 'Port Mirroring' (SPAN) sur un switch ?",
+    "output": "Le Port Mirroring copie tout le trafic d'un port spécifique (ou d'un VLAN) et l'envoie vers un autre port où est connecté un outil d'analyse (comme Wireshark). C'est essentiel pour le dépannage réseau et la détection d'intrusions sans interrompre le flux de données original.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'STP Root Bridge' and how is it elected?",
+    "output": "The Root Bridge is the central reference point for the Spanning Tree Protocol in a switched network. It is elected based on the lowest 'Bridge ID' (Priority + MAC address). All other switches then calculate the shortest, loop-free path back to this Root Bridge to ensure network stability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How can I integrate a 'Where is my order?' tracking feature into my support bot?",
+    "output": "You should use an API integration between your support system and your logistics provider (like FedEx or DHL). When a user provides an order ID, the bot fetches the 'Last Known Status' and 'Estimated Delivery Date' via a webhook. This reduces support tickets by providing instant self-service answers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أصيغ ردًا احترافيًا لعميل واجه 'خللًا تقنيًا' (Bug) في التطبيق؟",
+    "output": "اعتذر بصدق أولاً، ثم اطلب منه تزويدك بـ 'خطوات إعادة إنتاج الخلل' ونوع الجهاز المستخدم. أخبره أنك قمت برفع تذكرة للفريق التقني (Dev Team) ووعده بتحديث بمجرد حل المشكلة لضمان شعوره بالاهتمام.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment gérer un client qui signale un 'Bug' critique empêchant le paiement ?",
+    "output": "Priorisez immédiatement le ticket en 'Urgent'. Demandez au client une capture d'écran de l'erreur. En parallèle, vérifiez les 'Logs' du serveur de paiement. Communiquez au client que le problème est identifié et donnez-lui une alternative (ex: PayPal au lieu de CB) si possible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Tiered Support' model for handling technical bugs?",
+    "output": "It is a structure where Level 1 (L1) handles basic troubleshooting and order status. If a complex bug is found, it is 'Escalated' to L2 (Technical Support) or L3 (Developers). This ensures that developers aren't distracted by simple questions while experts handle deep technical issues.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد ربط 'حالة الطلب' بقاعدة بيانات المتجر، ما هي الخطوات؟",
+    "output": "تحتاج إلى استخدام مفتاح API لربط نظام الدعم بـ (Shopify أو WooCommerce). يتم إعداد 'Trigger' يستعلم عن حالة الطلب باستخدام البريد الإلكتروني للعميل، ثم يعيد النتيجة (تم الشحن، قيد المعالجة، أو تم التوصيل) تلقائيًا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un 'SLA' (Service Level Agreement) dans le support client ?",
+    "output": "Le SLA est un engagement sur le temps de réponse. Par exemple, un SLA de 4 heures pour les bugs critiques. Cela permet de mesurer la performance de l'équipe support et de garantir aux clients que leurs problèmes techniques ne resteront pas sans réponse indéfiniment.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I implement an 'Order Lookup' widget on a support portal?",
+    "output": "Embed a simple form that takes 'Order Number' and 'Billing Email'. On submission, the backend queries the database and returns a tracking URL. Make sure to include a 'Contact Agent' button if the order status shows as 'Returned' or 'Lost' to prevent frustration.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'Bug Report' و 'Feature Request' في دعم العملاء؟",
+    "output": "تقرير الخلل (Bug) هو إبلاغ عن ميزة موجودة لا تعمل كما هو متوقع. أما طلب ميزة (Feature Request) فهو اقتراح لإضافة شيء جديد. من المهم فصلهما في نظام التذاكر لأن الخلل يحتاج إصلاحاً فورياً بينما الاقتراح يذهب لفريق تطوير المنتجات للدراسة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment automatiser les réponses pour 'Colis non reçu' ?",
+    "output": "Utilisez un arbre décisionnel : Si le statut est 'Livré' mais le client nie, déclenchez une procédure de preuve de livraison (POD). Si le statut est 'En transit' depuis trop longtemps, envoyez automatiquement un lien de réclamation au transporteur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is 'Context Sharing' important when a bug ticket moves from Support to Engineering?",
+    "output": "It prevents the developer from asking the customer the same questions again. A good handoff includes: Browser version, exact error message, time of occurrence, and a 'Session Recording' (like LogRocket or Hotjar) so the dev can see exactly what went wrong.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I found a bug where the 'Add to Cart' button disappears on mobile. How should I report this to the tech team?",
+    "output": "A high-quality bug report should include: 1. A descriptive title. 2. Environment details (OS, Browser version, Device model). 3. Actual vs. Expected behavior. 4. Visual proof (Screenshots or Screen Recordings). 5. Exact steps to reproduce. This allows developers to fix the issue without asking follow-up questions.",
+    "lang": "en"
+  },
+  {
+    "instruction": "عميل يسأل: 'لماذا حالة طلبي لا تزال قيد المعالجة منذ 3 أيام؟' كيف أرد؟",
+    "output": "تحقق أولاً من مخزون المنتج أو إذا كان هناك ضغط في الشحن. الرد المثالي: 'نعتذر عن التأخير، واجهنا ضغطاً غير متوقع في الطلبات. تم تجهيز طلبك وسيتم تسليمه لشركة الشحن خلال 24 ساعة، وسنرسل لك رابط التتبع فور صدوره'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment intégrer un système de 'Self-Service' pour réduire les appels au support ?",
+    "output": "Mettez en place une base de connaissances (FAQ) dynamique et un chatbot capable de répondre aux questions récurrentes comme 'Où est ma commande ?' ou 'Comment réinitialiser mon mot de passe ?'. Si l'utilisateur ne trouve pas de réponse, proposez alors une escalade vers un agent humain.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Sentiment Analysis' in customer support software?",
+    "output": "It is an AI-driven feature that scans incoming tickets for emotional cues (angry, frustrated, happy). This allows the system to automatically prioritize 'angry' customers or those mentioning 'refund' or 'legal', ensuring high-risk issues are handled before they escalate further.",
+    "lang": "en"
+  },
+  {
+    "instruction": "واجهت مشكلة (Bug) في كود الخصم، العميل يقول إنه لا يعمل رغم استيفاء الشروط.",
+    "output": "تحقق من 'تاريخ انتهاء الكود' ومن 'الحد الأدنى للطلب'. إذا كان كل شيء صحيحاً، اطلب من العميل تجربة الكود في متصفح خفي (Incognito)؛ إذا استمرت المشكلة، قم بتصعيد التذكرة للفريق التقني مع إرفاق الكود والحساب المتأثر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un 'Webhook' et comment l'utiliser pour notifier un client de sa livraison ?",
+    "output": "Un Webhook est une notification automatique envoyée d'un système à un autre lorsqu'un événement se produit. Dès que le transporteur scanne le colis comme 'Livré', son système envoie un Webhook à votre plateforme de support, qui déclenche alors l'envoi immédiat d'un email ou SMS de confirmation au client.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I handle a bug that only occurs during 'Peak Traffic' (Race Condition)?",
+    "output": "These are tricky because they aren't easily reproducible in a testing environment. You need to collect server logs from the exact time the customer reported the issue. Look for database deadlocks or high CPU usage spikes. Implement 'Throttling' or 'Queuing' to manage the load and prevent the system from crashing during sales.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة الـ 'Live Tracking' وكيف تختلف عن التتبع التقليدي؟",
+    "output": "التتبع التقليدي يخبرك بالمدينة التي يتواجد بها الطرد. أما الـ Live Tracking فيعرض موقع مندوب التوصيل على الخارطة في الوقت الفعلي. يتطلب هذا ربط تطبيق المندوب بنظام الدعم الخاص بك عبر نظام GPS لتوفير تجربة عملاء شفافة وفعالة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment expliquer à un client que son colis est 'perdu' sans le mettre en colère ?",
+    "output": "Soyez transparent et proactif. Au lieu d'attendre qu'il appelle, contactez-le dès que le transporteur confirme la perte. Proposez immédiatement deux options : un remboursement intégral ou l'envoi d'un nouveau colis avec une livraison express offerte pour compenser le désagrément.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What are 'Regression Tests' and why are they needed after fixing a bug?",
+    "output": "Regression testing ensures that a recent code fix or update hasn't accidentally broken existing features. For example, if you fix the 'Where is my order?' button, you must run regression tests to make sure the 'Checkout' button still works perfectly fine. Automation is key here.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm receiving a '404 Error' on my order tracking page. Is the system down?",
+    "output": "A 404 error usually means the specific URL doesn't exist. This could be a bug in the link generated in your email or the order hasn't been synced to the tracking database yet. Try clearing your browser cache or manually entering the order ID on the main tracking page. If it persists, it's a 'Broken Link' bug that needs to be reported.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تحويل محادثة من 'البوت' إلى 'موظف بشري' تلقائياً؟",
+    "output": "يتم ذلك عبر إعداد 'قواعد التصعيد' (Escalation Rules). يمكنك ضبط البوت ليقوم بتحويل المحادثة فوراً إذا كتب العميل كلمات مثل 'تحدث مع موظف' أو 'مشكلة في الدفع'، أو إذا فشل البوت في فهم سؤال العميل مرتين متتاليتين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Un client se plaint que son colis est marqué 'Livré' mais il n'a rien reçu. Que faire ?",
+    "output": "C'est un cas de 'Livraison contestée'. Demandez au transporteur la preuve de livraison (signature ou photo). Si la photo montre un endroit inconnu, déclenchez une enquête interne. En attendant, rassurez le client en lui disant que vous traitez le litige avec le prestataire logistique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'API Rate Limiting' and how does it affect order tracking?",
+    "output": "Rate limiting is a security measure that limits how many requests can be made to a server in a certain time. If your support bot queries the logistics API too many times per second, the API might temporarily block requests, causing the 'Where is my order?' feature to fail for some users.",
+    "lang": "en"
+  }
+]

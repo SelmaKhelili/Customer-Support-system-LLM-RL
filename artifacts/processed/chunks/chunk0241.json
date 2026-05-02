@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "هل يمكنني ربط 'كاميرات المراقبة' مباشرة بشريحة 4G بدون مودم؟",
+    "output": "نعم، إذا كانت الكاميرا تدعم منفذ SIM (4G Camera). ستحتاج فقط لضبط إعدادات APN على 'internet.telecom' داخل تطبيق الكاميرا لتبدأ بالبث المباشر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I forgot the password for my secondary 'Family' email account. How to reset it?",
+    "output": "The primary account holder can reset passwords for all linked family emails via the 'Account Management' portal. Just go to 'Family Subscriptions' and click 'Reset Password' next to the sub-account.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi mon crédit bonus a-t-il expiré alors que je n'ai pas utilisé toute la data ?",
+    "output": "Le crédit bonus a souvent une validité plus courte que le crédit principal (généralement 7 ou 15 jours). Une fois la date dépassée, le bonus est supprimé même s'il reste du volume.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble Ethernet de 50 mètres sans perdre de vitesse ?",
+    "output": "Oui, les câbles Ethernet (Cat5e ou Cat6) supportent jusqu'à 100 mètres sans dégradation du signal. C'est une excellente solution pour connecter des pièces éloignées sans perte de débit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي ميزة 'التجوال الوطني' (National Roaming) وهل تكلف مبالغ إضافية؟",
+    "output": "التجوال الوطني يسمح لك باستخدام أبراج شبكات أخرى في المناطق التي لا نغطيها. هذه الخدمة مجانية تماماً وتتم تلقائياً لضمان بقائك متصلاً في كل مكان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My router is blinking red on the 'LOS' light. I checked the cable and it looks fine.",
+    "output": "A red LOS (Loss of Signal) light usually means a break in the fiber optic line somewhere outside your home. Please call 121; a technician needs to check the signal at the distribution point.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment configurer mon adresse mail professionnelle sur un iPhone (Mail app) ?",
+    "output": "Allez dans Réglages > Mail > Comptes > Ajouter. Choisissez 'Autre', entrez vos identifiants, puis utilisez imap.telecom.dz (993) et smtp.telecom.dz (465) avec SSL activé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل توفرون خدمة 'الإنترنت المخصص' (Dedicated Internet Access) للشركات الكبرى؟",
+    "output": "نعم، نوفر خدمة DIA بسرعات تصل لـ 10 جيجابت مع ضمان توفر الخدمة بنسبة 99.9% ودعم فني مخصص على مدار الساعة. يرجى التواصل مع فريق مبيعات المؤسسات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I block 'Adult Content' on my home network without installing software on every device?",
+    "output": "You can change your router's DNS to a filtering service like OpenDNS (208.67.222.123). This will block adult sites for every device connected to your Wi-Fi automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je suspendre ma ligne mobile temporairement pendant que je suis en voyage ?",
+    "output": "Oui, vous pouvez demander une 'Suspension Volontaire' en agence. Cela coûte 200 DA par mois et permet de conserver votre numéro et vos avantages jusqu'à votre retour.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل مفتاح الـ 4G في الطابق العلوي من منزلي؟",
+    "output": "قد تكون الأسقف الخرسانية تمنع وصول الإشارة. حاول وضع المفتاح بالقرب من النافذة في الطابق العلوي، أو استخدم 'راوتر 4G' بمقويات إشارة خارجية لتحسين الاستقبال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use my smartphone as a 'Wi-Fi Extender' for my PC?",
+    "output": "Not exactly an extender, but you can use 'Wi-Fi Tethering'. Connect your phone to the main Wi-Fi, then share it with your PC via USB cable. This is called 'USB Tethering'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est piraté par le biais de la fonction 'Remote Management' ?",
+    "output": "Si vous n'avez pas besoin d'accéder à votre routeur depuis l'extérieur, désactivez 'Remote Management' dans les paramètres de sécurité. C'est une porte d'entrée courante pour les hackers.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية دفع فاتورتي عبر تطبيق 'بريدي موب'.",
+    "output": "افتح تطبيق 'بريدي موب'، اختر 'Paiements'، ثم اختر 'اتصالات الجزائر'. أدخل رقم الهاتف أو رقم العقد والمبلغ، ثم أكد العملية برمز الـ OTP الذي سيصلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What happens if I enter the wrong PUK code 10 times?",
+    "output": "If you fail the PUK entry 10 times, the SIM card becomes permanently 'killed' for security reasons. You will need to visit a branch to get a replacement SIM card with the same number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser mon forfait internet mobile pour jouer en ligne (Gaming) ?",
+    "output": "Oui, mais le ping peut être instable par rapport à la Fibre. Veillez à avoir une bonne réception (4G+) pour éviter les déconnexions en pleine partie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني الحصول على 'رصيد طوارئ' عندما ينتهي رصيدي في منتصف الليل؟",
+    "output": "اطلب الكود *150# لاستخدام خدمة 'سلفني'. سنمنحك رصيداً بقيمة 50 دج أو باقة إنترنت صغيرة صالحة لـ 24 ساعة، ويتم خصمها عند شحنك القادم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I update the 'Firmware' of my provided Huawei modem?",
+    "output": "Our modems update automatically overnight. If you want to force an update, go to 'System Tools' > 'Software Update' in the modem interface and click 'Check for Updates'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je avoir une facture détaillée de mes appels vers l'étranger ?",
+    "output": "Oui, l'historique détaillé des appels est disponible dans votre espace client en ligne. Vous pouvez voir l'heure, la durée et le coût de chaque appel international passé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر سرعة الإنترنت 1 ميجابت فقط رغم أنني مشترك في باقة 20 ميجابت؟",
+    "output": "قد تكون قد استهلكت كامل 'حجم البيانات العادل' (Fair Usage Policy). تحقق من حجم استهلاكك لهذا الشهر؛ إذا انتهى الحجم، تنخفض السرعة تلقائياً حتى بداية الشهر القادم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I request a 'Paperless Bill' to get a discount on my monthly subscription?",
+    "output": "While we don't offer a direct discount for paperless billing, it helps you avoid the 100 DA 'Invoice Delivery Fee' that applies to physical mail delivery.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment configurer le 'Port Triggering' pour une application de visioconférence ?",
+    "output": "Dans l'onglet 'Forwarding' > 'Port Triggering', entrez les ports utilisés par l'application (ex: 5060 for SIP). Cela ouvre les ports dynamiquement uniquement quand l'application est active.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تحويل شريحتي من 'مسبقة الدفع' إلى 'فاتورة شهرية' (Postpaid). ما هي المزايا؟",
+    "output": "المزايا تشمل مكالمات غير محدودة، إنترنت أكبر، وإمكانية دفع الفاتورة في نهاية الشهر. يتطلب الأمر زيارة الوكالة وتوقيع عقد جديد مع تقديم صك مشطوب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm moving to a new apartment. Can I take my Fiber modem with me?",
+    "output": "The physical modem can be moved, but you must request a 'Relocation' service so we can link your account to the fiber port in your new building. Do not just plug it in.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quels sont les documents nécessaires pour un abonnement Internet pour un étranger ?",
+    "output": "Un étranger doit fournir une copie de son passeport, une attestation de résidence en Algérie, et une caution de garantie s'il choisit un forfait Postpaid.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يتم رفض عملية الدفع ببطاقة 'الذهبية' في موقعكم أحياناً؟",
+    "output": "تأكد من أن رصيدك كافٍ، ومن أن خدمة 'الدفع الإلكتروني' مفعلة في بطاقتك. إذا استمرت المشكلة، فقد يكون هناك صيانة دورية في بوابة الدفع الخاصة ببريد الجزائر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I disable 'Background Data' for your app to save battery?",
+    "output": "Go to your Phone Settings > Apps > [Our App Name] > Data Usage. Toggle off 'Background Data'. Note that you won't receive bill alerts in real-time if you do this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que la Fibre Optique résiste aux coupures d'électricité du quartier ?",
+    "output": "La Fibre elle-même ne conduit pas d'électricité, mais votre modem a besoin de courant. Si vous utilisez un UPS (onduleur) pour votre modem, internet fonctionnera même pendant la coupure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة إذا كان هاتفي مسروقاً (عن طريق الرقم التسلسلي IMEI)؟",
+    "output": "يمكنك التحقق من موقع 'IMEI.info'. إذا كان الهاتف مسجلاً في القائمة السوداء الدولية، فسيظهر لك ذلك. نحن لا نوفر قاعدة بيانات عامة للهواتف المسروقة محلياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Voicemail-to-Email' service for my business line?",
+    "output": "Yes, this feature is available for our 'Business Cloud PBX' customers. Every time you receive a voicemail, a WAV file will be sent directly to your registered email address.",
+    "lang": "en"
+  }
+]

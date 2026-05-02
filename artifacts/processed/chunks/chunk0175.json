@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Les MMS ne s'envoient pas, mais les SMS fonctionnent.",
+    "output": "Vérifiez que vos données mobiles sont activées, car les MMS nécessitent internet. Ensuite, vérifiez dans vos paramètres de réseau mobile que l'APN pour les MMS est bien configuré.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment bloquer un numéro qui me harcèle ?",
+    "output": "Vous pouvez le bloquer depuis l'historique d'appels de votre smartphone. Je peux également l'ajouter à la liste noire de votre ligne directement depuis nos serveurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai effacé un message vocal important, puis-je le récupérer ?",
+    "output": "Malheureusement, une fois qu'un message vocal est supprimé de la messagerie et que vous avez raccroché, il est définitivement effacé de nos serveurs par mesure de confidentialité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le partage de connexion ne fonctionne pas sur mon PC.",
+    "output": "Vérifiez que votre PC n'est pas configuré en 'Connexion limitée'. Sinon, désactivez puis réactivez le point d'accès sur votre téléphone en changeant temporairement le mot de passe Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "La batterie de mon nouveau smartphone se vide très vite.",
+    "output": "Les premiers jours, le téléphone télécharge des mises à jour en arrière-plan. Si cela persiste, vérifiez dans les paramètres de batterie quelles applications consomment le plus d'énergie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je ne reçois pas les SMS d'authentification de ma banque.",
+    "output": "Il s'agit souvent d'un blocage des SMS courts. J'ai désactivé le filtre anti-spam sur votre ligne. Attendez 5 minutes, redémarrez votre mobile et réessayez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment mettre en place le prélèvement automatique ?",
+    "output": "Rendez-vous sur votre Espace Client, rubrique 'Factures et Paiements', puis 'Modifier le mode de paiement'. Renseignez votre IBAN et validez l'autorisation de prélèvement SEPA par SMS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je ne comprends pas les frais de hors-forfait sur ma facture.",
+    "output": "Ces 15€ de hors-forfait correspondent à des appels vers des numéros spéciaux (commençant par 08) effectués le mois dernier. Voulez-vous que j'active le blocage des numéros surtaxés ?",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je changer la date de mon prélèvement au 10 du mois ?",
+    "output": "Oui, nous proposons le choix de la date de prélèvement (le 5, le 10 ou le 15). Je modifie cela pour vous, ce sera effectif dès votre prochaine facture mensuelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma facture a augmenté sans raison ce mois-ci.",
+    "output": "La remise promotionnelle de 10€ dont vous bénéficiiez la première année s'est terminée ce mois-ci, ce qui explique l'augmentation. Souhaitez-vous que nous regardions les offres actuelles ?",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment payer ma facture en retard pour éviter la coupure ?",
+    "output": "Vous pouvez payer immédiatement par carte bancaire en appelant le serveur vocal interactif au 740, ou directement via l'application mobile. Votre ligne sera maintenue active.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Les frais de résiliation de mon ancien opérateur me seront-ils remboursés ?",
+    "output": "Absolument. Remplissez le formulaire de remboursement en ligne et joignez la dernière facture de votre ancien opérateur. Le remboursement jusqu'à 100€ se fera sur votre 3ème facture.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai besoin d'une facture acquittée pour mon entreprise.",
+    "output": "Toutes vos factures au format PDF dans votre espace client ont valeur de facture acquittée une fois le prélèvement passé. Vous pouvez les télécharger et les imprimer pour votre comptabilité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Que se passe-t-il si mon prélèvement est rejeté ?",
+    "output": "En cas de rejet bancaire, des frais de 10€ peuvent être appliqués. Vous recevrez un SMS vous invitant à régulariser la situation par carte bancaire sous 7 jours avant restriction de ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux arrêter de recevoir mes factures par courrier.",
+    "output": "C'est un geste écologique ! Je vous passe en facturation électronique. Vous recevrez désormais un email chaque mois lorsque votre nouvelle facture sera disponible dans votre espace en ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Avez-vous une aide pour les foyers à faibles revenus ?",
+    "output": "Oui, si vous bénéficiez du RSA ou d'autres aides sociales, vous êtes éligible au tarif social internet. Veuillez nous envoyer votre attestation CAF pour que nous appliquions la réduction.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le voyant de ma box clignote en blanc sans s'arrêter.",
+    "output": "Le clignotement blanc indique que la box cherche à se synchroniser au réseau. Si cela dure plus de 15 minutes, débranchez l'alimentation électrique, patientez une minute et rebranchez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment changer le nom de mon réseau Wi-Fi (SSID) ?",
+    "output": "Tapez 192.168.1.1 dans votre navigateur, connectez-vous avec le mot de passe admin situé sous la box. Dans la section Wi-Fi, vous pourrez personnaliser le nom de votre réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon ordinateur est en Wi-Fi et le téléchargement est lent.",
+    "output": "Le Wi-Fi peut être sensible aux interférences. Pour un téléchargement optimal, reliez votre ordinateur à la box avec un câble Ethernet, vous profiterez de 100% de votre débit fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment attribuer une adresse IP fixe à ma console de jeu ?",
+    "output": "Dans l'interface d'administration de la box, allez dans 'Réseau > DHCP'. Cherchez l'adresse MAC de votre console et assignez-lui une IP statique en dehors de la plage d'attribution automatique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "L'image de la TV saute quand je télécharge un gros fichier.",
+    "output": "Cela signifie que votre bande passante sature. Je vais activer la fonction 'QoS' (Qualité de Service) sur votre ligne pour prioriser le flux vidéo par rapport aux téléchargements internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le répéteur Wi-Fi est chaud et ne s'allume plus.",
+    "output": "S'il ne s'allume plus du tout, c'est une défaillance matérielle. Je déclenche immédiatement un SAV. Un nouveau répéteur vous sera envoyé en Point Relais sous 48 heures en échange de l'ancien.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "La fibre vient d'être installée, mais le fil dépasse du mur.",
+    "output": "Le technicien a dû laisser du mou par sécurité. Vous pouvez délicatement enrouler l'excédent de fibre et le cacher derrière le meuble, sans jamais faire d'angle vif ou plier le câble.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment ouvrir le port 80 pour mon serveur web ?",
+    "output": "Sur l'interface de la box, rendez-vous dans 'Réseau' puis 'Règles NAT'. Créez une règle transférant le port externe 80 vers l'IP locale de votre serveur web sur le port 80 (TCP).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-il possible de couper le Wi-Fi à des heures précises ?",
+    "output": "Oui, via l'application de contrôle parental gratuite, vous pouvez définir un planning, par exemple éteindre le Wi-Fi de minuit à 6h du matin, pour réduire les ondes et la consommation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je n'arrive pas à me connecter en mode Bridge.",
+    "output": "Le mode Bridge désactive le routeur interne de notre box. Assurez-vous que votre routeur personnel branché derrière est bien configuré en client DHCP sur son port WAN pour obtenir l'IP publique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux transférer ma ligne à ma colocataire car je pars.",
+    "output": "Vous devez faire une demande de 'Cession de ligne'. Téléchargez le formulaire depuis votre espace client, remplissez-le avec votre colocataire et joignez sa pièce d'identité et son RIB.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment ajouter un forfait mobile à mon abonnement box ?",
+    "output": "Je peux regrouper vos offres en pack 'Box + Mobile'. Cela vous permettra de bénéficier d'une remise multi-lignes de 5€ par mois. Souhaitez-vous découvrir nos forfaits mobiles compatibles ?",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je suspendre ma ligne pendant mon stage de 6 mois à l'étranger ?",
+    "output": "Oui, la suspension temporaire est possible pour un maximum de 6 mois. Elle est facturée 3€ par mois. Pendant cette période, vous conservez votre numéro mais la ligne est inactive.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je souhaite résilier mon offre internet.",
+    "output": "Je prends note de votre demande. Pourriez-vous me préciser la raison de votre résiliation ? Sachez que vous pouvez éditer votre bon de retour matériel directement depuis votre espace client.",
+    "lang": "fr"
+  }
+]

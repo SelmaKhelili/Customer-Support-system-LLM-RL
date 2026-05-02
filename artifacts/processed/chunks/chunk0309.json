@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I change the DNS on my PlayStation 5 for better downloads?",
+    "output": "Go to Settings > Network > Set Up Internet Connection. Press 'Options' on your network and choose 'Advanced Settings.' Change DNS to Manual. Primary: **1.1.1.1**, Secondary: **1.0.0.1**. It often helps with those stubborn 'Queued' downloads.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حظر هاتف معين من الويفي بدون تغيير كلمة السر؟",
+    "output": "استخدم خاصية **MAC Filter**. كل هاتف له رقم تعريف فريد (MAC Address). ادخل لإعدادات المودم، ابحث عن 'Security' ثم 'MAC Filtering'، أضف رقم هاتفه واختر 'Deny'. سيتم طرده من الشبكة فوراً ولن يستطيع العودة أبداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux brancher ma box sur une multiprise ?",
+    "output": "Oui, mais attention : les multiprises de mauvaise qualité créent des micro-étincelles qui génèrent du 'bruit' sur votre ligne ADSL. Pour la fibre, aucun risque, mais pour l'ADSL, une prise murale directe est toujours préférable pour la stabilité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My fiber cable is yellow and very thin. Can I tape it to the wall?",
+    "output": "You can tape it, but **NEVER** bend it at a 90-degree angle. It's made of glass. If you fold it like a piece of paper, the glass inside snaps, and your 'LOS' light will turn red. Use round cable clips or gentle curves instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على 20 ميغا في 'Speedtest' ولكن التحميل في 'IDM' أسرع؟",
+    "output": "هذا بسبب الفرق بين 'الميغابت' و'الميغابايت'. Speedtest يقيس بالميغابت (Mb). إذا كانت سرعتك 20Mb، فستحمل في IDM بسرعة 2.5MB في الثانية تقريباً. اقسم رقم Speedtest على 8 وستحصل على سرعة التحميل الحقيقية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est parasitée par l'humidité ?",
+    "output": "Écoutez votre téléphone fixe : si vous entendez des grésillements ou de la friture, il y a de l'eau dans les câbles extérieurs. Cela tue votre synchronisation ADSL. Il faut demander à l'opérateur de vérifier la 'boîte de dérivation' dans votre rue.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Mesh' system and do I need it for my apartment?",
+    "output": "Mesh is a group of 'nodes' that cover your house in a blanket of Wi-Fi. If you live in a big villa with 3 floors, Mesh is a lifesaver. If you live in a 3-room apartment, a single good router is usually enough. Don't overspend if you don't have to!",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تشغيل 'كاميرات المراقبة' لمشاهدتها من الخارج؟",
+    "output": "نعم، ستحتاج لضبط خاصية **DDNS** أو استخدام خدمة 'Cloud' التي تأتي مع الكاميرا. إذا لم تكن تملك IP ثابت، فالـ Cloud هو أسهل طريقة لمراقبة بيتك من هاتفك وأنت في العمل أو في مدينة أخرى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le voyant 'Internet' est rouge alors que 'ADSL' est vert ?",
+    "output": "C'est le scénario 'La route est ouverte mais la barrière est fermée'. Votre ligne est connectée physiquement (ADSL vert), mais vos identifiants sont refusés ou votre crédit est épuisé (Internet rouge). Vérifiez votre mot de passe PPPoE !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix the 'Strict NAT' on my PC for Call of Duty?",
+    "output": "Enable **UPnP** in your router settings. If that fails, manually forward ports **3074** (TCP/UDP) and **27014-27050** (TCP). Your PC will finally be able to communicate freely with game servers, giving you faster matchmaking.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'SSID Isolation' ولماذا أجدها في المودم؟",
+    "output": "هي ميزة أمنية تمنع الأجهزة المتصلة بالواي فاي من 'رؤية' بعضها البعض. مفيدة جداً في المقاهي أو شبكات الضيوف لكي لا يستطيع مخترق متصل معك سحب ملفات من حاسوبك. في البيت، يفضل تركها معطلة لتتمكن من استخدام الطابعة اللاسلكية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux changer le nom de ma box pour 'Google Starbucks' ?",
+    "output": "Oui, c'est ce qu'on appelle un 'Funny SSID'. Vous pouvez l'appeler comme vous voulez. C'est inoffensif et ça peut même faire sourire vos voisins. Allez dans les réglages Wi-Fi et changez le champ 'SSID Name'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use an old router as a range extender with a cable?",
+    "output": "Absolutely! Connect a long Ethernet cable from the main router to the 'LAN1' port of the old one. Disable DHCP on the old router and give it the same Wi-Fi name and password. Boom—you just built a 'Roaming' network for the price of a cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي 'علامة تعجب صفراء' على أيقونة الإنترنت في الكمبيوتر؟",
+    "output": "تعني 'اتصال محدود'. الكمبيوتر متصل بالمودم لكن المودم لا يعطيه إنترنت. جرب إعادة تشغيل المودم، أو تأكد من أنك لم تضبط 'IP يدوي' خاطئ في إعدادات الشبكة بالويندوز. اجعل كل شيء 'تلقائي' (DHCP).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma box fibre pour charger mon haut-parleur Bluetooth ?",
+    "output": "C'est possible via le port USB, mais sachez que le courant délivré est très faible (0.5A). Ça ne va pas abîmer votre box, mais la charge sera extrêmement lente. C'est vraiment pour dépanner, rien de plus.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I tell if my router has been hacked?",
+    "output": "Check your 'Connected Devices' list. If you see names you don't recognize, that's a red flag. Also, if your internet is slow but all your devices are off, or if your browser keeps redirecting you to weird ads, it's time for a 'Factory Reset'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر 'الميكروويف' حقاً على سرعة الإنترنت؟",
+    "output": "نعم، وبشكل كبير على تردد 2.4GHz. الميكروويف يعمل بنفس تردد الواي فاي تقريباً. إذا كان قديماً أو به تسريب بسيط، فسيقطع اتصالك فوراً بمجرد تسخين البيتزا. الحل: انتقل لتردد 5GHz فهو محصن ضد المطبخ!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer les mises à jour Windows qui mangent tout mon débit ?",
+    "output": "Dans les paramètres Windows, allez dans 'Optimisation de la livraison' et limitez la bande passante allouée aux téléchargements en arrière-plan à 10%. Windows restera à jour, mais il ne 'volera' plus toute la vitesse quand vous jouez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is there a way to 'schedule' my Wi-Fi to turn off at night?",
+    "output": "Most ZTE and Huawei routers from Idoom have a 'Wireless Schedule' or 'WLAN On/Off' timer. You can set it to kill the Wi-Fi at 1 AM and bring it back at 7 AM. It's a great way to force the kids to sleep and save a tiny bit of power.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينقطع الويفي في الغرف البعيدة رغم أن الإشارة تظهر 'شرطتين'؟",
+    "output": "لأن الهاتف يحتاج لإرسال رد للمودم. المودم 'قوي' ويمكنه إيصال الإشارة لغرفتك، لكن 'أنتين' هاتفك 'ضعيف' ولا يستطيع إرسال الرد للمودم عبر تلك الجدران. الإشارة التي تراها هي 'وهمية' لأن التواصل يحتاج لطرفين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box fait un sifflement aigu ?",
+    "output": "C'est souvent le 'bruit des condensateurs' ou d'un transformateur qui fatigue. Si le sifflement est très fort, la box risque de griller bientôt. Vérifiez si elle est très chaude. Si c'est le cas, demandez un remplacement avant qu'elle ne rende l'âme.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'MTU' and should I change it to speed up my fiber?",
+    "output": "MTU is the 'size' of the packets. For fiber in Algeria, **1500** is standard. For ADSL, **1492** is better. Unless you are experiencing 'fragmentation errors' (some sites not loading), leave it alone. Changing it randomly can actually make your internet slower.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط 'تلفاز سمارت' بالإنترنت عبر كابل طويل؟",
+    "output": "نعم، وهو أفضل بمليون مرة من الواي فاي. الكابل يمنع 'التعليق' (Buffering) أثناء مشاهدة الأفلام بدقة عالية. أي كابل إيثرنت رخيص سيفي بالغرض وسيعطيك استقراراً تاماً في تطبيقات مثل نتفليكس ويوتيوب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Peut-on mettre un mot de passe Wi-Fi sans chiffres ?",
+    "output": "Oui, mais c'est moins sécurisé. Un bon mot de passe doit être un mélange. Astuce : utilisez une phrase simple comme `J'aimeLeCouscous2024!`. C'est facile à retenir pour vous, mais impossible à deviner pour un logiciel de hack.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'ERR_ADDRESS_UNREACHABLE' on my tablet?",
+    "output": "Your tablet is trying to go to an address but the router forgot where it is. Turn off your tablet's Wi-Fi, count to five, and turn it back on. If that fails, restart the router. Usually, it's just a temporary 'brain fart' in the IP assignment.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني وجود لمبة 'ALM' باللون الأحمر في مودم الألياف؟",
+    "output": "كلمة ALM تعني 'Alarm'. هذا يعني أن هناك مشكلة خطيرة في الجهاز أو انقطاع في كابل الألياف الخارجي. إذا قمت بإعادة التشغيل وبقيت اللمبة حمراء، فلا تلمس شيئاً واتصل بمصلحة الأعطال فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse chute quand je branche mon PC en USB-C sur un écran ?",
+    "output": "Certains hubs USB-C mal blindés créent des interférences radio qui parasitent le Wi-Fi 2.4GHz. Essayez d'éloigner votre ordinateur de l'écran ou, mieux encore, passez sur la bande Wi-Fi 5GHz qui n'est pas affectée par ces interférences.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it okay to leave my router on during a thunderstorm?",
+    "output": "It's a gamble. A lightning strike nearby can send a massive surge through the phone line (ADSL) or power line, frying your router instantly. For fiber, the line is safe (glass doesn't conduct electricity), but the power outlet isn't. Better unplug!",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أجعل 'بينغ' الألعاب مستقراً في وقت الليل؟",
+    "output": "في الليل يزداد الضغط العالمي. تأكد من أن أحداً في البيت لا يقوم بعمل 'Backup' للصور أو تحميل أفلام. استخدم برنامج يحدد السرعة (QoS) في المودم وأعطِ الأولوية لجهاز الألعاب الخاص بك. الكابل دائماً هو الحل السحري للبينغ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le mode 'Anonyme' du navigateur protège mon adresse IP ?",
+    "output": "Non, pas du tout ! Le mode anonyme cache juste votre historique à votre famille. Votre fournisseur d'accès et les sites que vous visitez voient toujours votre adresse IP. Pour vraiment vous cacher, il vous faut un **VPN**.",
+    "lang": "fr"
+  }
+]

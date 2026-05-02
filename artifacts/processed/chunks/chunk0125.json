@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "J'habite près de la frontière, mon téléphone change de pays.",
+    "output": "Pour éviter de basculer accidentellement sur le réseau étranger, je vous conseille de désactiver la sélection automatique du réseau dans les paramètres de votre téléphone et de forcer manuellement le réseau de notre compagnie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment désactiver mon Pass International à mon retour ?",
+    "output": "Le Pass s'annule automatiquement au bout de 31 jours. Vous n'avez aucune manipulation à faire et il ne sera pas reconduit le mois prochain.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Combien coûte un appel vers le Canada depuis la France ?",
+    "output": "Les appels depuis la France vers les fixes et mobiles du Canada sont inclus en illimité dans votre forfait actuel. Vous ne paierez rien de plus.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je n'ai plus du tout de réseau mobile (Aucun service).",
+    "output": "Essayez de redémarrer votre téléphone ou d'activer puis désactiver le mode avion. S'il n'y a toujours rien, il se peut que votre carte SIM soit défectueuse ou qu'une panne d'antenne touche votre quartier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma connexion 4G est extrêmement lente aujourd'hui.",
+    "output": "Je vois que vous avez consommé l'intégralité de votre enveloppe de 100 Go pour ce mois. Votre débit est donc réduit jusqu'à la prochaine date de facturation. Souhaitez-vous acheter une recharge ?",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment configurer l'APN pour l'internet mobile ?",
+    "output": "Allez dans Paramètres > Réseaux mobiles > Noms des points d'accès. Créez-en un nouveau, entrez notre nom de réseau, laissez le nom d'utilisateur vide, et enregistrez. Pensez à redémarrer le téléphone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Les appels Wi-Fi (VoWiFi) ne marchent pas.",
+    "output": "Vérifiez que l'option est bien cochée dans les réglages de votre téléphone. Assurez-vous également que votre box internet ne bloque pas le protocole IPSec, nécessaire aux appels Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je n'arrive pas à envoyer de photos par SMS (MMS).",
+    "output": "Pour envoyer un MMS, vos données mobiles (4G/5G) doivent être activées, même si vous êtes en Wi-Fi. Le Wi-Fi seul ne permet pas d'envoyer des MMS vers les téléphones Android.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon partage de connexion ne fonctionne pas sur mon PC.",
+    "output": "Si le PC se connecte mais indique 'Pas d'internet', vérifiez si vous avez épuisé votre data. Sinon, il peut s'agir d'un paramètre de sécurité de votre téléphone limitant le nombre d'appareils connectés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "La 5G consomme-t-elle mon forfait plus vite ?",
+    "output": "La 5G en elle-même ne consomme pas plus de données, elle les charge juste plus vite. Cependant, comme c'est plus rapide, vous avez tendance à regarder des vidéos en meilleure qualité (4K), ce qui épuise les gigas plus rapidement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je capte mal à l'intérieur de ma maison.",
+    "output": "Les murs épais isolent le signal mobile. Je vous conseille d'activer les Appels Wi-Fi sur votre smartphone. Cela vous permettra de téléphoner avec une qualité parfaite en passant par votre box internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le réseau coupe en plein milieu de mes appels.",
+    "output": "Cela ressemble à une carte SIM endommagée ou oxydée. Je vous envoie une nouvelle carte SIM gratuitement. En attendant, un nettoyage délicat de la puce dorée peut parfois dépanner temporairement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment activer la Messagerie Vocale Visuelle sur iPhone ?",
+    "output": "C'est une option gratuite. Allez dans l'application Téléphone, onglet Messagerie. Si l'écran vous propose de configurer un code, suivez les instructions. Si l'option n'apparaît pas, je vais l'activer sur nos serveurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Où trouver le mot de passe de ma box internet ?",
+    "output": "Le mot de passe Wi-Fi (clé de sécurité) se trouve sur l'étiquette collée au dos ou sous votre box internet. Il est composé d'une longue suite de lettres et de chiffres.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment séparer les réseaux Wi-Fi 2,4 GHz et 5 GHz ?",
+    "output": "Connectez-vous à l'interface d'administration de votre box via votre navigateur (généralement 192.168.1.1). Dans les paramètres Wi-Fi avancés, décochez 'Réseau unique' et renommez le réseau 5 GHz pour les différencier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le voyant 'Internet' de ma box clignote en rouge.",
+    "output": "Cela signifie que la box ne parvient pas à s'authentifier sur notre réseau. Vérifiez que le câble fibre (ou ADSL) est bien enfoncé. Je lance un test de ligne de mon côté.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box redémarre toute seule sans arrêt.",
+    "output": "Un redémarrage en boucle indique souvent un problème avec le bloc d'alimentation de la box ou une surchauffe. Dégagez l'espace autour de la box. Si cela persiste, je procèderai à l'échange de la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment ouvrir un port pour mon jeu vidéo ?",
+    "output": "Allez dans l'interface de la box (192.168.1.1), section Réseau > NAT/PAT. Ajoutez une règle avec l'adresse IP locale de votre console, le numéro du port souhaité, et sélectionnez le protocole TCP ou UDP.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je changer le nom de mon réseau Wi-Fi (SSID) ?",
+    "output": "Absolument. Depuis l'application 'Ma Box' sur votre smartphone, allez dans l'onglet Wi-Fi, cliquez sur le nom de votre réseau et tapez le nouveau nom que vous souhaitez. N'oubliez pas de reconnecter vos appareils ensuite.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le Wi-Fi ne marche pas mais le câble Ethernet oui.",
+    "output": "Cela indique un dysfonctionnement de la puce Wi-Fi de la box, ou que le Wi-Fi a été désactivé par erreur. Appuyez sur le bouton Wi-Fi physique de la box pendant 3 secondes. Si le voyant ne s'allume pas, il faut remplacer la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Que faire si j'ai oublié mon code d'accès à l'interface 192.168.1.1 ?",
+    "output": "Vous pouvez réinitialiser la box à ses paramètres d'usine en appuyant 10 secondes sur le bouton 'Reset' au dos avec un trombone. Le mot de passe redeviendra celui par défaut indiqué sur l'étiquette.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment désactiver le Wi-Fi la nuit ?",
+    "output": "Sur notre application mobile, utilisez l'outil 'Planificateur Wi-Fi'. Vous pouvez définir des plages horaires (par exemple de minuit à 6h du matin) pendant lesquelles les ondes Wi-Fi seront totalement désactivées.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment mettre en mode 'Bridge' ma box ?",
+    "output": "Le mode Bridge permet d'utiliser votre propre routeur. Cette option se trouve dans les paramètres avancés réseau de l'interface box. Attention, cela désactivera la télévision et le Wi-Fi natif de la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon téléphone me demande un code PIN, c'est quoi ?",
+    "output": "C'est le code de sécurité de la carte SIM. Par défaut sur nos cartes neuves, il est défini sur 0000 ou 1234. Si vous l'avez changé et oublié, tapez-le trois fois faux pour bloquer la carte, puis utilisez votre code PUK pour la débloquer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai bloqué ma carte SIM en tapant le mauvais code.",
+    "output": "Pas de panique, il vous faut le code PUK. Vous pouvez le trouver sur le support en plastique d'origine de la carte SIM, ou le récupérer gratuitement depuis votre Espace Client en ligne, rubrique 'Urgences'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment transformer ma carte SIM physique en eSIM ?",
+    "output": "Si votre smartphone est compatible, vous pouvez faire la conversion directement depuis notre application mobile. Le téléchargement du profil eSIM prend environ 2 minutes et désactivera l'ancienne puce en plastique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai acheté un nouveau téléphone, ma SIM est trop grande !",
+    "output": "Vous possédez une ancienne Macro ou Micro SIM et il vous faut une Nano SIM. Je vous commande une nouvelle carte SIM triple-découpe que vous recevrez sous 48h. L'ancienne restera active jusqu'à l'activation de la nouvelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment activer ma nouvelle carte SIM ?",
+    "output": "Insérez la carte dans votre téléphone. Connectez-vous ensuite à votre Espace Client depuis un autre appareil ou en Wi-Fi, allez dans la rubrique 'Activer ma ligne' et entrez les 13 chiffres inscrits sur la carte SIM.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux ajouter une deuxième ligne (Dual SIM).",
+    "output": "Si votre téléphone accepte deux SIM (ou une SIM + une eSIM), vous pouvez souscrire à un second forfait. C'est idéal pour séparer la vie professionnelle de la vie personnelle sur un seul téléphone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce qu'une nouvelle SIM me fait perdre mes contacts ?",
+    "output": "Oui, si vos contacts étaient enregistrés uniquement sur l'ancienne puce. Je vous conseille de les synchroniser sur votre compte Google ou iCloud avant de changer de carte SIM pour ne rien perdre.",
+    "lang": "fr"
+  }
+]

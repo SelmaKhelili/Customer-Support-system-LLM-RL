@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Qu'est-ce que les 'Appels Wi-Fi' (VoWiFi) sur mon smartphone ?",
+    "output": "C'est une bouée de sauvetage ! Si vous êtes dans une maison avec des murs très épais ou dans un sous-sol où le réseau mobile ne passe pas, votre téléphone va utiliser votre connexion Wi-Fi internet pour passer des appels normaux ou envoyer des SMS. La personne au bout du fil ne verra aucune différence, et c'est décompté de votre forfait classique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does a website think I'm in Chicago when I actually live in Ohio?",
+    "output": "That's because your IP address is assigned by our regional datacenter. When you connect to our mobile network or home internet, your traffic is routed through a major hub (in this case, Chicago) before heading out to the wider internet. Websites use that IP location to guess where you are. It’s totally normal and doesn’t affect your connection quality.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تركيب الألياف البصرية سيتطلب تكسير جدران منزلي؟",
+    "output": "لا تقلق أبداً، لا يوجد 'تكسير' للجدران. يقوم التقنيون بتمرير الكابل الرفيع جداً عبر الأنابيب البلاستيكية الموجودة مسبقاً في الجدران (التي تمر منها أسلاك الهاتف القديمة أو الدش). في حال عدم وجود أنابيب، يتم تمرير الكابل بمهارة على حواف الجدران وتغطيته بعلب بلاستيكية أنيقة (Goulotte) لتجنب تشويه ديكور المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Band Steering' ou réseau intelligent sur ma nouvelle box ?",
+    "output": "Avant, vous aviez deux réseaux Wi-Fi : un 2.4GHz et un 5GHz. Le Band Steering fusionne les deux sous un seul et même nom. Votre box devient intelligente : elle analyse vos appareils et décide toute seule de mettre votre PC sur le 5GHz pour la vitesse, et votre montre connectée sur le 2.4GHz pour la portée. Plus besoin de choisir vous-même !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I prioritize my work laptop over my kids' PlayStation on our home network?",
+    "output": "Yes, you can! Look for a setting in your router's admin page called 'QoS' (Quality of Service). QoS acts like a VIP bouncer for your internet. You can input your laptop's MAC address and set its priority to 'High'. That way, if your kids start downloading a massive game update, the router will make sure your Zoom call gets the bandwidth it needs first.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام مودم ADSL القديم كـ 'موزع إشارة' (Access Point) لتقوية الواي فاي؟",
+    "output": "نعم، بالتأكيد! لا ترمِ المودم القديم. فقط قم بتوصيله بالمودم الرئيسي بكابل شبكة (RJ45). لكن تذكر خطوة حاسمة: ادخل لإعدادات المودم القديم وقم بتعطيل ميزة الـ DHCP (التي توزع عناوين IP)، وغير عنوان الـ IP الخاص به لكي لا يتعارض مع المودم الرئيسي. سيصبح لديك نقطة وصول واي فاي ممتازة وبدون تكلفة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les opérateurs brident-ils parfois le partage de connexion (Tethering) ?",
+    "output": "Parce qu'un smartphone n'est pas conçu pour remplacer une box internet de maison. Si vous utilisez votre téléphone pour fournir internet à 3 PC, une Smart TV et une console, vous consommez énormément de ressources sur l'antenne mobile locale, ce qui ralentit la 4G pour tous les autres utilisateurs dans la rue. Le bridage empêche les abus massifs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is there really a difference between Cat5e and Cat6 ethernet cables?",
+    "output": "For most home users right now, no. Both can handle Gigabit speeds (1000 Mbps). However, Cat6 cables have thicker copper wires and a plastic separator inside that reduces 'crosstalk' (interference). This makes Cat6 better for running over long distances or handling multi-gigabit speeds (like 10Gbps) for future-proofing. If you're buying new, get Cat6, but don't rush to rip out your existing Cat5e.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بتغيير الـ DNS في جهاز البلايستيشن إلى 8.8.8.8 لتقليل الـ Ping، لكن لم يتغير شيء، لماذا؟",
+    "output": "لأن خرافة 'الـ DNS يقلل البينج' هي أشهر كذبة في عالم الألعاب! الـ DNS هو مجرد 'دليل هاتف' يترجم اسم الموقع إلى أرقام. بمجرد أن يجد عنوان خادم اللعبة (وهذا يأخذ أجزاء من الثانية في بداية الاتصال)، ينتهي دوره تماماً. الـ Ping الفعلي يعتمد على المسافة الجغرافية بينك وبين خادم اللعبة وجودة كابلات الإنترنت، والـ DNS لا يتدخل في ذلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai un routeur Wi-Fi très puissant acheté aux États-Unis, puis-je l'utiliser en Europe à pleine puissance ?",
+    "output": "Attention, c'est techniquement possible mais illégal selon la réglementation locale ! L'Europe (via les normes CE) limite strictement la puissance d'émission du Wi-Fi (souvent à 100 mW pour le 2.4GHz) pour des raisons de santé et d'interférences radio. Si vous l'importez, il faudra flasher le firmware ou régler la région sur 'Europe', ce qui baissera automatiquement sa puissance de transmission.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and why did a tech tell me it's ruining my Zoom calls?",
+    "output": "Bufferbloat happens when your router is trying to be too helpful. If someone in your house is downloading a huge file, the router stores up (buffers) the incoming packets so nothing gets lost. But the queue gets so long that your tiny Zoom audio packets get stuck waiting in line behind the giant download. Enabling 'Smart Queue Management' (SQM) on your router fixes this by keeping the lines moving.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ترفض شركة الاتصالات تزويدي بكلمة سر الـ 'Superadmin' الخاصة بالمودم؟",
+    "output": "لأن حساب الـ Superadmin يمنح حق الوصول إلى الإعدادات الجذرية المتعلقة بخوادم الشركة نفسها (مثل إعدادات TR-069 التي تستخدمها الشركة لتحديث المودم عن بعد، أو إعدادات خطوط الهاتف VoIP). إذا تم العبث بهذه الإعدادات، قد ينقطع اتصالك بالإنترنت نهائياً وسيتطلب الأمر تدخل فريق تقني لإعادة برمجة المودم من الصفر. الإعدادات العادية (Admin) تكفي لـ 99% من احتياجات المستخدم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce qu'un câble optique peut s'user avec le temps comme le cuivre ?",
+    "output": "Non ! Contrairement au cuivre de l'ADSL qui s'oxyde avec l'humidité, chauffe, et perd en qualité au fil des années, la fibre optique est composée de verre et de plastique. Elle est immunisée contre la corrosion, l'humidité et les interférences électromagnétiques. Tant qu'elle n'est pas physiquement pliée ou coupée par des travaux, sa durée de vie est virtuellement illimitée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use my own router instead of the one the internet company gave me?",
+    "output": "Absolutely! In fact, buying your own high-end router is often the best upgrade you can make. However, depending on your connection type (especially fiber), you usually still need our modem (or ONT box) to translate the raw signal. You simply plug your new router into our modem and put our equipment into 'Bridge Mode' so they don't fight over network control.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أشعر أن الإنترنت يكون أسرع عندما تمطر، هل هذا خيال أم حقيقة علمية؟",
+    "output": "علمياً، المطر يضعف إشارات الراديو، لذا فإنه قد يبطئ شبكات الجيل الرابع 4G أو الواي فاي الخارجي. ولكن إذا كان لديك إنترنت أرضي (خاصة في الدول الحارة)، قد يكون ما تشعر به حقيقياً! الأجواء الباردة والممطرة تساعد في تبريد 'الكابينات المجمعة' (DSLAM) الموجودة في الشارع، والتي قد تعاني من ارتفاع الحرارة صيفاً، مما يحسن أداء المعالجات بداخلها ويجعل اتصالك أكثر استقراراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon téléphone capte la 5G, mais la vitesse est identique à la 4G. Pourquoi j'ai payé plus cher ?",
+    "output": "C'est un phénomène courant appelé '5G Non Standalone' (NSA). Actuellement, beaucoup d'antennes 5G utilisent encore le 'cœur de réseau' de la 4G. Vous avez l'icône 5G, mais vous n'exploitez pas encore tout le potentiel. Au fur et à mesure que les opérateurs déploient la '5G Standalone' (SA), vous commencerez à voir des vitesses Gigabit et une latence ultra-faible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I upgraded my internet to 1Gbps, but my smart TV connected via Ethernet only gets 100Mbps. Is the cable bad?",
+    "output": "It's probably not the cable, it's the TV! To save on manufacturing costs, 99% of Smart TVs—even high-end OLEDs—are built with 'Fast Ethernet' ports that physically max out at 100Mbps. Ironically, if you unplug the cable and connect the TV to your 5GHz Wi-Fi, you'll likely get much faster speeds for streaming your 4K movies.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يرتفع الـ Ping عندي في الألعاب فجأة إلى 999ms رغم أن سرعة التحميل ممتازة؟",
+    "output": "السرعة الممتازة في 'التحميل' (Download) لا تمنع ارتفاع الـ Ping إذا كان هناك شخص آخر في المنزل يقوم بـ 'الرفع' (Upload)! إذا كان أحدهم يرسل فيديو طويل على واتساب أو يتم عمل نسخة احتياطية لصور iCloud، فإن مسار الرفع يختنق بالكامل، مما يجعل بيانات اللعبة الخاصة بك تعلق في 'زحمة المرور'. تفعيل خاصية (QoS) في المودم يحل هذه المشكلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je veux cacher ma box internet derrière ma télévision pour que ce soit plus joli. Bonne idée ?",
+    "output": "C'est la pire idée pour votre Wi-Fi ! Les téléviseurs modernes sont de grands panneaux de métal et de composants électroniques. Si vous placez la box derrière, la télé va agir comme un bouclier et absorber une grande partie du signal. Placez la box à côté, bien en vue et en hauteur, pour que le signal puisse 'respirer'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between restarting my router and resetting it? Customer support always asks this.",
+    "output": "They are completely different! 'Restarting' (or power cycling) is just unplugging it from the wall for 10 seconds and plugging it back in—it clears the temporary memory and fixes 90% of glitches. 'Resetting' involves pushing that tiny hidden button with a paperclip. That wipes everything: your custom Wi-Fi name, password, and settings, returning it to factory conditions. Only reset if you know how to set it up again!",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل شبكة 5GHz خطيرة على الصحة مقارنة بـ 2.4GHz لأن ترددها أعلى؟",
+    "output": "إطلاقاً. رغم أن الرقم أعلى، إلا أن 5GHz لا تزال 'أشعة غير مؤينة' (Non-ionizing radiation)، مما يعني أنها لا تمتلك الطاقة الكافية لاختراق الخلايا أو تغيير الـ DNA البشري. في الواقع، لأن موجات 5GHz أضعف في اختراق الجدران والأجسام الصلبة مقارنة بـ 2.4GHz، فإن تأثيرها (الذي هو أصلاً معدوم) يتبدد بشكل أسرع في الهواء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quand j'allume mon micro-ondes, ma connexion Wi-Fi coupe sur mon vieil ordinateur. C'est normal ?",
+    "output": "Aussi fou que cela puisse paraître, oui ! Les fours à micro-ondes fonctionnent sur la même fréquence radio que le Wi-Fi classique (2.4 GHz). Si le blindage de votre micro-ondes est un peu vieux, il laisse fuir des ondes qui 'brouillent' totalement le signal de votre routeur. La solution : connectez vos appareils au réseau 5 GHz, qui lui n'est pas du tout affecté par le micro-ondes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm trying to connect to a hotel Wi-Fi, but the login page (captive portal) won't pop up. How do I force it?",
+    "output": "This happens when your phone tries to use a secure (HTTPS) connection before it actually has internet access. To force the hotel's login page to appear, open your browser and type in a non-secure website like 'neverssl.com' or 'example.com'. Since it's not encrypted, the hotel's network can easily intercept it and redirect you to the login screen.",
+    "lang": "en"
+  },
+  {
+    "instruction": "انقطع كابل الألياف البصرية في منزلي، هل يمكنني النظر داخله لأرى إن كان الضوء يعمل؟",
+    "output": "إياك أن تفعل ذلك! الضوء المار في كابل الألياف البصرية هو ليزر غير مرئي للعين البشرية (يعمل في نطاق الأشعة تحت الحمراء). النظر مباشرة إلى طرف الكابل المقطوع قد يسبب أضراراً دائمة لشبكية العين دون أن تشعر حتى. اترك الكابل على الأرض واتصل بالدعم الفني لإصلاحه بأمان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "On m'a dit que filtrer les adresses MAC sur mon routeur me rendrait invisible aux pirates. Vrai ?",
+    "output": "C'est un mythe de sécurité des années 2000. Le filtrage MAC dresse une liste des appareils autorisés à se connecter. Le problème, c'est que les adresses MAC de vos appareils circulent 'en clair' dans les airs. Un hacker débutant peut utiliser un logiciel gratuit pour voir les adresses MAC autorisées, cloner l'une d'entre elles sur son propre PC, et contourner votre filtre en 30 secondes. Utilisez simplement un bon mot de passe WPA3.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Do I really need to buy a $300 gaming router, or is the one from my internet provider enough?",
+    "output": "Unless you live in a massive house with 50 smart home devices and require advanced traffic routing, the 'gaming router' label is mostly expensive marketing (often with aggressive red antennas). Your provider's standard router is perfectly fine for gaming. The ultimate 'gaming upgrade' costs $10: buying an Ethernet cable and hardwiring your console to the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين FTTH و FTTB في عروض الألياف البصرية؟",
+    "output": "الفرق يكمن في 'المسافة الأخيرة'. FTTH (Fiber To The Home) يعني أن كابل الألياف الزجاجية يدخل حتى داخل غرفتك ويُشبك في المودم الخاص بك؛ وهي التقنية الأفضل والأسرع. أما FTTB (Fiber To The Building) فيعني أن الألياف تصل إلى قبو العمارة فقط، ومن هناك يتم توزيع الإنترنت إلى الشقق عبر كابلات نحاسية عادية، مما قد يفقدك بعض استقرار السرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon smartphone chauffe énormément quand je suis en 5G, c'est dangereux ?",
+    "output": "C'est normal et pas dangereux pour vous, mais ça fatigue la batterie. Les puces 5G traitent des gigabits de données à la seconde, ce qui demande beaucoup de puissance de calcul et génère de la chaleur. De plus, si le signal 5G est faible, le téléphone pousse son antenne au maximum pour capter. Si la chauffe vous gêne, forcez le téléphone en 4G dans les réglages.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I use a VPN for privacy, but my speed drops by 40%. Is my ISP throttling my VPN?",
+    "output": "Probably not. A VPN encrypts every single piece of data you send, forcing it to take a detour to a remote server before reaching its destination. This heavy encryption process requires computing power and physical distance, naturally resulting in slower speeds and higher ping. It's the price of absolute privacy, not a trick by your provider.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لدي هاتف حديث ولكن بطاريته تنفد بسرعة كبيرة عندما أكون في منطقة معزولة، لماذا؟",
+    "output": "عندما تكون في منطقة تغطية شبكتها ضعيفة، هاتفك لا يستسلم! بل يقوم برفع طاقة الأنتينا (الهوائي) الخاص به إلى أقصى حد للبحث عن أي برج اتصالات قريب للبقاء متصلاً. هذا الجهد المستمر يستهلك طاقة البطارية بشكل جنوني. إذا كنت في منطقة لا توجد بها تغطية تماماً، قم بتفعيل 'وضع الطيران' لتوفير بطاريتك.",
+    "lang": "ar"
+  }
+]

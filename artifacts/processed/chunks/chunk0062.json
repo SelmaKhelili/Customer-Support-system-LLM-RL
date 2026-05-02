@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Mon Wi-Fi n'atteint pas la chambre. Dois-je acheter un répéteur ou un système Mesh ?",
+    "output": "Oubliez le répéteur et passez au **Mesh**. Un répéteur capte le signal, divise votre vitesse par deux et le diffuse sous un autre nom. Un système Mesh fonctionne comme un essaim unifié, gardant votre vitesse élevée et une connexion fluide quand vous changez de pièce.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Will using a VPN lower my ping in online games?",
+    "output": "Usually, no. A VPN adds an 'extra stop' on the route your data takes, which typically **increases** ping. The only exception is if your ISP has terrible routing to the game server, and the VPN forces a more direct, efficient path. But in 95% of cases, it will make lag worse.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل استخدام الـ VPN سيقلل من الـ Ping في الألعاب الأونلاين؟",
+    "output": "في الغالب، لا. الـ VPN يضيف 'محطة إضافية' في مسار بياناتك، مما **يزيد** من الـ Ping عادةً. الاستثناء الوحيد هو إذا كان مزود الخدمة الخاص بك يمتلك مساراً سيئاً جداً نحو سيرفر اللعبة، والـ VPN يجبر البيانات على اتخاذ مسار أسرع. لكن في 95% من الحالات، سيزيد التقطيع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce qu'utiliser un VPN va baisser mon ping dans les jeux en ligne ?",
+    "output": "Généralement, non. Un VPN ajoute un 'arrêt supplémentaire' sur le trajet de vos données, ce qui a tendance à **augmenter** le ping. L'unique exception est si votre FAI a un très mauvais routage vers le serveur du jeu. Mais dans 95% des cas, cela aggravera le décalage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My phone gets really hot when I use fast charging. Is the battery dying?",
+    "output": "It's normal! Fast charging pushes a massive amount of power (watts) into the battery very quickly, generating heat as a byproduct of physics. Modern phones have thermal management to slow down the charge before it gets dangerous. Just don't play heavy games while it's fast charging.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هاتفي يسخن جداً عندما أستخدم الشحن السريع. هل البطارية تتلف؟",
+    "output": "أمر طبيعي جداً! الشحن السريع يضخ كمية هائلة من الطاقة (واط) في البطارية بسرعة، مما يولد حرارة كناتج فيزيائي. الهواتف الحديثة تمتلك أنظمة تبريد ذكية تبطئ الشحن قبل أن يصبح خطيراً على البطارية. فقط تجنب لعب ألعاب ثقيلة أثناء الشحن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon téléphone chauffe beaucoup quand j'utilise la charge rapide. La batterie est-elle morte ?",
+    "output": "C'est normal ! La charge rapide injecte une énorme quantité d'énergie (watts) très rapidement, générant de la chaleur par simple loi physique. Les téléphones modernes ont une gestion thermique pour ralentir la charge avant le danger. Évitez juste de jouer à des jeux lourds pendant la charge.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is the upgrade from ADSL to Fiber really worth the installation hassle?",
+    "output": "100% yes. ADSL is an older copper wire technology affected by weather, distance, and corrosion. **Fiber optics** use light pulses through glass, offering near-zero latency and massive speeds regardless of how far you live from the exchange. It’s like trading a bicycle for a bullet train.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الترقية من ADSL إلى الألياف البصرية (Fibre) تستحق عناء التركيب حقاً؟",
+    "output": "نعم 100%. الـ ADSL تكنولوجيا قديمة تعتمد على النحاس وتتأثر بالطقس والمسافة والصدأ. **الألياف البصرية** تستخدم نبضات الضوء عبر الزجاج، مما يوفر سرعات هائلة وثباتاً كبيراً مهما ابتعدت عن السنترال. الأمر كاستبدال دراجة هوائية بقطار فائق السرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le passage de l'ADSL à la fibre vaut-il vraiment les tracas de l'installation ?",
+    "output": "Oui à 100%. L'ADSL est une vieille technologie en cuivre affectée par la météo, la distance et l'oxydation. La **Fibre optique** utilise la lumière à travers le verre, offrant une latence quasi nulle et des vitesses massives peu importe la distance. C'est comme troquer un vélo contre un TGV.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is there a delay in the audio when I watch movies with my Bluetooth headphones?",
+    "output": "Bluetooth is wireless, meaning your device has to compress the audio, send it through the air, and your headphones must decompress it. This process takes milliseconds, causing 'latency'. For movies, try using a headset with **aptX Low Latency** or just stick to wired if the delay bugs you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يوجد تأخير في الصوت عندما أشاهد الأفلام باستخدام سماعات البلوتوث؟",
+    "output": "البلوتوث تقنية لاسلكية، مما يعني أن جهازك يضغط الصوت ويرسله عبر الهواء، ثم تقوم السماعات بفك الضغط. هذه العملية تستغرق أجزاء من الثانية مما يسبب 'تأخراً'. للأفلام، استخدم سماعات تدعم **aptX Low Latency** أو عد إلى السماعات السلكية إذا كان التأخير يزعجك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi y a-t-il un décalage audio quand je regarde des films avec mes écouteurs Bluetooth ?",
+    "output": "Le Bluetooth étant sans fil, votre appareil doit compresser l'audio, l'envoyer dans l'air, et vos écouteurs le décompresser. Ce processus prend des millisecondes, créant une 'latence'. Pour les films, cherchez un casque avec **aptX Low Latency** ou restez au filaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does putting the router inside a TV cabinet affect the Wi-Fi speed?",
+    "output": "Yes, terribly! Wi-Fi signals are basically radio waves. Wood, glass, and especially metal interfere with them. Putting your router in a TV cabinet is like trying to have a conversation while locked inside a closet. Put it out in the open, ideally elevated.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل وضع المودم داخل خزانة التلفاز يؤثر على سرعة الواي فاي؟",
+    "output": "نعم، وبشكل كبير! إشارات الواي فاي هي موجات راديو في النهاية. الخشب والزجاج، وخصوصاً المعادن، تعيق حركتها. وضع المودم في خزانة التلفاز كمن يحاول التحدث وهو محتجز داخل خزانة ملابس. ضعه في مكان مفتوح ومرتفع قليلاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que mettre le routeur dans un meuble TV affecte la vitesse du Wi-Fi ?",
+    "output": "Oui, énormément ! Les signaux Wi-Fi sont des ondes radio. Le bois, le verre et surtout le métal les bloquent. Mettre votre routeur dans un meuble TV, c'est comme essayer de parler en étant enfermé dans un placard. Placez-le à l'air libre, de préférence en hauteur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My router supports WPA3. Do I need to switch to it from WPA2?",
+    "output": "If all your devices are from 2020 or newer, absolutely switch to **WPA3**, it's practically unhackable. But if you have an older smart plug, TV, or laptop, they might refuse to connect. The best compromise is setting your router to **WPA2/WPA3 Mixed Mode**.",
+    "lang": "en"
+  },
+  {
+    "instruction": "المودم الخاص بي يدعم WPA3. هل يجب أن أنتقل إليه من WPA2؟",
+    "output": "إذا كانت كل أجهزتك من 2020 أو أحدث، انتقل بالتأكيد إلى **WPA3**، فهو شبه مستحيل الاختراق. لكن إذا كان لديك مقبس ذكي أو تلفاز أو حاسوب قديم، فقد ترفض الاتصال. الحل الأمثل هو ضبط المودم على وضع **WPA2/WPA3 Mixed Mode**.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon routeur supporte le WPA3. Dois-je l'activer à la place du WPA2 ?",
+    "output": "Si tous vos appareils datent de 2020 ou plus, passez au **WPA3**, c'est pratiquement imparable. Mais si vous avez une vieille prise intelligente ou un vieux PC, ils risquent de ne plus se connecter. Le meilleur compromis est le mode mixte **WPA2/WPA3**.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I got an SMS from 'Support' saying my account will be suspended. Is it real?",
+    "output": "Ignore it and **do not click any links**. Legitimate ISPs or services will never send an aggressive SMS demanding immediate login to avoid suspension. This is a classic 'phishing' scam designed to panic you into handing over your password. Log into your account directly via the official app to be sure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "وصلتني رسالة SMS من 'الدعم' تقول أنه سيتم تعليق حسابي. هل هي حقيقية؟",
+    "output": "تجاهلها و**لا تضغط على أي رابط**. مزودو الخدمة الرسميون لا يرسلون أبداً رسائل SMS تهديدية تطلب تسجيل الدخول فوراً لتجنب الحظر. هذه عملية 'تصيد' كلاسيكية هدفها إثارة ذعرك لسرقة كلمة السر. ادخل لحسابك من التطبيق الرسمي للتأكد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai reçu un SMS du 'Support' disant que mon compte sera suspendu. C'est vrai ?",
+    "output": "Ignorez-le et **ne cliquez sur aucun lien**. Les vrais FAI n'envoient jamais de SMS agressifs exigeant une connexion immédiate sous peine de suspension. C'est une arnaque classique (phishing) pour voler votre mot de passe. Vérifiez toujours via l'application officielle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My internet quota finishes in 10 days! How is this possible?",
+    "output": "Your devices are likely 'snacking' on data in the background. Things like auto-playing social media videos, cloud backups (Google Photos, iCloud), or a hidden Windows update can drain gigabytes in hours. Turn off auto-updates over Wi-Fi and lower default streaming resolutions to 1080p.",
+    "lang": "en"
+  },
+  {
+    "instruction": "باقة الإنترنت الخاصة بي تنتهي في 10 أيام! كيف يعقل هذا؟",
+    "output": "أجهزتك غالباً 'تلتهم' البيانات في الخلفية دون علمك. أشياء مثل التشغيل التلقائي لفيديوهات السوشيال ميديا، النسخ الاحتياطي السحابي (iCloud)، أو تحديث 'ويندوز' مخفي يمكنها استنزاف جيجابايتات في ساعات. أوقف التحديثات التلقائية وخفض جودة المشاهدة الافتراضية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon forfait internet s'épuise en 10 jours ! Comment est-ce possible ?",
+    "output": "Vos appareils 'grignotent' sûrement vos données en arrière-plan. Les vidéos qui se lancent toutes seules, les sauvegardes cloud (iCloud) ou une mise à jour Windows cachée peuvent avaler des gigaoctets en quelques heures. Désactivez les mises à jour automatiques et baissez la résolution de streaming.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the difference between restarting my router and resetting it?",
+    "output": "A **Restart** is just unplugging the power and plugging it back in—it clears temporary bugs and freshens the connection. A **Reset** (poking the tiny hole with a pin) wipes all your settings, passwords, and configurations back to factory defaults. Never reset unless instructed by an expert!",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين إعادة تشغيل المودم (Restart) وعمل (Reset) له؟",
+    "output": "إعادة التشغيل (**Restart**) هي مجرد فصل الطاقة وإعادتها، وهي تنعش الاتصال وتمسح أخطاء الذاكرة المؤقتة. أما الـ **Reset** (إدخال دبوس في الثقب الصغير) فهو يمسح كل إعداداتك وكلمات السر ويعيد المودم لحالة المصنع. لا تقم بالـ Reset أبداً إلا بطلب من تقني مختص!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre redémarrer mon routeur et le réinitialiser (Reset) ?",
+    "output": "Un **Redémarrage** consiste juste à débrancher et rebrancher : ça vide la mémoire et rafraîchit la connexion. Un **Reset** (appuyer dans le petit trou avec un trombone) efface tous vos réglages, mots de passe et configurations d'usine. Ne faites jamais de Reset sans l'avis d'un expert !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is plugging my PS5 directly via Ethernet actually better than Wi-Fi 6?",
+    "output": "Yes, wired is king for gaming. While Wi-Fi 6 is incredibly fast, it still suffers from 'packet loss' and interference from neighbors, which causes lag spikes in gaming. An **Ethernet cable** provides a dedicated, direct physical line with absolute minimum ping. Save the Wi-Fi for your phone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل توصيل جهاز PS5 مباشرة بكابل إيثرنت أفضل حقاً من واي فاي 6؟",
+    "output": "نعم، السلك هو الملك في الألعاب. رغم أن واي فاي 6 سريع جداً، إلا أنه يعاني من التداخل مع إشارات الجيران وفقدان الحزم، مما يسبب 'اللاج' في الألعاب. كابل **الإيثرنت** يمنحك مساراً فيزيائياً مباشراً بأقل Ping ممكن. اترك الواي فاي لهاتفك.",
+    "lang": "ar"
+  }
+]

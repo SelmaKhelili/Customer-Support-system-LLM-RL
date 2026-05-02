@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "My fiber modem has a 'Phone' port. Can I plug a regular analog phone into it?",
+    "output": "Yes, our fiber modems (ONT) have a built-in VoIP gateway. Simply plug your analog phone's RJ11 cable into the 'TEL' or 'Phone' port. Your fixed line will work through the fiber connection instead of the old copper line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي تنبيه 'بطاقة SIM غير مدعومة' عند استخدامها في جهاز iPad؟",
+    "output": "تأكد من أن جهاز iPad يدعم الاتصال الخلوي (Cellular) وليس Wi-Fi فقط. إذا كان يدعم، فتأكد من تحديث إعدادات الشبكة في نظام iOS ليتم التعرف على الشريحة بشكل تلقائي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma consommation de nuit est décomptée de mon forfait 24h/24 ?",
+    "output": "Si vous avez souscrit à une option 'Nuit Illimitée', toute consommation entre 00h00 et 08h00 ne touchera pas à votre forfait principal. Vous pouvez vérifier le détail des compteurs séparés sur l'application mobile.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I setup 'Dynamic DNS' (DDNS) using No-IP on my router?",
+    "output": "Go to Advanced > Network > Dynamic DNS. Select 'No-IP' as the service provider, enter your No-IP hostname, email, and password. This will keep your home server accessible even when your public IP changes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد حظر المواقع غير اللائقة من 'إعدادات المودم' مباشرة.",
+    "output": "أفضل طريقة هي تغيير الـ DNS في المودم إلى 1.1.1.3 و 1.0.0.3 (Cloudflare Family). سيقوم هذا بحجب المواقع الإباحية والبرمجيات الخبيثة تلقائياً عن جميع الأجهزة المتصلة بالشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux payer ma facture internet en utilisant des 'Points de Fidélité' ?",
+    "output": "Les points de fidélité (Merci/Points) sont généralement réservés aux recharges mobiles ou aux options internet mobiles. Pour payer une facture fixe (ADSL/Fibre), vous devez utiliser un moyen de paiement bancaire ou espèces.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet speed drop when my 'Bluetooth' speakers are on?",
+    "output": "Both Bluetooth and 2.4GHz Wi-Fi use the same frequency. This causes signal interference. To fix this, switch your Wi-Fi to the 5GHz band in the router settings, as Bluetooth does not interfere with 5GHz signals.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير 'اسم الشبكة' (SSID) لتردد 5GHz فقط؟",
+    "output": "ادخل إلى إعدادات المودم (192.168.1.1)، اذهب إلى WLAN > 5Ghz Basic Settings. قم بتعطيل خيار 'Same as 2.4G' ثم أدخل الاسم الجديد الذي تريده لشبكة الـ 5G واضغط حفظ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Que faire si mon câble de fibre optique est plié (pliure nette) ?",
+    "output": "Si la fibre est pliée à plus de 90 degrés, le signal lumineux ne passera plus, ce qui causera des déconnexions. N'essayez pas de le redresser brutalement. Contactez-nous pour qu'un technicien remplace la jarretière optique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I request a 'Temporary Speed Boost' for a large download?",
+    "output": "We don't offer hourly boosts, but you can purchase a 'Data Add-on' that increases your speed cap to the next tier for 24 hours. This is available in the 'Speed-Up' section of our mobile application.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل الواي فاي في الطابق الثاني رغم أن المودم في الطابق الأرضي؟",
+    "output": "العوازل الخرسانية والأسقف تضعف إشارة الواي فاي بشكل كبير. ننصح باستخدام 'مكرر إشارة' (Wi-Fi Extender) أو نظام 'Mesh' لضمان وصول التغطية بشكل قوي ومستقر للطابق العلوي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment résilier mon option 'Cloud Backup' ?",
+    "output": "Vous pouvez désactiver cette option à tout moment depuis l'espace client web, rubrique 'Mes Services'. La résiliation sera effective à la fin du mois en cours et vous ne serez plus facturé le mois suivant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check my 'Broadband Usage' history for the last 6 months?",
+    "output": "You can view your monthly data consumption history in the 'Billing' section of the mobile app. It provides a bar chart showing how many gigabytes you used each month to help you choose the right plan.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'وضع توفير الطاقة' في مودم الـ 4G.",
+    "output": "في إعدادات المودم، ابحث عن 'Power Saving Mode'. عند تفعيله، سيقوم المودم بإيقاف بث الواي فاي تلقائياً في حال عدم وجود أجهزة متصلة لمدة 10 دقائق، مما يحافظ على عمر البطارية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je avoir un 'Détail des appels' pour mon mobile sur les 30 derniers jours ?",
+    "output": "Oui, vous pouvez télécharger votre 'Facture Détaillée' gratuitement sur l'E-Espace Client. Elle contient tous les numéros appelés, la durée et le coût de chaque communication.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My router has a 'WPS' button. Is it safe to use?",
+    "output": "WPS is convenient for connecting devices without a password, but it is considered a security risk. We recommend disabling it in the settings and using a strong WPA2 or WPA3 password instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على سرعة 100 ميجا فقط رغم أن اشتراكي 300 ميجا (ألياف)؟",
+    "output": "تأكد من أن كابل الإيثرنت المستخدم هو من نوع 'Cat5e' أو 'Cat6'. الكابلات القديمة 'Cat5' محدودة بسرعة 100 ميجا فقط. أيضاً، تأكد من أن منفذ الشبكة في حاسوبك يدعم سرعة 'Gigabit'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment changer mon code secret de messagerie vocale ?",
+    "output": "Appelez le 123 depuis votre mobile, choisissez l'option 'Paramètres' puis 'Changer le code secret'. Si vous l'avez oublié, nous pouvons le réinitialiser à '0000' après vérification de votre identité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use an 'Ethernet Switch' to connect my smart TV and gaming console to one port?",
+    "output": "Absolutely. Plug the switch into a LAN port on your modem, and then plug your TV and console into the switch. Both will share the connection with minimal lag and no extra configuration needed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة التواصل الاجتماعي' فقط.",
+    "output": "اطلب الكود *444# واختر 'باقات السوشيال'. توفر هذه الباقات وصولاً غير محدود لتطبيقات مثل واتساب، فيسبوك، وإنستغرام بسعر مخفض دون استهلاك باقة الإنترنت الأساسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon adresse IP change-t-elle tous les jours ?",
+    "output": "C'est ce qu'on appelle une 'IP Dynamique'. Pour optimiser le réseau, nous réattribuons les adresses périodiquement. Si vous avez besoin d'une adresse qui ne change jamais, vous devez souscrire à l'option 'IP Fixe' (réservée aux pros).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I lost my SIM card. How do I block it immediately?",
+    "output": "Call our hotline at 100 from any other local number or visit the nearest agency with your ID. We will block the lost SIM instantly to prevent misuse and issue you a replacement card with the same number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع خدمة الإنترنت عند إجراء مكالمة هاتفية (ADSL)؟",
+    "output": "هذا يعني وجود خلل في 'الفلتر' (Splitter). وظيفته هي فصل إشارة الهاتف عن إشارة الإنترنت. تأكد من توصيل الفلتر بشكل صحيح، أو جرب استبداله بفلتر جديد لحل مشكلة التداخل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma puce 4G dans un modem d'une autre marque ?",
+    "output": "Oui, à condition que le modem soit 'désimlocké' (ouvert à tous les réseaux). Vous devrez configurer manuellement l'APN 'internet.telecom' dans les paramètres du modem pour que la connexion fonctionne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update the 'Firmware' of my home router?",
+    "output": "Most of our routers update automatically during the night. If you want to check manually, go to Management > Firmware Upgrade. Do not turn off the router while the update is in progress, as it could damage the device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية 'إخفاء رقمي' عند الاتصال بالآخرين.",
+    "output": "يمكنك تفعيل هذه الميزة من إعدادات الهاتف (معرف المتصل > إخفاء الرقم). يرجى ملاحظة أن بعض الشبكات قد تمنع استقبال المكالمات المخفية لأسباب أمنية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est victime d'un court-circuit ?",
+    "output": "Si votre téléphone fixe n'a plus de tonalité et que votre modem ADSL ne synchronise plus (voyant ADSL clignote), il y a probablement un court-circuit sur vos câbles. Vérifiez vos prises pour toute trace d'humidité ou d'oxydation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I block specific 'MAC Addresses' from accessing my Wi-Fi via the app?",
+    "output": "Yes, in the 'Device Management' section of our app, you can see all connected devices. Select the device you want to block and click 'Blacklist'. This device will be kicked off and won't be able to reconnect.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لمبة 'Internet' باللون الأحمر في المودم؟",
+    "output": "اللون الأحمر يعني فشل في المصادقة. تأكد من صحة 'اسم المستخدم' و'كلمة السر' في إعدادات PPPoE، أو تأكد من أن اشتراكك الشهري لم ينتهِ بعد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux demander un dégrèvement pour une coupure de 48h ?",
+    "output": "Oui, si la coupure est due à un incident sur notre réseau. Vous devez déposer une réclamation via l'application. Une remise au prorata de la durée de l'interruption sera créditée sur votre prochaine facture.",
+    "lang": "fr"
+  }
+]

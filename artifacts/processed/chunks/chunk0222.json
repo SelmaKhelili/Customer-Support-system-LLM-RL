@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi le bouton 'Payer' est-il désactivé alors que j'ai rempli tous les champs ?",
+    "output": "C'est souvent un bug de 'Validation de Formulaire' invisible. Un champ (comme le numéro de téléphone) peut exiger un format spécifique que vous n'avez pas respecté, mais le message d'erreur ne s'affiche pas. Vérifiez qu'il n'y a pas d'espaces superflus. Techniquement, c'est un 'Frontend Logic Bug' où l'état du bouton ne se met pas à jour malgré la validité des données.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'API Documentation' and why should a support agent look at it?",
+    "output": "API documentation explains how data is exchanged between systems (like your store and a shipping carrier). If a customer gets an 'Error Code 402', the support agent can check the documentation to see it means 'Payment Required' or 'Insufficient Funds'. This allows the agent to give a specific answer instead of saying 'I don't know what happened.'",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي 'تذكرة الدعم' (Support Ticket) وكيف يتم ربطها برقم الـ Bug؟",
+    "output": "التذكرة هي سجل لمشكلتك. عندما يكتشف الموظف أنها مشكلة تقنية عامة، يقوم بربط تذكرتك بـ 'رقم خلل' (Bug ID) في نظام المطورين (مثل Jira). هكذا، عندما يقوم المبرمج بإصلاح الكود، يتم إغلاق جميع التذاكر المرتبطة به تلقائياً وإرسال إشعار للعملاء بأن المشكلة قد حُلت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment gérer un bug de 'Stock Fantôme' (produit affiché disponible mais impossible à acheter) ?",
+    "output": "C'est un bug de 'Cache d'Inventaire'. Le site web affiche une version sauvegardée de la page où le produit était encore là, alors que la base de données réelle indique zéro. Le support doit s'excuser pour cette fausse information et demander aux techniciens de forcer une 'Actualisation du Cache' pour synchroniser le site avec l'entrepôt.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Regression' and why did a feature that worked yesterday break today?",
+    "output": "A regression happens when a developer fixes 'Bug A' but accidentally breaks 'Feature B' in the process. This is common in complex systems like order tracking. To prevent this, teams use 'Automated Regression Testing' to check that all existing features still work every time a tiny bit of new code is added to the system.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm receiving a '504 Gateway Timeout' when trying to load my order history. What does this mean?",
+    "output": "A 504 error occurs when one server on the internet does not receive a timely response from another server it needs to access. In a support system, this usually means the 'Database Server' is overwhelmed or down, preventing the 'Web Server' from retrieving your order details. It's a server-side infrastructure bug that requires the engineering team to optimize database queries or increase server capacity.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي 'لغة برمجية' (Code) بدلاً من خريطة التتبع في الرسالة النصية؟",
+    "output": "هذا خلل في 'تحليل البيانات' (Parsing Bug). بدلاً من قيام المتصفح بتحويل الرابط إلى خريطة تفاعلية، قام بعرض الكود الخام (مثل JSON أو HTML). قد يكون السبب خطأ في 'رأس الصفحة' (Content-Type Header) المرسل من السيرفر، مما جعل الهاتف لا يتعرف على نوع المحتوى. أبلغ الدعم الفني ليرسلوا لك رابطاً مباشراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne le 'Single Sign-On' (SSO) et pourquoi est-ce que je ne peux plus me connecter avec Google ?",
+    "output": "Le SSO permet d'utiliser un seul compte (comme Google) pour plusieurs services. Si la connexion échoue, c'est souvent un bug de 'Handshake' (poignée de main) : le 'Token' envoyé par Google n'est pas accepté par le site marchand à cause d'un décalage d'horloge serveur ou d'un certificat SSL expiré. Essayez de vider le cache de votre navigateur pour réinitialiser la session.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Database Locking' and why is it preventing me from updating my profile?",
+    "output": "Database locking is a safety mechanism that prevents two people (or a user and an automated system) from changing the same piece of data at the exact same time. If a bug occurs where a 'Lock' isn't released, your profile becomes 'Read-Only.' Support must manually clear the stuck process or 'Lock' in the database to allow updates again.",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل يقول إنه قام بحذف 'سلة التسوق' لكن المنتجات لا تزال تظهر فيها.",
+    "output": "هذا خلل في 'مزامنة الكاش المحلي' (Local Storage/Cache Sync). المتصفح يقوم بعرض نسخة مخزنة قديماً للسلة ولا يتواصل مع السيرفر لتحديثها. اطلب من العميل الضغط على 'تحديث إجباري' (Ctrl+F5)؛ إذا لم ينجح ذلك، فالمشكلة في كود 'الاستجابة' (Callback) الذي فشل في إرسال أمر الحذف لقاعدة البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un 'Memory Leak' (Fuite de mémoire) et comment cela affecte-t-il le suivi en temps réel ?",
+    "output": "Une fuite de mémoire se produit lorsqu'une application utilise de plus en plus de RAM sans jamais la libérer. Pour un utilisateur, cela se traduit par un site de suivi qui devient de plus en plus lent au fil des minutes jusqu'au plantage du navigateur. C'est un bug de développement qui nécessite une optimisation du code JavaScript.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I found a bug where I can apply the same 'First Purchase' discount code twice. Should I report it?",
+    "output": "Yes! This is a 'Logic Flaw' or 'Coupon Abuse' bug. The system fails to check the 'Used' flag on your account before applying the discount. Reporting it helps the company fix the database check and ensures the system remains fair for everyone. Most companies appreciate 'Bug Bounty' reports for these financial logic errors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Blue-Green Deployment' وكيف يقلل من الأعطال التقنية؟",
+    "output": "هي استراتيجية لتحديث الموقع دون توقف. يتم تشغيل نسختين: القديمة (Blue) والجديدة (Green). يتم تحويل العملاء للنسخة الجديدة تدريجياً. إذا ظهر 'Bug' مفاجئ في النسخة الجديدة، يمكن للمهندسين إعادة جميع العملاء للنسخة القديمة المستقرة فوراً بضغطة زر واحدة، مما يقلل من وقت تعطل الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon lien de téléchargement de facture expire-t-il après seulement 5 minutes ?",
+    "output": "C'est un bug de configuration du 'TTL' (Time To Live) des URLs signées. Pour des raisons de sécurité, ces liens sont temporaires, mais 5 minutes est une durée trop courte pour la plupart des clients. Le support technique doit augmenter cette limite à 1 heure ou 24 heures dans les paramètres de stockage (S3/Cloud Storage).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Log Aggregation' and how does it help support find my missing order?",
+    "output": "Log aggregation tools (like Splunk or ELK) collect every error and action from across different servers into one searchable place. When you report a missing order, a support engineer searches these logs for your 'Order ID' to see exactly where the process stopped—whether it was a payment failure or a warehouse sync error.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm trying to print my return label, but the PDF is just a blank page. What's happening?",
+    "output": "This is typically a 'Dynamic Rendering' bug. The server generates the PDF structure but fails to pull your order data into the template. It can also be caused by a 'Font Embedding' error where the barcode font isn't loaded correctly. Try opening the link in a different PDF viewer or browser; if it’s still blank, the support team needs to regenerate the file on the backend.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي الموقع رسالة 'غير مسموح لك بالدخول' (Access Denied) عند محاولة فتح حسابي؟",
+    "output": "هذا خلل في 'إدارة الأذونات' (RBAC Bug). قد يكون النظام قد صنف حسابك بشكل خاطئ أو أن هناك تعارضاً في 'جلسة العمل' (Session) الخاصة بك. جرب تسجيل الخروج ثم الدخول مجدداً، أو مسح الكوكيز. تقنياً، قد تكون المشكلة في 'خادم التحقق' (Auth Server) الذي فشل في قراءة صلاحياتك بشكل صحيح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une 'API idempotente' et pourquoi est-ce important pour éviter les doubles paiements ?",
+    "output": "L'idempotence garantit que si vous envoyez la même requête plusieurs fois (par exemple en cliquant deux fois sur 'Payer'), le résultat sera le même que si vous ne l'aviez envoyée qu'une seule fois. Si l'API n'est pas idempotente, c'est un bug de conception qui peut entraîner deux débits bancaires pour une seule commande.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Version Mismatch' in a mobile app and why does it break order tracking?",
+    "output": "A version mismatch occurs when your mobile app expects one data format, but the server sends a new one. This often happens after a major update. If you don't update your app, the tracking page might crash or show 'Error 0' because it doesn't understand the new information structure coming from the backend.",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل يشتكي أن 'شريط البحث' يعطي نتائج لمنتجات غير موجودة في المخزون.",
+    "output": "هذا خلل في 'فهرسة البحث' (Indexing Bug). محرك البحث لا يقوم بتحديث قائمة المنتجات بشكل فوري (Real-time). الحل التقني هو برمجة 'تحديث تلقائي' للفهرس بمجرد وصول كمية المنتج إلى صفر، أو إضافة 'فلتر' برمجي في صفحة النتائج يخفي المنتجات غير المتوفرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment gérer un bug de 'Géolocalisation IP' qui affiche la mauvaise devise (ex: Dollars au lieu d'Euros) ?",
+    "output": "C'est un bug de détection basé sur l'adresse IP. Si votre fournisseur d'accès utilise des serveurs basés à l'étranger ou si vous utilisez un VPN, le site se trompe de région. Le support doit vous permettre de forcer manuellement le choix de la devise dans le pied de page (footer) pour contourner cette erreur de détection automatique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Load Testing' and why did the tracking system crash during the holiday sale?",
+    "output": "Load testing simulates thousands of users visiting the site at once to see where it breaks. If the system crashed during a sale, it means the 'Load Balancing' failed or the server hit its 'Connection Limit' bug. Engineers must use the data from the crash to increase 'Concurrency' limits for the next peak event.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi l'application me demande-t-elle de 'Réinitialiser mon mot de passe' à chaque connexion ?",
+    "output": "C'est un bug de 'Flag' (drapeau) dans la base de données. Le champ 'password_reset_required' est resté bloqué sur 'Vrai' même après votre changement. Le support technique doit réinitialiser ce paramètre manuellement sur votre profil utilisateur pour stopper cette boucle infinie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Race Condition' in an inventory system when two people buy the last item?",
+    "output": "It's a timing bug. If two users click 'Buy' at the same millisecond, the system might check the stock for both and see '1 item left' before it has time to subtract for the first user. Both orders get confirmed, but only one can be fulfilled. This results in a 'Stock Discrepancy' bug that support must resolve by canceling one order.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm seeing 'Error 422: Unprocessable Entity' when entering my credit card details. What does this mean?",
+    "output": "This is a validation bug. The server understands your request, but the data you provided doesn't meet its specific rules (e.g., the expiration date format is wrong, or the card type isn't supported). Technically, the 'Frontend' failed to catch the error before sending it to the 'Backend'. Double-check for typos; if it persists, the payment gateway's validation logic needs an update.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر 'علامات استفهام' (???) بدلاً من اسم المنتج في فاتورتي؟",
+    "output": "هذا خلل في ترميز النصوص (Character Encoding). يحدث عندما يتم حفظ البيانات بتنسيق لا يدعم اللغة العربية (مثل Latin-1) بدلاً من التنسيق العالمي (UTF-8). يحتاج الفريق التقني لضبط 'قاعدة البيانات' لتدعم النصوص الموحدة لضمان ظهور الحروف العربية بشكل صحيح في الفواتير والتقارير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un 'Memory Leak' et pourquoi mon navigateur plante-t-il sur la page de suivi ?",
+    "output": "Une fuite de mémoire survient quand le code JavaScript demande de la mémoire vive (RAM) pour afficher des données (comme la carte de suivi) mais 'oublie' de la rendre. Au fil du temps, l'onglet consomme toute la RAM disponible et finit par geler ou planter. C'est un bug de performance qui nécessite un nettoyage des 'Event Listeners' dans le code.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'API Rate Limiting' and why am I blocked from tracking my package?",
+    "output": "Rate limiting is a security 'throttle'. If you (or a browser extension) refresh the page too many times, the server blocks your IP to prevent a DDoS attack. If this happens to regular users, the 'Threshold' bug is set too low, and developers need to relax the rules for the tracking endpoint.",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل يقول إن الموقع 'يعلق' (Freeze) تماماً عند محاولة اختيار موعد التوصيل.",
+    "output": "هذا غالباً تعارض في الجافا سكريبت (Main Thread Block). قد يكون هناك كود برمي يحاول معالجة بيانات كثيرة في وقت واحد أو ينتظر رداً من 'سيرفر' خارجي لا يستجيب. اطلب من العميل محاولة 'تحديث الصفحة'؛ تقنياً، يجب على المطورين استخدام 'Asynchronous Loading' لمنع واجهة المستخدم من التجمد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-ce que je reçois des notifications pour une commande qui n'est pas la mienne ?",
+    "output": "C'est un bug de Cross-talk ou de Session Leak. Il arrive que le système attribue par erreur votre identifiant de session à un autre utilisateur, ou qu'une base de données 'Cache' renvoie la mauvaise information. C'est une faille de confidentialité critique qui doit être signalée immédiatement pour que les 'Tokens' de sécurité soient réinitialisés.",
+    "lang": "fr"
+  }
+]

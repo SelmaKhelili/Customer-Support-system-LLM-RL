@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "My new phone is asking for a 'Network PIN'. What is that?",
+    "output": "A Network PIN (or Account PIN) is a 4 to 8-digit security code you created when you first opened your account with us. It's used to verify your identity before making major account changes. If you've forgotten it, I can send a temporary one-time passcode to your phone to help you reset it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I accidentally dropped my phone in the pool. I have insurance through you guys.",
+    "output": "I can definitely help you file an insurance claim. Since it's liquid damage, the insurance provider will charge a deductible based on the model of your phone, and ship a replacement device to your door via overnight shipping. I will transfer you to our claims department to process the replacement right now.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can you see my text messages on your end?",
+    "output": "No, absolutely not. For privacy and legal reasons, customer support representatives cannot see the contents of your text messages or listen to your phone calls. We can only see the date, time, and phone number of the messages sent and received for billing purposes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is there a fee to pay my bill over the phone with a live agent?",
+    "output": "Yes, there is a $5 convenience fee for agent-assisted payments. However, you can completely avoid this fee by paying through our automated phone system, using our mobile app, or logging into your account online. I can gladly walk you through how to use the app right now!",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to block my child from using the internet after 10 PM.",
+    "output": "You can easily set up 'Bedtime Routines' using our mobile router app! Once logged in, go to the 'Family Profiles' section. You can assign all your child's devices to their profile and set a schedule that automatically pauses their Wi-Fi access between 10 PM and 7 AM every day.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My bill says I used 500GB of data, but I hardly use the internet!",
+    "output": "High data usage is rarely from web browsing. It's almost always caused by streaming high-definition video on smart TVs, leaving a security camera streaming 24/7, or large video game updates downloading in the background. I recommend checking your gaming consoles or streaming boxes first.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm deploying with the military next month. What happens to my contract?",
+    "output": "First, thank you for your service. Under the Servicemembers Civil Relief Act (SCRA), you can suspend your line for up to 39 months without billing, or you can cancel your contract entirely without any early termination fees. We just need a copy of your deployment orders to process it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my caller ID show up as 'Wireless Caller' instead of my name?",
+    "output": "By default, your account may just pass generic information to other carriers. I can easily update your 'Share Name ID' setting on our end. Just tell me how you want your first and last name to display, and it will start showing up on landlines and other phones within 48 hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I keep getting an 'Error 38' when trying to text my friend.",
+    "output": "Error 38 usually indicates a problem with your SMS Message Center Number (SMSC) settings, often caused by a recent software update or moving your SIM to a new phone. Please restart your phone first. If that fails, I can send an 'Over-The-Air' update to your SIM card to refresh its network settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I return the old router after you sent me an upgraded one?",
+    "output": "You have a few easy options! You can drop it off at any of our retail store locations for an instant receipt, or you can take it to any UPS Store unboxed. Just tell the UPS clerk you are returning equipment to us, and they will scan it, box it, and ship it back to us entirely for free.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I noticed an unauthorized line was added to my account yesterday.",
+    "output": "Please hold on while I secure your account immediately. I am escalating this to our Fraud Department right now. We will remove the fraudulent line, reverse any activation fees or device charges associated with it, and help you change your account PIN and passwords to prevent further unauthorized access.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I have a collection agency calling me for a bill I already paid.",
+    "output": "I apologize for the stress this is causing. Let's look into this. If your payment crossed paths in the mail or system while the account was being sent to collections, there can be a delay. I see your payment was posted on our end. Let me provide you with a 'Paid in Full' confirmation number to give to the agency.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between your 300 Mbps and 1 Gig internet plans?",
+    "output": "300 Mbps is fantastic for small households with 2 to 4 devices browsing, streaming Netflix, and casual gaming. The 1 Gig (1000 Mbps) plan is built for large homes with heavy usage: downloading massive games, 4K streaming on multiple TVs simultaneously, and ensuring low latency for competitive gaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone is showing an SOS only message at the top.",
+    "output": "An 'SOS only' message means your phone has completely lost connection to our network, but is legally allowed to connect to any other carrier's tower strictly for emergency 911 calls. Try toggling Airplane Mode on and off, or resetting your Network Settings. If it persists, your SIM card might be damaged and need replacing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you charge extra for a paper bill in the mail?",
+    "output": "We do not charge a fee for receiving a paper bill. However, you are currently enrolled in a plan that requires 'Paperless Billing' and 'AutoPay' to receive a $10 monthly discount. If you choose to switch back to paper statements via mail, you will lose that $10 discount on your account.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I keep my current phone number if I switch to your company?",
+    "output": "Absolutely! It's called 'Porting'. Just make sure you DO NOT cancel your service with your current provider yet. When you sign up with us, provide your current phone number, account number, and your current carrier's Transfer PIN. We handle the background work, and your old service automatically cancels once the number moves over.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am calling to report a wire hanging very low over my driveway.",
+    "output": "Safety is our priority. I will immediately dispatch an emergency field technician to inspect the line. Even if you think it's a harmless telecom wire, please treat it as a live power line—do not touch it or try to move it yourself. The technician will be there within 2 to 4 hours to secure it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My voicemail is in Spanish but I want it in English.",
+    "output": "I can fix that for you right here. I am updating your voicemail language preference from Spanish to English in our system. The next time you dial in to check your messages or change your greeting, the automated prompts will all be in English.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I just paid off my phone installment plan. Will my bill go down?",
+    "output": "Yes, it will! Since you've completed your 24-month installment agreement, the monthly device charge (which was $25/month) will automatically fall off your next billing cycle. Moving forward, you will only be billed for your cellular plan and taxes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my phone say LTE when I am paying for 5G?",
+    "output": "While you are on a 5G-enabled plan, actual 5G connection depends on the tower you are currently connected to. If you are inside a thick building or traveling through a rural area where 5G hasn't been deployed yet, your phone will automatically seamlessly drop back to our reliable LTE network to keep you connected.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need help setting up Call Forwarding to my office phone.",
+    "output": "I can help with that! On your mobile phone, open the Phone dialer app, dial *72 followed by the 10-digit number of your office phone, and press call. You'll hear a confirmation beep. All calls will now go to your office. To turn it off later, just dial *73 and press call.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my account asking me for a 'Down Payment' to upgrade my phone?",
+    "output": "Down payments on new devices are determined by an internal credit check and your payment history with us. If the system flags missed or late payments in the last 12 months, or if you haven't established enough tenure, it may require a down payment to finance a high-end device like the newest iPhone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My father passed away and I need to close his account.",
+    "output": "Please accept my deepest condolences for your loss. I will make this as easy as possible for you. I can waive any early termination fees immediately. I just need you to provide the account number and, if possible, email us a copy of the death certificate to our secure portal so we can permanently close the account and forgive any remaining balance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change my WiFi password?",
+    "output": "Hello! You can easily change your password using our mobile app under the 'Network Settings' tab, or by logging into the router's admin page at 192.168.1.1 using the credentials on the back sticker.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My internet keeps dropping every few minutes.",
+    "output": "I'm sorry to hear that! Frequent drops often indicate a loose cable or a localized outage. Please check that the fiber cable is securely plugged in, and I'll run a quick diagnostic on your line from our end.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is 5G the same as 5GHz Wi-Fi?",
+    "output": "Great question! They are different. '5G' refers to the 5th generation of mobile cellular networks, while '5GHz' is a frequency band used by your home Wi-Fi router for faster, short-range connections.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I hide my Wi-Fi network name?",
+    "output": "Yes, you can! This is called hiding the SSID. You can toggle this option in your router's wireless settings. Keep in mind you'll need to manually type the network name on new devices to connect them.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my smart TV keep buffering?",
+    "output": "Buffering on a TV is usually caused by a weak Wi-Fi signal. Since TVs are often near metal components or walls, connecting it directly to the router with an Ethernet cable usually resolves this instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do I need to buy a special gaming router?",
+    "output": "Not necessarily! Our standard fiber router handles gaming very well, especially if you use an Ethernet cable. Gaming routers mostly offer advanced traffic prioritization (QoS) which you might only need if your house has heavy simultaneous downloads.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is Wi-Fi 6?",
+    "output": "Wi-Fi 6 is the latest wireless standard designed to handle many connected devices at once more efficiently. If you have our latest router and Wi-Fi 6 compatible phones, you'll notice much better performance when the whole family is online.",
+    "lang": "en"
+  }
+]

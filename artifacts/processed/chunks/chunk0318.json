@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi mon Wi-Fi est plus rapide quand je suis à côté de la box ?",
+    "output": "C'est la loi de la physique : plus on s'éloigne, plus l'onde s'affaiblit et plus les obstacles (murs, meubles) interfèrent. Le Wi-Fi est une onde radio; elle perd de sa force à chaque centimètre parcouru.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'DHCP Lookup Failed' on my smart TV?",
+    "output": "Your TV couldn't get an address from the router. Unplug the TV from the wall for 60 seconds (cold reboot). When it starts back up, it will ask for a fresh IP and usually connects fine. TVs are notorious for 'lazy' network cards.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل ميزة 'IPTV' الموجودة في إعدادات المودم؟",
+    "output": "هذه الميزة مخصصة لفصل قنوات التلفزيون التي تأتي عبر الإنترنت عن تصفح الويب العادي. هي تضمن أن لا يتقطع البث التلفزيوني إذا بدأ شخص ما بالتحميل. اتركها كما هي إلا إذا أخبرك التقني بتغييرها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser ma box contre les attaques par force brute ?",
+    "output": "Changez le mot de passe d'accès à l'interface (celui qui remplace 'admin'). Utilisez au moins 12 caractères. Désactivez aussi l'accès à distance (Remote Management) pour que personne ne puisse tenter de se connecter depuis l'extérieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Roaming' and does it work with Wi-Fi repeaters?",
+    "output": "Roaming is when your phone switches to the strongest signal automatically. Most cheap repeaters don't support it well, so your phone 'clings' to the weak signal until it dies. For seamless roaming, you need a Mesh system.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقوية الويفي بوضع المودم داخل 'علبة كرتون'؟",
+    "output": "لا، الكرتون لا يقوي الإشارة بل قد يسبب احتباس الحرارة للمودم. إذا كنت تريد توجيه الإشارة، استخدم عاكساً معدنياً (مثل القصدير) خلف الهوائيات فقط. الكرتون لا فائدة منه في عالم الأمواج الراديوية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box redémarre toute seule à midi pile ?",
+    "output": "Certains routeurs ont un 'Auto-Reboot' programmé pour se rafraîchir. Vérifiez dans 'System Tools' s'il n'y a pas un planning activé. Si ce n'est pas le cas, c'est peut-être une micro-coupure de courant liée au réseau électrique du quartier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'ERR_NAME_NOT_RESOLVED' on my phone?",
+    "output": "This is a DNS error. Your phone can't find the site. Go to your Wi-Fi settings, set IP to 'Static', and enter DNS 1: 8.8.8.8 and DNS 2: 8.8.4.4. This bypasses the ISP's DNS and usually solves the problem instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping Spiking' وكيف أتخلص منه؟",
+    "output": "هو قفز البينغ فجأة من 60 إلى 500 ثم عودته. سببه غالباً شخص يحمل ملفات في الخلفية أو ضعف إشارة الواي فاي. استخدم كابل إيثرنت وأغلق تطبيقات المزامنة (Cloud) وستختفي هذه القفزات المزعجة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma fibre est tordue ?",
+    "output": "Regardez le câble jaune. Si vous voyez une pliure serrée (comme un pli de papier), la fibre est endommagée. Le signal sera très faible ou inexistant. Une fibre doit toujours former des boucles larges et douces.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the 'WLAN Schedule' feature for?",
+    "output": "It allows you to turn off Wi-Fi automatically during certain hours (e.g., from 1 AM to 7 AM). It's great for saving power, reducing 'electronic noise' while you sleep, and making sure the kids aren't online all night.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تفتح مواقع معينة في مودم اتصالات الجزائر؟",
+    "output": "قد تكون هذه المواقع محجوبة أو هناك مشكلة في الـ DNS. جرب استخدام تطبيق VPN بسيط؛ إذا فتح الموقع، فالمشكلة في مزود الخدمة. إذا لم يفتح، فالموقع نفسه قد يكون متوقفاً عن العمل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser ma propre box achetée en Europe ?",
+    "output": "En ADSL, oui, il suffit de la configurer. En Fibre, c'est très difficile car l'ONT doit être enregistré chez Algérie Télécom. Il vaut mieux utiliser votre box européenne comme 'Routeur' derrière la box Idoom pour profiter de ses fonctionnalités.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Network security key mismatch'?",
+    "output": "Your computer is trying an old password. Click 'Forget Network', then select your Wi-Fi again and type the password carefully. Watch out for 'Caps Lock' and the 'O' vs '0' confusion—they are the most common culprits!",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل ميزة 'Wireless MAC Filter'؟",
+    "output": "تسمح لك بتحديد أجهزة معينة فقط يمكنها الاتصال بالويفي. حتى لو عرف شخص ما كلمة السر، فلن يستطيع الدخول إلا إذا كان رقم هاتفه (MAC) مسجلاً عندك. هي أقوى وسيلة حماية ضد المتطفلين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse est bloquée à 100 Mbps alors que j'ai 300 Mbps ?",
+    "output": "Vérifiez votre câble Ethernet. S'il n'a que 4 fils à l'intérieur (ou s'il est marqué Cat5), il est limité à 100 Mbps. Il vous faut un câble **Cat5e** ou **Cat6** avec les 8 fils pour débloquer toute la puissance de la fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' and how do I measure it?",
+    "output": "Jitter is the variation in ping. High jitter makes voice calls sound robotic and games feel 'stuttery'. You can measure it on Speedtest.net (click 'more info'). A good connection should have jitter under 5ms.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر 'المرآة' في الغرفة على إشارة الواي فاي؟",
+    "output": "نعم، وبشكل كبير! المرايا تعكس أمواج الواي فاي لأنها تحتوي على طبقة معدنية خلف الزجاج. إذا كان المودم مقابل مرآة، فقد تلاحظ ضعف الإشارة في الجهة المقابلة لها. حاول إبعاد المودم عن المرايا الكبيرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I just got Fiber 300 Mbps but my laptop only gets 40 Mbps. Is the ISP lying?",
+    "output": "Not necessarily! If you're on a 2.4GHz Wi-Fi band or using an old '802.11n' laptop, you've hit a physical speed limit. It’s like trying to pour a bucket of water through a straw. Connect via a Cat6 Ethernet cable; if you see 300 Mbps there, your Wi-Fi hardware is the bottleneck.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي علامة تعجب صفراء على أيقونة الواي فاي في ويندوز؟",
+    "output": "هذه العلامة تعني 'متصل ولكن لا توجد إنترنت'. المودم يرسل إشارة واي فاي، لكنه لا يتلقى بيانات من الخارج. جرب إطفاء المودم لمدة دقيقة وإعادة تشغيله. إذا استمر المشكل، تفقد لمبة 'Internet' أو 'PON'؛ إذا كانت حمراء، فاتصل بـ 100.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment accéder à l'interface 'Admin' avancée d'un modem Huawei ?",
+    "output": "Sur beaucoup de modèles Idoom, l'utilisateur standard est 'admin'. Pour les réglages profonds, l'identifiant est souvent 'telecomadmin' avec le mot de passe 'admintelecom'. Attention : ne touchez à rien si vous ne savez pas ce que c'est, vous pourriez couper votre ligne !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is there a way to make my ping stable while my sister is watching Netflix?",
+    "output": "Yes, it’s called QoS (Quality of Service). Go to your router settings and prioritize your PC's IP address or the 'Gaming' traffic class. This tells the router: 'Send game data first, and let Netflix wait for a microsecond.' It stops the sudden lag spikes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'SNR Margin' وكيف أعرف أن خطي الـ ADSL ضعيف؟",
+    "output": "الـ SNR هو مقياس 'نقاء' الإشارة من الضجيج. إذا كان الرقم أقل من 6dB، فخطك سيتوقف كثيراً. من 10dB إلى 20dB يعتبر جيداً. إذا كان الرقم منخفضاً، تأكد من جودة الأسلاك في منزلك أو اطلب من التقني تغيير 'البورت' في السنترال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le Wi-Fi 6 est vraiment utile en Algérie ?",
+    "output": "Si vous avez la fibre 100 Mbps ou plus, oui ! Le Wi-Fi 6 gère mieux les multiples appareils (télés, smartphones, domotique) sans ralentir. Si vous n'avez que l'ADSL 10 Mbps, le Wi-Fi 6 ne changera rien à votre vitesse internet, car votre ligne est déjà le goulot d'étranglement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My router is making a high-pitched whistling sound. Is it going to explode?",
+    "output": "It's likely 'Coil Whine'—vibrating electronic components. It's usually harmless but annoying. However, if it's accompanied by a burnt smell or the router keeps rebooting, the power adapter is failing. Replace the adapter before it actually kills the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير قناة الواي فاي لتفادي تداخل الجيران؟",
+    "output": "ادخل لصفحة المودم (192.168.1.1)، اذهب لـ Wireless Settings وغير Channel من Auto إلى رقم محدد. للتردد 2.4GHz، الأرقام 1، 6، و 11 هي الأفضل لأنها لا تتداخل مع بعضها. جرب كل واحدة وشاهد أيها الأسرع في غرفتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble Ethernet de 50 mètres sans perte de vitesse ?",
+    "output": "Oui, sans aucun problème. Les câbles Ethernet (Cat5e ou Cat6) gardent leur pleine vitesse jusqu'à 100 mètres. C'est bien plus stable et rapide que n'importe quel répéteur Wi-Fi. Si vous pouvez passer un câble, faites-le !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the difference between a 'Soft Reset' and a 'Hard Reset'?",
+    "output": "A Soft Reset is just turning it off and on (restarting). A Hard Reset is pushing the tiny 'Reset' hole with a needle for 10 seconds. Warning: The Hard Reset deletes your Wi-Fi name, password, and ISP login! Don't do it unless you have your contract papers ready.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني التقني دائماً تغيير 'السبليتر' (Splitter)؟",
+    "output": "لأن السبليتر قطعة رخيصة وتتلف بسرعة بسبب الرطوبة أو الحرارة. وظيفته فصل صوت الهاتف عن بيانات الإنترنت. إذا كان تالفاً، فستسمع 'خروشة' في الهاتف وتنقطع الإنترنت بمجرد أن يتصل بك شخص ما.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer l'accès YouTube sur le téléphone de mon fils via le modem ?",
+    "output": "Cherchez l'option 'URL Filter' ou 'Parental Control'. Ajoutez 'youtube.com' et 'googlevideo.com' à la liste noire pour l'adresse MAC de son téléphone. Il pourra toujours naviguer ailleurs, mais les vidéos ne chargeront plus. Radical, non ?",
+    "lang": "fr"
+  }
+]

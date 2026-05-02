@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا تنخفض السرعة عند استخدام 'موزع' (Switch) رخيص؟",
+    "output": "لأن الموزعات القديمة أو الرخيصة تعمل بسرعة **100 ميغا** فقط (Fast Ethernet). إذا كان اشتراكك في الألياف 300 ميغا، فالموزع سيخنقها ويحولها لـ 100 ميغا كحد أقصى. تأكد دائماً من شراء موزع مكتوب عليه **Gigabit** أو **10/100/1000**.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box clignote en rouge après un orage ?",
+    "output": "C'est mauvais signe. Soit la foudre a grillé le port optique, soit elle a endommagé l'équipement de l'opérateur dans votre quartier. Essayez de débrancher l'alimentation pendant 5 minutes. Si le rouge persiste, il faudra appeler le service technique pour un changement de matériel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Network Isolation' on a guest network?",
+    "output": "It's a security feature that lets guests use your internet but prevents them from 'talking' to your other devices. This means a guest can't accidentally (or intentionally) access your NAS, your smart cameras, or try to hack your main PC. Always enable it for visitors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة الـ 'Symmetric Fiber' وهل توجد في الجزائر؟",
+    "output": "الألياف المتماثلة تعني أن سرعة الرفع (Upload) تساوي سرعة التحميل (Download). في 2026، أغلب العروض المنزلية في الجزائر لا تزال غير متماثلة (الرفع أقل). الألياف المتماثلة مخصصة عادة للشركات والمحترفين وتكون تكلفتها أعلى بكثير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser mon routeur contre les attaques 'Brute Force' ?",
+    "output": "1. Changez le nom d'utilisateur 'admin' par défaut. 2. Utilisez un mot de passe complexe pour l'interface. 3. Désactivez l'accès à distance (Remote Management) via internet. En 2026, la plupart des pirates ne passent pas par le Wi-Fi, mais tentent d'entrer par l'interface de gestion mal protégée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Multi-Link Operation' (MLO)?",
+    "output": "It’s the 'Holy Grail' of Wi-Fi 7. It allows a device to connect to the 5GHz and 6GHz bands **simultaneously**. Instead of picking one, it uses both to send data. This drastically reduces lag and boosts speed to levels that rival a physical Ethernet cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني التقني عدم طي كابل الألياف البصرية بزاوية حادة؟",
+    "output": "لأن الألياف مصنوعة من الزجاج. الطي الحاد (مثل طي الورقة) يكسر الشعيرة الزجاجية الداخلية أو يغير زاوية انعكاس الضوء، مما يؤدي لضياع الإشارة (High Attenuation). يجب أن يكون الكابل دائماً في شكل منحنيات دائرية واسعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un routeur 4G comme simple répéteur ?",
+    "output": "Oui, si le firmware le permet (mode 'Access Point' ou 'WDS'). Cependant, les routeurs 4G ne sont pas optimisés pour cela et ont souvent une portée Wi-Fi médiocre. Il vaut mieux investir dans un vrai répéteur dédié qui consommera moins d'énergie et sera plus stable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Double NAT' for my Xbox or PlayStation?",
+    "output": "Double NAT happens when you have two routers connected in a row. To fix it, put your ISP modem in 'Bridge Mode' OR put your gaming router in the ISP modem's **DMZ**. This opens the path so your console can talk directly to the game servers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ VPN يستهلك باقة الإنترنت بسرعة أكبر؟",
+    "output": "نعم، بنسبة بسيطة (حوالي 5% إلى 10%). التشفير يضيف بيانات إضافية لكل 'حزمة' ترسلها. إذا كنت تستخدم باقة محدودة (مثل 4G)، فالعلم أن الـ VPN سينهي الرصيد أسرع قليلاً من المعتاد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi est lent alors que je suis seul sur le réseau ?",
+    "output": "Vérifiez vos 'tâches de fond'. En 2026, Windows Update, les sauvegardes Google Photos ou iCloud peuvent saturer votre upload sans que vous le sachiez. Si l'upload est saturé, le download devient lent car votre PC n'arrive plus à envoyer les 'accusés de réception' aux serveurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'mDNS' (Bonjour) and why is it useful?",
+    "output": "mDNS allows devices like iPhones and Printers to find each other on a local network without a central server. It’s what makes that 'Print' button or 'AirPlay' icon appear magically. If your router blocks Multicast, these features will stop working immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'VLAN ID' الخاص باتصالات الجزائر؟",
+    "output": "بالنسبة لخدمة الإنترنت في أغلب مناطق الجزائر، الـ VLAN ID المستخدم هو **10**. إذا اشتريت راوتر خاصاً (مثل TP-Link أو Asus) وتريد استخدامه بدل مودم الشركة، يجب عليك إدخال هذا الرقم في إعدادات الـ IPTV/VLAN لكي تشتغل الإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment réinitialiser ma box sans perdre mes identifiants ?",
+    "output": "C'est impossible. Un 'Hard Reset' (bouton à l'arrière) efface tout. Avant de le faire, assurez-vous d'avoir votre nom d'utilisateur (nom@idoom.dz) et votre mot de passe écrits quelque part. Sinon, vous devrez aller à l'agence pour les récupérer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does a 'Gaming Router' really reduce lag?",
+    "output": "It doesn't change the physics of your internet line, but it has a faster CPU and better **QoS software**. It can prioritize your game packets over your sister's 4K Netflix stream. So, it doesn't make your 'internet' faster, but it makes your 'gaming experience' smoother when the house is busy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على 'بينغ' عالي في الألعاب رغم أن عندي ألياف بصرية؟",
+    "output": "الألياف تضمن لك وصولاً سريعاً للسنترال، لكن 'البينغ' يعتمد على المسافة بين الجزائر وسيرفر اللعبة (غالباً في أوروبا). إذا كان المسار (Routing) الذي تتخذه بياناتك سيئاً أو يمر عبر دول بعيدة، سيرتفع البينغ. جرب استخدام VPN موجه للألعاب لتحسين المسار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le Wi-Fi 6E est-il plus cher ?",
+    "output": "Le Wi-Fi 6E utilise une nouvelle bande de fréquence : le **6 GHz**. Cela nécessite des composants radio plus complexes et plus précis. C'est le prix de la tranquillité : sur cette bande, il n'y a aucun voisin, aucune interférence, juste une vitesse pure et cristalline.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find my router's IP address if 192.168.1.1 doesn't work?",
+    "output": "Open Command Prompt (CMD) on Windows, type `ipconfig`, and look for '**Default Gateway**'. That number is your router's address. Some brands use 192.168.0.1 or 192.168.31.1 (like Xiaomi). Always trust the Default Gateway number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقوية إشارة الواي فاي باستخدام 'ورق الألمنيوم'؟",
+    "output": "هذه 'خدعة' قديمة لكنها تعمل تقنياً. وضع ورق الألمنيوم خلف هوائيات المودم بشكل مقوس يوجه الإشارة للأمام ويمنعها من الضياع خلف الجدار. هي ليست حلاً احترافياً، لكنها قد تزيد 'شرطة' واحدة من الإشارة في الغرفة المقابلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer les publicités directement sur mon routeur ?",
+    "output": "La méthode la plus simple en 2026 est de changer vos DNS pour ceux d'**AdGuard DNS** (94.140.14.14). Une fois configuré dans le routeur, tous les appareils de la maison (même les Smart TV) verront beaucoup moins de publicités, sans installer aucune application.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3 Transition Mode'?",
+    "output": "It’s a middle-ground setting that allows new devices to use the super-secure **WPA3**, while still letting older devices (like an old laptop or printer) connect using **WPA2**. It’s the safest way to upgrade your security without breaking half the tech in your house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة الـ 'DMZ' وهل هي آمنة للبلايستيشن؟",
+    "output": "الـ DMZ تفتح جميع 'الأبواب' للجهاز المحدد. هي ممتازة للبلايستيشن للحصول على NAT Type 1 أو 2 وحل مشاكل 'اللاغ'. هي آمنة للبلايستيشن لأن نظامها مغلق، لكنها **خطيرة جداً** إذا استخدمتها لحاسوب يحتوي على ملفاتك الشخصية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon débit est plus lent sur mon Mac que sur mon PC ?",
+    "output": "Vérifiez si 'iCloud Private Relay' est activé sur votre Mac. Cette fonction agit comme un VPN et peut ralentir votre connexion de 20 à 30%. Essayez de le désactiver dans les réglages iCloud pour voir si votre débit remonte à son maximum.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'PoE' (Power over Ethernet)?",
+    "output": "PoE allows a single Ethernet cable to provide both data **and** electricity to a device. This is standard in 2026 for security cameras and high-end Wi-Fi access points. It means you don't need to find a power outlet near the ceiling where you mount your camera.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف إذا كان جاري يسرق الإنترنت عبر 'WPS'؟",
+    "output": "إذا كان زر WPS مفعلاً في مودمك، فأي شخص لديه تطبيق بسيط يمكنه تخمين الـ PIN في دقائق. إذا وجدت أجهزة غريبة في القائمة، فالسبب غالباً هو WPS. عطل هذه الخاصية فوراً من الإعدادات؛ هي أكبر ثغرة أمنية في الراوترات المنزلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment limiter la bande passante pour un invité ?",
+    "output": "Cherchez l'option 'Bandwidth Control' ou 'QoS' dans votre routeur. Vous pouvez assigner une vitesse maximale (ex: 5 Mbps) à l'adresse IP de votre invité. Il pourra naviguer sur le web, mais il ne pourra pas 'tuer' votre connexion avec des téléchargements.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Mesh Node' vs a 'Range Extender'?",
+    "output": "A Range Extender creates a new, weaker network and switches between them. A **Mesh Node** is part of one single, seamless network. With Mesh, you can walk through your house and your phone will switch nodes without dropping your WhatsApp call. Mesh is much smarter.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 5G سيقضي على الألياف البصرية في الجزائر؟",
+    "output": "لا، بالعكس. الـ 5G يعتمد أساساً على الألياف البصرية لتوصيل الأبراج بالشبكة. الألياف ستبقى دائماً 'الملك' من حيث الثبات والسعر غير المحدود. الـ 5G مخصص للحركة والسرعات العالية المؤقتة، لكنه لا يعوض استقرار الألياف في المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les jeux téléchargent plus vite la nuit ?",
+    "output": "Ce n'est pas une magie nocturne, c'est juste que les 'autoroutes' du web sont vides. Entre 2h et 6h du matin, la congestion sur les serveurs internationaux diminue, et votre fournisseur d'accès a plus de bande passante disponible. C'est le moment idéal pour les jeux de 100 Go.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DNS Leak' and why should I care?",
+    "output": "A DNS leak is when you use a VPN, but your browser still sends website requests through your ISP's DNS. This means your ISP can still see which sites you visit! Always check **dnsleaktest.com** when your VPN is on to ensure your privacy is 100% solid.",
+    "lang": "en"
+  }
+]

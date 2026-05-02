@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "عند شراء نظام واي فاي (Mesh) للمنزل، ما أهمية البحث عن ميزة تسمى (Dedicated Backhaul)؟",
+    "output": "أنظمة الـ Mesh تتكون من عدة أجهزة (عُقد) تتواصل مع بعضها لاسلكياً لتوسيع التغطية. في الأنظمة الرخيصة، تُستخدم نفس قناة الواي فاي لخدمة أجهزتك (كالهواتف) وللتواصل بين العُقد في نفس الوقت، مما يخفض السرعة الفعلية بنسبة 50% بسبب الازدحام. ميزة (Dedicated Backhaul) تعني أن النظام يمتلك شريحة راديو ثالثة (نطاق ترددي إضافي، غالباً 5GHz أو 6GHz) مخصصة حصرياً ومخفية لتواصل أجهزة الـ Mesh فيما بينها فقط. هذا يضمن وصول السرعة كاملة 100% لأجهزتك في أي مكان دون أي اختناق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to protect my important personal files from ransomware and hard drive failures. What is the standard '3-2-1 backup rule'?",
+    "output": "The 3-2-1 rule is the gold standard for IT data protection. It states you should have at least **3** total copies of your data (the original data + two distinct backups). Keep those backups on **2** different types of physical storage media (e.g., one on a local external USB hard drive, one on a network NAS). Finally, keep **1** copy completely offsite (e.g., securely uploaded to a cloud storage service like Google Drive). This ensures no single local disaster (hardware failure, ransomware, or fire) can permanently wipe out your files.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Mes écouteurs sans fil Bluetooth grésillent et mon réseau Wi-Fi ralentit quand je suis dans le salon. Y a-t-il un lien de cause à effet ?",
+    "output": "Oui, très probablement. Le Bluetooth et les anciens réseaux Wi-Fi (ceux qui fonctionnent sur la bande des 2.4 GHz) utilisent exactement les mêmes fréquences radio. S'il y a beaucoup de trafic Wi-Fi en cours (comme le téléchargement d'un gros fichier ou du streaming) et que vous utilisez vos écouteurs Bluetooth juste à côté du routeur ou du PC, les ondes invisibles se percutent. Cela provoque des interférences radio, des grésillements audio et de fortes pertes de paquets réseau. Passer vos appareils compatibles sur la bande Wi-Fi 5 GHz résoudra instantanément ce conflit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد شراء كابل إنترنت جديد، ووجدت أنواعاً مثل Cat5e و Cat6 و Cat7. ما الفرق بينها وهل أحتاج الأغلى للمنزل؟",
+    "output": "الفروق تكمن أساساً في سرعة نقل البيانات وقدرة الكابل على عزل التشويش. كابل (Cat5e) يدعم سرعات حتى 1 جيجابت ويعتبر الحد الأدنى المقبول اليوم. كابل (Cat6) هو المعيار الذهبي للمنازل حالياً؛ يدعم سرعات 1 جيجابت للمسافات الطويلة و 10 جيجابت للمسافات القصيرة ويمتلك عزلاً داخلياً ممتازاً. أما (Cat7) وما فوق، فهو مخصص لمراكز البيانات والخوادم بتغليف معدني سميك جداً ومقابس خاصة، وشراؤه للاستخدام المنزلي يعتبر إهداراً كبيراً للمال ولن يزيد من سرعة الإنترنت لديك إطلاقاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the exact purpose of the small white box (ONT) installed on my wall before the router for my new fiber internet?",
+    "output": "That box is the ONT (Optical Network Terminal). Fiber optic cables transmit data underground using microscopic pulses of pure light. Your home router and computing devices, however, can only read standard electrical signals over copper ethernet wires. The ONT acts as a high-speed hardware translator. It receives the blindingly fast light signals from your ISP's central office, instantly converts them into standard electrical Ethernet signals, and hands them off to your router via a normal Cat6 cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "J'ai besoin d'accéder à mes caméras de sécurité depuis l'extérieur, mais l'adresse IP publique de ma box Internet change tout le temps. Que faire ?",
+    "output": "Vous devez utiliser un service DDNS (Dynamic DNS). C'est un service (comme No-IP ou DynDNS) que vous configurez directement dans les paramètres de votre routeur. Vous choisissez un nom de domaine fixe (par exemple, macamera.ddns.net). Chaque fois que votre fournisseur d'accès Internet (FAI) change votre adresse IP publique, votre routeur contacte secrètement le service DDNS pour mettre à jour l'enregistrement. Ainsi, vous pouvez toujours accéder à vos caméras de n'importe où en tapant votre nom de domaine fixe, sans jamais vous soucier de connaître votre IP changeante.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do we need a Subnet Mask if we already have an IP address?",
+    "output": "An IP address alone just tells you the location of a device, but it doesn't tell you the boundaries of the neighborhood. The Subnet Mask acts like a border patrol map; it mathematically divides the IP address into two parts: the 'Network' portion (the street) and the 'Host' portion (the specific house). Without a subnet mask, your computer wouldn't know if another device is on the local network (where it can talk directly) or on the wider internet (where it needs to send the traffic through the router).",
+    "lang": "en"
+  },
+  {
+    "instruction": "لدي إنترنت بسرعة 1 جيجابت، لكن عند تحميل لعبة من سيرفر معين تكون السرعة بطيئة جداً. أين المشكلة؟",
+    "output": "سرعة 1 جيجابت تمثل 'الحد الأقصى' لقدرة الأنبوب الموصل إلى منزلك، لكن سرعة التحميل الفعلية تخضع دائماً للطرف الأضعف في السلسلة. إذا كان سيرفر اللعبة (الطرف الآخر) يعاني من ضغط شديد، أو يحدد سرعة الرفع لكل مستخدم بـ 50 ميجابت لتوفير الموارد، فلن تتجاوز سرعتك هذا الحد أبداً، مهما كانت سرعة اشتراكك المنزلي عالية. كما أن مسار البيانات بين بلدك وموقع السيرفر قد يمر عبر عقد إنترنت مزدحمة تبطئ نقل البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-il si important de vérifier la présence de l'icône du cadenas (HTTPS) avant de faire un achat en ligne ?",
+    "output": "L'icône du cadenas indique que le site utilise le protocole HTTPS avec un certificat SSL/TLS valide. Cela signifie que toutes les données échangées entre votre navigateur et le serveur (comme votre numéro de carte bancaire ou vos mots de passe) sont chiffrées avec des algorithmes mathématiques complexes. Sans ce cadenas (HTTP standard), vos données voyagent en texte clair sur Internet, et n'importe quel pirate connecté sur le même réseau Wi-Fi public que vous pourrait les lire et les voler instantanément.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does 'DHCP Lease Time' mean in my router settings, and should I change it?",
+    "output": "DHCP Lease Time is the duration for which your router temporarily 'rents' an IP address to a connected device. Once the lease is halfway over, your device silently asks the router to renew it. The default is usually 12 to 24 hours. For a home network, the default is perfect. You only need to lower it (e.g., to 1 hour) in a busy public place like a coffee shop, so IP addresses are quickly freed up when customers leave, preventing the router from running out of available addresses for new guests.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أسمع كثيراً عن بروتوكول (WireGuard) في برامج الـ VPN. هل هو فعلاً أفضل من (OpenVPN) القديم؟",
+    "output": "نعم، (WireGuard) يعتبر قفزة ثورية في عالم الـ VPN. بينما يحتوي (OpenVPN) على مئات الآلاف من أسطر الكود البرمجي (مما يجعله ثقيلاً وبطيئاً في المعالجة)، تم بناء (WireGuard) من الصفر بأقل من 4000 سطر برمجي. هذا التصميم النظيف والمبسط يجعله أسرع بكثير في إنشاء الاتصال، وأقل استهلاكاً لبطارية الهواتف المحمولة، ويوفر سرعات نقل بيانات تقترب من السرعة الأصلية لاتصالك، مع استخدام أحدث تقنيات التشفير وأكثرها أماناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment vérifier à 100% si un email d'alerte de ma banque est légitime ou si c'est une tentative de Phishing (hameçonnage) ?",
+    "output": "Ne vous fiez jamais au nom de l'expéditeur, car il peut être falsifié. Regardez d'abord l'adresse email réelle de l'expéditeur (souvent un domaine étrange). Ensuite, ne cliquez sur aucun lien. Survolez le lien avec votre souris (sans cliquer) pour voir l'URL de destination réelle en bas de votre écran ; si elle ne pointe pas vers le site officiel de votre banque, c'est une arnaque. Enfin, les banques ne demandent jamais de mots de passe ou d'agir dans l'urgence absolue ('Votre compte sera bloqué dans 2h'). Au moindre doute, fermez l'email et connectez-vous manuellement via l'application de votre banque.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is there a real difference between Two-Factor Authentication (2FA) and Multi-Factor Authentication (MFA)?",
+    "output": "Technically, 2FA is just a specific subset of MFA. Authentication factors fall into three categories: something you *know* (password), something you *have* (a phone app or security key), and something you *are* (fingerprint/FaceID). 2FA means you are strictly using exactly two of these factors. MFA is the broader umbrella term meaning you are using two *or more* factors. In modern everyday IT language, the two terms are used interchangeably.",
+    "lang": "en"
+  },
+  {
+    "instruction": "إذا أصيب حاسوبي بفيروس الفدية (Ransomware) وتم تشفير ملفاتي، هل ستُشفر ملفاتي المزامنة على السحابة (Google Drive/OneDrive) أيضاً؟",
+    "output": "نعم، للأسف. برامج المزامنة السحابية تعمل بشكل تلقائي؛ عندما يقوم فيروس الفدية بتشفير ملفاتك وتغيير امتدادها على الحاسوب، سيعتقد برنامج السحابة أنك قمت بتعديل الملفات، وسيقوم فوراً برفع النسخ المشفرة لتستبدل النسخ السليمة على السحابة. ومع ذلك، الخدمات السحابية الجيدة توفر ميزة (Versioning) أو (سجل التعديلات)، والتي تسمح لك بالدخول إلى السحابة عبر المتصفح واسترجاع النسخ القديمة السليمة من ملفاتك التي كانت موجودة قبل يوم من الهجوم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi un SSD NVMe est-il beaucoup plus rapide qu'un SSD SATA alors qu'ils utilisent tous les deux de la mémoire flash ?",
+    "output": "La différence réside dans l'autoroute qu'ils utilisent pour communiquer avec le processeur. Le SSD SATA utilise l'ancienne interface SATA III, initialement conçue pour les disques durs mécaniques lents, qui limite physiquement la vitesse à environ 600 Mo/s. Le SSD NVMe (Non-Volatile Memory Express) se branche directement sur le bus PCIe de la carte mère (les mêmes voies ultra-rapides utilisées par les cartes graphiques). Cela supprime le goulot d'étranglement et permet des vitesses de lecture/écriture allant de 3 500 Mo/s à plus de 10 000 Mo/s sur les modèles récents.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does the cybersecurity term 'Zero Trust Architecture' actually mean?",
+    "output": "Historically, corporate networks were like castles: a hard outer firewall (the moat), but once inside, devices trusted each other implicitly. Zero Trust changes this paradigm to 'never trust, always verify'. It assumes that the network is already compromised. Even if a laptop is physically plugged into the office network or logged in via VPN, it is granted zero inherent privileges. Every single request to access a file or application is continuously verified for user identity, device health, and context before granting minimal access.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تمرير كابل الألياف البصرية (Fiber Optic) داخل جدران منزلي. هل يمكنني ثنيه بزوايا حادة 90 درجة كالكابلات العادية؟",
+    "output": "لا، إياك أن تفعل ذلك! كابلات الإيثرنت النحاسية العادية مرنة ويمكن ثنيها، لكن القلب الداخلي لكابل الألياف البصرية مصنوع من زجاج نقي أو بلاستيك دقيق جداً لنقل الضوء. الثني الحاد (بزاوية 90 درجة) سيؤدي إما إلى كسر الشعيرة الزجاجية بالكامل (مما يقطع الإنترنت نهائياً)، أو يتسبب في انحناء شديد يجعل النبضات الضوئية تتسرب خارج الشعيرة بدلاً من الانعكاس داخلها، مما يسبب ضعفاً شديداً وفقداناً للإشارة. يجب دائماً الحفاظ على زاوية انحناء دائرية واسعة ولطيفة عند تمديده.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que l'attaque par 'Empoisonnement du cache DNS' (DNS Cache Poisoning) ?",
+    "output": "C'est une attaque sournoise où un pirate corrompt l'annuaire téléphonique d'Internet. Votre ordinateur ou votre routeur stocke les adresses IP récentes en mémoire cache pour accélérer la navigation. Lors de cette attaque, le pirate parvient à injecter de fausses informations dans ce cache. Ainsi, lorsque vous tapez 'www.mabanque.com', votre cache DNS corrompu vous renvoie vers l'adresse IP du faux site web du pirate, parfaitement cloné. Vous pensez être sur le site officiel, mais vous donnez en réalité vos identifiants au pirate. C'est pourquoi le DNSSEC a été inventé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my firewall have specific rules for Port 80 and Port 443? What are they used for?",
+    "output": "In networking, ports are like designated doors for specific types of communication. Port 80 is the universal default port for unencrypted HTTP web traffic. Port 443 is the universal default port for encrypted HTTPS web traffic. Whenever you open a web browser and go to a website, your computer is automatically sending outgoing requests through Port 443 (or Port 80 for older, insecure sites) to fetch the web page. Firewalls monitor these specific ports to manage standard internet browsing traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أخي يقوم بتحميل ملفات ضخمة باستمرار مما يجعل اللعب على الإنترنت (الأونلاين) مستحيلاً بسبب التقطيع. هل هناك حل في الراوتر؟",
+    "output": "نعم، الحل الأمثل هو تفعيل ميزة تُسمى (QoS) أو (Quality of Service) الموجودة في إعدادات الراوتر. هذه الميزة تعمل كشرطي مرور ذكي لشبكتك؛ حيث يمكنك برمجتها لإعطاء 'أولوية قصوى' لبيانات الألعاب الخاصة بجهازك (والتي تحتاج لزمن استجابة سريع جداً)، وإعطاء 'أولوية منخفضة' لبيانات التحميل الخاصة بجهاز أخيك (والتي لا تتأثر بالتأخير البسيط). بعض أجهزة الراوتر تسمح لك أيضاً بتحديد سرعة قصوى (Bandwidth Limiter) لكل جهاز، بحيث تمنعه من سحب كامل السرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le navigateur Tor (The Onion Router) garantit-il un anonymat à 100% sur le Dark Web ?",
+    "output": "Rien n'offre un anonymat à 100%, pas même Tor. Bien que Tor fasse rebondir votre trafic à travers trois nœuds chiffrés pour masquer votre IP, vous pouvez toujours être désanonymisé par des erreurs de comportement. Par exemple, si vous vous connectez à votre véritable compte Facebook via Tor, l'anonymat est brisé. De plus, les gouvernements peuvent surveiller les 'nœuds de sortie' (le dernier relais Tor). Enfin, si vous activez des plugins ou du JavaScript complexes, des failles peuvent forcer votre navigateur à révéler votre véritable adresse IP à l'insu du réseau Tor.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Should I configure a Static IP address for my personal laptop at home?",
+    "output": "No, it is highly discouraged. For mobile devices like laptops, tablets, and phones, you should always use DHCP (Dynamic IP). When you take your laptop to a coffee shop or a friend's house, a static IP might conflict with their network settings, leaving you completely offline until you manually revert it. Static IPs should strictly be reserved for non-moving, permanent network infrastructure devices like Wi-Fi Access Points, Network Attached Storage (NAS), and network printers, so computers always know exactly where to find them.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل زيادة حجم الذاكرة العشوائية (RAM) في حاسوبي من 8 جيجابايت إلى 16 جيجابايت سيزيد من سرعة الإنترنت لدي؟",
+    "output": "لا، الـ RAM ليس لها أي علاقة بسرعة الإنترنت الأساسية الخاصة بك (تلك تحددها شركة الاتصالات والراوتر). الذاكرة العشوائية مسؤولة عن قدرة حاسوبك على القيام بمهام متعددة في نفس الوقت. ومع ذلك، إذا كنت تفتح 50 علامة تبويب (Tabs) في متصفح جوجل كروم في نفس الوقت وكان جهازك يعاني من التقطيع والبطء الشديد، فإن زيادة الـ RAM ستحل مشكلة اختناق المتصفح، مما يجعل 'تجربة التصفح' تبدو أسرع وأكثر سلاسة، رغم أن سرعة التحميل الفعلي من الإنترنت لم تتغير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les entreprises achètent-elles des pare-feux (Firewalls) matériels très chers alors que Windows inclut déjà un pare-feu logiciel gratuit ?",
+    "output": "Le pare-feu Windows est excellent, mais il ne protège que la machine individuelle sur laquelle il est installé. Un pare-feu matériel (comme ceux de Fortinet ou Palo Alto) est installé au périmètre du réseau, juste derrière le modem. C'est le gardien principal qui inspecte, filtre et bloque les cyberattaques avant même qu'elles n'entrent dans le bâtiment. Il protège tous les appareils simultanément : les PC, mais aussi les imprimantes, les caméras, les serveurs et les appareils mobiles des employés, qui n'ont souvent pas de pare-feu logiciel intégré.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What are 'Third-Party Cookies' and why are major browsers pushing to block them entirely?",
+    "output": "First-party cookies are helpful text files created by the site you are visiting (e.g., keeping you logged in to Amazon). Third-party cookies, however, are generated by external companies (like advertising networks) whose code is embedded in the site. These tracking cookies follow your digital footprint across multiple, unrelated websites to build a hidden psychological profile of your interests, which they sell to hit you with hyper-targeted ads. Browsers are blocking them to restore basic consumer privacy and stop this massive cross-site surveillance network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قرأت خبراً أن ملايين الأجهزة أصبحت جزءاً من شبكة (Botnet). ماذا يعني هذا المصطلح وكيف يحدث؟",
+    "output": "الـ (Botnet - شبكة الروبوتات) هي جيش ضخم من الأجهزة المخترقة (كمبيوترات، كاميرات مراقبة، أجهزة راوتر) التي أصيبت ببرمجيات خبيثة وتخضع لسيطرة مخترق واحد عن بُعد دون علم أصحابها. المخترق لا يسرق بياناتك عادةً في هذه الحالة، بل يستخدم القوة الحاسوبية وسرعة الإنترنت لجهازك، ويوجهها مع ملايين الأجهزة الأخرى لشن هجوم حجب الخدمة (DDoS Attack) لإسقاط مواقع الويب الكبرى أو خوادم الألعاب عن طريق إغراقها بملايين الطلبات الوهمية في ثانية واحدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm using a 2026 Direct-to-Cell satellite link. Why is the ping much higher than my local 5G tower?",
+    "output": "In 2026, **Satellite NTN (Non-Terrestrial Networks)** links must travel from your phone to a satellite in Low Earth Orbit (LEO), approximately 550km up, and then back down to a ground station. Even at the speed of light, this physical distance creates a minimum 'propagation delay' of about 30ms to 50ms. While much better than the 600ms of old geostationary satellites, it will always be slower than a local 5G tower that is only 1km away.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية 'الانعكاس الذكي للموجات' (RIS) المستخدمة في ملاعب 2026؟",
+    "output": "تقنية **RIS (Reconfigurable Intelligent Surfaces)** هي عبارة عن لوحات ذكية تغلف جدران الملاعب في 2026. بدلاً من مرور إشارة الـ 5G عبر الجدران وفقدان قوتها، تقوم هذه اللوحات بـ 'إعادة توجيه' الإشارة وتركيزها نحو الجمهور مثل المرآة. هذا يضمن وصول سرعات تصل لـ 10 جيجابت لكل مشجع حتى في أكثر الزوايا ازدحاماً، دون الحاجة لتركيب مئات الهوائيات المكلفة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Li-Fi Subaquatique' et qui l'utilise en 2026 ?",
+    "output": "Le **Li-Fi Subaquatique** utilise des lasers bleus ou verts pour transmettre des données sous l'eau, là où les ondes Wi-Fi classiques sont absorbées instantanément. En 2026, il est utilisé par les plongeurs professionnels et les drones sous-marins (ROV) pour transmettre des flux vidéo 4K en temps réel. Sa portée est limitée à environ 50-100 mètres, mais il offre un débit 1000 fois supérieur aux anciennes communications acoustiques par son.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Native Air Interface' in 6G prototype testing (2026)?",
+    "output": "In 2026, we are moving away from fixed mathematical formulas for radio waves. An **AI-Native Air Interface** uses machine learning to 'design' the best possible waveform for the specific environment you are in (like a dense forest vs. a glass skyscraper). The transmitter and receiver 'negotiate' a custom protocol in real-time to squeeze every bit of performance out of the available spectrum, reducing errors by up to 40%.",
+    "lang": "en"
+  }
+]

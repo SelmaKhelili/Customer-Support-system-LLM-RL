@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi ma connexion fibre est-elle plus lente le soir ?",
+    "output": "Ce n'est pas votre fibre qui ralentit, c'est le 'backbone' international. Le soir, toute l'Algérie se connecte en même temps. Les serveurs de Facebook, YouTube et Netflix en Europe reçoivent des millions de requêtes simultanées, ce qui crée un goulot d'étranglement au niveau des câbles sous-marins.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7's 4K-QAM'?",
+    "output": "It's a way of packing 20% more data into the same signal compared to Wi-Fi 6. Think of it as a delivery truck that has learned how to stack boxes more efficiently so it can carry more items without getting bigger. It results in faster real-world speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'User ID' والـ 'Password' الذي يطلبه المودم عند البرمجة؟",
+    "output": "هذا ليس باسوورد الواي فاي! هذا هو 'اسم المستخدم' الخاص باشتراكك (غالباً رقم هاتفك متبوعاً بـ @idoom.dz). تحصل عليه من وكالة اتصالات الجزائر أو عبر رسالة نصية. بدونه، لن يتعرف السنترال على مودمك ولن تشتغل الإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce qu'un miroir peut bloquer le Wi-Fi ?",
+    "output": "Oui ! Les miroirs ont une fine couche de métal derrière le verre. Le métal réfléchit les ondes Wi-Fi au lieu de les laisser passer. Si vous placez votre routeur derrière un grand miroir, vous créez une zone morte juste de l'autre côté du mur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and how to detect it?",
+    "output": "Packet loss is when 'bits' of your data get lost in the air. You feel it as 'teleporting' in games or robotic voices in calls. To detect it in 2026, open a terminal and type `ping google.com -t`. If you see 'Request timed out' frequently, you have packet loss.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يفضل وضع المودم في مكان مرتفع؟",
+    "output": "موجات الواي فاي تشبه الضوء؛ إذا وضعت المودم على الأرض، فإن الأثاث والسجاد سيمتص نصف الإشارة فوراً. وضعه في مكان مرتفع يسمح للموجات بالانتشار 'للأسفل' وتغطية مساحة أكبر من المنزل دون عوائق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment désactiver le Wi-Fi de ma box à distance ?",
+    "output": "Si votre box le permet, vous pouvez utiliser l'application mobile de l'opérateur. Sinon, vous devez vous connecter à l'interface (192.168.1.1) via votre téléphone, aller dans 'Wireless' et cliquer sur 'Disable'. Pratique pour forcer tout le monde à dormir !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Ethernet Backhaul' in Mesh systems?",
+    "output": "It's the ultimate setup. Instead of the Mesh units talking to each other wirelessly (which loses speed), you connect them with a physical cable. This ensures 100% of your fiber speed is delivered to every Mesh node in the house. Best of both worlds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ 'ONT' والـ 'Router'؟",
+    "output": "الـ **ONT** هو الجهاز الذي يستقبل كابل الألياف البصرية ويحول الضوء لكهرباء. الـ **Router** هو الذي يوزع تلك الإشارة للأجهزة عبر الواي فاي. في الجزائر، أغلب الأجهزة التي نملكها هي 'اثنان في واحد' (ONT + Router) في علبة واحدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les adresses MAC sont-elles uniques ?",
+    "output": "C'est l'équivalent du numéro de châssis d'une voiture. Chaque puce Wi-Fi fabriquée dans le monde a son propre identifiant. Cela permet au routeur de savoir exactement à quel appareil envoyer chaque paquet de données sans se tromper de destinataire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DMZ' and is it safe for my PC?",
+    "output": "DMZ (Demilitarized Zone) opens ALL ports for one device. It's great for fixing gaming issues on a PlayStation, but it's **extremely dangerous** for a Windows PC. Without the router's firewall protection, your PC will be attacked by hackers within minutes of being in the DMZ.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تسريع 'رفع الفيديوهات' (Upload) في الألياف؟",
+    "output": "في باقات الألياف، الرفع عادة ما يكون 10% أو 20% من سرعة التحميل. لتسريعه لأقصى حد: 1. استخدم كابل إيثرنت. 2. أغلق أي برامج أخرى تستهلك الإنترنت. 3. استخدم متصفحاً خفيفاً أو تطبيقات الرفع الرسمية (مثل تطبيق يوتيوب) فهي أكثر كفاءة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Bail DHCP' ?",
+    "output": "C'est la durée pendant laquelle votre routeur vous 'loue' une adresse IP locale. En 2026, c'est souvent 24 heures. Passé ce délai, le routeur vérifie si vous êtes toujours là et vous redonne la même IP ou une nouvelle. C'est pour ça que votre IP locale peut changer parfois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic DNS' (DDNS)?",
+    "output": "Since your home IP changes every time you reboot the modem, DDNS gives you a permanent name (like `myhouse.hopto.org`) that always points to your current IP. Essential if you want to access your security cameras while you are traveling away from Algiers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'Guest Network'؟",
+    "output": "هي شبكة واي فاي ثانوية تعطيها للضيوف. تسمح لهم بالوصول للإنترنت لكنها **تمنعهم** من رؤية أجهزتك الأخرى (مثل الطابعة أو الملفات المشتركة). هكذا تحافظ على خصوصيتك وأمن منزلك الرقمي حتى لو دخل ضيف بجهاز مصاب بالفيروسات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi s'éteint quand je passe un appel micro-ondes ?",
+    "output": "Le micro-ondes fuit des ondes sur la fréquence 2.4GHz. C'est exactement la même fréquence que le Wi-Fi standard. En 2026, la solution est simple : passez au Wi-Fi 5GHz ou 6GHz, qui sont totalement insensibles aux appareils de cuisine !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Half-Bridge Mode'?",
+    "output": "It’s a hybrid mode where your modem handles the internet connection, but passes the public IP address directly to your own private router. It’s the best way to use advanced routers (like pfSense or Ubiquiti) while keeping the ISP modem's phone features working.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'بينغ' في الألياف أفضل من الـ 4G؟",
+    "output": "بشكل ساحق! الألياف البصرية (Fiber) مستقرة جداً وتعطيك بينغ منخفض (مثلاً 10ms). أما الـ 4G فيعتمد على البرج الجوي، ويتأثر بالطقس وعدد الناس المتصلين بالبرج، مما يسبب 'قفزات' في البينغ (Jitter) تجعل الألعاب المباشرة صعبة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box surchauffe ?",
+    "output": "Si vous touchez le plastique et qu'il est brûlant, ou si la box redémarre toute seule sans raison, elle surchauffe. En 2026, les box traitent beaucoup de données et chauffent vite. Surélevez-la avec des petits pieds ou placez-la dans un endroit ventilé, surtout pendant l'été à Alger.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7's 320MHz Channel'?",
+    "output": "It's a massive highway for data. Wi-Fi 6 had 160MHz; Wi-Fi 7 doubles it. It allows for incredible speeds (multi-gigabit), but it requires a very clear 6GHz spectrum. In a crowded city, it’s the only way to get true 'wired' speeds over the air in 2026.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينصح بتغيير 'اسم المستخدم' و'الباسوورد' الخاص بلوحة تحكم المودم؟",
+    "output": "لأن أغلب المودمات تأتي بـ `admin/admin` افتراضياً. إذا دخل أي شخص لشبكتك، يمكنه السيطرة على المودم بالكامل، تغيير الباسوورد، التجسس عليك، أو حتى حظرك أنت شخصياً من الإنترنت. تغييرها هو الخطوة الأولى في تأمين منزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'NAT Loopback' and why should I care?",
+    "output": "NAT Loopback is a feature that allows you to access your own server (like a home security camera) using your public IP address while you are still inside your own Wi-Fi. Without it, you’d have to turn off Wi-Fi and use 5G just to see if your camera is working. In 2026, most high-end routers have this enabled by default.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط 'رسيفر' قديم بالألياف البصرية؟",
+    "output": "نعم، الرسيفر يحتاج فقط للإنترنت سواء عبر كابل إيثرنت أو قطعة 'Wi-Fi USB'. نوع التكنولوجيا (ألياف أو نحاس) لا يهم الرسيفر، ما يهمه هو توفر اتصال مستقر لتشغيل القنوات المشفرة بسلاسة. في 2026، الألياف ستجعل فتح القنوات أسرع بكثير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléchargement plafonne à 11 Mo/s sur une ligne 100 Mbps ?",
+    "output": "C'est une question de maths ! Les opérateurs parlent en **Megabits** (petits 'b'), mais votre navigateur télécharge en **Mega-octets** (grands 'O' ou 'B'). 1 Octet = 8 bits. Donc, 100 Mbps divisé par 8 donne environ 12,5 Mo/s. Votre résultat de 11 Mo/s est donc parfaitement normal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Coil Whine' in a router?",
+    "output": "It’s that high-pitched annoying whistle coming from your modem. It happens when the copper coils inside vibrate at high frequencies. It’s usually harmless but can be a sign of a cheap power adapter. In 2026, if it’s loud enough to hear from across the room, it's time to swap the power brick.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني التقني وضع المودم بعيداً عن 'المرآة'؟",
+    "output": "لأن المرايا تحتوي على طبقة رقيقة من المعدن (الفضة أو الألمنيوم) خلف الزجاج. هذا المعدن يعكس موجات الواي فاي تماماً كما يعكس صورتك. إذا وضعت المودم أمام مرآة كبيرة، فأنت تقوم بـ 'حبس' الإشارة أو توجيهها للخلف بدلاً من نشرها في الغرفة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'SFP Module' sur les routeurs pro ?",
+    "output": "C'est un petit connecteur interchangeable qui permet de brancher la fibre directement dans le routeur sans passer par un boîtier ONT externe. En 2026, c'est le graal des installations propres : moins de câbles, moins de prises électriques occupées, et une latence réduite au minimum.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Long Term' damage of high heat on a modem?",
+    "output": "Heat dries out the electrolytic capacitors inside. Over time, your modem will start rebooting randomly, losing Wi-Fi settings, or slowing down for no reason. In the Algerian summer of 2026, keeping your modem cool isn't just about speed; it's about making it survive more than one season.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping Spiking' وكيف أعالجه؟",
+    "output": "هو عندما يكون البينغ مستقراً (مثلاً 40ms) ثم يقفز فجأة لـ 500ms لثانية واحدة. سببه غالباً تطبيق في الخلفية بدأ 'مزامنة' (Sync) أو جهاز آخر بدأ يحمل صورة. الحل في 2026 هو تفعيل خاصية **SQM** في الراوتر لتنظيم طابور البيانات ومنع القفزات المفاجئة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer TikTok sur ma box pour rester productif ?",
+    "output": "Allez dans l'onglet 'Filtrage URL' ou 'Contrôle Parental' de votre interface 192.168.1.1. Ajoutez `tiktok.com` et `v16-webapp.tiktok.com` à la liste noire. C'est radical, mais efficace pour retrouver un peu de concentration en 2026.",
+    "lang": "fr"
+  }
+]

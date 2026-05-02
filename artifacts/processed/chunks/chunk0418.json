@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi les 'E-Labels' remplacent-ils les étiquettes en papier ?",
+    "output": "C'est un petit écran qui change de prix et d'infos en temps réel selon la fraîcheur du produit. En 2026, c'est la logistique du 'Juste Prix' : moins cher si c'est la fin de journée pour éviter le gaspillage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Predictive Bread Production'?",
+    "output": "AI that tells bakeries exactly how many baguettes to bake based on the neighborhood's consumption history for that specific day. In 2026, it’s the logistics of 'The Perfect Loaf'—zero bread in the trash.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف غير 'الذكاء الاصطناعي' إنتاج زيت الزيتون في القبائل؟",
+    "output": "عبر تحليل وقت النضج المثالي لضمان أعلى نسبة من 'البوليفينول' الصحي في الزيت. في 2026، هي 'لوجستية الجودة العالمية'؛ زيتنا ليس فقط لذيذاً بل هو دواء معترف به دولياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Logistique de la Proximité Fermière' ?",
+    "output": "Un système de livraison par vélos-cargos qui amène les produits de la ferme directement aux restaurants du centre-ville. En 2026, c'est la logistique du 'Goût Vrai' sans intermédiaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart Grazing' for 2026 nomads?",
+    "output": "Using satellite maps to find the best green pastures for sheep, preventing overgrazing in sensitive areas. In 2026, it’s the logistics of 'Modern Nomadism'—ancient tradition meeting space tech.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تم اعتماد 'البلوكشين' في صادرات البطاطا الجزائرية؟",
+    "output": "لضمان خلوها من الأمراض وتتبع مسارها من حقول الوادي إلى موانئ روسيا أو أوروبا. في 2026، هي 'لوجستية السمعة التجارية'؛ البطاطا الجزائرية علامة مسجلة للجودة والأمان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 mesurent-ils la maturité des melons ?",
+    "output": "Grâce à des ondes acoustiques, le téléphone vous dit si le melon est sucré à l'intérieur sans le couper. En 2026, c'est la logistique du 'Choix Parfait' : on n'achète plus au hasard.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Hydroponic Fodder' units for cows?",
+    "output": "Growing fresh grass in a shipping container in 7 days to feed livestock during dry summers. In 2026, it’s the logistics of 'Green Resilience'—never running out of feed, no matter the weather.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'البطاقة الذهبية' في شراء 'حصص الغذاء المستقبلي'؟",
+    "output": "تسمح للمواطن بالاستثمار في 'نخلة' أو 'بقرة' في مزرعة بعيدة والحصول على نصيبه من الإنتاج لاحقاً. في 2026، هي 'لوجستية الاستثمار العاطفي والغذائي'؛ الجميع شركاء في الأرض.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Silo Partagé' en zone rurale ?",
+    "output": "Un entrepôt moderne géré par une coopérative où chaque petit agriculteur peut stocker sa récolte en toute sécurité. En 2026, c'est la logistique de la 'Force Collective' contre les spéculateurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Driven Fertilizer Recipes'?",
+    "output": "Custom-mixing nutrients for each specific plot of land based on soil deficiency tests. In 2026, it’s the logistics of 'Nutrient Precision'—giving the earth exactly what it lacks, nothing more.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تم استخدام 'الدرونز' لنقل البذور في الجبال الوعرة؟",
+    "output": "لإعادة زراعة المناطق التي دمرتها الحرائق دون انتظار شق طرقات مكلفة. في 2026، هي 'لوجستية الأمل الأخضر'؛ استعادة غاباتنا بسرعة تتجاوز قدرة البشر التقليدية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 contrôlent-ils l'acidité de l'huile d'olive ?",
+    "output": "Avec un petit capteur laser, le téléphone vérifie si l'huile est 'Extra Vierge' en 2 secondes. En 2026, c'est la logistique de la 'Vérité Culinaire' contre la fraude alimentaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Logistics of Religious Food' (Halal 2.0)?",
+    "output": "A blockchain certificate that guarantees the ethical treatment of animals and 100% Halal processing. In 2026, Algeria leads the global logistics of 'Ethical Halal' exports.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'تطبيقات الهاتف' في تقليل تسممات الأعراس؟",
+    "output": "عبر إلزام 'الممونين' بتسجيل درجة حرارة نقل الطعام في كل لحظة على منصة وطنية. في 2026، هي 'لوجستية الأفراح الآمنة'؛ نضمن أن الفرح لا ينغصه خطر صحي بسبب سوء التخزين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Ferme Connectée' de 2026 ?",
+    "output": "Une exploitation où tout, de l'humidité du sol au niveau de fuel du tracteur, est sur un tableau de bord. C'est la logistique de la 'Gestion Totale' : le fermier est un chef d'orchestre technologique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart Desalination' for desert greenhouses?",
+    "output": "Extracting salt from underground salty water using only solar heat to create pure water for vegetables. In 2026, it’s the logistics of 'Saharan Alchemy'—turning the unusable into life.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تم اعتماد 'الرقمية' في توزيع الحليب المدعم؟",
+    "output": "لضمان وصوله للمواطن البسيط ومنع تهريبه للمقاهي أو المصانع عبر تتبع 'الكود' على كل كيس. في 2026، هي 'لوجستية الحق العام'؛ كل لتر حليب يذهب لمن يحتاجه فعلاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 alertent-ils sur les allergènes ?",
+    "output": "En scannant le produit, le téléphone vibre s'il contient des traces d'arachide ou de gluten selon votre profil santé. En 2026, c'est la logistique de la 'Sécurité Vitale' au supermarché.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Regenerative Agriculture' logistics in 2026?",
+    "output": "Transport systems designed to return organic urban waste back to the farms that fed the city. In 2026, it’s the logistics of 'The Infinite Cycle'—feeding the soil that feeds us.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف غير 'الاستشعار عن بعد' إنتاج البطاطا في الوادي؟",
+    "output": "عبر رصد أماكن 'الإجهاد الحراري' وتوجيه السقي المحوري لها فقط لتوفير المياه الجوفية. في 2026، هي 'لوجستية الذكاء المائي'؛ إنتاج الملايين من الأطنان دون استنزاف ثروتنا المائية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Logistique de la Transparence' du Sucre ?",
+    "output": "Un suivi rigoureux des stocks pour éviter les pénuries artificielles et garantir un prix stable toute l'année. En 2026, c'est la logistique de la 'Sérénité Sociale' par le contrôle des données.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Mobile Solar Dryers' for 2026 dates?",
+    "output": "Portable units that dry dates faster and cleaner using concentrated solar power directly in the oasis. In 2026, it’s the logistics of 'Speed Quality'—ready for export in half the time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تم اعتماد 'الترميز الجغرافي' للعسل الجبلي؟",
+    "output": "لحماية منتجي العسل في الشريعة أو جرجرة من التقليد وضمان أن المستهلك يشتري المنتج الأصلي. في 2026، هي 'لوجستية حماية التراث الغذائي'؛ الجودة مرتبطة بالأرض والاسم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 sont-ils des 'Laboratoires de Poche' ?",
+    "output": "Grâce à des mini-spectromètres, ils analysent la fraîcheur de la viande et du poisson en un clic. En 2026, c'est la logistique de la 'Souveraineté Sanitaire' individuelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Circular Protein' from insects for poultry?",
+    "output": "Growing protein-rich larvae on food waste to feed chickens instead of importing expensive soy. In 2026, it’s the logistics of 'Reduced Dependency'—making Algerian eggs and chicken cheaper.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'البطاقة الذهبية' في تشجيع الأكل الصحي؟",
+    "output": "عبر تقديم نقاط ومكافآت عند شراء الفواكه والخضر المحلية بدلاً من السكريات المصنعة. في 2026، هي 'لوجستية الوقاية الصحية'؛ الدولة تشجعك مالياً لتكون في صحة جيدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Logistique du Dernier Kilomètre' Agricole ?",
+    "output": "Des coopératives de livraison qui regroupent les commandes des citadins pour les livrer en une seule fois depuis la ferme. En 2026, c'est la logistique de 'l'Efficacité Carbonée'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Optimized Bakery Chains'?",
+    "output": "Software that distributes flour and yeast to bakeries based on real-time bread demand in each street. In 2026, it’s the logistics of 'The Strategic Crust'—no shortages, no waste, just fresh bread.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'الزراعة التعاقدية' هي ضمان الفلاح؟",
+    "output": "لأن الفلاح يعرف لمن سيبيع محصوله وبأي سعر قبل أن يغرس البذرة بفضل منصات الربط الرقمي. في 2026، هي 'لوجستية الاستقرار المالي'؛ الفلاحة لم تعد مغامرة بل مهنة منظمة.",
+    "lang": "ar"
+  }
+]

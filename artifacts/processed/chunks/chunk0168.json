@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "J'ai perdu mon téléphone dans le train.",
+    "output": "C'est fâcheux. Je vais suspendre votre ligne immédiatement pour éviter toute utilisation frauduleuse. Avez-vous besoin d'aide pour commander une carte SIM de remplacement ?",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف أدفع فاتورتي عن طريق الهاتف؟",
+    "output": "يمكنك الدفع بالاتصال على الرقم 611. اتبع التعليمات الصوتية لإدخال تفاصيل بطاقتك الائتمانية بأمان وإتمام عملية الدفع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الإنترنت المنزلي لا يعمل عندي تماماً.",
+    "output": "دعنا نصلح ذلك. يرجى فصل سلك الطاقة عن الراوتر لمدة 30 ثانية، ثم أعد توصيله وانتظر حتى تضيء جميع المؤشرات باللون الأخضر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أضعت شريحتي (SIM)، كيف أحصل على بديل؟",
+    "output": "بإمكانك زيارة أقرب فرع لنا مع هويتك الشخصية للحصول على شريحة بديلة فوراً، أو يمكننا شحن واحدة جديدة إلى عنوانك خلال يومي عمل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "سأسافر إلى دبي، كيف أفعل خدمة التجوال الدولي؟",
+    "output": "يمكنك تفعيل باقة التجوال الدولي من خلال تطبيقنا بالدخول إلى قسم 'الإضافات'. اختر باقة السفر المناسبة وسيتم تفعيلها تلقائياً عند وصولك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير باقتي الحالية إلى باقة أرخص؟",
+    "output": "يمكنك تغيير الباقة عبر حسابك الإلكتروني. اذهب إلى 'إدارة الباقة' واختر الباقة الأقل سعراً. سيتم تطبيق التغيير في بداية دورة الفوترة القادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to change my current phone number to a new one.",
+    "output": "We can certainly help you pick a new number. You can do this once for free in the app under 'Account Settings' > 'Change Phone Number'. The change takes effect immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I move my home internet service to my new address?",
+    "output": "Let's get your move scheduled! Log into your account and select 'Move My Service'. We'll check the coverage at your new address and schedule a transfer date so you aren't without internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "There is a downed telecom wire in my backyard. Who do I call?",
+    "output": "Safety first! Please stay away from the wire. I am dispatching an emergency technician to your location right now to secure the area and repair the line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I missed my fiber installation appointment today.",
+    "output": "No worries, we can reschedule. Please open the carrier app, go to 'Appointments', and select a new available time slot that works best for you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up a VPN directly on my home router?",
+    "output": "To install a VPN at the network level, log into your router's admin page at 192.168.1.1, navigate to 'Advanced Settings' > 'VPN Client', and enter the configuration details provided by your VPN service.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to add a cellular plan to my new Apple Watch.",
+    "output": "You can activate it directly from your iPhone. Open the 'Watch' app, tap 'Cellular', and select 'Set Up Cellular'. It will link to your existing account for $10 a month.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My caller ID shows the wrong name when I call people.",
+    "output": "Let's update your 'Share Name ID'. Log into your web portal, go to 'Profile Settings' > 'Caller ID', and type the correct name. Please allow up to 72 hours for all networks to update.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am receiving too many telemarketing calls. How do I stop them?",
+    "output": "We offer a free spam-blocking feature. Download our 'Call Protect' app from the App Store or Play Store, log in, and toggle 'Block Fraud & Spam' to automatically block known malicious numbers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I temporarily pause my service while I am deployed overseas?",
+    "output": "Thank you for your service! We can place your account on a military hold for up to 39 months with no monthly fees. Please upload your deployment orders to the 'Document Center' to process this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I request a credit for the 8-hour internet outage yesterday?",
+    "output": "I apologize for the disruption. I have reviewed the outage logs for your area and successfully applied a prorated credit of $5.50 to your next billing statement.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up Wi-Fi extenders to reach my basement?",
+    "output": "To sync the extenders, plug them in halfway between the router and the basement. Press the WPS button on your main router, then press the WPS button on the extender within two minutes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to split my family plan and take my number to my own account.",
+    "output": "This is called a 'Transfer of Billing Responsibility'. The primary account holder must initiate the release online, and then you will receive an email link to assume liability and create your solo account.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change the date my bill is due?",
+    "output": "You can adjust your billing cycle online. Go to 'Billing' > 'Change Due Date'. Please note that your next bill will be prorated to account for the gap between the old and new dates.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I accidentally blocked my doctor's office. How do I unblock them?",
+    "output": "On your phone, go to Settings > Phone > Blocked Contacts (for iPhone) or Phone App > Settings > Blocked Numbers (for Android). Find the number and select 'Unblock'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I turn off Call Waiting so my calls don't get interrupted?",
+    "output": "You can disable Call Waiting by opening your phone dialer, typing *43#, and pressing call. To turn it back on later, just dial *43# again.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need a static IP address for my home server.",
+    "output": "Static IPs are typically reserved for business accounts. However, you can add one to your residential fiber plan for an additional $15/month. I can process that upgrade for you now if you'd like.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I forgot the admin password to my router, not the Wi-Fi password.",
+    "output": "If you forgot the admin login, you will need to factory reset the router. Press and hold the reset button on the back with a paperclip for 15 seconds. You can then use the default password printed on the sticker.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I put my modem into Bridge Mode to use my own router?",
+    "output": "Log into the modem at 192.168.1.254. Navigate to 'Advanced Settings' > 'Routing', and change the operation mode from 'Gateway' to 'Bridge Mode'. Ensure your personal router is plugged into port 1.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I never received the return kit to send my old trade-in phone back.",
+    "output": "I apologize for the delay. I am generating a new shipping label right now. I will email it to you; you can print it, box up the phone, and drop it off at any UPS location.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My trade-in credit was denied because you said the screen was cracked, but it wasn't!",
+    "output": "I understand your frustration. I am escalating this to the warehouse inspection team. They will review the unboxing video and photos. I will follow up with you within 3 business days.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I cancel the pre-order for the new smartphone?",
+    "output": "If the device hasn't shipped yet, you can cancel it via the app. Go to 'Orders', select the pre-order, and tap 'Cancel Order'. Your card will not be charged.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I track the shipping status of my new router?",
+    "output": "Log into your account and select 'My Orders'. You will see the tracking number and a live map showing the delivery truck's estimated arrival time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How can I block inappropriate websites on my home Wi-Fi?",
+    "output": "Log into your router's admin panel and navigate to 'Parental Controls'. You can manually enter website URLs to block, or select strict filtering to automatically block mature content network-wide.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I set a schedule to turn off the internet at 10 PM?",
+    "output": "Yes, using our home internet app, you can create a 'Bedtime Schedule' for specific devices. They will automatically disconnect at 10 PM and reconnect at your chosen morning time.",
+    "lang": "en"
+  }
+]

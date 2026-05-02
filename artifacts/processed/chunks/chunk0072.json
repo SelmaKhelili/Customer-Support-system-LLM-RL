@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "هل وضع جهاز المودم في المطبخ فكرة جيدة للحصول على إشارة أفضل؟",
+    "output": "لا، المطبخ هو أحد أسوأ الأماكن لوضع المودم. تحتوي المطابخ على أجهزة معدنية كبيرة مثل الثلاجات والأفران التي تعكس إشارات الواي فاي. علاوة على ذلك، يعمل الميكروويف على نفس تردد 2.4 جيجاهرتز ويمكنه التشويش تماما على شبكتك اللاسلكية أثناء استخدامه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma carte SIM est bloquee et demande un code PUK apres trois erreurs.",
+    "output": "Pour des raisons de securite, la carte SIM se verrouille apres plusieurs tentatives incorrectes du code PIN. Le code PUK est une cle a 8 chiffres trouvee sur le support en plastique de la carte SIM d origine. Ne devinez pas ce code, car 10 erreurs detruiront definitivement la carte SIM.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My bedroom is a Wi-Fi dead zone. Will a booster fix this?",
+    "output": "A basic booster might help slightly, but it often halves your speed. If you have a dead zone, it is much better to invest in a mesh Wi-Fi system. Mesh nodes communicate on dedicated channels to blanket your entire home in a strong, seamless wireless signal without speed degradation.",
+    "lang": "en"
+  },
+  {
+    "instruction": "باقة البيانات مسبقة الدفع الخاصة بي تنفد بسرعة كبيرة جدا، ما السبب؟",
+    "output": "غالبا ما يكون السبب هو التطبيقات التي تعمل في الخلفية أو النسخ الاحتياطي التلقائي للصور السحابية وتحديثات التطبيقات. تحقق من إعدادات استخدام البيانات في هاتفك لمعرفة التطبيق الذي يستهلك الرصيد. تأكد من تفعيل خيار تحديث التطبيقات عبر الواي فاي فقط لتوفير باقتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon PC indique qu aucun cable reseau n est branche alors qu il l est.",
+    "output": "Ce probleme peut provenir du cable ou de la carte reseau. Essayez un autre cable Ethernet pour ecarter tout defaut physique. Si le probleme persiste, allez dans le gestionnaire de peripheriques de Windows et mettez a jour le pilote de votre carte reseau ou redemarrez la carte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I upgrade the firmware on my home router?",
+    "output": "Most modern routers update automatically during the night. However, you can force an update by logging into the router admin dashboard via a web browser. Look for the system tools or maintenance section, find the firmware update button, and click check for updates. Do not turn off the power during the process.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية توجيه VDSL وكيف تزيد من سرعة الإنترنت؟",
+    "output": "تقنية التوجيه أو Vectoring هي نظام متقدم يعمل على إلغاء الضوضاء على الكابلات النحاسية. عندما تتواجد العديد من خطوط الهاتف في نفس الحزمة تحت الأرض، فإنها تتداخل مع بعضها البعض. يقوم التوجيه بحساب هذا التداخل وإلغائه، مما يسمح لاتصالات VDSL بالوصول إلى سرعات تقارب 100 ميجابت في الثانية بثبات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je recois tous les SMS, mais je ne peux envoyer aucun message texte.",
+    "output": "C est un probleme classique lie au numero de centre de messagerie. Ce numero invisible permet a votre telephone de router les messages sortants. Cherchez l option Centre SMS dans les parametres de votre application de messages et assurez-vous que le numero correspond exactement a celui fourni par votre operateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does putting my ISP modem into Bridge Mode actually do?",
+    "output": "Bridge mode turns your ISP combo modem-router into a simple pass-through modem. It disables the built-in Wi-Fi and routing capabilities. This is necessary if you want to connect your own high-performance third-party router and avoid IP conflicts and double NAT scenarios.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أين يجب أن أقوم بتركيب الفلتر الصغير على خط ADSL الخاص بي؟",
+    "output": "يجب تركيب الفلتر الدقيق مباشرة في مقبس الحائط الرئيسي. يتم توصيل كابل الإنترنت الخاص بالمودم في منفذ ADSL على الفلتر، ويتم توصيل الهاتف الأرضي في منفذ الهاتف. يمنع هذا الفلتر إشارات الإنترنت عالية التردد من التسبب في ضوضاء مزعجة أثناء إجراء المكالمات الصوتية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon VPN professionnel bloque l acces a mon imprimante locale.",
+    "output": "C est une mesure de securite courante des VPN d entreprise appelee desactivation du routage split. Tout votre trafic est force a travers le tunnel VPN, ce qui vous coupe de votre propre reseau local. Vous devez demander a votre service informatique d autoriser l acces aux peripheriques locaux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why should I adjust the MTU size on my router settings?",
+    "output": "Maximum Transmission Unit determines the largest packet size sent over the network. If the MTU is too large for your specific connection type, packets get fragmented, causing massive lag and dropped pages. Changing it to the optimal size, typically 1492 for PPPoE connections, ensures smooth data flow without fragmentation.",
+    "lang": "en"
+  },
+  {
+    "instruction": "صندوق شبكة الألياف الضوئية لا يعمل ولا توجد به أي أضواء.",
+    "output": "إذا كان صندوق الألياف أو ONT مطفأ تماما، فهذا يعني أنه لا يصله تيار كهربائي. تحقق أولا من أن مقبس الطاقة الجداري يعمل بتجربة جهاز آخر. تأكد من إحكام توصيل محول الطاقة بالجهاز. إذا كان المحول تالفا بسبب تغير مفاجئ في الجهد، ستحتاج إلى استبداله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le portail captif du Wi-Fi de l hotel ne s affiche pas sur mon ecran.",
+    "output": "Pour forcer l affichage de la page de connexion, ouvrez votre navigateur et tapez une adresse web non securisee, comme http://neverssl.com. Les navigateurs modernes bloquent parfois les redirections sur les sites HTTPS, ce qui empeche le portail de l hotel d apparaitre correctement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does Asymmetric routing mean on my network trace?",
+    "output": "Asymmetric routing occurs when a data packet takes one path to reach its destination but returns using a completely different path. While the internet is built to handle this, strict network firewalls often drop the returning packets because they do not recognize the return path, causing connection failures.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة ترقية المودم لدعم تقنية Wi-Fi 6E؟",
+    "output": "تضيف تقنية Wi-Fi 6E نطاقا تردديا جديدا تماما وهو 6 جيجاهرتز بالإضافة إلى النطاقات القديمة. هذا النطاق الجديد حصري للأجهزة الحديثة ولا يوجد به أي تداخل من الأجهزة القديمة أو أجهزة الجيران. يوفر هذا سرعات هائلة تعادل الاتصال السلكي وزمن استجابة منخفض جدا للألعاب التنافسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la difference entre un Switch et un Hub reseau ?",
+    "output": "Un Hub est un appareil archaique qui repete betement chaque paquet de donnees sur tous ses ports, creant des collisions et des ralentissements. Un Switch est intelligent, il memorise les adresses MAC et envoie les donnees uniquement au port de l appareil concerne, garantissant une vitesse maximale simultanee.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set up port forwarding for my multiplayer game server?",
+    "output": "First, assign a static local IP to your server machine. Then log into your router interface, navigate to the NAT or Port Forwarding section. Enter the local IP of your server and specify the required UDP or TCP port numbers provided by the game developers. Save the rules and restart the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الإنترنت أصبح بطيئا جدا فجأة رغم أنني مشترك في باقة غير محدودة.",
+    "output": "العديد من الباقات التي تسوق على أنها غير محدودة تخضع لسياسة الاستخدام العادل. إذا قمت بتحميل كمية هائلة من البيانات خلال فترة قصيرة، ستقوم الشركة المزودة بتقليل سرعتك بشكل كبير جدا حتى بداية دورة الفوترة القادمة للحفاظ على استقرار الشبكة لباقي المستخدمين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu est-ce que le temps de bail DHCP dans les reglages du routeur ?",
+    "output": "Le temps de bail determine combien de temps un appareil peut conserver son adresse IP locale avant de devoir demander au routeur de la renouveler. Un bail court est ideal pour un reseau public avec beaucoup de visiteurs, tandis qu un bail long est parfait pour un reseau domestique stable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How can I use a Traceroute command to find out why my game is lagging?",
+    "output": "Open the command prompt and type tracert followed by the game server IP. The tool will list every router hop between your home and the server, showing the response time in milliseconds for each. If you see a sudden jump from 20ms to 200ms on a specific line, that exact node is causing your lag.",
+    "lang": "en"
+  },
+  {
+    "instruction": "مقبس الهاتف في الجدار مكسور، هل يمكنني إصلاحه بنفسي؟",
+    "output": "تتعامل مقابس الهاتف النحاسية مع تيار كهربائي منخفض جدا لذا فهي غير خطيرة بشكل عام. يمكنك شراء مقبس بديل وتوصيل السلكين الأساسيين عادة الأحمر والأخضر بمسامير التوصيل الوسطى. ولكن إذا كانت الأسلاك الداخلية متآكلة بشدة، فمن الأفضل الاستعانة بفني لضمان جودة الخط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon logiciel antivirus bloque completement ma connexion internet.",
+    "output": "Certains pare-feux tiers integres aux antivirus peuvent devenir trop stricts apres une mise a jour. Essayez de desactiver temporairement la protection web de l antivirus pour voir si la connexion revient. Si c est le cas, vous devrez reinitialiser les regles du pare-feu du logiciel a leurs valeurs par defaut.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the purpose of a Subnet Mask like 255.255.255.0?",
+    "output": "A subnet mask acts like a filter that splits an IP address into two parts. It tells your device which part of the address represents the local home network and which part represents the specific device. The 255 pattern strictly groups up to 254 devices together on the same private local network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لا أستطيع ربط المصباح الذكي بالواي فاي رغم أن كلمة المرور صحيحة.",
+    "output": "معظم الأجهزة المنزلية الذكية الرخيصة تحتوي على شرائح واي فاي تدعم تردد 2.4 جيجاهرتز فقط لأن مداه أطول. تأكد من أن هاتفك الذكي متصل بشبكة 2.4 جيجاهرتز أثناء عملية الإعداد الأولية. إذا كان المودم يدمج الترددين باسم واحد، قم بتعطيل توجيه النطاق مؤقتا لإنهاء الربط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment utiliser une application d analyse Wi-Fi pour ameliorer ma connexion ?",
+    "output": "Une application d analyse scanne les ondes radio autour de vous et affiche un graphique des reseaux de vos voisins. Vous pouvez voir quel canal est le plus sature. Il vous suffit ensuite d entrer dans les reglages de votre routeur et de choisir manuellement le canal le moins encombre pour eviter les interferences.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between 5G NSA and 5G SA icons on my phone?",
+    "output": "NSA stands for Non-Standalone. It uses the 5G radio spectrum for fast downloads but relies on the older 4G core network for routing and signaling. SA stands for Standalone, meaning the entire infrastructure from the antenna to the core server is pure 5G, offering incredibly low latency and higher capacity.",
+    "lang": "en"
+  },
+  {
+    "instruction": "تعرضت شريحتي للتلف، كيف يمكنني استخراج شريحة بديلة بنفس الرقم؟",
+    "output": "للحصول على شريحة بديلة، يجب على مالك الخط المسجل زيارة أقرب فرع رسمي لشركة الاتصالات مع بطاقة هوية سارية المفعول. سيقوم الموظف بإيقاف الشريحة القديمة التالفة فورا وبرمجة شريحة فارغة جديدة لتتصل بنفس رقمك وبنفس باقتك الحالية. العملية تستغرق بضع دقائق وتتطلب دفع رسوم بسيطة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer la Qualite de Service QoS sur mon routeur ?",
+    "output": "Connectez-vous au routeur et cherchez l onglet QoS. Entrez la vitesse maximale de telechargement et d envoi fournie par votre operateur. Ensuite, vous pouvez ajouter l adresse IP de votre console de jeu ou PC de travail a la liste de priorite maximale. Le routeur reservera toujours de la bande passante pour ces appareils.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does Wi-Fi Calling use my regular mobile plan minutes?",
+    "output": "Yes, Wi-Fi calling simply uses an internet connection to route the call to your carrier network instead of relying on a nearby cell tower. It is extremely useful in basements with no cellular signal. However, the call is still billed exactly as a standard voice call according to your mobile plan limits.",
+    "lang": "en"
+  }
+]

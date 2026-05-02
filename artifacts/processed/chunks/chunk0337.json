@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment savoir si ma prise murale fibre est endommagée ?",
+    "output": "Si vous voyez la gaine du câble jaune se décoller ou si vous entendez un petit 'clic' quand vous bougez le fil, il y a peut-être une cassure interne. Un signe clair est une baisse drastique du débit ou une déconnexion dès que vous touchez au boîtier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my Wi-Fi speed drop when I use Bluetooth headphones?",
+    "output": "Bluetooth also operates on the **2.4 GHz** frequency. They can interfere with each other, especially on older devices. To fix this, move your Wi-Fi to the **5 GHz** band, which won't be bothered by your headphones at all.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'MTU' وهل يجب أن أغيره؟",
+    "output": "الـ MTU يحدد حجم حزم البيانات. الرقم الافتراضي هو 1500 وهو الأنسب لمعظم الحالات. لا تغيره إلا إذا كنت تعاني من عدم فتح بعض المواقع رغم وجود إنترنت؛ حينها قد يقترح عليك التقني تغييره لـ 1492 (في حالة ADSL).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux cacher mon antenne 4G derrière un rideau ?",
+    "output": "Un rideau fin ne bloquera pas beaucoup le signal. Par contre, évitez de la mettre derrière un meuble en métal ou un mur épais. Pour le meilleur débit 4G, l'antenne doit être le plus près possible d'une fenêtre orientée vers l'antenne-relais la plus proche.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I factory reset a TP-Link Archer router?",
+    "output": "Locate the 'Reset' button on the back. While the router is on, press and hold it with a pin for about 10 seconds until the front LEDs flash simultaneously. Warning: This will delete all your settings, and you'll need to re-enter your Idoom credentials.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المتصفح 'Your connection is not private'؟",
+    "output": "هذا يعني أن هناك مشكلة في شهادة الأمان (SSL) للموقع، أو أن 'الوقت والتاريخ' في جهازك غير مضبوطين بشكل صحيح. تأكد من ساعة الحاسوب؛ فإذا كانت خاطئة، سيتوقف التصفح الآمن تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon PC portable ne voit pas le Wi-Fi 6 de ma nouvelle box ?",
+    "output": "Il est possible que votre carte réseau soit trop ancienne pour reconnaître le signal 'AX'. Parfois, une simple mise à jour des pilotes de la carte Wi-Fi sur le site du fabricant (Intel, Realtek) permet de résoudre le problème et de voir enfin le réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'UPnP' and should I leave it enabled?",
+    "output": "UPnP allows apps and game consoles to open ports on your router automatically. It's very convenient but can be a security risk as malware can also use it to open 'backdoors'. For maximum security, turn it off and open ports manually when needed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'فايبر' يحتاج لتعبئة الرصيد مثل الهاتف؟",
+    "output": "لا، الفايبر (FTTH) هو اشتراك شهري ثابت. تدفع مبلغاً معيناً كل شهر (أو أكثر) وتبقى الإنترنت تعمل دون توقف وبسرعة ثابتة. إذا انتهت المدة ولم تدفع، ستتوقف الخدمة حتى تقوم بالتجديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment améliorer la portée Wi-Fi dans une maison à deux étages ?",
+    "output": "L'idéal est de tirer un câble Ethernet vers le deuxième étage et d'y installer un deuxième routeur configuré en 'Point d'accès'. Les répéteurs sans fil perdent trop de débit en traversant les dalles de béton.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How can I tell if a website is slow or if it's my internet?",
+    "output": "Try visiting a fast, reliable site like **google.com** or **fast.com**. If they load instantly but the other site doesn't, the problem is with the website's server. You can also use 'DownDetector' to see if a specific service like Facebook or Netflix is down.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا لم تشتعل لمبة الـ 'WLAN'؟",
+    "output": "هذا يعني أن الواي فاي معطل برمجياً. ابحث عن زر صغير مكتوب عليه 'WLAN' أو 'Wi-Fi' في خلف أو جانب المودم واضغط عليه لثوانٍ. إذا لم تشتعل، ادخل للإعدادات من المتصفح وتأكد من تفعيل خيار 'Enable Wireless'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre un Hub et un Switch ?",
+    "output": "Un Hub envoie les données à tous les appareils, ce qui sature le réseau. Un **Switch** est intelligent : il envoie les données uniquement à l'appareil concerné. En 2026, les Hubs n'existent pratiquement plus ; utilisez un Switch Gigabit pour vos branchements.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it safe to use Public Wi-Fi with a VPN?",
+    "output": "Yes, it’s the only safe way to use it! A VPN encrypts your data, so even if the public Wi-Fi is 'fake' or being monitored, the hackers will only see scrambled gibberish instead of your passwords or credit card numbers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تسكن سرعة التحميل عند 10 ميغا في برنامج IDM؟",
+    "output": "تأكد من إعدادات برنامج IDM نفسه. اذهب لـ 'Options' ثم 'Connection' وتأكد من اختيار 'High Speed' ورفع عدد الـ 'Max Connection Number' إلى 16 أو 32. هذا سيسمح للبرنامج باستغلال كامل سرعة الفايبر لديك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon routeur supporte le 'MU-MIMO' ?",
+    "output": "Cherchez le logo sur la boîte ou la fiche technique. Le MU-MIMO permet au routeur de communiquer avec plusieurs appareils en même temps au lieu d'un par un. C'est indispensable si vous avez une famille nombreuse avec beaucoup de smartphones connectés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DNS over HTTPS' (DoH)?",
+    "output": "It's a security feature that encrypts your DNS queries, making it much harder for your ISP or hackers to see which websites you are visiting. Most modern browsers like Chrome and Firefox allow you to enable it in their security settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض جودة فيديو يوتيوب تلقائياً إلى 360p؟",
+    "output": "يوتيوب يقوم بذلك عندما يلاحظ تذبذباً في سرعة الإنترنت لديك. قد يكون هناك شخص آخر في المنزل يستخدم الشبكة، أو أنك تستخدم واي فاي ضعيفاً. جرب الاقتراب من المودم أو تغيير الجودة يدوياً إلى 1080p لترى إن كانت ستعمل بسلاسة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Peut-on mettre un mot de passe avec des espaces sur le Wi-Fi ?",
+    "output": "Techniquement oui, la plupart des routeurs modernes l'acceptent. C'est même une excellente idée pour créer des 'Passphrases' (ex: 'Le Chat Noir Dort 2026') qui sont très faciles à retenir pour vous mais impossibles à deviner pour un logiciel de hack.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I prevent my Windows 11 from using all my bandwidth?",
+    "output": "Go to Settings > Windows Update > Advanced Options > **Delivery Optimization**. Turn off 'Allow downloads from other PCs'. This prevents your computer from acting as a server and sending update files to strangers on the internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي وظيفة الزر 'Eco' في بعض أنواع المودم؟",
+    "output": "هذا الزر يقوم بتقليل قوة بث الواي فاي واستهلاك الكهرباء، وهو مفيد إذا كنت في غرفة صغيرة ولا تريد إشعاعاً قوياً. لكن إذا كنت تريد تغطية المنزل كاملاً، فتأكد من أن هذا الوضع 'معطل' للحصول على أقصى أداء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma PS5 affiche 'NAT Type 3' ?",
+    "output": "Le Type 3 signifie que votre pare-feu est trop restrictif pour le jeu en ligne. Pour passer en **Type 2** (idéal), activez l'UPnP sur votre box ou placez l'adresse IP de votre console en 'DMZ'. Vous trouverez enfin des joueurs plus facilement !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What happens if I bend a fiber cable too much?",
+    "output": "You risk causing 'Macro-bending loss.' The light inside the fiber leaks out instead of reflecting down the core. If you bend it sharp enough to snap the glass fiber inside, the connection will die instantly. Always keep your fiber cables in smooth, wide loops.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير باسوورد صفحة المودم (admin)؟",
+    "output": "ادخل لـ 'Management' ثم 'User Management' أو 'Account'. سيطلب منك كلمة السر القديمة ثم الجديدة مرتين. تغيير هذه الكلمة ضروري جداً لأن أي شخص يتصل بالواي فاي يمكنه الدخول والتحكم في مودمك إذا تركتها 'admin'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser mon routeur comme disque dur réseau ?",
+    "output": "Si votre routeur a un port USB et supporte le protocole **Samba** ou **FTP**, vous pouvez brancher une clé USB ou un disque dur externe. Il sera alors accessible depuis tous les appareils connectés au Wi-Fi pour stocker des films ou des photos.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet feel fast but my website takes forever to load?",
+    "output": "This is often a **Latency** issue, not a speed issue. It could be a slow DNS server. Try switching to **1.1.1.1**. It’s like having a fast car (bandwidth) but a slow GPS (DNS) that takes too long to find the route.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'Powerline' (CPL) أفضل من 'الواي فاي'؟",
+    "output": "نعم، في أغلب الحالات. الـ CPL ينقل الإنترنت عبر أسلاك الكهرباء في الجدران. هو أفضل من الواي فاي لأنه لا يتأثر بالجدران الإسمنتية ويوفر 'بينغ' أكثر استقراراً للألعاب، لكنه يعتمد على جودة الأسلاك الكهربائية في منزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est à jour ?",
+    "output": "Pour les box d'Algérie Télécom, elles se mettent à jour automatiquement via le réseau (TR-069). Vous n'avez rien à faire. Pour un routeur personnel, vérifiez le numéro de version dans 'System Information' et comparez-le avec le site officiel du constructeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 6E' and do I need it in 2026?",
+    "output": "Wi-Fi 6E adds a new **6 GHz** band, which is like a brand new empty highway while 2.4 and 5 GHz are full of traffic. In 2026, it's great for high-density areas (apartments). You need a 6E router and a 6E device to use it. If you're in a villa, standard Wi-Fi 6 is usually enough.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تومض لمبة 'Internet' باللون الأحمر في مودم الـ 4G؟",
+    "output": "هذا يعني أن المودم لا يستطيع الوصول للشبكة. قد يكون السبب: 1. الشريحة غير مفعلة. 2. لا يوجد تغطية في مكانك. 3. إعدادات الـ APN خاطئة. تأكد من وضع المودم قرب النافذة لتحسين الاستقبال.",
+    "lang": "ar"
+  }
+]

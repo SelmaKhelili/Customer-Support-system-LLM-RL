@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "My remote is flashing red and won't change channels.",
+    "output": "A flashing red light almost always means the batteries are critically low. Try swapping them out for two fresh AA batteries, and your remote should instantly reconnect to the box.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I upgrade my phone after 12 months?",
+    "output": "Yes! If you are enrolled in our 'Early Upgrade' program and the phone is in good condition, you can trade it in after 12 months and we will waive your remaining balance so you can get a new device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone battery drains so fast after the recent carrier update.",
+    "output": "Carrier updates rarely affect battery life directly. However, the phone might be re-indexing data or searching for 5G towers aggressively. Try a simple reboot, and ensure your apps are fully updated.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you sell refurbished phones?",
+    "output": "We do! We offer 'Certified Pre-Owned' devices that have been rigorously tested, cleaned, and fitted with a new battery. They come with a 1-year warranty, just like a brand-new phone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I dropped my phone in water. Does my warranty cover it?",
+    "output": "The standard manufacturer warranty does not cover liquid damage. However, if you purchased our Device Protection plan, you can file a claim and get a replacement sent to you by tomorrow for a small deductible.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why did my phone arrive without a charging brick?",
+    "output": "To reduce electronic waste, major manufacturers like Apple and Samsung no longer include charging bricks in the box. You can use your old chargers or purchase a new USB-C adapter separately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is my phone unlocked if I bought it from you?",
+    "output": "Phones purchased from us are locked to our network initially. However, they will automatically unlock 60 days after purchase, provided your account is in good standing and not flagged for fraud.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between a Wi-Fi extender and a Mesh node?",
+    "output": "A Wi-Fi extender creates a separate network name and cuts your speed in half. A Mesh node acts as a seamless extension of your main router, maintaining full speed and keeping the same network name.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I buy my own modem instead of renting yours?",
+    "output": "Absolutely! If you are on our Cable network, you can purchase any DOCSIS 3.1 modem from our approved list. Call us with its MAC address, and you'll save the monthly rental fee.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My home security camera drops connection constantly.",
+    "output": "Security cameras placed outside often struggle to reach the router. Since they only use 2.4GHz Wi-Fi, ensure your router isn't placed near metal objects, or consider adding a Mesh node near that wall.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I return a phone I just bought online?",
+    "output": "We have a 14-day buyer's remorse period. As long as the phone is in pristine condition, you can generate a return label in your portal. Please note there is a $50 restocking fee.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment activer ma nouvelle carte SIM ?",
+    "output": "Bonjour ! Vous pouvez l'activer en quelques clics via votre espace client en ligne ou notre application mobile. Munissez-vous du code d'activation à 13 chiffres imprimé sur le support de la carte SIM.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon téléphone indique 'Aucun service' depuis ce matin.",
+    "output": "Je suis navré pour ce désagrément. Il y a actuellement une maintenance d'antenne dans votre secteur. Cela devrait être rétabli d'ici la fin de journée. Le mode Wi-Fi Calling reste fonctionnel si vous avez internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Quels sont les frais pour appeler vers le Canada ?",
+    "output": "Si vous avez notre forfait international, les appels vers les fixes et mobiles au Canada sont inclus en illimité. Sinon, l'appel vous sera facturé au tarif en vigueur de 0,45€ la minute.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai oublié le code PIN de mon téléphone.",
+    "output": "Pas de panique ! Si vous bloquez la carte SIM après 3 essais erronés, le téléphone vous demandera le code PUK. Vous trouverez ce code PUK sur votre espace client en ligne, rubrique 'Mon mobile'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je utiliser mon forfait en Espagne cet été ?",
+    "output": "Oui, absolument ! L'Espagne fait partie de la zone Europe. Vous pouvez utiliser vos appels, SMS et jusqu'à 25 Go de votre enveloppe internet sans aucun frais supplémentaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment faire pour changer de numéro de téléphone ?",
+    "output": "Vous pouvez demander un changement de numéro de téléphone directement depuis votre espace client. Ce service est facturé 18€ et le nouveau numéro vous sera attribué aléatoirement dans les 2 heures.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon partage de connexion ne fonctionne plus sur mon iPhone.",
+    "output": "C'est souvent lié à une mise à jour d'iOS. Allez dans Réglages > Données cellulaires > Réseau de données cellulaires, et assurez-vous que le champ 'APN' est bien renseigné avec nos paramètres.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je reçois des SMS surtaxés que je n'ai pas demandés.",
+    "output": "Il s'agit d'abonnements tiers (Contact+ ou SMS+). Je viens de les bloquer depuis votre dossier. Vous pouvez gérer ces blocages dans l'application sous l'onglet 'Maîtrise de mes usages'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le réseau 5G consomme-t-il plus de batterie ?",
+    "output": "Oui, la 5G peut consommer légèrement plus de batterie car le téléphone traite les données beaucoup plus rapidement. Si l'autonomie est votre priorité, vous pouvez forcer la 4G dans les paramètres de votre smartphone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment récupérer mon code RIO pour changer d'opérateur ?",
+    "output": "Vous nous quittez ? C'est dommage ! Pour obtenir votre code RIO, il vous suffit de composer le 3179 gratuitement depuis votre mobile. Vous le recevrez par SMS instantanément.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box fibre affiche une erreur S1.",
+    "output": "L'erreur S1 indique un problème de synchronisation optique. Avez-vous récemment déplacé la box ou tiré sur le câble vert ? Je vais réinitialiser votre port à distance pour voir si cela résout le problème.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment séparer les réseaux 2.4Ghz et 5Ghz ?",
+    "output": "Pour cela, tapez 192.168.1.1 dans votre navigateur. Allez dans l'onglet 'Wi-Fi' puis 'Configuration avancée', et décochez l'option 'Unification des réseaux'. Vous pourrez alors leur donner des noms différents.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux passer de l'ADSL à la fibre, combien ça coûte ?",
+    "output": "Bonne nouvelle ! Le raccordement à la fibre et l'installation de la nouvelle box sont totalement gratuits pour nos abonnés actuels. Voulez-vous que je vérifie votre éligibilité ?",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi mon décodeur TV redémarre tout seul la nuit ?",
+    "output": "C'est un comportement tout à fait normal. Le décodeur effectue des redémarrages de maintenance vers 3h du matin pour installer les mises à jour logicielles et vider son cache.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce possible de brancher ma PlayStation en câble RJ45 ?",
+    "output": "C'est même fortement recommandé ! Un câble Ethernet (RJ45) branché sur le port LAN de la box vous offrira la meilleure stabilité et le ping le plus bas pour jouer en ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je cacher mon numéro quand j'appelle depuis le fixe ?",
+    "output": "Oui, vous pouvez activer le 'Secret d'appel' permanent depuis votre espace client. Si vous souhaitez le faire pour un seul appel, composez le 3651 avant le numéro de votre correspondant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le répéteur Wi-Fi clignote en orange, que faire ?",
+    "output": "Le clignotement orange signifie que le répéteur est placé trop loin de la box principale. Rapprochez-le d'une ou deux pièces pour qu'il capte un bon signal à répéter.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment configurer un DNS personnalisé sur la box ?",
+    "output": "Pour des raisons de sécurité et de téléphonie IP, nous ne permettons pas la modification directe des serveurs DNS sur nos box grand public. Vous devez les configurer individuellement sur vos appareils.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon adresse IP a changé, pourquoi ?",
+    "output": "Les adresses IP des connexions résidentielles sont dynamiques et changent périodiquement pour optimiser le routage. Si vous avez besoin d'une IP fixe, vous pouvez souscrire à l'option payante 'IP Statique'.",
+    "lang": "fr"
+  }
+]

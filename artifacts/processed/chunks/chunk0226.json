@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Ma vitesse de téléchargement est bridée, pourquoi ?",
+    "output": "Si vous avez dépassé le quota de données de votre forfait 'Illimité', votre vitesse est réduite jusqu'au prochain cycle de facturation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف أحصل على إعدادات الإنترنت لهاتف أندرويد جديد؟",
+    "output": "أرسل رسالة نصية فارغة إلى الرقم 124. ستصلك رسالة ضبط تلقائي، قم بحفظها وتثبيتها ثم أعد تشغيل الهاتف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I share my fiber internet account with a neighbor?",
+    "output": "Sharing your account outside your household is against our Terms of Service and may lead to a suspension of your line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je avoir un remboursement pour une recharge effectuée par erreur ?",
+    "output": "Les recharges de crédit ne sont malheureusement pas remboursables une fois validées par le système.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تفعيل ميزة 'انتظار المكالمات'.",
+    "output": "يمكنك تفعيل خدمة انتظار المكالمات بطلب الكود *43# ثم اتصال. ستصلك رسالة تأكيد فورية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to link my mobile number to my bank account for OTPs.",
+    "output": "You just need to ensure your SIM is registered in your name. Then, go to your bank's ATM or branch to link the number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la durée de validité d'une carte SIM inactive ?",
+    "output": "Une carte SIM reste active pendant 90 jours après l'expiration du dernier crédit. Passé ce délai, le numéro est définitivement résilié.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني شراء هاتف بالتقسيط عبر اشتراكي الشهري؟",
+    "output": "نعم، لعملاء العقود الدائمة (Postpaid) الذين لديهم أقدمية تزيد عن 6 أشهر، يمكنهم الحصول على أجهزة بالتقسيط المريح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 2FA on my telecom account portal?",
+    "output": "Go to 'Security Settings' in your online profile and select 'Enable Two-Factor Authentication' via SMS or Authenticator app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que vous proposez des solutions Cloud pour les entreprises ?",
+    "output": "Oui, nous offrons des services de stockage Cloud sécurisé et d'hébergement de serveurs via notre branche B2B. Contactez un conseiller pro.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "تصلني رسائل دعائية كثيرة، كيف أوقفها؟",
+    "output": "يمكنك إيقاف الرسائل الدعائية بإرسال كلمة 'إيقاف' إلى الرقم 4400 مجاناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My video calls are lagging on 4G, what is the recommended speed?",
+    "output": "For smooth HD video calls, a speed of 5Mbps or higher is recommended. Try moving closer to a window to improve signal stability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment vérifier si mon téléphone est compatible avec la VoLTE ?",
+    "output": "Si votre téléphone affiche 'VoLTE' ou '4G Calling' dans les paramètres réseau, il est compatible. Cette option améliore la qualité des appels.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو سعر دقيقة الاتصال الدولي نحو فرنسا؟",
+    "output": "سعر الدقيقة نحو فرنسا هو 30 دج للخطوط الثابتة و 60 دج للهواتف المحمولة. تتوفر باقات دولية توفر خصماً يصل لـ 50%.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am experiencing intermittent connection drops on my Wi-Fi.",
+    "output": "This could be interference from other electronic devices. Try changing the Wi-Fi channel in your router settings to 'Auto' or '11'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Peut-on changer de numéro de téléphone tout en gardant la même carte SIM ?",
+    "output": "Non, chaque numéro est lié physiquement à une carte SIM. Pour changer de numéro, vous devez acheter une nouvelle carte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني شحن رصيد صديق من هاتفي؟",
+    "output": "يمكنك استخدام خدمة 'سلفني' عبر الكود *115*رقم الصديق*المبلغ# لإرسال رصيد لأي شخص على نفس الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What should I do if my home fiber cable is cut accidentally?",
+    "output": "Do not attempt to fix it yourself as fiber uses lasers. Contact our emergency line immediately to book a repair session.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Y a-t-il une application pour gérer mon routeur à distance ?",
+    "output": "Oui, téléchargez l'application 'HomeManager' pour voir les appareils connectés, changer le mot de passe Wi-Fi et redémarrer votre routeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني استخدام شريحة الهاتف في جهاز الراودر؟",
+    "output": "نعم، ولكن ننصح باستخدام شريحة البيانات المخصصة للراوتر للحصول على سرعات أعلى وباقات أكبر حجماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I set up a guest Wi-Fi network?",
+    "output": "In your router settings, look for 'Guest Network'. Enable it to provide a separate Wi-Fi for visitors that doesn't access your main files.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la différence entre la fibre FTTH et le VDSL ?",
+    "output": "La FTTH amène la fibre directement chez vous pour des vitesses allant jusqu'à 1Gbps, tandis que le VDSL utilise les anciens câbles en cuivre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تفعيل عرض 'هدايا الجمعة'.",
+    "output": "كل يوم جمعة، يمكنك الدخول لتطبيقنا واختيار 'صندوق الهدايا' للحصول على إنترنت مجاني أو دقائق إضافية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I cannot receive SMS from international numbers, why?",
+    "output": "Check if your inbox is full or if you have a third-party app blocking international senders. Ensure your roaming settings are correct.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Peut-on payer la facture via un distributeur automatique (GAB) ?",
+    "output": "Oui, la plupart des guichets de la banque BNA et Algérie Poste permettent le paiement de factures via le menu 'Services'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة أقرب وكالة تجارية لموقعي؟",
+    "output": "يمكنك استخدام ميزة 'تحديد المواقع' في تطبيقنا أو إرسال اسم مدينتك إلى الرقم 121 وسيصلك عنوان أقرب فرع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Is there a maximum number of devices I can connect to my 4G modem?",
+    "output": "Most 4G modems support up to 32 simultaneous devices, but connecting more than 5 may slow down the speed for everyone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment bloquer ma ligne en cas de perte ?",
+    "output": "Appelez le 0800 depuis n'importe quel téléphone pour bloquer votre carte SIM instantanément. Préparez votre numéro de contrat.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل توجد باقة إنترنت غير محدودة ليوم واحد؟",
+    "output": "نعم، تتوفر باقة 'يومي بلا حدود' بسعر 100 دج، تمنحك إنترنت غير محدود لمدة 24 ساعة من وقت التفعيل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to deactivate my voicemail, it's taking up too much storage.",
+    "output": "To deactivate voicemail, dial ##002# and press call. This will cancel all conditional forwarding to the mailbox.",
+    "lang": "en"
+  }
+]

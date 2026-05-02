@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "العميل يقول إنه استلم 'رسالة فارغة' بدلاً من تفاصيل تتبع الطلب.",
+    "output": "هذا خلل في 'قالب الرسالة' (Email/SMS Template). يحدث عندما يفشل النظام في سحب البيانات (Variables) من قاعدة البيانات، فيقوم بإرسال القالب الخام بدون القيم. يجب التأكد من أن 'مفاتيح البيانات' (Data Keys) متطابقة بين نظام الطلبات ونظام الإشعارات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un 'Memory Leak' et pourquoi cela fait-il planter mon tableau de bord de support ?",
+    "output": "Un Memory Leak (fuite de mémoire) survient quand une application réserve de la RAM mais ne la libère jamais. Si vous laissez votre onglet de support ouvert toute la journée, le navigateur finit par consommer toute la mémoire disponible et 'freeze'. Un simple redémarrage du navigateur règle le problème temporairement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I handle a bug where the 'Estimated Delivery' shows 'NaN' or 'Undefined'?",
+    "output": "These are JavaScript errors indicating that the code expected a number or date but received nothing (Null). This usually happens when the third-party logistics API is down or returns a blank response. Support should provide the tracking info manually while devs add 'Null Checks' to the code to prevent the UI from breaking.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'A/B Testing' وكيف تسبب في ظهور واجهتين مختلفتين لعميلين يسألان عن نفس الشيء؟",
+    "output": "هذا ليس خللاً، بل تجربة لتحسين الأداء. يتم توجيه 50% من المستخدمين لواجهة جديدة (A) والباقي للقديمة (B) لقياس أيهما أسهل في الاستخدام. إذا واجه العميل مشكلة في نسخة واحدة فقط، فهذا 'Bug' في النسخة التجريبية يجب إبلاغ فريق الـ Product عنه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon lien de 'Réinitialisation de mot de passe' expire-t-il après seulement 1 minute ?",
+    "output": "C'est un bug de configuration du 'TTL' (Time To Live). La durée de validité du lien est trop courte, ce qui ne laisse pas assez de temps au serveur de messagerie pour délivrer l'email. Les développeurs doivent augmenter cette durée à 15 ou 30 minutes pour garantir une bonne expérience utilisateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Graceful Error Handling' and why is it better than a 'White Screen'?",
+    "output": "Instead of the app crashing (White Screen) when a tracking API fails, 'Graceful Handling' displays a friendly message like: 'We're having trouble reaching the carrier, please try again in a few minutes.' This keeps the user calm and provides a clear next step instead of leaving them confused by a broken UI.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm trying to upload a photo of my damaged item for a refund, but the upload gets stuck at 99%. Why?",
+    "output": "This is often a 'File Buffer' bug or a server-side 'Timeout'. If the file is very large, the server might cut the connection before the final 'handshake' is complete. It could also be a conflict with the file extension. Try resizing the image or converting it to a different format (like PNG to JPG). If it still fails, it’s a bug in the 'Multipart Upload' logic that developers need to fix.",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل يشتكي أن خيار 'الدفع عند الاستلام' يظهر ثم يختفي بشكل عشوائي.",
+    "output": "هذا خلل في 'المنطق الشرطي' (Conditional Logic). قد يكون النظام مبرمجاً على إخفاء الخيار إذا تجاوزت قيمة السلة مبلغاً معيناً أو إذا كان عنوان العميل خارج نطاق التغطية. إذا كان العميل مستوفياً للشروط ومع ذلك يختفي الخيار، فهذا 'Bug' في تحديث البيانات الفوري (Real-time state update) ويجب مراجعته تقنياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi l'historique de mes commandes affiche-t-il 'Commande #0' ?",
+    "output": "C'est un bug de 'Null Value Mapping'. Le système n'a pas réussi à récupérer l'identifiant unique dans la base de données et a affiché une valeur par défaut (0). Cela arrive souvent lors d'une maintenance de base de données ou d'un pic de charge. Signalez-le au support avec votre adresse email pour qu'ils retrouvent manuellement votre vrai numéro de commande.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Cascading Failure' in a customer support infrastructure?",
+    "output": "A cascading failure happens when one small bug (e.g., the tracking API slows down) causes a 'ripple effect' that crashes other systems (e.g., the chatbot times out waiting for the API, which then overloads the web server). To prevent this, developers use 'Circuit Breakers' to stop requests to a failing system before it takes down the entire support portal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل يقول إنه يتلقى إشعارات 'تم شحن الطلب' لطلبات قديمة قام باستلامها بالفعل.",
+    "output": "هذا خلل في 'طابور المهام' (Task Queue). يبدو أن النظام يقوم بإعادة معالجة بيانات قديمة (Re-processing) بسبب خطأ في تحديث حالة المهام كـ 'مكتملة'. يجب على المبرمجين إيقاف الـ (Worker) المسؤول عن الإشعارات وتنظيف الطابور لتجنب إزعاج العملاء بمعلومات مكررة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Lazy Loading' et comment peut-il causer un bug visuel ?",
+    "output": "Le Lazy Loading permet de ne charger les images que lorsqu'elles apparaissent à l'écran pour gagner en vitesse. Le bug survient si le 'Placeholder' (l'espace réservé) n'a pas la bonne taille : le contenu 'saute' brusquement quand l'image finit par charger, ce qui peut faire cliquer le client sur le mauvais bouton par erreur (Layout Shift).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I handle a bug where the 'Search' results show the correct item but the wrong price?",
+    "output": "This is a 'Cache Sync' bug between the Search Index (like Algolia) and the main Product Database. The search engine is showing 'stale' data from before a price update. Engineers need to trigger a 'Full Re-index' or implement 'Real-time Sync' to ensure the search results always match the checkout price.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي سعر الشحن 'صفر' ثم يتغير عند الانتقال لصفحة الدفع النهائية؟",
+    "output": "هذا 'خلل في تجربة المستخدم' (UX Bug) ناتج عن تأخر في 'حساب التكلفة بناءً على الموقع'. النظام يظهر سعراً افتراضياً قبل أن يحدد موقعك الدقيق. الحل التقني هو عدم إظهار سعر الشحن حتى يتم إدخال العنوان، أو استخدام تقنية 'IP Geolocation' لتقدير التكلفة بشكل أكثر دقة من البداية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne un 'Canary Deployment' pour tester un nouveau portail de suivi ?",
+    "output": "Au lieu de lancer la nouvelle version pour tout le monde, on la déploie pour seulement 5% des utilisateurs (les 'Canaris'). Si ces utilisateurs ne rencontrent pas de bugs majeurs, on augmente progressivement le déploiement. Cela permet de limiter l'impact d'un bug imprévu sur l'ensemble de la clientèle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Input Sanitization' and why did a customer's name cause a system error?",
+    "output": "Sanitization is cleaning user input to prevent malicious code. A bug occurs if the system is too strict; for example, if a customer’s name contains an apostrophe (like O'Connor) and the system isn't programmed to 'escape' that character, it can break the SQL database query and return an error. Developers must ensure all special characters are handled safely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm trying to reset my password, but the 'Submit' button isn't doing anything. What's wrong?",
+    "output": "This is likely a 'JavaScript Event' bug. The code meant to send your request is failing to execute, possibly due to an error in the background or a conflict with a browser extension (like an ad-blocker). Try opening the page in an Incognito window. If that doesn't work, it's a 'Broken Listener' bug on the website that the technical team needs to investigate.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر رسالة 'رقم الطلب غير صحيح' رغم أنني نسخته من رسالة التأكيد؟",
+    "output": "هذا غالباً خلل في 'معالجة المسافات' (String Trimming). أحياناً يتم نسخ مسافة فارغة قبل أو بعد الرقم دون قصد، وإذا لم يكن النظام مبرمجاً لتجاهل هذه المسافات، سيعتبر الرقم خاطئاً. جرب كتابة الرقم يدوياً؛ إذا استمرت المشكلة، فقد يكون هناك تأخير في مزامنة قاعدة بيانات الطلبات الجديدة مع نظام التتبع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le client se plaint que la remise de son 'Code Promo' disparaît à l'étape du paiement.",
+    "output": "C'est un bug de 'Persistance de Session'. Le code est validé dans le panier, mais lors du transfert vers la passerelle de paiement, l'information est perdue. Le support doit demander au dev de vérifier si l'objet 'Remise' est bien passé dans l'appel API final pour éviter que le client ne paie le prix fort par erreur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is an 'Environment Mismatch' and how does it cause bugs only customers see?",
+    "output": "An environment mismatch happens when the 'Staging' (testing) server is configured differently than the 'Production' (live) server. A feature might work perfectly for developers but break for customers because the live server has different security rules or a different version of a database, leading to unexpected errors in the live system.",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل أبلغ عن ظهور 'شاشة بيضاء' (White Screen of Death) عند الضغط على رابط الفاتورة.",
+    "output": "هذا خلل برمجي حرج (Fatal Error). يحدث عادةً عندما يحاول النظام سحب ملف غير موجود أو عندما ينفد وقت المعالجة (Script Timeout). كحل سريع، أرسل للعميل نسخة PDF يدوية، وأبلغ المبرمجين بوجود 'PHP/Node.js Error' في صفحة الفواتير ليتمكنوا من مراجعة سجلات الأخطاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une 'Condition de Course' (Race Condition) dans un système de remboursement ?",
+    "output": "C'est un bug temporel où deux processus s'exécutent en même temps. Par exemple, si un client clique deux fois très vite sur 'Annuler la commande', il pourrait potentiellement déclencher deux remboursements pour une seule commande si le système ne verrouille pas la transaction dès le premier clic.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my order history show a different date than my confirmation email?",
+    "output": "This is a 'Time Zone Localization' bug. The email might use the server's time (e.g., UTC), while the order history page tries to convert it to your local time but fails or uses the wrong offset. It’s a common logic error where developers forget to standardize timestamps across all customer-facing platforms.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Deep Linking' ولماذا لا يفتح رابط التتبع تطبيقي مباشرة؟",
+    "output": "الروابط العميقة هي تقنية توجه المستخدم من الإيميل إلى صفحة محددة داخل التطبيق. إذا فتح الرابط المتصفح بدلاً من التطبيق، فهذا 'Bug' في إعدادات الـ Deep Links على هواتف معينة (أندرويد أو آيفون). يجب على المطورين تحديث ملفات الـ (Asset Links) لضمان انتقال العميل بسلاسة لتجربة تتبع أفضل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment automatiser le diagnostic d'un bug de 'Panier Vide' ?",
+    "output": "Utilisez un outil de 'Session Replay'. Au lieu de demander au client ce qu'il a fait, l'agent de support regarde une vidéo de la session du client (anonymisée). Il peut alors voir exactement à quel moment les articles ont disparu du panier et identifier s'il s'agit d'un bug de cookie ou d'une erreur de manipulation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Throttling' and why am I getting a 'Too Many Requests' error?",
+    "output": "Throttling is a safety limit to prevent the server from being overwhelmed. If a customer (or a bot) refreshes the tracking page dozens of times in a minute, the system blocks them (Error 429). In a support context, this can be a bug if the limit is set too tight, accidentally blocking legitimate customers who are just anxious about their delivery.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm trying to pay, but the page keeps saying 'Transaction Declined' despite my bank saying it's approved. Is this a bug?",
+    "output": "This is likely a '3D Secure' (Verified by Visa/Mastercard ID Check) sync bug. Your bank authorizes the amount, but the verification pop-up fails to send a 'Success' token back to the merchant's website. The merchant's system then assumes the payment failed and cancels the order. Try disabling pop-up blockers or using a different browser to ensure the security handshake completes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل يقول إنه لا يستطيع الضغط على زر 'إرسال التذكرة' لأن لوحة المفاتيح تغطي الزر في الجوال.",
+    "output": "هذا خلل في 'تصميم الواجهة' (UI Viewport Bug). يحدث عندما لا يتم ضبط الصفحة لتتفاعل مع ظهور لوحة المفاتيح الافتراضية. يجب على المبرمجين استخدام وحدات القياس (vh) بشكل صحيح أو إضافة مساحة تفاعلية (Padding) تضمن بقاء الأزرار المهمة مرئية فوق لوحة المفاتيح دائماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi reçois-je un email disant 'Votre panier vous attend' alors que j'ai déjà finalisé ma commande ?",
+    "output": "C'est un bug de 'Délai de Synchronisation' du Pixel de suivi. Le système d'automatisation marketing n'a pas reçu l'information de l'achat à temps et a déclenché le scénario de relance pour panier abandonné. C'est un problème de 'Webhook' lent ou de mise à jour de la base de données marketing qui doit être synchronisée avec les ventes réelles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'State Management' and why did my cart items disappear when I clicked the back button?",
+    "output": "State management keeps track of what’s happening in your session. If there is a bug in how the 'State' is saved (e.g., only saved in temporary RAM instead of Local Storage), navigating away or clicking 'Back' can cause the system to reset to a blank state. Developers fix this by ensuring the cart state is 'Persistent' across page transitions.",
+    "lang": "en"
+  }
+]

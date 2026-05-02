@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What does 'UPnP' do and should I enable it?",
+    "output": "UPnP allows apps (like Skype or Games) to open ports automatically. It makes life easier but is a small security risk. For most home users in Algeria, keeping it 'Enabled' is fine and prevents many 'NAT Type' headaches.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا أفعل إذا نسيت كلمة سر صفحة المودم (admin)؟",
+    "output": "إذا لم يسبق لك تغييرها، فهي مكتوبة خلف المودم. إذا غيرتها ونسيتها، فليس أمامك سوى 'الفرمطة' (Reset) عبر ثقب صغير في الخلف. ستعود كلمة السر لـ admin ولكن ستحتاج لإعادة إدخال إعدادات اشتراكك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un transformateur 12V d'un autre appareil pour ma box ?",
+    "output": "Seulement si l'ampérage (A) est identique ou supérieur. Si votre box demande 2A et que vous mettez un chargeur 1A, elle va griller ou redémarrer sans cesse. Vérifiez bien l'étiquette sous l'appareil avant de brancher.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check my fiber signal strength (Optical Power)?",
+    "output": "In your ONT settings, look for 'Optical Information'. The 'Rx Power' should be between -8 dBm and -27 dBm. If it's -30 dBm or lower, your cable is damaged or dirty, and you'll experience constant cuts.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر شبكة الواي فاي في جهازي رغم أن المودم شغال؟",
+    "output": "تأكد من أن لمبة 'WLAN' مشتعلة. إذا كانت مطفأة، اضغط على زر الواي فاي خلف المودم لمدة 3 ثوانٍ. إذا كانت مشتعلة ولم تجدها، فربما جهازك لا يدعم تردد 5GHz والشبكة مضبوطة عليه فقط. جرب البحث عن تردد 2.4GHz.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon voisin voit mon imprimante Wi-Fi, comment l'empêcher ?",
+    "output": "C'est que vous partagez le même réseau ou que votre imprimante est en mode 'Wi-Fi Direct' sans mot de passe. Désactivez le Wi-Fi Direct sur l'imprimante et assurez-vous que votre réseau principal est bien sécurisé en WPA2.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Powerline Adapter' and is it better than a repeater?",
+    "output": "A Powerline adapter uses your home's electrical wiring to carry the internet. It's much better than a repeater because it doesn't lose half the speed through walls. Just plug one near the router and one in your room. Magic!",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة استهلاكي الشهري للإنترنت في اتصالات الجزائر؟",
+    "output": "حالياً، اشتراكات 'إيدوم' في الجزائر غير محدودة (Unlimited)، فلا يوجد عداد يحسب لك الجيغابايت. يمكنك التحميل كما تشاء. يمكنك فقط مراقبة سرعة استهلاكك الحالية من خلال إعدادات المودم أو مدير المهام في ويندوز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le mode 'Éco' de ma box réduit ma vitesse ?",
+    "output": "Souvent, oui. Le mode économie d'énergie réduit la puissance d'émission du Wi-Fi et met certains composants en veille. Si vous voulez des performances maximales pour le gaming ou le streaming 4K, désactivez-le.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update my router's firmware manually?",
+    "output": "Download the correct file from the manufacturer's site (ZTE/Huawei). In the router menu, go to 'System Tools' > 'Upgrade'. **Warning:** If your power cuts during the update, the router is dead forever. Use a UPS if possible.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحتاج لـ 'باسوورد' الواي فاي و 'باسوورد' آخر للمودم؟",
+    "output": "الأول (Wi-Fi Key) هو لدخول أجهزتك للإنترنت. الثاني (Admin Password) هو لحماية إعدادات المودم من جيرانك أو أطفالك لكي لا يغيروا الإعدادات أو يطردوك من شبكتك الخاصة. كلاهما ضروري.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma Smart TV ne se connecte plus après avoir changé le mot de passe Wi-Fi.",
+    "output": "Les Smart TV gardent souvent l'ancien mot de passe en mémoire cache. Allez dans les réglages réseau de la télé, faites 'Oublier le réseau', puis reconnectez-vous de zéro en saisissant le nouveau code. Ça règle le souci 9 fois sur 10.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'IPv6' and should I care about it?",
+    "output": "It's the next generation of internet addresses. Algeria Telecom is slowly rolling it out. You don't need to do anything; modern routers handle it automatically. It won't make your internet faster, but it makes it more 'future-proof'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط 'كاميرات مراقبة' بمودم 4G؟",
+    "output": "نعم، لكن انتبه لاستهلاك البيانات! الكاميرات تستهلك الكثير عند المشاهدة عن بعد. أيضاً، مودمات 4G غالباً ما تكون خلف 'CGNAT'، مما يجعل الوصول إليها من الخارج صعباً بدون استخدام تطبيق سحابي (Cloud App) خاص بالكاميرا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je nettoyer l'embout du câble de fibre optique avec de l'eau ?",
+    "output": "SURTOUT PAS ! L'eau laisse des résidus. On nettoie la fibre avec un stylo de nettoyage spécial ou de l'alcool isopropylique à 99% avec un chiffon sans peluches. Une seule poussière peut bloquer tout le signal lumineux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam Download is slow' in Algeria?",
+    "output": "Go to Steam Settings > Downloads. Change your 'Download Region' to 'Marseille' or 'Paris'. Sometimes the default server is congested, and switching to a European hub bypasses the traffic jam.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'DMZ' ومتى استخدمها؟",
+    "output": "الـ DMZ تفتح كل المنافذ (Ports) لجهاز واحد. مفيدة جداً للبلايستيشن إذا كان لديك 'NAT Type: Strict'. لكن حذارِ من استخدامها للحاسوب، لأنها تجعله مكشوفاً تماماً للهجمات الإلكترونية من الخارج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi est plus lent sur mon téléphone que sur mon PC ?",
+    "output": "Les téléphones ont souvent des antennes plus petites et des puces Wi-Fi moins puissantes que les PCs. De plus, si vous avez une coque en métal, cela peut bloquer une partie du signal. Testez sans la coque pour voir la différence !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and how do I test for it?",
+    "output": "Packet loss is when data gets 'lost' on the way. You can test it by typing `ping google.com -t` in Command Prompt. If you see 'Request timed out', that's packet loss. It's usually caused by bad cables or extreme network congestion.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أجعل الواي فاي يغطي 'الفيلا' بالكامل؟",
+    "output": "لا تحاول استخدام مقويات (Repeaters) رخيصة. أفضل حل هو نظام 'Mesh Wi-Fi' (مثلاً 3 قطع). تضع واحدة في كل طابق، وستتنقل بهاتفك في أرجاء المنزل دون أن تنقطع الإشارة أو تضطر لتغيير الشبكة يدوياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je demander à Algérie Télécom de changer mon modem ?",
+    "output": "Seulement s'il est réellement défectueux. S'il a grillé suite à un orage ou s'il ne s'allume plus, ils vous le remplaceront (parfois gratuitement, parfois avec frais). Si c'est juste parce qu'il est vieux, vous devrez souvent en acheter un nouveau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find my public IP address?",
+    "output": "Just go to Google and type 'What is my IP'. The number it shows (e.g., 105.x.x.x) is how the rest of the world sees you on the internet. This is different from your local IP (192.168.1.x) which is just for your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المودم 'اسم المستخدم' و 'كلمة السر' عند أول تشغيل؟",
+    "output": "هذه معلومات اشتراكك (PPA) الموجودة في العقد الذي وقعته مع اتصالات الجزائر. بدونها، المودم لن يعرف كيف يتصل بالسيرفر الرئيسي للشركة. إذا ضاعت منك، توجه للوكالة ببطاقة هويتك لاسترجاعها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le Wi-Fi traverse les miroirs ?",
+    "output": "Non, les miroirs ont une fine couche de métal derrière le verre. Le métal reflète les ondes Wi-Fi au lieu de les laisser passer. Placer une box derrière une armoire à glace est une très mauvaise idée pour la couverture.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does the 'WLAN' button on the back of my router do?",
+    "output": "It’s a physical switch to turn the Wi-Fi on or off without unplugging the whole router. If your internet works via cable but the Wi-Fi light is off, press this button for a few seconds to bring your wireless signal back to life.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة ما إذا كان هناك تشويش على خطي الهاتفي؟",
+    "output": "ارفع سماعة الهاتف الثابت؛ إذا سمعت 'طنين' أو صوت هواء قوي، فهناك تماس في الأسلاك أو رطوبة. هذا التشويش هو العدو الأول لسرعة الـ ADSL. تأكد من جودة الخيط القادم من الخارج وسلامة العلبة الصغيرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box redémarre toute seule chaque soir ?",
+    "output": "Cela peut être une mise à jour automatique d'Algérie Télécom ou, plus probablement, une surchauffe. Si elle est dans un endroit mal ventilé, elle se coupe par sécurité. Essayez de la mettre dans un endroit plus frais pour voir.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi keeps disconnecting on Android'?",
+    "output": "Go to Wi-Fi settings > Advanced. Look for 'Keep Wi-Fi on during sleep' and set it to Always. Also, disable 'Adaptive Connectivity' or 'Wi-Fi+'; these features often kill a perfectly good connection just because it's slightly weak.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني لمبة 'ALM' في مودم الألياف؟",
+    "output": "هي اختصار لـ Alarm. إذا كانت مشتعلة باللون الأحمر، فهذا يعني أن المودم لا يتلقى إشارة الضوء من الكابل. قد يكون الكابل مقطوعاً أو غير مركب جيداً. تأكد من الخيط الأصفر، وإذا بقي الضوء أحمر، اتصل بالدعم التقني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Peut-on utiliser la fibre pour la télévision ?",
+    "output": "Oui, via l'IPTV. Avec une connexion fibre stable, vous pouvez regarder des chaînes en 4K sans aucune coupure. C'est l'un des plus grands avantages par rapport à l'ADSL qui sature vite dès qu'on lance une vidéo haute définition.",
+    "lang": "fr"
+  }
+]

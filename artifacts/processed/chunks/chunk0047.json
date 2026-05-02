@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Post-Silicon Error Synthesis' in 2026 high-speed networking?",
+    "output": "**Post-Silicon Error Synthesis** (PSES) is a 2026 protocol used when data centers run at sub-atomic levels. Instead of asking for a packet to be resent when it’s corrupted (which wastes 2026-scale bandwidth), the AI analyzes the 'ghost heat' and 'magnetic residue' left by the corrupted packet on the NIC. The system then 'synthesizes' the missing bits with 99.99% accuracy, effectively repairing data through physical inference rather than digital retransmission.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر رسالة 'تحذير من تداخل التزامن الحيوي' (Biometric Sync Desync) في سماعات 2026؟",
+    "output": "في 2026، سماعات الواقع المختلط المتقدمة تتصل بجهازك عبر **'المزامنة الحيوية'** (ربط معدل تحديث الشاشة بنبض قلبك وتوقيت رمش عينك لمنع الدوار). يظهر هذا التحذير إذا اكتشف النظام أن معدل ضربات قلبك ارتفع فجأة (بسبب توتر أو تعب)، مما يسبب فجوة بين ما تراه وما يشعر به جسدك. يقوم النظام فوراً بتبسيط الرسوميات لتقليل الضغط العصبي حتى يعود جسدك لحالة التوازن مع الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les smart-cities de 2026 utilisent-elles le 'Routage par Inertie' (Inertial Routing) ?",
+    "output": "Le **Routage par Inertie** est un algorithme de 2026 qui prédit où un utilisateur va se trouver dans les 5 prochaines secondes en utilisant les capteurs de mouvement (accéléromètre) de son smartphone. Au lieu d'attendre que vous changiez d'antenne, le réseau 'pousse' déjà vos paquets de données vers la prochaine cellule 6G sur votre trajectoire. Cela permet une navigation sans aucune micro-coupure, même si vous courez ou si vous êtes dans un train à grande vitesse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Spectrum Foraging' in 2026 industrial IoT?",
+    "output": "In 2026, **Spectrum Foraging** allows IoT devices to 'scavenge' unused electromagnetic energy from nearby high-voltage power lines or heavy machinery. Instead of having a dedicated radio band, the device 'hitches a ride' on the existing magnetic hum of the factory to transmit low-bitrate sensor data. This turns industrial background noise into a free, interference-proof communication channel that requires zero battery power.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي 'الألياف البصرية المرنة' (Self-Healing Fibers) لعام 2026؟",
+    "output": "في 2026، تم تطوير كابلات ألياف بصرية تحتوي على غلاف داخلي من **'البوليمر الذكي'**. إذا تعرض الكابل لشرخ مجهري أو انحناء حاد يسبب تسرب الضوء، يتفاعل البوليمر مع حرارة الليزر ويسيل ليسد الفجوة في أجزاء من الثانية. هذا يعني أن شبكات الإنترنت في 2026 أصبحت قادرة على 'شفاء' نفسها فيزيائياً دون الحاجة لتدخل بشري، مما يضمن استقرار الخدمة لسنوات دون صيانة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Cryptographie à Preuve de Gravité' (Gravity-Proof Crypto) en 2026 ?",
+    "output": "C'est une méthode de sécurisation utilisée en 2026 pour les banques centrales. Elle utilise des **Squelettes de Données Quantiques** dont l'état change en fonction de la micro-gravité locale. Pour déchiffrer le message, il faut non seulement la clé numérique, mais aussi prouver que vous êtes dans un lieu physique précis (par exemple, un coffre-fort souterrain spécifique) dont la signature gravitationnelle est unique. C'est l'ultime rempart contre le piratage à distance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Intent-Aware Traffic Shaping' in 2026 corporate Wi-Fi?",
+    "output": "**Intent-Aware Traffic Shaping** in 2026 uses AI to determine 'why' a device is requesting bandwidth. If the system detects a user is in an 'Emergency Life-Support' session (remote health monitoring), it suppresses all 'Entertainment' packets (Netflix/Gaming) in the building's entire subnet. The network has an ethical layer that prioritizes human safety and critical infrastructure over consumer entertainment during detected high-stress periods.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب نظام 2026 'معايرة البصمة الصوتية الكهرومغناطيسية' (EM Voice Calibration)؟",
+    "output": "في 2026، الميكروفونات لا تلتقط الصوت فقط، بل تلتقط **'التوقيع الكهرومغناطيسي'** للأحبال الصوتية. هذا الإجراء يمنع الـ Deepfakes الصوتية؛ فبينما يمكن للذكاء الاصطناعي محاكاة نبرة صوتك، لا يمكنه محاكاة الترددات المغناطيسية الدقيقة التي يصدرها جسدك الفيزيائي أثناء الكلام. المعايرة تضمن أن النظام سيتجاهل أي صوت 'مولد برمجياً' حتى لو كان مطابقاً لصوتك تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles réseau 2026 sont-ils 'Transparents à l'Énergie' (Energy-Transparent) ?",
+    "output": "En 2026, la technologie **Power-over-Fiber (PoF)** est devenue standard. Les câbles optiques ne transportent plus seulement de la lumière pour les données, mais aussi des lasers haute puissance capables d'alimenter les routeurs et les caméras à l'autre bout. Il n'y a plus besoin de câbles électriques séparés ; la même fibre qui vous donne 100 Gbps fournit également l'électricité nécessaire pour faire fonctionner tout votre équipement réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Distributed Spectrum Slicing' in 2026 public 6G nodes?",
+    "output": "In 2026, **Distributed Spectrum Slicing** allows a single 6G tower to create thousands of 'Virtual Private Networks' on the fly. Each slice has its own latency and security parameters. For example, a 2026 self-driving car gets a high-priority, ultra-secure slice, while a tourist's AR glasses get a high-bandwidth, lower-priority slice. This prevents a surge in tourist traffic from ever affecting the safety-critical communications of the city's transport system.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Zero-Latency Buffer' في نظارات الواقع الافتراضي لعام 2026؟",
+    "output": "في 2026، بدلاً من انتظار معالجة الصورة بالكامل، تقوم النظارة بتقنية **Zero-Latency Buffer** بتوقع حركة عينك التالية بـ 10 ملي ثانية. تقوم الشبكة بإرسال 'بكسلات احتمالية' للمنطقة التي ستنظر إليها قبل أن تصل عينك فعلياً. هذا يجعل تجربة الواقع الافتراضي في 2026 مطابقة للواقع المادي تماماً، حيث لا يوجد أي تأخير بصري يمكن للدماغ البشري ملاحظته.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Routage par Affinité Sociale' (Social Affinity Routing) en 2026 ?",
+    "output": "En 2026, pour optimiser les appels vidéo de groupe, le réseau utilise le **Social Affinity Routing**. Il identifie les 'clusters' d'utilisateurs qui interagissent fréquemment et crée des chemins de données préférentiels entre eux. Si vous appelez souvent votre famille à l'autre bout du monde, le réseau 2026 maintient une 'route chaude' (warm route) active, réduisant le temps de connexion de 2 secondes à moins de 50 millisecondes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A network administrator is troubleshooting an 'MTU Black Hole'. What is this phenomenon and how is it diagnosed?",
+    "output": "An MTU Black Hole occurs when a router along a path has a smaller MTU than the sender, but is configured to drop ICMP 'Destination Unreachable' messages. The sender's packets are dropped, but it never receives the 'fragmentation needed' notification, causing the connection to hang. It is diagnosed using 'ping -f -l [size]' to find the exact point where packets stop responding with the 'Don't Fragment' bit set.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez la différence entre un 'Cloud Public', 'Privé' et 'Hybride'.",
+    "output": "Le Cloud Public est géré par un fournisseur tiers (AWS, Azure) et mutualisé entre plusieurs clients. Le Cloud Privé est dédié exclusivement à une seule organisation, offrant plus de contrôle et de sécurité. Le Cloud Hybride combine les deux, permettant aux données et applications d'être partagées entre eux, souvent pour gérer des pics de charge ou pour conserver des données sensibles sur site.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو دور بروتوكول 'PIM' (Protocol Independent Multicast) في شبكات البث المتعدد؟",
+    "output": "يُستخدم بروتوكول PIM لبناء أشجار التوزيع لنقل بيانات البث المتعدد (Multicast). لا يمتلك PIM جدول توجيه خاص به، بل يعتمد على جدول التوجيه القائم (OSPF أو BGP) لاتخاذ قراراته. يوجد منه وضعان: 'Dense Mode' الذي يفترض وجود مستقبلين في كل مكان، و'Sparse Mode' الذي يرسل البيانات فقط لمن يطلبها عبر نقطة التقاء (Rendezvous Point).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'MU-MIMO' (Multi-User, Multiple Input, Multiple Output) and how does it improve Wi-Fi efficiency?",
+    "output": "MU-MIMO allows a Wi-Fi Access Point to communicate with multiple client devices simultaneously rather than sequentially. In older standards (SU-MIMO), clients had to wait their turn. MU-MIMO uses spatial diversity to create independent data streams, effectively increasing the total capacity of the wireless network and reducing latency in environments with many active devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Port Trunking' (LACP) et quel est son impact sur la bande passante ?",
+    "output": "Le Port Trunking regroupe plusieurs liens physiques en une seule interface logique. Bien qu'il augmente la bande passante globale agrégée, il ne permet pas d'augmenter la vitesse d'un flux unique (qui est limitée par la vitesse d'un seul lien). Il améliore la redondance et répartit la charge entre les différents liens selon un algorithme de hachage (généralement basé sur les IP source/destination).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'Salt' في تشفير كلمات المرور ولماذا لا يكفي الـ 'Hash' وحده؟",
+    "output": "الـ Salt هو قيمة عشوائية تُضاف إلى كلمة المرور قبل عملية التشفير (Hashing). الـ Hash وحده غير كافٍ لأن المهاجمين يستخدمون 'Rainbow Tables' (جداول مُعدة مسبقاً) لمطابقة القيم المشفرة بكلمات المرور الأصلية. الـ Salt يضمن أن نفس كلمة المرور لمستخدمين مختلفين ستنتج قيم مشفرة مختلفة تماماً، مما يجعل الهجمات المسبقة مستحيلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "In a BGP environment, what is 'Route Flap Damping' and why is it sometimes controversial?",
+    "output": "Route Flap Damping is a mechanism that penalizes unstable routes that repeatedly appear and disappear from the routing table. If a route 'flaps' too much, the router ignores it for a specified time. It is controversial because, if misconfigured, it can suppress legitimate routes for long periods after a brief failure, causing significant reachability issues on the global internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la fonction d'un 'Reverse Proxy' pour un serveur web ?",
+    "output": "Un Reverse Proxy se place devant les serveurs web pour intercepter les requêtes des clients. Il sert à l'équilibrage de charge, à la terminaison SSL (déchargeant les serveurs de calculs cryptographiques), à la mise en cache de contenu statique et offre une couche de sécurité supplémentaire en masquant l'adresse IP et la topologie des serveurs internes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي تقنية الـ 'VPC' (Virtual Private Cloud) في البيئات السحابية؟",
+    "output": "تقنية VPC تسمح لك بإنشاء قسم معزول منطقياً داخل سحابة عامة (مثل AWS) لتشغيل مواردك في شبكة افتراضية تختار أنت نطاق عناوينها وجداول توجيهها. توفر هذه التقنية سيطرة كاملة على البيئة الشبكية، بما في ذلك إنشاء الشبكات الفرعية (Subnets) وإعداد بوابات الإنترنت، مما يحاكي وجود مركز بيانات خاص بك داخل السحابة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe the purpose of 'Anycast DNS' and how it improves service resilience.",
+    "output": "Anycast DNS allows multiple global DNS servers to share the same IP address. A query is automatically routed to the topologically nearest server. This improves resilience by providing local availability; if one server fails, BGP simply redirects the traffic to the next closest one. It also mitigates DDoS impacts by localizing the attack traffic to a specific region instead of overwhelming the entire global infrastructure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'SLA' (Service Level Agreement) dans les services informatiques.",
+    "output": "Un SLA est un contrat entre un fournisseur de services et un client qui définit le niveau de service attendu. Il inclut généralement des métriques de performance telles que le taux de disponibilité (ex: 99,9%), le temps de réponse et les pénalités financières si ces engagements ne sont pas respectés. C'est l'outil de référence pour mesurer la qualité et la fiabilité d'un service.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح وظيفة سجل الـ 'PTR' في نظام الـ DNS.",
+    "output": "سجل PTR (المؤشر) هو عكس سجل 'A'؛ حيث يتم استخدامه للبحث العكسي (Reverse DNS). يقوم بتحويل عنوان IP إلى اسم النطاق المرتبط به. يُستخدم هذا السجل بشكل أساسي من قبل خوادم البريد الإلكتروني للتحقق من هوية المرسل؛ فإذا لم يتطابق الـ IP مع اسم النطاق في سجل الـ PTR، قد يتم اعتبار الرسالة بريداً عشوائياً (Spam).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Split-Horizon' and how does it prevent routing loops in Distance Vector protocols?",
+    "output": "Split-Horizon is a routing rule that prevents a router from advertising a route back out the same interface it learned it from. This prevents 'counting to infinity' loops where two routers keep bouncing a failed route back and forth, each thinking the other has a valid path. It is a fundamental loop-prevention mechanism for protocols like RIP and EIGRP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que l'attaque 'Man-in-the-Middle' (MitM) et comment le chiffrement TLS la combat-il ?",
+    "output": "Une attaque MitM se produit lorsqu'un attaquant intercepte et potentiellement modifie la communication entre deux parties sans qu'elles le sachent. Le chiffrement TLS (HTTPS) combat cela en utilisant des certificats numériques pour authentifier l'identité du serveur et en créant un canal chiffré. Même si l'attaquant intercepte les paquets, il ne peut pas lire ou modifier les données sans la clé privée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ 'Data Plane' والـ 'Control Plane' في أجهزة الشبكة؟",
+    "output": "الـ Control Plane هو 'عقل' الجهاز المسؤول عن اتخاذ القرارات وبناء جداول التوجيه (مثل تشغيل بروتوكول OSPF). أما الـ Data Plane فهو 'عضلات' الجهاز المسؤول عن التوجيه الفعلي للحزم بناءً على القرارات التي اتخذها الـ Control Plane. في تقنيات SDN، يتم فصل هاتين الطبقتين برمجياً لإدارة الشبكة بشكل مركزي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Explain 'Port Mirroring' (SPAN) and its common uses in network security monitoring.",
+    "output": "Port Mirroring (or Switched Port Analyzer) copies network traffic from one or more ports to another designated port for analysis. It is used to connect an Intrusion Detection System (IDS), a packet sniffer (Wireshark), or a performance monitor without interrupting the production traffic. It provides visibility into the network behavior without being an inline point of failure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est l'utilité d'un 'Snapshot' dans la gestion des machines virtuelles ?",
+    "output": "Un snapshot capture l'état exact (disque, mémoire, configuration) d'une machine virtuelle à un instant T. Cela permet de revenir en arrière instantanément si une mise à jour logicielle ou une modification de configuration échoue. Contrairement à une sauvegarde, un snapshot n'est pas une copie complète et peut impacter les performances s'il est conservé trop longtemps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'Rootkit' وكيف يختلف عن الفيروسات العادية؟",
+    "output": "الـ Rootkit هو نوع من البرامج الخبيثة المصممة للتغلغل في أعماق نظام التشغيل (مستوى النواة) لإخفاء وجوده وعملياته عن المستخدم وبرامج الحماية. بينما يهدف الفيروس للانتشار أو التدمير، يهدف الـ Rootkit لتوفير وصول دائم وخفي للمهاجم، مما يجعل اكتشافه صعباً جداً لأن النظام نفسه يصبح غير موثوق به.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is the purpose of VLAN tagging (802.1Q) on a managed switch?",
+    "output": "VLAN tagging inserts a small ID number into the header of every data packet. This allows a single physical switch and cable to carry multiple, completely isolated networks simultaneously. For example, you can securely separate your guest Wi-Fi traffic from your private administrative network traffic using the exact same hardware.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما الفرق بين خنق السرعة (Throttling) وإلغاء الأولوية (Deprioritization) في باقات الهاتف غير المحدودة؟",
+    "output": "خنق السرعة يعني أن الشركة تحدد سرعتك لرقم بطيء جداً وثابت (مثل 128 كيلوبت) بمجرد تجاوزك سعة معينة، ولا تتغير حتى الشهر القادم. أما إلغاء الأولوية، فيعني أن سرعتك تبقى سريعة في العادة، ولكن إذا تواجدت في منطقة مزدحمة جداً، سيتم تمرير بيانات المستخدمين الآخرين قبلك، وستعود سرعتك لطبيعتها بمجرد خروجك من الازدحام.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le Zero-Rating sur un forfait mobile ?",
+    "output": "Le Zero-Rating est une pratique ou l'operateur ne deduit pas la consommation de donnees d'applications specifiques (comme WhatsApp ou Spotify) de votre forfait principal. Bien que populaire aupres des consommateurs, cela souleve des inquietudes concernant la neutralite du net, car l'operateur favorise financierement certaines applications au detriment de leurs concurrents.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do people get massive phone bills after leaving their phones on while on a cruise ship?",
+    "output": "Once a cruise ship leaves port, it turns on its own maritime cellular network, which connects via satellite. This network is not covered by any standard international roaming packages. If your phone connects to it, background app updates and notifications are billed at astronomical per-megabyte satellite rates, causing massive bill shock.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تعمل آلية ترحيل البيانات (Data Rollover) في باقات الجوال؟",
+    "output": "ترحيل البيانات يسمح لك بالاحتفاظ بالجيجابايتات غير المستخدمة من باقتك الحالية وإضافتها إلى رصيد الشهر التالي بدلاً من خسارتها. ومع ذلك، تقوم الشركات عادة بتطبيق شروط، مثل الحد الأقصى للبيانات التي يمكن ترحيلها، وصلاحيتها لشهر واحد فقط، مما يعني أنك يجب أن تستهلك البيانات المرحلة أولاً قبل باقتك الجديدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la vitesse d'un MVNO (operateur virtuel) est-elle parfois plus lente que l'operateur hote ?",
+    "output": "Les operateurs virtuels louent l'acces aux antennes des grands operateurs. En echange de tarifs de gros tres bas, les contrats incluent souvent des clauses de priorisation de traffic. En cas d'embouteillage sur une antenne (par exemple lors d'un concert), le trafic des clients directs de l'operateur hote est traite avant celui des clients MVNO.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the limitation of a Dual SIM Dual Standby (DSDS) phone compared to Dual Active?",
+    "output": "In a DSDS phone, both SIM cards share a single radio antenna. They can both wait for incoming calls simultaneously. However, the moment you answer a call on SIM 1, the antenna is dedicated to that call, and SIM 2 goes completely offline. Anyone calling SIM 2 will be sent straight to voicemail until you hang up.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يعمل ترميز الصوت عالي الدقة (AMR-WB) على تحسين المكالمات الصوتية؟",
+    "output": "الشبكات القديمة كانت تقطع الترددات الصوتية العالية والمنخفضة لتوفير عرض النطاق الترددي، مما يعطي صوتاً مكتوماً يشبه الراديو. ترميز النطاق العريض التكيفي (AMR-WB) المستخدم في تقنية VoLTE يضاعف نطاق الترددات الصوتية المنقولة. هذا يبرز النبرات الطبيعية للصوت ويجعل الكلام أكثر وضوحاً، خاصة في تمييز الحروف المتقاربة مثل السين والشين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il possible de falsifier (spoof) un accuse de reception SMS ?",
+    "output": "Techniquement, oui, bien que ce soit rare. L'accuse de reception est un message de retour genere par le centre de messagerie (SMSC) ou le telephone du destinataire. Des attaquants avec un acces aux systemes de signalisation SS7 peuvent manipuler ces messages reseau pour envoyer de faux accusés, trompant l'expediteur sur la livraison reelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do Premium Rate SMS scams work?",
+    "output": "Fraudsters create specialized 5-digit shortcode numbers that charge high fees to anyone who interacts with them. They use malware or deceptive pop-up ads to silently subscribe your phone number to these services without your consent. Your carrier bills you for receiving these useless daily text messages, and the scammer takes a cut of the profit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن إرسال رسالة صوتية إلى بريد المتصل الصوتي (Voicemail) مباشرة دون جعل هاتفه يرن؟",
+    "output": "نعم، توفر العديد من شركات الاتصالات هذه الميزة، والتي يطلق عليها أحياناً اسم Slydial. يمكنك الاتصال برقم وصول محدد للبريد الصوتي الخاص بالشركة، ثم إدخال رقم الشخص. سيقوم النظام بتوجيهك مباشرة إلى صندوق البريد الصوتي الخاص به لترك رسالة دون إزعاج شبكته الخلوية أو التسبب في رنين جهازه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mes ampoules connectees Zigbee ont-elles des problemes de connexion lorsque je telecharge des fichiers lourds en Wi-Fi ?",
+    "output": "Le protocole domotique Zigbee fonctionne exactement sur la meme frequence radio de 2.4 GHz que votre Wi-Fi. Le signal Zigbee est de tres faible puissance pour economiser l'energie. Si votre routeur Wi-Fi sature l'air de donnees lourdes sur un canal proche (comme le canal 11), il ecrase et detruit litteralement les petits signaux de vos ampoules.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What makes the new Matter protocol better than traditional Wi-Fi smart home devices?",
+    "output": "Matter uses a mesh networking standard called Thread instead of regular Wi-Fi. It allows smart home devices from different brands (like Apple, Google, and Amazon) to communicate locally and directly with each other without relying on cloud servers or the internet. This drastically improves response times and reliability if your broadband goes down.",
+    "lang": "en"
+  },
+  {
+    "instruction": "جهازي المنزلي الذكي (IoT) القديم يرفض الاتصال بالمودم بعد أن غيرت التشفير إلى WPA3، لماذا؟",
+    "output": "الأجهزة الذكية القديمة، مثل المقابس والمصابيح، تحتوي على شرائح واي فاي بسيطة جداً برمجياتها غير قادرة على معالجة الخوارزميات الرياضية المعقدة لتشفير WPA3 الحديث. لحل المشكلة، يجب عليك الدخول إلى إعدادات المودم وتغيير وضع الأمان إلى (WPA2/WPA3 Mixed Mode)، والذي يسمح للأجهزة الحديثة باستخدام التشفير الجديد والأجهزة القديمة باستخدام التشفير السابق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-il crucial d'attribuer une adresse IP statique a une imprimante reseau ?",
+    "output": "Les ordinateurs enregistrent le chemin reseau de l'imprimante en utilisant son adresse IP. Si l'imprimante utilise le DHCP et redemarre, le routeur pourrait lui donner une adresse IP differente. Vos ordinateurs essaieront d'imprimer sur l'ancienne adresse vide, provoquant une erreur d'impression. Une IP statique garantit que l'adresse ne changera jamais.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How does Bonjour/mDNS work, and why does it break when I put my smart TVs on a separate guest VLAN?",
+    "output": "Multicast DNS (mDNS/Bonjour) is how Apple and smart home devices broadcast their presence on a local network, allowing your phone to cast video easily. However, multicast packets are specifically designed to be dropped by routers and cannot cross between different VLANs. You must install an mDNS reflector on your router to bridge these announcements across subnets.",
+    "lang": "en"
+  },
+  {
+    "instruction": "المقابس الذكية الخاصة بي تفقد الاتصال دائماً بعد انقطاع الكهرباء وإعادة تشغيل المودم، ما الحل؟",
+    "output": "المقابس الذكية تعمل على تردد 2.4 جيجاهرتز وتكون سريعة جداً في التشغيل. عند عودة الكهرباء، تحاول المقابس الاتصال قبل أن يكتمل إقلاع نظام الواي فاي في المودم بالكامل، فتفشل وتتوقف عن المحاولة. الحل هو ربط المودم بجهاز بطارية (UPS) ليظل يعمل، أو فصل المقابس من الجدار وإعادتها بعد أن يستقر المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la limite de portee pratique du Bluetooth Low Energy (BLE) pour mes capteurs de temperature ?",
+    "output": "Bien que les specifications annoncent souvent 100 metres, le BLE est concu avec une puissance d'emission tres faible pour economiser la pile bouton. En realite, a l'interieur d'une maison avec des murs en plaques de platre et des portes, la portee fiable ne depasse generalement pas 10 a 15 metres depuis la centrale domotique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does MAC randomization break the initial setup of IoT devices that create their own temporary Wi-Fi?",
+    "output": "When setting up devices like smart cameras, you connect to the camera's temporary Wi-Fi network. Modern phones randomize their MAC address for privacy on new networks. The camera's app often links the setup process to your phone's real hardware address. The fake MAC address confuses the app, causing the setup pairing process to fail silently.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ترفض المكنسة الروبوتية الاتصال بالواي فاي إذا كان المودم يدمج ترددي 2.4 و 5 جيجاهرتز باسم واحد؟",
+    "output": "تستخدم المكانس الذكية تردد 2.4 جيجاهرتز فقط وتطبيق الهاتف يعتمد على نفس التردد لنقل بيانات الشبكة إليها. ميزة التوجيه التلقائي (Band Steering) في المودم تجبر هاتفك على الاتصال بالتردد 5 جيجاهرتز الأسرع. عندما يكون الهاتف والمكنسة على ترددات مختلفة أثناء الإعداد الأولي، يفشل التطبيق في نقل كلمة المرور. قم بفصل الترددين مؤقتاً لتخطي المشكلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mes cameras de surveillance IP ralentissent tout mon reseau, meme quand je ne les regarde pas. Pourquoi ?",
+    "output": "Si vos cameras sauvegardent leurs enregistrements en continu vers le cloud, elles saturent constamment votre bande passante montante (upload). Les connexions residentielles etant asymetriques, un upload sature cree un bouchon qui retarde l'envoi des accusés de reception (ACK) de vos telechargements, ralentissant la navigation web de toute la maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does dark fiber leasing mean in the enterprise telecommunications industry?",
+    "output": "When companies lay underground fiber optic cables, they usually install hundreds of extra glass strands that they don't immediately need, to future-proof the dig. These unlit, unused glass cables are called dark fiber. Enterprises can lease these specific raw glass strands and attach their own expensive laser equipment at both ends for private, unthrottled communication.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو اختطاف BGP وكيف يوجه حركة مرور الإنترنت إلى الخوادم الخاطئة؟",
+    "output": "بروتوكول BGP يعتمد على الثقة المتبادلة بين مزودي الإنترنت. في الاختطاف، يقوم مزود خدمة مارق (أو بسبب خطأ مطبعي) بنشر إعلان كاذب يدعي فيه أنه يملك أقصر وأفضل مسار للوصول إلى عناوين IP خاصة بشركة كبرى مثل فيسبوك. تقوم أجهزة توجيه الإنترنت بتصديق الإعلان وتوجيه الملايين من المستخدمين إلى خوادم وهمية، مما يقطع الخدمة أو يعرض البيانات للسرقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A quoi sert un point d'echange internet (IXP) et le peering pour les operateurs ?",
+    "output": "Un IXP est un grand centre de donnees ou de multiples fournisseurs d'acces et geants du web (comme Netflix ou Google) connectent physiquement leurs reseaux. Le peering leur permet d'echanger du trafic directement entre eux sans payer un operateur tiers pour transiter par des routes internationales lointaines. Cela reduit les couts et ameliore drastiquement la latence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How is Deep Packet Inspection (DPI) used by ISPs to violate net neutrality?",
+    "output": "Standard routers only look at the packet header to see where it is going. DPI equipment looks inside the actual payload of the data packet to identify the specific app being used (e.g., BitTorrent vs Netflix). ISPs can use this to intentionally throttle speeds for peer-to-peer traffic while prioritizing traffic for streaming services that pay them.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو دور محطات الإنزال (Landing Stations) للكابلات البحرية في اتصالات الدول؟",
+    "output": "الكابلات البحرية العملاقة القادمة من المحيطات تحتاج إلى نقطة اتصال باليابسة. محطات الإنزال هي مبانٍ ساحلية شديدة التحصين تستقبل الكابل البحري. وظيفتها تزويد الكابل بالطاقة الكهربائية العالية لتشغيل مضخمات الإشارة في قاع البحر، وتحويل الإشارات الضوئية البحرية إلى شبكات الألياف الأرضية المحلية وتوزيعها على مزودي الخدمة في الدولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que la gestion dynamique de ligne (DLM) sur une ligne ADSL/VDSL ?",
+    "output": "Le DLM est un logiciel automatise de l'operateur qui surveille la stabilite de votre ligne en cuivre. S'il detecte trop d'erreurs ou de deconnexions, le DLM va volontairement brider votre profil de vitesse ou augmenter l'entrelacement (interleaving) pour stabiliser la connexion. Vous perdez en debit mais vous gagnez une ligne qui ne coupe plus.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do I get terrible ping spikes every few minutes while playing games on a Windows laptop over Wi-Fi?",
+    "output": "This is often caused by the Windows Location Services and Wi-Fi auto-scanning feature. To determine your location, Windows periodically forces the Wi-Fi card to stop transmitting game data for a split second, scan all available radio channels for nearby network names, and then reconnect. Disabling location services and Wi-Fi auto-config stops these background scans.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية الخندق الدقيق (Micro-trenching) ولماذا تستخدم لتمديد الألياف الضوئية؟",
+    "output": "بدلاً من حفر خنادق كبيرة ومكلفة تدمر الشوارع، تستخدم تقنية الخندق الدقيق شفرة منشار عملاقة لقص شق ضيق جداً وسطحي في الإسفلت بجانب الرصيف. يتم إسقاط كابلات الألياف الضوئية داخل هذا الشق ثم يُغطى بمادة صمغية قوية. هذه الطريقة أسرع بكثير، أرخص، وتقلل الإزعاج المروري في المدن المكتظة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi une authentification RADIUS est-elle superieure a une simple cle Wi-Fi dans un bureau ?",
+    "output": "Si un employe quitte l'entreprise et que vous utilisez une cle WPA classique, vous devez changer le mot de passe sur tous les appareils du bureau. Avec un serveur RADIUS, chaque personne utilise son propre nom d'utilisateur. Il suffit de desactiver le compte de l'ex-employe pour lui bloquer l'acces, sans perturber le reste de l'equipe.",
+    "lang": "fr"
+  }
+]

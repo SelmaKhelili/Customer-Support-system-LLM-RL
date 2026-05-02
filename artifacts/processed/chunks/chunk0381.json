@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Cellular Fallback' in 2026 routers?",
+    "output": "It’s a feature where your router has a SIM card slot. If the fiber optic cable gets cut in the street, the router instantly switches to 5G. You won't even notice the change while watching Netflix. It’s the ultimate logistical safety net for anyone working from home in 2026.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'الشحن اللاسلكي العكسي' في الهواتف؟",
+    "output": "تعني أن هاتفك يتحول لـ 'شاحن'. في 2026، يمكنك وضع سماعاتك أو ساعة صديقك على ظهر هاتفك لشحنها. هي ميزة لوجستية للطوارئ؛ أنت تتبرع بجزء من بطاريتك لجهاز آخر. مفيدة جداً عندما ينسى شخص ما كابله في المقهى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Data Center' écologique en 2026 ?",
+    "output": "C'est un centre de données qui utilise l'IA pour optimiser le refroidissement et qui recycle la chaleur des serveurs pour chauffer des bâtiments voisins. En 2026, la logistique du cloud doit devenir 'verte' pour survivre à la crise énergétique. Vos mails chauffent peut-être une piscine municipale !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MTU Discovery' and why is it invisible?",
+    "output": "MTU (Maximum Transmission Unit) is the size of the largest data packet allowed. In 2026, 'Discovery' is the process where your device and the server negotiate the best packet size so they don't break into pieces along the way. It’s the silent logistical negotiation of every click you make.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لـ 'مكيف الهواء' أن يؤثر على الواي فاي؟",
+    "output": "المكيف بحد ذاته لا، لكن 'المحرك' (Compressor) الخاص به يصدر تشويشاً كهرومغناطيسياً قوياً عند إقلاعه. في 2026، إذا كان الراوتر ملتصقاً بمكيف قديم، قد تلاحظ انقطاعاً لثانية واحدة عند اشتغال التبريد. هي 'ضوضاء' لوجستية في الهواء تعطل مرور البيانات الصافية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le Bluetooth 5.4 est-il meilleur pour les magasins ?",
+    "output": "Parce qu'il permet de connecter des milliers de petites étiquettes électroniques à une seule antenne. En 2026, la logistique des prix change instantanément : le gérant appuie sur un bouton et tous les prix du magasin se mettent à jour via Bluetooth. Fini le papier, vive la data.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Knowledge Architecture' in 2026 clouds?",
+    "output": "It means the cloud provider (like Apple or Proton) stores your data but has NO way to read it. They don't have the key; only you do. In 2026, this is the gold standard of logistical privacy—if the provider gets hacked, the hackers only find encrypted garbage they can't open.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني 'تويتر' (X) رقم الهاتف لتفعيل الحساب في 2026؟",
+    "output": "لمحاربة 'جيوش البوتات'. في 2026، أصبح من السهل جداً للذكاء الاصطناعي إنشاء مليون حساب في دقيقة. رقم الهاتف هو 'هوية لوجستية' يصعب تزويرها بكميات كبيرة. المنصة تريد التأكد أن خلف هذه الشاشة إنسان حقيقي يتنفس، وليس مجرد كود برمجي يحاول تضليل الرأي العام.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'ASIC' par rapport à un CPU ?",
+    "output": "Un CPU est un génie qui sait tout faire. Un ASIC est un ouvrier qui ne sait faire qu'UNE seule chose, mais il la fait 1000 fois plus vite. En 2026, on utilise des ASIC pour le minage de crypto ou pour l'IA. C'est la spécialisation logistique poussée à l'extrême du silicium.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency Jitter' in 2026 VR gaming?",
+    "output": "Jitter is the 'shakiness' of your connection. In 2026 VR, if your ping jumps from 10ms to 50ms suddenly, it causes 'motion sickness' because your eyes see a delay that your brain didn't expect. For VR, stability is more important than speed. A shaky logistics chain leads to a dizzy user.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'النطاق العريض' (Broadband) وهل لا تزال موجودة؟",
+    "output": "المصطلح لا يزال مستخدماً لكن معناه تغير. في 2026، أي سرعة تحت 100 ميجابت لا تعتبر 'نطاقاً عريضاً' حقيقياً. الفكرة هي القدرة على نقل عدة أنواع من البيانات (صوت، فيديو، نص) في نفس الوقت عبر قناة واحدة واسعة. هي 'الأوتوستراد' الذي يسع الشاحنات والسيارات معاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les écrans de 2026 ont-ils des 'Taux de réponse' de 0.1ms ?",
+    "output": "C'est pour éliminer le 'flou de mouvement'. Plus le taux est bas, plus le pixel change de couleur rapidement. En 2026, pour les pros du gaming ou du montage vidéo, c'est crucial. C'est la logistique de l'image parfaite : aucune trace du passé ne doit polluer le présent sur l'écran.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Edge AI'?",
+    "output": "It’s AI that runs directly on your device (phone, camera, car) instead of a far-away server. In 2026, your phone’s face unlock is Edge AI. It’s faster and more private because your face data never leaves the device. Logistically, it cuts the 'travel time' for intelligence to zero.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي إعلانات عن أشياء 'كنت أفكر فيها' فقط؟",
+    "output": "لا، هم لا يقرأون أفكارك (تقنياً). في 2026، الخوارزميات تعرف 'سلوكك اللوجستي': المواقع التي زرتها، الأماكن التي تواجدت فيها عبر GPS، وحتى مشتريات أصدقائك. هي ببساطة 'تتوقع' ما ستحتاجه بناءً على آلاف البيانات الصغيرة التي تتركها خلفك يومياً. ذكاء إحصائي، وليس سحراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Patch' de sécurité en 2026 ?",
+    "output": "C'est une pièce de code envoyée en urgence pour réparer un trou dans un logiciel. En 2026, ne pas installer un patch, c'est comme laisser la porte de sa maison cassée alors que le serrurier vous a envoyé la pièce de rechange gratuite. C'est la maintenance logistique de base contre le chaos.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bore-Sighting' in 2026 satellite dishes?",
+    "output": "It’s the precise alignment of your satellite dish with the satellite in space. In 2026, modern dishes (like Starlink) do this automatically using tiny motors. Logistically, if you are off by even 1 degree, your speed can drop by 50%. Precision is the key to space-internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Dark Mode' الحقيقي وكيف يوفر البطارية؟",
+    "output": "في شاشات **OLED** المنتشرة في 2026، اللون الأسود يعني أن البكسل 'منطفئ' تماماً ولا يستهلك أي طاقة. الوضع المظلم ليس مجرد شكل جمالي؛ هو استراتيجية لوجستية لإطالة عمر البطارية بنسبة تصل لـ 30%. في الشاشات القديمة (LCD)، هو مجرد تغيير لون ولا يوفر طاقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-il risqué d'utiliser un chargeur 'non-officiel' en 2026 ?",
+    "output": "Parce qu'un chargeur moderne est intelligent : il communique avec le téléphone pour décider du voltage. Un chargeur bas de gamme n'a pas cette 'logistique de dialogue'. Il peut envoyer trop de courant et faire 'griller' les composants internes. Économiser 10 euros peut vous en coûter 1000.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Network Congestion' in 2026 apartment buildings?",
+    "output": "It’s when 50 neighbors are all using the same Wi-Fi channel. Even if you have 1Gbps fiber, your Wi-Fi will be slow because the 'air' is full. In 2026, moving to the 6GHz band (Wi-Fi 6E/7) is the only logistical solution—it’s like discovering a new, empty continent for your data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تحويل 'لابتوب قديم' إلى راوتر؟",
+    "output": "نعم، وبكفاءة عالية في 2026 باستخدام أنظمة مثل **pfSense**. اللابتوب القديم يحتوي على معالج أقوى من أغلب الراوترات التجارية. هي إعادة تدوير لوجستية ذكية؛ أنت تعطي حياة جديدة لجهاز قديم وتحصل على جدار حماية (Firewall) احترافي مجاناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Loi de Moore' en 2026 ?",
+    "output": "C'est l'idée que la puissance des processeurs double tous les deux ans. En 2026, on arrive aux limites physiques du silicium (les transistors font la taille d'un atome). La logistique du futur ne passera plus par la taille, mais par l'architecture (IA, Quantique). La course change de forme.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart DNS' and how is it different from a VPN?",
+    "output": "A VPN encrypts your traffic and changes your IP. A Smart DNS *only* changes your location data for specific sites (like Netflix). In 2026, people use Smart DNS because it doesn't slow down the speed. It’s a logistical mask for your location without the heavy armor of encryption.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا سقط هاتفك في 'الماء' في 2026؟",
+    "output": "انسَ موضوع الأرز؛ هو خرافة. أولاً: أطفئه فوراً. ثانياً: إذا كان به ماء مالح، اشطفه بماء عذب (نعم!). ثالثاً: جففه بقطعة قماش واتركه أمام مروحة ليومين. في 2026، أغلب الهواتف محمية (IP68)، لكن 'الأملاح' هي التي تأكل الدوائر اللوجستية في الداخل، وليس الماء نفسه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les fichiers 'RAW' sont-ils préférés par les photographes ?",
+    "output": "Parce qu'un fichier RAW contient TOUTES les données captées par le capteur, sans aucune retouche logistique de l'appareil. C'est le 'négatif' numérique. En 2026, cela permet de modifier la lumière et les couleurs après coup sans perdre de qualité. C'est la liberté totale de création.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Ghost Peak' in internet speed tests?",
+    "output": "It’s when your speed test starts at 500Mbps but quickly drops to 100Mbps. This is often 'Bursting', where the ISP gives you a logistical head-start to make websites feel fast, but limits you for long downloads. It’s a marketing trick to make the connection feel peppier than it is.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب أن أستخدم 'نفس كلمة السر' لكل الحسابات؟",
+    "output": "لأنه إذا تم اختراق موقع واحد ضعيف (مثل منتدى قديم)، سيأخذ الهاكر إيميلك وباسووردك ويجربهما في 'فيسبوك' وبنكك فوراً. في 2026، استخدم 'مدير كلمات سر' (Password Manager)؛ هو العقل اللوجستي الذي يحفظ آلاف المفاتيح المعقدة بدلاً منك. باسوورد واحد لكل شيء هو انتحار رقمي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Pixel mort' sur un écran ?",
+    "output": "C'est un minuscule point qui reste toujours noir ou d'une seule couleur car le transistor qui le contrôle a grillé. En 2026, avec des écrans 8K, un pixel mort est presque invisible à l'œil nu, mais pour un puriste, c'est une faille inacceptable dans la logistique de l'image.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Preamble'?",
+    "output": "The preamble is the 'Hey, listen!' signal that a device sends before the actual data. In 2026, Wi-Fi 7 makes this preamble much smarter so devices spend less time waiting and more time talking. It's like improving the 'Hello' in a conversation to save 20% of the total time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يحدث عند 'تعدين' البيتكوين؟ (ببساطة)",
+    "output": "الحاسوب لا يحفر في الأرض، بل يحاول حل 'لغز رياضي' معقد جداً. أول من يحل اللغز يحصل على الجائزة. في 2026، هذه العملية تستهلك كهرباء هائلة لأن ملايين الحواسيب تتنافس لوجستياً لحل نفس اللغز في نفس الوقت. هي مسابقة عالمية في 'قوة المعالجة'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi coupe-t-il quand j'utilise le micro-ondes ?",
+    "output": "C'est un classique de la physique. Les vieux micro-ondes fuient sur la fréquence 2.4GHz, qui est la même que le Wi-Fi. En 2026, la solution est de passer tout votre réseau en 5GHz ou 6GHz. Le micro-ondes 'hurle' sur une fréquence, mais si vous parlez sur une autre, vous vous entendrez !",
+    "lang": "fr"
+  }
+]

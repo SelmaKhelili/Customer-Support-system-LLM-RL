@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je utiliser un 'Onduleur' pour mon boîtier ONT séparément du routeur ?",
+    "output": "Oui, c'est même conseillé. Si vous avez un boîtier ONT et un routeur séparés, les deux doivent être alimentés pour que l'internet fonctionne. Un petit onduleur DC (Mini UPS) est idéal pour ces deux appareils car il consomme très peu.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 1701' for L2TP VPN traffic?",
+    "output": "Yes, Port 1701 is standard for L2TP. For a full L2TP/IPsec setup, you will also need to open UDP ports 500 and 4500. Ensure your router's firewall is set to allow 'VPN Passthrough' for these protocols.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'توفير البطارية' في تطبيق الشركة.",
+    "output": "تطبيقنا مصمم ليكون خفيفاً ولا يستهلك البطارية. ومع ذلك، يمكنك تفعيل 'الوضع الليلي' (Dark Mode) من إعدادات التطبيق؛ فهو يقلل من استهلاك الشاشة للطاقة ويريح العين في الليل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon débit est limité par mon disque dur ?",
+    "output": "Si vous téléchargez à plus de 100 Mbps (environ 12 Mo/s) sur un vieux PC avec un disque dur (HDD) lent ou saturé, le disque peut devenir le goulot d'étranglement. Un SSD est fortement recommandé pour profiter des débits fibre supérieurs à 100 Mbps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi not showing up' on a Linux (Ubuntu) install?",
+    "output": "This is usually a driver issue. Connect via Ethernet, go to 'Software & Updates' > 'Additional Drivers'. Look for a proprietary Broadcom or Realtek driver and activate it. Linux often needs these non-free drivers to enable Wi-Fi cards.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع 'مشاركة' الإنترنت من هاتفي (Hotspot)؟",
+    "output": "تحقق من إعدادات 'نقطة الوصول'. أحياناً يكون 'حد البيانات' مفعلاً في إعدادات الـ Hotspot ويقوم بإطفائه تلقائياً. تأكد أيضاً من عدم استخدام VPN أثناء محاولة مشاركة الإنترنت؛ فبعض التطبيقات تمنع ذلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Powerline' (CPL) pour connecter mon décodeur TV ?",
+    "output": "Oui, c'est une excellente alternative au Wi-Fi. Branchez un boîtier CPL près du modem et l'autre près du décodeur. Cela garantit une stabilité parfaite pour la télévision, même si vous êtes loin de la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 32400' for my Plex Media Server?",
+    "output": "Yes, Port 32400 is the default for Plex. After forwarding it in your router, you'll be able to stream your personal movie collection from your home computer to your phone anywhere in the world.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الإنترنت' عبر بطاقة الشفاء.",
+    "output": "بطاقة الشفاء مخصصة للخدمات الصحية والضمان الاجتماعي فقط ولا يمكن استخدامها لشحن رصيد الهاتف أو الإنترنت. يمكنك استخدام البطاقة الذهبية أو بطاقات CIB البنكية لهذه العمليات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est victime de 'Crosstalk' (diaphonie) ?",
+    "output": "Sur l'ADSL, si votre internet se coupe ou ralentit quand votre voisin reçoit un appel, ou si vous entendez d'autres voix faiblement sur votre ligne fixe, c'est du crosstalk. C'est un problème de câblage physique que nos techniciens doivent vérifier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'DNS_PROBE_FINISHED_BAD_CONFIG' on Chrome?",
+    "output": "This means your current DNS settings are broken. Go to your Network Settings and set your DNS to 'Automatic'. If it's already automatic, try forcing Google's DNS (8.8.8.8) to see if it fixes the routing issue.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر لي 'سرعة الألياف' كاملة في موقع فاست (Fast.com)؟",
+    "output": "موقع Fast.com يقيس السرعة من سيرفرات نتفليكس. جرب استخدام تطبيق 'Speedtest' واختيار سيرفر محلي (Algerie Telecom) للحصول على القياس الحقيقي لسرعة خطك دون تداخل من سيرفرات دولية مزدحمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le mot de passe de ma boîte mail pro via le portail ?",
+    "output": "Oui, connectez-vous au Webmail Pro, allez dans 'Paramètres' > 'Compte' > 'Mot de passe'. Choisissez un mot de passe complexe avec des majuscules et des chiffres pour protéger vos communications professionnelles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 5000' for my Synology NAS?",
+    "output": "Yes, Port 5000 (HTTP) and 5001 (HTTPS) are standard for Synology. We highly recommend only using 5001 and setting up an SSL certificate (Let's Encrypt) to ensure your file access is encrypted and safe.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الإنترنت' في هاتف نوكيا قديم (أزرار).",
+    "output": "تحتاج لضبط إعدادات 'نقطة الوصول' يدوياً. اذهب إلى الضبط > التوصيل > نقاط الوصول، وأضف نقطة جديدة باسم 'internet'. لاحظ أن الهواتف القديمة تفتح فقط المواقع البسيطة (WAP/HTML) ولا تدعم التطبيقات الحديثة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma zone est couverte par la '4G TDD' (Internet Fixe) ?",
+    "output": "La 4G TDD utilise des fréquences spécifiques pour les modems domestiques. Vous pouvez vérifier l'éligibilité en agence; si vous êtes dans une zone couverte, nous vous fournirons un modem noir spécifique qui offre une meilleure stabilité que le mobile.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Strict NAT' on a Nintendo Switch?",
+    "output": "The Switch is picky with NAT. The best fix is to assign a Static IP to your Switch and put it in the router's 'DMZ'. This bypasses all firewall rules and usually gives you 'NAT Type A' or 'B', which is perfect for online play.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي 'تنبيه' بأن الشبكة قد تكون مراقبة عند استخدام Wi-Fi عام؟",
+    "output": "هذا تنبيه أمني من أندرويد لأن الشبكات العامة غير مشفرة. لا تقم بإدخال كلمات سر بنكية أو معلومات حساسة عند ظهور هذا التنبيه، ويفضل دائماً استخدام VPN لحماية بياناتك في الأماكن العامة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Atténuateur' si mon signal fibre est trop fort ?",
+    "output": "Oui, si votre RX Power est supérieur à -8 dBm (par exemple -3 dBm), cela peut saturer le récepteur et causer des erreurs. Un petit atténuateur de 5dB ou 10dB inséré entre la prise et le modem peut stabiliser la connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 6881' for BitTorrent transfers?",
+    "output": "Yes, Port 6881 is the classic Torrent port. However, most modern clients use 'Random Ports' to avoid ISP shaping. Make sure to enable 'UPnP' in your router so the torrent client can open the ports it needs automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة إنترنت' عبر جهاز 'Easy' للدفع الإلكتروني.",
+    "output": "في أجهزة 'Easy' المتوفرة في المحلات، اختر 'تعبئة هاتف'، ثم أدخل رقمك والمبلغ. بعد وصول الرصيد لهاتفك، اطلب الكود *444# لتفعيل الباقة التي تريدها؛ الجهاز يشحن الرصيد فقط ولا يفعل الباقة تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem supporte le 'Beamforming' ?",
+    "output": "Le Beamforming est une caractéristique du Wi-Fi 5 (AC) et Wi-Fi 6 (AX). Si votre modem a moins de 3 ans, il le supporte probablement. Cette technologie permet au modem de diriger le signal spécifiquement vers votre appareil plutôt que de diffuser partout.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Ethernet doesn't have a valid IP configuration'?",
+    "output": "This is usually a DHCP glitch. Unplug the Ethernet cable, run 'ipconfig /release' and then 'ipconfig /renew' in the Command Prompt. If that fails, try a different LAN port on the back of the modem.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع 'تحميل' الألعاب من متجر بلاي ستيشن (PSN)؟",
+    "output": "تأكد من وجود مساحة في القرص الصلب للـ PS4/PS5. إذا كانت السرعة بطيئة جداً، جرب تغيير DNS لجهاز البلاي ستيشن إلى 1.1.1.1. أيضاً، تأكد من عدم وجود 'تحديث نظام' معلق، فهو يمنع التحميل أحياناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Routeur 4G' avec une antenne MIMO 4x4 ?",
+    "output": "Oui, si votre routeur possède 4 entrées d'antenne (comme certains modèles haut de gamme). Une antenne MIMO 4x4 permet de capter plusieurs flux de données en même temps, ce qui peut doubler votre débit dans les zones bien couvertes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 88' for Xbox Live services?",
+    "output": "Yes, Port 88 (UDP) is required for Xbox Live. Along with ports 3074, 53, and 500, opening Port 88 ensures that you can host lobbies and join friends without being disconnected.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الإنترنت' في ساعة آبل (Apple Watch).",
+    "output": "ساعة آبل تستخدم تقنية eSIM. يجب تفعيل خدمة 'Multi-SIM' في الوكالة لربط الساعة بنفس رقم هاتفك وباقة بياناتك. بعد التفعيل، ستعمل الساعة بالإنترنت حتى لو كان الآيفون بعيداً عنك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est en 'Surbrillance' (LEDs qui clignotent anormalement) ?",
+    "output": "Si toutes les LEDs clignotent en même temps de façon rythmée, c'est souvent le signe d'une mise à jour logicielle en cours ou d'un défaut d'alimentation. Ne débranchez rien pendant 5 minutes. Si cela persiste, faites un reset.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi signal is strong but internet is slow' on a Smart Fridge?",
+    "output": "Smart appliances often have very basic network chips. Ensure the fridge is not using a 'Hidden SSID' and try connecting it to the 2.4GHz band instead of 5GHz, as 2.4GHz is better at passing through the metal body of the fridge.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي 'عنوان IP' من دولة أخرى عند فحص موقعي؟",
+    "output": "هذا يحدث حصراً عند استخدام تطبيق VPN أو 'بروكسي'. قم بإيقاف أي تطبيق حماية أو توفير بيانات قد يكون مفعلاً في هاتفك ليعود عنوان الـ IP لعنوانك الحقيقي في الجزائر.",
+    "lang": "ar"
+  }
+]

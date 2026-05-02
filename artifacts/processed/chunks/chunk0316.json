@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi ma connexion fibre est lente sur mon vieil iPad ?",
+    "output": "Votre vieil iPad ne supporte probablement que le Wi-Fi 'n' (ancien standard). Même si vous avez 300 Mbps, la puce de l'iPad plafonnera à 30 ou 40 Mbps. On ne peut pas faire boire un océan à une petite paille !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I change the Wi-Fi channel on a ZTE F660?",
+    "output": "Login to 192.168.1.1 > Network > WLAN > Basic. Change 'Channel' from 'Auto' to a fixed number (try 1, 6, or 11). This helps if your neighbor's Wi-Fi is on the same frequency and causing your connection to drop.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استعمال 'شاحن الهاتف' لتشغيل المودم؟",
+    "output": "لا، شاحن الهاتف يخرج 5 فولت، بينما المودم يحتاج 12 فولت. لن يقلع المودم أبداً بشاحن هاتف. تحتاج لمحول طاقة (Adapter) خاص بالمودم لضمان عمله واستقراره.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le Wi-Fi 5GHz traverse les dalles de béton ?",
+    "output": "Très mal. Le 5GHz est ultra rapide mais ses ondes sont courtes. Une dalle de béton algérienne (bien épaisse avec du fer) peut bloquer 80% du signal. Pour le rez-de-chaussée et l'étage, utilisez un câble ou un système Mesh.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Login Guest' feature for?",
+    "output": "It creates a second Wi-Fi network with its own password. Your guests can use the internet, but they can't access your shared files, printer, or router settings. It's like having a guest room in your house—nice, but private.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على 200 ميغا في سبيد تست ولكن التحميل بطيء في المواقع الأخرى؟",
+    "output": "لأن سبيد تست يقيس السرعة بينك وبين أقرب سيرفر في الجزائر. المواقع الأخرى قد تكون سيرفراتها بعيدة أو مضغوطة. جرب التحميل من 'Google Drive' أو 'Telegram' لترى السرعة الحقيقية لاشتراكك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment protéger ma box des coupures d'électricité fréquentes ?",
+    "output": "L'idéal est un petit 'Mini UPS' dédié aux routeurs. Ça coûte environ 3000-5000 DZD et ça garde votre internet allumé pendant 4 à 6 heures. C'est indispensable en Algérie pour rester connecté pendant les délestages.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the best way to extend Wi-Fi to a room 20 meters away?",
+    "output": "Don't use a cheap wireless repeater; it will cut your speed in half. The best way is to run a long Ethernet cable to that room and plug in a second Access Point. If cables are not an option, go for a 'Powerline' (PLC) adapter kit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل فتحة 'TEL' في خلفية مودم اتصالات الجزائر؟",
+    "output": "هي لربط الهاتف الثابت. في اشتراك الألياف البصرية، تحصل على خط هاتفي يبدأ بـ 023 أو 025. اربط الهاتف العادي في تلك الفتحة وستتمكن من إجراء واستقبال المكالمات عبر شبكة الألياف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je désactiver les lumières (LED) de ma box la nuit ?",
+    "output": "Certains modèles (ZTE récents) ont une option 'LED Control' dans les paramètres de gestion. Si le vôtre ne l'a pas, une petite bande de ruban adhésif noir fera l'affaire sans endommager l'appareil. Simple et efficace !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi doesn't have a valid IP configuration' on my laptop?",
+    "output": "Open Command Prompt as Admin and type: `netsh winsock reset` then restart. This resets the whole network 'wiring' of Windows. 99% of the time, this fixes that annoying error where you are connected but have no internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'بينغ' المنخفض يعتمد على سرعة الإنترنت؟",
+    "output": "ليس دائماً. يمكنك أن تملك 300 ميغا وبينغ سيئ (100ms) إذا كان التوجيه (Routing) بعيداً. البينغ يعتمد على المسافة الجغرافية وجودة الكابلات. الألياف البصرية توفر أقل بينغ ممكن حالياً في الجزائر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi disparaît de la liste quand je m'éloigne de 5 mètres ?",
+    "output": "Vérifiez si le mode 'Eco' ou 'Low Power' est activé dans les réglages WLAN. Vérifiez aussi que les antennes sont bien vissées (si elles sont externes). Enfin, évitez de poser la box derrière un téléviseur, cela bloque les ondes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3' and should I switch to it?",
+    "output": "WPA3 is the latest security standard. It's much harder to hack than WPA2. If your router and phone support it (models from 2021+), switch to it! But beware: some older devices (like old printers or smart plugs) might fail to connect.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف أن علبة الألياف (PBO) في شارعي ممتلئة؟",
+    "output": "عادة، العلبة الخارجية تحتوي على 8 أو 16 مخرجاً. إذا رأيت كل الفتحات فيها موصولة بأسلاك سوداء متجهة لبيوت الجيران، فهي ممتلئة. في هذه الحالة، يجب على التقني إضافة موزع جديد أو الانتظار حتى يفرغ مكان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux changer le nom d'utilisateur 'admin' de ma box ?",
+    "output": "Sur les box Idoom, c'est souvent bloqué. Vous ne pouvez changer que le mot de passe. C'est pour cela qu'il est CRUCIAL d'avoir un mot de passe très solide, car tout le monde connaît déjà l'identifiant 'admin'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I limit the Wi-Fi speed for my younger brother?",
+    "output": "Look for 'Bandwidth Control' or 'QoS' in your router settings. Find his device by its MAC address and set a limit (e.g., 5 Mbps). He can still watch YouTube, but he won't lag your game ever again. Victory!",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ترتفع حرارة المودم كثيراً في فصل الصيف؟",
+    "output": "المودم جهاز إلكتروني يعمل 24 ساعة بدون مروحة تبريد. في حرارة الجزائر، يحتاج لمكان جيد التهوية. ارفعه قليلاً عن الطاولة بوضع 'سدادات قارورات' تحت أرجله ليدخل الهواء من الأسفل، وسينخفض حرارته فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma box fibre sans abonnement pour le Wi-Fi local ?",
+    "output": "Oui, le Wi-Fi continuera de fonctionner pour partager des fichiers ou jouer en LAN entre vos PC, mais vous n'aurez aucun accès au monde extérieur (Internet). La box devient juste un 'interrupteur' sans fil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Reset' button and when should I use it?",
+    "output": "The Reset button wipes everything. Only use it if you forgot your password and can't log in, or if the router is acting extremely weird. Remember: you will need your 'PPA' (Username/Password) from your contract to set it up again!",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل لمبة 'WLAN' في المودم؟",
+    "output": "هي اختصار لـ Wireless Local Area Network. إذا كانت مشتعلة، فالواي فاي يعمل. إذا كانت تومض، فهناك بيانات تنتقل حالياً. إذا كانت مطفأة، فالواي فاي معطل ويجب ضغط زر 'WLAN' في خلفية المودم لتفعيله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer l'accès à internet à une heure précise ?",
+    "output": "Utilisez le 'Time Function' ou 'Parental Control'. Vous pouvez programmer la box pour couper le Wi-Fi de 23h à 07h du matin. C'est radical pour s'assurer que les enfants dorment au lieu de scroller sur TikTok !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'ERR_CONNECTION_TIMED_OUT' on my browser?",
+    "output": "First, check if other sites work. If not, restart your router. If they do, the specific site might be blocked or down. Sometimes clearing your browser's 'Cookies and Cache' fixes this by removing old, broken site data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تركيب خيط الألياف البصرية بنفسي؟",
+    "output": "لا، خيط الألياف يحتاج لآلة لحام حرارية (Splicer) غالية جداً ودقيقة. أي كسر أو خطأ في التركيب سيجعل الإنترنت لا تعمل. اترك هذه المهمة لتقنيي اتصالات الجزائر، فهم يملكون الأدوات والخبرة اللازمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma télé intelligente perd la connexion chaque fois que j'allume le PC ?",
+    "output": "Il peut s'agir d'un conflit d'adresse IP. Assurez-vous que vos appareils sont en mode 'IP dynamique' (DHCP). Si deux appareils essaient de prendre la même adresse (ex: 192.168.1.5), l'un des deux sera éjecté de la partie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Channel Width' setting and should I change it?",
+    "output": "On 2.4GHz, keep it at **20MHz** for stability. On 5GHz, you can push it to **80MHz** or **160MHz** for insane speeds if you are close to the router. High width = high speed, but it's more sensitive to interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع الإنترنت عندما يرن الهاتف الثابت (في الـ ADSL)؟",
+    "output": "هذا بسبب غياب أو عطل في 'السبليتر' (Splitter). هذا الجهاز الصغير يفصل ترددات الصوت عن ترددات الداتا. تأكد من وجوده وأن الأسلاك مرتبة فيه بشكل صحيح (Line, Phone, Modem).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est piraté ?",
+    "output": "Si vos paramètres DNS ont changé sans votre accord ou si vous voyez des appareils inconnus connectés en permanence. Un signe clair est aussi une lenteur inexpliquée. Dans le doute, faites un 'Reset' et changez tous vos mots de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I forward Port 3074 for Call of Duty?",
+    "output": "Find 'Port Forwarding' in your router settings. Add a rule: Protocol: TCP/UDP, Port: 3074, IP Address: [Your PC/Console IP]. Save and restart. This will give you 'Open NAT' and faster matchmaking.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'MTU' وما هي القيمة الأفضل لاتصالات الجزائر؟",
+    "output": "الـ MTU يحدد حجم حزم البيانات. القيمة الافتراضية 1500 تعمل جيداً للألياف. في الـ ADSL، يفضل أحياناً خفضها إلى 1492 لتحسين استقرار الخط وتقليل تقطع البيانات. لا تغيرها إلا إذا كنت تعاني من مشاكل في فتح بعض المواقع.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment limiter la vitesse de téléchargement d'un utilisateur sans qu'il le sache ?",
+    "output": "C'est un secret entre nous : utilisez le **Bandwidth Control** dans l'interface du modem. Entrez l'adresse IP de son appareil et fixez une limite (par exemple 2 Mbps). Il pensera que c'est le site qui est lent, alors que vous gardez toute la puissance !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My PS5 says 'NAT Type 3'. How do I change it to Type 2?",
+    "output": "NAT Type 3 is a gaming nightmare. To fix it, enable **UPnP** in your modem settings. If that fails, give your PS5 a static IP and put that IP in the **DMZ** (Demilitarized Zone). This opens all doors for your console to talk to game servers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي عنوان الـ IP الخاص بي في 'وهران' وأنا أسكن في 'قسنطينة'؟",
+    "output": "هذا لا يعني أن هناك خطأ. العناوين الرقمية (IP) تظهر موقع 'مركز التوزيع الرئيسي' التابع له اشتراكك، وليس موقعك الجغرافي الدقيق. لا تقلق، هذا لا يؤثر على سرعة الإنترنت أو خصوصيتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer l'antenne de mon routeur 4G pour une plus grande ?",
+    "output": "Si votre routeur a des prises SMA (comme des vis dorées à l'arrière), oui ! Installer une **antenne Yagi** sur votre toit et la brancher au routeur peut transformer un signal faible (1 barre) en un signal complet et stable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the difference between WPA2 and WPA3?",
+    "output": "WPA3 is the 'new armor.' It makes it much harder for hackers to guess your password using automated tools. If your devices are new (post-2020), use **WPA3**. If you have old laptops or smart bulbs, stay with **WPA2** for compatibility.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف أن كابل الإيثرنت تالف؟",
+    "output": "إذا كانت لمبة الـ LAN في المودم تنطفئ وتشتعل، أو إذا كانت السرعة لا تتعدى 10Mbps فجأة، فالكابل غالباً به قطع داخلي أو رؤوسه (RJ45) ليست مثبتة جيداً. جرب ثني الكابل بيدك؛ إذا انقطع الإنترنت، فقد حان وقت شراء كابل جديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un VPN gratuit sur ma Smart TV ?",
+    "output": "C'est déconseillé. Les VPN gratuits sont lents et vendent souvent vos données. De plus, ils peinent à débloquer les catalogues étrangers. Pour une TV, mieux vaut utiliser un **Smart DNS** ou un VPN payant de qualité pour ne pas gâcher la qualité 4K.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I forward Port 32400 for my Plex Media Server?",
+    "output": "Go to Port Forwarding, select 'Add New.' External and Internal port: **32400**. Protocol: **TCP**. IP: Your PC's static local IP. Save. Now you can watch your home movie collection from your phone while sitting at a café!",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الويفي' عندما يكون الميكروويف مشتغلاً؟",
+    "output": "الميكروويف والواي فاي القديم (2.4GHz) يعملان على نفس التردد. إذا كان هناك تسريب بسيط من الميكروويف، فإنه 'يصرخ' فوق إشارة الواي فاي ويقطعها. الحل هو استخدام تردد **5GHz** فهو محصن تماماً ضد الميكروويف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je nettoyer ma prise fibre optique avec de l'eau ?",
+    "output": "SURTOUT PAS ! L'eau et la poussière sont les ennemis de la lumière. Si la fiche est sale, utilisez un **stylo de nettoyage optique** spécial ou de l'alcool isopropylique avec un chiffon non pelucheux. Mais le mieux est de ne jamais toucher le bout du câble.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What should I do if my 'Internet' light is green but I can't browse?",
+    "output": "This usually means a **DNS failure**. Your modem is connected, but it doesn't know how to translate 'google.com' into numbers. Manually set your computer's DNS to **8.8.8.8** and try again. If it works, the problem is with the ISP's default DNS.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني إخفاء شبكة الواي فاي لتجنب الجيران؟",
+    "output": "نعم، بتفعيل خيار **Hide SSID**. الشبكة لن تظهر لأحد، لكنها موجودة. للاتصال بها، ستحتاج لكتابة الاسم يدوياً في كل جهاز. ملاحظة: المحترفون يمكنهم العثور عليها بسهولة، لذا لا تنسَ كلمة السر القوية!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble téléphonique est 'multipaire' ?",
+    "output": "Ouvrez la gaine. Si vous voyez 4, 8 ou même plus de fils colorés, c'est du multipaire. Pour l'ADSL, nous n'utilisons que **deux fils** (généralement le gris et le blanc). Les autres fils peuvent servir de secours si les deux premiers sont endommagés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My PC doesn't have Wi-Fi. Can I use my Android phone as a Wi-Fi card?",
+    "output": "Yes! Connect your phone to Wi-Fi, plug it into your PC via USB, and enable **'USB Tethering'** in your phone's settings. Your PC will treat your phone as a wired network adapter. It's a life-saver!",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على سرعة عالية في 'Speedtest' ولكن التحميل بطيء في المواقع الأخرى؟",
+    "output": "لأن 'سيرفر' Speedtest موجود في الجزائر وهو قريب جداً منك. أما المواقع الأخرى فقد تكون سيرفراتها في أمريكا أو أوروبا. السرعة تعتمد أيضاً على 'زحمة' السيرفر الذي تحمل منه، وليس فقط على جودة خطك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux installer ma box dans le garage ?",
+    "output": "C'est déconseillé à cause de l'humidité et de la poussière qui peuvent corroder les circuits. De plus, le garage est souvent excentré, ce qui signifie que vous n'aurez pas de Wi-Fi dans les chambres à l'autre bout de la maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam Download is dropping to 0 Mbps'?",
+    "output": "Steam is likely busy 'writing' to your disk. If your disk is slow (HDD), Steam pauses the download to catch up. Try changing the **'Download Region'** in Steam settings to a different city or country to find a less congested server.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد شراء مودم من السوق السوداء. هل سيعمل؟",
+    "output": "سيعمل تقنياً إذا كان مفتوح التشفير (Unlocked) ويدعم الترددات المحلية. لكن حذارِ، لن تحصل على دعم فني من عندنا إذا حدث عطل، وقد لا تعمل عليه ميزات خاصة مثل IPTV الخاصة بالشركة بشكل تلقائي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment tester la stabilité de ma ligne sans faire de téléchargement ?",
+    "output": "Ouvrez l'invite de commande (CMD) et tapez : `ping google.com -t`. Laissez tourner 5 minutes. Si vous voyez des lignes 'Délai d'attente dépassé', votre ligne a des micro-coupures. Si le temps (ms) saute de 40 à 500, c'est de l'instabilité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet cut out when the home phone rings?",
+    "output": "Classic symptom of a **bad or missing Splitter**. The high-voltage ring signal is bleeding into the internet frequency. Check every telephone in the house; each one MUST be connected through a splitter to keep the signals separate.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني التحكم في المودم وأنا خارج المنزل؟",
+    "output": "نعم، بتفعيل خاصية **Remote Management**. ستحتاج لمعرفة عنوان الـ IP العام الخاص بك. لكن انتبه، هذه الخاصية تفتح باباً للمخترقين؛ يفضل إبقاؤها مطفأة إلا إذا كنت خبيراً وتستخدم كلمة سر معقدة جداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un switch 'non manageable' chez moi ?",
+    "output": "Oui, c'est le meilleur choix pour les particuliers. C'est du **Plug-and-Play** : vous branchez les câbles et ça fonctionne tout seul sans aucune configuration. C'est parfait pour brancher PC, Console et TV sur une seule prise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I clear the 'Cache' of my Wi-Fi network on Windows?",
+    "output": "Go to Settings > Network > Wi-Fi > **Manage known networks**. Find your network and click 'Forget.' Then, reconnect and enter the password again. This fixes the 'Can't connect to this network' error after a settings change.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع الدخول لصفحة المودم 192.168.1.1؟",
+    "output": "تأكد أولاً أنك متصل بالواي فاي الخاص بالمودم. إذا كنت تستخدم **VPN**، قم بإطفائه فوراً لأنه يغير مسار اتصالك. إذا لم ينجح الأمر، جرب متصفحاً آخر أو اكتب العنوان كاملاً: http://192.168.1.1 لضمان عدم بحث جوجل عنه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est compatible avec le Wi-Fi 6 ?",
+    "output": "Regardez sous la box ou sur l'étiquette. Si vous voyez les lettres **'AX'** (ex: AX1800), c'est du Wi-Fi 6. Si vous voyez **'AC'**, c'est du Wi-Fi 5. Le Wi-Fi 6 est bien meilleur si vous avez beaucoup d'appareils connectés en même temps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is there a way to boost my upload speed for Zoom calls?",
+    "output": "If you're on Fiber, your upload is already great. If you're on ADSL, you're stuck with about 1Mbps. The best trick is to **close all cloud syncing** apps like OneDrive, Google Drive, or iCloud while you are on the call. They 'steal' your tiny upload pipe.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping' المثالي للألعاب؟",
+    "output": "لأفضل تجربة، يجب أن يكون البينغ **أقل من 60ms**. من 60 إلى 100 مقبول لكنك قد تشعر ببعض التأخير. فوق الـ 150ms ستعاني من 'اللاغ' (Lag) المزعج. في الجزائر، الاتصال بالسيرفرات الأوروبية يعطي عادة بين 40 و 80ms.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma box fibre chauffe beaucoup, est-ce normal ?",
+    "output": "Les box fibre traitent beaucoup de données et chauffent naturellement. Cependant, si elle est trop chaude pour être touchée, elle risque de redémarrer seule. Assurez-vous qu'elle n'est pas posée sur un autre appareil chaud comme un décodeur TV.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I disable the 'Guest Wi-Fi' on my router?",
+    "output": "Log into the router, go to the Wireless/WLAN tab, and look for **'Guest Network'** or 'Multi-SSID.' Uncheck 'Enable' and save. This prevents strangers from seeing a second 'free' network and improves your main Wi-Fi's performance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المودم 'PIN' الشريحة في كل مرة أشغله فيها؟",
+    "output": "هذا إجراء أمني للشريحة. يمكنك إلغاؤه بالدخول لإعدادات المودم > الأمن > إدارة PIN، ثم اختر **'Disable PIN'**. ستحتاج لإدخاله مرة واحدة أخيرة، وبعدها سيشتغل المودم تلقائياً بدون طلبه.",
+    "lang": "ar"
+  }
+]

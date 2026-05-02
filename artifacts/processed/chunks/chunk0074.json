@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Why do my router parental controls stop working for my child smartphone?",
+    "output": "Modern smartphones have a privacy feature called MAC Randomization. Instead of presenting its true hardware address to your router, the phone generates a fake, temporary MAC address every time it reconnects. Your parental control rules are tied to the old address, so the phone bypasses the time limits. You must disable Private Address in the phone Wi-Fi settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لا أستطيع حفظ أسماء طويلة جدا لجهات الاتصال على شريحتي الجديدة.",
+    "output": "تستخدم بطاقات SIM تقنية تخزين قديمة جدا ومقيدة. الشريحة تخصص مساحة صغيرة وثابتة لكل جهة اتصال، مما يحد من طول الاسم وعدد الأرقام. لحفظ أسماء طويلة أو إضافة تفاصيل مثل البريد الإلكتروني، يجب عليك تغيير إعدادات حفظ جهات الاتصال في هاتفك لتكون على ذاكرة الجهاز أو على حسابك السحابي بدلا من الشريحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu est-ce que le decoupage de reseau ou Network Slicing sur la 5G ?",
+    "output": "Le decoupage de reseau permet aux operateurs de diviser une seule antenne 5G physique en plusieurs reseaux virtuels isoles. Par exemple, ils peuvent dedier une tranche ultra-stable aux urgences medicales, une tranche haute vitesse au streaming video, et une tranche economique pour les objets connectes, garantissant les performances sans qu ils ne se genent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What makes a managed network switch better than an unmanaged one?",
+    "output": "An unmanaged switch is plug-and-play; it just expands your Ethernet ports but gives you zero control. A managed switch has its own IP address and web interface. It allows advanced users to set up Virtual LANs to separate traffic, limit bandwidth per port, and monitor precise data statistics for complex home labs or office networks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الواي فاي العام في المطار يظهر أنه متصل، ولكن الإنترنت لا يعمل إطلاقا.",
+    "output": "تحتاج شبكات الواي فاي العامة عادة إلى مصادقة عبر ما يسمى بالبوابة المقيدة. على الرغم من اتصالك بالشبكة اللاسلكية، يجب عليك فتح متصفح الويب وقبول شروط الاستخدام أو إدخال بريدك الإلكتروني في صفحة الترحيب قبل أن يسمح لك النظام بالوصول الفعلي إلى الإنترنت. حاول فتح أي موقع غير مشفر لإجبار الصفحة على الظهور.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment une erreur BGP peut-elle provoquer une panne d internet a l echelle nationale ?",
+    "output": "BGP est le protocole de routage qui permet aux grands reseaux mondiaux de s echanger les cartes d internet. Si un operateur majeur publie accidentellement une mauvaise route BGP, il peut indiquer a tout internet que le chemin le plus court vers un service passe par ses serveurs surcharges. Cela cree un embouteillage massif qui bloque tout le trafic.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How does beamforming technology improve my Wi-Fi range?",
+    "output": "Older routers broadcast their wireless signal equally in all directions, wasting energy pushing signals into empty walls. Beamforming uses smart antenna arrays to detect the physical location of your phone or laptop. It then focuses and transmits a concentrated beam of radio waves directly towards that specific device, drastically improving signal strength and speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين ألياف FTTH وألياف FTTC التي يقدمها مزود الخدمة؟",
+    "output": "مصطلح FTTH يعني الألياف إلى المنزل، حيث يصل كابل الألياف الزجاجية مباشرة إلى داخل غرفتك، مما يوفر سرعات هائلة وثابتة. أما FTTC فيعني الألياف إلى الكابينة، حيث تصل الألياف فقط إلى صندوق في الشارع، وتنتقل الإشارة في الأمتار الأخيرة إلى منزلك عبر أسلاك نحاسية قديمة، مما يقلل من السرعة القصوى بشكل كبير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon routeur bloque mes appels Wi-Fi avec un message concernant SIP ALG.",
+    "output": "SIP ALG est une vieille fonction integree dans les routeurs censee aider les appels vocaux a traverser le pare-feu. Cependant, cette fonction modifie maladroitement les paquets de donnees vocales modernes, ce qui corrompt le signal et fait echouer vos appels Wi-Fi. Vous devez vous connecter a l interface de votre routeur et desactiver SIP ALG completement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I bought a used smartphone, how can I test if it is network locked to a specific carrier?",
+    "output": "The most reliable way is to borrow a functioning SIM card from a completely different service provider. Turn the phone off, insert the new SIM, and power it back on. If it asks for a Network Unlock PIN or says SIM Not Supported, the phone is locked. If it shows signal bars and can make a call, it is unlocked.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يجب علي تعطيل خاصية UPnP في جهاز المودم الخاص بي لحماية الشبكة؟",
+    "output": "خاصية التوصيل والتشغيل العالمي UPnP تسمح للأجهزة والتطبيقات بفتح منافذ في جدار الحماية الخاص بالمودم تلقائيا دون إذنك لتسهيل الاتصال. على الرغم من أنها مفيدة لأجهزة الألعاب، إلا أنها تشكل خطرا أمنيا كبيرا، حيث يمكن للبرامج الضارة استخدامها لفتح منافذ خفية والسماح للقراصنة بالوصول المباشر إلى أجهزتك المنزلية من الخارج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion 4G devient incroyablement lente lorsque je suis dans un stade plein ?",
+    "output": "C est un probleme classique de congestion des cellules. Une antenne relais possede une bande passante totale limitee. Lorsque cinquante mille personnes essaient d envoyer des videos ou des photos simultanement sur le meme site, la tour doit diviser la connexion entre tous les utilisateurs, ce qui reduit la vitesse de chacun a presque zero.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My speed test shows 100 Mbps, but my game download is only moving at 12 MB/s.",
+    "output": "This is a common confusion between Megabits and Megabytes. Internet providers advertise speeds in Megabits per second with a lowercase b. Software downloads are measured in Megabytes with a capital B. Since there are 8 bits in 1 byte, a 100 Megabit connection mathematically translates to a maximum download speed of exactly 12.5 Megabytes per second.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني التمييز فعليا بين كابل إيثرنت من نوع Cat5e وكابل Cat6؟",
+    "output": "أسهل طريقة هي قراءة النص المطبوع على الغلاف الخارجي للكابل، حيث يكون النوع مكتوبا بوضوح. إذا كان النص ممسوحا، يمكنك النظر داخل الكابل بعد قطعه. كابلات Cat6 تحتوي على فاصل بلاستيكي صلب على شكل حرف X في المنتصف يفصل بين أزواج الأسلاك النحاسية لتقليل التداخل، وهو غير موجود في الكابلات القديمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon reseau Wi-Fi ne traverse pas le grand miroir de ma salle de bain.",
+    "output": "C est tout a fait normal. Les miroirs sont recouverts d une fine couche metallique sur leur face arriere pour reflechir la lumiere. Cette couche de metal agit comme un bouclier impenetrable et reflechit egalement les ondes radio de votre routeur. Vous devez deplacer votre routeur ou utiliser un repeteur pour contourner la salle de bain.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My phone is asking for a PUK2 code. Is this the same as the regular PUK code?",
+    "output": "No, they are different. PUK1 is used to unblock your main SIM card if you forget your PIN. The PUK2 code is specifically used to unlock PIN2, which guards advanced network features like Fixed Dialing Numbers to restrict outgoing calls. You must contact your carrier support to retrieve the specific PUK2 code.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أحاول الدخول لصفحة المودم، ولكن المتصفح يظهر تحذير أمان بخطأ في شهادة SSL.",
+    "output": "هذا التحذير شائع جدا وغير خطير عند الدخول إلى صفحة المودم المحلية. يحدث لأن المودم الخاص بك يستخدم شهادة أمان مشفرة ذاتيا لا تتعرف عليها خوادم المتصفح الرسمية. نظرا لأنك تتصل بجهاز داخل منزلك وليس بموقع غريب على الإنترنت، يمكنك تجاهل التحذير بأمان والنقر على زر المتابعة إلى الموقع أو الإعدادات المتقدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le technicien a installe un module SFP dans mon routeur. A quoi cela sert-il ?",
+    "output": "Un module SFP ou Small Form-factor Pluggable est un adaptateur metallique amovible qui convertit les signaux. Dans votre cas, il recoit directement le cable de fibre optique fin et transforme les impulsions lumineuses du laser en impulsions electriques que le circuit interne de votre routeur peut comprendre. Cela elimine le besoin d avoir un boitier ONT separe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does the 802.11r Fast Roaming setting do on my mesh network?",
+    "output": "Fast roaming allows your wireless devices to transition smoothly between different mesh nodes as you walk around the house. Instead of dropping the connection and renegotiating security keys every time you pass into a new room, 802.11r shares authentication keys across the network, dropping the switch time to milliseconds so VoIP calls never interrupt.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أستخدم أمر Ping في حاسوبي للتحقق من استقرار الإنترنت وتحديد الانقطاعات؟",
+    "output": "افتح موجه الأوامر في حاسوبك واكتب الأمر ping 8.8.8.8 -t ثم اضغط على إدخال. سيقوم النظام بإرسال حزم بيانات مستمرة إلى خوادم جوجل وعرض الوقت المستغرق بالمللي ثانية. راقب الأرقام لعدة دقائق. إذا رأيت رسالة طلب انتهت مهلته أو قفزات مفاجئة وعالية في الوقت، فهذا يؤكد وجود مشكلة في استقرار الخط أو المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why does my 5G phone drop to an LTE signal whenever I make a voice call?",
+    "output": "This happens if your carrier has not deployed Voice over New Radio or VoNR in your area. Without it, the 5G network is only used for data, and your phone must fall back to the older LTE network to handle the actual voice routing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام كابل الهاتف العادي لتوصيل حاسوبي بالمودم؟",
+    "output": "لا يمكنك ذلك. كابلات الهاتف تحتوي على أربعة أسلاك نحاسية فقط ومصممة لنقل الترددات الصوتية المنخفضة. للاتصال بالإنترنت، يجب استخدام كابل إيثرنت الذي يحتوي على ثمانية أسلاك ملتوية ومصمم خصيصا لنقل البيانات بسرعات عالية جدا وبدون تشويش.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon adresse IP publique est sur liste noire et je ne peux plus envoyer d e-mails.",
+    "output": "Cela se produit souvent avec les adresses IP dynamiques, car le client precedent a pu etre infecte par un logiciel malveillant envoyant du spam. Redemarrez simplement votre routeur internet pour forcer l attribution d une nouvelle adresse IP propre par votre fournisseur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is Multi-Link Operation on the new Wi-Fi 7 standard?",
+    "output": "Multi-Link Operation allows your device to connect to multiple Wi-Fi bands simultaneously, like the 5 GHz and 6 GHz channels. Instead of switching back and forth, it sends data across both at the same time, massively reducing lag and increasing overall download speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يؤثر الانحناء الدقيق أو الميكروي على كابلات الألياف الضوئية؟",
+    "output": "الانحناءات الدقيقة هي تشوهات صغيرة جدا في الغلاف الخارجي للكابل أو نتيجة ضغط ميكانيكي غير مرئي. تتسبب هذه التشوهات في تسرب نبضات الليزر خارج القلب الزجاجي بدلا من الانعكاس بداخله، مما يؤدي إلى فقدان الإشارة وضعف كبير في سرعة الإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la difference entre le transfert de port et le declenchement de port ?",
+    "output": "Le transfert de port laisse une porte ouverte en permanence vers un appareil specifique. Le declenchement de port est plus securise car il n ouvre le port que temporairement lorsqu un appareil envoie une requete vers l exterieur, et le referme des que la communication est terminee.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I keep getting an MMi code error when trying to check my prepaid balance.",
+    "output": "An MMI code error usually means your phone lost communication with the core carrier network while processing the USSD command. Try adding a comma at the end of the code before pressing dial, or simply restart your phone to refresh the signaling connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الهاتف اللاسلكي المنزلي لا يتصل بالقاعدة الرئيسية ويعرض عبارة بحث.",
+    "output": "يعني هذا أن سماعة الهاتف اللاسلكي فقدت مزامنتها مع محطة القاعدة. لإصلاح ذلك، ستحتاج إلى إعادة تسجيل السماعة يدويا عن طريق الضغط باستمرار على زر تحديد الموقع الموجود في القاعدة حتى يومض، ثم الدخول إلى إعدادات السماعة واختيار تسجيل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi devrais-je configurer une reservation DHCP pour mon serveur NAS ?",
+    "output": "Une reservation DHCP garantit que votre routeur attribue toujours la meme adresse IP locale a votre serveur NAS a chaque redemarrage. Cela evite que les raccourcis reseau de vos ordinateurs ne se brisent si le NAS obtenait soudainement une nouvelle adresse IP aleatoire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does Carrier Aggregation mean on my mobile network status page?",
+    "output": "Carrier Aggregation is a technology where your phone connects to multiple cellular frequency bands at the exact same time and bonds them together. It acts like adding more lanes to a highway, allowing your phone to download files significantly faster than using a single band.",
+    "lang": "en"
+  }
+]

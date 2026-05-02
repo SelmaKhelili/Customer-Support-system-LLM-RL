@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف يمكنني استخدام منفذ USB في المودم الخاص بي كخادم طباعة أو تخزين (NAS)؟",
+    "output": "العديد من أجهزة المودم تحتوي على منافذ USB. يمكنك توصيل قرص صلب خارجي أو طابعة قديمة غير لاسلكية بهذا المنفذ. ثم من خلال إعدادات المودم، تقوم بتفعيل ميزة 'مشاركة الملفات' (Samba/FTP) أو 'خادم الطباعة'. هذا يتيح لأي حاسوب أو هاتف متصل بشبكة الواي فاي الوصول إلى الملفات المخزنة أو طباعة المستندات لاسلكياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le protocole WPA3-OWE (Opportunistic Wireless Encryption) ?",
+    "output": "Le WPA3-OWE ameliore la securite des reseaux Wi-Fi publics gratuits (cafes, aeroports) qui n'ont pas de mot de passe. Avant OWE, n'importe qui pouvait intercepter vos donnees en clair sur ces reseaux. OWE negocie automatiquement un canal chiffre unique entre votre appareil et le point d'acces, rendant l'ecoute clandestine par d'autres utilisateurs impossible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do some ISPs implement Carrier-Grade NAT (CGNAT) instead of giving everyone an IP address?",
+    "output": "The internet officially ran out of IPv4 addresses years ago. To continue adding new customers, ISPs implemented CGNAT. Instead of giving your home router a unique public IP, they place your entire neighborhood behind a massive router at their data center. You and thousands of neighbors share one single public IPv4 address, which breaks incoming server connections.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين شبكة النطاق الضيق لإنترنت الأشياء (NB-IoT) و LTE-M؟",
+    "output": "كلاهما تقنيات خلوية للأجهزة الذكية. NB-IoT أبطأ بكثير (مناسب للبيانات الصغيرة جداً مثل أجهزة استشعار المياه) ولا يدعم التنقل السلس بين الأبراج، ولكنه يستهلك طاقة أقل بكثير. أما LTE-M فهو أسرع، ويدعم المكالمات الصوتية البسيطة (VoLTE)، ويمكن استخدامه في أجهزة تتبع السيارات لأن الجهاز يظل متصلاً أثناء حركته بين الأبراج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A quoi sert le Multiplexage Spatial (Spatial Multiplexing) dans le MIMO ?",
+    "output": "Le multiplexage spatial utilise plusieurs antennes pour transmettre des flux de donnees differents simultanement sur le meme canal radio. C'est comme ecrire deux lettres differentes avec vos deux mains en meme temps au meme destinataire. Le recepteur, equipe lui aussi de plusieurs antennes, decode les ondes rebondissantes pour reassembler les informations, doublant la vitesse de telechargement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the function of a Balun in networking and telecommunications?",
+    "output": "A balun (Balanced to Unbalanced) is an electrical transformer that converts electrical signals between balanced lines (like twisted pair ethernet cables, where noise cancels out) and unbalanced lines (like coaxial cables, which use a single solid core and shielding). It matches the impedance so the signal can flow smoothly without reflection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تستخدم الكابلات البحرية للإنترنت نظام 'تكرار بصري' (Optical Repeaters)؟",
+    "output": "نبضات الليزر التي تحمل البيانات تضعف تدريجياً أثناء انتقالها لآلاف الكيلومترات عبر الألياف الزجاجية في قاع المحيط. أجهزة التكرار البصري هي مضخمات ضخمة تُزرع كل 50-100 كيلومتر على طول الكابل. تقوم هذه الأجهزة بالتقاط الضوء الضعيف وتقويته وتضخيمه باستخدام أيونات الإربيوم لضمان وصول الإشارة إلى القارة الأخرى دون أخطاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les adresses IP commencent-elles par 192.168.x.x ou 10.x.x.x sur mon reseau ?",
+    "output": "Ces plages d'adresses ont ete reservees mondialement par l'IANA pour un usage strictement prive (Reseaux Locaux). Elles ne peuvent jamais etre acheminees sur l'Internet public. Cela permet a des millions de foyers et d'entreprises dans le monde d'utiliser exactement les memes adresses IP en interne sans jamais causer de conflit sur le net mondial.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How does the 'Trunk' port configuration differ from an 'Access' port on an ethernet switch?",
+    "output": "An Access port is assigned to a single specific VLAN (Virtual Local Area Network) and connects to end devices like computers or printers; it strips VLAN tags. A Trunk port is a super-link designed to carry traffic for multiple VLANs simultaneously, preserving the 802.1Q tags, so it is typically used to connect switches to other switches or routers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي واجهة CPRI (eCPRI) في أبراج الاتصالات الحديثة؟",
+    "output": "في أبراج 5G و 4G المتقدمة، يتم فصل الهوائيات الموجودة أعلى البرج عن وحدات المعالجة الأساسية الموجودة أسفله. eCPRI هو بروتوكول اتصال عالي السرعة يعتمد على حزم الإيثرنت، ينقل إشارات الراديو الرقمية الخام بسرعات خيالية عبر ألياف ضوئية من المعالج في الأرض إلى الهوائي فوق البرج ليبثها في الهواء، مما يقلل الفقد في الكابلات النحاسية القديمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le protocole MACsec (802.1AE) et en quoi differe-t-il d'IPsec ?",
+    "output": "MACsec est un protocole de securite qui chiffre les donnees au niveau de la couche liaison de donnees (Couche 2), protegeant le trafic Ethernet hop-by-hop sur les cables physiques, tres utilise dans les centres de donnees. IPsec chiffre les donnees au niveau de la couche reseau (Couche 3), ce qui le rend routable sur Internet pour creer des VPN.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between an MVNO and an MVNE in the mobile industry?",
+    "output": "A Mobile Virtual Network Operator (MVNO) is a consumer brand that sells mobile plans but rents access to a major carrier's towers. A Mobile Virtual Network Enabler (MVNE) is the hidden middleman company. The MVNE builds the billing systems, SIM provisioning, and backend tech infrastructure, allowing companies to easily launch their own MVNOs without buying expensive telecom servers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تعمل تقنية الراديو الإدراكي (Cognitive Radio) في استغلال الترددات؟",
+    "output": "الراديو الإدراكي هو نظام لاسلكي ذكي يتنصت على البيئة المحيطة باستمرار. إذا اكتشف أن جزءاً من الطيف الترددي المرخص (مثل ترددات التلفزيون أو الطوارئ) لا يتم استخدامه في تلك اللحظة الجغرافية، فإنه يقوم بضبط نفسه فوراً لبث بيانات المستخدمين عبر هذا التردد الفارغ. وبمجرد عودة المستخدم الأصلي، ينسحب النظام بذكاء إلى تردد آخر لتجنب التشويش.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les operateurs bloquent-ils souvent le port 445 (SMB) au niveau national ?",
+    "output": "Le port 445 est utilise par le protocole de partage de fichiers Windows (SMB). Ce protocole n'est pas concu pour etre expose a Internet et possede un historique de vulnerabilites massives, notamment celles exploitees par les ransomwares comme WannaCry. Les FAI bloquent ce port pour empecher les vers informatiques de se propager d'un abonne a l'autre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is Network Functions Virtualization (NFV) in telecom cores?",
+    "output": "Historically, telecom networks relied on expensive, purpose-built hardware appliances for firewalls, load balancers, and routing cores. NFV replaces these custom hardware boxes with software applications running on standard, off-the-shelf commercial servers. This virtualization allows carriers to scale network capacity instantly with software updates instead of physically installing new machines.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين الجيل الخامس المستقل (5G SA) والجيل الخامس غير المستقل (5G NSA)؟",
+    "output": "في الجيل الخامس غير المستقل 5G NSA، يعتمد الهاتف على شبكة 4G الأساسية للاتصال وتوجيه الأوامر وتوثيق الشريحة، ويستخدم أبراج 5G فقط لزيادة سرعة التحميل. أما الجيل الخامس المستقل 5G SA، فهو يمتلك بنية تحتية سحابية جديدة بالكامل من الألف إلى الياء، ولا يعتمد على 4G، مما يوفر استجابة فائقة السرعة (Latency) ويدعم ميزات مثل تقسيم الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une attaque par de-authentification Wi-Fi ?",
+    "output": "Une attaque de de-authentification exploite une faille dans les normes Wi-Fi anciennes. Un pirate envoie un paquet de gestion non chiffre a votre appareil, pretendant etre le routeur, et lui ordonnant de se deconnecter immediatement. Votre appareil se deconnecte, provoquant une coupure. Le WPA3 et la norme 802.11w ont resolu ce probleme en chiffrant les trames de gestion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is the frequency band 2.4 GHz used for so many wireless devices globally?",
+    "output": "The 2.4 GHz band is designated internationally as an ISM (Industrial, Scientific, and Medical) band. It is an unlicensed spectrum, meaning manufacturers do not have to pay governments billions of dollars for exclusive rights to broadcast on it. Because it is free to use, Wi-Fi, Bluetooth, microwaves, and baby monitors all share it, leading to its current congestion.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينصح بتقليل مسافة كابل إيثرنت النحاسي عن 100 متر كحد أقصى؟",
+    "output": "الإشارات الكهربائية التي تحمل البيانات الرقمية (1 و 0) تتعرض لمقاومة طبيعية داخل الأسلاك النحاسية. بعد مسافة 100 متر، تتلاشى قوة الإشارة الكهربائية بشكل كبير (Attenuation) لدرجة أن كرت الشبكة المستقبِل لا يستطيع التمييز بين النبضات بوضوح. كما أن التأخير الزمني لتصادم البيانات يتجاوز الحدود المسموحة في بروتوكول إيثرنت، مما يسبب انقطاع الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Que fait le controle de flux (Flow Control - 802.3x) sur un commutateur Gigabit ?",
+    "output": "Le controle de flux intervient lorsqu'un equipement rapide (comme un serveur 10 Gbps) envoie des donnees trop rapidement a un equipement plus lent (un PC 1 Gbps). Si la memoire tampon du switch se remplit, il envoie une trame de 'Pause' au serveur, lui demandant d'arreter d'emettre pendant un court instant, evitant ainsi la perte et le rejet de paquets.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the purpose of Forward Error Correction (FEC) in high-speed optical links?",
+    "output": "At extremely high speeds like 400 Gbps, optical noise and signal dispersion guarantee that some data bits will flip from 1s to 0s during transit. FEC adds redundant mathematical data to the transmission before it leaves the source. The receiving equipment uses this mathematical equation to instantly calculate and correct the corrupted bits on the fly without requesting a retransmission.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تختلف تقنية NFC عن بلوتوث في تبادل البيانات بين الهواتف؟",
+    "output": "تقنية اتصال المدى القريب (NFC) تعتمد على الحث الكهرومغناطيسي، وتتطلب أن تتلامس الأجهزة تقريباً (أقل من 4 سم) لتعمل. سرعتها بطيئة جداً وتستخدم لتبادل مفاتيح الأمان والمدفوعات الفورية لأنها لا تتطلب عملية اقتران يدوية. البلوتوث يعمل عبر موجات الراديو بمدى يصل لعشرات الأمتار وسرعات أعلى لنقل الملفات والصوتيات ويحتاج لمصادقة مسبقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne l'EVS (Enhanced Voice Services) pour les appels VoLTE et VoNR ?",
+    "output": "L'EVS est le codec audio le plus avance pour les reseaux cellulaires modernes, souvent appele 'Super HD Voice'. Contrairement aux codecs precedents, l'EVS peut ajuster dynamiquement sa compression en temps reel en fonction de la stabilite du reseau. Il reproduit le spectre complet de la voix humaine et possede une correction d'erreurs masquee pour eviter l'audio robotique lors des pertes de paquets.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between a Bridge and a Router?",
+    "output": "A Bridge operates at Layer 2 (Data Link Layer) and connects two segments of the same local network, filtering traffic based solely on MAC addresses without understanding the internet. A Router operates at Layer 3 (Network Layer) and connects entirely different networks together (like your home network to the ISP's network) by intelligently forwarding packets based on IP addresses.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي آلية التزويد عن بعد للشريحة الإلكترونية (eSIM RSP)؟",
+    "output": "بدلاً من إدخال شريحة بلاستيكية، تسمح بنية RSP لمشغلي الاتصالات بإرسال ملف تعريف الشريحة المشفر (Profile) مباشرة عبر الإنترنت إلى شريحة الأمان الملحومة مسبقاً داخل لوحة هاتفك (eUICC). يتم التحقق من الملف باستخدام شهادات أمان من منظمة GSMA، وبمجرد تثبيته، يصبح الهاتف جاهزاً للاتصال بالشبكة وكأنك أدخلت شريحة فيزيائية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A quoi sert le protocole LLDP (Link Layer Discovery Protocol) dans les reseaux d'entreprise ?",
+    "output": "Le LLDP est un protocole de decouverte neutre. Chaque equipement (switch, telephone IP, routeur) diffuse regulierement son identite, ses capacites et ses configurations de port sur le reseau local. Cela permet aux administrateurs de cartographier automatiquement la topologie du reseau et aux switchs d'assigner automatiquement le bon VLAN a un telephone VoIP des qu'il est branche.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do some ISPs throttle BitTorrent traffic heavily even if the file being downloaded is legal?",
+    "output": "BitTorrent utilizes hundreds of simultaneous peer-to-peer TCP/UDP connections for a single file download. This rapid, massive creation of connection states aggressively consumes the RAM and processing power of the ISP's local edge routers and CGNAT servers. Throttling BitTorrent is often less about copyright and more about preventing network hardware exhaustion.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يعمل نظام مراقبة حالة الارتباط (BFD) في تسريع اكتشاف أعطال الشبكة؟",
+    "output": "بروتوكولات التوجيه التقليدية مثل BGP قد تستغرق عشرات الثواني أو الدقائق لاكتشاف أن الكابل قد انقطع وتبدأ في البحث عن مسار بديل. بروتوكول BFD (Bidirectional Forwarding Detection) يرسل نبضات تحقق خفيفة جداً بين الموجهات في أجزاء من الألف من الثانية. إذا غابت بضع نبضات، يبلغ النظام بانهيار المسار فوراً لتبديل المسار دون أن يشعر المستخدم بانقطاع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une antenne DAS (Distributed Antenna System) dans les stades et aeroports ?",
+    "output": "Un DAS est un reseau de dizaines de petites antennes cachees a travers un grand batiment, toutes reliees par fibre optique a un hub central. Au lieu d'avoir une seule tour cellulaire geante a l'exterieur qui ne peut pas penetrer le beton ou gerer 50 000 fans, le DAS repartit intelligemment la capacite du reseau pour fournir un signal parfait partout a l'interieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does 'Asymmetric Routing' mean and why does it cause problems with stateful firewalls?",
+    "output": "Asymmetric routing occurs when a data packet takes one path to reach its destination, but the reply packet takes a completely different physical path back to the source. If a stateful firewall is sitting on only one of these paths, it will see the reply packet arriving without ever seeing the initial request, assume it's an attack, and immediately drop it.",
+    "lang": "en"
+  }
+]

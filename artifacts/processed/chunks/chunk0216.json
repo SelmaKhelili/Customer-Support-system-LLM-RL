@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Qu'est-ce que le 'Spooling' dans le contexte des serveurs d'impression ?",
+    "output": "Le spooling (Simultaneous Peripheral Operations On-Line) consiste à envoyer les documents vers une mémoire tampon (le spooler) sur le serveur au lieu de les envoyer directement à l'imprimante. Cela permet à l'ordinateur de se libérer immédiatement pour d'autres tâches.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3-SAE' and why is it better than WPA2-PSK?",
+    "output": "WPA3-SAE (Simultaneous Authentication of Equals) replaces the vulnerable 4-way handshake of WPA2. It provides 'Forward Secrecy,' meaning even if someone cracks your password later, they can't decrypt the traffic they previously recorded from your network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Gateway' وفيمَ يختلف عن الـ 'Bridge'؟",
+    "output": "الـ Bridge يربط شبكتين متشابهتين (مثل شبكتي واي فاي) لجعلهما شبكة واحدة. أما الـ Gateway فهو 'مترجم' يربط شبكتين مختلفتين تماماً في البروتوكولات، مثل ربط شبكتك المحلية بالإنترنت العالمي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment vérifier si mon câble Ethernet est 'Croisé' (Crossover) ou 'Droit' (Straight-through) ?",
+    "output": "Regardez les connecteurs transparents aux deux extrémités : si l'ordre des fils colorés est identique des deux côtés, c'est un câble droit. S'il est différent (fils vert et orange inversés), c'est un câble croisé, autrefois utilisé pour relier deux PC directement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How does 'DHCP Snooping' protect a network?",
+    "output": "It is a security feature on switches that prevents 'Rogue DHCP' servers from assigning fake IP addresses to devices. The switch only allows DHCP responses from 'trusted' ports where the real server is connected, blocking malicious ones that try to redirect your traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm setting up a home office. Should I buy a 'Managed' or 'Unmanaged' switch?",
+    "output": "An Unmanaged switch is 'plug-and-play' with no settings, ideal for simple home use. A Managed switch is better for an office as it allows you to configure VLANs for security, monitor traffic, and prioritize bandwidth (QoS) for important tasks like VoIP calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm setting up a small business. Should I use 'VLANs' (Virtual Local Area Networks)?",
+    "output": "Yes, VLANs are essential for business security. They allow you to segment your network—for example, keeping your accounting data, guest Wi-Fi, and security cameras on separate virtual networks. This prevents a visitor on your guest Wi-Fi from accessing your private company servers even though they are plugged into the same physical switch.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة الـ 'Dual-Stack' في الانتقال من IPv4 إلى IPv6؟",
+    "output": "هي تقنية تتيح لجهاز الشبكة (مثل الراوتر) تشغيل بروتوكولي IPv4 و IPv6 في نفس الوقت. هذا يسمح للأجهزة بالاتصال بالمواقع القديمة والحديثة معاً دون انقطاع، مما يجعل عملية الانتقال تدريجية وسلسة حتى يتم الاستغناء تماماً عن العناوين القديمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne le 'Dynamic DNS' (DDNS) pour accéder à mon NAS à distance ?",
+    "output": "Le DDNS associe un nom de domaine fixe (ex: mon-nas.ddns.net) à votre adresse IP publique qui change souvent. Votre routeur informe automatiquement le service DDNS dès que votre IP change, vous permettant d'accéder à vos fichiers sans avoir à connaître votre nouvelle adresse IP à chaque fois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Port Aggregation' (LACP) and why should I use it for my NAS?",
+    "output": "Port Aggregation (or Link Aggregation) combines two or more Ethernet cables into a single logical connection. This doesn't necessarily double the speed for one user, but it increases the total bandwidth for multiple users and provides 'failover'—if one cable breaks, the connection stays alive on the other.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حماية شبكتي من هجمات 'حجب الخدمة' (DDoS)؟",
+    "output": "لحماية شبكتك المنزلية، ابدأ بتغيير عنوان IP الخاص بك (بإعادة تشغيل الراوتر)، واستخدم خدمات مثل Cloudflare لحماية خوادمك. للشركات، يُفضل استخدام أجهزة متخصصة (Anti-DDoS) أو خدمات سحابية تقوم بتصفية الزيارات الضارة قبل وصولها إلى شبكتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre un 'Firewall' et un 'IDS/IPS' ?",
+    "output": "Un Firewall bloque ou autorise le trafic selon des règles simples (IP, port). Un IDS (Intrusion Detection System) surveille le contenu du trafic pour détecter des signatures de virus ou des comportements suspects, tandis qu'un IPS (Intrusion Prevention System) peut bloquer automatiquement l'attaque détectée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is '802.1X' authentication and why is it used in offices?",
+    "output": "802.1X is a security standard for 'port-based' network access control. Instead of just plugging a cable in and getting access, the device or user must provide credentials (like a username or digital certificate) to a RADIUS server before the switch opens the port for communication.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Gateway' ولماذا لا أستطيع تصفح الإنترنت بدونه؟",
+    "output": "البوابة الافتراضية هي 'المخرج' من شبكتك المحلية إلى العالم الخارجي، وهي عادةً عنوان IP الخاص بالراوتر. بدونها، سيعرف جهازك كيف يتصل بالأجهزة الموجودة معك في نفس الغرفة، لكنه لن يعرف أين يرسل البيانات المتجهة لمواقع مثل جوجل أو يوتيوب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne le 'Roaming' (Itinérance) entre deux bornes Wi-Fi ?",
+    "output": "Le Roaming permet à votre téléphone de passer d'une borne Wi-Fi à une autre sans déconnexion. Avec les protocoles 802.11k/v/r, le réseau aide votre appareil à trouver la meilleure borne suivante et à s'y connecter instantanément (en moins de 50ms), évitant les coupures pendant les appels vidéo.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Poe+' vs 'PoE++' and which one do I need for my PTZ camera?",
+    "output": "Standard PoE (802.3af) provides 15.4W, PoE+ (802.3at) provides 30W, and PoE++ (802.3bt) can provide up to 60W or 90W. For a PTZ (Pan-Tilt-Zoom) camera with heaters and motors, you almost always need PoE+ or PoE++ to ensure it has enough power to move and stay warm.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Anycast' routing and why is it used for global services like DNS?",
+    "output": "Anycast allows multiple servers across the globe to share the same IP address. When a user makes a request, the internet's routing protocol (BGP) sends that request to the 'nearest' available node. This significantly reduces latency, provides automatic failover, and helps mitigate DDoS attacks by localized traffic absorption.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية 'VLAN Trunking' (802.1Q) وكيف تعمل؟",
+    "output": "هي تقنية تسمح بنقل بيانات قادمة من عدة شبكات وهمية (VLANs) عبر سلك فيزيائي واحد بين مفتاحين (Switches). يتم ذلك عن طريق إضافة 'وسم' (Tag) لكل حزمة بيانات يحدد الـ VLAN التي تنتمي إليها، مما يوفر تكلفة الأسلاك ويسهل إدارة الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre le 'Tunnelling' et le 'Chiffrement' dans un VPN ?",
+    "output": "Le tunnelling (comme GRE ou L2TP) est le processus d'encapsulation d'un paquet dans un autre pour le transporter à travers un réseau. Le chiffrement (comme AES) est le processus de codage des données pour les rendre illisibles. Un VPN utilise le tunnelling pour créer le chemin et le chiffrement pour sécuriser le contenu.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Sticky MAC' feature on a network switch?",
+    "output": "Sticky MAC is a port security feature that dynamically learns the MAC address of the connected device and 'sticks' it to the configuration. If a different device is plugged into that port later, the switch will detect the unauthorized MAC address and shut down the port to prevent a security breach.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يعمل بروتوكول 'ARP' (Address Resolution Protocol)؟",
+    "output": "يعمل ARP كمترجم داخل الشبكة؛ فعندما يريد جهازك إرسال بيانات لجهاز آخر يعرف عنوان الـ IP الخاص به فقط، يرسل ARP طلباً لكل الشبكة يسأل: 'من يملك هذا الـ IP؟'. يرد الجهاز المعني بعنوان الـ MAC الخاص به، ليتمكن جهازك من إتمام عملية الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne le 'Load Balancing' par méthode 'Round Robin' ?",
+    "output": "C'est la méthode la plus simple de répartition de charge : le répartiteur envoie la première requête au serveur A, la seconde au serveur B, la troisième au serveur C, et ainsi de soit de suite. Cela fonctionne bien si tous les serveurs ont la même puissance et que les requêtes sont similaires.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Broadcast Storm' and how do I stop it?",
+    "output": "A broadcast storm occurs when a network loop (usually caused by redundant cabling without STP) causes broadcast traffic to multiply exponentially, flooding the network until it crashes. The primary fix is enabling Spanning Tree Protocol (STP), which detects and blocks loops automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'MTU' (Maximum Transmission Unit) وماذا يحدث إذا كان كبيراً جداً؟",
+    "output": "الـ MTU هو أكبر حجم لحزمة بيانات يمكن إرسالها عبر الشبكة (الافتراضي 1500 بايت). إذا كان حجم الحزمة أكبر من الـ MTU المدعوم في أي نقطة في الطريق، سيتم 'تقطيعها' (Fragmentation)، مما يسبب بطئاً في التصفح ومشاكل في الألعاب والأونلاين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'PoE Passthrough' sur un commutateur ?",
+    "output": "Le PoE Passthrough permet à un switch d'être lui-même alimenté par PoE tout en fournissant de l'énergie à d'autres appareils connectés (comme des caméras). C'est idéal pour étendre un réseau dans un endroit sans prise de courant, comme un grenier ou un faux plafond.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'EIGRP' and how does it differ from OSPF?",
+    "output": "EIGRP is a Cisco-proprietary (mostly) routing protocol that combines the features of link-state and distance-vector protocols. Unlike OSPF, which uses 'Cost' based on bandwidth, EIGRP uses a complex formula involving bandwidth, delay, reliability, and load to find the fastest path.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'BGP Hijacking' and why is it dangerous for internet security?",
+    "output": "BGP Hijacking occurs when a malicious actor (or a misconfigured ISP) falsely announces ownership of IP prefixes they do not control. This tricks the internet's routing system into sending traffic meant for a legitimate service (like a bank or social network) to the attacker's servers instead, allowing for massive data interception or service outages.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Gateway' وماذا يحدث إذا قمت بإدخاله بشكل خاطئ؟",
+    "output": "البوابة الافتراضية هي عنوان الراوتر الذي يعمل كجسر بين شبكتك المحلية والإنترنت. إذا قمت بإدخال هذا العنوان بشكل خاطئ في إعدادات جهازك، فستتمكن من التواصل مع الأجهزة داخل منزلك فقط، لكنك لن تستطيع الوصول إلى أي موقع خارجي لأن جهازك لن يعرف 'المخرج' المؤدي للإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre 'Static Routing' et 'Dynamic Routing' ?",
+    "output": "Le routage statique nécessite qu'un administrateur saisisse manuellement les chemins dans la table de routage (idéal pour les petits réseaux stables). Le routage dynamique utilise des protocoles (comme OSPF ou RIP) pour que les routeurs découvrent automatiquement les chemins et s'adaptent en temps réel en cas de panne d'un lien.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Traffic Shaping' and how does it differ from 'Traffic Policing'?",
+    "output": "Traffic Shaping buffers (delays) excess packets to stay within a bandwidth limit, producing a smooth traffic flow. Traffic Policing, however, simply drops or re-marks packets that exceed the limit immediately. Shaping is better for sensitive applications like voice, while policing is often used by ISPs to strictly enforce speed tiers.",
+    "lang": "en"
+  }
+]

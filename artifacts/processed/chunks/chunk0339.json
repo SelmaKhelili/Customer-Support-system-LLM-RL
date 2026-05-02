@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'TWT' (Target Wake Time) in Wi-Fi 6?",
+    "output": "TWT allows the router and your phone to 'negotiate' when the phone should wake up to receive data. This means your phone's Wi-Fi chip stays 'asleep' for longer periods, significantly saving battery life on smartphones and IoT devices like smart doorbells.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة إذا كان 'جارنا' يخترق الواي فاي؟",
+    "output": "افتح قائمة الأجهزة المتصلة (Client List) في المودم. إذا وجدت جهازاً باسم غير معروف أو 'بصمة' (MAC Address) غريبة، قم بحظره فوراً وغير كلمة السر. نصيحة: استخدم تطبيق **Fing** على هاتفك فهو يعطيك تنبيهاً عند دخول جهاز جديد لشبكتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer le mode 'Pont' (Bridge) sur une box Nokia Fiber ?",
+    "output": "C'est souvent bloqué par l'opérateur sur les firmwares standards. Si l'option est visible, allez dans 'WAN Configuration' et changez le mode de 'Route' à 'Bridge'. Attention : cela désactive le Wi-Fi de la box et vous oblige à utiliser votre propre routeur pour gérer l'internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does my router's position affect my Ping?",
+    "output": "Yes! If the signal is weak, your devices have to resend packets (Retransmission), which adds milliseconds to your latency. To get the 'Pro' 20ms ping, you need either a direct Ethernet cable or a strong, interference-free 5GHz Wi-Fi signal. Distance = Lag.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping Spiking' وكيف أعالجه؟",
+    "output": "هو قفز الـ Ping فجأة من 40ms إلى 500ms ثم العودة. سببه غالباً تطبيق في الخلفية بدأ بالتحميل، أو أن شخصاً آخر في المنزل فتح فيديو 4K. الحل هو تفعيل خاصية **Smart Queue Management (SQM)** في الراوتر لتنظيم المرور ومنع هذه القفزات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que les murs en pierre sont pires que le béton pour le Wi-Fi ?",
+    "output": "Oui, les murs en pierre épaisse (maisons traditionnelles) sont les pires ennemis du Wi-Fi. Ils absorbent presque tout le signal. Pour ces maisons, le Wi-Fi 2.4 GHz est plus performant car il a une meilleure pénétration, mais l'idéal reste de poser des bornes Mesh dans chaque pièce.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my 5GHz Wi-Fi only have 2 bars while 2.4GHz has 4?",
+    "output": "High-frequency waves (5GHz) lose energy much faster when hitting obstacles like walls or furniture. 2.4GHz waves are 'longer' and can bend around objects more easily. It's normal to have less 'bars' on 5GHz, but those 2 bars might still be 5 times faster than the 4 bars of 2.4GHz.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط 'رسيفر' القنوات بالإنترنت عبر الـ USB؟",
+    "output": "نعم، إذا كان الرسيفر يدعم ذلك، يمكنك استخدام 'مفتاح واي فاي' (Wi-Fi Dongle) عبر الـ USB. لكن تأكد أن المفتاح متوافق مع نوع الرسيفر (غالباً يستخدمون رقاقة RT5370 أو MT7601). الكابل يبقى دائماً أضمن لمشاهدة بدون تقطيع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment cacher son adresse IP avec un routeur ?",
+    "output": "Le routeur lui-même ne peut pas cacher votre IP publique (fournie par l'ISP), sauf si vous y installez un **Client VPN** (NordVPN, ExpressVPN, etc.). Une fois configuré, tous les appareils connectés au routeur navigueront avec l'IP du serveur VPN choisi. Pratique pour la vie privée !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'BSS Coloring' in Wi-Fi 6?",
+    "output": "In an apartment building, multiple routers use the same channel. BSS Coloring adds a 'color tag' to your data. Your devices will ignore data with a 'different color' from neighboring routers, reducing interference and waiting times in crowded areas. It’s digital 'selective hearing.'",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تفتح بعض المواقع البنكية عند تشغيل الـ VPN؟",
+    "output": "المواقع البنكية والخدمات الحكومية تملك أنظمة حماية تكتشف الـ VPN وتعتبره 'نشاطاً مشبوهاً' (لتفادي الاحتيال). هم يريدون التأكد أنك تتصل من بلدك الأصلي. للوصول لهذه المواقع، يجب إطفاء الـ VPN أو استخدام خاصية 'Split Tunneling' لاستثنائها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon PC reste sur le 2.4 GHz alors que je suis à côté de la box ?",
+    "output": "C'est souvent dû à une mauvaise gestion du 'Band Steering'. Votre PC choisit le signal qu'il a capté en premier. Pour forcer le 5 GHz, allez dans les propriétés de votre carte Wi-Fi (Gestionnaire de périphériques) et réglez 'Preferred Band' sur '5Ghz Band'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Heatmap' for Wi-Fi?",
+    "output": "A Wi-Fi heatmap is a visual map of your home showing where the signal is strong (red/orange) and where it is weak (blue). You can create one using apps like **NetSpot**. It helps you find the perfect spot for your router or Mesh nodes without guessing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل كابل الألياف البصرية ينقل الكهرباء؟",
+    "output": "لا، الألياف البصرية تنقل 'الضوء' فقط وهي مصنوعة من الزجاج أو البلاستيك. هذا يعني أنها لا تتأثر بالبرق ولا تسبب صعقات كهربائية. ومع ذلك، لا تنظر أبداً داخل الكابل بالعين المجردة؛ لأن أشعة الليزر غير المرئية قد تسبب ضرراً دائماً لشبكية العين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment augmenter la vitesse d'envoi (Upload) pour mes vidéos TikTok ?",
+    "output": "L'upload est bridé par votre abonnement. La seule astuce technique est d'utiliser un câble Ethernet au lieu du Wi-Fi pour éviter les pertes de paquets, ou de uploader pendant la nuit (entre 2h et 7h du matin) quand le réseau international est moins chargé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double-Tagged VLAN' (QinQ)?",
+    "output": "It’s an advanced networking technique used by ISPs to carry multiple customer VLANs over a single service VLAN. As a home user, you'll likely never see this, but it’s how Algeria Telecom manages thousands of Fiber customers on the same physical infrastructure in 2026.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا كانت سرعة الإنترنت في 'Speedtest' عالية لكن التصفح بطيء؟",
+    "output": "هذه مشكلة **DNS**. الـ Speedtest يتصل بسيرفر محلي مباشر، بينما التصفح يحتاج لترجمة العناوين. جرب تغيير الـ DNS في جهازك إلى **8.8.8.8** أو **1.1.1.1**. ستلاحظ أن المواقع أصبحت تفتح بلمح البصر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce dangereux d'avoir 10 réseaux Wi-Fi voisins dans son immeuble ?",
+    "output": "Pour la santé, non (ondes non-ionisantes). Pour votre connexion, OUI ! C'est la saturation. Dans ce cas, évitez le canal 'Auto'. Utilisez une application pour voir quel canal est le moins utilisé et fixez votre routeur dessus. En 2026, privilégiez le 5 GHz qui offre plus de 'place'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix the 'Wi-Fi doesn't have a valid IP configuration' error?",
+    "output": "Your computer and the router aren't talking properly. 1. Restart both. 2. If that fails, open CMD as admin and type `netsh winsock reset` then restart. This resets the 'plumbing' of your Windows network and usually fixes the communication gap.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المودم 'SN' و 'Password' عند الإعداد لأول مرة؟",
+    "output": "في شبكات الألياف (FTTH)، الـ **SN** (رقم التسلسل) هو بمثابة هوية المودم على الشبكة. السنترال لا يسمح لأي مودم بالاتصال إلا إذا كان مسجلاً لديهم. هذا الرقم تجده ملصقاً خلف الجهاز، وهو ضروري لربط خطك بالخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma télé connectée rame alors que j'ai 50 Mbps ?",
+    "output": "Les Smart TV ont souvent des cartes Wi-Fi de très mauvaise qualité. Si elle est placée derrière un mur ou dans un meuble fermé, elle capte mal. Solution : utilisez un **câble Ethernet** ou un **boîtier Android TV** plus puissant (type Mi Box ou Nvidia Shield) qui a un meilleur Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Mesh Backhaul'?",
+    "output": "It’s the 'private road' Mesh nodes use to talk to each other. A **Wired Backhaul** (connecting nodes via Ethernet) is the gold standard for 2026, as it gives you 100% of the speed at every node. A wireless backhaul is easier to set up but loses about 20-30% of speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام 'تطبيقات تسريع الإنترنت'؟",
+    "output": "بكل صراحة: **لا توجد تطبيقات تزيد سرعة الإنترنت** السلكية أو اللاسلكية. أغلب هذه التطبيقات هي مجرد إعلانات أو تقوم بمسح 'الكاش' فقط. السرعة يحددها اشتراكك وجودة أجهزتك. لا تحمل تطبيقات مشبوهة قد تتجسس على بياناتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon routeur est trop vieux ?",
+    "output": "Si votre routeur ne supporte que la norme **802.11n (Wi-Fi 4)**, il est officiellement une pièce de musée en 2026. Il va brider votre fibre à 50 Mbps. Pour profiter des offres modernes (100M, 300M+), il vous faut au minimum un routeur **Wi-Fi 5 (AC)** ou idéalement **Wi-Fi 6 (AX)**.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'mDNS' and why is it useful?",
+    "output": "Multicast DNS allows devices on your network (like a printer or a MacBook) to find each other without a central server. It’s what makes 'AirPrint' and 'Chromecast' work seamlessly. If your router has a setting to disable 'Multicast,' don't touch it, or your smart home will break.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'WiFi Scheduling'؟",
+    "output": "تسمح لك ببرمجة المودم ليطفئ الواي فاي تلقائياً في ساعات معينة (مثلاً من منتصف الليل حتى 6 صباحاً). هي مفيدة لتقليل الإشعاع أثناء النوم، توفير الطاقة، وضمان عدم سهر الأطفال على الإنترنت دون علمك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi l'IPTV coupe pendant les matchs importants ?",
+    "output": "Ce n'est pas forcément votre internet. Les serveurs IPTV sont saturés par des milliers de connexions simultanées. Si vous avez la fibre et que YouTube 4K marche bien mais pas le match, le problème vient du fournisseur IPTV. En 2026, privilégiez les serveurs avec 'load balancing'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is '4x4 MIMO'?",
+    "output": "It means the device has 4 antennas to transmit and 4 to receive data simultaneously. A 4x4 router is much better at handling multiple devices than a standard 2x2 router. Think of it as having 4 lanes on a highway instead of 2; it reduces traffic jams during heavy use.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ VPN يمنع اتصالات الجزائر من رؤية المواقع التي أزورها؟",
+    "output": "نعم، الـ VPN ينشئ 'نفقاً مشفراً'. مزود الخدمة يرى أنك متصل بسيرفر VPN فقط، لكنه لا يستطيع رؤية ما تفعله بداخله (المواقع، الفيديوهات، أو الرسائل). ومع ذلك، شركة الـ VPN نفسها تستطيع رؤية ذلك، لذا اختر شركة موثوقة لا تحفظ السجلات (No-logs).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment éviter que mon câble fibre ne se casse au niveau de la prise ?",
+    "output": "Utilisez un 'protège-câble' ou assurez-vous que le câble fait une boucle large avant d'entrer dans la prise. Ne poussez jamais un meuble contre la prise murale de la fibre. En 2026, les nouveaux boîtiers d'Algérie Télécom sont plus robustes, mais le verre reste fragile.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا لا يعمل مفتاح الـ 4G في 'منفذ USB' للسيارة؟",
+    "output": "منافذ USB في السيارات مخصصة لنقل البيانات أو شحن ضعيف. مفتاح الـ 4G يحتاج طاقة مستقرة (5V/1A). ننصح باستخدام شاحن سيارة أصلي يوضع في منفذ 'الولاعة' لضمان عمل المفتاح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment résilier mon abonnement sans me déplacer en agence ?",
+    "output": "La résiliation contractuelle nécessite normalement une signature physique. Cependant, vous pouvez envoyer une lettre recommandée avec accusé de réception à notre siège social pour initier la procédure légale de fermeture de ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I share my fiber internet with my neighbor using a long cable?",
+    "output": "Technically yes, but it violates our Terms of Service. Sharing your connection outside your household can lead to service suspension and reduces your security, as your neighbor will be on your private local network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة التعليم' (Education Pack) للطلاب.",
+    "output": "هذه الباقة توفر وصولاً مجانياً أو مخفضاً للمنصات التعليمية الرسمية. يمكنك تفعيلها عبر تطبيقنا باستخدام بريدك الإلكتروني الجامعي أو بتقديم شهادة مدرسية في أقرب وكالة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma propre passerelle VoIP avec mon compte fibre ?",
+    "output": "Officiellement, nous ne fournissons que le support pour le port TEL du modem. L'utilisation d'une passerelle tierce nécessite les identifiants SIP que nous ne communiquons pas pour des raisons de sécurité réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check my 'Reward Points' and how to spend them?",
+    "output": "Dial *555# to check your points balance. You can redeem them for data bundles, extra minutes, or SMS packages. The more you spend on recharges, the more points you accumulate automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لمبة 'LOS' حمراء في علبة الألياف البصرية؟",
+    "output": "اللون الأحمر في LOS يعني انقطاع الإشارة تماماً. تأكد من أن كابل الألياف الأصفر الصغير غير مثني أو مقطوع. إذا كان سليماً، فهذا يعني وجود عطل في الكابل الخارجي؛ يرجى الاتصال بالدعم الفني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment changer la langue de l'application mobile ?",
+    "output": "Allez dans l'onglet 'Paramètres' (icône engrenage) en haut à droite, puis sélectionnez 'Langue'. Vous pouvez choisir entre l'Arabe, le Français et l'Anglais. L'application redémarrera pour appliquer le changement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I connect my smart fridge to the 5GHz Wi-Fi band?",
+    "output": "Most smart appliances only support 2.4GHz because they don't need high speed and 2.4GHz has better range. Check your fridge manual; if it doesn't see the 5GHz network, use the 2.4GHz one instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية استرجاع 'كلمة مرور الواي فاي' الافتراضية.",
+    "output": "كلمة المرور الافتراضية موجودة دائماً على ملصق خلف أو تحت المودم بجانب عبارة 'WLAN Key' أو 'Password'. إذا قمت بتغييرها ونسيتها، ستحتاج لعمل 'إعادة ضبط مصنع' للمودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je payer ma facture en plusieurs fois (échelonnement) ?",
+    "output": "L'échelonnement est possible uniquement pour les factures de régularisation importantes ou cas exceptionnels. Vous devez faire une demande motivée auprès du chef d'agence de votre secteur pour validation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I disable 'Call Waiting' if I find the beep annoying?",
+    "output": "To disable Call Waiting, dial #43#. You will no longer hear the beep during calls, and second callers will receive a busy signal. To enable it again later, simply dial *43#.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يفتح 'جوجل بلاي' (Play Store) عند استخدام بيانات الهاتف؟",
+    "output": "تأكد من إعدادات المتجر: اذهب إلى 'الإعدادات' > 'تفضيلات الشبكة' > 'تفضيل تنزيل التطبيقات' واختر 'عبر أي شبكة'. قد يكون مضبوطاً على 'عبر Wi-Fi فقط'.",
+    "ar": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon téléphone est compatible avec la 5G ?",
+    "output": "Vérifiez dans Paramètres > Connexions > Réseaux Mobiles > Mode Réseau. Si '5G' apparaît dans la liste, votre téléphone est compatible. Assurez-vous aussi d'avoir une puce USIM et d'être en zone de couverture.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I request an 'Itemized Bill' for a pre-paid SIM card?",
+    "output": "Itemized bills are typically for post-paid contracts. For pre-paid SIMs, you can view your last 5 transactions (calls/data) via the mobile app, but a full printed history is not officially provided for privacy reasons.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خاصية حظر الرسائل' المزعجة.",
+    "output": "معظم الهواتف تتيح حظر الرسائل من داخل تطبيق الرسائل (اختر الرسالة > حظر). لمنع رسائل الخدمات الإخبارية، أرسل كلمة 'STOP' إلى الرقم الذي يرسل لك تلك الرسائل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher mon modem sur une 'Power Bank' en cas de coupure d'électricité ?",
+    "output": "Oui, si vous utilisez un câble adaptateur 'USB to DC 12V'. Assurez-vous que votre Power Bank peut délivrer assez d'ampères. Cela vous permettra de garder le Wi-Fi actif même sans courant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I clear my 'Customer Account' history from the app?",
+    "output": "For security and legal reasons, transaction and billing history cannot be deleted. However, logging out and clearing the app cache will remove local data from your phone's memory.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'غير مسجل على الشبكة' عند محاولة الاتصال؟",
+    "output": "هذا يعني أن الهاتف لا يتعرف على الشريحة أو الشبكة. جرب 'إعادة تشغيل' الهاتف أو تفعيل 'وضع الطيران' ثم إلغاؤه. إذا استمرت المشكلة، قد تحتاج لتحديث إعدادات الشبكة يدوياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM a été clonée ?",
+    "output": "Un clonage est très rare avec les puces USIM modernes. Si votre téléphone perd le signal alors que quelqu'un d'autre reçoit vos appels, contactez-nous immédiatement pour bloquer la ligne et vérifier l'activité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port Forwarding' with a 4G router for my CCTV cameras?",
+    "output": "Port Forwarding on 4G is difficult because of CGNAT (Shared IPs). We recommend using 'Cloud P2P' settings on your cameras or a VPN, as these do not require a public IP or port opening.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الإنترنت' عبر تطبيق 'بريدي موب'.",
+    "output": "في تطبيق بريدي موب، اختر 'Paiement' > 'Recharge Mobile'. أدخل الرقم والمبلغ. بعد وصول الرصيد لهاتفك، اطلب الكود *444# لتفعيل الباقة التي تريدها برصيدك الجديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le nom du réseau Wi-Fi sans toucher au mot de passe ?",
+    "output": "Absolument. Dans l'interface 192.168.1.1, changez uniquement le champ 'SSID Name'. Le mot de passe (Pre-shared Key) restera le même, mais vos appareils devront se reconnecter au nouveau nom.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I report an 'Unauthorized Access' to my router settings?",
+    "output": "Perform a 'Factory Reset' immediately to regain control. Then, set a complex admin password and a strong Wi-Fi password (WPA2). Also, disable 'Remote Management' in the security settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الواي فاي' في هاتفي القديم رغم أنه يعمل في الأجهزة الأخرى؟",
+    "output": "قد يكون هاتفك القديم لا يدعم تردد 5GHz أو لا يدعم نظام التشفير WPA3. جرب تفعيل تردد 2.4GHz في المودم وتغيير نظام التشفير إلى WPA2-AES لضمان التوافق مع الأجهزة القديمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment résilier mon assurance mobile prise avec le contrat ?",
+    "output": "L'assurance mobile est gérée par un partenaire tiers. Vous devez envoyer une demande de résiliation directement à l'assureur mentionné sur votre contrat, généralement après une période minimale d'un an.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use a 'Wi-Fi Extender' with your Fiber modem?",
+    "output": "Yes, any standard Wi-Fi Extender or Mesh system is compatible. For the best performance, we recommend connecting the extender to the modem via an Ethernet cable (Access Point mode).",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خدمة الـ 4G' في شريحتي القديمة.",
+    "output": "إذا كانت شريحتك قديمة جداً، ستحتاج لاستبدالها بشريحة USIM من الوكالة (تحتفظ بنفس الرقم). إذا كانت حديثة، أرسل كلمة '4G' في رسالة نصية إلى الرقم 600 لتفعيل الخدمة مجاناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser mon modem 4G comme un simple répétiteur Wi-Fi ?",
+    "output": "Certains modèles le permettent via le mode 'WISP' ou 'Wi-Fi Extender' dans les paramètres réseau. Cela permet au modem de capter un autre signal Wi-Fi et de le rediffuser sans utiliser la carte SIM.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I change the 'DNS' on my iPhone for faster browsing?",
+    "output": "Go to Settings > Wi-Fi. Tap the 'i' icon next to your network. Scroll down to 'Configure DNS', set it to 'Manual', and add 8.8.8.8 or 1.1.1.1. This can bypass slow provider DNS servers.",
+    "lang": "en"
+  }
+]

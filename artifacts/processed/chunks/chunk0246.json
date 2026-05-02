@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I enable 'IPv6 Passthrough' on my router?",
+    "output": "Under the IPv6 WAN settings, select 'Passthrough' as the connection type. This allows your local devices to get global IPv6 addresses directly from our network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon câble Ethernet est un 'Cat5' ou 'Cat6' ?",
+    "output": "L'information est généralement imprimée en petits caractères sur la gaine du câble. Le Cat6 est recommandé pour les connexions dépassant 100 Mbps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'قفل الشاشة' في تطبيق التلفزيون للأطفال.",
+    "output": "أثناء عرض الفيديو، اضغط على أيقونة 'القفل' في الزاوية. سيؤدي هذا لتعطيل جميع الأزرار ومنع الطفل من الخروج من الفيلم أو تغيير القناة بالخطأ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Multi-SIM' to have one SIM for data and one for calls with the same number?",
+    "output": "Yes. Our Multi-SIM service gives you a second SIM that shares your data plan. Both SIMs can receive calls, but only the primary one can send SMS.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer la 'DNS' directement sur mon iPhone ?",
+    "output": "Oui. Allez dans Réglages > Wi-Fi > Cliquez sur le 'i' à côté de votre réseau > Configurer le DNS > Manuel. Ajoutez par exemple 1.1.1.1 pour plus de rapidité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يتم فصل الإنترنت عند نزول المطر الغزير؟",
+    "output": "في خطوط الـ ADSL، قد تتسرب المياه إلى علب التوزيع الخارجية وتسبب 'تماس كهربائي' يضعف الإشارة. ننصح بالتبديل للألياف البصرية (Fiber) لأنها لا تتأثر بالماء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check if my router is vulnerable to the 'WPS PIN' attack?",
+    "output": "If your router has a 'WPS' button and the feature is 'Enabled' in settings without a 'Lockout' policy after failed attempts, it is likely vulnerable. Disable WPS to be safe.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma consommation 'Upload' est décomptée de mon forfait ?",
+    "output": "Oui, tout trafic (envoi et réception) est décompté de votre volume data global, sauf pour les offres Fibre Illimitées où seul le débit est limité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'وضع الطيران' لتقليل استهلاك البطارية دون إغلاق الهاتف.",
+    "output": "اسحب قائمة الاختصارات واضغط على أيقونة الطائرة. سيؤدي هذا لإيقاف جميع الترددات اللاسلكية، مما يوفر البطارية بشكل كبير أثناء عدم حاجتك للاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use a 'VPN' to access my home files while I am at work?",
+    "output": "Yes, if your router supports 'VPN Server' mode. Set it up using OpenVPN, and you can securely connect to your home network from anywhere as if you were there.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment résilier une option que j'ai activée par erreur sur ma TV ?",
+    "output": "Allez dans le menu 'Mon Compte' sur votre décodeur TV, rubrique 'Mes Achats'. Vous avez 24h pour annuler une option si aucun contenu n'a été visionné.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الإنترنت المشترك' (Hotspot) من هاتفي لجهازي اللوحي؟",
+    "output": "تأكد من تفعيل 'نقطة اتصال الهواتف المحمولة'. أيضاً، بعض الباقات تمنع مشاركة الإنترنت (Tethering). تحقق من شروط باقتك أو جرب إعادة ضبط إعدادات الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable '2FA' (Two-Factor Authentication) for my telecom account?",
+    "output": "Go to Account Settings > Security. Enable 'Two-Step Verification'. You can choose to receive a code via SMS or use an Authenticator app for every login.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Splitter' HDMI pour enregistrer mes programmes TV sur PC ?",
+    "output": "La plupart de nos contenus sont protégés par 'HDCP'. Un splitter standard pourrait ne pas fonctionner ou afficher un écran noir pour protéger les droits d'auteur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الرد التلقائي' برسالة نصية عند رفض المكالمة.",
+    "output": "من إعدادات الاتصال > الردود السريعة. يمكنك كتابة رسائل مثل 'أنا في اجتماع، سأكلمك لاحقاً'. ستظهر هذه الخيارات لك عند سحب زر الرد للأعلى أثناء الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I request a 'Physical SIM' if I accidentally deleted my eSIM profile?",
+    "output": "Yes, but it counts as a SIM replacement. Visit any branch to get a new physical SIM or a new eSIM QR code. A small replacement fee will apply.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est en mode 'Routeur' ou 'Pont' (Bridge) ?",
+    "output": "Si vous avez accès au Wi-Fi et aux réglages DHCP, il est en mode Routeur. S'il ne fait que transmettre le signal à un autre appareil, il est probablement en mode Pont.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'رقم غير صحيح' عند محاولة تعبئة الرصيد؟",
+    "output": "تأكد من إدخال الـ 10 أرقام الخاصة بالرقم الهاتفي بشكل صحيح. إذا كنت تستخدم بطاقة تعبئة، فتأكد من أن الكود المكون من 14 أو 16 رقماً لم يستعمل من قبل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I setup 'Parental Controls' on a specific device by its MAC address?",
+    "output": "In the router's 'Access Control' or 'Parental' section, add a new rule. Select the device from the list (MAC address), and define the blocked websites or allowed times.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer mon numéro de téléphone tout en gardant ma carte SIM ?",
+    "output": "Non, un changement de numéro nécessite techniquement la reprogrammation d'une nouvelle carte SIM. Vous devrez récupérer une nouvelle puce en agence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'البحث الآمن' في جوجل عبر شبكتي المنزلية.",
+    "output": "يمكنك تفعيل ذلك عبر إعدادات 'جوجل' لكل جهاز، أو فرضها على الشبكة بالكامل باستخدام DNS يحظر المحتوى غير اللائق مثل 'FamilyShield' من OpenDNS.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Port 80' for my personal website hosted at home?",
+    "output": "Most residential connections block Port 80 to prevent running unauthorized web servers. We recommend using a non-standard port like 8080 or upgrading to a Business plan.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma connexion est saturée par des téléchargements en arrière-plan ?",
+    "output": "Éteignez tous les appareils sauf un. Si les voyants du modem clignotent toujours rapidement, un appareil resté allumé (comme une console ou un PC) télécharge probablement une mise à jour.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الواي فاي' في الغرفة البعيدة رغم أن المنزل صغير؟",
+    "output": "قد يكون السبب وجود 'مرايا كبيرة' أو 'جدران خرسانية سميكة' تعكس الإشارة. حاول وضع المودم في مكان مرتفع ومفتوح في وسط المنزل لتحسين التوزيع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل ميزة 'تنبيه المكالمات الفائتة' عندما يكون هاتفي خارج التغطية؟",
+    "output": "قم بطلب الكود *21*550# لتفعيل الخدمة مجاناً. ستصلك رسالة نصية قصيرة (SMS) تعلمك برقم المتصل ووقت المحاولة فور عودة هاتفك للشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I’m getting a '403 Forbidden' error on certain websites only when connected to my home Wi-Fi.",
+    "output": "This usually happens if your IP address is flagged by a firewall or if there is a DNS mismatch. Try flushing your DNS cache or changing your router's DNS to 1.1.1.1. If it persists, your dynamic IP might be blacklisted; restart the modem to pull a new one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la différence entre le code PUK et le code PUK2 ?",
+    "output": "Le PUK débloque votre carte SIM après 3 codes PIN erronés. Le PUK2 est utilisé pour débloquer des fonctions avancées comme les 'Numéros autorisés' (FDN). Les deux sont disponibles sur votre espace client ou le support de la puce.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا تظهر شبكة الـ 5GHz في قائمة البحث على لابتوب العمل القديم؟",
+    "output": "الأجهزة القديمة تحتوي على بطاقات شبكة تدعم تردد 2.4GHz فقط. للاتصال بـ 5GHz، يمكنك شراء 'USB Wi-Fi Adapter' يدعم تقنية AC أو AX لترقية جهازك دون فتحه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I set up a 'Timed Access' rule to disable internet for my kid's tablet at 9 PM?",
+    "output": "Login to your router, go to 'Access Control' or 'Parental Controls'. Find the tablet's MAC address, and create a schedule to 'Deny' access from 21:00 to 07:00 daily.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux demander un remboursement si mon débit est inférieur à ce que je paie ?",
+    "output": "Si le débit constaté est inférieur au 'Débit Minimum Garanti' de votre contrat pendant plus de 48h, vous pouvez ouvrir un ticket technique. Si nous ne pouvons pas réparer, une remise sur facture sera appliquée.",
+    "lang": "fr"
+  }
+]

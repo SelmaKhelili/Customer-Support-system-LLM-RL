@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Quand vais-je récupérer mon dépôt de garantie pour le décodeur ?",
+    "output": "Le dépôt de garantie de 49€ vous sera remboursé par virement bancaire dans un délai maximum de 10 jours suivant la réception de votre matériel en bon état dans nos entrepôts.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je ne peux pas payer ma facture de 150€ d'un coup.",
+    "output": "Je comprends. Nous pouvons mettre en place un échéancier de paiement. Je vous propose de régler 50€ aujourd'hui, puis deux mensualités de 50€ les mois suivants, sans couper votre ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon prélèvement a été rejeté par ma banque.",
+    "output": "En cas de rejet, le prélèvement n'est pas représenté. Vous devez régler votre facture manuellement par carte bancaire depuis votre espace client pour éviter une suspension de ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Où est ma prime de parrainage de 50€ ?",
+    "output": "La prime de parrainage est validée uniquement lorsque votre filleul a payé sa deuxième facture. Dès que ce sera le cas, la remise de 50€ sera appliquée sur votre compte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Où trouver ma facture avec la TVA apparente pour ma comptabilité ?",
+    "output": "Toutes vos factures détaillées avec le montant de la TVA et notre numéro de TVA intracommunautaire sont téléchargeables au format PDF dans la rubrique 'Mes Factures' de l'espace client.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux transférer mon eSIM sur mon nouvel iPhone.",
+    "output": "C'est très simple. Lors de la configuration de votre nouvel iPhone, choisissez 'Transférer le forfait cellulaire depuis un autre iPhone' en gardant les deux appareils à proximité avec le Bluetooth activé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Les appels Wi-Fi ont disparu de mes réglages.",
+    "output": "Vérifiez si une mise à jour opérateur est en attente dans Réglages > Général > Informations. Si c'est à jour, redémarrez votre téléphone pour forcer la réapparition de l'option Appels Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma messagerie vocale visuelle ne télécharge plus les messages.",
+    "output": "Cela arrive parfois si vous désactivez la 4G. La messagerie visuelle a besoin des données mobiles pour télécharger les fichiers audio. Vérifiez que vos données cellulaires sont bien activées.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon téléphone me demande une mise à jour des réglages de l'opérateur.",
+    "output": "Il est important d'accepter cette mise à jour. Elle permet d'optimiser votre connexion au réseau, d'améliorer la qualité des appels et d'activer de nouvelles fonctionnalités comme la 5G.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je reçois des SMS publicitaires facturés !",
+    "output": "Il s'agit de services 'SMS+ surtaxés'. Je viens de bloquer ces abonnements depuis votre dossier. Pour stopper ceux en cours, répondez 'STOP' au numéro court qui vous envoie ces messages.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai acheté un téléphone d'occasion mais il est bloqué iCloud.",
+    "output": "Si le téléphone est bloqué par le compte iCloud (Verrouillage d'activation), seul l'ancien propriétaire peut le débloquer avec son mot de passe Apple. Nous ne pouvons malheureusement pas forcer ce déblocage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon téléphone indique que la carte SIM est invalide.",
+    "output": "Si le message persiste après un redémarrage et un nettoyage de la puce, la carte SIM est probablement défectueuse. Je vous commande immédiatement une nouvelle SIM de remplacement gratuite.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je ne capte que le réseau Edge (E) au lieu de la 4G.",
+    "output": "Cela peut être dû à une panne locale ou à un problème de configuration. Allez dans vos paramètres réseau, passez en mode 3G uniquement, puis repassez en 4G/LTE pour forcer la reconnexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le partage de connexion avec mon PC est extrêmement lent.",
+    "output": "Assurez-vous que le PC ne télécharge pas de grosses mises à jour Windows en arrière-plan. Sur votre téléphone, vérifiez également que vous n'avez pas dépassé le fair-use (enveloppe data) de votre forfait.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment savoir si j'utilise la VoLTE ?",
+    "output": "La VoLTE (Appels 4G) est active si le logo '4G' reste affiché sur l'écran pendant que vous passez un appel téléphonique. Si l'écran affiche '3G' ou 'H', la VoLTE n'est pas active.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai besoin d'une adresse IP fixe pour mon serveur NAS.",
+    "output": "L'attribution d'une IP fixe est incluse dans votre offre Fibre. Vous pouvez l'activer directement depuis votre Espace Client. La box redémarrera et l'IP deviendra statique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment créer un réseau Wi-Fi pour mes invités ?",
+    "output": "Connectez-vous à l'interface de votre box. Allez dans l'onglet 'Wi-Fi' puis 'Wi-Fi Invité'. Vous pourrez y créer un réseau secondaire avec un mot de passe simple, isolé de vos données personnelles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je souhaite utiliser mon propre routeur Wi-Fi Orbi.",
+    "output": "Il faut activer le 'Mode Bridge' de votre box pour désactiver son rôle de routeur. Branchez ensuite votre routeur Orbi sur le port LAN 1. Votre routeur s'occupera alors de tout le réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je dois ouvrir les ports pour jouer sur PS5.",
+    "output": "Dans l'interface de la box (rubrique Réseau > NAT/PAT), créez une règle pour rediriger les ports TCP 80, 443, 3478-3480 vers l'adresse IP locale de votre PlayStation 5.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai des montées de ping insupportables en jouant en ligne.",
+    "output": "Les variations de latence sont souvent causées par le Wi-Fi. Branchez votre console directement avec un câble Ethernet RJ45 Catégorie 6. Si le problème persiste, nous vérifierons l'alignement optique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le technicien n'est jamais venu pour installer la fibre.",
+    "output": "Je suis navré pour ce désagrément, le technicien a eu un accident sur la route. Je reprogramme l'intervention en priorité absolue pour demain matin et j'ajoute un mois offert sur votre compte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Des travaux dans la rue ont arraché le câble fibre.",
+    "output": "C'est un arrachement voie publique. Je déclenche immédiatement un ticket incident. Nos équipes d'intervention extérieure interviendront sous 48h pour ressouder le câble sur le poteau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le voyant PON de ma box est allumé en rouge fixe.",
+    "output": "Un voyant PON rouge indique une coupure du signal optique. Vérifiez que la jarretière optique (câble fin) est bien enfoncée dans la prise murale et dans la box. Si c'est le cas, la ligne est coupée au boîtier d'étage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon répéteur Wi-Fi est complètement désynchronisé.",
+    "output": "Rapprochez-le de la box, branchez-le et appuyez sur le bouton WPS de la box, puis sur celui du répéteur. Attendez que les voyants deviennent verts fixes avant de le replacer à sa position idéale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai oublié le mot de passe admin de l'interface box.",
+    "output": "Pour retrouver l'accès, vous devez faire une réinitialisation d'usine de la box en appuyant avec un trombone dans le trou 'Reset' à l'arrière pendant 10 secondes. Le mot de passe par défaut fonctionnera à nouveau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment désactiver l'audiodescription sur le film ?",
+    "output": "Appuyez sur la touche 'Menu' de la télécommande, allez dans 'Langues et Sous-titres' et changez la piste audio de 'Français (Audiodescription)' à 'Français (Standard)'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je n'ai pas la bonne chaîne régionale pour France 3.",
+    "output": "Allez sur la chaîne 300, c'est la mosaïque régionale. Sélectionnez votre région avec les flèches, appuyez sur OK, puis confirmez que vous souhaitez la définir comme votre chaîne France 3 par défaut.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je ne peux plus mettre la télévision en pause.",
+    "output": "Le contrôle du direct nécessite une carte SD insérée à l'arrière du décodeur. Si elle est bien présente, elle est peut-être corrompue. Allez dans les réglages pour la formater.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma chienne a complètement mâchouillé la télécommande.",
+    "output": "Ne vous inquiétez pas, ça arrive souvent ! Je vous envoie une nouvelle télécommande de remplacement par voie postale, vous la recevrez d'ici 3 jours ouvrés. C'est gratuit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "On me facture Amazon Prime alors que je ne l'ai pas demandé.",
+    "output": "L'abonnement a dû être souscrit depuis l'interface de la télévision. Je résilie l'option immédiatement et je vous rembourse la mensualité de 6,99€. Je vais également activer un code d'achat.",
+    "lang": "fr"
+  }
+]

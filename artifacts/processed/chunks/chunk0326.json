@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je utiliser un transformateur de 1.5A sur une box qui demande 2A ?",
+    "output": "C'est risqué. La box pourra s'allumer, mais elle risque de planter ou de redémarrer dès que vous solliciterez le Wi-Fi (qui consomme plus). Un manque d'ampérage peut aussi faire surchauffer le transformateur et créer un court-circuit. Respectez toujours l'ampérage égal ou supérieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cellular Fallback' in modern home routers?",
+    "output": "It's a feature where you plug a 4G/5G USB dongle into your router. If your Fiber line is cut (e.g., street works), the router automatically switches to 4G data so you stay online. Once Fiber is back, it switches back to save your mobile data. Total peace of mind.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة 'عمر' المودم الخاص بي؟",
+    "output": "يمكنك تخمينه من خلال رقم 'Serial Number' أو نسخة 'Firmware'. المودمات التي تم توزيعها في 2026 تدعم Wi-Fi 6 وتأتي بتصميم رأسي غالباً. إذا كان مودمك قديماً ومسطحاً ويسخن كثيراً، فربما حان الوقت لطلب تحديث من الوكالة التجارية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon débit est divisé par deux dès que je m'éloigne de 5 mètres ?",
+    "output": "C'est le propre du Wi-Fi 5GHz. Il est ultra-rapide mais perd de sa force très vite à travers les obstacles. Pour garder 100% de votre débit fibre, il n'y a pas de secret : il faut être dans la même pièce que la box ou installer un système Mesh.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update the 'Trust Certificates' on my Smart TV?",
+    "output": "Smart TVs often fail to connect to YouTube because their internal 'clock' or 'certificates' are old. Go to Settings > System > Date & Time and set it to 'Automatic'. If it's still failing, check for a Firmware Update in the TV's 'About' menu.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'بينغ' 40ms يعتبر جيداً للاعب في الجزائر؟",
+    "output": "نعم، يعتبر 'ممتازاً'. نظراً للموقع الجغرافي للجزائر، فإن الوصول لسيرفرات أوروبا في 40ms هو أفضل ما يمكنك الحصول عليه. اللاعبون المحترفون يستخدمون الألياف البصرية وكابل إيثرنت للوصول لهذه النتيجة الثابتة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer les publicités au niveau du routeur ?",
+    "output": "Changez vos serveurs DNS pour ceux d'**AdGuard DNS** (94.140.14.14). Cela bloquera une grande partie des pubs sur tous les appareils de la maison (télés, téléphones, tablettes) sans installer d'application sur chaque appareil. Magique, non ?",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the best way to clean a dusty router?",
+    "output": "Use a can of compressed air to blow out the dust from the vents. Dust causes overheating, which leads to slow speeds. Never use a wet cloth on the vents! A clean router in 2026 lasts longer and performs 20% better than a dusty one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي لمبة 'Internet' حمراء رغم أن فاتورتي مدفوعة؟",
+    "output": "اللون الأحمر يعني أن المودم لا يستطيع الاتصال بالسيرفر. قد يكون السبب: 1. إعدادات المستخدم (User/Pass) ضاعت. 2. عطل عام في منطقتك. 3. المودم يحتاج 'Redémarrage'. جرب إطفاءه 10 دقائق، إذا بقي أحمر، اتصل بـ 100.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux programmer l'extinction du Wi-Fi la nuit ?",
+    "output": "Oui, dans l'interface du modem (souvent sous 'WLAN Schedule' ou 'Time Settings'). Vous pouvez dire à la box de couper le signal de 00h à 07h. C'est excellent pour la santé (moins d'ondes pendant le sommeil) et pour la durée de vie du matériel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check if my Fiber cable is 'bent' too much?",
+    "output": "Look at the small yellow cable. If it has a sharp fold (like a crease in paper), the light 'leaks' out and your speed will drop. It should always have a smooth, rounded curve. If it's creased, you might need a new patch cord.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية 'VLAN ID' ولماذا هي مهمة لاتصالات الجزائر؟",
+    "output": "هي رقم (مثل 10 أو 100) يستخدمه المودم لفرز البيانات. في الجزائر، يتم استخدامه لفصل 'الإنترنت' عن 'الهاتف' عن 'تلفزيون IP'. إذا اشتريت راوتر جديد، يجب أن تدخل الـ VLAN ID الصحيح وإلا لن تشتغل الإنترنت حتى لو كان الباسوورد صحيحاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon PC met du temps à identifier le réseau au démarrage ?",
+    "output": "C'est souvent le service DHCP qui met du temps à attribuer une adresse IP. Pour régler ça, donnez une **IP fixe** à votre PC dans les réglages Windows. Le PC se connectera instantanément car il n'aura plus besoin de 'demander' son adresse à la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I enable 'Gaming Mode' on my router?",
+    "output": "Most modern routers have a 'Game Accelerator' or 'Gaming Priority' button in their app. It uses QoS to put your gaming packets at the front of the line. It won't increase your speed, but it will keep your ping steady while someone else is using TikTok.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط 'كاميرات المراقبة' بالإنترنت دون فتح ثغرات في المودم؟",
+    "output": "نعم، استخدم الكاميرات التي تدعم 'Cloud P2P'. هي تتصل بسيرفر الشركة مباشرة، وأنت تدخل للتطبيق من هاتفك. هذه الطريقة أأمن بكثير من 'Port Forwarding' القديم الذي كان يعرض المودم للاختراق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma box fibre pour charger mon téléphone via USB ?",
+    "output": "C'est possible mais déconseillé. Le port USB d'un modem délivre très peu d'ampérage (souvent 0.5A). La charge sera extrêmement lente et cela fera chauffer le processeur du modem inutilement. Utilisez un vrai chargeur mural !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Bursting' in Wi-Fi settings?",
+    "output": "It's a technique where the router sends multiple data packets at once to save time. It improves throughput on older 2.4GHz networks. In 2026, with Wi-Fi 6 and 7, this is mostly handled automatically, but keeping it 'Enabled' can help old laptops stay fast.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني التقني عدم لمس 'الخيط الأصفر' الصغير؟",
+    "output": "لأن داخله شعرة من الزجاج. إذا لمست رأس الكابل (المنفذ)، فإن الدهون من أصابعك ستلوث الزجاج وتمنع مرور الضوء، مما يسبب تقطعات. إذا نزعته بالخطأ، نظفه بمنديل مبلل بكحول طبي قبل إعادته.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est compatible avec la domotique (Maison Intelligente) ?",
+    "output": "Toutes les box Idoom sont compatibles, mais la plupart des objets connectés (ampoules, prises) n'acceptent que le **2.4GHz**. Si votre box fusionne les réseaux, vous devrez peut-être séparer le 2.4GHz et le 5GHz pour pouvoir configurer vos objets sans erreur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'The default gateway is not available' on Windows?",
+    "output": "This is a classic driver bug. 1. Right-click Start > Device Manager. 2. Find your Network Adapter. 3. Go to 'Power Management' tab. 4. UNCHECK 'Allow the computer to turn off this device to save power'. This keeps your connection alive during idle times.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Airtime Fairness' وهل يجب تفعيلها؟",
+    "output": "تخيل أن المودم يتحدث مع الأجهزة. بدونها، الجهاز البطيء يأخذ وقتاً طويلاً ويجعل الجميع ينتظر. بتفعيلها، المودم يعطي وقتاً متساوياً للجميع. إذا كان لديك أجهزة قديمة جداً في المنزل، تفعيلها سيحسن سرعة الهواتف الجديدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux mettre mon routeur dans un boîtier ventilé ?",
+    "output": "Oui, c'est une excellente idée pour les étés caniculaires en Algérie. Un petit ventilateur de PC 12V branché en USB peut faire baisser la température de 20°C. Un routeur frais est un routeur qui ne redémarre jamais tout seul.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SSID Stealth Mode'?",
+    "output": "It's another name for 'Hide SSID'. It makes your network invisible to casual scans. Just remember that it doesn't stop professional hackers (they can still see the packets); it only stops your neighbors from seeing your Wi-Fi name.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير قناة الواي فاي في مودم ZTE؟",
+    "output": "ادخل لـ 192.168.1.1، اذهب لـ Local Network > WLAN > WLAN Basic. غير 'Channel' من Auto إلى رقم مثل 1 أو 6 أو 11 (للـ 2.4GHz). هذا يحل مشكلة تداخل الإشارة مع جيرانك في العمارات المزدحمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box Idoom se réinitialise toute seule ?",
+    "output": "Cela peut venir d'une fluctuation électrique (micro-coupure) qui déclenche un 'Reset' de sécurité. Si cela arrive souvent, votre bloc d'alimentation est fatigué ou votre installation électrique a besoin d'un stabilisateur. C'est rarement un bug logiciel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check my fiber speed without using Speedtest.net?",
+    "output": "Try downloading a large file from a fast server (like a Linux ISO or a game on Steam). Alternatively, use **Fast.com** (by Netflix). It's simpler and tests the direct connection to streaming servers, which is what matters for most users.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي وظيفة زر 'LED' الموجود في بعض المودمات؟",
+    "output": "وظيفته بسيطة جداً: إطفاء أو إشعال أضواء المودم. مفيد جداً إذا كان المودم في غرفة النوم ولا تريد للأضواء الخضراء أو الزرقاء أن تزعجك في الليل. الضغط عليه لا يطفئ الإنترنت، بل الأضواء فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma fibre est 'partagée' avec trop de monde ?",
+    "output": "Si votre débit est parfait le matin (6h) mais chute de 70% le soir (21h), c'est que votre PBO (point de branchement optique) est saturé. Malheureusement, vous ne pouvez rien faire à part signaler la lenteur à Algérie Télécom pour qu'ils équilibrent la charge.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the difference between 'Full Duplex' and 'Half Duplex'?",
+    "output": "Full Duplex allows sending and receiving data at the same time (like a telephone call). Half Duplex is one-way at a time (like a Walkie-Talkie). Modern Fiber and Ethernet are all Full Duplex. If your PC shows 'Half Duplex', your cable is broken.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تركيب 'راوترين' في نفس المنزل لتقوية الإشارة؟",
+    "output": "نعم، اربط الراوتر الثاني بالأول بكابل Ethernet طويل. في الراوتر الثاني، قم بتعطيل خاصية **DHCP** وغير عنوان IP الخاص به ليكون 192.168.1.2. هكذا سيعمل كـ 'موزع' (Access Point) ممتاز دون أي مشاكل.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Database Indexing' and why is the search function so slow?",
+    "output": "Think of an index like a book's table of contents. If a database isn't indexed, the server has to scan every single order to find yours. This creates a 'Slow Query' bug. As the company grows, developers must add indexes to columns like 'Order_ID' so the system can jump straight to your data in milliseconds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'WebHook' ولماذا فشل في تحديث حالة طلبي؟",
+    "output": "الـ Webhook هو 'رسالة آليّة' ترسلها شركة الشحن لموقعنا لتقول: 'تم التوصيل'. إذا لم تتحدث الحالة، فهناك فشل في الربط (Webhook Timeout)؛ إما أن موقعنا كان مغلقاً وقت وصول الرسالة، أو أن الرسالة وصلت بتنسيق لم يفهمه النظام. يتطلب الحل 'إعادة إرسال' يدوية للبيانات من لوحة التحكم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne un 'Environment Mismatch' et pourquoi le bug ne se produit qu'en Production ?",
+    "output": "Cela arrive quand le serveur de 'Test' (Staging) est différent du serveur 'Réel' (Production). Par exemple, le serveur réel peut avoir des restrictions de sécurité plus strictes qui bloquent une fonction qui marchait pourtant très bien pour les développeurs. C'est un bug de configuration d'infrastructure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "The 'Apply Coupon' button does nothing. No error, no success. Why?",
+    "output": "This is a Silent Failure bug. The JavaScript code likely encountered an error (like a 'Null Reference') and stopped running, but there's no code to show you an error message. Developers call this 'Poor Error Handling'. Open the browser's 'Console' (F12) to see the red error text, which helps the tech team find the exact broken line of code.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm trying to use a 'Buy One Get One' (BOGO) code, but the second item is still showing at full price. Why?",
+    "output": "This is often a Cart Logic bug. The system might be failing to identify that both qualifying items are in the basket, or the 'Discount Trigger' is set to only apply after you hit a specific shipping threshold. It could also be a 'Priority Bug' where a different automatic discount is overriding your coupon code. Try removing and re-adding the items; if it persists, it’s a backend configuration error.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي 'عداد الوقت' (Countdown Timer) بالسالب في صفحة العروض؟",
+    "output": "هذا خلل في مزامنة وقت العميل والسيرفر (Client-Server Time Skew). إذا كان وقت هاتفك يختلف عن وقت خادم الموقع، فقد يستمر الكود في العمل حتى بعد انتهاء العرض، مما يؤدي لظهور أرقام سالبة. برمجياً، يجب على المطورين استخدام 'وقت السيرفر' فقط كمرجع أساسي لتجنب هذا الخطأ البصري.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une 'API Gateway' et pourquoi est-elle responsable de la lenteur du support ?",
+    "output": "L'API Gateway est comme un 'réceptionniste' qui dirige les demandes vers les bons services (suivi, facturation, stock). Si elle est mal configurée ou surchargée, elle crée un goulot d'étranglement. Toutes les requêtes s'accumulent, ce qui ralentit l'affichage des informations de commande pour le client et pour l'agent de support.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Database Deadlock' and how does it affect my order status?",
+    "output": "A deadlock occurs when two database processes 'lock' each other out while trying to update the same record (e.g., the warehouse updates shipping while the customer updates their address). The system gets stuck in a loop waiting for one to finish. This is a Concurrency Bug that usually results in a 'Transaction Timeout' for the user.",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل يقول إنه يتلقى إشعارات بـ 'لغة غريبة' غير التي اختارها في الإعدادات.",
+    "output": "هذا خلل في تخزين سمات المستخدم (User Attribute Mapping). عند إرسال الإشعارات الجماعية، قد يفشل النظام في ربط 'معرف اللغة' الصحيح بكل عميل، فيقوم بإرسال اللغة الافتراضية للنظام (Default Locale). يحتاج المبرمجون للتأكد من أن 'قالب الرسالة' يسحب إعدادات اللغة الحية من ملف العميل قبل الإرسال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne le 'Load Balancing' (équilibrage de charge) et pourquoi est-il vital pendant les soldes ?",
+    "output": "Le Load Balancer répartit le trafic entrant sur plusieurs serveurs. Sans lui, un seul serveur recevrait toutes les connexions, ce qui provoquerait un Crash de surcharge. S'il y a un bug dans le répartiteur, certains serveurs peuvent rester inactifs pendant que d'autres tombent en panne, créant des erreurs 503 pour les clients.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I clicked 'Unsubscribe' from marketing emails, but I'm still getting them. Is this a bug?",
+    "output": "This is a Sync Delay bug or a 'Preference Center' error. Often, the marketing tool and the main customer database aren't perfectly synced. It can take up to 48 hours for the 'Unsubscribe' flag to propagate through all systems. If it continues longer, there’s a break in the 'Webhook' that sends your request to the email provider.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'CDN' وكيف يتسبب في ظهور صور قديمة للمنتجات؟",
+    "output": "الـ CDN هو شبكة خوادم عالمية تخزن نسخاً من صور الموقع لتسريع تحميلها. عندما يتم تحديث صورة منتج، قد يظل الـ CDN يعرض النسخة القديمة المخزنة لديه (Stale Content). هذا خلل في تحديث الذاكرة المؤقتة (Cache Invalidation) يتطلب من التقنيين إرسال أمر 'تطهير' (Purge) للـ CDN.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon application me demande-t-elle des autorisations de 'Localisation' pour simplement voir ma facture ?",
+    "output": "C'est souvent un bug de permissions excessives ou un reste de code (Legacy Code) provenant d'une autre fonction (comme la recherche de magasin physique). Si l'application bloque l'accès à la facture sans cette autorisation, c'est un bug de logique de 'Flux d'Utilisation' qui doit être corrigé pour respecter la vie privée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Schema Drift' and how did it break the order history export feature?",
+    "output": "Schema drift happens when the structure of the database changes (e.g., adding a new column for 'Tax ID') but the export tool isn't updated to match. The tool looks for the old structure and crashes when it finds the new one. It's a Compatibility Bug that occurs during system upgrades.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm trying to check out, but the 'Place Order' button keeps spinning forever. Is my payment being processed?",
+    "output": "This is a 'Hung Request' bug. Your browser is waiting for a 'Success' or 'Failure' signal from the server that never arrives. This can happen if the payment gateway times out or if there's a 'Null Pointer Exception' on the backend. Do not refresh yet; check your bank app first. If no charge appears, it's a 'Communication Breakdown' between the site and the payment processor.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'قسيمة الشراء منتهية الصلاحية' رغم أن تاريخ انتهائها غداً؟",
+    "output": "هذا خلل في تفسير النطاق الزمني (Timezone Offset Bug). السيرفر قد يكون مبرمجاً على توقيت عالمي (UTC)، بينما أنت تتبع توقيتك المحلي. إذا كانت القسيمة تنتهي عند بداية اليوم بتوقيت السيرفر، فقد تظهر لك كمنتهية قبل موعدها الفعلي بعدة ساعات. يحتاج المبرمجون لضبط توقيت القسائم ليتوافق مع التوقيت المحلي لكل مستخدم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une 'Injection SQL' et pourquoi est-ce une faille de sécurité majeure ?",
+    "output": "C'est une vulnérabilité où un attaquant insère du code malveillant dans un champ de saisie (comme la barre de recherche de commande) pour manipuler la base de données. Si le site n'est pas protégé par un 'Input Sanitization', l'attaquant pourrait voir les commandes de tous les clients. C'est un bug de sécurité critique qui nécessite une mise à jour immédiate du code de validation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Session Persistence' and why do I have to log in again every time I open a new tab?",
+    "output": "Session persistence ensures your 'logged-in' state is remembered across your visit. If this is broken, it's a Cookie Configuration bug. The 'Session Cookie' might be set to 'Strict' or 'SameSite' in a way that prevents it from being shared between tabs. Developers need to adjust the cookie attributes to ensure a seamless experience across multiple browser windows.",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل يقول إن 'رصيد النقاط' في حسابه يتغير بشكل عشوائي عند تحديث الصفحة.",
+    "output": "هذا خلل في تعدد قواعد البيانات (Database Eventual Consistency). قد يكون الموقع يستخدم عدة خوادم لتوزيع الأحمال، وإذا لم يتم تحديث جميع الخوادم في نفس اللحظة، سيرى العميل بيانات قديمة أو جديدة بناءً على السيرفر الذي استجاب لطلبه. يتطلب الحل 'تزامن البيانات' بشكل أقوى (Strong Consistency).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-ce que mon application affiche 'Pas de connexion internet' alors que mon Wi-Fi fonctionne parfaitement ?",
+    "output": "C'est un bug de 'Detection de Reachability'. L'application essaie de contacter un serveur spécifique (comme un 'Ping' de test) qui est actuellement hors ligne ou bloqué par votre pare-feu. L'application en déduit par erreur que vous n'avez pas internet, alors que seul son propre serveur est inaccessible. C'est un bug de logique de diagnostic côté client.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'CSS Specificity' and why is the 'Track Order' text invisible on some pages?",
+    "output": "This is a Styling bug. CSS specificity determines which style rules win. Sometimes, a general rule (like making all text white) overrides a specific rule (on a white background), making the text invisible. It’s a 'Visual Regression' that usually happens after a UI update where old and new style sheets conflict.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'API Endpoint' وكيف يتسبب 'تعطله' في توقف خدمات الدعم؟",
+    "output": "الـ Endpoint هو 'العنوان الرقمي' (مثل الرابط) الذي يطلبه التطبيق للحصول على بيانات معينة (مثل حالة الشحن). إذا قام المبرمجون بتغيير هذا العنوان دون تحديث التطبيق، فسيحاول التطبيق الاتصال بعنوان قديم غير موجود، مما يسبب خطأ 404 برمي وتوقف الخدمة تماماً عن العمل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne le 'Lazy Loading' et pourquoi mes images de produits mettent-elles du temps à s'afficher ?",
+    "output": "Le Lazy Loading est une technique d'optimisation qui ne charge les images que lorsqu'elles entrent dans votre champ de vision. Si cela semble lent, c'est un bug d'optimisation de priorité. Les images critiques (au-dessus de la ligne de flottaison) devraient charger instantanément, tandis que les autres attendent. Si tout charge lentement, le 'CDN' ou le serveur d'images est sous-dimensionné.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "The 'Estimated Delivery' date is showing as 'Invalid Date'. What's the technical cause?",
+    "output": "This is a Data Parsing bug. The system is likely receiving a date string in a format it doesn't recognize (e.g., 'DD/MM/YYYY' instead of 'YYYY-MM-DD') or getting a blank value from the shipping carrier's API. When the JavaScript code tries to format this 'bad data,' it fails and outputs 'Invalid Date' as a fallback. Developers need to add 'Error Handling' for these API responses.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm trying to use my loyalty points, but the 'Redeem' button is missing. Is this a bug?",
+    "output": "This is likely a Conditional Rendering bug. The code that decides whether to show the button is failing a check—perhaps it thinks your balance is zero or your account isn't 'Active' due to a database sync delay. It could also be a 'CSS Media Query' bug where the button is hidden on mobile screens but visible on desktop. Try switching devices to see if it reappears.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي قائمة المنتجات مكررة مرتين في صفحة المتجر؟",
+    "output": "هذا خلل في تكرار الاستدعاء (Duplicate API Call). يحدث عندما يقوم الكود بطلب البيانات من السيرفر مرتين في نفس الوقت (مثلاً عند تحميل الصفحة وعند تحديث الفلتر)، وبدلاً من استبدال القائمة القديمة، يقوم 'بإضافتها' فوق بعضها. يحتاج المطورون لاستخدام تقنية 'Clean-up' لمسح البيانات القديمة قبل عرض الجديدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un 'Cookie SameSite' et pourquoi cela m'empêche-t-il de rester connecté ?",
+    "output": "L'attribut 'SameSite' est une règle de sécurité qui contrôle si les cookies sont envoyés lors de navigations entre différents sites. Si ce paramètre est mal configuré (bug de politique de sécurité), votre navigateur peut refuser de renvoyer votre cookie de session après une redirection (comme après un paiement), vous déconnectant ainsi de force.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Memory Management' and why does the tracking app consume so much battery?",
+    "output": "This is often a Background Process bug. The app might be keeping the GPS or a 'WebSocket' connection open even when you aren't looking at the map. If the code doesn't properly 'release' these resources, it creates a 'Battery Drain' bug. Developers use 'Profiling Tools' to see which functions are staying active too long and killing your charge.",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل يقول إن الموقع يظهر له أسعاراً بالدولار وهو في السعودية، ما السبب؟",
+    "output": "هذا خلل في تحديد الموقع عبر الـ IP (Geo-IP Mapping Bug). السيرفر لم يتعرف على مزود الخدمة الخاص بك بشكل صحيح، فقام بتحويلك للعملة الافتراضية. قد يكون السبب استخدام 'بروكسي' أو أن قاعدة بيانات الموقع الجغرافي قديمة. يمكنك عادةً تغيير العملة يدوياً من أسفل الصفحة كحل مؤقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-ce que je vois des erreurs 'CORS' dans ma console de développeur ?",
+    "output": "C'est un bug de Partage de Ressources entre domaines. Par sécurité, votre navigateur bloque les requêtes si le site (ex: shop.com) essaie de charger des données depuis un autre serveur (ex: api.logistique.com) sans sa permission explicite. Les développeurs doivent configurer les 'Headers' du serveur pour autoriser spécifiquement votre domaine.",
+    "lang": "fr"
+  }
+]

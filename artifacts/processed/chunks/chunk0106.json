@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا لا يجب أن أضع الراوتر بجانب التلفزيون أو خلف الأريكة؟",
+    "output": "إشارة الواي فاي تتأثر جداً بالمعادن والمجالات الكهرومغناطيسية التي تصدرها شاشات التلفزيون الكبيرة، مما يضعف الإشارة ويشتتها. وضع الراوتر خلف الأريكة يكتم الإشارة. للحصول على أفضل تغطية، يجب وضع الراوتر في مكان مرتفع ومكشوف في وسط المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ماذا تعني علامة القفل (HTTPS) بجانب عنوان الموقع الإلكتروني؟",
+    "output": "علامة القفل تعني أن الاتصال بين هاتفك والموقع مشفر بالكامل. إذا قمت بإدخال كلمة مرور أو بطاقة بنكية، سيتم تحويلها إلى رموز معقدة لا يمكن قراءتها، مما يمنع المتسللين من سرقتها أثناء انتقالها عبر الإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا يطلب مني موظف الدعم الفني إعادة تشغيل الراوتر كأول حل؟",
+    "output": "الراوتر هو جهاز كمبيوتر صغير، ومع استمراره بالعمل لأيام تتبلّد ذاكرته المؤقتة (RAM) وقد تحدث أخطاء برمجية أو تداخل في توزيع عناوين الـ IP. إعادة تشغيله تفرغ الذاكرة وتبدأ نظاماً نظيفاً وتعيد تأسيس الاتصال بمزود الخدمة، مما يحل معظم المشاكل التقنية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف تعمل تقنية البلوتوث (Bluetooth)؟",
+    "output": "البلوتوث يستخدم موجات الراديو قصيرة المدى لربط الأجهزة القريبة ببعضها (مثل السماعة والهاتف) ضمن مسافة لا تتجاوز 10 أمتار تقريباً. يستهلك طاقة منخفضة جداً ويقوم بإنشاء شبكة شخصية صغيرة وآمنة لنقل الصوت أو البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو بروتوكول IP وما أهميته؟",
+    "output": "بروتوكول الإنترنت (IP) هو لغة التخاطب الأساسية للإنترنت. هو الذي يحدد كيفية تغليف البيانات وتوجيهها وإعطاء كل جهاز 'رقم وعنوان IP' فريد لكي تعرف البيانات طريقها الصحيح للوصول من خادم في أمريكا إلى هاتفك في غرفتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكن للواي فاي المخفي (Hidden SSID) حماية شبكتي من الاختراق؟",
+    "output": "إخفاء اسم الشبكة يمنع الأجهزة العادية من رؤيتها في القائمة، لكنه لا يوفر حماية حقيقية. أي مخترق يستخدم برامج مجانية لتحليل الشبكات يمكنه كشف اسم الشبكة المخفية في ثوانٍ بمجرد أن يتصل بها أي جهاز من أجهزتك. الحماية الحقيقية تكمن في قوة كلمة المرور.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو كابل الألياف الضوئية (Fiber Optic)؟",
+    "output": "هو كابل مصنوع من خيوط زجاجية أو بلاستيكية رفيعة جداً، ينقل البيانات على شكل نبضات ضوئية (ليزر) بدلاً من الإشارات الكهربائية. هذا يسمح له بنقل كميات هائلة من البيانات بسرعات تقارب سرعة الضوء لمسافات طويلة جداً دون أن تضعف الإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا ترتفع حرارة هاتفي عندما تكون إشارة الشبكة ضعيفة جداً؟",
+    "output": "عندما تكون إشارة البرج ضعيفة، يدرك هاتفك أنه يواجه صعوبة في الوصول للشبكة، فيقوم تلقائياً برفع طاقة معالج الراديو (Antenna) إلى أقصى حد لمحاولة التقاط الإشارة والحفاظ على الاتصال، هذا الجهد المضاعف يستهلك البطارية بسرعة ويولد حرارة ملحوظة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما الفرق بين التنزيل (Download) والرفع (Upload)؟",
+    "output": "التنزيل هو جلب البيانات من الإنترنت إلى جهازك (مثل مشاهدة فيديو على يوتيوب أو حفظ صورة). الرفع هو إرسال البيانات من جهازك إلى الإنترنت (مثل إرسال رسالة واتساب، أو رفع صورة على إنستغرام). سرعة التنزيل دائماً ما تكون أعلى لأننا نستهلك المحتوى أكثر مما نرسله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هي شبكة الجيل الخامس 5G وما الذي يميزها عن 4G؟",
+    "output": "الـ 5G هي التقنية الأحدث للشبكات الخلوية، وتتميز بسرعة نقل بيانات هائلة جداً وزمن استجابة (Ping) شبه معدوم، مما يسمح بتشغيل تقنيات متطورة مثل السيارات ذاتية القيادة والعمليات الجراحية عن بعد، بالإضافة إلى قدرتها على تحمل ملايين الأجهزة المتصلة في نفس المنطقة دون بطء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو منفذ الإيثرنت (Ethernet Port) ولماذا أستخدمه إذا كان الواي فاي متاحاً؟",
+    "output": "منفذ الإيثرنت هو الفتحة المخصصة لتوصيل كابل الشبكة المباشر. استخدام الكابل يوفر اتصالاً ثابتاً ومستقراً ومحميّاً من التداخلات اللاسلكية التي تصيب الواي فاي، مما يجعله الخيار الأمثل لأجهزة الكمبيوتر المكتبية، والبلايستيشن، والتلفزيونات الذكية لمنع التقطيع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا يجب أن أهتم بتحديث نظام تشغيل الراوتر (Firmware)؟",
+    "output": "الشركات المصنعة تصدر تحديثات لسد الثغرات الأمنية التي يكتشفها المخترقون. إذا تركت الراوتر لسنوات بدون تحديث، سيصبح هدفاً سهلاً للبرمجيات الخبيثة التي قد تخترق شبكتك للوصول إلى بياناتك أو استخدام جهازك في هجمات إلكترونية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يعمل التجوال الدولي (Roaming) عندما أسافر؟",
+    "output": "عندما تخرج من بلدك وتفقد إشارة شبكتك، يقوم هاتفك بالبحث عن الشبكات المحلية في البلد الجديد. إذا كان لشركتك اتفاقية تجوال مع الشركة الأجنبية، سيُسمح لك بالاتصال بشبكتهم. الشركة الأجنبية ستقوم بتمرير مكالماتك وبياناتك ثم ترسل الفاتورة لشركتك الأم، ولهذا تكون التكلفة عالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو الـ VPN ولماذا يستخدمه الكثيرون؟",
+    "output": "الشبكة الافتراضية الخاصة (VPN) تقوم بإنشاء نفق مشفر بين جهازك وخادم في دولة أخرى. هذا التشفير يمنع مزود الإنترنت من معرفة المواقع التي تزورها، ويجعل المواقع تعتقد أنك تتصفح من الدولة التي بها الخادم، مما يفتح لك المحتوى المحجوب جغرافياً ويحميك في شبكات الواي فاي العامة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why does my internet go down when a construction crew cuts a cable down the street, even if I have fiber?",
+    "output": "Fiber optic cables transmit data via light through thin glass strands. If a backhoe severs the main underground trunk line feeding your neighborhood, the physical path for the light is broken, cutting off service for everyone downstream until it's spliced back together.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My ISP advertises 1 Gbps, but my upload speed is only 35 Mbps. Is my router broken?",
+    "output": "No, this is typical for cable internet (DOCSIS). Cable networks are designed with asymmetric speeds, allocating most of the frequency spectrum to downloading (watching video, browsing) and very little to uploading, because historically users downloaded far more than they uploaded.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does 'symmetrical internet' mean, and why is it only available with fiber?",
+    "output": "Symmetrical internet means your upload speed is exactly the same as your download speed (e.g., 1000 Mbps down / 1000 Mbps up). Fiber optics have immense bandwidth capacity that easily supports symmetrical speeds, unlike older copper cable networks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my internet suddenly get extremely slow at the end of the month?",
+    "output": "You have likely hit your ISP's data cap. Many providers implement a 'Fair Access Policy.' Once you exceed your allotted monthly data (like 1.2 Terabytes), they don't disconnect you, but they heavily throttle your speed until the next billing cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can my ISP tell if I'm torrenting, and do they throttle it?",
+    "output": "Yes. ISPs use Deep Packet Inspection (DPI) to look at the type of traffic crossing their network. BitTorrent traffic has a distinct signature. If their network is congested, they may automatically throttle P2P traffic to prioritize web browsing and VoIP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I can't host a Minecraft server because my ISP uses CGNAT. What does that mean?",
+    "output": "Carrier-Grade NAT means your ISP doesn't give your house a unique public IP address. Instead, you share a single public IP with hundreds of neighbors. Because you don't control the main public IP, port forwarding on your home router won't work.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Should I pay extra for a Static IP address for my home network?",
+    "output": "Unless you are running a server, hosting a website from home, or need to whitelist your home IP for secure remote work access, a Static IP isn't necessary. Standard dynamic IPs work perfectly fine for gaming, streaming, and browsing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What happens when my router's IP lease expires?",
+    "output": "Your router periodically asks your ISP's DHCP server to renew its IP address. If the lease expires and the ISP grants a new one, your router updates it. This usually happens in the background without dropping your active connections.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my DSL router require a PPPoE username and password?",
+    "output": "PPPoE (Point-to-Point Protocol over Ethernet) is an older authentication method used heavily in DSL networks. It forces your router to 'log in' to the ISP's network to prove you are a paying customer before they assign you an IP address and grant internet access.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Bridge Mode' on my ISP's modem/router combo?",
+    "output": "Bridge Mode disables the Wi-Fi and routing functions of your ISP's combo device, turning it into a simple modem. This passes the public IP address directly to your personal router, avoiding Double NAT and letting your equipment handle the network logic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is Wi-Fi 6E worth the upgrade over Wi-Fi 6?",
+    "output": "If you live in a dense apartment building with lots of Wi-Fi interference, yes. Wi-Fi 6E opens up the entirely new 6 GHz band, which is empty and interference-free. However, only brand-new devices support 6 GHz; older devices will still use the congested bands.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my 5 GHz Wi-Fi drop out in the bedroom, but 2.4 GHz stays connected?",
+    "output": "Physics. Lower frequencies (2.4 GHz) have longer wavelengths, which allow them to penetrate solid objects like brick walls and wood much better. Higher frequencies (5 GHz) are faster but get absorbed by physical obstacles much faster, reducing their range.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My router has an option for DFS channels. Should I use it?",
+    "output": "DFS (Dynamic Frequency Selection) unlocks extra 5 GHz channels normally reserved for weather and military radar. It gives you interference-free Wi-Fi, but if your router detects actual radar nearby, it will legally force your Wi-Fi to drop and switch channels, causing brief disconnects.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I changed my Wi-Fi channel width to 160 MHz and now my smart plugs won't connect. Why?",
+    "output": "Wide channels (160 MHz) bond multiple frequencies together for extreme speed, but they only apply to 5 GHz and 6 GHz bands. If you forced this setting improperly, you may have disabled or broken compatibility with the 2.4 GHz band, which all smart plugs rely on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is a Mesh Wi-Fi system better than a cheap Wi-Fi Extender?",
+    "output": "An extender blindly repeats a signal, cutting bandwidth in half and creating a separate network name (SSID) you must manually switch to. Mesh systems use smart nodes that communicate seamlessly, often on a dedicated wireless backhaul, to keep you on one fast, unified network as you walk around.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why doesn't my phone switch to the closer Wi-Fi access point until the signal is completely dead?",
+    "output": "In standard Wi-Fi, the client device (your phone) makes all roaming decisions. Unless your network supports protocols like 802.11k/v/r (which nudge the phone to switch), your phone will stubbornly cling to the first access point it found until the signal drops to zero.",
+    "lang": "en"
+  }
+]

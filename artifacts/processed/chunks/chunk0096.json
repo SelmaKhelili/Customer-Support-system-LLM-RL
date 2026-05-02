@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use my router as a backup hard drive?",
+    "output": "Some routers with a USB port allow you to plug in a thumb drive to share files. However, it's usually much slower than a dedicated NAS drive and is only meant for simple file sharing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My printer says 'Offline' but my internet is working.",
+    "output": "Printers often 'lose' the connection if the router reboots and gives them a new IP address. Try turning the printer off and on, or set a 'Static IP' for it in your router settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I block my own phone from the WiFi to focus on work?",
+    "output": "You can use the 'Access Control' or 'Blacklist' feature in your router settings to block your phone's MAC address during specific hours. Just don't forget how to turn it back on!",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm getting 'DNS Probe Finished' error. Is the internet dead?",
+    "output": "This usually means your computer forgot how to find website addresses. Try restarting your browser or clearing your computer's DNS cache. It's rarely a problem with the actual internet line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي إعلانات من بلد آخر عند استخدام الـ VPN؟",
+    "output": "لأن الـ VPN يوهم المواقع أنك موجود في بلد آخر (مثل أمريكا أو ألمانيا). لذلك تظن المواقع أنك تسكن هناك وتعرض لك إعلانات ومنتجات مخصصة لذلك البلد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني غسل سلك الانترنت بالماء والصابون؟",
+    "output": "يمكنك مسح الجزء البلاستيكي الخارجي بقطعة قماش مبللة قليلاً، لكن احذر من وصول الماء للرؤوس المعدنية (النحاسية) لأنها ستصدأ وتتوقف عن نقل البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "المودم يصدر صوتاً مثل 'الزنة' الخفيفة، هل سينفجر؟",
+    "output": "لا تقلق، هذا الصوت غالباً ما يكون ناتجاً عن اهتزازات بسيطة في المحول الكهربائي (الطاقة). إذا كان الصوت عالياً جداً، قد يكون المحول بحاجة لتغيير، لكنه لن ينفجر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا يطلب مني الجوال 'تسجيل الدخول للشبكة' رغم أنني أدخلت الرمز؟",
+    "output": "هذا يحدث إذا كان المودم متصلاً بالواي فاي لكنه لا يستلم انترنت من الشركة (بسبب عطل أو عدم دفع الفاتورة). الجوال يلاحظ ذلك ويطلب منك التأكد من الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل أستطيع استخدام سلك الشاحن لتوصيل الانترنت للكمبيوتر؟",
+    "output": "لا، سلك الشاحن مخصص للطاقة والبيانات البسيطة للهاتف. الكمبيوتر يحتاج سلك 'ايثرنت' (Ethernet) وهو أعرض وله 8 أسلاك داخلية ليوفر السرعة الكاملة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أيهما أفضل: المودم العمودي أم الأفقي؟",
+    "output": "المودمات مصممة لتوضع بشكل معين (حسب مكان الفتحات والتهوية). المودم العمودي غالباً ما يوزع الإشارة بشكل دائري أفضل، لكن الأهم هو عدم وضعه داخل درج أو صندوق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا لا أستطيع فتح مواقع معينة رغم أن جوجل يفتح؟",
+    "output": "قد تكون هذه المواقع محظورة في بلدك، أو أن خادم الموقع نفسه معطل. بما أن جوجل يفتح، فهذا يعني أن اشتراكك سليم والمشكلة من الموقع الذي تحاول زيارته.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل تزيد السرعة إذا وضعت المودم بجانب النافذة؟",
+    "output": "في حال انترنت الفايبر أو الكابل، لا يهم. أما إذا كنت تستخدم مودم بشرائح الجوال (4G/5G)، فوضعه بجانب النافذة يحسن كثيراً من استقبال الإشارة من البرج الخارجي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ابني غير إعدادات المودم ولا أعرف كيف أعيدها.",
+    "output": "أسهل طريقة هي الضغط على زر 'Reset' الصغير خلف المودم بدبوس لمدة 10 ثوانٍ. سيعود المودم كأنه جديد، وستجد كلمة السر الأصلية مكتوبة على الملصق خلف الجهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping' وكيف أقلله في لعبة ببجي؟",
+    "output": "البنج هو سرعة وصول أمرك للسيرفر. لتقليله: استخدم سلكاً بدلاً من الواي فاي، أغلق أي فيديوهات تعمل في الخلفية، وتأكد أنك تلعب في سيرفر قريب من منطقتك (مثل سيرفر أوروبا أو الشرق الأوسط).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai branché ma box sur une multiprise et elle redemarre sans cesse.",
+    "output": "Les box sont sensibles aux variations de tension. Si votre multiprise est surchargee (avec un radiateur ou un frigo), cela peut creer des micro-coupures. Essayez de brancher la box seule sur une prise murale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que la poussiere peut ralentir mon internet ?",
+    "output": "La poussiere ne ralentit pas les donnees, mais elle peut boucher les aérations de votre box. Si elle surchauffe, ses composants ralentissent pour se proteger, ce qui peut degrader votre connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi je vois le nom du WiFi de mon voisin ?",
+    "output": "Les ondes WiFi traversent les murs. Il est normal de voir les reseaux des voisins, mais vous ne pouvez pas vous y connecter sans leur clé de securité. C'est le fonctionnement normal du sans-fil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box clignote en bleu, c'est grave ?",
+    "output": "Sur beaucoup de modèles, le bleu clignotant signifie que la box est en train de faire une mise à jour ou de s'appairer en WPS. Ne la debranchez pas et attendez que la lumière devienne fixe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je utiliser un vieux cable de telephone pour brancher ma box fibre ?",
+    "output": "Non, la fibre utilise des cables en verre specifiques. Le vieux cable en cuivre ne rentrera meme pas dans la prise de votre box fibre. Utilisez uniquement les cables fournis dans le carton.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le WiFi est-il moins bon quand il y a du brouillard dehors ?",
+    "output": "Pour votre WiFi interieur, non. Mais si vous recevez internet via une antenne radio sur votre toit (Wimax ou 4G fixe), un brouillard tres epais peut legerement affaiblir le signal provenant de l'emetteur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment savoir si ma box est pirate ? ",
+    "output": "Si vous voyez des appareils inconnus dans votre interface de gestion ou si votre souris bouge toute seule sur votre PC. Changez votre mot de passe WiFi et celui de l'administration de la box par securité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi mon telechargement s'arrete a 99% ?",
+    "output": "Ce n'est pas la faute de la connexion. A 99%, votre ordinateur verifie l'integrite du fichier ou deplace les donnees du dossier temporaire vers le dossier final. C'est une action locale de votre PC.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que je peux laisser ma box dans le garage ?",
+    "output": "Seulement s'il est sec et tempere. L'humidité et le gel peuvent detruire les circuits electroniques. De plus, le WiFi aura beaucoup de mal a atteindre les pieces de vie depuis le garage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai perdu le petit bouchon en plastique du cable fibre.",
+    "output": "Ce n'est pas grave tant que le cable est branche. Ce bouchon sert a proteger la lentille de la poussiere quand il n'est pas utilise. Si vous devez le debrancher, essayez de le couvrir avec un sachet propre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My internet is fast on my phone but my smart fridge keeps disconnecting.",
+    "output": "Smart appliances often have very weak WiFi chips. Your fridge is also a giant metal box which blocks its own internal antenna. You might need a WiFi extender closer to the kitchen.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm hosting a web server at home, why can't people see it?",
+    "output": "Most home internet uses 'CGNAT' which means you don't have a unique public IP. You likely need to request a Static IP from us or use a service like Cloudflare Tunnel to bypass this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does the length of the fiber cable from the street affect my speed?",
+    "output": "Unlike copper, fiber optic light signals can travel for miles without losing speed. Whether the cable is 10 meters or 500 meters long, your speed will remain exactly the same.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do I have to 'accept cookies' on every website now?",
+    "output": "This is due to privacy laws (like GDPR). It's not related to your internet service provider, but rather how websites are legally required to tell you they are tracking your visit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My router has 4 antennas. Should I point them all up?",
+    "output": "For the best coverage in a single-story home, point some straight up and some at a 45-degree angle. This creates a wider 'mesh' of signal for devices at different heights.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and why is it making my game freeze?",
+    "output": "Packet loss is when pieces of data get 'dropped' during the trip. It's like a letter getting lost in the mail. In games, this causes characters to teleport or actions to not register.",
+    "lang": "en"
+  }
+]

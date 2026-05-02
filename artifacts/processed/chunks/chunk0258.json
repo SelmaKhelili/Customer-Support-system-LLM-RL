@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I find my router's MAC address without looking at the sticker?",
+    "output": "Open the command prompt (CMD) on a connected PC and type 'arp -a'. Find the IP 192.168.1.1; the 'Physical Address' next to it is your router's MAC address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة العروض المتوفرة حالياً للمكالمات الدولية إلى فرنسا.",
+    "output": "لدينا باقات 'بين الدول' التي تبدأ من 500 دج. يمكنك الاطلاع على التفاصيل الكاملة والأسعار لكل دقيقة عبر طلب الكود *600# واختيار 'دولي'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléchargement s'arrête à 99% ?",
+    "output": "C'est souvent dû à l'antivirus qui analyse le fichier à la fin du téléchargement ou à un problème de cache. Essayez de vider le cache de votre navigateur ou d'utiliser un gestionnaire de téléchargement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My router lights are all 'Solid Green' but I have no internet on any device.",
+    "output": "Solid green lights mean the physical link is fine. This suggests a DNS issue. Try setting your computer's DNS to 8.8.8.8 and 8.8.4.4. If it works, the issue is with our local DNS server which we will fix shortly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل توفرون خدمة 'الإنترنت المحدود' للأطفال بسعر أقل؟",
+    "output": "نوفر باقات 'باسيما' الاقتصادية التي تمنح حجماً محدداً من البيانات وسرعة جيدة، وهي مثالية للتحكم في استهلاك الأطفال. يمكنك تفعيلها عبر تطبيقنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble RJ11 à la place d'un RJ45 ?",
+    "output": "Non. Le RJ11 (4 fils) est pour le téléphone et l'entrée ADSL. Le RJ45 (8 fils) est pour le réseau local (LAN). Un câble RJ11 ne rentrera pas correctement dans un port LAN et ne transmettra pas de données internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I enable 'Dark Mode' in your official mobile app?",
+    "output": "Go to 'Settings' within the app, then 'Display'. You can toggle 'Dark Mode' on or set it to 'System Default' to match your phone's appearance settings automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتم رفض عملية الدفع ببطاقة 'سي إي بي' (CIB)؟",
+    "output": "تأكد من تفعيل خدمة 'الدفع الإلكتروني' من البنك المصدر للبطاقة، ومن صحة الكود السري (CVV2) وتاريخ الانتهاء. إذا استمر الرفض، يرجى مراجعة البنك الخاص بك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon téléphone affiche 'Appels d'urgence uniquement'. Que faire ?",
+    "output": "Cela signifie que votre téléphone ne capte pas le réseau de votre opérateur. Vérifiez si votre carte SIM est bien insérée, redémarrez l'appareil ou vérifiez s'il n'y a pas une panne réseau dans votre zone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I hide my Wi-Fi name (SSID) to make it safer?",
+    "output": "Yes. In the WLAN settings, check 'Hide SSID'. Your network won't appear in scans. However, you will need to manually type the SSID name on every device you want to connect.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية استرجاع عقد الاشتراك الضائع.",
+    "output": "يمكنك التوجه إلى الوكالة التجارية التي وقعت فيها العقد مع بطاقة هويتك، وطلب 'نسخة طبق الأصل' (Duplicata) من عقد اشتراكك مجاناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le vent peut couper ma connexion Fibre Optique ?",
+    "output": "Contrairement aux anciennes lignes aériennes, les câbles de fibre sont très résistants. Seule une chute de branche d'arbre ou un poteau cassé par une tempête pourrait rompre la fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I change the Wi-Fi password for the 'Guest' network only?",
+    "output": "Go to the 'Guest Network' tab in your router settings. There is a separate 'Security Key' field for the guest SSID. Changing this will not affect your main Wi-Fi password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي تنبيه 'رصيد غير كافٍ' وأنا شحنت بالأمس؟",
+    "output": "قد يكون هناك تطبيق استهلك البيانات في الخلفية، أو تم تجديد اشتراك باقة سابقة تلقائياً. يمكنك مراجعة 'سجل الاستهلاك' في تطبيقنا لمعرفة أين ذهب الرصيد بالضبط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher deux téléphones sur la même prise RJ11 ?",
+    "output": "Oui, en utilisant un 'Doubleur RJ11'. Cependant, si les deux téléphones sonnent en même temps, la qualité sonore peut être légèrement réduite. Les deux pourront entendre la même conversation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update the 'APN' on my Android phone for 4G?",
+    "output": "Go to Settings > Connections > Mobile Networks > Access Point Names. Add a new APN with the name 'Telecom' and the APN set to 'internet.telecom'. Save and select it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة الفرق بين باقة 'مزيج' وباقة 'بيكس'؟",
+    "output": "باقة 'مزيج' تركز على المكالمات والرسائل أكثر، بينما باقة 'بيكس' مصممة لمحبي الإنترنت بحجوم بيانات كبيرة. يمكنك مقارنة التفاصيل كاملة في قائمة العروض بتطبيقنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon décodeur TV fait-il un bruit de sifflement ?",
+    "output": "Un sifflement aigu provient souvent du bloc d'alimentation (transfomateur). Essayez de brancher le décodeur sur une autre prise. Si le bruit persiste, il faut remplacer l'alimentation en agence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port Forwarding' with my smart doorbell?",
+    "output": "Most modern doorbells use 'P2P' or 'Cloud Connect' and don't need port forwarding. If yours requires it, forward the specific port (usually 80 or 8080) to the doorbell's internal IP address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة 'تاريخ انتهاء' صلاحية شريحتي؟",
+    "output": "اطلب الكود *100#؛ سيظهر لك الرصيد وتاريخ انتهاء الصلاحية. تذكر أن عدم الشحن لفترة طويلة قد يؤدي إلى غلق الشريحة نهائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux payer ma facture avec l'application 'BaridiMob' ?",
+    "output": "Oui, vous pouvez utiliser le service 'Paiement' dans BaridiMob. Sélectionnez notre entreprise, entrez votre numéro de client et le montant pour régler votre facture instantanément.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check if my 'Fiber ONT' is receiving a signal from the street?",
+    "output": "Check the 'PON' light on your ONT box. If it is solid green, the signal is perfect. If it is flashing green or red (LOS), there is a break in the fiber line coming into your house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتم استهلاك الرصيد عند استقبال مكالمة من الخارج؟",
+    "output": "استقبال المكالمات داخل الدولة مجاني دائماً. أما إذا كنت أنت في 'حالة تجوال' (Roaming) خارج الدولة، فسيتم احتساب رسوم على المكالمات الواردة حسب تعريفة البلد المتواجد فيه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je installer mon modem derrière un meuble en métal ?",
+    "output": "C'est déconseillé. Le métal bloque les ondes Wi-Fi. Pour une couverture optimale, placez le modem dans un endroit dégagé, en hauteur, et loin de toute structure métallique ou miroir.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I clear the 'Cookies' in my router's web interface?",
+    "output": "The router interface itself doesn't store cookies, your browser does. If the 192.168.1.1 page looks broken, clear your browser's history and cache, then refresh the page.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'تنبيه المكالمات الفائتة'.",
+    "output": "لتفعيل الخدمة مجاناً، اطلب الكود *21*550#. ستصلك رسالة نصية بكل رقم حاول الاتصال بك عندما كان هاتفك مغلقاً أو خارج التغطية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la durée de vie moyenne d'une carte SIM ?",
+    "output": "Une carte SIM peut fonctionner plus de 10 ans. Cependant, les puces s'usent physiquement. Si vous avez des pertes de réseau inexpliquées, il est conseillé de la changer tous les 4 ou 5 ans.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I request a 'Statutory Credit' if my internet speed was below 50% for a week?",
+    "output": "Yes, if our technical report confirms the speed drop was due to a network fault. Please log a 'Performance Complaint' via the app to start the investigation and credit process.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع الدخول إلى 'فضاء الزبون' من خارج البلاد؟",
+    "output": "لأسباب أمنية، قد يتم تقييد الدخول لبعض الخدمات الحساسة من عناوين IP خارج الدولة. يمكنك استخدام 'روابط الخدمة الدولية' المخصصة للمغتربين أو تواصل معنا عبر البريد الإلكتروني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma prise murale ADSL est défectueuse ?",
+    "output": "Si vous entendez des grésillements sur le téléphone fixe ou si l'internet se coupe quand vous touchez le fil, la prise est probablement oxydée. Vous pouvez la nettoyer ou la remplacer par une prise RJ11 neuve.",
+    "lang": "fr"
+  }
+]

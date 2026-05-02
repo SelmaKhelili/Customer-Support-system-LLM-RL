@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je brancher ma box fibre sur une multiprise ?",
+    "output": "Oui, mais les multiprises bas de gamme peuvent créer des interférences électriques. Si vous remarquez des redémarrages bizarres, branchez la box directement sur une prise murale. La stabilité électrique est la clé d'une connexion stable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SSID Isolation' and should I enable it?",
+    "output": "It prevents wireless devices from talking to each other. It's great for security (like in a cafe), but terrible if you have a wireless printer or use Chromecast. For home use, keep it **Disabled** so your devices can interact.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يشتعل ضوء 'LOS' أحمر عندما ألمس خيط الألياف؟",
+    "output": "خيط الألياف الأصفر رقيق جداً وبداخله زجاج. لمسه بقوة أو ثنيه يمنع مرور الضوء. إذا اشتعل الأحمر، فالمودم فقد الإشارة. اتركه يستقر أو تأكد من أن 'الفيشة' الخضراء مركبة جيداً في مكانها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment changer le DNS sur ma PS5 ?",
+    "output": "Paramètres > Réseau > Configurer la connexion > Options sur votre réseau > Paramètres avancés. Changez le DNS en Manuel : Primaire 1.1.1.1, Secondaire 1.0.0.1. C'est parfait pour réduire le lag sur Fortnite ou FIFA !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Connected, no internet' on Windows 10?",
+    "output": "Right-click the Wi-Fi icon > Troubleshoot problems. If that doesn't work, try disabling 'Fast Startup' in power settings and restart. Sometimes Windows 'hibernates' the Wi-Fi driver and it fails to wake up properly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يحدث إذا تركت المودم مشتعلأ وقت 'الرعد'؟",
+    "output": "خطر كبير! الصواعق قد تضرب أسلاك الكهرباء أو الهاتف (في الـ ADSL) وتنتقل للمودم فتحرقه فوراً. في الألياف الخطر أقل لأن الخيط زجاجي، لكن الكهرباء تظل خطراً. الأفضل فصل القابس تماماً أثناء العواصف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un répéteur Wi-Fi avec la fibre 300 Mbps ?",
+    "output": "Vous pouvez, mais vous allez perdre 50% de la vitesse. Un répéteur reçoit et renvoie le signal, ce qui crée un goulot d'étranglement. Pour la fibre haute vitesse, utilisez plutôt un système **Mesh Wi-Fi 6** ou un câble Ethernet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the difference between a Modem and a Router?",
+    "output": "The Modem brings the internet into your house (converts fiber/phone signal to data). The Router shares that internet with all your devices (Wi-Fi/LAN). In Algeria, Idoom provides a 'Gateway' which is both in one box.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة من يسرق الويفي من هاتفي؟",
+    "output": "حمل تطبيق 'Fing' من متجر التطبيقات. بمجرد فتحه، سيقوم بفحص الشبكة وإظهار أسماء كل الهواتف والحواسيب المتصلة. إذا وجدت اسماً غريباً، فاعلم أنه ضيف غير مدعو وحان وقت تغيير كلمة السر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer le 5GHz sur ma box Huawei ?",
+    "output": "Allez dans 'WLAN' > '5G Basic Network'. Cochez 'Enable'. Donnez un nom différent (ex: Idoom_5G) pour ne pas confondre avec le 2.4GHz. Profitez maintenant de toute la puissance de la fibre sans interférences !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix high ping in Valorant (Algeria)?",
+    "output": "Use an Ethernet cable—this is non-negotiable for competitive gaming. Also, ensure no one is uploading photos to iCloud/Google Photos in the background. If you are on Fiber, your ping to Europe should be a stable 40-60ms.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'WLAN Partition'؟",
+    "output": "هي تشبه 'SSID Isolation'. إذا فعلتها، فلن يستطيع أي جهاز متصل بالواي فاي رؤية الأجهزة الأخرى. مفيدة جداً للأمان إذا كنت تعطي كلمة السر للغرباء، فهي تحمي ملفاتك الشخصية من التجسس.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je laver ma box avec un chiffon humide ?",
+    "output": "Un chiffon très légèrement humide (presque sec) pour la coque plastique, oui. Mais ne touchez jamais les ports ou l'intérieur. L'eau et l'électronique sont les pires ennemis. Pour la poussière dans les trous, utilisez une bombe d'air comprimé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'VDSL2' and is it available in Algeria?",
+    "output": "Yes! VDSL2 is an upgrade to ADSL that allows speeds up to 100 Mbps over copper wires. You need to be very close to the MSAN cabinet (less than 800m). If you live far away, you'll be downgraded to ADSL speeds automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أجعل الواي فاي يصل للطابق العلوي؟",
+    "output": "أفضل طريقة هي تمرير كابل LAN من المودم إلى الطابق العلوي وربطه بـ Access Point. إذا كان هذا صعباً، جرب أجهزة الـ Mesh. لا تعتمد على المودم لوحده فالبلاط والأسمنت يقتلان الإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne ADSL est saturée ?",
+    "output": "Regardez la valeur 'SNR Margin' dans l'état de la ligne. Si elle est en dessous de 6dB, votre ligne est instable et va couper. Si elle est au-dessus de 12dB, votre ligne est excellente et peut supporter plus de vitesse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi keeps disconnecting' on my MacBook?",
+    "output": "Go to System Settings > Network > Wi-Fi > Advanced and delete the network from the 'Known Networks' list. Restart your Mac and reconnect. Apple devices sometimes get 'stuck' with old security tokens and need a fresh start.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'اليوتيوب' رغم أن باقي المواقع تعمل؟",
+    "output": "قد يكون هناك مشكل في سيرفرات جوجل أو في الـ DNS الخاص بك. جرب تغيير الـ DNS في جهازك إلى 8.8.8.8. أيضاً، تأكد من أن الوقت والتاريخ في جهازك صحيحان، لأن الوقت الخاطئ يعطل المواقع الكبيرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je porter plainte si mon débit n'est pas celui promis ?",
+    "output": "Oui, vous pouvez appeler le 100 ou vous déplacer à l'agence ACTEL. Mais avant, faites un test par câble Ethernet. Si la vitesse est bonne par câble mais lente en Wi-Fi, l'opérateur n'est pas responsable, c'est votre installation locale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and how does it affect gaming?",
+    "output": "Packet loss is when data gets 'lost' on its way to the server. In gaming, it causes players to teleport or your shots to not count. It's usually caused by a bad Wi-Fi signal or a damaged cable. Cable is always the cure!",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Dynamic DNS' ولماذا قد أحتاجها؟",
+    "output": "تسمح لك بالوصول لكاميرات المراقبة أو حاسوبك من خارج البيت حتى لو تغير عنوان الـ IP الخاص بك. هي مفيدة جداً لأصحاب العمل الذين يريدون مراقبة محلاتهم عبر الهاتف من أي مكان في العالم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box s'éteint dès qu'il y a un orage ?",
+    "output": "C'est une protection interne ou une micro-coupure de courant. Les box sont très sensibles. Si elle ne se rallume pas, le bloc d'alimentation a peut-être encaissé un choc électrique pour protéger la box elle-même. Testez avec un autre chargeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I block my neighbor's MAC address?",
+    "output": "Go to Security > MAC Filtering. Choose 'Blacklist' mode, enter their device's MAC address (you found it in the connected list, right?), and Save. They can have your password, but they'll never get a single byte of data again.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو أفضل وقت لإعادة تشغيل المودم؟",
+    "output": "يفضل فعل ذلك مرة في الأسبوع، مثلاً صباح الجمعة. إعادة التشغيل تفرغ ذاكرة المودم وتنهي أي عمليات عالقة، مما يحافظ على سرعة التصفح واستقرار الاتصال طوال الأسبوع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma box fibre pour charger mon téléphone via USB ?",
+    "output": "C'est possible, mais très lent. Le port USB de la box délivre généralement 0.5A, alors qu'un chargeur moderne donne 2A ou plus. C'est du dépannage, mais ne comptez pas dessus pour une charge rapide !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam download speed is inconsistent'?",
+    "output": "Go to Steam Settings > Downloads and check if 'Throttle downloads while streaming' is ON. Turn it OFF. Also, set your 'Limit bandwidth' to 'No limit'. Steam is usually great at maximizing your fiber if you let it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تومض لمبة 'Internet' بسرعة في المودم؟",
+    "output": "هذا أمر طبيعي وجيد! الوميض السريع يعني أن هناك نشاطاً مكثفاً (تحميل، مشاهدة فيديو). إذا كانت اللمبة خضراء وثابتة، فهناك اتصال ولكن لا يوجد تبادل بيانات. الوميض هو دليل الحياة في شبكتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux déplacer ma box fibre dans une autre pièce ?",
+    "output": "C'est compliqué car le câble jaune est fragile et souvent soudé à une prise murale fixe. Si vous avez besoin d'internet ailleurs, utilisez un long câble Ethernet plutôt que de risquer de casser la fibre en déplaçant la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WLAN Multi-SSID'?",
+    "output": "It allows your router to broadcast up to 4 different Wi-Fi names. You can have one for the family, one for work, and one for the kids with limited time. It's like having 4 routers in one, each with its own rules.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة سرعة 'الرفع' (Upload) في اشتراكي؟",
+    "output": "استخدم تطبيق Speedtest. في الجزائر، سرعة الرفع عادة تكون 10% من سرعة التحميل في الـ ADSL، أما في الألياف فهي أعلى بكثير وتصل لـ 100 ميغا في الاشتراكات العالية، مما يجعل إرسال الملفات واليوتيوب سريعاً جداً.",
+    "lang": "ar"
+  }
+]

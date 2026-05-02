@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is the little 'globe' light on my box?",
+    "output": "That is the Internet Status light. If it's green, your router is successfully talking to the world. If it's red or off, your router is connected to the wall but isn't getting any data from our servers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do I need a special 'gaming' cable for my PlayStation?",
+    "output": "No, 'gaming' cables are mostly marketing. A standard, high-quality Cat6 ethernet cable from any reputable store will provide the exact same speed and low lag as an expensive branded gaming cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I take my router to my hotel to get better WiFi there?",
+    "output": "No, your router only works when plugged into our specific network at your home. It won't work in a hotel because they have their own different system and internet provider.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my phone's internet slow when I'm in bed?",
+    "output": "If your router is in the living room, the signal has to travel through walls and maybe your mattress. Try propping your phone up or moving the router to a more central, open location.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'DDoS' ولماذا يتم تهديدي به في الألعاب؟",
+    "output": "هو هجوم يقوم فيه شخص بإرسال آلاف الطلبات الوهمية لعنوانك ليعطل مودمك عن العمل. لا تقلق، معظم المودمات الحديثة بها حماية، وإذا حدث ذلك، فقط أعد تشغيل المودم لتغيير عنوانك الرقمي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني وضع المودم في المطبخ؟",
+    "output": "لا يفضل ذلك أبداً. الأدوات المعدنية (الثلاجة، الميكروويف) والحرارة والرطوبة الناتجة عن الطبخ كلها أعداء لإشارة الواي فاي وقد تتلف الجهاز على المدى الطويل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا يطلب مني الموقع 'كود التحقق' (Captcha) كثيراً؟",
+    "output": "هذا يحدث أحياناً إذا كان عنوانك الرقمي (IP) مشتركاً مع مستخدمين آخرين يقومون بعمليات بحث كثيرة. هذا ليس عطلاً في الانترنت، بل هو إجراء أمني من المواقع نفسها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل سلك الفايبر ينكسر إذا قمت بطيّه؟",
+    "output": "نعم، الفايبر مصنوع من زجاج رقيق جداً. إذا قمت بطيّه بزاوية حادة (مثل طي الورقة)، سينكسر الزجاج من الداخل ويتوقف الضوء عن المرور، مما يقطع الانترنت تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا تزيد قيمة الفاتورة إذا لم أستخدم الانترنت؟",
+    "output": "الاشتراك المنزلي عادة ما يكون مبلغاً ثابتاً مقابل 'إيجار الخط' والخدمة، وليس بناءً على حجم الاستخدام. تماماً مثل إيجار البيت، تدفع المبلغ سواء كنت موجوداً فيه أو مسافراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل 'نمط الطيران' في الجوال يسرع الواي فاي؟",
+    "output": "ليس بالضرورة، لكنه يقوم بإغلاق شبكة الجوال والبلوتوث، مما قد يقلل التداخل البسيط ويوفر البطارية، لكنه لن يزيد من السرعة التي تصلك من المودم فعلياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد توصيل المودم ببطارية سيارة عند انقطاع الكهرباء، هل ينفع؟",
+    "output": "نعم، بشرط استخدام 'محول جهد' (Inverter) يخرج كهرباء مطابقة لما يطلبه المودم (عادة 12 فولت). لكن احذر، أي خطأ في التوصيل قد يحرق لوحة المودم فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا لا يعمل الواي فاي في الطابق العلوي؟",
+    "output": "الأسقف الخرسانية تحتوي على حديد تسليح يمنع مرور الإشارة تماماً. الحل هو استخدام جهاز 'مقوي' يوضع في الطابق العلوي ويتم توصيله بسلك للمودم الرئيسي تحت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل هناك فرق بين مودم هواوي ومودم نوكيا؟",
+    "output": "كلاهما يؤدي نفس الغرض، والفرق يكون في واجهة الإعدادات وقوة توزيع الإشارة قليلاً. نحن نوفر الجهاز الذي يتوافق بشكل أفضل مع الأجهزة المركزية في منطقتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أمسح تاريخ المواقع التي زرتها من المودم؟",
+    "output": "المودم المنزلي لا يحفظ قائمة بالمواقع التي زرتها (History) كما يفعل المتصفح. السجل موجود فقط في جهازك (الجوال أو الكمبيوتر) أو في سجلات الشركة المزودة للخدمة لأغراض قانونية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon ordinateur chauffe quand je telecharge, est-ce la faute d'internet ?",
+    "output": "Pas directement. Le telechargement rapide demande beaucoup de travail au processeur et au disque dur de votre PC, ce qui genere de la chaleur. Ce n'est pas votre connexion qui est en cause.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je peindre ma box pour qu'elle soit de la meme couleur que mon mur ?",
+    "output": "C'est une mauvaise idée. La peinture peut boucher les trous d'aeration et provoquer une surchauffe. De plus, certaines peintures contiennent des particules metalliques qui bloquent le WiFi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi je dois attendre 30 secondes avant de rebrancher ma box ?",
+    "output": "Cela permet aux composants electriques (condensateurs) de se vider completement de leur energie, ce qui garantit que la memoire temporaire est effacee et que la box repart sur une base saine.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que le WiFi fonctionne sous l'eau ?",
+    "output": "Non, l'eau absorbe tres rapidement les ondes radio du WiFi. C'est pour cela que vous perdez la connexion si vous mettez votre telephone etanche dans une piscine ou meme derriere un gros aquarium.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai un vieux telephone fixe a cadran, peut-il marcher sur la box ?",
+    "output": "Generalement non. Les box utilisent une technologie numerique (VoIP) qui ne reconnait pas les impulsions des vieux telephones a cadran. Il vous faut un telephone a touches moderne (frequences vocales).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi mon WiFi s'appelle 'Orange_A1B2' ?",
+    "output": "C'est le nom d'usine (SSID) pour identifier votre box parmi celles de vos voisins. Vous pouvez le personnaliser dans les reglages pour l'appeler 'Chez Moi' ou ce que vous voulez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box fait de la lumiere la nuit, puis-je mettre un scotch dessus ?",
+    "output": "Oui, vous pouvez recouvrir les voyants avec du ruban adhesif opaque si cela vous gene pour dormir. Assurez-vous simplement de ne pas boucher les grilles de ventilation situées à côté.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que laisser la box allumee 24h/24 consomme beaucoup ?",
+    "output": "Une box consomme environ l'equivalent d'une ampoule basse consommation (10 a 20 Watts). Cela coute quelques euros par mois, mais il est preferable de la laisser allumee pour les mises a jour nocturnes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je utiliser un cable ethernet de 1 metre pour mon portable ?",
+    "output": "Bien sur ! Meme si vous etes juste a cote de la box, utiliser un cable sera toujours plus stable et rapide que le WiFi, car vous evitez toutes les interferences radio de la piece.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi la fibre ne va pas jusqu'a mon village ?",
+    "output": "Le deploiement de la fibre demande de lourds travaux de genie civil. Nous installons la fibre prioritairement dans les zones les plus denses, mais le plan national prevoit de couvrir tout le territoire d'ici quelques annees.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My work VPN is very slow but YouTube works perfectly. Why?",
+    "output": "Your work VPN sends all your data to your office server and back, adding a 'detour'. YouTube is served from local servers nearby. The issue is likely the capacity of your company's VPN server, not your home internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I have two internet providers, can I merge them for double speed?",
+    "output": "You need a special 'Load Balancing' router to do this. It won't actually double the speed of a single download, but it allows you to do two different things at full speed simultaneously.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The internet guy put the box in the hallway, can I move it to the office?",
+    "output": "The fiber line comes through the wall at that specific point. To move it, you would need a long fiber extension cable, which is very fragile. It's usually better to run a long ethernet cable to your office instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is 5G internet the same as 5GHz WiFi?",
+    "output": "No. 5G is the 5th generation of mobile phone towers. 5GHz is a frequency used by your home router for short-range WiFi. They are completely different technologies that just share a similar name.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does a dark mode on my browser save data bandwidth?",
+    "output": "No, dark mode only saves battery on OLED screens. The amount of data downloaded (text and images) remains exactly the same regardless of what colors are displayed on your screen.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my internet feel 'laggy' during a storm?",
+    "output": "While fiber isn't affected by wind, the websites you visit might be hosted in data centers experiencing power issues, or there could be extra 'noise' in the international underwater cables due to sea conditions.",
+    "lang": "en"
+  }
+]

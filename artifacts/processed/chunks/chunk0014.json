@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I found a 'WPS' button on my router. Is it safe to use?",
+    "output": "It's convenient but **not recommended** for high security. WPS allows devices to connect without a password by just pressing a button. However, it has a known vulnerability that hackers can exploit to 'guess' your PIN in a few hours. For maximum security, disable WPS in your router settings and stick to manual password entry.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة الأجهزة المتصلة بالواي فاي الخاص بي الآن؟",
+    "output": "يمكنك تحميل تطبيق مثل **Fing** على هاتفك. بمجرد فتحه والضغط على 'Scan'، سيعطيك قائمة بأسماء جميع الأجهزة (هواتف، لابتوبات، تلفزيونات) المتصلة بشبكتك حالياً. إذا وجدت جهازاً غريباً، فقم فوراً بتغيير كلمة سر الواي فاي من إعدادات المودم (192.168.1.1).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la différence entre le Wi-Fi 2.4 GHz et 5 GHz ?",
+    "output": "Le **2.4 GHz** est comme un vieux 4x4 : il va partout, traverse bien les murs, mais il est lent. Le **5 GHz** est comme une Formule 1 : il est ultra-rapide, mais il s'arrête au premier mur venu. Pour le streaming 4K et le gaming, utilisez le 5 GHz. Pour naviguer sur votre téléphone dans le jardin, le 2.4 GHz est plus adapté.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet slow down when I use a VPN?",
+    "output": "Every VPN adds 'overhead.' Your data has to be encrypted, sent to a remote server (sometimes in another country), decrypted, and then sent to its destination. This extra trip adds travel time (latency) and the encryption process can limit raw speed. To minimize this, always connect to a VPN server that is geographically closest to your real location.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني الدعم الفني عمل 'Update' لتعريفات كارت الشبكة في اللابتوب؟",
+    "output": "لأن نظام الويندوز أحياناً يستخدم تعريفات قديمة تسبب 'تعارضاً' مع بروتوكولات المودم الحديثة. تحديث التعريف (Driver) يحل مشاكل مثل الاختفاء المفاجئ لشبكة الواي فاي أو انخفاض السرعة غير المبرر. دائماً ابحث عن التحديثات من موقع الشركة المصنعة للجهاز (مثل HP أو Dell) وليس من 'تحديثات ويندوز' فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon téléphone affiche 'Appels Wi-Fi'. Est-ce que ça va consommer mon forfait data ?",
+    "output": "Non, c'est l'inverse ! Les appels Wi-Fi utilisent votre connexion internet domestique pour passer vos appels classiques quand le réseau mobile est faible. Cela ne consomme pas vos 'Gigas' mobiles. C'est gratuit et inclus dans la plupart des forfaits modernes pour vous garantir une qualité de voix HD même au fond d'une cave.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and why is it ruining my gaming experience?",
+    "output": "Packet loss is like a puzzle arriving with missing pieces. Your computer sends 100 'packets' of data to the game server, but only 95 arrive. The game doesn't know where you moved or if you fired your weapon, causing 'teleporting' or lag. This is usually caused by bad Wi-Fi interference or a damaged cable. Switching to Ethernet is the #1 fix for packet loss.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل أحتاج لإطفاء المودم أثناء العواصف الرعدية؟",
+    "output": "نعم، يفضل ذلك بشدة. الصواعق يمكن أن تسبب 'قفزة كهربائية' (Surge) تنتقل عبر أسلاك الهاتف أو الكهرباء وتؤدي لاحتراق اللوحة الأم للمودم فوراً. إطفاؤه من الزر لا يكفي؛ يجب فصل قابس الكهرباء وكابل الإنترنت القادم من الجدار لضمان الحماية الكاملة لجهازك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi je ne capte pas la 5G à l'intérieur de ma maison alors qu'elle est affichée dehors ?",
+    "output": "La 5G utilise des fréquences très hautes qui ont beaucoup de mal à traverser les obstacles physiques. Les murs épais, le double vitrage ou l'isolation thermique moderne (qui contient souvent de fines couches d'aluminium) agissent comme un bouclier. C'est ce qu'on appelle l'effet 'Cage de Faraday'. En intérieur, votre téléphone repasse souvent en 4G car son signal est plus pénétrant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'DNS' and why should I change it to 1.1.1.1?",
+    "output": "DNS is the 'Phonebook' of the internet. When you type 'google.com', the DNS translates it to an IP address. Your ISP's default DNS is often slow and sometimes logs your history. Switching to **1.1.1.1** (Cloudflare) or **8.8.8.8** (Google) makes your browsing feel snappier because the 'lookup' happens much faster, and it often provides better privacy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يختفي اسم شبكة الواي فاي الخاصة بي فجأة؟",
+    "output": "هناك احتمالان: إما أن المودم قام بعمل 'إعادة تشغيل' تلقائية بسبب عطل، أو أن هناك تداخلاً قوياً في القنوات جعل هاتفك غير قادر على رؤيتها. جرب الدخول للإعدادات وتغيير 'عرض القناة' (Channel Width) من 40MHz إلى **20MHz**؛ هذا يقلل السرعة قليلاً لكنه يجعل الإشارة أكثر استقراراً وقدرة على الظهور في الأماكن المزدحمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I got a new router and none of my 30 smart plugs work. Do I have to re-setup all of them from scratch?",
+    "output": "Not if you use this quick trick! If you log into your new router and change the Wi-Fi network name (SSID) and the password to perfectly match the exact name and password of your old router, your smart devices won't know the difference. They will automatically reconnect to the new router, saving you hours of tedious setup.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لدي إنترنت ألياف بسرعة 500 ميجا، لكن جهاز بلايستيشن 4 لا يتجاوز 50 ميجا بالواي فاي. هل هناك عطل؟",
+    "output": "لا يوجد عطل! جهاز بلايستيشن 4 (الإصدار القديم الأساسي) يحتوي على بطاقة واي فاي ضعيفة جداً تدعم تردد 2.4GHz فقط، وهي غير قادرة فيزيائياً على استقبال سرعات عالية. للحصول على السرعة الكاملة، يجب توصيل الجهاز بالمودم مباشرة باستخدام كابل إيثرنت، أو الترقية لجهاز أحدث مثل PS5 الذي يدعم تقنيات (Wi-Fi 6) السريعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quand je fais un 'ping' sur mon ordinateur, que signifie la valeur 'TTL' ?",
+    "output": "TTL signifie 'Time To Live' (Durée de vie). C'est un mécanisme de sécurité pour éviter qu'une donnée ne tourne en boucle indéfiniment sur internet en cas de bug réseau. Chaque fois que votre paquet de données traverse un routeur, le TTL diminue de 1. S'il atteint zéro avant d'arriver à destination, le paquet est tout simplement détruit et annulé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I put my Wi-Fi router on a thick carpet under my desk to hide all the ugly wires. Is this bad?",
+    "output": "Yes, very bad! Routers generate a lot of heat and rely on passive cooling through the small vents on their bottom and sides. A thick carpet blocks these vents and perfectly insulates the device, causing it to overheat. This leads to slow internet speeds, random disconnections, and a drastically shortened lifespan for the router. Put it on a hard, elevated surface!",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بتوصيل جهاز (CPL) لتمرير الإنترنت عبر الكهرباء في مشترك كهربائي، لكن السرعة شبه معدومة.",
+    "output": "المشترك الكهربائي (خاصة الأنواع الجيدة التي تحتوي على حماية من ارتفاع التيار Surge Protectors) يحتوي على فلاتر ومكثفات تقوم بتنقية التيار من أي 'تشويش'. لسوء الحظ، هذه الفلاتر تعتبر إشارة الإنترنت الخاصة بجهاز الـ CPL مجرد 'تشويش كهربائي' وتقوم بتدميرها أو تضعيفها بشدة! يجب دائماً توصيل أجهزة الـ CPL في قابس الجدار (الفيش) مباشرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon téléphone me dit que mon réseau Wi-Fi a une sécurité 'Faible'. Comment y remédier ?",
+    "output": "C'est parce que votre box utilise une ancienne norme de sécurité obsolète comme le WEP ou le WPA(1), qui peuvent être facilement piratées en quelques minutes. Connectez-vous à l'interface d'administration de votre box (souvent via 192.168.1.1) et changez le type de sécurité pour 'WPA2-AES' ou, si votre box est récente, le tout nouveau 'WPA3'. Votre réseau redeviendra parfaitement sécurisé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do speed tests measure in 'Mbps' instead of 'MB/s' like when I download a file to my computer?",
+    "output": "It's an old telecom standard! Internet speeds are measured in Megabits per second (Mbps - small 'b'), while computer file sizes are measured in Megabytes (MB - capital 'B'). There are exactly 8 bits in 1 Byte. So, if you are paying for a 100 Mbps connection, you divide that by 8, meaning your actual maximum download speed for a file is about 12.5 MB/s.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ترفض المكنسة الذكية الاتصال بشبكة 5GHz وتطلب فقط شبكة 2.4GHz؟",
+    "output": "الأجهزة المنزلية الذكية (مثل المكانس، المصابيح، الغسالات) لا تحتاج لسرعات إنترنت عالية لأنها ترسل أوامر بسيطة جداً. لكنها تحتاج لمدى تغطية واسع جداً للوصول إلى الراوتر من أي مكان في المنزل. تردد 2.4GHz يوفر هذا المدى الطويل والقدرة على اختراق الجدران بشكل ممتاز. كما أن شرائح 2.4GHz أرخص بكثير في التصنيع، مما يحافظ على سعر الجهاز الذكي منخفضاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'habite dans un grand immeuble et mon Wi-Fi saute sans arrêt. On m'a parlé de changer de 'canal' ?",
+    "output": "Exactement ! Le Wi-Fi utilise des canaux radio (comme les stations de radio dans une voiture). Dans un immeuble dense, si vos voisins et vous êtes tous par hasard sur le canal 6, vos box se brouillent mutuellement. Allez dans les paramètres de votre box et changez le canal Wi-Fi 2.4 GHz pour le 1, 6 ou 11 (ce sont les seuls qui ne se chevauchent pas du tout). Ou choisissez l'option 'Auto' pour que la box cherche le canal le plus vide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm on hotel Wi-Fi, but the page to enter my room number won't pop up and I have no internet. I'm stuck!",
+    "output": "Your browser is likely trying to load a secure HTTPS site as its homepage (like Google), and its strict security is blocking the hotel's redirect system. To force the captive portal login page to magically appear, simply type an old, unencrypted HTTP web address into your URL bar, such as 'http://neverssl.com'. The hotel router will easily intercept this unsecure request and redirect you to the login screen.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل استخدام شبكة واي فاي المقهى العامة آمن للدخول إلى تطبيق حسابي البنكي؟",
+    "output": "في الماضي كان هذا خطيراً جداً، لكن اليوم أصبح آمناً بفضل بروتوكول التشفير (HTTPS). عندما تدخل لتطبيق البنك أو موقعه، يتم تشفير جميع بياناتك فوراً، ولن يرى المخترقون على نفس الشبكة سوى رموز عشوائية غير مفهومة. ولكن، للوصول لأقصى درجات الأمان المطلق ولإخفاء حقيقة أنك تتصل بالبنك أساساً، يُفضل دائماً تشغيل شبكة خاصة (VPN) موثوقة قبل فتح التطبيق على الشبكات العامة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce qu'un câble Ethernet peut 'vieillir' et ralentir ma connexion avec le temps ?",
+    "output": "Un câble ne s'use pas avec l'âge s'il n'est pas touché, mais il peut s'abîmer physiquement ! Si votre câble Ethernet a été plié brusquement, écrasé par une porte, ou légèrement mordu par un animal, les très fins fils de cuivre à l'intérieur peuvent se casser ou perdre leur isolation. Cela génère des erreurs de transmission, forçant le PC à redemander les données en boucle, ce qui ralentit considérablement la vitesse globale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does simply unplugging my router for 30 seconds fix almost every internet problem?",
+    "output": "Your router is essentially a tiny, low-power computer. Over weeks and months, its memory (RAM) fills up with temporary data, and its processor gets overwhelmed by background tasks, tracking thousands of connections. Unplugging it completely clears the RAM, flushes out tiny software bugs, and forces it to establish a fresh, clean connection with your Internet Service Provider. It's the ultimate clean slate!",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت ببرمجة المودم ليسمح فقط لأجهزة (MAC Address) الخاصة بعائلتي بالاتصال بالواي فاي. هل هذا يحميني من الاختراق؟",
+    "output": "هذا الإجراء يمنع الجيران المتطفلين والهواة، لكنه لا يحميك أبداً من المخترقين المحترفين! عناوين الماك (MAC Addresses) تسافر عبر الهواء بشكل مكشوف وغير مشفر. يمكن للمخترق، باستخدام برامج بسيطة، أن 'يستمع' لشبكتك، ويلتقط عنوان الماك الخاص بهاتفك المسموح له بالدخول، ثم يقوم بتغيير عنوان جهازه ليطابق عنوانك تماماً (MAC Spoofing) ويدخل الشبكة. خط الدفاع الأهم هو دائماً كلمة سر قوية للواي فاي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la fibre optique a-t-elle un meilleur Ping que l'ADSL, alors que les ondes électriques voyagent aussi vite que la lumière ?",
+    "output": "C'est une excellente question de physique ! La lumière dans la fibre et l'électricité dans le cuivre voyagent effectivement à des vitesses très comparables. La différence de Ping vient du traitement matériel : l'ADSL doit passer par de très nombreux filtres, modulations et corrections d'erreurs complexes pour compenser le bruit électrique sur les vieux fils de cuivre, ce qui ajoute des millisecondes à chaque équipement. La fibre optique est pure, sans interférence, nécessitant beaucoup moins de traitement informatique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "If I use a free web proxy server, does it encrypt my data and protect me like a VPN does?",
+    "output": "No! This is a very common and dangerous misconception. A proxy server simply changes your IP address (so it looks like your traffic is coming from a different city or country), but it does NOT encrypt your traffic. If you use a free proxy, anyone intercepting the network—including the unknown person running the proxy server itself—can see your exact, unencrypted web traffic in plain text. Only a VPN wraps your data in a secure, encrypted tunnel.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تؤثر المرايا في المنزل على قوة إشارة الواي فاي؟",
+    "output": "نعم، تأثير المرايا كبير جداً! المرايا لا تعكس صورتك فقط، بل تحتوي على طبقة معدنية رقيقة جداً (غالباً من الفضة أو الألومنيوم) خلف الزجاج لتقوم بعكس الضوء. هذه الطبقة المعدنية تعمل كدرع يعكس إشارات الواي فاي (التي هي ببساطة موجات كهرومغناطيسية) وتمنعها من المرور من خلال الجدار. إذا وضعت المودم خلف مرآة كبيرة أو بجانب دولاب مليء بالمرايا، فأنت فعلياً تحجب الإشارة عن بقية المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon FAI dit que ma ligne a une très forte 'Atténuation'. Ça veut dire quoi ?",
+    "output": "L'atténuation (mesurée en décibels, dB) est la perte naturelle de puissance de votre signal internet au fur et à mesure qu'il voyage sur la ligne en cuivre (ADSL/VDSL). Plus vous êtes loin géographiquement du central téléphonique de l'opérateur, plus le signal 's'épuise' sur les kilomètres de câbles avant d'arriver chez vous. Une forte atténuation signifie que le signal arrive très faible, ce qui limite considérablement votre vitesse de synchronisation maximale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What happens if two devices on my home network accidentally get assigned the exact same IP address?",
+    "output": "You get an 'IP Conflict', and it causes network chaos! It's exactly like two houses on the same street having the exact same mailing address. When internet data (like a YouTube video segment) arrives, the router gets confused and doesn't know which device to send it to. Usually, one or both of the conflicting devices will completely lose internet access until you restart them or the router assigns them fresh, unique IPs.",
+    "lang": "en"
+  }
+]

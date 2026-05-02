@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الرقابة الأبوية' في المودم.",
+    "output": "ادخل للإعدادات، ابحث عن 'Parental Control'. يمكنك تحديد ساعات معينة يسمح فيها للأطفال بالاتصال، أو حظر أجهزتهم تماماً بعد وقت النوم لضمان عدم سهرهم على الإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin pirate mon Wi-Fi avec 'WPS WiFi Checker' ?",
+    "output": "Si votre WPS est activé, il est vulnérable. Désactivez le WPS dans les réglages de votre box. Vérifiez aussi la liste des appareils connectés (DHCP list); si un nom d'appareil inconnu apparaît, changez votre mot de passe immédiatement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam download stuck at 0 bytes'?",
+    "output": "This is usually a disk write error or a corrupt cache. Clear your 'Download Cache' in Steam Settings, or change your download region to a neighboring country like France or Italy to bypass local server congestion.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحتاج لـ 'عنوان IP ثابت' (Static IP)؟ وهل هو متوفر؟",
+    "output": "الـ Static IP مفيد إذا كنت تريد تشغيل كاميرات مراقبة أو سيرفر خاص وتصل إليه من الخارج بسهولة. هو متوفر عادة للمشتركين المحترفين (Pro) والمؤسسات مقابل اشتراك شهري إضافي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher un disque dur sur le port USB de ma box ?",
+    "output": "Oui, si votre box supporte le 'Media Server' ou 'Samba'. Une fois branché, vous pourrez accéder aux films et photos du disque dur depuis tous les ordinateurs et téléphones connectés au Wi-Fi de la maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 1433' for remote SQL Server access?",
+    "output": "Port 1433 is open. However, opening database ports to the public internet is a huge security risk. It's much better to use a VPN to connect to the network first and then access the SQL server locally.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد زيادة مدى الواي فاي ليصل إلى الحديقة. ماذا أفعل؟",
+    "output": "أفضل خيار هو شراء 'نقطة وصول خارجية' (Outdoor Access Point) موصلة بكابل إيثرنت من المودم. هذه الأجهزة مصممة لتحمل الرطوبة والشمس وتغطي مساحات واسعة تصل لـ 100 متر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion fibre est-elle plus lente le soir ?",
+    "output": "Même avec la fibre, le réseau global peut subir des ralentissements si tout le monde utilise des services lourds (Netflix, IPTV) en même temps. C'est souvent lié à la saturation des serveurs internationaux et non à votre ligne locale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Connection is not private' when logging into 192.168.1.1?",
+    "output": "This is a standard security warning because your modem uses a 'self-signed' certificate. Click 'Advanced' and then 'Proceed to 192.168.1.1 (unsafe)'. It's perfectly safe since you are connecting to your own device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير 'اسم الشبكة' (SSID) من هاتفي؟",
+    "output": "افتح متصفح الهاتف، اكتب 192.168.1.1، سجل الدخول (admin/admin)، اذهب لقسم 'Wireless' أو 'WLAN'، وقم بتغيير الاسم في خانة SSID. لا تنسَ الضغط على 'Save' وسيتم فصل الواي فاي وإعادة وصله بالاسم الجديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux désactiver les voyants de ma box la nuit ?",
+    "output": "Certains modèles récents ont une option 'LED Control' ou 'Night Mode' dans les paramètres avancés. Si votre modèle ne l'a pas, un petit morceau de ruban adhésif noir sur les voyants fera l'affaire sans gêner le fonctionnement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 3306' for MySQL? My dev team needs to connect.",
+    "output": "Port 3306 is open, but again, please secure it. At the very least, use the router's firewall to allow only the specific IP addresses of your dev team to access that port. Never leave MySQL open to the whole world.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينقطع الإنترنت عندما يرفع شخص ما فيديو على فيسبوك؟",
+    "output": "هذا يحدث في الـ ADSL لأن سرعة الرفع (Upload) محدودة جداً. عندما تمتلئ قناة الرفع بالكامل، لا يستطيع المودم إرسال 'طلبات الوصول' للمواقع الأخرى. تفعيل خاصية الـ 'QoS' في المودم يحل هذه المشكلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Splitter' pour brancher deux PC sur un seul port de ma box ?",
+    "output": "Non, un simple splitter de câble Ethernet ne fonctionne pas comme ça. Il vous faut un 'Switch Ethernet'. C'est un petit boîtier pas cher qui permet de multiplier un port en 5 ou 8 ports sans perdre de vitesse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'High Jitter' on my internet connection?",
+    "output": "Jitter is caused by network congestion. If you're on Wi-Fi, move closer to the router. If you're on Ethernet, check if someone else is using 'BitTorrent' or high-res IPTV. Jitter is often improved by setting up 'Smart Queue Management' (SQM).",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة استهلاك كل جهاز متصل بالمودم على حدة. كيف؟",
+    "output": "معظم أجهزة المودم العادية لا توفر هذا التفصيل. ستحتاج لراوتر احترافي (مثل Mikrotik أو TP-Link Archer) لمراقبة استهلاك كل جهاز بالجيغابايت. المودم العادي يظهر لك فقط الأجهزة المتصلة حالياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box a pris la foudre ?",
+    "output": "Si après un orage aucun voyant ne s'allume (même branchée) ou si tous les voyants restent allumés de façon fixe et que vous sentez une odeur de brûlé, elle est grillée. Il faudra la remplacer en agence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 445' for Windows File Sharing (SMB) over the internet?",
+    "output": "Absolutely not. We block Port 445 at the network level because it's extremely dangerous (used by ransomware like WannaCry). If you need to share files over the internet, use a VPN or a cloud service like Google Drive/Dropbox.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني المودم 'تحديث البرنامج' (Firmware)؟",
+    "output": "تحديث الـ Firmware ضروري لسد الثغرات الأمنية وتحسين أداء الواي فاي. المودم يقوم بذلك تلقائياً في أغلب الأحيان، لكن إذا طلب منك يدوياً، فتأكد من عدم إطفاء الكهرباء أثناء التحديث لكي لا يتلف الجهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma box fibre comme un simple point d'accès ?",
+    "output": "Oui, en désactivant le DHCP et en lui donnant une IP fixe dans la plage de votre routeur principal. Branchez ensuite le câble venant du routeur principal sur l'un des ports LAN de la box fibre. Elle servira alors de diffuseur Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'DNS_PROBE_FINISHED_BAD_CONFIG'?",
+    "output": "This usually happens when your system's DNS settings are messed up by a VPN or a third-party antivirus. Reset your DNS to 'Automatic' in Windows settings, and then restart the 'DNS Client' service from the 'Services.msc' menu.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة إذا كان بإمكاني نقل 'خط الألياف' معي عند تغيير السكن.",
+    "output": "نعم، يمكنك طلب 'نقل الخط' في الوكالة التجارية. سيقوم التقنيون بفحص توافر الألياف في منطقتك الجديدة ونقل اشتراكك بنفس الرقم والسرعة، مع دفع رسوم تركيب بسيطة للموقع الجديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble Ethernet est un 'Cat5' ou un 'Cat6' ?",
+    "output": "Regardez les inscriptions sur la gaine du câble. Si c'est écrit 'Cat5', vous êtes limité à 100 Mbps. Si c'est 'Cat5e' ou 'Cat6', vous pouvez atteindre 1000 Mbps (1 Gbps). C'est crucial pour profiter d'un abonnement fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 161' for SNMP network management?",
+    "output": "Yes, Port 161 (UDP) is open. It's very useful for monitoring your network's health remotely. Make sure to use 'Community Strings' that are hard to guess, or better yet, use SNMPv3 for encrypted communication.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي إشارة الواي فاي 'علامة تعجب' (!) بجانبها؟",
+    "output": "هذا يعني أن هاتفك متصل بالمودم لكن المودم غير متصل بالإنترنت. قد يكون السبب انتهاء الاشتراك أو خلل في الخط الخارجي. تأكد من مصابيح المودم؛ إذا كان مصباح 'Internet' مطفأ، فالمشكلة من الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux cacher mon Wi-Fi pour qu'il soit invisible ?",
+    "output": "Oui, en cochant l'option 'Hide SSID' dans les réglages WLAN. Votre réseau n'apparaîtra plus dans la liste. Pour vous connecter, vous devrez entrer manuellement le nom exact (SSID) et le mot de passe sur chaque appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'The connection has timed out' only on specific websites?",
+    "output": "This is often an MTU (Maximum Transmission Unit) issue. Some routers have an MTU of 1500, but some network paths need 1492. Try lowering the MTU in your router settings; it often fixes 'partial' internet access problems.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد حظر جهاز معين من الواي فاي نهائياً. كيف؟",
+    "output": "استخدم خاصية 'MAC Filtering'. أدخل لصفحة المودم، ابحث عن 'Blacklist'، وأضف عنوان الـ MAC الخاص بالجهاز الذي تريد حظره. لن يستطيع الاتصال حتى لو عرف كلمة السر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Injecteur PoE' avec ma box ?",
+    "output": "Oui, si vous avez un point d'accès Wi-Fi ou une caméra qui s'alimente par Ethernet. Branchez l'injecteur entre votre box et l'appareil. Cela vous permet d'alimenter l'appareil via le câble réseau sans avoir besoin d'une prise électrique à côté.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 993' and 'Port 465' for my secure email server?",
+    "output": "Yes, Port 993 (IMAP over SSL) and Port 465 (SMTP over SSL) are both open. These are the modern standards for secure email. Avoid using the old Port 110 or Port 25 as they are not encrypted.",
+    "lang": "en"
+  }
+]

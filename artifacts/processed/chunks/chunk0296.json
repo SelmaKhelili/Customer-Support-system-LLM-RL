@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Est-ce que le vent peut couper ma connexion internet ?",
+    "output": "Pour la Fibre, non. Pour la 4G, un vent violent peut légèrement faire bouger les antennes sur les tours, mais c'est rare. Par contre, si vous avez des câbles aériens (ADSL), le vent peut frotter les fils contre des branches et créer des micro-coupures.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My laptop doesn't have an Ethernet port. How do I get stable gaming internet?",
+    "output": "Get a **USB 3.0 to Gigabit Ethernet Adapter**. It costs less than a fancy pizza and gives you a rock-solid wired connection. It's much better for gaming than even the best Wi-Fi, especially in crowded apartment buildings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'Repeater' يقلل سرعة الإنترنت فعلاً؟",
+    "output": "نعم، للأسف. المكرر التقليدي يستقبل الإشارة ويعيد بثها، مما يقلل السرعة للنصف تقريباً لأنه يستخدم نفس القناة للإرسال والاستقبال. إذا كنت تريد الحفاظ على السرعة كاملة، استخدم نظام **Mesh** أو وصل المكرر بكابل إيثرنت (Access Point Mode).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser mon Wi-Fi contre les applications de 'Hack' ?",
+    "output": "La règle d'or : Désactivez le **WPS** dans les paramètres. C'est la porte d'entrée préférée de ces applis. Ensuite, utilisez le chiffrement **WPA2-AES** avec un mot de passe qui contient des majuscules, des chiffres et des symboles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet speed test show 94Mbps when I pay for 300Mbps?",
+    "output": "That '94Mbps' is a classic sign of a **100Mbps bottleneck**. Check your Ethernet cable; if it's an old Cat5 (4 wires inside), it's capped at 100. You need a **Cat5e or Cat6** (8 wires) to break the 100Mbps barrier.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المودم 'تحديث البرنامج' تلقائياً في منتصف الليل؟",
+    "output": "نحن نبرمج التحديثات في أوقات يكون فيها الاستهلاك أقل ما يمكن (عادة بين 2 و 4 صباحاً). هذه التحديثات تسد ثغرات أمنية وتحسن استقرار المودم. لا تطفئ الجهاز إذا رأيت الأضواء تومض بشكل غريب في ذلك الوقت!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un disque dur externe comme 'Cloud' personnel avec ma box ?",
+    "output": "Oui, si votre box a un port USB bleu (USB 3.0). Branchez-le et activez le service **Samba** ou **FTP** dans l'interface. Vous pourrez alors accéder à vos films et documents depuis n'importe quel appareil connecté au Wi-Fi de la maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does 'Airplane Mode' help fix signal issues?",
+    "output": "Strangely, yes! Toggling Airplane Mode on and off for 10 seconds forces your phone to disconnect and re-scan for the strongest nearby tower. It's the 'Have you tried turning it off and on again' for mobile networks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد حظر المواقع الإباحية من المودم مباشرة. كيف؟",
+    "output": "أسهل طريقة هي تغيير الـ DNS في إعدادات المودم إلى **CleanBrowsing** أو **AdGuard Family**. استخدم العناوين: 185.228.168.168 و 185.228.169.168. سيتم حظر هذه المواقع تلقائياً على كل أجهزة البيت بدون برامج إضافية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon ping monte à 500ms quand ma sœur utilise Instagram ?",
+    "output": "Instagram charge des vidéos et des photos en haute résolution dès que vous scrollez. Sur une connexion ADSL, cela sature le 'téléchargement' et crée un bouchon pour vos données de jeu. C'est le fameux effet **Bufferbloat**.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is 5G internet better than Fiber for home use?",
+    "output": "5G is fast, but it's 'moody.' It depends on the weather, how many people are on the tower, and if you're standing behind a thick wall. **Fiber** is a dedicated glass line to your house—it's consistent, has lower ping, and doesn't care if it's raining outside.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل لمبة 'ALM' الحمراء في المودم؟",
+    "output": "كلمة ALM تعني 'Alarm'. إذا كانت مشتعلة باللون الأحمر، فهذا يعني وجود مشكلة هاردوير في المودم أو فشل في قراءة البيانات من الخط. حاول إعادة تشغيل الجهاز؛ إذا بقيت حمراء، فقد يحتاج المودم للاستبدال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Peut-on brancher un téléphone sans fil (DECT) sur la box fibre ?",
+    "output": "Oui, absolument. Branchez la base de votre téléphone sur le port 'TEL' ou 'Phone' à l'arrière de la box. Vous pourrez utiliser votre ligne fixe avec la clarté de la voix sur IP (VoIP), sans les parasites des anciennes lignes en cuivre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How can I see who is stealing my Wi-Fi right now?",
+    "output": "Log into **192.168.1.1**, go to 'Status' and look for **'DHCP Client List'** or **'WLAN Station List'**. If you see 'Android-xyz' or 'iPhone-Guest' and you don't recognize it, it's time to change your password and kick them out!",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصل إشارة الواي فاي للمطبخ رغم قربه من الصالون؟",
+    "output": "المطبخ مليء بـ 'أعداء الواي فاي'. الثلاجة، الميكروويف، والأواني المعدنية تعكس وتشتت الإشارة اللاسلكية. أيضاً، السيراميك (الفاينس) في الجدران يحتوي على مواد تصعب اختراق الإشارة. حاول وضع المودم بعيداً عن المطبخ أو استخدم مكرر إشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise un 'Amplificateur' qui brouille mon signal ?",
+    "output": "Si vous voyez un réseau Wi-Fi avec un signal extrêmement fort (plus fort que le vôtre alors que vous êtes à côté de votre box), c'est possible. Dans ce cas, changez votre 'Canal' (Channel) en mode manuel pour éviter les interférences.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I lost my ADSL splitter. Can I plug the modem directly into the wall?",
+    "output": "Yes, but you won't be able to use your landline phone at the same time. If you plug a phone directly without a splitter, every time someone calls, your internet will disconnect. For internet-only use, a direct connection is actually slightly cleaner.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر 'الرسيفر' الموصول بالإنترنت على سرعة التصفح؟",
+    "output": "نعم، خاصة إذا كان يشغل قنوات IPTV بدقة عالية. جهاز الاستقبال يستهلك كمية كبيرة من البيانات بشكل مستمر. إذا لاحظت ثقلاً، حاول خفض جودة البث في الرسيفر من FHD إلى HD وستلاحظ فرقاً في سرعة بقية الأجهزة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma box fait un petit bruit de sifflement. Est-ce dangereux ?",
+    "output": "Ce 'coil whine' est souvent dû à un transformateur électrique fatigué. Ce n'est pas explosif, mais cela signifie que l'alimentation pourrait lâcher bientôt. Essayez de brancher la box sur une autre prise, ou demandez un changement de bloc d'alimentation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the best DNS for gaming in Algeria?",
+    "output": "Usually, **Cloudflare (1.1.1.1)** gives the best ping to European servers. **Google (8.8.8.8)** is more stable for general browsing. You can test both and see which one handles your favorite game's lag better.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة الـ 4G في الملاعب أو التجمعات الكبيرة؟",
+    "output": "هذا يسمى 'ازدحام البرج'. كل برج اتصالات له سعة محددة، وعندما يتصل آلاف الأشخاص في نفس اللحظة ونفس المكان، تتقسم السرعة على الجميع لتصبح بطيئة جداً. هو أمر مؤقت ينتهي بمجرد ابتعادك عن التجمع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble Ethernet de 100 mètres ?",
+    "output": "C'est la limite théorique. Jusqu'à 100 mètres, un câble **Cat6** fonctionnera sans perte. Au-delà, le signal s'affaiblit et vous aurez besoin d'un 'Switch' au milieu pour amplifier le signal. Pour une maison, 100m c'est largement suffisant !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I factory reset my modem if I forgot the admin password?",
+    "output": "Find the tiny hole labeled 'Reset' on the back. While the modem is ON, push a paperclip inside for **10-15 seconds** until all lights flash. Warning: This wipes everything! You'll need to re-enter your internet username and password from your contract.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تشغيل 'كاميرات المراقبة' على إنترنت 4G؟",
+    "output": "نعم، لكن احذر! الكاميرات تستهلك 'رفع البيانات' (Upload) باستمرار إذا كنت تشاهدها من الخارج. هذا قد ينهي باقة الـ 4G في أيام قليلة. يفضل ضبط الكاميرات على 'التسجيل عند الحركة فقط' لتقليل استهلاك البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma tablette ne voit pas le réseau Wi-Fi 5GHz ?",
+    "output": "Votre tablette est probablement un peu ancienne ou d'entrée de gamme. Le Wi-Fi 5GHz (Norme AC/AX) demande une puce spécifique. Si elle ne le voit pas, connectez-vous au 2.4GHz ; c'est moins rapide, mais ça fonctionne très bien pour la lecture vidéo.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it okay to keep the modem on 24/7?",
+    "output": "Absolutely. Modems are designed to run for months without stopping. In fact, turning it off and on every day can sometimes cause 'line instability' alerts at the central office. Just give it a 5-minute 'nap' (restart) once a week to clear its memory.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المتصفح 'شهادة أمان' عند الدخول لمواقع معينة؟",
+    "output": "غالباً لأن 'تاريخ ووقت' جهازك غير مضبوطين بدقة. الإنترنت يعتمد على الوقت لمطابقة شهادات الأمان (SSL). تأكد أن ساعتك مضبوطة على توقيت الجزائر وتاريخ اليوم، وستختفي الرسالة فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser ma box comme répéteur pour une autre box ?",
+    "output": "Pas nativement avec le logiciel d'origine. Mais vous pouvez la brancher par câble Ethernet et désactiver le mode 'DHCP'. Elle deviendra alors un **Point d'Accès** Wi-Fi très performant pour couvrir une zone morte de la maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi keeps disconnecting' on Android?",
+    "output": "Go to Wi-Fi settings and turn off **'Switch to mobile data automatically.'** Sometimes your phone thinks the Wi-Fi is 'weak' for a split second and jumps to 4G, causing a disconnect. Keeping it locked to Wi-Fi fixes the annoying drops.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل أحتاج لتركيب 'مانع الصواعق' لخيط الهاتف؟",
+    "output": "إذا كنت تسكن في منطقة تكثر فيها العواصف الرعدية، فنعم. 'Surge Protector' صغير يوضع بين خيط الحائط والمودم يمكنه حماية جهازك من الاحتراق في حال ضربت الصاعقة أعمدة الهاتف القريبة.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I change my 'Billing Cycle' to start on the 1st of every month?",
+    "output": "Billing cycles are usually fixed based on your activation date. However, for corporate accounts, we can adjust the cycle to match your accounting period. Please visit your account manager for this request.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'رصيد الهدية' (Bonus) الذي حصلت عليه.",
+    "output": "رصيد الهدية يتفعل تلقائياً وله أولوية في الاستهلاك قبل الرصيد الأساسي. يمكنك التحقق من حجم الهدية وتاريخ انتهائها عبر طلب الكود *100#.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am moving to a new house. Do I need to cancel my contract and start over?",
+    "output": "No, you don't need to cancel. You can request a 'Line Transfer'. Visit our agency with your ID and the new address. If the new location is Fiber-ready, we will move your service. A technician will visit to install the new socket, and your current equipment will be reconfigured.",
+    "lang": "en"
+  },
+  {
+    "instruction": "توفي صاحب الخط (والدي)، كيف يمكنني تحويل الحساب لاسمي؟",
+    "output": "نعزيكم في فقيدكم. لنقل الملكية، يرجى زيارة الوكالة وتقديم شهادة الوفاة، بطاقة هويتك، وطلب خطي. سيتم نقل الخط لاسمك بنفس الرقم والمميزات دون انقطاع في الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux suspendre mon forfait mobile car je vais étudier à l'étranger pendant 6 mois ?",
+    "output": "Oui, vous pouvez demander une 'Mise en Veille' prolongée en agence. Cela bloque la consommation mais préserve votre numéro de téléphone. Des frais de maintien de ligne réduits seront appliqués mensuellement durant votre absence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I upgrade from ADSL to Fiber? Is it a different bill?",
+    "output": "To upgrade, check eligibility on our app first. If eligible, visit an agency to sign the new Fiber contract. Your billing will change to the Fiber tier starting from the activation date, and a technician will install the ONT box at your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تم قطع الحرارة عن هاتفي الثابت رغم أنني دفعت فاتورة الإنترنت؟",
+    "output": "في بعض الاشتراكات، فاتورة الهاتف الثابت (المكالمات) منفصلة عن فاتورة الإنترنت. تأكد من سداد المستحقات المتأخرة للمكالمات عبر تطبيق 'بريدي موب' أو الوكالة التجارية لتفعيل الحرارة فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment récupérer mon dépôt de garantie après avoir résilié mon contrat ?",
+    "output": "Après la résiliation effective et le rendu de tous les équipements (modem, décodeur) en bon état, le remboursement du dépôt de garantie s'effectue par chèque ou virement bancaire sous un délai de 30 jours ouvrables.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I found a charge on my bill for 'Premium SMS'. What is this?",
+    "output": "Premium SMS charges occur when you subscribe to third-party services like daily horoscopes, games, or voting. You can block all future premium services by sending 'STOP' to the short-code mentioned in the SMS or via our app settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد شراء 'مودم خارجي' (Outdoor) لتقوية إشارة الـ 4G، هل تبيعونها؟",
+    "output": "نوفر أجهزة مودم 4G متطورة تدعم الهوائيات الخارجية. يمكنك شراء 'Outdoor CPE' من وكالاتنا الكبرى؛ يتميز بقدرته على لقط الإشارة من مسافات بعيدة وهو مقاوم للظروف الجوية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon adresse de facturation pour recevoir mes factures au bureau ?",
+    "output": "Oui, vous pouvez modifier votre adresse de correspondance directement dans votre 'Espace Client' en ligne ou en contactant le service client. Cela n'affectera pas l'adresse physique de l'installation de votre ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What happens if I don't pay my bill for two consecutive months?",
+    "output": "Your service will be restricted to incoming calls/limited speed first. After 60 days of non-payment, the line will be suspended. If it reaches 90 days, the contract is terminated, and the number may be recycled. We recommend paying via app to avoid this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير 'كود الـ PIN' الخاص بشريحتي إلى رقم أحفظه؟",
+    "output": "من إعدادات الهاتف، اذهب إلى 'الأمان' > 'قفل بطاقة SIM' > 'تغيير PIN'. ستحتاج لإدخال الكود القديم (الافتراضي 0000) ثم الكود الجديد مرتين. تأكد من عدم نسيانه لتجنب غلق الشريحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon entreprise a besoin d'un débit garanti (SLA). Quelle offre choisir ?",
+    "output": "Pour un débit garanti avec une GTR (Garantie de Temps de Rétablissement), vous devez souscrire à nos offres 'Ligne Spécialisée' ou 'Fibre Pro'. Contactez notre département 'Grands Comptes' pour un devis personnalisé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use my 4G SIM card in a tablet that only supports 3G?",
+    "output": "Yes, our 4G SIM cards are backwards compatible. It will work in your 3G tablet, but your internet speed will be limited to 3G standards (maximum 42 Mbps) regardless of your 4G data plan.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني دفع الفاتورة عن طريق 'جهاز الصراف الآلي' (ATM)؟",
+    "output": "نعم، يمكنك استخدام بطاقة 'الذهبية' في أجهزة الصراف التابعة لبريد الجزائر. اختر 'خدمات دفع الفواتير'، ثم أدخل رقم هاتفك أو رقم الزبون واتبع الخطوات لإتمام الدفع والحصول على وصل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma demande de fibre a été validée par l'étude technique ?",
+    "output": "Vous recevrez un SMS de confirmation une fois l'étude terminée. Vous pouvez également suivre l'avancement de votre dossier sur notre portail web en saisissant votre numéro de demande (Ticket ID).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I accidentally blocked my SIM. It's asking for a PUK code. Where is it?",
+    "output": "The PUK code is an 8-digit number printed on the back of the original plastic SIM holder. If you lost it, log in to our mobile app and check 'My SIM Info' to see your PUK code instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصلني تنبيهات الفواتير عبر البريد الإلكتروني؟",
+    "output": "تأكد من تحديث بريدك الإلكتروني في 'فضاء الزبون'. أيضاً، يرجى فحص صندوق 'الرسائل غير المرغوب فيها' (Spam). ننصح بإضافة عنوان بريدنا الرسمي لقائمة جهات الاتصال الموثوقة لديك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Splitter' HDMI pour brancher mon décodeur sur deux TV ?",
+    "output": "Oui, un splitter HDMI permettra d'afficher la même image sur deux téléviseurs simultanément. Cependant, vous ne pourrez pas regarder deux chaînes différentes. Pour cela, il faut l'option 'Multi-TV'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I setup 'Call Barring' for international calls on my phone?",
+    "output": "To bar all outgoing international calls, dial *331*0000# (where 0000 is the default password). To cancel it, dial #331*0000#. This is useful for preventing accidental high-cost international charges.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على 'رقم سري' جديد لخدمة الرد الآلي.",
+    "output": "يمكنك إعادة تعيين الرقم السري بالاتصال على 123 من هاتفك واتباع التعليمات الصوتية، أو بزيارة الوكالة لإعادة الضبط يدوياً بعد التحقق من ملكية الخط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la limite de validité d'une carte de recharge ?",
+    "output": "Une fois achetée, la carte de recharge est généralement valable 12 à 24 mois (la date est imprimée au dos). Une fois le code utilisé, la durée de validité du crédit dépend du montant rechargé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I hide my number for just one specific call?",
+    "output": "Yes, on most networks, you can dial #31# followed by the phone number you wish to call. This will hide your Caller ID for that specific call only, without changing your permanent settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'خطأ في بطاقة SIM' عند تشغيل الهاتف؟",
+    "output": "جرب تنظيف الشريحة بقطعة قماش ناعمة وإعادة إدخالها. إذا استمر الخطأ، جرب الشريحة في هاتف آخر. في حال لم تعمل، فهذا يعني أنها تالفة وتحتاج لاستبدال (SIM Swap) من الوكالة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer mon téléphone pour qu'il ne consomme pas de données en arrière-plan ?",
+    "output": "Allez dans Paramètres > Connexions > Utilisation des données > Économiseur de données (Activer). Cela empêchera les applications de télécharger des mises à jour ou du contenu sans que vous ne les utilisiez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I am a tourist. Do you have a special SIM for short stays?",
+    "output": "Yes, we offer a 'Visitor SIM' valid for 30 days. It comes pre-loaded with high-speed data and local minutes. You only need your passport to purchase and activate it at the airport or any of our agencies.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خدمة التجوال' لبيانات الإنترنت فقط.",
+    "output": "بعد تفعيل التجوال عبر *600#، اذهب لإعدادات هاتفك وفعل 'Roaming Data'. ننصح بشراء 'باقة تجوال' مخصصة لتجنب الرسوم العالية للبيانات خارج البلاد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon modem ADSL par un modem VDSL plus performant ?",
+    "output": "Oui, si votre ligne supporte la technologie VDSL. Vous pouvez acheter un modem VDSL en agence. Il permet d'atteindre des vitesses allant jusqu'à 50 ou 100 Mbps selon la distance avec le répartiteur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I block 'Telemarketing' calls on my mobile?",
+    "output": "You can add your number to our 'Do Not Call' registry via the app. Also, most smartphones allow you to enable 'Spam Protection' in the dialer settings to automatically filter known telemarketing numbers.",
+    "lang": "en"
+  }
+]

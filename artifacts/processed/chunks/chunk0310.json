@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I set up a guest Wi-Fi so friends don't see my private files?",
+    "output": "Log into your router and look for 'Guest Network' in the Wireless settings. Enable it and give it a different name and password. This creates a separate 'bubble' for your friends that has internet but zero access to your PC or NAS.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'SNR' وكيف أعرف إذا كان جرحاً في السلك؟",
+    "output": "الـ SNR هو 'نسبة الإشارة إلى الضجيج'. إذا كان الرقم أقل من 6dB، فخطك سيعاني من انقطاعات كثيرة. إذا كان الرقم يتغير كثيراً عند تحريك سلك الهاتف، فهناك جرح أو تلامس غير جيد في الأسلاك يحتاج لإصلاح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléchargement s'arrête à 99% ?",
+    "output": "C'est souvent l'antivirus qui scanne le fichier avant de donner le feu vert final. Si ça reste bloqué, c'est peut-être que votre disque dur est plein ou que le serveur a coupé la connexion. Réessayez avec un gestionnaire de téléchargement comme IDM.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What should I do if my Wi-Fi password works on my phone but not on my laptop?",
+    "output": "Your laptop might be 'remembering' an old security setting. Go to 'Known Networks,' forget your Wi-Fi, and reconnect from scratch. Also, check if your 'Caps Lock' is on—it's the #1 reason for password failures!",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تغيير مكان المودم إلى غرفة أخرى؟",
+    "output": "في الـ ADSL نعم، فقط انقل خيط الهاتف. لكن في الألياف (Fiber)، الأمر صعب لأن خيط الألياف الأصفر قصير وحساس جداً. إذا أردت نقله، ستحتاج لشراء 'تطويلة' ألياف بصرية جاهزة أو طلب تقني لعمل 'لحام' جديد للفيشة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment limiter la vitesse Wi-Fi pour mes enfants sans couper internet ?",
+    "output": "Allez dans les paramètres **QoS** ou **Bandwidth Control**. Vous pouvez limiter le débit d'une adresse IP spécifique à 2 Mbps par exemple. Ils pourront faire leurs devoirs, mais pas regarder de vidéos en 4K pendant que vous travaillez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi doesn't have a valid IP configuration'?",
+    "output": "Open Command Prompt as Admin and type: `netsh winsock reset` then restart your computer. This resets the whole network 'engine' of Windows and usually fixes that annoying IP error in one go.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني المودم دائماً 'تحديث' المتصفح؟",
+    "output": "المودم لا يطلب ذلك، بل قد يكون الموقع الذي تزوره. إذا ظهرت لك رسالة تحديث فجأة عند فتح أي موقع، فاحذر! قد يكون هناك مخترق غير إعدادات الـ DNS في مودمك ليوجهك لصفحات وهمية لسرقة بياناتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un répéteur Wi-Fi avec la fibre ?",
+    "output": "Oui, mais sachez qu'un répéteur Wi-Fi 'standard' divise souvent votre vitesse par deux. Si vous avez la fibre 100 Mbps, vous n'aurez que 50 Mbps derrière le répéteur. Pour garder toute la vitesse, préférez un système **Mesh**.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it true that turning the router upside down improves signal downstairs?",
+    "output": "That's a tech myth! Router antennas send signal in a 'donut' shape horizontally. Turning it upside down won't change physics. If you want signal downstairs, place the router on the floor (not recommended for ground floor) or use a wired access point.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Beamforming' وهل أفعّلها؟",
+    "output": "نعم، فعّلها فوراً! هي ميزة تجعل المودم 'يوجه' الإشارة مباشرة نحو جهازك بدلاً من نشرها في كل اتجاه كالمصباح العادي. هذا يحسن السرعة والاستقرار للأجهزة البعيدة قليلاً عن المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma tablette Android perd la connexion Wi-Fi toutes les 10 minutes ?",
+    "output": "Vérifiez si le mode 'Économie d'énergie' est activé. Android coupe souvent le Wi-Fi quand l'écran s'éteint pour économiser la batterie. Désactivez l'option 'Wi-Fi en veille' dans les paramètres avancés de la tablette.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I forward Port 80 for my home server?",
+    "output": "Find 'Port Forwarding' in your router. Set Internal/External port to 80, protocol to TCP, and enter your server's local IP. **Warning:** Many ISPs block Port 80 for security. If it doesn't work, try Port 8080 or 8888 instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام مودم 4G في البيت مع شريحة هاتف؟",
+    "output": "نعم، مودمات 4G (مثل التي تبيعها موبيليس أو أوريدو) تعمل بوضع شريحة داتا بداخلها. هي ممتازة كحل احتياطي عند انقطاع الألياف، أو إذا كنت تسكن في منطقة لا تصلها الخطوط الأرضية بعد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment protéger ma box des surtensions électriques ?",
+    "output": "Utilisez une **prise parafoudre** ou un petit **onduleur (UPS)**. L'onduleur est le top car il stabilise le courant et permet à votre internet de rester allumé même pendant une coupure d'électricité de 15-20 minutes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Reset' button and when should I NEVER press it?",
+    "output": "The Reset button clears EVERYTHING. Never press it unless you have your ISP username and password ready. If you reset it and don't know your credentials, you'll be without internet until you find your contract papers or visit the agency.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يشتعل الضوء الأحمر في كلمة 'LOS' عند تحريك المودم؟",
+    "output": "لأن خيط الألياف الأصفر حساس جداً. بمجرد تحريكه قد يخرج من مكانه قليلاً أو ينثني بشكل يمنع مرور الضوء. تأكد من أن السلك مركب جيداً وبدون انحناءات حادة. إذا استمر اللون الأحمر، فهناك قطع داخلي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer la fréquence de mon Wi-Fi de 2.4 à 5GHz ?",
+    "output": "Vous ne 'changez' pas, vous activez l'un ou l'autre (ou les deux). Si votre modem est Dual-Band, allez dans les réglages et activez le '5GHz'. Donnez-lui un nom différent pour être sûr de savoir sur quel réseau vous êtes connecté.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam Download is dropping to 0 Mbps'?",
+    "output": "Steam downloads and installs at the same time. If your disk is slow (HDD), Steam stops the download to wait for the disk to catch up. Try changing your 'Download Region' in Steam settings to 'France' or 'Italy' for better routing from Algeria.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'WPA2' و 'WPA3' في الأمان؟",
+    "output": "الـ WPA3 هو أحدث نظام حماية وأصعب بكثير في الاختراق من WPA2. إذا كان مودمك وهاتفك يدعمانه، فاستخدمه فوراً. هو يحميك حتى لو كانت كلمة سرك بسيطة، ويجعل من الصعب على الجيران كشفها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box fibre a une prise téléphone (RJ11) derrière ?",
+    "output": "C'est pour le service 'VoIP' (Voice over IP). Dans l'offre fibre, votre téléphone fixe ne se branche plus au mur, mais directement sur la box. C'est comme ça que vous gardez votre numéro fixe tout en étant sur le réseau fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I hide my Wi-Fi name and still connect to it?",
+    "output": "Yes, it's called 'Hiding the SSID.' You can do this in the Wireless settings. To connect, you'll have to manually type the name and password on your device. It adds a layer of 'privacy,' but hackers can still find it with the right tools.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المودم 'تغيير كلمة السر' عند أول دخول؟",
+    "output": "لأنه يأتي بكلمة سر افتراضية سهلة جداً (مثل admin). إذا لم تغيرها، يمكن لأي شخص متصل بالويفي الدخول لإعداداتك والتجسس عليك أو قطع الإنترنت عنك. هي خطوة أمنية ضرورية جداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin pirate mon Wi-Fi ?",
+    "output": "Téléchargez une application comme **Fing** sur votre téléphone. Elle va scanner votre réseau et vous lister tous les appareils connectés. Si vous voyez une marque de téléphone que vous ne possédez pas, c'est qu'il y a un intrus !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'High Ping' only during rainy weather?",
+    "output": "Rain affects ADSL copper lines if they are old or have bad insulation. Water causes 'noise' on the line. Sadly, you can't fix this yourself. You need to ask the technician to check the external cables or, better yet, upgrade to Fiber which ignores rain completely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'QoS' ولماذا هي مهمة للاعبين؟",
+    "output": "الـ QoS تعني 'جودة الخدمة'. تسمح لك بإخبار المودم أن 'ألعاب الأونلاين أهم من تحميل الأفلام'. بهذا، إذا بدأ شخص آخر في البيت بمشاهدة يوتيوب، المودم سيحافظ على سرعة بيانات اللعبة لكي لا يرتفع البينغ عندك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un VPN sur ma Smart TV ?",
+    "output": "Directement sur la TV, c'est rare (sauf Android TV). Sinon, vous devez installer le VPN sur votre routeur ou partager la connexion de votre PC via Wi-Fi. C'est utile pour voir des catalogues Netflix d'autres pays !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is there a maximum number of devices a home router can handle?",
+    "output": "Standard home routers start to struggle after 15-20 devices. They run out of memory (RAM) to track all the connections. If you have a 'Smart Home' with 30+ bulbs and plugs, you definitely need a professional Access Point.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الإنترنت الأرضي' أثناء انقطاع الكهرباء؟",
+    "output": "لأن المودم يحتاج للكهرباء ليعمل. لكن الجيد في الأمر أن شبكة الألياف تظل شغالة. إذا اشتريت 'Mini UPS' للمودم، ستحصل على إنترنت لمدة 4-6 ساعات حتى والكهرباء منقطعة في كل الحي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le débit est plus lent le vendredi après-midi ?",
+    "output": "C'est 'l'effet weekend'. Tout le monde est à la maison et utilise internet en même temps dans votre quartier. Même si vous avez la fibre, le réseau global peut saturer un peu. C'est le moment idéal pour faire une pause numérique !",
+    "lang": "fr"
+  }
+]

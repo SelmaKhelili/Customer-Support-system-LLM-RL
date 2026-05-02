@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi la 'Facturation à la Performance' ?",
+    "output": "Si votre débit internet était inférieur à 80% de la promesse ce mois-ci, le support réduit votre facture automatiquement de 20%. En 2026, c'est la logistique de la 'Loyauté Contractuelle'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Remote Battery Optimization' service?",
+    "output": "Support agents can analyze which apps are draining your phone battery and suggest cloud-offloading to save power. In 2026, it’s the logistics of 'Device Longevity'—making tech last longer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تم اعتماد 'الدردشة الصوتية' بدل 'الكتابة' في الدعم؟",
+    "output": "لأنها أسرع وأكثر طبيعية، خاصة لمستعملي الهواتف أثناء التنقل؛ الـ AI يحول الصوت لنص ويفهم الطلب. في 2026، هي 'لوجستية الكفاءة الزمنية'؛ تحدث، سيتم الحل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 proposent-ils des 'Pauses Numériques' ?",
+    "output": "Le support client vous envoie un message : 'Vous avez passé 10h sur écran aujourd'hui, et si vous alliez marcher au parc du Hamma ?'. C'est la logistique du 'Bien-être Numérique' (Digital Wellness).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Knowledge Base Logistics' in 2026?",
+    "output": "A centralized database where every solution to a problem is indexed by AI, so no customer ever hears 'I don't know'. In 2026, it’s the logistics of 'Total Information Access' for every agent.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يتم التعامل مع 'سرقة الهوية' في 2026؟",
+    "output": "بمجرد التبليغ، يقوم الدعم بتجميد كل الحسابات المرتبطة برقمك عبر بيومترية الوجه في ثوانٍ. في 2026، هي 'لوجستية الاستجابة للأزمات'؛ حمايتك أسرع من السارق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Support Durable' ?",
+    "output": "Un service qui vous encourage à réparer vos anciens appareils plutôt qu'à en acheter de nouveaux, en fournissant des guides et des pièces. C'est la logistique de 'la Consommation Responsable'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Assisted Sales Support'?",
+    "output": "An agent that helps you pick the phone that matches your usage patterns and budget perfectly using data analytics. In 2026, it’s the logistics of 'The Honest Sale'—getting only what you need.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'المساعدة التقنية' تصل للمدارس أسبوعياً؟",
+    "output": "لضمان أن كل أجهزة 'اللوحات الرقمية' للتلاميذ تعمل بكفاءة، وتدريب المعلمين على جديد الشبكات. في 2026، هي 'لوجستية دعم التعليم الرقمي'؛ التكنولوجيا هي شريك المدرسة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 sont-ils des 'Terminaux de Vote' pour les services ?",
+    "output": "Vous pouvez voter pour les nouvelles fonctionnalités que vous voulez voir dans l'appli de votre opérateur. C'est la logistique de la 'Co-Création' entre l'entreprise et ses clients.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Instant Roaming Support'?",
+    "output": "A 24/7 dedicated line for Algerians traveling abroad to solve connectivity or payment issues instantly. In 2026, it’s the logistics of 'The Global Citizen'—never feeling alone far from home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'البطاقة الذهبية' في دفع تعويضات 'تأمين الهاتف'؟",
+    "output": "بمجرد تأكيد الضرر من طرف تقني معتمد، يصل مبلغ التأمين لحسابك فوراً لشراء جهاز جديد. في 2026، هي 'لوجستية المرونة المالية'؛ الحياة لا تتوقف بسبب عطل تقني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Logistique du Désabonnement Facile' ?",
+    "output": "Une loi de 2026 qui oblige les opérateurs à rendre le désabonnement aussi simple qu'un clic sur l'appli. C'est la logistique du 'Respect de la Liberté' : un client reste parce qu'il veut, pas parce qu'il est coincé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Powered FAQ' for 2026?",
+    "output": "A dynamic page that changes its content based on what people are currently asking in your city. In 2026, it’s the logistics of 'Relevant Answers'—seeing what matters most right now.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تم اعتماد 'الترجمة الفورية' في مراكز الاتصال الدولية؟",
+    "output": "للسماح للجزائريين بالتواصل مع خبراء عالميين لحل مشاكل تقنية معقدة بلغتهم الأصلية. في 2026، هي 'لوجستية المعرفة العابرة للحدود'؛ العلم متاح للجميع بفضل الترجمة الذكية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 surveillent-ils la 'Santé du Réseau' ?",
+    "output": "Ils agissent comme des mini-sondes qui signalent les zones de faible signal pour aider l'opérateur à installer de nouveaux pylônes. C'est la logistique du 'Feedback Collaboratif'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Proactive Fraud Alert' for 2026 banking apps?",
+    "output": "Telecom and Bank AI working together to stop a transaction if the SIM card was swapped 5 minutes ago. In 2026, it’s the logistics of 'Integrated Security'—stopping the thief in his tracks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف غير 'الذكاء الاصطناعي' وقت انتظار الرد في 2026؟",
+    "output": "قلصه من دقائق لثوانٍ عبر حل 80% من المشاكل عبر 'أتمتة العمليات' قبل وصولها للموظف البشري. في 2026، هي 'لوجستية السرعة الفائقة'؛ وقتك هو أغلى ما تملك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Logistique du Support en VR' pour les entreprises ?",
+    "output": "Un ingénieur à Alger 'entre' virtuellement dans votre salle serveur à Oran pour vous guider dans les réparations. En 2026, c'est la logistique de 'l'Expertise Téléportée' pour une économie 24/7.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Latency Support' for 2026 Gamers?",
+    "output": "Special technical support that optimizes your route to global servers for the lowest 'ping'. In 2026, it’s the logistics of 'Competitive Edge'—Algerian gamers winning on the world stage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبح 'الاستماع لصوت الزبون' واجباً قانونياً في 2026؟",
+    "output": "لأن الدولة تفرض على الشركات تقديم تقارير دورية عن مدى رضا المواطنين وسرعة حل مشاكلهم. في 2026، هي 'لوجستية المساءلة والشفافية'؛ المواطن هو الحكم الأول.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 proposent-ils des 'Diagnostics de Routine' ?",
+    "output": "Chaque dimanche, votre téléphone vérifie sa mémoire, sa batterie et sa sécurité et vous donne un bilan 'Santé Numérique'. C'est la logistique de la 'Prévention Quotidienne'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Augmented Call' interface?",
+    "output": "During a support call, your screen displays visual data about your usage to help you understand the agent's explanation. In 2026, it’s the logistics of 'Visual Comprehension'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'البطاقة الذهبية' في دفع اشتراكات 'الدعم المتميز'؟",
+    "output": "تسمح للمؤسسات الكبرى بالحصول على دعم فني على مدار الساعة بضمانات عالمية عبر دفع رقمي مؤمن. في 2026، هي 'لوجستية الثقة الاحترافية'؛ لكل حاجة حلها المناسب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Support Émotionnel' pour les victimes de Cyber-Harcèlement ?",
+    "output": "Une ligne d'urgence spécialisée qui bloque les harceleurs et offre un soutien psychologique immédiat. En 2026, la logistique de la 'Protection Humaine' est au cœur du numérique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Driven Loyalty Rewards'?",
+    "output": "A system that gives you a free month of internet just because you've been a 'Great Customer' for 5 years without any complaints. In 2026, it’s the logistics of 'Gratitude Data'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تم دمج 'المساعد الصوتي' في أجهزة التلفاز الذكية للدعم؟",
+    "output": "للسماح للزبون بحل مشاكل البث أو الاشتراك عبر الحديث مع التلفاز مباشرة دون الحاجة لهاتف. في 2026، هي 'لوجستية الراحة المنزلية'؛ كل جهاز هو بوابة للدعم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 sont-ils des 'Ambassadeurs de Service' ?",
+    "output": "Ils collectent anonymement les points noirs de la ville pour que l'opérateur les répare avant que le client n'appelle. C'est la logistique de la 'Solidarité Technique'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Context-Aware Interactive Voice Response' (IVR)?",
+    "output": "An IVR that knows you are calling because your internet is down, so its first question is: 'Are you calling about the outage in Dely Ibrahim?'. It’s the logistics of 'Relevance'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف غير 'الذكاء الاصطناعي' تدريب مديري مراكز الاتصال؟",
+    "output": "عبر تزويدهم بلوحات بيانات حية تتنبأ بموجات الضغط القادمة وتوزع الموظفين بذكاء. في 2026، هي 'لوجستية الإدارة الاستباقية'؛ لا ازدحام في المكالمات بعد اليوم.",
+    "lang": "ar"
+  }
+]

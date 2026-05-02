@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je acheter un nouveau modem sans changer ma ligne actuelle ?",
+    "output": "Absolument. Vous pouvez acheter un modem plus performant dans nos boutiques. Il suffira d'y entrer vos identifiants actuels pour que cela fonctionne immédiatement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا تظهر خدمة 'الجيل الخامس' في خيارات الشبكة بهاتفي؟",
+    "output": "تأكد من أن هاتفك يدعم الـ 5G، وأنك في منطقة مغطاة، وأن شريحتك من نوع USIM. أيضاً، بعض الهواتف تحتاج لتحديث نظام التشغيل (Update) لتفعيل الخيار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I setup a 'DMZ Host' to fix NAT Type issues on PlayStation?",
+    "output": "Assign a static IP to your PS5, then in router settings under 'DMZ', enter that IP. This opens all ports for the console, giving you 'NAT Type 1' or '2'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'G.Vectoring' sur ma ligne VDSL ?",
+    "output": "C'est une technologie qui réduit les interférences entre les câbles de cuivre voisins, permettant d'atteindre des vitesses plus élevées (jusqu'à 100 Mbps) sur de courtes distances.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تفعيل 'فلترة المواقع' للأطفال من خلال إعدادات المودم مباشرة.",
+    "output": "يمكنك استخدام خاصية 'URL Filtering' في المودم؛ أدخل الكلمات المفتاحية أو روابط المواقع التي تريد حظرها، وسيتم منع الوصول إليها من أي جهاز في المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Is the radiation from a 4G/5G tower on my roof dangerous?",
+    "output": "The towers emit non-ionizing radiation, which is strictly regulated. Being directly under a tower is actually safer than being 100 meters away because the signal points outward, not down.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma consommation est facturée en 'Ko' ou en 'Mo' ?",
+    "output": "Toutes nos offres facturent par palier de 10 Ko pour plus de précision. Cependant, l'affichage dans votre application est arrondi au Mo pour une lecture plus facile.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني ربط 'تلفزيونين' بجهاز استقبال (Decoder) واحد؟",
+    "output": "يمكنك ذلك باستخدام 'HDMI Splitter'، ولكن كلا التلفزيونين سيعرضان نفس القناة. لمشاهدة قناتين مختلفتين، تحتاج لجهاز استقبال ثانٍ باشتراك 'Multi-Room'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'USB Storage Sharing' on my router?",
+    "output": "Plug a USB drive into the router, go to 'USB Settings' > 'Mass Storage'. Enable 'FTP Server' or 'Samba'. You can then access files from any computer on your network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je demander un technicien pour configurer mon répéteur Wi-Fi acheté ailleurs ?",
+    "output": "Nos techniciens n'interviennent officiellement que sur le matériel fourni par l'entreprise. Pour un répéteur tiers, vous devrez suivre le manuel d'installation du fabricant.",
+    "fr": "fr"
+  },
+  {
+    "instruction": "لماذا تم إلغاء اشتراكي في خدمة 'أنغامي' تلقائياً؟",
+    "output": "يحدث هذا عادةً إذا لم يتوفر رصيد كافٍ في حسابك وقت تجديد الاشتراك الشهري، أو إذا قمت بتغيير باقة الإنترنت الأساسية التي كانت تشمل الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Dynamic DNS' with a free service like DuckDNS?",
+    "output": "Yes, if your router allows custom DDNS settings. Choose 'Custom' as the provider and enter the update URL provided by DuckDNS in the settings page.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment résilier mon contrat si je suis insatisfait du débit ?",
+    "output": "Nous vous conseillons d'abord de demander un test de ligne gratuit. Si le problème persiste, vous pouvez résilier en agence sans frais si le débit minimum garanti n'est pas atteint.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'تنبيه المكالمات الفائتة' عندما يكون هاتفي مغلقاً.",
+    "output": "هذه الخدمة تسمى 'Missed Call Alert'. فعلها بطلب الكود *21*550#؛ ستصلك رسالة نصية بكل من حاول الاتصال بك فور إعادة تشغيل هاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check for 'IP Address Conflicts' on my home network?",
+    "output": "If two devices have the same IP, one will lose internet. Check the 'DHCP Client List' in your router. If you see two devices with the same IP, restart both to renew their leases.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je payer ma facture par chèque ?",
+    "output": "Oui, le paiement par chèque est accepté dans toutes nos agences commerciales. Le chèque doit être libellé à l'ordre de l'entreprise et certifié s'il dépasse un certain montant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل كود *123# على شريحتي الجديدة؟",
+    "output": "قد تكون الشريحة لم تفعّل بعد في النظام. انتظر 24 ساعة من وقت الشراء، أو تأكد من أنك تطلب الكود الصحيح المخصص لنوع شريحتك (مسبقة الدفع أو فاتورة).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I hide my personal number only for specific calls?",
+    "output": "Yes, dial #31# before the number you want to call. Your ID will be hidden only for that specific call. To hide it for all calls, change it in phone settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne fixe est compatible avec le service Fax ?",
+    "output": "Toutes nos lignes analogiques et Fibre sont compatibles avec le Fax. Pour la Fibre, vous devez brancher le Fax sur le port 'TEL' de votre modem ONT.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الألعاب' (Gaming Pack) لتقليل اللاغ.",
+    "output": "يمكنك تفعيلها عبر التطبيق؛ تمنحك هذه الباقة 'أولوية مرور' (Priority Routing) لخوادم الألعاب الشهيرة مثل EA و Riot Games لضمان أقل بينغ ممكن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I disable 'WPS Push Button' feature on my router?",
+    "output": "In the router's 'Wireless' > 'WPS' settings, select 'Disable'. This prevents anyone from connecting to your Wi-Fi by simply pressing a button on the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer le mot de passe de mon espace client ?",
+    "output": "Oui, allez dans 'Paramètres du Profil' > 'Sécurité' > 'Modifier le mot de passe'. Un code de vérification vous sera envoyé par SMS pour confirmer le changement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تنتهي باقة الـ 100 جيجابايت في أسبوع واحد رغم أنني لا أحمل أفلاماً؟",
+    "output": "تطبيقات مثل 'تيك توك' و'إنستغرام' تستهلك الكثير من البيانات بسبب الفيديوهات التلقائية. أيضاً، تأكد من عدم وجود 'تحديثات نظام' ضخمة تمت في الخلفية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Is there a 'Night Mode' for the router LEDs? They are too bright.",
+    "output": "Some modern routers have an 'LED Control' setting where you can turn them off or schedule them to dim at night. Check under 'System Settings' in the modem interface.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon adresse IP est 'Dynamique' ou 'Statique' ?",
+    "output": "Redémarrez votre modem et vérifiez votre IP sur 'mon-ip.com'. Si l'adresse change après le redémarrage, vous avez une IP dynamique, ce qui est le cas standard pour les particuliers.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني طلب 'فاتورة تجريبية' (Proforma) لشركتي قبل الدفع؟",
+    "output": "نعم، يمكنك استخراج فاتورة تجريبية عبر بوابة الأعمال الخاصة بنا لتقديمها لقسم المحاسبة في شركتك قبل إتمام عملية الدفع الفعلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I clear the 'Cookies' and 'Cache' of my Android TV box?",
+    "output": "Go to Settings > Apps > See all apps. Select the specific app (like YouTube), then click 'Clear Cache'. This often fixes app freezing or loading issues.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser ma connexion Fibre pour héberger un serveur de messagerie ?",
+    "output": "C'est techniquement possible avec une IP fixe, mais nous recommandons nos offres 'Cloud Hosting' pour une meilleure sécurité et une disponibilité garantie de 100%.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ماذا تفعل ميزة 'الرنين المتوازي' (Parallel Ringing)؟",
+    "output": "تسمح لك بجعل هاتفك الأرضي وهاتفك المحمول يرنان في نفس الوقت عند استقبال مكالمة على رقمك الأرضي، لكي لا تفوت أي اتصال وأنت خارج المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use a 'Powerline Adapter' (PLC) with my Fiber connection?",
+    "output": "Yes, PLC adapters are great for extending internet via your home's electrical wiring. Plug one near the router and the other where you need internet.",
+    "lang": "en"
+  }
+]

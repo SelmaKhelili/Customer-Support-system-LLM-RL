@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment activer la messagerie vocale visuelle sur mon iPhone ?",
+    "output": "Allez dans l'application 'Téléphone', onglet 'Messagerie'. Si elle n'est pas activée, le bouton 'Configurer' apparaîtra. Créez un mot de passe et enregistrez votre annonce.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le voyant PON de ma box fibre clignote en rouge.",
+    "output": "Le voyant PON rouge indique une perte de signal optique. Vérifiez que le câble fin (jarretière optique) n'est pas plié et est bien enfoncé. Si le problème persiste, un technicien doit intervenir.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Un camion a arraché le câble de fibre optique dans ma rue.",
+    "output": "C'est une urgence réseau. Je déclare immédiatement un incident sur votre ligne et alerte l'équipe de maintenance locale pour une réparation dans les plus brefs délais.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment installer le répéteur Wi-Fi que je viens de recevoir ?",
+    "output": "Branchez le répéteur à mi-chemin entre votre box et la zone à couvrir. Appuyez sur le bouton WPS de votre box, puis sur celui du répéteur. Le voyant vert confirmera l'appairage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai oublié le mot de passe de mon espace client.",
+    "output": "Cliquez sur 'Mot de passe oublié' sur la page de connexion. Entrez votre identifiant ou numéro de téléphone, et vous recevrez un lien par e-mail pour réinitialiser votre mot de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma facture est de 100€ au lieu de 30€ ce mois-ci, pourquoi ?",
+    "output": "Je vois sur votre compte des frais de hors-forfait pour des appels vers des numéros surtaxés (commençant par 08). Vous pouvez consulter le détail exact dans votre Espace Client.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Quels sont les frais si je résilie ma box internet maintenant ?",
+    "output": "Vous n'êtes plus engagé. Les seuls frais applicables sont les frais techniques de fermeture de ligne, qui s'élèvent à 49€, conformément aux conditions générales de vente.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment renvoyer le matériel après ma résiliation ?",
+    "output": "Vous allez recevoir un email contenant une étiquette de retour prépayée. Emballez la box et les câbles, collez l'étiquette, et déposez le colis dans un point relais sous 30 jours.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je n'ai pas reçu l'étiquette de retour pour la box.",
+    "output": "Veuillez vérifier vos courriers indésirables (spams). Si elle n'y est pas, je vous en génère une nouvelle à l'instant, vous la recevrez par e-mail d'ici quelques minutes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment changer le nom de mon réseau Wi-Fi ?",
+    "output": "Connectez-vous à l'interface d'administration de la box (192.168.1.1). Dans le menu Wi-Fi, modifiez le champ 'SSID' avec le nom de votre choix et enregistrez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment bloquer l'accès aux sites pour adultes sur la connexion de mes enfants ?",
+    "output": "Vous pouvez activer l'option 'Contrôle Parental' gratuitement depuis votre Espace Client. Cela filtrera automatiquement le contenu inapproprié sur votre réseau domestique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "L'image de la télévision se fige toutes les 5 minutes.",
+    "output": "Ce problème vient souvent de la liaison entre la box internet et le décodeur TV. Si vous utilisez des prises CPL, essayez de relier le décodeur directement avec un câble Ethernet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment m'abonner à Netflix directement sur la télé ?",
+    "output": "Rendez-vous sur le canal 66 de votre décodeur TV. Appuyez sur 'OK' pour souscrire. Le montant de l'abonnement sera directement ajouté à votre facture mensuelle internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux annuler l'option Bouquet Cinéma.",
+    "output": "Pour résilier ce bouquet, allez dans votre Espace Client, rubrique 'Mon Offre et mes options', sélectionnez le Bouquet Cinéma et cliquez sur 'Résilier'. L'arrêt sera effectif à la fin du mois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Avez-vous des chaînes de télévision arabes ?",
+    "output": "Oui, nous proposons le 'Bouquet Maghreb' ou le 'Bouquet Arabia' avec plusieurs chaînes d'information et de divertissement. Vous pouvez y souscrire pour 5,99€/mois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Où est mon colis contenant ma nouvelle box ?",
+    "output": "Votre colis est pris en charge par Chronopost. Vous pouvez suivre son acheminement en temps réel dans votre application mobile, rubrique 'Suivi de commande'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je utiliser mes points de fidélité pour un nouveau téléphone ?",
+    "output": "Absolument. Vous avez accumulé assez de points pour bénéficier du tarif 'Renouvellement Mobile'. Rendez-vous en boutique ou sur notre site pour choisir votre nouveau smartphone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon téléphone est tombé dans les toilettes, que faire ?",
+    "output": "Éteignez-le immédiatement et ne le branchez pas. Retirez la carte SIM et laissez-le sécher à l'air libre. Si vous avez une assurance mobile, nous pourrons lancer une déclaration de sinistre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment faire jouer mon assurance pour mon écran cassé ?",
+    "output": "Déclarez le sinistre en ligne sur le portail de notre assureur partenaire avec votre numéro IMEI. Après validation, vous pourrez déposer votre téléphone dans un centre de réparation agréé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Y a-t-il une franchise à payer pour réparer le téléphone assuré ?",
+    "output": "Oui, selon les conditions de votre contrat d'assurance 'Casse et Vol', une franchise de 30€ est appliquée pour un remplacement d'écran.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment bloquer les achats de jeux et SMS surtaxés ?",
+    "output": "Je viens d'activer l'option de blocage des achats multimédias (SVA) sur votre ligne. Vous ne pourrez plus être facturé pour des services tiers via votre facture mobile.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je reçois des SMS frauduleux concernant mon compte CPF.",
+    "output": "Ne cliquez jamais sur les liens. Transférez gratuitement ce SMS suspect au 33700. Notre plateforme de lutte contre le spam analysera le numéro pour le bloquer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment bloquer un numéro qui me harcèle ?",
+    "output": "Directement depuis votre smartphone : allez dans l'historique d'appels, appuyez sur le numéro concerné, puis sélectionnez 'Bloquer ce correspondant' ou 'Ajouter à la liste noire'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment renvoyer mes appels vers le numéro de mon bureau ?",
+    "output": "Pour activer le transfert d'appel inconditionnel, tapez **21* suivi de votre numéro de bureau, puis terminez par # et appuyez sur la touche d'appel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment activer les Appels Wi-Fi (VoWiFi) chez moi ?",
+    "output": "Allez dans les paramètres de votre téléphone, rubrique 'Données cellulaires' ou 'Connexions', et activez l'option 'Appels Wi-Fi'. Cela utilisera votre box internet pour passer les appels.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Proposez-vous un forfait bloqué pour mon adolescent ?",
+    "output": "Oui, nous avons un forfait 5 Go bloqué. Une fois le volume internet ou les appels épuisés, la ligne est bloquée pour éviter tout dépassement facturé. C'est idéal pour maîtriser son budget.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le forfait bloqué de ma fille est épuisé, comment le recharger ?",
+    "output": "Vous pouvez acheter une recharge par carte bancaire directement sur notre site web, ou acheter un ticket de recharge chez un buraliste et composer le numéro indiqué.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je utiliser mon forfait en Espagne cet été ?",
+    "output": "Oui, grâce au Roaming en Europe, vous pouvez utiliser votre forfait (appels, SMS, internet) en Espagne exactement comme si vous étiez en France, sans frais supplémentaires.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je pars au Japon, quel Pass me conseillez-vous ?",
+    "output": "Je vous recommande le 'Pass Monde'. Pour 35€, il inclut 5 Go d'internet et 50 minutes d'appels valables pendant 30 jours, ce qui vous évitera un hors-forfait excessif.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "On m'a volé mon téléphone à Rome, bloquez ma ligne !",
+    "output": "Je bloque immédiatement votre ligne et je mets votre carte SIM hors service pour éviter toute facturation frauduleuse. Portez plainte auprès des autorités locales.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Why does my iPhone battery drain so fast when I'm in an area with poor signal?",
+    "output": "When the signal is weak, your phone's radio works overtime. It increases its power output to 'scream' louder to reach the distant tower. It’s like trying to have a conversation by shouting across a football field; you'll get tired much faster. Switching to Airplane Mode or using Wi-Fi Calling will save your battery in these zones.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Access Point' وهل هو أفضل من المقوي (Repeater)؟",
+    "output": "نعم، هو أفضل بمراحل. الـ Access Point يتصل بالمودم عبر 'كابل' ثم يبث واي فاي جديد. هذا يضمن لك وصول السرعة كاملة 100% للجزء البعيد من المنزل. المقوي يعتمد على الهواء ويفقد نصف السرعة، أما الـ Access Point فهو بمثابة مد مودم ثانٍ إلى غرفتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce dangereux de laisser le Wi-Fi allumé toute la nuit près de mon lit ?",
+    "output": "D'un point de vue technique, les ondes Wi-Fi sont non-ionisantes et des milliers de fois plus faibles que celles d'un téléphone portable en plein appel. Il n'y a aucune preuve scientifique de danger immédiat. Cependant, l'éteindre peut vous aider à mieux dormir en évitant les notifications lumineuses ou sonores, et ça économise un tout petit peu d'énergie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What happens if I press the 'Reset' button on my modem for 10 seconds?",
+    "output": "You are performing a 'Factory Reset.' It’s like a total lobotomy for your router. It will erase your Wi-Fi name, your password, and any custom settings (like port forwarding). More importantly, if your ISP requires a manual username/password to connect to the internet (PPPoE), you'll be offline until you re-configure it manually.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بتغيير القناة إلى 11 كما نصحتني، لكن الإنترنت لا يزال يقطع. ماذا أفعل؟",
+    "output": "إذا كانت جميع القنوات (1, 6, 11) مزدحمة بجيرانك، فالحل هو التخلي عن تردد 2.4GHz نهائياً. ادخل للإعدادات وفعل تردد **5GHz** فقط. هذا التردد يحتوي على قنوات أكثر بكثير (تصل لـ 20 قناة) ونادراً ما يتداخل مع الجيران، مما ينهي مشكلة التقطيع تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse de téléchargement est plus lente sur mon Mac que sur mon iPhone ?",
+    "output": "Vérifiez vos 'iCloud Private Relay' ou vos extensions de navigateur. Si vous utilisez le Relais Privé d'Apple sur Mac, votre trafic passe par des serveurs proxy qui peuvent brider la vitesse. Essayez de le désactiver temporairement dans les réglages iCloud. Vérifiez aussi que votre Mac n'est pas en train de faire une sauvegarde Time Machine sur un disque réseau en même temps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does using a 'Gaming VPN' actually lower my ping in competitive matches?",
+    "output": "In 95% of cases, no. A VPN adds an extra stop to your data's journey, which physically takes more time and usually increases your ping. The *only* time a Gaming VPN lowers your ping is if your internet service provider has terrible 'routing' (sending your data on a bizarre, inefficient path to the game server) and the VPN forces a more direct route. Otherwise, it's just marketing hype.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هاتفي متصل بالواي فاي وتظهر علامة الشبكة كاملة، لكن التطبيقات لا تُحمل والإنترنت لا يعمل. ما المشكلة؟",
+    "output": "هذا يعني أن 'الشبكة المحلية' تعمل، لكن 'الشبكة الخارجية' مقطوعة. هاتفك يتحدث بنجاح مع المودم في غرفتك (لذلك تظهر علامة الواي فاي)، لكن المودم نفسه غير قادر على الوصول إلى خوادم شركة الاتصالات. الحل هو التحقق من أضواء المودم (غالباً ستجد ضوء الإنترنت أو الـ LOS أحمر)، وإعادة تشغيله. إذا استمرت المشكلة، فهناك عطل عام في منطقتك أو مشكلة في الكابل الخارجي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Chaque fois que j'allume mon micro-ondes, mon Wi-Fi coupe ou devient très lent. C'est dangereux ?",
+    "output": "Ce n'est pas dangereux pour votre santé, mais c'est fatal pour votre Wi-Fi ! Les micro-ondes et le réseau Wi-Fi 2.4 GHz fonctionnent exactement sur la même fréquence radio. Le blindage de votre micro-ondes empêche la cuisson de vos aliments de fuir, mais une infime partie des ondes s'échappe toujours, ce qui agit comme un brouilleur massif pour le routeur. Passez vos appareils sur le réseau 5 GHz pour éviter ce problème.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my phone battery drain so much faster when I have a weak Wi-Fi or cellular signal?",
+    "output": "Your phone is trying to save its connection! When the signal drops, your phone's internal radio chip panics and cranks its broadcast power to maximum, desperately trying to 'shout' loud enough to reach the distant router or cell tower. This constant, high-power broadcasting drains your battery incredibly fast. If you are in a dead zone, turning on Airplane Mode will save your battery.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بتمرير سلك الألياف البصرية (الفايبر) تحت السجاد، والآن الإنترنت لا يعمل. هل انقطع؟",
+    "output": "على الأرجح نعم، أو تعرض لـ 'انحناء شديد' (Micro-bend). كابل الألياف البصرية يحتوي على زجاج رقيق جداً ينقل الضوء. عندما تضعه تحت السجاد وتمشي عليه، أو تثنيه بزاوية حادة (مثل 90 درجة)، فإن الضوء ينكسر أو يتسرب خارج الزجاج ولا يصل إلى المودم، حتى لو لم ينقطع الكابل تماماً من الخارج. ستحتاج إلى فني لاستبدال الكابل المتضرر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la différence entre la 5G sur mon téléphone et le Wi-Fi 5GHz de ma box ?",
+    "output": "C'est une confusion très courante ! La '5G' (5ème Génération) est un réseau cellulaire national géré par des antennes relais géantes pour vous donner internet partout en ville. Le '5 GHz' (Gigahertz) est simplement une fréquence d'ondes radio utilisée par le petit routeur Wi-Fi dans votre salon pour transmettre des données à courte distance. Ils n'ont absolument rien à voir l'un avec l'autre, à part le chiffre 5 !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it true that Wi-Fi extenders automatically cut my internet speed in half?",
+    "output": "Yes, if you use a traditional, single-band Wi-Fi repeater! Standard repeaters have only one radio. They have to receive the data from the router, stop, and then re-transmit it to your phone. This 'walkie-talkie' style of communication (half-duplex) instantly cuts your potential bandwidth by 50%. To avoid this, you need a 'Tri-band Mesh System' which uses a dedicated hidden channel just for the devices to talk to each other.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تشغيل راوتر 5G المتنقل بدون شريحة (SIM Card) واستخدامه كراوتر عادي؟",
+    "output": "لا يمكنك استخدامه للاتصال بالإنترنت الخارجي بدون شريحة، لأن الشريحة هي 'هويتك' التي تسمح للراوتر بالدخول إلى شبكة أبراج الاتصالات. بدونها، الراوتر لن يجد أي إنترنت. ومع ذلك، سيظل الراوتر يبث شبكة واي فاي محلية يمكنك استخدامها لربط أجهزتك المنزلية ببعضها (مثل إرسال ملفات من الكمبيوتر إلى الطابعة)، ولكن لن يكون هناك وصول للإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je veux réinitialiser ma box. Quelle est la différence entre redémarrer (Reboot) et réinitialiser (Reset) ?",
+    "output": "La différence est énorme ! Un redémarrage (Reboot), c'est comme éteindre et rallumer votre PC : ça vide la mémoire temporaire, corrige les petits bugs, et toutes vos configurations (mot de passe Wi-Fi) sont conservées. Une réinitialisation (Reset), via le petit trou à l'arrière avec un trombone, efface tout ! La box revient à son état d'usine, comme au premier jour, et vous devrez reconfigurer votre nom de réseau et mot de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Ping Spike' and why does it make my game freeze for exactly two seconds?",
+    "output": "A ping spike is a sudden, momentary traffic jam on your network. If your game is running smoothly at 30ms, and suddenly your phone decides to upload a 4K video to the cloud, your router becomes overwhelmed for a second. The game packets get stuck waiting in line, causing your ping to shoot up to 500ms. Your character freezes, the router clears the jam, and then the game fast-forwards to catch up.",
+    "lang": "en"
+  },
+  {
+    "instruction": "شاشتي الذكية تدعم 4K، ولكن عند مشاهدة نتفليكس تظل الدقة منخفضة والفيلم يتقطع. الإنترنت عندي 100 ميجا!",
+    "output": "سرعة 100 ميجا أكثر من كافية للـ 4K (الذي يحتاج حوالي 25 ميجا فقط). المشكلة هنا هي 'جودة الاتصال' بين الشاشة والمودم. الشاشات الذكية غالباً تحتوي على مستقبل واي فاي ضعيف. إذا كانت الشاشة بعيدة عن المودم، السرعة التي تصلها فعلياً قد تكون 5 ميجا فقط. جرب توصيل الشاشة بالمودم باستخدام كابل شبكة (Ethernet)، وستلاحظ أن المشكلة اختفت فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai acheté un routeur 'Gaming' très cher. Est-ce que ça va améliorer ma connexion ADSL de 10 Mbps ?",
+    "output": "Malheureusement, non. Un routeur Gaming ne peut pas créer de la bande passante qui n'existe pas. Il est excellent pour organiser le trafic local chez vous (donner la priorité à votre console plutôt qu'au téléchargement de votre frère), mais une fois que les données sortent de chez vous, elles entrent dans le même 'tuyau' ADSL de 10 Mbps de votre opérateur. Il ne changera pas la vitesse de votre ligne physique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it safe to give my device's MAC address to a network administrator?",
+    "output": "Yes, completely safe! A MAC address is a physical serial number for your network card, used strictly for local network traffic control (like a bouncer checking IDs at a club door). It is *never* transmitted out over the broader internet. Once your data leaves your router to go to a website, your MAC address is stripped away. Giving it to an admin just lets them whitelist your device on their specific local network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أحاول بث شاشة هاتفي على التلفاز للعب ألعاب الهاتف (Miracast)، لكن هناك تأخير كبير جداً في الاستجابة. لماذا؟",
+    "output": "هذا طبيعي جداً! تقنيات البث اللاسلكي للشاشة (مثل Miracast أو AirPlay) تقوم بتسجيل شاشة هاتفك، ضغط الفيديو، إرساله عبر الواي فاي، ثم يقوم التلفاز بفك الضغط وعرضه. هذه العملية المعقدة تستغرق جزءاً من الثانية (تأخير). هذا التأخير لا يُلاحظ عند مشاهدة فيلم، لكنه 'قاتل' في الألعاب التي تتطلب استجابة سريعة. للألعاب، يجب استخدام كابل (USB-C إلى HDMI) لربط الهاتف بالتلفاز مباشرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai un onduleur (UPS) sur ma box internet, mais lors de la coupure de courant générale, je n'avais plus internet. Pourquoi ?",
+    "output": "Votre box était bien alimentée, mais l'équipement de votre opérateur ne l'était peut-être pas ! Si vous êtes en VDSL ou en fibre optique, votre ligne est reliée à une armoire de rue (NRA/NRO) ou un répartiteur de quartier. Si la coupure de courant affecte tout le quartier, cette armoire perd aussi son alimentation (si elle n'a pas de batteries de secours puissantes). Le signal internet s'arrête donc à la source.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why are fiber optic cords so thin compared to old coax cables if they carry more data?",
+    "output": "Coaxial cables are thick because they use heavy copper shielding to protect the electrical signals inside from outside radio interference. Fiber optic cords don't use electricity; they use pulses of laser light traveling through a microscopic strand of pure glass. Because light isn't affected by electromagnetic interference (like nearby power lines or radios), fiber cables don't need thick, heavy metal shielding.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل مشاركة الإنترنت من الهاتف المحمول عبر البلوتوث (Bluetooth Tethering) أسرع من الواي فاي؟",
+    "output": "على العكس تماماً! البلوتوث بطيء جداً مقارنة بالواي فاي. أقصى سرعة للبلوتوث لا تتجاوز 2 إلى 3 ميجابت في الثانية، وهي تكفي بالكاد لتصفح النصوص أو إرسال رسائل الواتساب. إذا أردت مشاركة إنترنت سريع لمشاهدة فيديو أو تحميل ملفات، يجب استخدام 'نقطة اتصال الواي فاي' (Wi-Fi Hotspot) أو مشاركة الإنترنت عبر كابل (USB). الميزة الوحيدة للبلوتوث هي أنه يستهلك بطارية أقل بكثير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je suis banni (IP Ban) d'un site web. Comment puis-je y accéder à nouveau ?",
+    "output": "Si c'est un bannissement par IP, vous avez deux solutions. Soit vous utilisez un VPN, qui va masquer votre adresse IP réelle en vous prêtant l'IP d'un serveur distant. Soit, si vous avez une connexion internet classique avec une IP dynamique, il vous suffit de débrancher votre box internet pendant environ 15 minutes. Au redémarrage, votre opérateur vous attribuera une nouvelle adresse IP, et le site web ne vous reconnaîtra plus.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and how does it ruin online gaming?",
+    "output": "Bufferbloat happens when your router is too greedy. Instead of dropping excess packets when the network is busy, it stores them in a massive queue (a buffer) to deliver them later. If someone is downloading a huge file, your tiny gaming packets get stuck at the back of this massive line. Your game waits, causing massive lag spikes. Fixing it requires turning on SQM or QoS settings in your router to manage the queue properly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر الطقس الجاف والكهرباء الساكنة على أجهزة الراوتر؟",
+    "output": "نعم، بشكل مفاجئ! في الأجواء الجافة جداً، تتراكم الكهرباء الساكنة على الأجسام والملابس. إذا لمست المودم وأنت مشحون، قد تنتقل شرارة صغيرة إلى منافذ الـ Ethernet أو المكونات الداخلية. هذا قد يؤدي إلى إعادة تشغيل المودم تلقائياً، أو في أسوأ الحالات، حرق أحد منافذ الشبكة. يفضل تفريغ شحنتك (بلمس جسم معدني مؤرض) قبل التعامل مع الأجهزة الإلكترونية الحساسة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why is my upload speed so much lower than my download speed on my home Wi-Fi?",
+    "output": "This is by design for most residential connections, known as **Asymmetric DSL or Fiber**. ISPs assume you consume more content (streaming, downloading) than you create. However, if you are a streamer or do heavy video calls, this 'thin pipe' for uploads causes lag. You'll need to ask your provider for a 'Symmetric' plan where both speeds are equal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "اشتريت راوتر يدعم Wi-Fi 6، هل سيجعل هاتفه القديم أسرع؟",
+    "output": "ليس حقاً. لكي تستفيد من سرعة **Wi-Fi 6**، يجب أن يمتلك الهاتف نفسه شريحة تدعم هذا الجيل. هاتفك القديم سيتصل بالراوتر الجديد وسيعمل بشكل مستقر أكثر بفضل إدارة البيانات الأفضل، لكن السرعة القصوى ستظل محدودة بقدرات هاتفك القديم (Wi-Fi 5 أو أقل).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma box affiche 'Erreur 80' ou 'Sinc' qui clignote. C'est grave ?",
+    "output": "L'Erreur 80 ou le clignotement 'Sinc' signifie que votre box ne trouve plus le signal de la ligne. Vérifiez d'abord si votre prise murale n'est pas débranchée ou si le câble n'est pas écrasé par un meuble. Si tout semble correct, c'est un problème sur le réseau extérieur (travaux dans la rue ou panne au central). Un appel au support est nécessaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MU-MIMO' and why does my router box mention it?",
+    "output": "It stands for **Multi-User, Multiple-Input, Multiple-Output**. In simple terms, old routers talk to one device at a time, switching between them very fast. MU-MIMO allows your router to talk to multiple devices *simultaneously*. It’s like a grocery store opening 4 checkout lanes instead of just 1, significantly reducing wait times for everyone's data.",
+    "lang": "en"
+  }
+]

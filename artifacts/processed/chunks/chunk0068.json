@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Un systeme Wi-Fi Mesh est-il meilleur qu'un repeteur Wi-Fi standard ?",
+    "output": "Oui, absolument. Les repeteurs standards creent un nom de reseau separe et divisent votre vitesse par deux car ils doivent communiquer avec le routeur et votre telephone en meme temps. Les systemes Mesh utilisent un canal cache dedie pour communiquer entre eux, offrant une couverture fluide et une vitesse maximale partout.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I forgot my PIN code and now my SIM card is asking for a PUK code.",
+    "output": "The PUK is a Personal Unblocking Key used to unlock a SIM card after entering the wrong PIN three times. You can find the 8-digit PUK code printed on the plastic card that your SIM originally came attached to. If you lost it, you must call customer service from another phone to verify your identity and get the code.",
+    "lang": "en"
+  },
+  {
+    "instruction": "نسيت رمز PIN الخاص بي والآن تطلب شريحة الهاتف رمز PUK.",
+    "output": "رمز PUK هو مفتاح إلغاء القفل الشخصي المستخدم لفتح شريحة الهاتف بعد إدخال رمز PIN خاطئ ثلاث مرات. يمكنك العثور على رمز PUK المكون من 8 أرقام مطبوعا على البطاقة البلاستيكية التي جاءت شريحتك متصلة بها في الأصل. إذا فقدتها، يجب عليك الاتصال بخدمة العملاء من هاتف آخر للتحقق من هويتك والحصول على الرمز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai oublie mon code PIN et maintenant ma carte SIM demande un code PUK.",
+    "output": "Le PUK est une cle de deblocage personnelle utilisee pour deverrouiller une carte SIM apres avoir saisi un mauvais PIN trois fois. Vous trouverez le code PUK a 8 chiffres imprime sur le support en plastique d'origine de votre SIM. Si vous l'avez perdu, vous devez appeler le service client depuis un autre telephone pour verifier votre identite et obtenir le code.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is my ping so high in online games even though I have fast fiber internet?",
+    "output": "Speed and ping are different. Speed is how much data you can download at once, while ping is how long it takes for a single data packet to travel to the game server and back. High ping is usually caused by using Wi-Fi instead of an Ethernet cable, or because the game server is located in another continent.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يكون البينغ الخاص بي مرتفعا جدا في الألعاب رغم أن لدي إنترنت ألياف سريع؟",
+    "output": "السرعة والبينغ مختلفان. السرعة هي كمية البيانات التي يمكنك تحميلها في وقت واحد، بينما البينغ هو الوقت الذي تستغرقه حزمة بيانات واحدة للانتقال إلى سيرفر اللعبة والعودة. غالبا ما يكون البينغ المرتفع ناتجا عن استخدام الواي فاي بدلا من كابل إيثرنت، أو لأن سيرفر اللعبة موجود في قارة أخرى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon ping est-il si eleve dans les jeux en ligne alors que j'ai la fibre rapide ?",
+    "output": "La vitesse et le ping sont differents. La vitesse est la quantite de donnees telechargees en une fois, tandis que le ping est le temps que met un paquet de donnees pour aller au serveur de jeu et revenir. Un ping eleve est souvent du a l'utilisation du Wi-Fi au lieu d'un cable Ethernet, ou parce que le serveur de jeu est sur un autre continent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Should I place my router on the floor to hide the messy cables?",
+    "output": "Never put your router on the floor. Wi-Fi signals travel outward and slightly downward. If you put it on the floor, half of your signal is instantly absorbed by the ground. Always place your router as high up as possible, like on a bookshelf, in the center of your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يجب أن أضع المودم على الأرض لإخفاء الأسلاك الفوضوية؟",
+    "output": "لا تضع المودم على الأرض أبدا. إشارات الواي فاي تنتقل للخارج وللأسفل قليلا. إذا وضعته على الأرض، فسيتم امتصاص نصف إشارتك فورا بواسطة الأرضية. ضع المودم دائما في أعلى مكان ممكن، مثل رف كتب، في وسط منزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Dois-je placer mon routeur sur le sol pour cacher les cables en desordre ?",
+    "output": "Ne placez jamais votre routeur par terre. Les signaux Wi-Fi se propagent vers l'exterieur et legerement vers le bas. Si vous le mettez sur le sol, la moitie de votre signal est immediatement absorbee par le plancher. Placez toujours votre routeur le plus haut possible, comme sur une etagere, au centre de votre maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can leaving a VPN constantly connected slow down my internet?",
+    "output": "Yes, it almost always will. A VPN encrypts your traffic and routes it through an external server before it reaches its final destination. This extra travel distance and the heavy encryption process add processing time, which generally reduces your maximum download speed and increases latency.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن أن يؤدي ترك تطبيق VPN متصلا باستمرار إلى إبطاء الإنترنت؟",
+    "output": "نعم، سيحدث ذلك دائما تقريبا. يقوم VPN بتشفير بياناتك وتوجيهها عبر سيرفر خارجي قبل أن تصل إلى وجهتها النهائية. تضيف مسافة السفر الإضافية وعملية التشفير الثقيلة وقت معالجة، مما يقلل عموما من سرعة التحميل القصوى ويزيد من وقت الاستجابة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Laisser un VPN constamment connecte peut-il ralentir mon internet ?",
+    "output": "Oui, presque toujours. Un VPN chiffre votre trafic et le fait passer par un serveur externe avant d'atteindre sa destination finale. Cette distance supplementaire et le lourd processus de chiffrement ajoutent du temps de traitement, ce qui reduit generalement votre vitesse de telechargement maximale et augmente la latence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My phone says I am connected to a 4G network, but web pages will not load at all.",
+    "output": "Having 4G signal bars only means you are connected to the local cell tower, not necessarily to the internet. The tower itself might be disconnected from the main network due to a cut cable or maintenance. Try restarting your phone, and if it persists, it is a local outage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هاتفي يقول إنني متصل بشبكة 4G، لكن صفحات الويب لا تفتح على الإطلاق.",
+    "output": "وجود أشرطة إشارة 4G يعني فقط أنك متصل ببرج الخلوي المحلي، وليس بالضرورة بالإنترنت. قد يكون البرج نفسه مفصولا عن الشبكة الرئيسية بسبب انقطاع كابل أو صيانة. جرب إعادة تشغيل هاتفك، وإذا استمرت المشكلة، فهو انقطاع محلي في الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon telephone indique que je suis connecte a la 4G, mais les pages web ne chargent pas.",
+    "output": "Avoir des barres de reseau 4G signifie seulement que vous etes connecte a l'antenne relais locale, pas forcement a internet. L'antenne elle-meme est peut-etre deconnectee du reseau principal a cause d'un cable coupe ou d'une maintenance. Redemarrez votre telephone, et si cela persiste, c'est une panne locale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is band steering and should I leave it enabled on my router?",
+    "output": "Band steering combines your 2.4GHz and 5GHz Wi-Fi networks under one single name. The router then intelligently forces devices to switch to the best frequency depending on their distance. It is highly recommended to leave it enabled for a seamless experience as you walk around your house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو توجيه النطاق وهل يجب أن أتركه مفعلا في المودم الخاص بي؟",
+    "output": "توجيه النطاق يدمج شبكات الواي فاي 2.4 جيجاهرتز و 5 جيجاهرتز تحت اسم واحد. ثم يقوم المودم بذكاء بإجبار الأجهزة على التبديل إلى التردد الأفضل حسب مسافتها. يوصى بشدة بتركه مفعلا للحصول على تجربة سلسة أثناء تجولك في منزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le band steering et dois-je le laisser active sur mon routeur ?",
+    "output": "Le band steering combine vos reseaux Wi-Fi 2.4GHz et 5GHz sous un seul nom. Le routeur force ensuite intelligemment les appareils a basculer vers la meilleure frequence en fonction de leur distance. Il est fortement recommande de le laisser active pour une experience fluide lorsque vous vous deplacez chez vous.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I can receive SMS text messages perfectly fine, but every time I try to reply, the message fails.",
+    "output": "This usually indicates an issue with your Message Center Number. Your phone needs this hidden background number to route outgoing texts through the carrier system. Search your phone settings for SMSC or Message Center and ensure the number matches the exact format provided by your network operator.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أستطيع استقبال رسائل SMS بشكل مثالي، ولكن في كل مرة أحاول فيها الرد، تفشل الرسالة.",
+    "output": "يشير هذا عادة إلى مشكلة في رقم مركز الرسائل الخاص بك. يحتاج هاتفك إلى هذا الرقم المخفي لتوجيه الرسائل الصادرة عبر نظام الشركة. ابحث في إعدادات هاتفك عن SMSC أو مركز الرسائل وتأكد من تطابق الرقم مع التنسيق الدقيق الذي يوفره مشغل الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je peux recevoir des SMS sans probleme, mais chaque fois que j'essaie de repondre, le message echoue.",
+    "output": "Cela indique generalement un probleme avec le numero du centre de messagerie. Votre telephone a besoin de ce numero cache pour acheminer les SMS sortants via le reseau de l'operateur. Cherchez SMSC ou Centre de messagerie dans vos parametres et verifiez que le numero correspond au format exact fourni par votre operateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My console says I have a Strict NAT Type. Why is this bad for multiplayer gaming?",
+    "output": "A Strict NAT means your router firewall is blocking unrequested incoming traffic. In peer-to-peer multiplayer games, consoles need to talk directly to each other to host lobbies or use voice chat. With a Strict NAT, you will only be able to connect to players who have an Open NAT, drastically limiting your matchmaking.",
+    "lang": "en"
+  },
+  {
+    "instruction": "يقول جهاز الألعاب الخاص بي أن لدي نوع NAT صارم. لماذا هذا سيء للألعاب الجماعية؟",
+    "output": "يعني NAT الصارم أن جدار حماية المودم الخاص بك يمنع حركة البيانات الواردة غير المطلوبة. في ألعاب اللاعبين المتعددين، تحتاج الأجهزة للتحدث مباشرة مع بعضها لاستضافة اللعبة أو استخدام الدردشة الصوتية. مع NAT الصارم، لن تتمكن إلا من الاتصال باللاعبين الذين لديهم NAT مفتوح، مما يحد بشدة من العثور على مباريات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma console indique que j'ai un type de NAT Strict. Pourquoi est-ce mauvais pour le jeu multijoueur ?",
+    "output": "Un NAT Strict signifie que le pare-feu de votre routeur bloque le trafic entrant non sollicite. Dans les jeux multijoueurs, les consoles doivent communiquer directement entre elles pour heberger des parties ou utiliser le chat vocal. Avec un NAT Strict, vous ne pourrez vous connecter qu'aux joueurs ayant un NAT Ouvert, ce qui limite fortement le matchmaking.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can someone hack my smartphone just by being connected to the same public coffee shop Wi-Fi?",
+    "output": "Directly hacking your phone is extremely difficult if it is updated. However, on public Wi-Fi, hackers can intercept the traffic leaving your phone. If a website or app does not use secure HTTPS encryption, they can steal the passwords or cookies you transmit. Always use a reputable VPN on public networks to encrypt your traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لشخص ما اختراق هاتفي الذكي بمجرد اتصاله بنفس واي فاي المقهى العام؟",
+    "output": "اختراق هاتفك مباشرة أمر صعب للغاية إذا كان محدثا. ولكن على شبكات الواي فاي العامة، يمكن للقراصنة اعتراض البيانات التي تخرج من هاتفك. إذا كان موقع الويب أو التطبيق لا يستخدم تشفير HTTPS الآمن، فيمكنهم سرقة كلمات المرور التي ترسلها. استخدم دائما تطبيق VPN موثوق على الشبكات العامة لتشفير بياناتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelqu'un peut-il pirater mon smartphone simplement en etant sur le meme Wi-Fi public au cafe ?",
+    "output": "Pirater directement votre telephone est extremement difficile s'il est a jour. Cependant, sur un Wi-Fi public, les pirates peuvent intercepter le trafic sortant de votre telephone. Si un site ou une application n'utilise pas le chiffrement HTTPS securise, ils peuvent voler vos mots de passe. Utilisez toujours un VPN fiable sur les reseaux publics pour chiffrer votre trafic.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my mobile hotspot keep turning itself off when I lock my phone screen?",
+    "output": "This is an aggressive battery-saving feature built into modern smartphones. If your phone detects that no devices are actively downloading data for a few minutes while the screen is locked, it shuts down the hotspot to prevent the battery from draining. You can disable this timeout in your hotspot settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تستمر نقطة اتصال هاتفي في إيقاف تشغيل نفسها عندما أغلق شاشة هاتفي؟",
+    "output": "هذه ميزة قوية لتوفير البطارية مدمجة في الهواتف الذكية الحديثة. إذا اكتشف هاتفك أنه لا توجد أجهزة تقوم بتحميل بيانات بنشاط لبضع دقائق أثناء قفل الشاشة، فإنه يغلق نقطة الاتصال لمنع استنزاف البطارية. يمكنك تعطيل هذه المهلة في إعدادات نقطة الاتصال الخاصة بك.",
+    "lang": "ar"
+  }
+]

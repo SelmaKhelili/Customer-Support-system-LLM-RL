@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Mon adresse IP est dynamique. Comment je peux héberger un serveur Minecraft chez moi ?",
+    "output": "Puisque votre adresse IP change régulièrement (dynamique), vos amis ne sauront jamais quelle adresse taper pour vous rejoindre. La solution gratuite est d'utiliser un service de 'Dynamic DNS' (comme No-IP ou DynDNS). Ce service vous donne un nom de domaine fixe (ex: monserveur.ddns.net) et un petit logiciel mettra à jour automatiquement votre IP en arrière-plan dès qu'elle change.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I see routers with 8 giant antennas. Do more antennas mean faster internet?",
+    "output": "Not exactly. More antennas mean better 'multi-tasking' (MU-MIMO technology). If you live alone, an 8-antenna router won't make your single laptop download files faster. But if you have a family of 5, where everyone is streaming 4K video and gaming simultaneously, those extra antennas allow the router to talk to multiple devices at the exact same time without them having to wait in line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية VDSL وكيف تختلف عن ADSL؟",
+    "output": "تقنية VDSL هي 'النسخة المعدلة بالستيرويد' من الـ ADSL. كلاهما يستخدم أسلاك الهاتف النحاسية القديمة، لكن الـ VDSL يمكنه نقل بيانات بسرعات تصل إلى 100 ميجابت (مقارنة بـ 20 ميجابت للـ ADSL). العيب الوحيد للـ VDSL هو المسافة؛ لكي تحصل على سرعة عالية، يجب أن يكون منزلك قريباً جداً (أقل من كيلومتر واحد) من السنترال أو الكابينة، وإلا ستنخفض السرعة بشكل كبير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce qu'on doit éteindre le routeur quand il y a de l'orage ?",
+    "output": "Oui, c'est fortement recommandé, surtout si vous êtes en ADSL ou VDSL (sur ligne cuivre). La foudre peut frapper le réseau électrique ou téléphonique extérieur, et la surtension voyage à travers les câbles jusqu'à griller les composants de votre box internet. Débranchez la prise électrique ET le câble téléphonique. Si vous êtes en fibre optique, la foudre ne passe pas par le verre, mais débranchez quand même la prise électrique par sécurité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it true that closing background apps on my phone saves data and internet bandwidth?",
+    "output": "It's mostly a myth nowadays. Modern operating systems like iOS and Android 'freeze' background apps in memory. They aren't actively downloading data unless they are specific apps designed to do so (like Spotify downloading a playlist or email syncing). Constantly swiping to close apps actually uses MORE battery because the phone has to restart the app from scratch next time you open it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف إذا كان هناك تشويش في خط الهاتف الخاص بي يؤثر على الإنترنت؟",
+    "output": "أسهل طريقة لا تتطلب معدات هي إحضار هاتف أرضي عادي، توصيله بالخط (بدون المودم)، ورفع السماعة للضغط على أي رقم لقطع الحرارة. استمع جيداً؛ إذا كان الخط نقياً وصامتاً، فالخط سليم. أما إذا سمعت أصوات طقطقة، خشخشة، أو تشويشاً يشبه صوت الراديو القديم، فهناك تلامس أو رطوبة في الكابل النحاسي الخارجي، وهذا هو سبب بطء وتقطع الإنترنت لديك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "La nouvelle norme de sécurité WPA3, est-ce que c'est indispensable ?",
+    "output": "Indispensable, non, mais fortement conseillé si vous avez des appareils récents. Le WPA3 empêche les hackers d'utiliser des attaques par 'force brute' (où un logiciel essaie des milliers de mots de passe à la seconde) car il verrouille la connexion après quelques tentatives échouées. Par contre, si vous l'activez, certains de vos très vieux appareils (comme une vieille imprimante Wi-Fi) risquent de ne plus pouvoir se connecter.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "If I buy a Mesh Wi-Fi system, does it need to be wired together with ethernet?",
+    "output": "It doesn't *have* to be, but it's much better if it is! Mesh nodes can talk to each other wirelessly, but they use up some of their Wi-Fi bandwidth just communicating with each other (called wireless backhaul). If you connect them with an Ethernet cable (wired backhaul), 100% of the Wi-Fi bandwidth is dedicated exclusively to your phones and laptops, giving you maximum performance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أقوم بتحميل ملف كبير والسرعة تصل إلى 5 ميجابايت/ثانية، فجأة تنخفض إلى الصفر لثوانٍ ثم تعود. ما المشكلة؟",
+    "output": "هذا ما يسمى بـ 'Packet Loss' (فقدان الحزم). بياناتك لا تنتقل ككتلة واحدة، بل تتقطع إلى ملايين 'الظروف' الصغيرة. إذا كان هناك تشويش في الخط، أو المودم ساخن جداً، أو الخادم الذي تحمل منه مزدحم، تضيع بعض هذه الظروف في الطريق. الإنترنت يتوقف مؤقتاً لأنه ينتظر إرسال تلك الظروف الضائعة مرة أخرى قبل إكمال التحميل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon FAI propose une Box Wi-Fi 7, mais aucun de mes appareils n'est compatible. Utile ou pas ?",
+    "output": "Pour l'instant, c'est surtout un argument marketing pour vous faire prendre l'abonnement le plus cher. Si votre smartphone ou PC n'a pas de puce Wi-Fi 7, ils utiliseront les anciennes normes (Wi-Fi 6 ou 5) de la Box. L'avantage caché, c'est que les Box Wi-Fi 7 ont généralement des processeurs beaucoup plus puissants, donc elles gèrent mieux un grand nombre d'appareils simultanément. Mais pour la vitesse pure, vous ne verrez aucune différence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Do I really need a 1Gbps internet plan just to watch Netflix in 4K?",
+    "output": "Not even close! Netflix formally states that a 4K stream requires about 15Mbps to 25Mbps of steady bandwidth. Even if you have 4 TVs in the house all streaming 4K simultaneously, that's only 100Mbps. Internet providers push 1Gbps plans because it sounds impressive, but unless you are downloading massive 100GB video games daily, a 300Mbps plan is more than enough for a whole family.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن للغبار المتراكم على المودم أن يؤثر على سرعة الإنترنت؟",
+    "output": "بشكل غير مباشر، نعم! الغبار المتراكم لا يحجب إشارة الواي فاي، ولكنه يسد فتحات التهوية الخاصة بالمودم ويعمل كـ 'بطانية' حرارية. عندما ترتفع حرارة المعالج الداخلي للمودم بسبب الغبار، يقوم تلقائياً بتقليل أدائه (Thermal Throttling) لمنع احتراقه، مما يؤدي إلى تقطيع في الاتصال وبطء شديد. نظفه بفرشاة جافة من حين لآخر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je viens de changer d'opérateur, dois-je renvoyer les vieux câbles avec la box ?",
+    "output": "Absolument. Lors de la restitution de l'équipement, l'ancien opérateur s'attend à recevoir la box, l'alimentation, la télécommande, mais aussi les câbles Ethernet et DSL d'origine. S'il manque des éléments, ils peuvent vous facturer des 'pénalités pour équipement incomplet', qui coûtent parfois aussi cher que la box elle-même ! Gardez toujours la boîte d'origine.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My phone is showing 5G UC instead of just 5G. What does the UC mean?",
+    "output": "UC stands for 'Ultra Capacity' (some carriers use UW for Ultra Wideband, or 5G+). Regular 5G uses lower frequencies that reach far but are only slightly faster than 4G. The 'UC' icon means you are connected to the high-frequency mid-band or mmWave spectrum. This is the 'real' 5G that provides insane, gigabit-level speeds, but you'll only see it in crowded areas or cities.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تغطية الحديقة بالواي فاي، هل أضع المودم على حافة النافذة الزجاجية؟",
+    "output": "قد يبدو الزجاج شفافاً للضوء، لكنه ليس كذلك لإشارات الواي فاي! النوافذ الحديثة تحتوي على طبقات عازلة (Double Vitrage) ومعالجة ضد أشعة الشمس تحتوي على معادن دقيقة. هذه المعادن تعكس إشارة الواي فاي للداخل بدلاً من إخراجها. أفضل حل للحديقة هو شراء نقطة وصول خارجية (Outdoor Access Point) مصممة لمقاومة الطقس ووضعها في الخارج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai branché une clé USB sur le port de ma box internet, à quoi ça sert ?",
+    "output": "Ce port USB permet de transformer votre box en un mini-serveur (NAS) très basique. Si vous y branchez une clé USB ou un disque dur, vous pouvez configurer la box pour que tous les ordinateurs, téléphones et Smart TV connectés à votre Wi-Fi puissent lire les films, photos ou documents stockés sur ce disque. C'est idéal pour partager des fichiers en famille sans utiliser le cloud.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use my old router as a switch to connect more wired devices?",
+    "output": "Yes, but you have to lobotomize it first! If you just plug it in, its internal DHCP server will start handing out IP addresses, causing a huge fight with your main router and crashing your network. You must log into the old router, disable its DHCP server, and assign it an IP address in your main router's range. Only then can it act as a dumb, passive switch.",
+    "lang": "en"
+  },
+  {
+    "instruction": "سرعة التحميل ممتازة لدي، لكن واجهة الويب الخاصة بالمودم (192.168.1.1) بطيئة جداً وتأخذ دقيقة لتفتح. هل المودم معطل؟",
+    "output": "لا تقلق، المودم ليس معطلاً. واجهة الويب الخاصة بالـ Admin تعمل على خادم ويب محلي صغير جداً (Micro Web Server) داخل المودم بمعالج ضعيف مصمم فقط لتمرير البيانات، وليس لاستضافة صفحات الويب بشكل سريع. طالما أن الإنترنت يعمل بكفاءة، فبطء صفحة الإعدادات هو أمر طبيعي جداً في أجهزة المودم الاقتصادية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon ordinateur portable capte le Wi-Fi à fond, mais mon smartphone perd le signal dans la même pièce. Pourquoi ?",
+    "output": "La communication Wi-Fi est à double sens ! Votre routeur crie assez fort pour que les deux appareils l'entendent (d'où les barres de signal pleines). Mais pour que ça marche, les appareils doivent pouvoir répondre. L'antenne Wi-Fi d'un ordinateur portable est physiquement grande et puissante, alors que celle d'un smartphone est minuscule et contrainte par la batterie. Le routeur n'entend tout simplement pas la réponse de votre téléphone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it true that I should change my Wi-Fi channel to 1, 6, or 11?",
+    "output": "Yes, if you are using the 2.4GHz band. Think of Wi-Fi channels like lanes on a highway. In the 2.4GHz spectrum, the channels overlap and bleed into each other, causing massive interference. Channels 1, 6, and 11 are the only three lanes that do not overlap at all. If you pick channel 4, you are driving in two lanes at once and annoying both channel 1 and channel 6 users!",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن للشركة مزود الإنترنت (ISP) أن تمنعني من استخدام تطبيق معين مثل WhatsApp Call؟",
+    "output": "نعم، تقنياً يمكنهم ذلك. يستخدم مقدمو الخدمة تقنية تسمى الفحص العميق للحزم (DPI - Deep Packet Inspection) والتي تسمح لهم بمعرفة نوع البيانات التي تمر عبر الشبكة، حتى لو كانت مشفرة. إذا اكتشفوا حزم بيانات خاصة بمكالمات الصوت عبر الإنترنت (VoIP) لتطبيق معين، يمكنهم حظرها أو خنق سرعتها تماماً. يتم هذا عادة لأسباب تجارية (لحماية شبكات المكالمات الدولية الخاصة بهم) أو لقرارات تنظيمية من الدولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use a Wi-Fi 7 router with an old iPhone 11?",
+    "output": "You can, but it’s like putting premium racing fuel in a 20-year-old car. The iPhone 11 only speaks **Wi-Fi 6**. It will connect and work fine, but you won't see any of the Wi-Fi 7 'magic' like 320MHz channels or MLO. It’s compatible, but you’re paying for speed your phone can't actually use.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب مني مصلحة الزبائن عمل 'Reset' للمودم في كل مرة أتصل بها؟",
+    "output": "لأن 90% من مشاكل المودم في الجزائر سببها 'تشنج' في الذاكرة المؤقتة (Cache) أو خطأ في مزامنة الـ IP مع السنترال. الـ Reset هو 'الممحاة' التي تمسح كل الأخطاء البرمجية البسيطة. لكن تذكر، لا تفعله إلا إذا كنت تملك اسم المستخدم وكلمة السر لإعادة برمجته!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma Smart TV espionne ma connexion ?",
+    "output": "En 2026, presque toutes les Smart TV envoient des 'télémétries' (données d'usage). Pour limiter cela, allez dans les réglages réseau et bloquez les domaines de publicité via un DNS comme **NextDNS**. Si vous voyez votre télé envoyer des données à 3h du matin alors qu'elle est éteinte, c'est qu'elle fait son 'rapport'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet completely drop every time it rains heavily?",
+    "output": "If you're on an older ADSL or VDSL connection, you're dealing with copper wires. When old underground cables get exposed to heavy rain, water seeps into the micro-cracks and shorts the signal. It's a physical infrastructure issue, not your router. You'll need a technician to seal the junction box, or better yet, upgrade to Fiber optics which uses light and is immune to water.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يمكنني ربط المصابيح الذكية (Smart Bulbs) بشبكة الواي فاي الخاصة بي؟",
+    "output": "المصابيح الذكية وأجهزة المنزل الذكي رخيصة الثمن تدعم فقط تردد **2.4GHz** لأن مداه أطول. المودم الحديث الخاص بك قد يكون يبث شبكة واحدة تدمج بين 2.4GHz و 5GHz، مما يربك المصباح. ادخل إلى إعدادات المودم وافصل الشبكتين (أعطِ كل واحدة اسماً مختلفاً)، ثم اربط المصباح بشبكة 2.4.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce qu'un répéteur Wi-Fi va doubler ma vitesse internet dans la chambre ?",
+    "output": "Non, c'est souvent le contraire ! Un répéteur classique divise généralement votre bande passante par deux car il utilise la même radio pour recevoir le signal de la box et le renvoyer vers votre téléphone. Il améliore la *portée* (vous aurez toutes les barres de réseau), mais pas la *vitesse*. Pour allier les deux, il faut passer à un système Wi-Fi Mesh.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My PS5 is showing 80ms ping, but my download speed is 500Mbps. Why am I lagging?",
+    "output": "Because bandwidth and latency are two different things. Bandwidth (500Mbps) is like a massive dump truck: it can carry a lot of cargo at once. Latency (ping) is how fast that truck travels from your house to the game server. If you are playing on Wi-Fi, you are dealing with air interference. Plug in an Ethernet (Cat6) cable, and you'll likely see that ping cut in half.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل حقاً سرعة التحميل (Download) تختلف عن سرعة الرفع (Upload) في الألياف البصرية؟",
+    "output": "يعتمد ذلك على عرض مزود الخدمة (ISP). معظم الاشتراكات المنزلية تكون 'غير متماثلة' (Asymmetric)، بمعنى أنهم يعطونك سرعة تحميل عالية (مثلاً 100 ميغا) لمشاهدة نتفلكس وتنزيل الألعاب، وسرعة رفع أقل (مثلاً 20 ميغا) لأن المستخدم العادي لا يرسل بيانات ضخمة. إذا كنت صانع محتوى وتحتاج لرفع فيديوهات 4K، يجب أن تطلب اشتراكاً متماثلاً (Symmetric).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le bouton WPS sur ma box ? Je peux l'utiliser ?",
+    "output": "Le WPS (Wi-Fi Protected Setup) sert à connecter un appareil sans taper le mot de passe, juste en appuyant sur ce bouton. C'est pratique, mais c'est aussi une faille de sécurité majeure. Les hackers peuvent facilement forcer le code PIN du WPS. Mon conseil de pro : connectez vos appareils manuellement et désactivez le WPS dans les paramètres de votre box.",
+    "lang": "fr"
+  }
+]

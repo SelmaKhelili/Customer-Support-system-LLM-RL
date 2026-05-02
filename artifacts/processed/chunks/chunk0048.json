@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Define 'Dynamic ARP Inspection' (DAI) and how it protects against ARP Poisoning.",
+    "output": "DAI is a security feature on switches that validates ARP packets in a network. It intercepts all ARP requests and responses on untrusted ports and verifies them against a trusted database (usually the DHCP Snooping binding table). If an ARP packet contains an invalid IP-to-MAC mapping, DAI drops it, preventing attackers from redirecting traffic via ARP spoofing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le rôle du protocole 'NTP' (Network Time Protocol) dans une infrastructure d'entreprise.",
+    "output": "NTP synchronise les horloges des serveurs et équipements réseau sur une source de temps précise. C'est crucial pour la corrélation des journaux (logs) lors d'une analyse forensique, pour le bon fonctionnement des protocoles d'authentification basés sur le temps (comme Kerberos), et pour garantir l'intégrité des transactions financières ou des certificats numériques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A network engineer is implementing 'BGP Flowspec' (RFC 5575). How does this differ from traditional black-hole routing for DDoS mitigation?",
+    "output": "Traditional black-holing drops all traffic to a target IP, resulting in total downtime. BGP Flowspec allows for granular traffic filtering at the network edge. It carries firewall-like rules (source, destination, port, packet length) within BGP updates. This enables providers to drop only malicious attack traffic while allowing legitimate users to access the service during a DDoS event.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez l'utilité d'un 'Chroot Jail' dans un environnement Linux.",
+    "output": "Un Chroot Jail isole un processus et ses enfants du reste du système en changeant son répertoire racine apparent. Le processus ne peut pas voir ou accéder aux fichiers situés en dehors de cette 'prison' logique. C'est une mesure de sécurité courante pour les services exposés (comme les serveurs FTP ou DNS) afin de limiter les dégâts si le service est compromis.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ 'Vertical Pod Autoscaler' (VPA) والـ 'Horizontal Pod Autoscaler' (HPA) في Kubernetes؟",
+    "output": "يقوم HPA بزيادة أو تقليل عدد النسخ (Pods) المشغلة للتطبيق بناءً على استهلاك المعالج أو الذاكرة، وهو مناسب لزيادة القدرة الإنتاجية. أما VPA فيقوم بتعديل الموارد المخصصة (CPU/RAM) لنفس النسخة الموجودة بالفعل بناءً على احتياجها الفعلي، وهو مفيد للتطبيقات التي لا يمكن توزيع حملها على نسخ متعددة بسهولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Forward Secrecy' (FS) in TLS, and why is it considered essential for long-term security?",
+    "output": "Forward Secrecy ensures that if a server's long-term private key is compromised in the future, past communication sessions remain encrypted and cannot be decrypted. It achieves this by generating a unique, temporary session key for every connection (often using Diffie-Hellman) that is never stored. Without FS, an attacker who records traffic today could decrypt it years later if they steal the private key.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Gratuitous ARP' et dans quel scénario est-il indispensable ?",
+    "output": "Un Gratuitous ARP est une annonce ARP envoyée sans qu'elle ait été demandée, où l'IP source et destination sont identiques. Il est indispensable dans les clusters de haute disponibilité (HA). Lorsqu'un nœud passif devient actif, il envoie un Gratuitous ARP pour informer les commutateurs voisins que l'adresse IP virtuelle est désormais associée à sa propre adresse MAC, mettant ainsi à jour les tables CAM instantanément.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'Object Storage' ولماذا يُعتبر الخيار الأمثل للبيانات الضخمة (Big Data)؟",
+    "output": "تخزين الكائنات (Object Storage) يتعامل مع البيانات كفواصل مستقلة تحتوي على البيانات، ومعرف فريد، ووصف غني (Metadata). بخلاف الأنظمة الهرمية، هو نظام مسطح تماماً مما يسمح بقابلية توسع غير محدودة تقريباً. هو الأمثل للبيانات الضخمة لأنه يسمح بالوصول السريع عبر APIs وتخزين مليارات الملفات دون تعقيدات إدارة المجلدات التقليدية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A security audit identifies a 'Ping of Death' vulnerability. Describe the attack and how modern OSs prevent it.",
+    "output": "The Ping of Death involves sending an ICMP packet larger than the maximum allowed size of 65,535 bytes. When the target reassembles these fragments, a buffer overflow occurs, leading to a system crash. Modern operating systems prevent this by performing size checks during the reassembly process and dropping any packet that exceeds the legal IP limit before it reaches the buffer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez la différence entre 'Docker Swarm' et 'Kubernetes'.",
+    "output": "Docker Swarm est l'outil d'orchestration natif de Docker ; il est simple à installer et idéal pour les petits clusters. Kubernetes est une plateforme d'orchestration beaucoup plus complexe et robuste, offrant des fonctionnalités avancées comme l'auto-réparation, la gestion des secrets et une extensibilité massive. Kubernetes est devenu le standard de l'industrie pour les environnements de production à grande échelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي وظيفة بروتوكول الـ 'LDP' (Label Distribution Protocol) في شبكات MPLS؟",
+    "output": "يُستخدم بروتوكول LDP لتوزيع 'العلامات' (Labels) بين أجهزة التوجيه في شبكة MPLS. يقوم كل راوتر بإبلاغ جيرانه عن العلامات التي خصصها لكل شبكة وجهة؛ وبذلك يتم بناء 'مسارات تبديل العلامات' (LSPs). هذا يسمح بنقل البيانات بناءً على العلامة (Label Switching) بدلاً من البحث المعقد في جدول التوجيه بكل خطوة، مما يسرع الأداء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'iSCSI' and how does it enable SAN-like storage over standard Ethernet networks?",
+    "output": "iSCSI (Internet Small Computer Systems Interface) is a protocol that encapsulates SCSI commands into TCP/IP packets. This allows servers to access block-level storage devices over a standard Ethernet network as if they were locally attached hard drives. It eliminates the need for expensive dedicated Fibre Channel hardware, making SAN benefits accessible over existing IP infrastructure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une 'Attaque par Repli' (Downgrade Attack) dans le contexte du chiffrement ?",
+    "output": "Une attaque par repli consiste à forcer un système à abandonner une connexion sécurisée moderne (ex: TLS 1.3) au profit d'une version plus ancienne et vulnérable (ex: SSL 3.0). L'attaquant intercepte la phase de négociation et fait croire aux deux parties qu'elles ne supportent que des protocoles obsolètes, facilitant ensuite le déchiffrement de la session par des failles connues.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'Dead Peer Detection' (DPD) في أنفاق الـ VPN.",
+    "output": "ميزة DPD تُستخدم في أنفاق IPsec VPN للتأكد من أن الطرف الآخر لا يزال نشطاً. بدلاً من إبقاء النفق مفتوحاً للأبد عند انقطاع الاتصال، يقوم الراوتر بإرسال رسائل 'مرحبا' (Keepalives)؛ فإذا لم يتلقَ رداً بعد عدد محدد من المحاولات، يقوم بإغلاق النفق وتحرير الموارد، مما يسمح بإعادة بناء الاتصال بسرعة عند توفر المسار مرة أخرى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'SDN Overlay' vs 'SDN Underlay'.",
+    "output": "The Underlay is the physical network infrastructure (switches, routers, cables) that provides the raw connectivity and routing. The Overlay is a logical network built on top of the underlay using encapsulation (like VXLAN or NVGRE). The overlay allows for virtual network segments to exist independently of the physical topology, enabling features like multi-tenancy and workload mobility.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le rôle du protocole 'OCSP' (Online Certificate Status Protocol) par rapport aux 'CRL'.",
+    "output": "OCSP est utilisé pour vérifier en temps réel si un certificat numérique a été révoqué. Contrairement aux listes de révocation de certificats (CRL), qui obligent le client à télécharger un fichier volumineux contenant tous les certificats révoqués, OCSP permet au client d'envoyer une requête spécifique pour un seul certificat, recevant une réponse 'valide', 'révoqué' ou 'inconnu' beaucoup plus rapidement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'Cold Site' والـ 'Hot Site' في خطط التعافي من الكوارث (Disaster Recovery)؟",
+    "output": "الـ Hot Site هو مركز بيانات مجهز بالكامل بنسخة مطابقة من البيانات والأنظمة، وجاهز للعمل خلال دقائق. أما الـ Cold Site فهو مجرد مساحة مجهزة بالكهرباء والتكييف ولكن دون أجهزة أو بيانات مسبقة؛ ويتطلب وقتاً طويلاً (أياماً أو أسابيع) لتجهيزه وتشغيله، ولكنه أقل تكلفة بكثير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A network engineer sees 'Inbound Discards' on a switch port, but no errors. What is the most likely cause?",
+    "output": "Inbound discards without errors usually indicate a buffer overflow. This happens when the switch receives traffic faster than it can process it or forward it out of the destination port. This is common in 'Incast' scenarios where multiple high-speed ports send traffic to a single lower-speed output port, causing the switch to drop valid packets because its internal buffers are full.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Port Knocking' et quel est son principal inconvénient ?",
+    "output": "Le Port Knocking est une technique de sécurité qui maintient les ports fermés jusqu'à ce qu'une séquence spécifique de tentatives de connexion (le 'knock') soit reçue. Son principal inconvénient est la complexité de mise en œuvre pour les utilisateurs légitimes et le fait qu'il ne constitue qu'une sécurité par l'obscurité ; si un attaquant peut sniffer le trafic, il peut facilement reproduire la séquence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح الفرق بين الـ 'Type 1 Hypervisor' والـ 'Type 2 Hypervisor'.",
+    "output": "النوع الأول (Bare Metal) يعمل مباشرة على الأجهزة المادية (مثل ESXi أو Hyper-V)، مما يوفر أداءً عالياً واستقراراً للمؤسسات. أما النوع الثاني (Hosted) فيعمل كبرنامج فوق نظام تشغيل موجود (مثل VirtualBox أو VMware Workstation)، وهو أسهل في الاستخدام للتجارب الشخصية ولكنه أقل كفاءة بسبب طبقة نظام التشغيل الإضافية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe 'BGP Route Reflection' and how it solves the iBGP full-mesh requirement.",
+    "output": "By default, iBGP routers do not forward routes learned from one iBGP peer to another, requiring a full-mesh of connections. A Route Reflector (RR) is a designated router allowed to 'reflect' (re-advertise) these routes to other iBGP peers. This reduces the number of required BGP sessions from N(N-1)/2 to just a few sessions between the RR and its clients, greatly simplifying network scale.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'Micro-segmentation' dans un Cloud privé.",
+    "output": "La micro-segmentation consiste à appliquer des règles de sécurité au niveau de chaque machine virtuelle ou conteneur, plutôt qu'au niveau du périmètre du réseau. Cela permet de contrôler le trafic 'Est-Ouest' (entre serveurs). Même si un attaquant compromet un serveur web, il ne pourra pas accéder à la base de données voisine si aucune règle explicite ne l'autorise, limitant ainsi la propagation latérale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm designing a 2026 'Green-Site' wireless hub. Why are 'Phytomorphic' (Plant-based) antennas becoming viable in 2026?",
+    "output": "In 2026, **Phytomorphic Antennas** utilize genetically modified flora or plants injected with conductive carbon-nanotube solutions. These plants act as 'Natural Resonators' for 6G frequencies. This allows urban planners to hide network infrastructure inside municipal parks. Not only do these 'Living Antennas' provide excellent signal propagation through organic shapes, but they also sequester carbon and reduce the 'Visual Pollution' of traditional steel cell towers in residential areas.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو بروتوكول 'HOTA' وكيف يغير تجربة التسوق في 2026؟",
+    "output": "تقنية **(Haptic-Feedback Over-the-Air)** في 2026 تستخدم موجات فوق صوتية مركبة يتم إرسالها عبر الشبكة لتوليد 'ملمس فيزيائي' في الهواء. عند تصفح متجر ملابس رقمي، تقوم أجهزة إرسال خاصة في هاتفك أو في كشك التسوق بتركيز ضغط الهواء على أطراف أصابعك لمحاكاة ملمس الحرير أو الصوف. هذا يحول الشبكة من ناقل للمعلومات البصرية فقط إلى ناقل للأحاسيس الفيزيائية الملموسة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Tampon de Données Moléculaire' (Molecular Data Buffer) en 2026 ?",
+    "output": "En 2026, les réseaux à 1 Tbps dépassent la vitesse de la RAM classique. On utilise alors des **Tampons Moléculaires** : les données sont encodées dans les états de spin de molécules synthétiques stables. Ces tampons offrent une densité de stockage 10 000 fois supérieure au silicium. Cela permet aux routeurs 2026 de 'retenir' des flux vidéo 8K massifs sans perte de paquets, même en cas de micro-coupure du lien principal, en attendant que le chemin de secours soit activé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Self-Evolving Topology' in 2026 data center fabrics?",
+    "output": "**Self-Evolving Topology** in 2026 uses robotic fiber-patch panels driven by AI. Instead of static cabling, the network physically 'rewires' itself every few minutes based on traffic load. If the AI detects a massive surge in LLM (Large Language Model) training data between two specific racks, it physically moves the optical fibers to create a direct 'Express Link,' eliminating three layers of switching and reducing latency by 40% in real-time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ترفض أجهزة 2026 الاتصال بالشبكة عند اكتشاف 'تباين في الجاذبية' (Gravity Variance)?",
+    "output": "في 2026، تعتمد أنظمة التشفير فائقة الأمان على 'بصمة الجاذبية المحلية'. بما أن كل نقطة على الأرض لها توقيع جاذبية فريد (بسبب كثافة الصخور والارتفاع)، يتم استخدامه كجزء من مفتاح فك التشفير المادي. إذا اكتشف الجهاز أن الجاذبية المقاسة لا تتطابق مع 'الموقع المصرح به'، فإنه يفترض وجود محاولة اختراق أو تزييف للموقع (GPS Spoofing) ويقوم بإغلاق الوصول للبيانات الحساسة فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles réseau de 2026 intègrent-ils des 'Micro-pompes à Chaleur' ?",
+    "output": "Les câbles **Active-Cooling Fiber** de 2026 intègrent des micro-canaux remplis de liquide caloporteur. À mesure que les débits augmentent vers le Petabit, la friction photonique et les composants de conversion dégagent une chaleur intense. Ces micro-pompes évacuent la chaleur directement depuis l'intérieur du câble, évitant que la fibre ne se déforme ou ne perde en clarté optique, garantissant ainsi une performance maximale 24h/24 sans climatisation externe massive.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Spectrum Foraging' in 2026 industrial IoT?",
+    "output": "**Spectrum Foraging** is a 2026 technique where low-power sensors 'scavenge' unused radio energy from ambient sources like 5G towers, TV signals, or even microwave ovens to transmit data. Instead of having a fixed frequency, the device 'hopes' onto any available microscopic gap in the local radio spectrum. This allows for 'Battery-Less' sensors that can live for decades inside factory walls or bridge structures without ever needing a recharge.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التوجيه القائم على المشاعر' (Emotion-Aware Routing) في 2026؟",
+    "output": "هذا نظام متطور في 2026 مخصص لخدمات العملاء والتعليم الافتراضي. من خلال تحليل نبرة الصوت وتعبيرات الوجه عبر الكاميرا (بخصوصية مشفرة)، تكتشف الشبكة إذا كان المستخدم يشعر بالإحباط بسبب البطء. عندها، تقوم بروتوكولات الشبكة برفع أولوية هذا المستخدم تلقائياً (QoS Boost) لتحسين جودة الفيديو وتقليل التأخير، مما يساعد في تهدئة الموقف وتقديم تجربة أكثر سلاسة.",
+    "lang": "ar"
+  }
+]

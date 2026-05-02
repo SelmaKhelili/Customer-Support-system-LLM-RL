@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I switch my phone to 4G? 5G is unreliable here.",
+    "output": "To prefer 4G/LTE: Go to Settings > Cellular > Cellular Data Options. Tap 'Voice & Data' and select 'LTE' instead of '5G Auto'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I make sure data roaming is enabled?",
+    "output": "To enable roaming data, go to Settings > Cellular > Cellular Data Options, and toggle the 'Data Roaming' switch to the ON position.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I brought my own Android, and I need the APN settings.",
+    "output": "Go to Settings > Connections > Mobile Networks > Access Point Names. Add a new APN, name it 'Internet', set the APN field to 'fastdata', and save.",
+    "lang": "en"
+  },
+  {
+    "instruction": "When I turn on my hotspot, my laptop connects but says 'No Internet'.",
+    "output": "This usually means your hotspot provisioning needs a reset. Let me refresh it on the network side. Please restart your phone in two minutes and try again.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How can I see exactly how much hotspot data I have left?",
+    "output": "Open the carrier app, tap on 'Usage Details', and swipe to the right. You will see a specific meter tracking your Mobile Hotspot allowance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my signal drop to 1 bar inside my house?",
+    "output": "Building materials often block cell signals. I highly recommend turning on 'Wi-Fi Calling' in your settings to route your calls through your home internet seamlessly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I can send normal texts, but picture messages always fail.",
+    "output": "MMS requires cellular data to be active. Please turn off Wi-Fi temporarily, ensure your cellular data is on, and try sending the picture again.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am not receiving replies in my group chats.",
+    "output": "Go to your phone's message settings and ensure 'Group Messaging' is enabled. Also, check that you have enough storage space on your device to receive messages.",
+    "lang": "en"
+  },
+  {
+    "instruction": "All my incoming calls are going straight to voicemail.",
+    "output": "Check if 'Do Not Disturb' mode is turned on. On your phone, look for the crescent moon icon in your quick settings and ensure it is deactivated.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I block calls from hidden or restricted numbers?",
+    "output": "Open your phone app, go to Settings, tap 'Blocked Numbers', and toggle on the switch that says 'Block calls from unidentified callers'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I accidentally blocked my mom, how do I unblock her number?",
+    "output": "Go to Settings > Phone > Blocked Contacts. Find your mom's number, swipe left on it, and tap 'Unblock'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I turn on read receipts so people know I saw their text?",
+    "output": "For iPhone, go to Settings > Messages and turn on 'Send Read Receipts'. For Android, open Messages > Settings > Chat Features and enable read receipts.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am getting so many spam texts. How do I report them?",
+    "output": "When you receive a spam text, do not click any links. Forward the message to the number 7726 (SPAM). Our security team will investigate the sender.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My calls drop every time I drive down Main Street.",
+    "output": "Thank you for reporting this. I will submit a network ticket to our engineers to investigate a potential cell tower coverage gap in that specific area.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Call waiting isn't working, it just sends people to voicemail.",
+    "output": "Let's reactivate it. Open your phone dialer, type *43#, and press call. This network code forces Call Waiting to turn back on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "When I call people, it shows someone else's name on their Caller ID.",
+    "output": "Let's fix your Caller ID display name. Log into your account online, go to 'Profile' > 'Caller ID', type your correct name, and save. It updates within 72 hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone is getting extremely hot when I use maps.",
+    "output": "GPS and screen brightness generate a lot of heat. Try closing background apps, taking the phone out of its case, and keeping it out of direct sunlight.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My battery goes from 100% to 20% in just two hours.",
+    "output": "Let's check battery health. Go to Settings > Battery. If your battery's maximum capacity is below 80%, it is severely degraded and needs physical replacement.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My screen froze and won't respond to my touch at all.",
+    "output": "You need to force a restart. If it's an iPhone, press Volume Up, Volume Down, then hold the Power button until the Apple logo appears. For Android, hold Power and Volume Down.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I dropped my phone in the pool! What should I do?",
+    "output": "Turn it off immediately and do not plug it in! Shake out excess water, remove the SIM tray, and let it dry in a well-ventilated area for at least 24 hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I factory reset my Android phone to sell it?",
+    "output": "First, remove your Google account in Settings to disable factory reset protection. Then go to Settings > General Management > Reset > Factory Data Reset.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I completely wipe my iPhone?",
+    "output": "Go to Settings > [Your Name] > Find My, and turn it off. Then go to Settings > General > Transfer or Reset iPhone > Erase All Content and Settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Support told me to update my carrier settings.",
+    "output": "Ensure you are on Wi-Fi. Go to Settings > General > About. Stay on that screen for 15 seconds. If an update is available, a pop-up will prompt you to install it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I move my contacts from my old phone to my new one?",
+    "output": "The easiest way is cloud sync. On the old phone, ensure contacts are synced to your Google or iCloud account. Log into the same account on the new phone to download them.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My camera app keeps crashing, how do I clear the cache?",
+    "output": "On Android, go to Settings > Apps > Camera > Storage, and tap 'Clear Cache'. This removes temporary files that might be causing the app to crash.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone has been stuck on the startup logo for 20 minutes.",
+    "output": "This is a boot loop. Try a force restart. If it still won't boot, you may need to connect it to a computer to restore the operating system, which may erase data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I forgot my voicemail PIN, how do I reset it?",
+    "output": "You can reset it quickly in our app under 'Voicemail Settings', or you can dial #793# from your phone to reset the PIN to the last four digits of your phone number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My voicemail is completely full, how do I delete everything at once?",
+    "output": "Dial into your voicemail and press '7' to delete each message as it plays. To bulk delete, it's easiest to use the Visual Voicemail app and select 'Edit' > 'Delete All'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up Visual Voicemail on my new iPhone?",
+    "output": "Open the Phone app and tap the 'Voicemail' tab in the bottom right corner. Tap 'Set Up Now', create a password, and choose your greeting.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Where is the Visual Voicemail app on Android?",
+    "output": "Depending on your manufacturer, it is either built into your native Phone dialer app, or you need to download our carrier's dedicated 'Visual Voicemail' app from the Play Store.",
+    "lang": "en"
+  }
+]

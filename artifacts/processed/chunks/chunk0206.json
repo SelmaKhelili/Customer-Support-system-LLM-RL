@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I configure 'Remote Management' securely on my router?",
+    "output": "Enable HTTPS for the management interface, change the default port (e.g., to 8443), and restrict access to a specific 'Trusted IP' address so only you can log in from outside.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو رمز تفعيل باقة 'الابتعاث' للطلاب المبتعثين في الخارج؟",
+    "output": "يمكنك تفعيل باقة المبتعثين بإرسال الرمز 1400 إلى الرقم 900؛ توفر هذه الباقة بيانات ومكالمات دولية بأسعار مخفضة جداً للطلاب المسجلين في الملحقيات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment vérifier si mon adresse IP est 'Publique' ou 'Privée' (CGNAT) ?",
+    "output": "Comparez l'adresse WAN dans votre routeur avec celle affichée sur 'WhatIsMyIP'. Si elles sont différentes, vous êtes probablement derrière un CGNAT (IP Privée partagée).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Handover' process in a mobile network?",
+    "output": "Handover is the seamless transition of a mobile call or data session from one cell tower to another as the user moves, ensuring the connection is not dropped.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تحويل رصيد بيانات (جيجابايت) لرقم آخر؟",
+    "output": "للأسف، لا يمكن تحويل البيانات مباشرة بين الحسابات؛ يمكنك فقط تحويل 'رصيد نقدي' للمستلم ليقوم هو بشراء باقة البيانات التي يفضلها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher deux routeurs en série sans créer de conflits ?",
+    "output": "Oui, mais vous devez désactiver le serveur DHCP sur le second routeur et lui attribuer une IP statique dans la plage du premier pour éviter les conflits d'adresses.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check the 'Optical Power' levels on my fiber connection?",
+    "output": "Access the ONT/ONU diagnostic page. Look for 'RX Optical Power'; a healthy range is typically between -14 dBm and -27 dBm. Anything lower indicates a physical signal issue.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تفعيل ميزة 'الرد التلقائي' عند السفر للخارج.",
+    "output": "يمكنك تفعيل 'خارج المكتب' لبريدك الإلكتروني، أما للمكالمات فيمكنك ضبط رسالة ترحيبية في البريد الصوتي تخبر المتصلين بتواجدك خارج البلاد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment augmenter la sécurité de mon Wi-Fi invité ?",
+    "output": "Utilisez l'option 'Isoler les clients' (Client Isolation). Cela empêche les invités de communiquer entre eux ou d'accéder aux autres appareils connectés à votre réseau local.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SSID Broadcasting' and why would someone turn it off?",
+    "output": "SSID Broadcasting makes your Wi-Fi name visible. Turning it off hides the network from the list of available connections, though it is not a complete security solution.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة التغطية المتوفرة في حيّي (4G أو 5G)؟",
+    "output": "يمكنك استخدام 'خريطة التغطية' التفاعلية في موقعنا الإلكتروني؛ أدخل اسم الحي أو الرمز البريدي وستظهر لك قوة الإشارة والتقنيات المتوفرة في منطقتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble Cat5e pour une connexion internet de 2 Gbps ?",
+    "output": "Non, le Cat5e est limité à 1 Gbps. Pour une connexion de 2 Gbps ou plus, vous devez passer à un câble de catégorie 6a ou supérieure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I perform a 'Ping Test' from a smartphone?",
+    "output": "You can download a 'Network Analyzer' or 'Ping' app from the App Store or Play Store, enter a URL (like https://www.google.com/search?q=google.com), and view your response time in milliseconds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'باقة العائلة' وكيف يمكنني إدارتها؟",
+    "output": "باقة العائلة تتيح لك مشاركة البيانات والمكالمات مع 5 أرقام تابعة لك؛ يمكنك التحكم في توزيع الجيجابايت لكل رقم عبر التطبيق الرئيسي لرب الأسرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am experiencing 'Packet Loss' while using a powerline adapter. What are the common causes?",
+    "output": "Packet loss in powerline adapters is often caused by electrical noise from appliances (like microwaves or chargers), using the adapter on a power strip instead of a wall outlet, or having the two adapters on different electrical phases/circuits.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل ميزة 'التجوال الوطني' داخل القرى التي لا تتوفر فيها تغطية لشركتكم؟",
+    "output": "هذه الميزة مجانية وتعمل تلقائياً؛ تأكد فقط من ضبط 'اختيار الشبكة' على 'تلقائي' في إعدادات هاتفك، وسيقوم الجهاز بالاتصال بأقرب برج متاح لشركات أخرى لضمان بقائك متصلاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer le 'QoS' (Qualité de Service) pour donner la priorité au télétravail ?",
+    "output": "Accédez aux paramètres QoS de votre routeur et définissez une priorité 'Haute' pour l'adresse IP de votre ordinateur professionnel ou pour les applications de visioconférence comme Teams et Zoom.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'IP Spoofing' and how does a router firewall prevent it?",
+    "output": "IP Spoofing is when an attacker sends packets with a fake source IP address. Firewalls prevent this using 'Unicast Reverse Path Forwarding' (uRPF), which checks if the source IP is reachable via the interface it arrived on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'تنبيهات الفواتير' عبر البريد الإلكتروني.",
+    "output": "ادخل إلى ملفك الشخصي في التطبيق، اختر 'إعدادات التنبيهات'، وقم بإضافة بريدك الإلكتروني وتفعيل خيار 'استلام الفاتورة الشهرية' لتصلك بصيغة PDF فور صدورها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un routeur Wi-Fi 6E avec ma box qui n'est que Wi-Fi 5 ?",
+    "output": "Oui, vous pouvez brancher le routeur 6E en Ethernet sur votre box. Vos appareils compatibles pourront alors profiter de la bande 6 GHz, même si la box d'origine ne la gère pas.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set up a 'Dynamic DNS' (DDNS) if my ISP changes my IP address daily?",
+    "output": "Register with a provider like No-IP or DynDNS, then enter your credentials into the 'DDNS' section of your router. The router will automatically update the provider whenever your public IP changes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'البيانات اللامحدودة' لتطبيقات التواصل الاجتماعي؟",
+    "output": "هي ميزة تتيح لك استخدام تطبيقات مثل واتساب، تويتر، وتيك توك دون خصم أي بيانات من باقتك الأساسية، وهي مثالية لمن يقضون وقتاً طويلاً على هذه المنصات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment vérifier le temps de fonctionnement (Uptime) de mon routeur ?",
+    "output": "Cette information se trouve généralement sur la page 'Statut' ou 'État du système' de l'interface de votre routeur. Cela permet de savoir si l'appareil a redémarré récemment suite à une coupure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between 'In-band' and 'Out-of-band' management?",
+    "output": "In-band management uses the same network for data and administration. Out-of-band management uses a dedicated, separate connection (like a console port) to manage the device even if the main network is down.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إيقاف خدمة 'رنات المتصل' التي تستهلك من رصيدي شهرياً؟",
+    "output": "لإلغاء الخدمة، أرسل كلمة 'إلغاء' أو 'UNSUB' إلى الرقم 1234، وستصلك رسالة تأكيد تفيد بإيقاف الخدمة وعدم تجديد الاشتراك في الشهر القادم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je désactiver le pare-feu (Firewall) de ma box pour améliorer mon NAT ?",
+    "output": "Ce n'est pas recommandé car cela expose tous vos appareils aux cyberattaques. Préférez l'utilisation de l'UPnP ou l'ouverture manuelle des ports nécessaires pour vos jeux ou applications.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I change the 'DNS Server' settings on a Windows 11 PC?",
+    "output": "Go to Settings > Network & Internet > Ethernet/Wi-Fi. Click 'Edit' next to DNS server assignment, switch to 'Manual', and enter your preferred IPv4/IPv6 addresses.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'شريحة البيانات' على جهاز آيباد يدعم الخلوي.",
+    "output": "أدخل الشريحة في المنفذ المخصص، اذهب إلى الإعدادات > البيانات الخلوية، وتأكد من تفعيل 'البيانات'. إذا كانت eSIM، قم بمسح كود QR المرسل لك من الشركة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment réduire les interférences Wi-Fi causées par mon four à micro-ondes ?",
+    "output": "Le micro-ondes utilise la fréquence 2.4 GHz. La meilleure solution est de connecter vos appareils importants (TV, PC) sur la bande 5 GHz, qui n'est pas affectée par ces ondes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Roaming Steering' and how does it affect my travel experience?",
+    "output": "Roaming steering is a technique used by carriers to encourage your phone to connect to a preferred partner network in a foreign country, usually to ensure you get the best speeds and rates.",
+    "lang": "en"
+  }
+]

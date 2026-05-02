@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Is there a way to block all private callers?",
+    "output": "Yes, we offer a free feature called 'Anonymous Call Rejection'. Just dial *77 from your phone to activate it. Anyone calling from a hidden number will hear a message telling them to unblock their number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my group text splitting into individual messages?",
+    "output": "This happens when your phone hits the network limit for group MMS participants, which is 20 people. If there are more than 20 people, the network converts them to individual SMS messages.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm not getting the verification texts from my bank.",
+    "output": "It looks like your line has a block against 'Short Codes' to prevent spam. I have removed the block. Please wait 10 minutes, restart your phone, and request the bank code again.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why did my old flip phone stop making calls?",
+    "output": "We completely shut down our older 3G network last month to make room for 5G. Older phones that rely on 3G for voice calls will no longer work. We have a free 4G replacement phone waiting for you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Where is the best place to put the 5G Home Internet gateway?",
+    "output": "For the fastest speeds, place the gateway near a window, ideally on the top floor of your home, facing the nearest cell tower. Keep it away from large metal appliances.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My 5G home internet drops completely every time it rains hard.",
+    "output": "Heavy rain can cause 'rain fade', which absorbs high-frequency 5G signals. Try moving your gateway to a different window. If the issue persists, we may need to evaluate if fiber is available in your area.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The fiber cable is just laying across my lawn.",
+    "output": "That is a temporary line. Our underground burial team usually comes out within 14 business days after the initial installation to properly bury the line. I'll check the status of your burial ticket.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I upgrade the storage capacity of my DVR?",
+    "output": "Our current cloud DVR service offers 150 hours of HD storage. You can upgrade to the 'Premium DVR' tier for an extra $10/month, which expands your capacity to 500 hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My TV remote eats through batteries in a week.",
+    "output": "That is definitely abnormal and usually indicates a stuck button or a short circuit in the remote. I will mail you a brand new replacement remote today at no cost.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to add HBO for the weekend. Is there a minimum?",
+    "output": "Premium channels are billed on a monthly basis, but we prorate the charges! You can add it today, cancel it on Monday, and you will only be charged for the 3 days you used it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The local basketball game is blacked out on my TV.",
+    "output": "Sports blackouts are mandated by the leagues to protect local ticket sales or regional sports network broadcasting rights. Unfortunately, as your provider, we have no control over these blackout rules.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The TV app on my Samsung is very pixelated.",
+    "output": "Pixelation on smart TV apps is usually a Wi-Fi buffering issue. Try moving your router closer, or connect the TV via an Ethernet cable. You can also lower the streaming quality in the app settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I transfer billing responsibility to my husband?",
+    "output": "You will need to initiate a Transfer of Ownership request online. Once you authorize it, your husband will receive an email to accept responsibility and run a quick credit check in his name.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My father passed away and I need to close his account.",
+    "output": "Please accept my sincere condolences. To close the account and waive any remaining fees or device balances, please email a copy of the death certificate to our bereavement support team.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I update the credit card for my autopay?",
+    "output": "You can update your payment method directly in the mobile app under the 'Billing' tab. Go to 'AutoPay Settings', remove the old card, and enter the details for the new one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Am I eligible to upgrade my phone yet?",
+    "output": "Let me check. Yes! You have paid off 50% of your current device, which means you qualify for an 'Early Upgrade'. You just need to trade in your current phone in good condition.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the fee to upgrade early?",
+    "output": "If your current phone is paid off, there is only a standard $35 activation fee for the new device. If it's not paid off, you must cover the remaining balance before upgrading.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I mailed my trade-in phone 3 weeks ago but haven't received credit.",
+    "output": "Let me check the tracking number. I see it was received at our warehouse last Tuesday but is still pending inspection. I will open a ticket to expedite the processing of your promotional credit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to cancel the extended warranty on my phone.",
+    "output": "I can certainly remove the $12/month device protection. Please be aware that if you remove it, you cannot add it back later, and you will be fully responsible for any future loss or damage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you have an app to track my kids' locations?",
+    "output": "Yes, we offer the 'Family Guardian' app for $5/month. It allows you to track real-time locations, set geofence alerts, and manage screen time directly from your own smartphone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I keep getting text messages about a fake UPS delivery.",
+    "output": "Those are phishing scams known as 'smishing'. Please do not click any links. Forward the message to the number 7726 (SPAM) so our security team can block the sender at the network level.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I update the firmware on the router you gave me?",
+    "output": "You don't need to! Our gateway routers are managed by the cloud and automatically download and install the latest firmware and security patches between 2 AM and 4 AM.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I put my Xbox in the DMZ for better latency?",
+    "output": "You can, but putting a device in the DMZ exposes it completely to the internet with no firewall protection. We highly recommend using UPnP or manual Port Forwarding instead for security reasons.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does my internet connection support IPv6?",
+    "output": "Yes, our network is fully dual-stack. Your router will automatically assign both an IPv4 and an IPv6 address to your compatible devices, ensuring you have the best routing for modern web traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to use MAC address filtering to block my neighbor.",
+    "output": "Log into your router's admin panel, navigate to 'Security' > 'Access Control', and turn on MAC filtering. You can set it to 'Deny' and enter your neighbor's device MAC address to permanently block them.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Where do I find my account number?",
+    "output": "Your 12-digit account number is located at the top right corner of your monthly billing statement. You can also find it on the dashboard of our mobile app right under your name.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment obtenir mon code RIO pour changer d'opérateur ?",
+    "output": "C'est très simple, il vous suffit d'appeler le 3179 (appel gratuit) depuis votre ligne mobile. Vous recevrez immédiatement un SMS avec votre code RIO, indispensable pour conserver votre numéro.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux modifier mes coordonnées bancaires pour le prélèvement.",
+    "output": "Vous pouvez changer votre RIB directement depuis votre espace client en ligne, rubrique 'Mes Factures'. La modification sera prise en compte pour votre prochaine facture si elle est faite avant le 20 du mois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai oublié de payer ma facture, comment faire ?",
+    "output": "Pas de panique, vous pouvez régulariser votre situation immédiatement par carte bancaire sur votre espace client, ou en appelant le serveur vocal gratuit au 0800. Votre ligne sera réactivée dans l'heure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon téléphone me demande un code PIN, mais je l'ai oublié.",
+    "output": "Si vous n'avez jamais changé votre code PIN, essayez le code par défaut : 0000 ou 1234. Si cela bloque, vous aurez besoin de votre code PUK disponible sur l'emballage de la carte SIM.",
+    "lang": "fr"
+  }
+]

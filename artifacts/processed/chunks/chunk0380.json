@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ما هو الـ 'Firewall' وهل يكفي لحماية حاسوبي؟",
+    "output": "الـ Firewall هو 'حارس البوابة' الذي يراقب البيانات الداخلة والخارجة. في 2026، هو ضروري جداً لكنه لا يكفي وحده. أنت بحاجة أيضاً لوعي رقمي لتجنب الروابط المشبوهة وبرنامج حماية من الفيروسات لمراقبة ما يحدث 'داخل' النظام. الأمان هو طبقات لوجستية متكاملة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Serveur DNS' menteur ?",
+    "output": "C'est un serveur qui vous redirige vers le mauvais site. Par exemple, vous tapez 'mabanque.com' et il vous envoie vers un site pirate. En 2026, les pirates utilisent cette technique pour voler des comptes. Utiliser des serveurs DNS connus (Google, Cloudflare) est une sécurité logistique de base.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Quality of Service' (QoS)?",
+    "output": "QoS is a setting in your router that prioritizes certain types of traffic. In 2026, you can set your router to give priority to 'Work Calls' over 'Video Games'. It’s like having a VIP lane on a highway for emergency vehicles so they don't get stuck in traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب الراوتر أحياناً 'إعادة ضبط المصنع' (Reset)؟",
+    "output": "هذا هو 'الحل النووي'. يمسح كل شيء ويعيد الراوتر كأنه خرج من الكرتونة الآن. في 2026، نستخدمه عندما تضيع كلمة السر أو عندما تتداخل الإعدادات بشكل لا يمكن إصلاحه يدوياً. تذكر: بعد الـ Reset، ستحتاج لإعادة إدخال إعدادات الشركة ليعمل الإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la fibre optique est-elle meilleure que l'ADSL ?",
+    "output": "L'ADSL utilise du vieux cuivre qui s'oxyde et capte les parasites. La Fibre utilise du verre et de la lumière. En 2026, la Fibre peut transporter 1000 fois plus de données sur de plus longues distances sans aucune perte de qualité. C'est passer d'un vieux sentier de terre à une autoroute spatiale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MAC Address Filtering'?",
+    "output": "It’s a security feature where you tell your router: 'Only allow these specific devices to connect'. Even if someone has your Wi-Fi password in 2026, they can't join unless their device ID is on your list. It’s a logistical guest list for your internet connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Ghosting' in the context of 2026 keyboard logistics?",
+    "output": "It’s not your date disappearing; it’s your keyboard failing to register multiple simultaneous key presses. In 2026, gamers look for 'N-Key Rollover' (NKRO) to avoid this. Without it, your 'W+Shift+Space' combo might just result in your character standing still while getting blasted. It’s a hardware logistical bottleneck.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب مني المتصفحات في 2026 تحديث 'تعريفات' كرت الشاشة لتشغيل يوتيوب؟",
+    "output": "لأن يوتيوب يستخدم تقنيات فك تشفير (Codecs) متطورة جداً مثل **AV1**. في 2026، إذا كان تعريف كرت الشاشة قديماً، فإنه لن يعرف كيف يتعامل مع هذه البيانات بكفاءة، مما يجعل المعالج (CPU) يعمل فوق طاقته ويسخن. التحديث هو تزويد جهازك بـ 'قاموس' لوجستي جديد ليفهم لغة الفيديو الحديثة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Dark Fiber' (Fibre noire) ?",
+    "output": "C'est une fibre optique déjà installée sous terre mais qui n'est pas encore 'allumée' par un laser. En 2026, les entreprises les louent pour créer leurs propres autoroutes privées de données. C'est comme avoir une voie d'autoroute réservée où personne d'autre ne peut circuler. Le luxe logistique ultime.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Double-Edge' of 2026 Smart Locks?",
+    "output": "The convenience is logistical bliss: unlocking your door with your face or watch. The edge is when the battery dies or the Wi-Fi glitches and you're locked out of your own physical life. In 2026, always ensure your smart lock has a 'dumb' backup: a physical keyhole or a 9V battery jumpstart port.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Heat Sync' ولماذا يحتاجه الراوتر في صيف الجزائر؟",
+    "output": "هو 'المبرد' المعدني داخل الجهاز. في 2026، الراوترات تعالج كميات هائلة من البيانات وتنتج حرارة عالية. إذا تجاوزت الحرارة 50 درجة في غرفتك، سيفقد الراوتر كفاءته اللوجستية ويبدأ بـ 'تقطير' البيانات. نصيحة: لا تضعه فوق التلفاز أو بجانب النافذة المشمسة؛ الراوتر يحب الظل مثلك تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles sous-marins sont-ils si difficiles à réparer en 2026 ?",
+    "output": "Parce qu'ils sont à 4000 mètres sous l'eau. Quand un câble casse (souvent à cause d'une ancre de bateau), il faut envoyer un navire câblier spécialisé qui utilise des robots (ROV) pour repêcher les deux bouts et les souder au millimètre près. C'est une opération chirurgicale logistique en plein océan.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Band Steering' and should I enable it?",
+    "output": "Band steering is a router feature that automatically pushes devices to the best frequency (2.4GHz for distance, 5GHz for speed). In 2026, it’s mostly great, but if your phone keeps jumping back and forth like an indecisive toddler, it’s better to split the networks into two names and choose yourself.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'بلي ستيشن 5' يستهلك إنترنت أكثر من 'نيتفليكس'؟",
+    "output": "في اللعب أونلاين؟ لا، هو يستهلك القليل من البيانات (أوامر الحركة فقط). لكن في 'تحديثات الألعاب'؟ نعم، هو وحش لوجستي. تحديث واحد في 2026 قد يصل لـ 100 جيجابايت، وهو ما يعادل مشاهدة أفلام لمدة أسبوع كامل بجودة عالية. اللعب خفيف، لكن التحميل ثقيل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Latence de queue' (Tail Latency) ?",
+    "output": "C'est quand 99% de vos requêtes sont rapides, mais que la dernière met 2 secondes à charger. En 2026, c'est ce qui rend un site 'frustrant'. C'est le bug logistique qui fait que la page est là, mais que le bouton 'Acheter' met une éternité à s'afficher.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DNS Leak' and why does it ruin your VPN?",
+    "output": "A DNS leak happens when your traffic goes through the VPN tunnel, but your DNS requests (where you are going) sneak out through your normal ISP. In 2026, this means your ISP still knows every site you visit. It’s like wearing a mask but carrying a giant ID card in your hand.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبح 'اليوتيوب' مليئاً بالإعلانات الطويلة في 2026؟",
+    "output": "لأن تكلفة 'اللوجستيات الرقمية' ارتفعت. تخزين وبث فيديوهات بدقة 4K و8K لملايين البشر يحتاج لمليارات الدولارات سنوياً. إذا لم تدفع مقابل 'YouTube Premium'، فأنت تدفع بـ 'وقتك' و'انتباهك'. في عالم البيانات، لا يوجد شيء مجاني تماماً؛ إما أن تكون المشتري أو تكون أنت السلعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon smartphone devient-il lent quand le stockage est plein à 95% ?",
+    "output": "Parce que le système n'a plus de place pour créer des 'fichiers d'échange' (swap). En 2026, le processeur a besoin d'un espace vide sur le disque pour manipuler les données rapidement. Un disque plein, c'est comme un bureau encombré : vous passez plus de temps à déplacer les dossiers qu'à travailler.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Preamble Puncturing' (Simplified)?",
+    "output": "In 2026, if a part of your Wi-Fi channel is blocked by a neighbor's signal, older routers would stop using the whole channel. Wi-Fi 7 just 'punctures' (skips) the blocked part and uses the rest. It's like having a roadblock in one lane of the highway but keeping the other three lanes moving at full speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما الفرق بين الـ 'SSD' والـ 'NVMe' في عام 2026؟",
+    "output": "الـ SSD هو 'المكتبة'، والـ NVMe هو 'المصعد فائق السرعة' داخلها. كلاهما لا يحتوي على أجزاء متحركة، لكن NVMe يتصل مباشرة بالمعالج عبر مسارات سريعة جداً. في 2026، تشغيل ويندوز من NVMe يستغرق ثواني، بينما SSD العادي قد يأخذ نصف دقيقة. فرق لوجستي هائل في الإنتاجية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Air-Gap' pour les backups ?",
+    "output": "C'est déconnecter physiquement votre disque dur de sauvegarde après l'avoir utilisé. En 2026, avec les ransomwares qui cryptent tout ce qui est branché, l'Air-Gap est la seule garantie que vos photos de famille ne seront pas prises en otage. Si ce n'est pas branché, ça ne peut pas être piraté.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Deadly Bufferbloat' for remote workers?",
+    "output": "It’s when your internet speed is 100Mbps, but as soon as your kid starts a YouTube video, your Zoom call freezes. Your router is 'buffering' too much data, causing a logistical pile-up. In 2026, the fix is enabling SQM (Smart Queue Management) in your settings to prioritize tiny, vital voice packets.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تزال الفيروسات موجودة في 2026 رغم وجود أنظمة حماية قوية؟",
+    "output": "لأن 'الفيروس' الأكبر هو الإنسان. الهاكرز توقفوا عن محاولة كسر الأكواد المعقدة، وأصبحوا يركزون على 'الهندسة الاجتماعية'. في 2026، أغلب الاختراقات تحدث لأن شخصاً ما ضغط على رابط 'مبروك ربحت هاتفاً'. الحماية اللوجستية تبدأ من وعيك قبل أن تبدأ من برنامج الأنتي-فيروس.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les adresses IP statiques sont-elles payantes ?",
+    "output": "Parce qu'elles sont rares (en IPv4) et qu'elles demandent une gestion logistique spécifique de la part de l'opérateur. C'est comme louer une place de parking réservée au centre-ville d'Alger au lieu de chercher une place différente chaque jour. Le privilège de la stabilité a un prix.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'ISP Overselling' and why is it legal?",
+    "output": "ISPs sell more bandwidth than they actually have, betting that not everyone will use it at the same time. It’s like a gym selling 1000 memberships when they only have 50 treadmills. In 2026, this is why your 100Mbps line drops to 20Mbps during Friday night peak hours—the logistical math failed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'VLAN' ولماذا يجب أن أهتم به في بيتي الذكي؟",
+    "output": "الـ VLAN هو 'جدار وهمي' يقسم شبكتك. في 2026، من الذكاء وضع كاميرات المراقبة الصينية الرخيصة في VLAN معزول، حتى لا تستطيع 'التجسس' على حاسوبك الشخصي أو هاتفك. هي طريقة لوجستية لترتيب البيت: الضيوف في الصالون، والأجهزة الغريبة في الحديقة، وعائلتك في الغرف الخاصة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Certificateur de câble' ?",
+    "output": "C'est un appareil professionnel qui teste si un câble Ethernet respecte vraiment les normes (Cat6, Cat8). En 2026, beaucoup de câbles bon marché vendus sur le marché sont des contrefaçons qui ne tiennent pas la vitesse. Le certificateur est le juge de paix de la logistique réseau physique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 MLO' and does it help with thick walls?",
+    "output": "Multi-Link Operation (MLO) lets your device talk to the router on two frequencies simultaneously. While it doesn't make the signal 'stronger', it makes it more reliable. In 2026, if a person walks through the 5GHz signal and blocks it, the 2.4GHz link keeps the data flowing. It's logistical redundancy at its best.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تختفي بعض ملفات الـ 'USB' عند فصله فجأة؟",
+    "output": "لأن نظام التشغيل يستخدم 'ذاكرة التخزين المؤقت' (Write Caching). هو يخبرك أنه انتهى من النقل، لكنه في الواقع لا يزال ينقل البيانات في الخلفية. في 2026، فصل الفلاش ديسك فجأة يقطع هذه العملية اللوجستية ويترك الملف 'يتيماً' أو معطوباً. دائماً استخدم 'Eject' لتكون في أمان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les jeux mobiles pèsent-ils 20 Go en 2026 ?",
+    "output": "À cause des textures haute définition (4K) et des fichiers audio non compressés. En 2026, la logistique de production des jeux vise le réalisme total. Même si votre écran est petit, le jeu contient des détails massifs pour que l'image soit parfaite. Votre smartphone est devenu une console de salon miniature.",
+    "lang": "fr"
+  }
+]

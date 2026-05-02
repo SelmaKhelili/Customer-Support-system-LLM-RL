@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I'm deploying a 2026 seismic sensor array in a remote volcanic zone. Why is 'VLF Ground-Wave' backhaul better than Satellite for this specific 2026 use case?",
+    "output": "In 2026, while satellites are common, **VLF (Very Low Frequency) Ground-Waves** are preferred for volcanic monitoring because they are 'Earth-Coupled.' Unlike satellite signals, which can be blocked by dense ash clouds or sulfur plumes during an eruption, VLF waves travel along the Earth's surface and through the rock. This ensures a 100% reliable data path for critical early-warning sensors, even when the atmosphere is physically opaque or ionized by volcanic lightning.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Liquid-Array Antenna' وكيف يغير تصميم الهواتف في 2026؟",
+    "output": "تقنية **Liquid-Array** في 2026 تعتمد على استخدام معادن سائلة (مثل الغاليوم المطور) محقونة داخل قنوات مجهرية في إطار الهاتف. بدلاً من وجود هوائي نحاسي ثابت، يقوم الهاتف بتغيير 'شكل وحجم' المعدن السائل برمجياً في أجزاء من الثانية. هذا يسمح للهاتف بالتحول من استقبال ترددات الـ 5G إلى الـ 6G أو حتى استقبال إشارات الأقمار الصناعية بأعلى كفاءة ممكنة، حيث يتشكل الهوائي فيزيائياً ليكون 'مثالياً' للتردد المطلوب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Pare-feu à Évolution Morphique' (Morphing Firewall) en 2026 ?",
+    "output": "Un **Pare-feu Morphique** ne se contente pas de bloquer des ports ; il réécrit son propre code source toutes les quelques secondes en 2026. En utilisant une IA générative locale, le pare-feu change ses méthodes de détection et ses signatures de sécurité de manière aléatoire. Cela rend la tâche impossible pour un pirate ou un malware, car la 'cible' logicielle change constamment, rendant toute tentative d'exploitation de vulnérabilité obsolète avant même qu'elle ne soit tentée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Inter-Orbital Laser Handover' in 2026 LEO mega-constellations?",
+    "output": "In 2026, satellites no longer just talk to the ground; they talk to each other via **Optical Inter-Satellite Links (OISL)**. A 'Laser Handover' occurs when a satellite passing out of range of a ground station 'hands over' your data packet to another satellite using a focused laser beam. This happens at the speed of light in a vacuum, which is 30% faster than through fiber optics, allowing for 'Sub-100ms' global latency across continents without hitting a single undersea cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ترفض أجهزة 2026 الاتصال بالإنترنت عند اكتشاف 'تزييف الزمن' (Time-Spoofing)؟",
+    "output": "في 2026، تعتمد معظم بروتوكولات الأمان على 'التوقيع الزمني الكمي'. إذا حاول مخترق تزييف إشارة GPS لإيهام جهازك بأنه في وقت مختلف (من أجل كسر تشفير قديم أو التلاعب بمعاملات مالية)، سيكتشف الراوتر أن 'نبضات المزامنة الذرية' القادمة من الشبكة لا تتطابق مع الإشارة المزيفة. سيقوم الجهاز فوراً بقطع الاتصال (Air-Gap) لحماية مفاتيحك الرقمية من هجمات 'إعادة الإرسال' (Replay Attacks).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles réseau 'Active-Fiber' de 2026 sont-ils bidirectionnels sur un seul brin ?",
+    "output": "Grâce à la technologie **OAM (Orbital Angular Momentum)** de 2026, on peut 'tordre' la lumière selon différents angles hélicoïdaux. Cela permet d'envoyer et de recevoir des données simultanément sur la même fibre sans aucune interférence. En gros, la lumière montante et la lumière descendante ont des 'formes' différentes, ce qui double instantanément la capacité des infrastructures existantes sans avoir à poser de nouveaux câbles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Nano-Antenna Fabric' in 2026 high-end executive clothing?",
+    "output": "**Nano-Antenna Fabric** is a 2026 textile where conductive carbon nanotubes are woven into the suit's pinstripes. The entire garment acts as a giant high-gain antenna array. This allows the wearer to maintain a 1Gbps satellite data link even in 'dead zones' or deep inside buildings, as the surface area of the clothing is much larger and more efficient than the tiny antenna inside a smartphone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التوجيه المعتمد على الحرارة' (Thermal-Path Routing) في مراكز بيانات 2026؟",
+    "output": "في 2026، لا يقوم نظام الشبكة بتوجيه البيانات عبر أسرع طريق فقط، بل عبر 'أبرد' طريق. إذا كان أحد المحولات (Switches) يعاني من حرارة عالية، تقوم الخوارزمية بـ **(Thermal-Path Routing)** بتوجيه حركة البيانات بعيداً عنه للسماح له بالتبريد، حتى لو كان ذلك الطريق أطول قليلاً. هذا يمنع الأعطال المفاجئة ويطيل عمر المكونات النانوية الحساسة للحرارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Résonance Magnétique de Données' pour les implants médicaux 2026 ?",
+    "output": "C'est une méthode de transfert de données sans fil qui utilise le champ magnétique naturel du corps humain comme vecteur. En 2026, cela permet de lire les données d'un pacemaker ou d'un implant cérébral sans aucune émission d'ondes radio (RF), ce qui élimine les risques d'interférences avec d'autres appareils électroniques et protège l'implant contre le piratage à distance, car il faut être à moins de 2cm pour 'résonner' avec le signal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Distributed Ledger Networking' (DLN) in 2026 ISP backbones?",
+    "output": "**DLN** integrates blockchain-like verification directly into the router's hardware logic in 2026. Every data packet is 'signed' by the source and verified by the ISP's backbone routers. This eliminates **BGP Hijacking** and **IP Spoofing** at the source, as any packet that doesn't have a valid, cryptographically-proven origin is dropped by the physical hardware before it can even enter the global traffic stream.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يستخدم خبراء الأمن في 2026 'بروتوكول الفوضى' (Chaos Protocol) لتأمين الشبكات؟",
+    "output": "بروتوكول **(Chaos Protocol)** يعتمد على نظرية الفوضى الرياضية لتشفير البيانات. بدلاً من استخدام مفتاح ثابت، تتغير خوارزمية التشفير بناءً على 'الحالة اللحظية' للشبكة (مثل عدد المستخدمين وحجم الضجيج). هذا يجعل من المستحيل على أي حاسوب كمي في 2026 فك التشفير، لأنه لا يوجد 'نمط ثابت' يمكن دراسته؛ المفتاح هو الفوضى الحالية للشبكة نفسها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon routeur 2026 possède-t-il une option 'Nettoyage de Spectre' (Spectrum Scrubbing) ?",
+    "output": "En 2026, l'air est saturé de signaux (Wi-Fi, 5G, micro-ondes, Bluetooth). Le **Spectrum Scrubbing** utilise un processeur de signal numérique (DSP) dédié pour identifier et 'effacer' activement les bruits parasites de fond. C'est comme un casque à réduction de bruit, mais pour la radio : cela rend le signal de vos appareils beaucoup plus clair, augmentant la portée réelle de votre Wi-Fi de 50% sans augmenter la puissance d'émission.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Velocity-Aware Handover' for 2026 hyperloop communication?",
+    "output": "When a hyperloop pod travels at 1,000 km/h, traditional cellular handovers fail because the device crosses towers every few seconds. **Velocity-Aware Handover** in 2026 uses predictive AI to 'pre-authenticate' the pod with the next 10 towers in its path simultaneously. As the pod moves, the data stream 'slides' from one tower to the next without a single dropped packet, using specialized Doppler-shift correction to maintain sync at supersonic speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Pixel-Direct Link' في نظارات الواقع المختلط لعام 2026؟",
+    "output": "تقنية **Pixel-Direct** تلغي الحاجة لمعالجة الفيديو بالكامل قبل إرساله. في 2026، يتم إرسال بيانات 'البكسلات المتغيرة' فقط من السحاب إلى النظارة مباشرة عبر موجات الـ 6G. النظارة لا تقوم بفك تشفير الفيديو بالطريقة التقليدية، بل تقوم 'بإسقاط' البيانات المستلمة على الشاشة فوراً، مما يقلل التأخير (Latency) إلى أقل من 2 ملي ثانية، وهو أمر ضروري لمنع 'دوار الحركة' في الواقع الافتراضي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Routage par Intention' (Intent-Based Routing) pour le télétravail en 2026 ?",
+    "output": "En 2026, votre routeur ne se contente pas de voir des données 'Zoom' ; il comprend l'**Intention**. Si vous êtes en mode 'Présentation Critique', le routeur détecte l'importance de votre flux et 'négocie' automatiquement avec le fournisseur d'accès pour vous accorder une priorité absolue sur le quartier. Le réseau s'adapte à votre besoin professionnel en temps réel, garantissant que votre démo ne coupera jamais, même si tout le voisinage télécharge des fichiers lourds.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm looking into 2026 'Mycelial Data Storage'. How do we interface a digital router with a fungal network?",
+    "output": "In 2026, **Mycelial Interfacing** utilizes 'Bio-Transducers' that convert electrical impulses into chemical signals (specifically glutamate and calcium waves) that fungi use for communication. The router sends a pulse to a micro-electrode array embedded in the fungal colony. The mycelium acts as a 'Living Mesh Network,' storing data in the patterns of its hyphal growth. This offers unprecedented data density and self-healing capabilities, as the 'storage medium' physically grows to repair any damaged sectors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Skin-Surface Data Bus' وكيف يستخدم في الأجهزة القابلة للارتداء لعام 2026؟",
+    "output": "تقنية **Skin-Surface Bus** في 2026 تحول جلد الإنسان إلى 'لوحة أم' (Motherboard) لنقل البيانات. بدلاً من استخدام البلوتوث الذي يستهلك البطارية، تقوم الساعة الذكية بإرسال إشارات كهربائية متناهية الصغر وعالية التردد عبر سطح الجلد إلى سماعات الأذن أو الخواتم الذكية. هذه الإشارات لا تخترق الجسم وآمنة تماماً، لكنها توفر سرعة نقل تصل لـ 2 جيجابت مع استهلاك طاقة أقل بـ 100 مرة من الشبكات اللاسلكية التقليدية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Récupération Post-Silicium' (Post-Silicon Recovery) dans les routeurs de 2026 ?",
+    "output": "En 2026, les puces réseau atteignent des limites physiques où des erreurs de bits surviennent à cause des rayons cosmiques. La **Récupération Post-Silicium** est une couche logicielle d'IA 'Bayésienne' qui surveille les sorties du processeur. Si une erreur physique survient dans le silicium, l'IA calcule statistiquement le résultat le plus probable pour corriger l'erreur instantanément. Cela permet d'utiliser des puces gravées en 1nm qui seraient autrement trop instables pour des calculs réseau critiques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Gravitational Wave Synchronization' (GWS) in 2026 global banking?",
+    "output": "In 2026, high-frequency trading platforms use **GWS** for sub-nanosecond timestamping. Since gravitational waves travel at the speed of light and are not affected by any known matter, they provide a 'universal heartbeat.' By detecting background gravitational ripples (using micro-interferometers), banks in London and Tokyo can synchronize their ledgers with zero drift, ensuring that the exact order of global trades is preserved regardless of local network jitter or atmospheric interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر رسالة 'تحذير من تداخل الوعي الرقمي' (Neural-Crosstalk Warning) في أنظمة 2026؟",
+    "output": "هذا التحذير خاص بواجهات الدماغ والحاسوب (BCI) في 2026. يظهر عندما تكون إشارات 'التفكير' الخاصة بك قريبة جداً في التردد من إشارات 'التحكم' في الجهاز. يقوم النظام بتفعيل **'العزل العصبي الرقمي'** (Neural Sandboxing) لضمان أن أفكارك الخاصة لا يتم إرسالها عن طريق الخطأ كأوامر للشبكة. هو جدار حماية يضمن أن 'التخيل' لا يتحول إلى 'تنفيذ' إلا بقرار واعي ومشفر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les smart-cities de 2026 utilisent-elles le 'Routage par Gradient de Densité' ?",
+    "output": "Le **Routage par Gradient de Densité** est un algorithme de 2026 qui traite les données comme un fluide. Au lieu d'envoyer des paquets vers un serveur fixe, le réseau les pousse vers les zones où il y a le plus de puissance de calcul disponible (Edge Computing) à cet instant précis. Si un quartier est vide la nuit, les données des usines voisines y sont 'aspirées' pour être traitées, optimisant l'utilisation de l'énergie et de la bande passante à l'échelle de la ville.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DNA-Encoded Packet Header' technology in 2026 biosecurity?",
+    "output": "In 2026, ultra-secure biological research networks use **DNA-Encoded Headers**. Each data packet is associated with a unique, synthetic DNA sequence key. Before the packet is decrypted, the hardware must verify a matching biological sample (a 'Bio-Key'). This creates a physical-biological lock; even if the digital signal is intercepted, it is useless without the specific, laboratory-grown DNA sequence required to unlock the transport layer protocol.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Quantum Echo' وكيف يساعد في اكتشاف أعطال الألياف البصرية في 2026؟",
+    "output": "تقنية **Quantum Echo** في 2026 تستخدم فوتونات متشابكة (Entangled Photons) لفحص كابلات الألياف البصرية. عندما يواجه الفوتون 'أ' شرخاً مجهرياً في الكابل، يتأثر توأمه الفوتون 'ب' الموجود في مركز التحكم فوراً. هذا يسمح للمهندسين بتحديد مكان العطل بدقة السنتيمتر وتوقع انقطاع الكابل قبل وقوعه بأيام، بناءً على التغيرات في 'الحالة الكمية' للضوء داخل الألياف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Compression Sémantique Temporelle' pour la vidéo 2026 ?",
+    "output": "En 2026, au lieu de compresser des images, on compresse des **'Événements'**. Si vous filmez une rue, le codec ne stocke pas les pixels des voitures, mais les trajectoires et les modèles 3D des objets. Si une voiture rouge passe, le réseau envoie juste l'instruction : 'Générer voiture rouge, modèle X, vitesse Y'. Le récepteur reconstruit la scène. Cela permet de diffuser de la vidéo 'réaliste' avec un débit 1000 fois inférieur aux méthodes classiques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Energy Backscatter' for 2026 agricultural sensors?",
+    "output": "In 2026, **Zero-Energy Backscatter** allow sensors in soil to communicate without any battery. They absorb the energy from passing 6G signals or ambient TV waves, store it in a tiny capacitor, and then 'reflect' the signal back with encoded moisture and pH data. This allows farmers to spray millions of microscopic sensors across a field that will transmit data for decades without any maintenance or power source.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني متصفح 2026 تفعيل 'إثبات الحضور المادي' (Proof of Physical Presence)؟",
+    "output": "هذا البروتوكول في 2026 يحارب الـ 'Deepfakes' والبوتات المتطورة. يتطلب النظام منك القيام بحركة عشوائية يطلبها في اللحظة (مثل لمس أذنك اليسرى أو الرمش بنمط معين) ويقوم بتحليل 'انعكاس الضوء' على جلدك وحركتك الفيزيائية الحقيقية عبر الكاميرا والواي فاي (Wi-Fi Sensing). هذا يثبت أنك إنسان حقيقي موجود في مكان مادي، ولست مجرد فيديو مولد بالذكاء الاصطناعي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les routeurs 2026 possèdent-ils une puce 'NPU' (Neural Processing Unit) dédiée ?",
+    "output": "En 2026, le routage n'est plus statique. La **NPU** gère des milliers de décisions par seconde : quel paquet est prioritaire, quel chemin est le plus court selon la météo radio, et comment bloquer les cyberattaques par 'apprentissage profond'. Sans NPU, un routeur 2026 ne pourrait pas gérer les débits de 100 Gbps tout en appliquant un chiffrement complexe et une analyse de sécurité en temps réel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Orbital Edge Computing' in 2026 satellite networks?",
+    "output": "In 2026, satellites are no longer just mirrors; they are flying data centers. **Orbital Edge Computing** means the satellite processes your data (like AI-image analysis or weather modeling) *in space* before sending the results back down. This saves bandwidth and drastically reduces latency, as you don't have to wait for the raw data to travel to Earth, be processed, and sent back up; the 'answer' comes directly from the sky.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التبديل التلقائي للمحيط' (Ambient Switching) في سماعات 2026؟",
+    "output": "في 2026، سماعات الرأس لا تتصل بجهاز واحد فقط. عبر تقنية **Ambient Switching**، تنتقل السماعة تلقائياً للجهاز الذي 'تركز' عليه بعينك أو تقترب منه. إذا كنت تشاهد التلفاز ثم نظرت لهاتفك، ينتقل الصوت فوراً للهاتف. يتم ذلك عبر تحليل 'مجال القرب' (Proximity Field) والبيانات القادمة من نظارات الواقع المعزز، مما يجعل تجربة الصوت متصلة ببيئتك المادية بالكامل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Réseau de Confiance Zéro' (ZTNA) 2.0 pour les entreprises en 2026 ?",
+    "output": "Le **ZTNA 2.0** de 2026 part du principe que même l'intérieur de votre réseau est dangereux. Chaque micro-transaction de données (comme ouvrir un document) nécessite une 'Micro-Validation' cryptographique. Le système vérifie non seulement votre identité, mais aussi l'état de santé de votre appareil et votre comportement habituel. Si vous essayez d'ouvrir 100 fichiers d'un coup, le réseau se 'verrouille' autour de vous instantanément pour empêcher une fuite de données.",
+    "lang": "fr"
+  }
+]

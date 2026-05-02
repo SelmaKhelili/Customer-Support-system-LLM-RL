@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا تطلب مني منصة العمل 2026 تفعيل ميزة 'التوجيه الجغرافي المشفر' (Geo-Fenced Routing)؟",
+    "output": "هذه الميزة تضمن أن بيانات عملك الحساسة لا تغادر 'الحدود الرقمية' لبلدك أو منطقتك الجغرافية. في 2026، يتم استخدام **Geo-Fencing** على مستوى البروتوكول (SRv6)؛ فإذا حاولت البيانات سلوك مسار يمر عبر سيرفرات في دولة أخرى، سيقوم النظام بحظر المسار واختيار طريق محلي مشفر، وذلك للامتثال لقوانين سيادة البيانات وحمايتها من التجسس الخارجي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon routeur 2026 affiche 'Optimisation par Essaim' (Swarm Optimization). C'est quoi ?",
+    "output": "L'**Optimisation par Essaim** est une IA inspirée du comportement des insectes. En 2026, votre routeur collabore avec les routeurs de vos voisins et les objets connectés de la rue pour gérer les interférences. Ils s'échangent de minuscules paquets de données pour décider ensemble quelle fréquence utiliser. Cela crée un écosystème radio harmonieux où chaque appareil obtient le meilleur débit possible sans 'combattre' les autres.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Sub-Terahertz Beamforming' and why does it require 'Line-of-Sight' in 2026?",
+    "output": "**Sub-THz Beamforming** uses extremely high frequencies (above 100GHz) to achieve Terabit speeds. However, these waves behave like light; they cannot pass through walls, people, or even heavy fog. In 2026, 6G systems use **Indoor Relay Mirrors** and highly directional antennas to 'bounce' the beam around obstacles. If the Line-of-Sight is broken, the device instantly falls back to a lower 5G frequency to maintain the connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Liquid Cooling' في مراكز بيانات 2026 وهل سيصل للمنازل؟",
+    "output": "التبريد السائل (Immersion Cooling) يغمر الخوادم بالكامل في سائل عازل للكهرباء لنقل الحرارة بكفاءة أعلى بـ 1000 مرة من الهواء. في 2026، بدأت تظهر 'راوترات منزلية احترافية' تستخدم تبريداً سائلاً صامتاً لتشغيل معالجات الذكاء الاصطناعي القوية داخلها. هذا يسمح للجهاز بالعمل بأقصى سرعة (Overclocked) دون إصدار أي ضجيج، مما يجعله مثالياً لغرف النوم أو المكاتب الهادئة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma voiture 2026 utilise-t-elle le protocole 'DSRC' en plus de la 5G ?",
+    "output": "Le **DSRC (Dedicated Short-Range Communications)** est un protocole de sécurité 'temps réel' pur. Alors que la 5G peut avoir des micro-délais dus au réseau, le DSRC permet une communication directe de véhicule à véhicule (**V2V**) en moins de 2 millisecondes. En 2026, c'est ce qui permet à deux voitures arrivant à une intersection de s'éviter automatiquement, même si les réseaux cellulaires sont en panne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Network Silencing' and why is my 2026 privacy app recommending it?",
+    "output": "**Network Silencing** is a 2026 anti-surveillance technique. Many smart devices 'leak' data even when off by sending tiny 'heartbeat' packets. A Silencing app forces your router to cut all non-essential outbound traffic and uses **Traffic Padding** (sending fake, randomized data) to mask your real activity. This prevents ISPs or hackers from using 'Traffic Analysis' to figure out when you are home or what apps you are using.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تكتشف شبكات 2026 'هجمات التزييف العميق الصوتي' (Audio Deepfake) أثناء المكالمات؟",
+    "output": "تستخدم شبكات 2026 تقنية **(Biometric Watermarking)**؛ حيث يقوم هاتف المتصل بدمج 'بصمة رقمية' غير مسموعة في موجات الصوت تعتمد على خصائص الميكروفون والترددات الحيوية للمتحدث. إذا حاول الذكاء الاصطناعي تزييف الصوت، ستفقد الإشارة هذه البصمة، وسيقوم الراوتر أو مزود الخدمة بإظهار تنبيه فوري لك على الشاشة يقول: 'تحذير: صوت ناتج عن ذكاء اصطناعي'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Smart Surface' (RIS) pour les vitres de bureau en 2026 ?",
+    "output": "Les **Smart Surfaces** sont des films transparents appliqués sur les vitres qui peuvent réfléchir, bloquer ou concentrer les ondes 5G/6G. En 2026, vous pouvez configurer votre fenêtre via une application pour qu'elle 'capte' le signal de l'antenne extérieure et le projette spécifiquement sur votre bureau, tout en bloquant les ondes vers les zones de repos pour réduire l'exposition électromagnétique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Semantic-Aware Congestion Control' in 2026 streaming?",
+    "output": "Traditional congestion control treats all data bits the same. **Semantic-Aware** control understands the *content*. In 2026, if your network gets busy, the protocol won't just lower the video resolution; it will prioritize the 'faces' and 'text' in the video while blurring the background more aggressively. This preserves the 'meaning' of the video call even when the connection drops to very low speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلق على بروتوكول HTTP/4 في 2026 اسم 'البروتوكول الفوري'؟",
+    "output": "بروتوكول **HTTP/4** (المبني على تطور QUIC) في 2026 يلغي تماماً مرحلة 'المصافحة' (Handshake) عند العودة لزيارة موقع سابق. بمجرد إرسال الطلب، تصل البيانات فوراً (0-RTT). كما أنه يستخدم 'التنبؤ المسبق'؛ فإذا فتحت موقعاً إخبارياً، يقوم البروتوكول بتحميل المقال الذي يتوقع أن تقرأه بناءً على اهتماماتك قبل أن تضغط عليه، مما يجعل التصفح يبدو لحظياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Network-as-a-Sensor' et comment ça détecte les fuites d'eau ?",
+    "output": "En 2026, les ondes Wi-Fi sont si précises qu'elles agissent comme un sonar. Le **Network-as-a-Sensor** analyse les micro-variations des ondes radio causées par l'humidité ou le mouvement des tuyaux. Si une canalisation fuit derrière un mur, le changement dans la propagation du signal est détecté par le routeur, qui vous envoie une notification avant même que la tache d'humidité ne soit visible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm setting up a 2026 'Zero-G' local network for a private research satellite. Can I use standard Wi-Fi 7?",
+    "output": "While Wi-Fi 7 functions in a vacuum, the primary challenge in 2026 orbital environments is **Radiation-Induced Soft Errors** and extreme multipath interference from the metal hull. You should use **Space-Hardened Wi-Fi 7 (802.11be-S)** hardware, which includes ECC (Error Correction Code) at the physical layer and specialized 'Beam-Nulling' to prevent signal bouncing within the metallic chassis of the satellite.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Integrated Sensing and Communication' (ISAC) في هواتف 2026؟",
+    "output": "تقنية **ISAC** هي جوهر الجيل السادس (6G) في 2026. هي تسمح للهاتف باستخدام إشارات الاتصال كـ 'رادار'. الهاتف لا يرسل بيانات فقط، بل يستقبل انعكاساتها لرسم خريطة للغرفة، وقياس المسافات، وحتى رصد معدل تنفس المستخدم دون أي تلامس. هذا يحول كل برج اتصالات وكل هاتف إلى 'مستشعر ذكي' يفهم البيئة المحيطة به بدقة مذهلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Cryptographie à Clé Evolutive' pour les objets connectés en 2026 ?",
+    "output": "En 2026, pour contrer les interceptions massives, on utilise la **Cryptographie à Clé Evolutive (Forward Secrecy)**. Contrairement aux anciennes méthodes, la clé de chiffrement change automatiquement après chaque petit paquet de données envoyé. Si un hacker parvient à voler une clé, il ne pourra décoder que quelques millisecondes de données, et non l'intégralité de la session, rendant l'espionnage industriel pratiquement impossible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Over-Sampling' and why is it used in 2026 live-broadcast VR?",
+    "output": "**Packet Over-Sampling** is a 2026 technique where the transmitter sends multiple versions of the same data packet across different frequencies simultaneously. This 'Redundancy Layer' is critical for 8K VR broadcasting because it eliminates 'micro-stutter.' If one frequency experiences a 1ms fade, the receiver already has the duplicate from another frequency, ensuring a 100% fluid visual experience without waiting for a retransmission.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب راوتر 2026 الخاص بي إذناً للوصول إلى 'البيانات الحيوية' (Biometrics)؟",
+    "output": "في 2026، تستخدم الراوترات المتقدمة ميزة **'التوثيق المستمر'**. بدلاً من إدخال كلمة السر مرة واحدة، يقوم الراوتر بالتحقق من هويتك عبر نمط مشيتك أو بصمة وجهك أثناء تحركك في المنزل باستخدام أمواج الراديو (Wi-Fi Sensing). هذا يضمن أنه إذا دخل شخص غريب للمنزل، فسيتم قطع وصوله للشبكة الحساسة فوراً حتى لو كان يملك كلمة السر، لأن 'بصمته الحركية' لا تتطابق مع صاحب المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon débit chute-t-il lorsque je ferme mes rideaux 'Intelligents' en 2026 ?",
+    "output": "En 2026, certains rideaux occultants utilisent des fibres métalliques pour bloquer la chaleur. Malheureusement, cela crée une **Cage de Faraday** qui bloque aussi les fréquences millimétriques (mmWave) de la 5G/6G. Pour corriger cela, vous devez installer un **Relais Transparent** ou un répéteur passif sur la fenêtre qui permet de 'transférer' l'onde de l'extérieur vers l'intérieur sans perte de signal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Distributed Computing Offloading' (DCO) in 2026 mobile gaming?",
+    "output": "**DCO** allows your smartphone to 'borrow' CPU cycles from other idle devices on the same local network (like your smart fridge or standby TV). In 2026, if you are playing a heavy AI-simulated game, the router orchestrates this 'Swarm Computing' so that complex physics are calculated on your TV’s processor and sent back to your phone in microseconds, keeping your phone cool and your FPS high.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Edge-Native AI' وكيف يختلف عن الذكاء الاصطناعي التقليدي في 2026؟",
+    "output": "الذكاء الاصطناعي **Edge-Native** في 2026 لا يعتمد على السحابة إطلاقاً. يتم بناء 'النموذج العصبي' وتدريبه داخل الراوتر أو الجهاز نفسه. الميزة الكبرى هي 'الخصوصية المطلقة'؛ فبياناتك لا تخرج من منزلك أبداً، كما أن الاستجابة تكون فورية لأن المعالجة تتم على بعد سنتيمترات منك، مما يجعله مثاليًا للتحكم في الروبوتات المنزلية والسيارات الذاتية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Network Slice Isolation' pour le télétravail en 2026 ?",
+    "output": "La **Network Slice Isolation** crée un tunnel hermétique dans votre connexion internet de 2026. Contrairement à un VPN qui est logiciel, l'isolation se fait au niveau matériel chez l'opérateur. Cela garantit que même si votre enfant télécharge un jeu massif ou si votre réseau domestique est infecté par un virus, votre flux de travail professionnel reste 100% protégé, fluide et prioritaire, sans aucune interférence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Optical Wireless Communication' (OWC) in 2026 office ceilings?",
+    "output": "**OWC**, often marketed as advanced Li-Fi, uses the overhead LED lighting to provide multi-gigabit internet. In 2026 offices, it is used to prevent 'Radio Congestion.' While your phone stays on Wi-Fi for basic tasks, your high-resolution monitor and workstation connect via OWC, utilizing the light spectrum which has 10,000x more bandwidth than the radio spectrum, ensuring zero interference between desks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر رسالة 'تحسين مسار البيانات الكمي' في متصفح 2026؟",
+    "output": "هذا يعني أن مزود الخدمة يستخدم **'المحاكاة الكمية' (Quantum Simulation)** لاختيار أفضل مسار لبياناتك بين آلاف العقد حول العالم. في 2026، تقوم هذه الأنظمة بحل معضلات الازدحام المروري للبيانات في أجزاء من الثانية، مما يضمن أن الفيديو الذي تشاهده يسلك المسار الأقل ضجيجاً والأسرع فيزيائياً، مما يقلل وقت التحميل (Buffering) بنسبة 90%.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma montre 2026 affiche-t-elle 'Erreur de Synchronisation Temporelle PTP' ?",
+    "output": "Le **PTP (Precision Time Protocol)** est utilisé en 2026 pour que tous vos appareils soient synchronisés à la nanoseconde près. Cette erreur survient généralement si votre routeur a redémarré et n'a pas encore recalibré son horloge sur le signal satellite GPS. Sans cette synchro, les applications de réalité augmentée ou de musique collaborative peuvent ne pas fonctionner correctement à cause du micro-décalage temporel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Energy-Neutral Networking' and why is it a 2026 standard?",
+    "output": "**Energy-Neutral Networking** is a mandate where a router must generate or harvest as much energy as it consumes. In 2026, top-tier routers feature 'RF Harvesting' panels and high-efficiency thermal recovery. They utilize the ambient heat and stray radio waves from the environment to power their low-voltage sensors, significantly reducing the carbon footprint of the 'Always-On' digital home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Liquid Antenna' وكيف غيرت تصميم هواتف 2026؟",
+    "output": "الهوائيات السائلة (Liquid Antennas) تستخدم سوائل ناقلة بدلاً من الأسلاك المعدنية الصلبة. في 2026، سمح هذا للهواتف بتغيير 'شكل' الهوائي داخلياً وبشكل لحظي ليتناسب مع التردد المطلوب. هذا يعني استقبالاً أقوى بـ 5 أضعاف، وتغطية أفضل في المناطق الضعيفة، وتصميماً أنحف للهاتف لأنه لم يعد بحاجة لخطوط الهوائيات الخارجية القبيحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'DNS-over-QUIC' et pourquoi est-ce la norme en 2026 ?",
+    "output": "**DNS-over-QUIC (DoQ)** est l'évolution ultime de la résolution de noms de domaine. En 2026, il remplace le DoH (HTTPS) car il est beaucoup plus rapide lors de la connexion initiale. Il élimine le problème du 'blocage en tête de ligne' : si un paquet DNS est perdu, les autres continuent de charger. Pour vous, cela signifie que les sites web commencent à s'afficher instantanément dès que vous cliquez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a Reverse Proxy and how is it different from a regular Proxy?",
+    "output": "A regular proxy (forward proxy) sits in front of client computers to protect them and hide their IP addresses from the internet. A reverse proxy does the exact opposite: it sits in front of web servers to protect them from the internet. When you visit a large website, you actually connect to its reverse proxy, which then safely fetches the data from the hidden backend servers, distributes the load, and protects against direct DDoS attacks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين التوجيه الثابت (Static Routing) والتوجيه الديناميكي (Dynamic Routing) في شبكات الشركات؟",
+    "output": "التوجيه الثابت يعني أن مدير الشبكة يقوم بإدخال مسارات البيانات يدوياً في الراوتر. هو آمن جداً ولا يستهلك موارد، لكنه متعب في الشبكات الكبيرة؛ فإذا تعطل مسار، سينقطع الاتصال حتى يتدخل المدير. التوجيه الديناميكي يعتمد على بروتوكولات ذكية (مثل OSPF أو BGP) تجعل أجهزة الراوتر تتواصل مع بعضها وتكتشف الشبكة تلقائياً. إذا تعطل مسار، سيقوم الراوتر فوراً وبشكل آلي بحساب مسار بديل وتحويل البيانات إليه دون تدخل بشري.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon ping dans les jeux en ligne est-il parfait le matin, mais devient injouable tous les soirs entre 19h et 23h ?",
+    "output": "Ce phénomène s'appelle la 'congestion aux heures de pointe'. Votre connexion Internet n'est pas un tuyau exclusif ; elle est partagée avec vos voisins au niveau du nœud de raccordement de votre quartier. Le soir, lorsque tout le monde rentre du travail et lance simultanément Netflix, YouTube ou des téléchargements, l'infrastructure locale de votre Fournisseur d'Accès Internet (FAI) sature. Cette surcharge crée des embouteillages de paquets de données, ce qui fait exploser votre ping.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do online multiplayer games use UDP instead of TCP for transmitting data?",
+    "output": "TCP is a 'guaranteed delivery' protocol. If a packet is lost, TCP stops everything, asks for it to be resent, and waits, which causes massive lag spikes. UDP is a 'fire-and-forget' protocol. It blasts packets out as fast as possible without checking if they arrived. In a fast-paced shooter, if you miss a packet containing player movement from a millisecond ago, you don't want the game to freeze and wait for it; you just want the newest packet. UDP sacrifices perfect accuracy for absolute speed.",
+    "lang": "en"
+  }
+]

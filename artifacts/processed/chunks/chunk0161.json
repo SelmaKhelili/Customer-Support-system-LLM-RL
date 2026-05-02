@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Je veux céder ma ligne à mon frère.",
+    "output": "Il faut procéder à une 'Cession de ligne'. Remplissez le formulaire en ligne avec la pièce d'identité et le RIB de votre frère. Après validation, il deviendra le titulaire officiel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon téléphone affiche 'Aucune carte SIM' en permanence.",
+    "output": "Cela ressemble à un faux contact ou une SIM défectueuse. Essayez de nettoyer la puce dorée avec un chiffon doux. Si le problème persiste, nous la remplacerons gratuitement en boutique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "La box fait un bruit de ventilateur très fort.",
+    "output": "Si le ventilateur est bruyant, la box est probablement en surchauffe, peut-être à cause de la poussière. Nettoyez les aérations. Si le bruit continue, je procéderai à un échange standard.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je suis harcelé par des appels de télémarketing.",
+    "output": "Inscrivez votre numéro sur la liste Bloctel (service gouvernemental). De notre côté, je peux activer le filtre Anti-Spam qui bloquera automatiquement les numéros signalés comme malveillants par la communauté.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Internet est coupé, c'est une panne de mon côté ?",
+    "output": "Je lance un diagnostic... En effet, il y a un incident général déclaré sur votre quartier. Un équipement fibre de rue est en panne. Nos techniciens sont déjà sur place, rétablissement prévu vers 16h.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai attendu le technicien toute la journée, il n'est pas venu.",
+    "output": "Je vous présente nos excuses les plus sincères. Le technicien a eu un souci sur sa tournée. Je reprogramme l'intervention en priorité pour demain matin et j'ajoute un crédit de 30€ sur votre compte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Un camion a arraché le câble de fibre optique dans la rue.",
+    "output": "C'est un incident grave. Je déclenche une intervention d'urgence. Nos techniciens de ligne externe viendront ressouder le câble aérien demain matin. Ne touchez pas au câble arraché.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le fil de la fibre est moche, je peux le cacher ?",
+    "output": "Oui, vous pouvez tout à fait peindre le câble optique intérieur ou le faire passer dans une petite goulotte discrète. Veillez simplement à ne jamais plier le câble à angle droit (90 degrés).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment accéder au disque dur interne de la box ?",
+    "output": "Depuis votre ordinateur branché sur le même réseau, ouvrez votre explorateur de fichiers et tapez '\\\\ma-box' dans la barre d'adresse. Vous pourrez y stocker et lire vos films et photos.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box internet redémarre toute seule tous les soirs.",
+    "output": "Les mises à jour automatiques se font la nuit, mais un redémarrage quotidien est anormal. Cela ressemble à un bloc d'alimentation défaillant. Je vous envoie un nouveau câble d'alimentation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux utiliser mon propre routeur gaming, comment faire ?",
+    "output": "Il faut basculer notre box en 'Mode Bridge' depuis son interface. Cela désactivera son Wi-Fi et son routeur interne, la transformant en simple modem pour laisser votre routeur gaming tout gérer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai besoin d'une adresse IP Fixe pour ma caméra.",
+    "output": "L'option IP Fixe V4 est disponible et gratuite pour les abonnés Fibre. Vous pouvez l'activer d'un simple clic dans votre espace client. Un redémarrage de la box sera nécessaire pour l'appliquer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je dois ouvrir le port 25565 pour un serveur Minecraft.",
+    "output": "Allez sur l'interface de la box, dans la section Réseau > NAT/PAT. Créez une nouvelle règle en indiquant le port 25565, choisissez le protocole TCP/UDP, et indiquez l'adresse IP locale de votre ordinateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce possible de regarder la télé sur ma tablette dans le jardin ?",
+    "output": "Oui ! Téléchargez gratuitement notre application 'TV Partout'. Connectez-vous avec vos identifiants box, et vous aurez accès à l'ensemble de vos chaînes en direct et en replay.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai programmé un enregistrement mais la fin du film manque.",
+    "output": "Les chaînes décalent souvent leurs programmes en direct. Dans les réglages d'enregistrement de votre décodeur, définissez la 'Marge de fin' sur +30 minutes par défaut pour éviter ce problème.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "La chaîne Canal+ me dit que je n'ai pas les droits.",
+    "output": "C'est un problème de droits d'accès entre notre décodeur et Canal+. Rendez-vous sur votre espace client Canal+ pour 'Réactiver les droits', ou laissez le décodeur allumé sur CNews pendant 30 minutes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف أحصل على رمز نقل الرقم للذهاب لشركة أخرى؟",
+    "output": "يمكنك الحصول على رمز نقل الرقم (Port Transfer PIN) بسهولة عن طريق إرسال رسالة نصية تحتوي على كلمة 'نقل' إلى الرقم 900، وسيصلك الرمز فوراً ويكون صالحاً لمدة 7 أيام.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد تغيير البطاقة البنكية المرتبطة بالسداد التلقائي.",
+    "output": "يمكنك تحديث بيانات الدفع عبر التطبيق. اذهب إلى 'المدفوعات' ثم 'السداد التلقائي'، احذف البطاقة القديمة وأضف تفاصيل البطاقة الجديدة لضمان استمرار الدفع بدون تأخير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني تفعيل خاصية الاتصال الدولي على خطي؟",
+    "output": "نعم، الخاصية مجانية ويمكن تفعيلها لك الآن. لكن تذكر أن المكالمات الدولية تُحتسب بتسعيرة أعلى من المكالمات المحلية. هل ترغب في إضافة باقة دقائق دولية مخفضة أيضاً؟",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الواي فاي ضعيف في الطابق العلوي، هل أطلب مقوي إشارة؟",
+    "output": "نعم، مقوي الإشارة (Wi-Fi Extender) هو الحل الأمثل. يمكنك طلبه عبر التطبيق، وسيتم توصيله لك مجاناً. ينصح بوضعه في منتصف السلم بين المودم والطابق العلوي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الإنترنت فصل فجأة عندي ولا توجد أي لمبة حمراء.",
+    "output": "هذا قد يعني أن المودم بحاجة إلى إعادة تنشيط. يرجى فصل سلك الكهرباء عن المودم لمدة دقيقة كاملة ثم إعادة توصيله. سأقوم بتحديث الإشارة من النظام في هذه الأثناء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "وصلتني رسالة أن باقة البيانات انتهت.",
+    "output": "بما أن الباقة انتهت، سيتم احتساب استخدامك للإنترنت من رصيدك الأساسي بأسعار أعلى. أنصحك بشراء باقة بيانات إضافية (Add-on) لضمان استمرار الخدمة بسعر موفر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "شحنت رصيدي بالخطأ، هل يمكن استرجاع المبلغ؟",
+    "output": "المبالغ المشحونة في الخطوط مسبقة الدفع غير قابلة للاسترداد النقدي. ولكن يمكنك استخدام الرصيد لتحويله لرقم آخر، أو الاشتراك في باقات الإنترنت والمكالمات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أحول رصيد من هاتفي لهاتف صديقي؟",
+    "output": "لتحويل الرصيد، اطلب الرمز *133* ثم رقم صديقك، ثم *، ثم المبلغ الذي تريده، واضغط اتصال. سيتم خصم رسوم رمزية قدرها نصف ريال مقابل عملية التحويل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف ألغي خدمة الرنات (نغمة الانتظار) التي يسمعها المتصل؟",
+    "output": "لإلغاء خدمة نغمة الانتظار التي يسمعها المتصلون بك وإعادتها للرنة العادية، أرسل رسالة نصية تحتوي على 'إلغاء' إلى رقم الخدمة، وسيتم إيقافها وإيقاف التجديد الشهري لها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أستقبل مكالمات كثيرة من أرقام تسويقية، كيف أمنعها؟",
+    "output": "يمكنك تفعيل خدمة 'حظر الأرقام التسويقية' مجاناً من خلال تطبيقنا، كما يمكنك حظر الأرقام المزعجة بشكل فردي من خلال إعدادات سجل المكالمات في هاتفك الذكي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد تحويل جميع المكالمات الواردة إلى رقم آخر مؤقتاً.",
+    "output": "لتفعيل التحويل المباشر لجميع المكالمات، اطلب الرمز *21* ثم الرقم الذي تريد التحويل إليه ثم مربع (#)، واضغط اتصال. لإلغاء الخدمة لاحقاً، اطلب #21#.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني إعداد البريد الصوتي لأول مرة؟",
+    "output": "اتصل برقم البريد الصوتي (عادة يكون الضغط مطولاً على رقم 1). سيطلب منك النظام اختيار رقم سري جديد وتسجيل رسالة الترحيب الخاصة بك بصوتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لقد فقدت جهاز الراوتر المتنقل الخاص بي.",
+    "output": "يؤسفني سماع ذلك. سأقوم فوراً بإيقاف شريحة البيانات الموجودة داخله لمنع أي استخدام غير مصرح به. يمكنك زيارة أقرب فرع لاستخراج شريحة جديدة وشراء جهاز راوتر بديل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "وصلتني رسالة تطلب تحديث بيانات الهوية الخاصة بي.",
+    "output": "لضمان استمرار الخدمة وتجنب فصل الخط، يجب ربط رقمك بهويتك المحدثة. يمكنك القيام بذلك بسهولة من خلال تطبيقنا باستخدام ميزة النفاذ الوطني الموحد (أبشر).",
+    "lang": "ar"
+  }
+]

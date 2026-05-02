@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I bury the fiber cable myself in the garden?",
+    "output": "Only if it is 'Direct Burial' rated and protected by a conduit. Standard indoor fiber will rot or be crushed by the weight of the soil. It's always best to let our technicians handle outdoor cabling.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi ma connexion saute quand j'allume le micro-ondes ?",
+    "output": "Le micro-ondes et le vieux WiFi (2.4GHz) utilisent la même fréquence. Si votre four est vieux ou mal blindé, il 'étouffe' littéralement le signal WiFi le temps de la cuisson. Utilisez le WiFi 5GHz pour éviter ça.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is there a 'Master Key' for all routers?",
+    "output": "No. Every router has a unique factory password printed on its label. If you change it and forget it, you must use the physical 'Reset' button to go back to the factory-assigned key.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'Privacy Warning' تحت اسم شبكتي في الأيفون؟",
+    "output": "هذا يعني أن شبكتك تستخدم تشفيراً قديماً (مثل WPA). قم بالدخول لإعدادات المودم وتغيير التشفير إلى WPA2-AES أو WPA3 وستختفي الرسالة فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why does my WiFi signal drop in the bathroom?",
+    "output": "Mirrors and tiles. Mirrors have a thin metallic coating on the back that reflects WiFi like a wall of steel, while the ceramic tiles and water in the pipes absorb the signal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use my router to charge my phone?",
+    "output": "The USB port on a router is meant for low-power tasks like sharing a thumb drive. Charging a phone is very slow and can cause the router to overheat. Use a dedicated wall charger instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux déplacer ma prise fibre ?",
+    "output": "C'est une opération délicate qui nécessite une soudure optique. Ne tentez pas de le faire vous-même car vous risquez de casser la fibre. Contactez notre service technique pour un déplacement officiel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and why is it ruining my gaming?",
+    "output": "It means some bits of data got lost on the way. Imagine a letter missing a few words; your game has to guess what happened, leading to 'teleporting' characters or shots not counting.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط مودمين بنفس خط التليفون؟",
+    "output": "لا، خط التليفون (أو الفايبر) يدعم اشتراكاً واحداً وجهازاً واحداً فقط للاتصال بالشبكة الخارجية. إذا كنت تريد تغطية أوسع، استخدم 'مقوي إشارة' أو نظام Mesh موصلاً بالمودم الأساسي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why does my router have 4 antennas if my phone only has 1?",
+    "output": "Multiple antennas allow the router to use 'MIMO' technology. It uses different paths to bounce signals off walls to reach your phone more reliably, even if your phone can only talk back with one antenna.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use an old TV coaxial cable to extend my internet?",
+    "output": "Yes, but you need 'MoCA' adapters. They turn your existing TV cables into a high-speed network. You can't just plug an internet cable into a TV jack without these specialized converters.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer le nom de ma box pour 'WiFi Gratuit' ?",
+    "output": "Oui, mais attendez-vous à ce que tous vos voisins essaient de s'y connecter ! Cela n'augmentera pas votre sécurité, mais c'est un nom amusant qui n'affecte pas les performances.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Internet of Things' (IoT) and why is it on my WiFi?",
+    "output": "IoT refers to smart devices like bulbs, plugs, and fridges. They don't use much data, but having 50 of them can clutter your WiFi channel. It's often best to put them on a separate 2.4GHz network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي لمبة 'WLAN'؟",
+    "output": "كلمة WLAN تعني 'Wireless Local Area Network' (الشبكة اللاسلكية). إذا كانت هذه اللمبة مضاءة أو تومض، فهذا يعني أن الواي فاي يعمل وجاهز لاستقبال اتصالات أجهزتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Does a better router help with streaming movies?",
+    "output": "Yes, especially if you have many people at home. A high-end router processes data faster and manages multiple streams (Netflix, YouTube, Gaming) simultaneously without making them wait for each other.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I leave the fiber cable's plastic 'cap' off?",
+    "output": "Only if it is plugged in. If the cable is loose, always keep the cap on. Even a single speck of dust can block the tiny laser beam and cause your internet speed to drop or fail completely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi le WiFi 6 est-il meilleur pour les appartements ?",
+    "output": "Le WiFi 6 possède une technologie appelée 'BSS Coloring' qui permet à votre box d'ignorer les signaux des box de vos voisins, réduisant ainsi les interférences dans les immeubles très denses.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is a fiber cable as strong as a copper cable?",
+    "output": "Fiber is actually quite strong when pulled straight, but it is much more brittle when bent. You can't wrap it tightly around your finger like a copper wire without snapping the glass inside.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني وضع المودم خلف التلفاز مباشرة؟",
+    "output": "لا يفضل ذلك. التلفاز يحتوي على قطع معدنية كبيرة ودوائر إلكترونية تسبب تشويشاً وتحجب إشارة الواي فاي، مما يقلل من جودة التغطية في بقية غرف المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What happens if a tree falls on the fiber line in my street?",
+    "output": "The glass will snap and the 'LOS' light will turn red. Since fiber doesn't carry electricity, there's no fire risk, but our technicians will have to come and 'splice' the glass back together using a special machine.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use my neighbor's router if they have the same provider?",
+    "output": "No, each router is linked to a specific physical line. Even if you plug their router into your wall, it won't 'authenticate' because the serial number won't match your account information.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Ma connexion est lente uniquement sur mon iPhone, pourquoi ?",
+    "output": "Il se peut que le 'Mode Économie de Données' soit activé dans vos réglages WiFi, ou que vous ayez un VPN actif qui ralentit le débit. Essayez de 'Oublier ce réseau' et de vous reconnecter.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does the 'Internet' light stay on if the cable is unplugged?",
+    "output": "No, the 'Internet' or 'WAN' light will turn off or change color to indicate that the router can no longer find a connection to the outside world.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام سلك شاحن الموبايل لنقل الانترنت للكمبيوتر؟",
+    "output": "لا، سلك الشاحن مخصص للطاقة والبيانات البسيطة. لنقل الانترنت بسرعة واستقرار، يجب استخدام سلك 'ايثرنت' (Ethernet) المخصص الذي يتميز برؤوس أعرض وثمانية أسلاك داخلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why does my WiFi speed drop if I'm in the basement?",
+    "output": "Basements are surrounded by thick concrete and often have metal pipes in the ceiling. These are perfect blockers for radio waves, making it very hard for a signal from upstairs to reach you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use a router from another country?",
+    "output": "It might work, but it may use different WiFi channels that are illegal in your country, or its power adapter might not match your wall voltage. It's always safer to use locally certified hardware.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je cacher ma box dans un meuble en métal ?",
+    "output": "C'est la pire chose à faire ! Le métal agit comme une 'Cage de Faraday' et bloque presque totalement les ondes WiFi. Votre box sera virtuellement invisible pour vos appareils.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Band Steering' and should I enable it?",
+    "output": "It's a feature that automatically puts your devices on the best frequency (2.4G or 5G). It's very convenient and usually helps your network run smoother without you having to switch manually.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني تغيير كلمة المرور بشكل دوري؟",
+    "output": "هذا إجراء أمني لضمان عدم وصول أي شخص حصل على كلمة السر القديمة (مثل ضيف أو جار سابق) إلى شبكتك، ولحمايتك من محاولات الاختراق التي قد تحدث بمرور الوقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Does a 5G phone make my home WiFi faster?",
+    "output": "Not directly. A 5G phone can handle faster speeds, so it might 'feel' faster on your home WiFi because it's a high-quality device, but it doesn't change the actual speed coming out of your router.",
+    "lang": "en"
+  }
+]

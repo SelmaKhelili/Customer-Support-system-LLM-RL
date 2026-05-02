@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف أحصل على نسخة من عقدي الذي ضاع مني؟",
+    "output": "يمكنك تحميل نسخة رقمية من عقدك عبر 'فضاء الزبون' في موقعنا، أو طلب نسخة ورقية مختومة من الوكالة التجارية التي سجلت فيها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to block all incoming calls while keeping my internet active.",
+    "output": "Enable 'Do Not Disturb' mode on your phone. Alternatively, you can forward all calls to a non-existent number using *21*0000# while keeping 4G on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quels sont les frais pour une demande de déménagement de ligne Fibre ?",
+    "output": "Les frais de déménagement sont de 2000 DA, couvrant le déplacement du technicien et la nouvelle configuration à votre nouvelle adresse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل توجد باقة إنترنت خاصة لطلاب الجامعات؟",
+    "output": "نعم، باقة 'طالب' توفر وصولاً مجانياً للمنصات التعليمية (Moodle) وخصم 30% على حجم البيانات العام عند تقديم بطاقة الطالب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check my fiber optic RX/TX power levels in the modem settings?",
+    "output": "Go to 192.168.1.1, login, and look for 'Status' > 'Optical Info'. A good RX power level should be between -8dBm and -25dBm.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment résilier une option que j'ai activée par SMS ?",
+    "output": "Envoyez 'DESACT' suivi du nom de l'option au numéro court correspondant (ex: 660), ou utilisez l'onglet 'Mes Options' dans l'application mobile.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تنتهي صلاحية رصيدي في غضون 7 أيام فقط؟",
+    "output": "صلاحية الرصيد تعتمد على قيمة الشحن. المبالغ الصغيرة (مثل 100 دج) لها صلاحية قصيرة، بينما الشحن بمبالغ أكبر يمنحك صلاحية تصل لـ 90 يوماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use your mobile app to control my children's screen time?",
+    "output": "Our app allows you to pause the internet for specific devices on your home Wi-Fi, which effectively lets you manage their online time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une adresse IP publique et en ai-je besoin ?",
+    "output": "Une IP publique permet à votre modem d'être visible sur Internet. C'est essentiel pour le télétravail (VPN), les jeux en ligne et la domotique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني دفع فاتورة الهاتف الأرضي والإنترنت معاً؟",
+    "output": "نعم، نظامنا يقوم بدمج جميع مستحقاتك في فاتورة واحدة موحدة لتسهيل عملية الدفع والمتابعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am moving out; how do I transfer the account ownership to the new tenant?",
+    "output": "Both of you must visit the store with your IDs. You will sign a transfer of ownership form, and the new tenant will take over the remaining contract.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM a été clonée ?",
+    "output": "Si vous perdez soudainement le signal alors que d'autres l'ont, ou si vous recevez des notifications de connexions inconnues, contactez-nous immédiatement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ماذا تعني رسالة 'فشل في الاتصال' (Connection Failed) عند الشحن؟",
+    "output": "قد يكون هناك ضغط على الخادم. انتظر دقيقتين وحاول مجدداً، وتأكد من أنك لم تتجاوز عدد محاولات الشحن الخاطئة المسموح بها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How can I block promotional calls from third-party marketing companies?",
+    "output": "Register your number on our 'Do Not Call' registry via the portal. We will then stop sharing your number with our marketing partners.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que le modem 4G peut fonctionner sans batterie, branché sur secteur ?",
+    "output": "Oui, mais ce n'est pas recommandé pour certains modèles car cela peut endommager le circuit d'alimentation. Laissez la batterie à l'intérieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد شراء 'مكرر إشارة' (Repeater) من عندكم، هل تقومون بتركيبه؟",
+    "output": "نعم، نوفر أجهزة تقوية الإشارة مع خدمة التركيب والضبط من طرف تقنيينا لضمان أفضل تغطية في منزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I forgot the security answer for my online account. How do I reset it?",
+    "output": "You must call customer support or visit an agency with your ID to verify your identity and reset your security questions.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quels sont les risques de partager mon mot de passe Wi-Fi avec tout le quartier ?",
+    "output": "Cela ralentit votre connexion, expose vos fichiers partagés et vous rend responsable de toutes les activités illégales effectuées via votre ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني استبدال نقاطي بدقائق مكالمات دولية؟",
+    "output": "نعم، يمكنك استبدال النقاط بباقة 'دولي' (Zone 1) التي تشمل فرنسا، إسبانيا، وإيطاليا عبر قائمة المكافآت في التطبيق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My speed is fast for browsing but very slow for downloading large files. Why?",
+    "output": "Your connection might be subject to 'traffic shaping' during peak hours, or the download server itself might be limiting the speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment puis-je activer le roaming si je suis déjà à l'étranger ?",
+    "output": "Si vous avez oublié de l'activer, vous pouvez toujours le faire via l'application mobile en utilisant une connexion Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي أفضل باقة إنترنت لمشاهدة 'تيك توك' لساعات طويلة؟",
+    "output": "باقة 'سوشيال بلس' هي الأنسب، حيث تمنحك 30 جيجابايت مخصصة لتطبيقات التواصل الاجتماعي بسعر تنافسي جداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I set up an automated payment for my monthly bill?",
+    "output": "Go to 'Payments' > 'Auto-Pay' in the app. Link your card and set a maximum amount; the system will deduct the bill automatically every month.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser mon décodeur TV avec une connexion Wi-Fi ?",
+    "output": "Oui, mais pour une qualité d'image 4K stable sans coupures, nous recommandons fortement d'utiliser un câble Ethernet (LAN).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر سرعة الرفع (Upload) أقل بكثير من سرعة التحميل (Download)؟",
+    "output": "هذا أمر طبيعي في باقات ADSL و 4G المنزلية، حيث يتم تخصيص معظم السعة للتحميل. تقنية الألياف البصرية (Fiber) توفر سرعات رفع أعلى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I hide my Wi-Fi network name (SSID) for better security?",
+    "output": "Yes, in the router's wireless settings, check the 'Hide SSID' box. You will then have to manually enter the network name on each device to connect.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est toujours sous garantie ?",
+    "output": "La garantie du modem est de 2 ans à partir de la date d'installation. Vous pouvez vérifier cette date sur votre première facture.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية حماية شريحتي من السرقة الإلكترونية.",
+    "output": "لا تشارك رموز الـ OTP مع أحد، وفعل رمز الـ PIN لشريحتك، وتجنب الضغط على روابط مجهولة تصلك عبر الرسائل النصية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I have an old copper line. Can I get 100Mbps speed?",
+    "output": "Copper lines (ADSL/VDSL) cannot support 100Mbps. To reach that speed, you must migrate to our Fiber Optic (FTTH) network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quels sont les horaires de l'assistance technique par téléphone ?",
+    "output": "Notre assistance technique est à votre service 24h/24 et 7j/7 au numéro court 121 pour tout problème urgent.",
+    "lang": "fr"
+  }
+]

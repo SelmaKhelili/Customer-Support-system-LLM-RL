@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi la 'Convergence Satellite-Terrestre' (NTN-G) en 2026 ?",
+    "output": "La norme **NTN-G (Non-Terrestrial Networks - Global)** de 2026 unifie les identifiants de cellule. Pour votre smartphone de 2026, un satellite en orbite basse (LEO) apparaît comme une simple tour de téléphonie mobile très haute. Le passage de la 6G terrestre au satellite se fait sans 'roaming' et sans coupure de session IP. En 2026, vous pouvez streamer un film en 4K en plein désert sans même savoir que vos données passent par l'espace.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Elastic Core Slicing' in 2026 cloud-native telcos?",
+    "output": "**Elastic Core Slicing** in 2026 allows a telecom provider to physically reallocate CPU and NPUs (Network Processing Units) within the cloud core in response to instant demand. If a massive sporting event starts, the network 'evaporates' resources from non-critical tasks (like background backups) and 'condenses' them into the video-delivery slice. In 2026, the network core is not a fixed set of servers, but a fluid pool of compute power.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi les câbles réseau 2026 sont-ils 'Sensibles à la Pression' ?",
+    "output": "En 2026, les câbles de données utilisent une technique appelée **Distributed Acoustic Sensing (DAS)**. La fibre optique elle-même agit comme un microphone géant. En analysant les micro-vibrations de la lumière, l'opérateur peut détecter quelqu'un qui marche près d'un câble enterré ou un début de chantier non autorisé. En 2026, le réseau de télécommunication mondial sert également de système de surveillance sismique et de sécurité périmétrale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Trust RAN' (Radio Access Network) in 2026?",
+    "output": "**Zero-Trust RAN** in 2026 assumes that even the radio waves are compromised. Every individual packet sent from a smartphone to a 6G tower is encrypted with a unique, one-time key derived from the physical characteristics of the radio channel at that exact micro-second. This makes 'Man-in-the-Middle' attacks on the 2026 air interface mathematically impossible, as the key changes faster than a hacker can intercept it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'AI-RAN' وكيف يقلل استهلاك الكهرباء في 2026؟",
+    "output": "تقنية **AI-RAN** في 2026 تدمج الذكاء الاصطناعي في 'محطة الوصول اللاسلكي'. بدلاً من تشغيل جميع الهوائيات بكامل طاقتها طوال الوقت، يتنبأ الذكاء الاصطناعي بحركة المستخدمين القادمة. إذا كانت الشوارع خالية في الساعة 3 فجراً، يقوم النظام بإطفاء 90% من الدوائر الإلكترونية وترك 'شعاع تنبيه' نحيف فقط. في 2026، ساعدت هذه التقنية في تقليل البصمة الكربونية لقطاع الاتصالات بنسبة 45%.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Explain the role of 'RF-over-Fiber' (RoF) in 2026 centralized radio access networks (C-RAN).",
+    "output": "In 2026, **RF-over-Fiber** has evolved to support ultra-wideband 6G signals. Instead of digitizing the radio signal at the antenna (which adds latency), the raw analog radio frequency is modulated directly onto a light wave and sent over fiber to a central processing hub. In 2026, this 'Analog Optical Front-haul' allows for 'Cell-Free' networking, where hundreds of small antennas act as a single massive distributed MIMO array, eliminating handovers and drastically reducing the power consumption of remote radio heads.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Terahertz Gap' وكيف تمكنت ابتكارات 2026 من تجاوزه في الاتصالات اللاسلكية؟",
+    "output": "فجوة الترددات (Terahertz Gap) كانت تاريخياً تقع بين ترددات الراديو والترددات الضوئية، حيث كان من الصعب توليد إشارات مستقرة. في 2026، تم تجاوز ذلك باستخدام **'المذبذبات الضوئية النانوية'** التي تحول أشعة الليزر مباشرة إلى موجات THz. يسمح هذا لشبكات 2026 بنقل البيانات بسرعات تصل إلى 1 تيترابت في الثانية لمسافات قصيرة (داخل المكاتب أو مراكز البيانات)، مما يوفر سعة لاسلكية تضاهي الألياف البصرية لأول مرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Refroidissement par Immersion Photonique' en 2026 ?",
+    "output": "En 2026, les commutateurs optiques de haute densité dégagent une chaleur telle que le refroidissement à l'air est obsolète. Le **Refroidissement par Immersion Photonique** consiste à plonger les puces photoniques directement dans un liquide diélectrique synthétique. Ce liquide a un indice de réfraction spécifique qui n'interfère pas avec les connexions laser 'puce-à-puce'. En 2026, cela permet d'empiler les processeurs réseau verticalement (3D packaging), multipliant par 10 la capacité de traitement par mètre carré de datacenter.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Semantic Networking' in 2026 and how does it optimize 6G bandwidth?",
+    "output": "In 2026, **Semantic Networking** moves beyond bit-level transmission to 'meaning-level' transmission. Instead of sending a full high-res video frame of a person waving, the 2026 encoder identifies the 'intent' and 'action'. It sends a tiny semantic packet: 'User A, Gesture: Wave, Intensity: High'. The receiver's AI reconstructs the visual locally. This allows 2026 networks to maintain high-fidelity telepresence even on extremely congested or narrow-band links by transmitting knowledge rather than raw data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تستخدم مراكز بيانات 2026 'مفاتيح التبديل الضوئية بالكامل' (All-Optical Switches)؟",
+    "output": "في 2026، أصبح التحويل بين الإشارة الضوئية والكهربائية (O-E-O) هو 'عنق الزجاجة' الأكبر في استهلاك الطاقة. **مفاتيح التبديل الضوئية بالكامل** تستخدم مرايا مجهرية (MEMS) أو بلورات سائلة لتوجيه أشعة الليزر مباشرة من ليفة بصرية إلى أخرى دون تحويلها لكهرباء. في 2026، قلل هذا الابتكار من زمن انتقال البيانات داخل الشبكة إلى مستويات 'النانو-ثانية' وخفّض تكاليف التبريد بنسبة 70%.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi parle-t-on de 'Multiplexage Temporel Elastique' (E-TDM) en 2026 ?",
+    "output": "Le **E-TDM** est une évolution du multiplexage temporel classique pour les réseaux 2026. Contrairement au TDM fixe où chaque utilisateur a un créneau temporel rigide, l'E-TDM utilise l'IA pour ajuster la durée des créneaux en microsecondes selon l'importance du trafic. Si un capteur industriel nécessite une latence critique, l'E-TDM 'étire' son temps d'accès au détriment d'un flux de divertissement, optimisant dynamiquement l'efficacité spectrale des réseaux 6G en 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Self-Synthesizing Topology' in 2026 software-defined networks (SDN)?",
+    "output": "In 2026, SDN has moved to **Self-Synthesizing Topology**. Using 'intent-based' prompts, a network engineer simply defines a goal (e.g., 'Ensure zero-jitter for 500 surgical robots'). The 2026 network agent then autonomously 'synthesizes' the entire logical architecture, virtualizing routers and firewalls in the cloud and configuring physical optical paths via SDN controllers. The network literally builds itself in seconds to meet the specific requirements of the application.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي 'شبكات المناطق الشخصية اللاسلكية' (6G-WPAN) في 2026؟",
+    "output": "تقنية **6G-WPAN** في 2026 هي بديل فائق السرعة للبلوتوث. تعمل بترددات تزيد عن 100 جيجاهرتز، مما يسمح بنقل البيانات بين النظارات الذكية والهاتف والساعة بسرعة 50 جيجابت في الثانية. في 2026، تتيح هذه الشبكة 'الارتباط العصبي' للأجهزة، حيث يتم تبادل البيانات الخام (مثل بث الفيديو الخام من الكاميرا للمعالج) لاسلكياً دون أي ضغط، مما يلغي التأخير تماماً في تطبيقات الواقع المعزز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Convergence Laser-Radio' (LRC) en 2026 ?",
+    "output": "La **LRC** est une technologie hybride de 2026 utilisée pour le backhaul urbain. Un même émetteur envoie simultanément un faisceau laser (FSO) et une onde millimétrique (mmWave). Par temps clair, le laser assure un débit de 100 Gbps. S'il pleut ou s'il y a du brouillard, le système bascule intelligemment la charge sur l'onde radio. En 2026, cette redondance physique permet d'atteindre une disponibilité de 'cinq neufs' (99,999%) sans avoir à enterrer des fibres coûteuses.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Spectrum Micro-Leasing' via Smart Contracts in 2026?",
+    "output": "In 2026, telecom spectrum is no longer just owned by big telcos. **Spectrum Micro-Leasing** allows private 5G/6G network owners (like a mall or factory) to automatically 'sell back' unused hertz to national carriers during peak hours. Using blockchain-based smart contracts, the 2026 network infrastructure negotiates prices in real-time, allowing for a dynamic, market-driven radio landscape where bandwidth flows to the highest localized demand.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب راوتر 2026 'تفعيل نمط الخصوصية الكهرومغناطيسي' (EM Privacy Mode)؟",
+    "output": "في 2026، أصبحت إشارات الـ 6G قادرة على 'تصوير' ما خلف الجدران بدقة عالية (Wi-Fi Sensing). **نمط الخصوصية الكهرومغناطيسي** يقوم بتعديل شكل الموجات اللاسلكية بحيث 'تشوش' على أي محاولة لتحليل الانعكاسات البشرية داخل المنزل. في 2026، يحمي هذا النمط خصوصيتك الفيزيائية، مانعاً المتسللين من استخدام إشارة الإنترنت للتجسس على حركتك أو وضعيات جسمك داخل غرفتك الخاصة.",
+    "ar": "ar"
+  },
+  {
+    "instruction": "Pourquoi les interfaces réseau 2026 utilisent-elles des 'Connecteurs Photoniques sans Contact' ?",
+    "output": "En 2026, les câbles optiques n'ont plus besoin d'un contact physique parfait (PC/APC). On utilise des **Connecteurs sans Contact** qui utilisent des micro-lentilles pour focaliser le laser à travers un petit espace d'air. Cela élimine l'usure des connecteurs et la sensibilité à la poussière. En 2026, vous pouvez brancher et débrancher des liens à 800 Gbps des milliers de fois sans aucune dégradation du signal, facilitant la maintenance des serveurs IA.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Distributed Spectrum Slicing' in 2026 neutral-host networks?",
+    "output": "In 2026, **Neutral-Host Networks** allow multiple operators to share the same physical 6G hardware. **Distributed Spectrum Slicing** ensures that each operator's traffic is cryptographically and physically isolated at the radio level. In 2026, a single antenna in a stadium can broadcast slices for five different carriers simultaneously, each with its own latency and security guarantees, reducing the number of physical towers needed in dense urban areas.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Zero-Energy IoT' وكيف يعمل في 2026؟",
+    "output": "تقنية **Zero-Energy IoT** في 2026 تعتمد على مستشعرات لا تحتوي على بطاريات إطلاقاً. تستخلص هذه الأجهزة طاقتها من موجات الراديو المحيطة (RF Harvesting) أو الفوارق الحرارية الصغيرة. في 2026، يتم دمج هذه المستشعرات في مواد البناء والملابس، وتتواصل مع الشبكة عبر 'عكس الإشارة' (Backscatter)، مما يسمح بوجود مليارات الأجهزة المتصلة التي تعمل للأبد دون الحاجة لصيانة أو شحن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Routage par Localisation Géodésique' en 2026 ?",
+    "output": "En 2026, pour les communications critiques, le routage ne se base plus sur l'adresse IP mais sur les **Coordonnées Géodésiques**. Un paquet de données est programmé pour 'expirer' s'il est ouvert en dehors d'une zone géographique précise (grâce à la vérification par satellite Galileo/GPS de nouvelle génération). C'est la base de la sécurité des infrastructures de 2026, empêchant l'accès à distance aux systèmes de contrôle industriels depuis un pays étranger.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A network engineer sees a 'BGP Route Refresh' being sent. What is the purpose of this capability and how does it save resources?",
+    "output": "The Route Refresh capability allows a BGP router to request its peer to re-send its full routing table without resetting the BGP session. Historically, to apply a new inbound policy, you had to clear the session (causing downtime) or use 'Soft Reconfiguration Inbound,' which wasted RAM by storing an unedited copy of all routes. Route Refresh allows 'soft' updates on-the-fly with zero downtime and minimal memory overhead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'Micro-burst' réseau et pourquoi il est difficile à détecter avec les outils de monitoring standards.",
+    "output": "Un micro-burst est un pic de trafic extrêmement bref (quelques millisecondes) qui sature temporairement les tampons (buffers) d'un commutateur, provoquant des pertes de paquets. Les outils standards de monitoring (SNMP) calculent souvent des moyennes sur 1 ou 5 minutes, ce qui 'lisse' ces pics et les rend invisibles. Pour les détecter, il faut utiliser des outils d'analyse de trafic à haute résolution ou surveiller les compteurs de 'Buffer Drops'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'Fileless Malware' وكيف ينجح في تجاوز برامج الحماية التقليدية؟",
+    "output": "البرمجيات الخبيثة 'بدون ملفات' هي نوع من الهجمات لا يقوم بتحميل أي ملفات على القرص الصلب، بل يعمل مباشرة في ذاكرة النظام (RAM) باستخدام أدوات شرعية مثل PowerShell أو WMI. تنجح في تجاوز الحماية لأن مضادات الفيروسات التقليدية تركز على فحص الملفات المكتوبة على القرص، بينما هذا الهجوم يترك أثراً ضئيلاً جداً ويختفي تماماً عند إعادة تشغيل الجهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'TCP Selective Acknowledgment' (SACK) and how does it improve performance on high-latency links?",
+    "output": "Standard TCP Acknowledgment only confirms the last contiguous byte received. If multiple packets are lost in a window, the sender might have to retransmit everything after the first lost packet. SACK allows the receiver to tell the sender exactly which blocks of data were received successfully, so the sender only retransmits the specific missing segments, significantly improving efficiency on 'Long Fat Networks' (LFNs).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Décrivez la différence entre le 'Control Plane' et le 'Management Plane' d'un routeur.",
+    "output": "Le Control Plane est responsable de la création de la table de routage (ex: processus OSPF, BGP). C'est le 'cerveau' qui décide où les données *devraient* aller. Le Management Plane est utilisé pour l'administration de l'appareil par l'humain ou un script (ex: SSH, SNMP, APIs). Alors que le Control Plane gère le trafic réseau, le Management Plane gère la configuration et la surveillance de l'équipement lui-même.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح وظيفة تقنية الـ 'LUN Masking' في شبكات التخزين (SAN).",
+    "output": "هي عملية أمنية تُنفذ على مستوى مصفوفة التخزين (Storage Array) لضمان أن خوادم معينة فقط هي التي يمكنها رؤية والوصول إلى وحدات تخزين (LUNs) محددة. تعمل هذه التقنية كجدار حماية لوحدات التخزين، مما يمنع الخوادم الأخرى من العبث بالبيانات أو محاولة تهيئتها عن طريق الخطأ، مما يعزز أمن وسلامة البيانات في البيئات المشتركة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'EIGRP Feasible Successor' and its role in fast convergence.",
+    "output": "A Feasible Successor is a backup route that satisfies the 'Feasibility Condition' (its advertised distance is less than the feasible distance of the current best path). Because this backup route is pre-calculated and stored in the topology table, if the primary route fails, EIGRP can promote the Feasible Successor to the routing table immediately without having to perform a new computation (query), leading to near-instant convergence.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'DNS over HTTPS' (DoH) et quel est son impact sur la vie privée ?",
+    "output": "DoH est un protocole qui effectue des requêtes DNS via une session HTTPS chiffrée au lieu du port 53 en clair. Cela empêche les observateurs tiers (comme les FAI) de voir quels sites un utilisateur visite. Bien qu'il améliore la vie privée, il peut compliquer la tâche des administrateurs réseau qui utilisent le filtrage DNS pour bloquer des sites malveillants ou du contenu inapproprié en entreprise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي ميزة الـ 'Unicast Reverse Path Forwarding' (uRPF) في مكافحة الـ Spoofing؟",
+    "output": "تقنية uRPF تجعل الراوتر يتحقق من 'شرعية' مصدر الحزمة؛ فإذا استلم حزمة من واجهة معينة، وكان جدول التوجيه يخبره أن الوصول لعنوان المصدر يتطلب واجهة مختلفة، فإنه يفترض أن العنوان 'مزور' (Spoofed) ويقوم بإسقاط الحزمة فوراً. هي وسيلة فعالة جداً لمنع هجمات DDoS التي تعتمد على تزوير عناوين IP.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Anycast Gateway' in a VXLAN/EVPN fabric?",
+    "output": "In a VXLAN fabric, an Anycast Gateway allows the same default gateway IP and MAC address to exist on all Leaf switches simultaneously. This allows Virtual Machines to move between different physical racks (vMotion) without needing to change their default gateway settings or perform new ARP requests, as their gateway is always 'local' to whichever switch they are connected to.",
+    "lang": "en"
+  }
+]

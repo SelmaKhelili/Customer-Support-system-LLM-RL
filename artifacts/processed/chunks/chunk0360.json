@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف يمكنني معرفة استهلاك الإنترنت الخاص بي خلال الشهر؟",
+    "output": "في الجزائر، يمكنك الدخول لـ 'فضاء الزبون' (E-Client) عبر موقع اتصالات الجزائر الرسمي. هناك تجد تفاصيل اشتراكك، تاريخ انتهاء الصلاحية، وكمية البيانات التي استهلكتها (رغم أن عروض الألياف حالياً غير محدودة).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que redémarrer sa box tous les jours est utile ?",
+    "output": "Oui ! En 2026, les box sont de mini-ordinateurs qui accumulent des erreurs dans leur mémoire RAM. Un redémarrage rapide (ou programmé à 4h du matin) permet de vider le cache et de repartir sur une connexion toute fraîche et stable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Day Vulnerability' in a router?",
+    "output": "It’s a security hole that is known to hackers but not yet fixed by the router manufacturer. This is why you should always enable **Auto-Update** for your router's firmware in 2026. You don't want your modem to be part of a botnet without you knowing!",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne fibre est bridée ?",
+    "output": "Faites un test sur `nperf.com` avec un câble Ethernet Cat6. Si vous avez un forfait 300 Mbps mais que vous ne dépassez jamais 90 Mbps, c'est soit votre câble qui est vieux (Cat5), soit votre carte réseau PC qui n'est pas 'Gigabit'. Rarement la faute de l'opérateur !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 MLO' (Multi-Link Operation)?",
+    "output": "The coolest feature of 2026. MLO allows your phone to connect to the 5GHz and 6GHz bands **at the same time**. If one band gets slow, the other takes over instantly. No more lagging when you walk from the living room to the kitchen!",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'بينغ' (Ping) المثالي للألعاب؟",
+    "output": "تحت **20ms**: مثالي جداً (تحس كأنك في السيرفر). **20-60ms**: ممتاز للعب التنافسي. **60-100ms**: مقبول لكن قد تلاحظ بعض التأخير. فوق **150ms**: غير صالح للألعاب السريعة مثل فورتنايت أو كاونتر سترايك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box fait-elle un bruit de sifflement ?",
+    "output": "C'est souvent du 'Coil Whine'. C'est un bruit électrique causé par les vibrations des composants internes sous tension. En 2026, si le sifflement est très fort, cela peut indiquer que le bloc d'alimentation commence à fatiguer. Essayez de brancher la box sur une autre prise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Ethernet Backhaul' in a Mesh system?",
+    "output": "It means connecting your Mesh nodes together using a physical cable instead of wireless. In 2026, this is the only way to get 100% of your speed in every room. Wireless Mesh is good, but Ethernet Backhaul is king for stability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "C'est quoi un 'Port Forwarding' ?",
+    "output": "C'est comme donner une clé spécifique à un invité pour qu'il entre dans une pièce précise de votre maison. On l'utilise en 2026 pour ouvrir des accès à des serveurs de jeux ou des caméras depuis l'extérieur sans compromettre tout le réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' and why does it ruin my Zoom calls?",
+    "output": "Jitter is when the delay of your data packets isn't consistent. If one word arrives in 10ms and the next in 200ms, the audio will sound robotic. In 2026, Fiber has the lowest jitter, which is why your video calls look so much smoother on it than on 4G.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma carte réseau est 'Gigabit' ?",
+    "output": "Sur Windows, allez dans 'État du réseau' > 'Propriétés'. Si vous voyez 'Vitesse : 1000/1000 Mbps', vous êtes en Gigabit. Si vous voyez '100/100 Mbps', votre PC est trop vieux ou votre câble est mauvais, et vous ne dépasserez jamais les 100 Mbps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3'?",
+    "output": "The latest Wi-Fi security standard. It replaced WPA2 in 2026 for most devices. It encrypts every connection individually, so even if a hacker is on the same Wi-Fi, they can't easily see what you are doing on your laptop. Always use it if your router supports it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi les sites pirates sont-ils souvent bloqués par le DNS ?",
+    "output": "C'est la méthode de blocage la plus simple pour les opérateurs. Quand vous tapez l'adresse, le DNS d'Algérie Télécom 'ment' et dit que le site n'existe pas. En passant aux DNS de Google ou Cloudflare, vous contournez ce mensonge et accédez au site normalement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment savoir si ma box surchauffe ?",
+    "output": "Si vous touchez le plastique et qu'il est brûlant, ou si la box redémarre toute seule sans raison, elle surchauffe. En 2026, les box traitent beaucoup de données et chauffent vite. Surélevez-la avec des petits pieds ou placez-la dans un endroit ventilé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7's 320MHz Channel'?",
+    "output": "It's a massive highway for data. Wi-Fi 6 had 160MHz; Wi-Fi 7 doubles it. It allows for incredible speeds (multi-gigabit), but it requires a very clear 6GHz spectrum. In a crowded city, it’s the only way to get true 'wired' speeds over the air.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينصح بتغيير 'اسم المستخدم' و'الباسوورد' الخاص بلوحة تحكم المودم؟",
+    "output": "لأن أغلب المودمات تأتي بـ `admin/admin` افتراضياً. إذا دخل أي شخص لشبكتك، يمكنه السيطرة على المودم بالكامل، تغيير الباسوورد، أو حتى حظرك أنت شخصياً. تغييرها هو الخطوة الأولى في تأمين منزلك الرقمي في 2026.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion est-elle plus lente le soir ?",
+    "output": "Ce n'est pas votre fibre qui ralentit, c'est le 'backbone' international. Le soir, toute l'Algérie se connecte en même temps. Les serveurs de Facebook, YouTube et Netflix en Europe reçoivent des millions de requêtes, ce qui crée un goulot d'étranglement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Fiber to the Room' (FTTR)?",
+    "output": "In 2026, FTTR is the ultimate home setup. Instead of one modem in the living room, a micro-fiber cable is pulled to every room. It guarantees 1Gbps speed in every corner of the house, eliminating Wi-Fi dead zones forever.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Gateway' وكيف يساعدني؟",
+    "output": "هو عنوان 'البوابة' التي تخرج منها بياناتك للإنترنت، وهو غالباً عنوان المودم نفسه (192.168.1.1). إذا عرفت هذا الرقم، يمكنك الدخول لإعدادات المودم من متصفحك لتغيير الباسوورد أو حظر المتطفلين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble Ethernet est trop vieux ?",
+    "output": "Regardez l'inscription sur la gaine. Si vous voyez **Cat5** (tout court), il est limité à 100 Mbps. Si c'est **Cat5e** ou **Cat6**, il peut gérer 1 Gbps. En 2026, un câble Cat5 est un véritable frein pour n'importe quelle connexion fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Rain Fade' and does it affect my Fiber connection?",
+    "output": "Rain Fade is the absorption of radio signals by raindrops. It's a nightmare for satellite internet and 5G/6G millimetre waves. But for your Fiber? Not at all! The signal is light trapped in glass underground. Unless the rain causes a flood that physically snaps the cable, you’re immune to the weather.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينصح فنيو الاتصالات بعدم وضع المودم داخل 'خزانة التلفاز'؟",
+    "output": "لأن خزانة التلفاز غالباً ما تكون مصنوعة من خشب سميك أو تحتوي على زجاج وأسلاك كهربائية كثيرة. هذا يحول الخزانة إلى 'سجن' لموجات الواي فاي. المودم يحتاج أن 'يتنفس' في مكان مفتوح ليرسل إشارته لأبعد نقطة في المنزل. في 2026، الخزانات هي العدو الأول للسرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'NRO' (Nœud de Raccordement Optique) ?",
+    "output": "C'est le cœur du réseau de votre quartier. Imaginez une grande armoire pleine de câbles où la fibre d'Algérie Télécom arrive pour être redistribuée vers vos maisons. Si le NRO tombe en panne, tout le quartier est coupé. En 2026, ces sites sont ultra-sécurisés et climatisés pour éviter les pannes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Half-Power Beamwidth' of a Wi-Fi antenna?",
+    "output": "It’s a technical way of saying: 'Where is the signal strongest?' Most home routers broadcast in a 360-degree circle, but the signal isn't a perfect ball—it’s more like a donut. If you are directly above or below the router, you might actually get a weaker signal than someone 5 meters away on the same floor.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Splicing' وكيف يتم إصلاح كابل الألياف المقطوع؟",
+    "output": "الألياف لا يتم ربطها بشريط لاصق! يتم استخدام جهاز 'لحام حراري' مجهري يقوم بمحاذاة شعيرات الزجاج بدقة نانوية ثم صهرها معاً بالكهرباء. في 2026، أي خطأ بمقدار ميكرون واحد قد يجعل الإنترنت بطيئة أو يقطع الإشارة تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise un 'Jammer' (brouilleur) ?",
+    "output": "C'est illégal, mais ça arrive. Si votre Wi-Fi s'éteint totalement dès que le voisin rentre chez lui, ou si tous vos appareils perdent le signal en même temps alors que la box est allumée, suspectez un brouilleur. En 2026, les applications de scan Wi-Fi peuvent détecter des niveaux de 'bruit' anormaux qui confirment le sabotage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Fast Transition' (802.11r) in Mesh Wi-Fi?",
+    "output": "It’s the secret to moving around your house without your Zoom call dropping. It allows your phone to 'pre-handshake' with the next Mesh node before you even reach it. In 2026, this 'roaming' happens in less than 50 milliseconds—so fast you'll never notice the switch.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'Power Bank' العادي يمكنه تشغيل المودم أثناء انقطاع الكهرباء؟",
+    "output": "ليس مباشرة! الباور بانك يخرج 5 فولت، بينما المودم يحتاج غالباً 12 فولت. ستحتاج لكابل خاص يسمى 'USB Step-up 5V to 12V'. في 2026، هذا الكابل البسيط هو أرخص وسيلة لتبقى متصلاً بالإنترنت حتى لو انقطعت الكهرباء عن الحي بالكامل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma latence augmente quand j'allume ma console ?",
+    "output": "Votre console vérifie probablement des mises à jour en arrière-plan dès l'allumage. En 2026, les jeux pèsent des centaines de gigas. Si vous n'avez pas activé le **QoS** sur votre routeur, la console 'vole' toute la bande passante, créant un bouchon pour les autres appareils.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cable Slop' in networking logistics?",
+    "output": "It’s the extra length of cable left coiled at the ends. Never cut it too short! In 2026, professional installers leave a 'service loop.' If a connector breaks in the future, you have enough slack to re-terminate it without having to pull a brand-new 50-meter cable through your walls.",
+    "lang": "en"
+  }
+]

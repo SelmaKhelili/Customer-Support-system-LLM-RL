@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi les câbles Ethernet 'Cat8' deviennent-ils populaires en 2026 ?",
+    "output": "Avec l'arrivée des Box Internet offrant 10 Gbps et plus, les anciens câbles Cat5e ou Cat6 deviennent des goulots d'étranglement. Le **Cat8** supporte des fréquences allant jusqu'à 2000 MHz et des débits de 40 Gbps. En 2026, c'est le choix privilégié pour relier un serveur domestique ou une station de travail IA à son routeur pour garantir zéro perte de performance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my PlayStation 5 say I have 'NAT Type 3 (Strict)' and how do I fix it?",
+    "output": "NAT Type 3 means your router's firewall is strictly blocking incoming connections, preventing you from hosting multiplayer matches or joining voice chats. To fix this, you need to log into your router's settings and either enable 'UPnP' (Universal Plug and Play), which allows the console to automatically open the ports it needs, or manually set up 'Port Forwarding' for the PlayStation Network specific ports.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تصل إشارة الواي فاي 2.4GHz إلى غرفة نومي، بينما تختفي إشارة 5GHz بمجرد خروجي من الصالة؟",
+    "output": "هذا يعود لقوانين الفيزياء الراديوية. الترددات المنخفضة مثل 2.4GHz تتميز بموجات أطول، مما يسمح لها باختراق الجدران والأبواب الصلبة بسهولة، لكنها أبطأ. أما تردد 5GHz فيتميز بموجات قصيرة جداً تحمل بيانات ضخمة بسرعات هائلة، لكن هذه الموجات القصيرة تُمتص وتتشتت بسرعة عند اصطدامها بأي عائق مادي. للحصول على 5GHz في غرفتك، ستحتاج إلى مقوي إشارة (Mesh) أو كابل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon routeur a une fonction 'Filtrage MAC'. Est-ce suffisant pour empêcher les voisins de pirater mon Wi-Fi ?",
+    "output": "Absolument pas ! Le filtrage d'adresses MAC est une sécurité très faible aujourd'hui. Une adresse MAC est simplement l'identifiant matériel d'un appareil, et elle est transmise en clair dans les airs. Un pirate débutant peut utiliser un logiciel gratuit pour 'écouter' votre réseau, copier l'adresse MAC autorisée de votre téléphone, et l'usurper (MAC spoofing) pour se connecter. Utilisez toujours un mot de passe WPA2 ou WPA3 robuste à la place.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Will changing my DNS server to Google (8.8.8.8) or Cloudflare (1.1.1.1) increase my actual download speed?",
+    "output": "No, it won't increase your raw download speed. A DNS server is like a phone book; it simply translates a domain name (like youtube.com) into an IP address so your browser knows where to go. A faster DNS server will make web pages *start* loading a few milliseconds faster because the 'lookup' phase is quicker, but once the download begins, your speed is strictly determined by the internet plan you pay for.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بتوصيل جهاز (Powerline) في مشترك كهربائي (وصلة) به عدة أجهزة، والسرعة سيئة جداً. ما المشكلة؟",
+    "output": "أجهزة الـ Powerline تعتمد على إرسال إشارات البيانات عبر أسلاك الكهرباء النحاسية في الحائط. عند توصيل الجهاز في 'مشترك كهربائي' (Power Strip)، خاصة تلك التي تحتوي على حماية من اندفاع التيار (Surge Protectors)، تقوم فلاتر الحماية داخل المشترك باعتبار إشارات الإنترنت هذه عبارة عن 'تشويش كهربائي' وتقوم بتدميرها أو إضعافها بشدة. يجب دائماً توصيل جهاز الـ Powerline مباشرة في مقبس الجدار لتجنب هذه الفلاتر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre une adresse IP statique et une adresse IP dynamique ?",
+    "output": "Une adresse IP dynamique est temporaire ; votre Fournisseur d'Accès Internet (FAI) vous en prête une différente à chaque fois que vous redémarrez votre box, ce qui est parfait pour un usage normal. Une adresse IP statique, en revanche, ne change jamais. Elle est indispensable si vous hébergez un serveur web à la maison, des caméras de sécurité professionnelles, ou si vous devez configurer un accès VPN d'entreprise très strict.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I bought a new Smart Bulb, but the app says it only supports 2.4GHz Wi-Fi and won't connect to my modern router.",
+    "output": "Most smart home devices (IoT) use 2.4GHz Wi-Fi because its chips are cheaper and the signal penetrates walls better, reaching all corners of your house. If your modern router uses a single name for both bands (Smart Connect), the bulb gets confused. To fix this, temporarily disable the 5GHz band in your router settings, connect the smart bulb to the 2.4GHz network, and then turn the 5GHz band back on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل صحيح أن المطر والرياح الشديدة تؤثر على سرعة الإنترنت عبر الألياف البصرية (الفايبر)؟",
+    "output": "لا، هذا غير صحيح إطلاقاً للألياف البصرية! كابلات الفايبر تنقل البيانات عبر نبضات ضوئية داخل زجاج محمي تماماً، ولا تتأثر بالرطوبة، أو المياه، أو التداخل الكهرومغناطيسي (مثل البرق). إذا لاحظت بطئاً أثناء المطر، فالسبب غالباً هو انقطاع الكهرباء عن بعض مقسمات الشركة، أو ببساطة أن الجميع جالسون في منازلهم بسبب الطقس ويستخدمون الإنترنت بكثافة في نفس الوقت مما يسبب ضغطاً على الشبكة المزودة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une boucle réseau (Network Loop) et pourquoi cela fait-il planter tout mon bureau ?",
+    "output": "Une boucle réseau se produit lorsque vous branchez par erreur les deux extrémités d'un même câble Ethernet dans le même Switch, ou que vous connectez deux Switches entre eux avec deux câbles au lieu d'un. Cela crée une tempête de diffusion (Broadcast Storm) : les paquets de données tournent en rond à l'infini et se multiplient, saturant totalement la mémoire des équipements jusqu'à ce que tout le réseau s'effondre. Débranchez le câble en trop pour résoudre le problème.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between megabits per second (Mbps) and megabytes per second (MB/s)? My ISP says 1000 Mbps but Steam only downloads at 125 MB/s.",
+    "output": "This is a classic point of confusion due to capitalization! Internet speeds are measured in MegaBITS (Mbps, lowercase 'b'), while file sizes and download speeds on PCs are measured in MegaBYTES (MB/s, uppercase 'B'). There are 8 bits in 1 Byte. So, if you divide your 1000 Mbps connection by 8, you get exactly 125 MB/s. Your internet is working perfectly; Steam is just displaying the speed in a different unit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أواجه رسالة خطأ (IP Address Conflict) على حاسوبي، ولا أستطيع تصفح الإنترنت. ماذا يعني هذا؟",
+    "output": "هذا الخطأ يعني أن هناك جهازين مختلفين على نفس الشبكة (مثلاً حاسوبك وهاتف ذكي آخر) يحاولان استخدام نفس عنوان الـ IP المحلي في نفس الوقت، مما يربك الراوتر ولا يعرف لمن يرسل البيانات. يحدث هذا غالباً إذا قمت بتعيين عنوان IP يدوي (Static IP) لجهازك وكان الراوتر قد أعطى هذا العنوان لجهاز آخر. لحل المشكلة، أعد تشغيل الراوتر، أو اضبط حاسوبك على الحصول على عنوان IP تلقائياً (DHCP).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon fournisseur d'accès internet peut-il voir les sites que je visite si j'utilise un VPN ?",
+    "output": "Non ! C'est le but principal d'un VPN (Réseau Privé Virtuel). Lorsque le VPN est activé, il crée un tunnel chiffré entre votre appareil et le serveur VPN. Votre fournisseur d'accès internet (FAI) peut seulement voir que vous êtes connecté à l'adresse IP d'un serveur VPN et la quantité de données échangées, mais il lui est mathématiquement impossible de déchiffrer ces données pour savoir quels sites vous visitez ou ce que vous téléchargez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my PC's Ethernet port have two little lights, one orange and one green, and what do they mean?",
+    "output": "Those are diagnostic LED indicators! The solid green light usually indicates a successful physical 'Link' has been established with the router or switch (if it's off, your cable is unplugged or broken). The orange (or sometimes yellow) light is the 'Activity' indicator; it flashes rapidly whenever data is actively being sent or received. Sometimes, the colors also indicate the connection speed (e.g., green for Gigabit, orange for 100 Mbps).",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استبدال المودم الذي أعطتني إياه شركة الاتصالات براوتر آخر أشتريه من السوق بحرية؟",
+    "output": "الأمر يعتمد على نوع اتصالك. لا يمكنك إلغاء جهاز الشركة بالكامل إذا كان يحتوي على 'مودم' أو وحدة طرفية بصرية (ONT) تقوم بفك تشفير الإشارة القادمة من الشارع. لكن، يمكنك بكل تأكيد شراء راوتر احترافي من السوق، وربطه بمودم الشركة عبر كابل، ثم الدخول لإعدادات مودم الشركة وتحويله إلى وضع 'الجسر' (Bridge Mode). هذا يلغي وظيفة الواي فاي في جهاز الشركة ويجعل الراوتر الجديد هو المدير الوحيد للشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi dois-je vider le cache et les cookies de mon navigateur quand un site web bug ?",
+    "output": "Le cache enregistre des images et des scripts sur votre disque dur pour charger les sites plus vite lors de vos prochaines visites. Les cookies sauvegardent vos préférences. Si le site web fait une mise à jour majeure de son code, votre navigateur peut essayer de charger les vieux fichiers depuis son cache, ce qui crée un conflit et casse l'affichage. Vider le cache force le navigateur à télécharger la toute nouvelle version du site, réparant ainsi le bug.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My Wi-Fi router has 'Beamforming' technology. What is it, and is it a gimmick?",
+    "output": "Beamforming is not a gimmick; it's a fantastic feature introduced with Wi-Fi 5 and improved in Wi-Fi 6. Older routers broadcasted signals evenly in all directions, wasting energy. A router with Beamforming uses multiple antennas to calculate exactly where your phone or laptop is physically located in the room. It then electronically focuses the Wi-Fi signal specifically in your direction, resulting in a stronger, more stable connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ (Ping) ولماذا هو أهم من سرعة التنزيل عند اللعب عبر الإنترنت؟",
+    "output": "الـ Ping (أو زمن الاستجابة) هو الوقت الذي تستغرقه إشارة بيانات صغيرة جداً للذهاب من جهازك إلى خادم اللعبة والعودة إليك، ويُقاس بالميللي ثانية (ms). الألعاب عبر الإنترنت لا تحتاج لسرعات تنزيل ضخمة (جيجابايت)، بل تحتاج لتحديث إحداثيات اللاعبين بشكل فوري ومستمر. إذا كان لديك إنترنت بسرعة 1000 ميجا لكن الـ Ping 150ms، ستشهد تقطيعاً وتأخراً في إطلاق النار (Lag). بينما سرعة 20 ميجا بـ Ping 10ms ستمنحك تجربة لعب خالية من العيوب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je couper un câble Ethernet trop long et le recoller avec du ruban adhésif pour le raccourcir ?",
+    "output": "Surtout pas ! Un câble Ethernet n'est pas un simple fil électrique. À l'intérieur, il y a 8 petits fils de cuivre torsadés par paires de manière très précise. Ces torsades servent à annuler les interférences électromagnétiques. Si vous le coupez et le raccordez avec du ruban adhésif ou des dominos électriques, vous détruisez ces torsades. Le câble perdra toute son isolation contre le bruit, ce qui fera chuter votre vitesse et causera des coupures constantes. Utilisez plutôt une pince à sertir et une nouvelle fiche RJ45.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can a bad power supply unit (PSU) in my PC cause my internet connection to drop?",
+    "output": "Indirectly, yes! If your PSU is failing or barely providing enough wattage for your system, power delivery becomes unstable. The motherboard's integrated network interface card (NIC) or a PCIe Wi-Fi card requires a very steady voltage. If the power drops momentarily under heavy load (like while gaming), the network chip might reset or drop its connection entirely to protect itself, causing bizarre, intermittent internet dropouts.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بتفعيل شبكة الضيوف (Guest Network)، فهل ستؤثر على سرعة الإنترنت الخاصة بي؟",
+    "output": "تفعيل شبكة الضيوف بحد ذاته لا يبطئ الإنترنت. ولكن، الضيوف المتصلون بهذه الشبكة يتشاركون معك في نفس سعة الإنترنت الإجمالية التي توفرها لك شركة الاتصالات. إذا قام أحد الضيوف بتحميل فيلم أو تحديث ضخم، فسيسحب معظم السرعة المتاحة. لحسن الحظ، معظم أجهزة الراوتر الحديثة تتيح لك إمكانية تحديد 'سرعة قصوى' (Bandwidth Control) لشبكة الضيوف، بحيث تعطي ضيوفك سرعة كافية للتصفح، وتحتفظ بالسرعة الكاملة لشبكتك الأساسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm setting up a 'Private 5G' network for my warehouse in 2026. Do I need a licensed frequency?",
+    "output": "In 2026, you can use **Shared Spectrum** (like CBRS in the US or similar local bands) which doesn't require a traditional expensive license. You can deploy a 'Plug-and-Play' Private 5G core that gives you total control over your robot's latency and security, completely independent of public carrier towers. This ensures 99.999% uptime for your automated systems.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Meta-Surface' وكيف يحسن إشارة الجيل الخامس في منزلي؟",
+    "output": "الـ **Meta-Surface** هي ملصقات ذكية رقيقة جداً توضع على الجدران أو النوافذ في 2026. وظيفتها ليست تقوية الإشارة بل 'توجيهها'. هي تعمل كمرآة ذكية تعكس موجات الـ 5G و 6G نحو الزوايا الميتة في الغرف دون استهلاك كهرباء. هي الحل الأمثل للمنازل التي تعاني من حجب الجدران الخرسانية للإشارة العالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le protocole 'MATTER 2.0' pour mon électroménager connecté ?",
+    "output": "En 2026, **Matter 2.0** a étendu son support aux caméras de sécurité et aux gros appareils (réfrigérateurs, machines à laver). Sa grande force est le 'Local Bind' : votre interrupteur peut commander votre ampoule même si votre Box internet est en panne. Tout passe par un réseau maillé (Mesh) ultra-sécurisé et instantané qui ne dépend plus du Cloud.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my 2026 smartphone show a 'Network Slice Active' icon while I'm at the stadium?",
+    "output": "You are likely on a **Guaranteed Performance Slice**. In 2026, crowded venues offer premium 'Slices' that you can toggle for a small fee. This carves out a dedicated virtual lane on the 5G tower just for you, ensuring you can upload 4K video or live stream even when 50,000 other people are using their phones in the same spot.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حماية أجهزة الـ 'IoT' من هجمات البوتنت (Botnet) في 2026؟",
+    "output": "أفضل طريقة هي تفعيل ميزة **MUD (Manufacturer Usage Description)** في راوتر 2026 الخاص بك. هذه التقنية تجعل الراوتر يسمح للجهاز (مثل الثلاجة الذكية) بالاتصال فقط بالمواقع التي حددها المصنع. إذا حاول 'هكر' استخدام الثلاجة للهجوم على موقع آخر، سيقوم الراوتر بحظر الاتصال فوراً لأنه 'غير معتاد'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon PC professionnel utilise-t-il une 'eSIM' au lieu du Wi-Fi de l'hôtel ?",
+    "output": "C'est pour la sécurité **Zero Trust**. En 2026, les entreprises préfèrent que vous utilisiez la 5G/6G native via eSIM car la connexion est cryptée de bout en bout par l'opérateur. Les Wi-Fi d'hôtels sont souvent des nids à piratage. Avec l'eSIM, votre PC est directement sur le réseau privé de l'entreprise, sans passer par un VPN souvent lent et instable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Semantic Communication' in 6G research for 2026?",
+    "output": "It is a shift from sending 'bits' to sending 'meaning.' Instead of sending a high-resolution image of a cat (millions of bits), a 6G semantic network identifies the 'meaning' and sends a description that your phone's local AI reconstructs perfectly. This allows for near-instant communication using 1000x less bandwidth than traditional methods.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'XGS-PON' يستهلك كهرباء أكثر من الـ ADSL القديم؟",
+    "output": "العكس هو الصحيح. تقنية **XGS-PON** (الألياف البصرية بسرعة 10 جيجا) أكثر كفاءة في استهلاك الطاقة بنسبة تصل لـ 60% لكل ميجابت يتم نقله مقارنة بالنحاس. وبما أن الألياف لا تتأثر بالحرارة أو المسافة، فإنها لا تحتاج لمبردات طاقة ضخمة في الكبائن، مما يجعلها صديقة للبيئة وأكثر استقراراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon routeur 2026 affiche une erreur 'PQC Signature Mismatch'. C'est quoi ?",
+    "output": "Cela signifie que la mise à jour firmware que vous essayez d'installer n'a pas passé le test de **Cryptographie Post-Quantique**. En 2026, les signatures numériques sont protégées contre les futurs ordinateurs quantiques. Si la signature ne correspond pas, le routeur bloque l'installation pour éviter qu'un logiciel malveillant sophistiqué ne prenne le contrôle de votre réseau.",
+    "lang": "fr"
+  }
+]

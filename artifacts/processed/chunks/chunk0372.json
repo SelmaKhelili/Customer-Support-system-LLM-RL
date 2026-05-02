@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'PoE' (Power over Ethernet)?",
+    "output": "PoE allows you to send electricity through an Ethernet cable. In 2026, this is how professional security cameras and Wi-Fi access points are powered. You don't need a power outlet near the ceiling; just one thin data cable does everything. It's clean, efficient logistics for modern homes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام 'البلوتوث' لنقل ملفات بحجم 10 جيجا؟",
+    "output": "يمكنك ذلك، لكنك ستنهي العملية في عام 2027! البلوتوث مصمم للطاقة المنخفضة والبيانات الصغيرة (سماعات، ساعات ذكية). للملفات الكبيرة في 2026، استخدم **Wi-Fi Direct** أو ببساطة فلاش ميموري USB-C. لا تستخدم ملعقة لحفر بئر، استخدم الأداة اللوجستية الصحيحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon adresse IP change-t-elle tout le temps ?",
+    "output": "C'est ce qu'on appelle une 'IP Dynamique'. Votre opérateur la change régulièrement pour optimiser la gestion de son parc d'adresses. En 2026, si vous voulez une IP qui ne bouge jamais (IP Fixe), vous devez souvent payer un supplément ou souscrire à une offre professionnelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3' security and should I switch to it?",
+    "output": "WPA3 is the latest Wi-Fi encryption. It makes it nearly impossible for hackers to crack your password using 'brute force' (guessing). In 2026, if your router and devices support it, switch immediately. It’s like upgrading from a wooden door lock to a biometric security system.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'MAC Address' ولماذا يحذر البعض من مشاركته؟",
+    "output": "هو 'رقم الهيكل' لجهازك؛ هوية فيزيائية لا تتغير. في 2026، إذا عرف شخص ما الـ MAC الخاص بك، يمكنه نظرياً 'تزويره' ليدخل لشبكتك أو يتتبع تحركاتك بين شبكات الواي فاي العامة. هو ليس سرياً للغاية، لكن من الأفضل عدم نشره للعلن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'CDN' (Content Delivery Network) ?",
+    "output": "C'est un réseau de serveurs qui stockent des copies de sites web populaires. Quand vous regardez une vidéo Netflix à Alger en 2026, vous ne la téléchargez pas depuis les USA, mais depuis un serveur CDN situé beaucoup plus près. Cela réduit le temps de chargement et soulage les câbles sous-marins.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'UPnP' and why is it a security risk in 2026?",
+    "output": "UPnP (Universal Plug and Play) allows devices to automatically open ports on your router. It's convenient for gaming, but dangerous because a virus can also use it to open a 'backdoor' to your network. Security experts in 2026 recommend turning it off and opening ports manually.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني ويندوز 'نسيان الشبكة' (Forget Network) لحل المشاكل؟",
+    "output": "لأن حاسوبك يخزن إعدادات قديمة أو 'باسوورد' سابق. أحياناً يمسك الحاسوب ببيانات خاطئة ويحاول الاتصال بها مراراً. 'نسيان الشبكة' في 2026 هو بمثابة 'مسح الذاكرة' والبدء من جديد بصفحة بيضاء، وهو يحل 80% من مشاكل الاتصال الغامضة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le débit diminue-t-il quand on s'éloigne du routeur ?",
+    "output": "Le signal Wi-Fi est une onde qui perd de l'énergie en traversant l'air et les obstacles. En 2026, les fréquences plus hautes (5GHz et 6GHz) transportent plus de données mais s'affaiblissent beaucoup plus vite que la vieille 2.4GHz. C'est le compromis éternel entre vitesse et distance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Network Congestion' in simple terms?",
+    "output": "Imagine a 5-lane highway where suddenly 1,000 cars try to enter at once. Traffic slows to a crawl. In 2026, if everyone in your apartment building is watching 4K movies at 8 PM, the neighborhood's local 'hub' gets congested. Speed drops not because your line is bad, but because the road is full.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Airtime Fairness' في إعدادات الراوتر؟",
+    "output": "تمنع هذه الميزة الأجهزة القديمة والبطيئة من 'احتلال' وقت الراوتر. بدونها، الراوتر ينتظر الجهاز البطيء حتى ينهي تحميل بياناته، مما يبطئ الأجهزة السريعة. في 2026، تفعيلها يضمن أن هاتفك الجديد لن يعاني بسبب وجود هاتف قديم جداً في نفس الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Ligne de Vue' (Line of Sight) en Wi-Fi ?",
+    "output": "C'est le chemin direct et dégagé entre le routeur et votre appareil. En 2026, pour les ondes très rapides (6GHz), le moindre obstacle (un mur, un humain, un aquarium) bloque le signal. Si vous voyez votre routeur, vous avez le meilleur débit possible. Sinon, vous perdez de la puissance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Mesh Wi-Fi' vs a 'Range Extender'?",
+    "output": "A Range Extender is like a person shouting what they heard—it's slow and loses half the speed. **Mesh Wi-Fi** is like a team of people talking through high-quality radios; they work as one single network. In 2026, Mesh is the only way to have 100% speed in a large multi-story house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل وضع 'كلمة سر' طويلة جداً يحمي المودم فعلاً؟",
+    "output": "نعم، ولكن الأهم هو نوع التشفير. باسوورد من 20 حرفاً مع تشفير WPA القديم يمكن اختراقه. باسوورد من 10 أحرف مع تشفير **WPA3** في عام 2026 هو أكثر أماناً بآلاف المرات. السر ليس فقط في طول المفتاح، بل في قوة القفل نفسه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les jeux en ligne téléchargent-ils des 'Shaders' au démarrage ?",
+    "output": "Pour éviter le lag graphique pendant que vous jouez. En 2026, les jeux pré-calculent comment la lumière doit rebondir sur les objets pour que votre carte graphique n'ait pas à le faire en plein combat. C'est une préparation logistique interne pour garantir la fluidité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SFP+' and how does it differ from standard SFP?",
+    "output": "Standard SFP is limited to 1 Gbps. **SFP+** can handle **10 Gbps**. In 2026, as home internet speeds in Algeria start approaching the 1 Gbps limit, SFP+ is becoming the new standard for high-end home networking and connecting storage servers (NAS).",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينقطع الاتصال عندما أقوم بـ 'تحميل' ملف كبير جداً؟",
+    "output": "هذا يعني أن التحميل يستهلك كل 'باندويث' الرفع (Upload) أو التحميل، مما لا يترك مساحة لطلبات 'تأكيد وصول البيانات'. في 2026، المودم يختنق لأنه لا يجد مكاناً لإرسال 'نعم، لقد استلمت هذا الجزء'. الحل هو تحديد سرعة التحميل لترك مساحة للتنفس.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'VLAN' (Virtual LAN) ?",
+    "output": "C'est une façon de découper virtuellement votre réseau en plusieurs morceaux. En 2026, vous pouvez avoir un VLAN pour vos caméras (isolé), un pour vos invités, et un pour votre travail. Si un hacker pirate votre caméra, il ne pourra pas accéder à votre ordinateur de travail. C'est du cloisonnement logistique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MU-MIMO' and why do modern routers have so many antennas?",
+    "output": "MU-MIMO stands for Multi-User, Multiple Input, Multiple Output. It allows the router to talk to multiple devices **at the same time** instead of taking turns. In 2026, those 4 or 8 antennas are like having multiple waiters in a restaurant serving different tables simultaneously.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'Port Forwarding' ولماذا يحتاجها الـ Gamers؟",
+    "output": "تخيل الراوتر كعمارة سكنية. الإنترنت ترسل طرداً للعمارة، لكنها لا تعرف في أي شقة تسكن أنت. **Port Forwarding** يخبر الراوتر: 'أي بيانات قادمة للمنفذ رقم 3074 أرسلها مباشرة لجهاز البلايستيشن'. هي ضرورية لتفادي مشاكل الـ NAT في 2026.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le Wi-Fi 6E utilise-t-il la bande 6GHz ?",
+    "output": "Parce que les bandes 2.4 et 5GHz sont saturées par les voisins, les bébés-phones et les micro-ondes. La bande 6GHz en 2026 est comme une nouvelle autoroute géante et vide. Elle permet des vitesses incroyables sans aucune interférence. C'est l'eldorado du sans-fil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' and how is it different from 'Ping'?",
+    "output": "Ping is the delay. Jitter is the *consistency* of that delay. If your ping is always 50ms, that's fine. If it's 50ms, then 200ms, then 30ms, that's high jitter. In 2026, high jitter makes audio calls sound like 'robots' because the data packets arrive out of order.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حماية 'المودم' من الصواعق الكهربائية في الشتاء؟",
+    "output": "أفضل حماية في 2026 هي استخدام **Surge Protector** (منظم جهد). الصاعقة التي تضرب أسلاك الهاتف أو الكهرباء في الشارع قد تنتقل للمودم وتحرقه فوراً. أيضاً، فصل كابل الهاتف/الألياف وكابل الكهرباء أثناء العواصف الشديدة هو الحل الأكثر أماناً ومجانية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Bail DHCP' (Lease Time) ?",
+    "output": "C'est la durée pendant laquelle votre routeur vous 'prête' une adresse IP locale. En 2026, si vous voyez votre Wi-Fi se déconnecter brièvement toutes les 24h, c'est peut-être votre bail qui expire et se renouvelle. C'est une gestion logistique automatique des adresses.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Preamble Puncturing'?",
+    "output": "In older Wi-Fi, if a small part of a channel was blocked by interference, the whole channel was unusable. In 2026, Preamble Puncturing allows the router to 'cut out' the noisy part and use the rest of the channel anyway. It's like driving around a single pothole instead of closing the whole road.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب أن أترك 'مفتاح الأمان' الافتراضي المكتوب خلف المودم؟",
+    "output": "لأن الهاكرز في 2026 يملكون قواعد بيانات لمفاتيح المصنع بناءً على نوع المودم. ترك الباسوورد الافتراضي (مثل `Admin123` أو الأرقام التسلسلية) هو بمثابة ترك مفتاح بيتك تحت السجادة الأمامية. غيره فوراً لشيء خاص بك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les sites web nous demandent-ils d'accepter les 'Cookies' ?",
+    "output": "Pour se souvenir de vos préférences et de votre panier. Mais en 2026, c'est surtout pour le 'tracking' publicitaire. Accepter tous les cookies, c'est comme laisser un petit espion vous suivre de magasin en magasin pour noter tout ce que vous regardez. Soyez sélectifs !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' in 2026 Cloud Gaming?",
+    "output": "Cloud gaming (like GeForce Now or Xbox Cloud) streams the game to you. The biggest logistical hurdle is latency. If you press 'Jump', that signal goes to a server, the server moves the character, and sends the video back. In 2026, you need Fiber to make this feel like a real console.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني لمبة 'DSL' أو 'PON' عندما تومض باستمرار؟",
+    "output": "تعني أن المودم يحاول 'التفاوض' مع السنترال لكنه لا يستطيع تثبيت الاتصال. في 2026، هذا غالباً بسبب خلل في الإعدادات البرمجية أو وجود 'قطع' جزئي في الكابل يمنع مرور الإشارة بشكل كامل. إذا استمر الوميض لأكثر من 5 دقائق، فاتصل بالدعم الفني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Proxy' par rapport à un 'VPN' ?",
+    "output": "Un Proxy change votre IP uniquement pour une application précise (comme votre navigateur). Un VPN crée un tunnel sécurisé pour TOUT votre appareil. En 2026, le proxy est une solution légère, mais seul le VPN offre une sécurité logistique complète et un cryptage réel.",
+    "lang": "fr"
+  }
+]

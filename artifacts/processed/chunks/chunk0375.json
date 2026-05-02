@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi la 'Latence de propagation' ?",
+    "output": "C'est le temps que met la lumière pour parcourir la fibre optique. Même si c'est presque instantané, la lumière met environ 5 millisecondes pour faire 1000 km. En 2026, c'est la limite physique qui empêche d'avoir un ping de 0ms vers un serveur à l'autre bout du monde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dark Fiber'?",
+    "output": "Dark fiber refers to optical cables that have been laid underground but are not yet 'lit' with lasers. In 2026, many cities have kilometers of dark fiber ready for the future. It’s like having an empty highway waiting for cars to be allowed on it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف أن شخصاً ما 'يسرق' الواي فاي الخاص بي؟",
+    "output": "ادخل لصفحة الراوتر وابحث عن 'Client List'. إذا وجدت أجهزة لا تعرفها (مثل هاتف ليس في منزلك)، فهناك متسلل. في 2026، الحل ليس فقط تغيير الباسوورد، بل تفعيل تشفير **WPA3** وإخفاء اسم الشبكة (SSID) إذا لزم الأمر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles fibre sont-ils souvent jaunes ?",
+    "output": "C'est un code couleur industriel. Le jaune indique généralement une fibre 'Monomode' (Singlemode), utilisée pour les longues distances. L'orange est pour la 'Multimode' (courtes distances). En 2026, le câble jaune qui arrive chez vous est conçu pour transporter le signal sur des kilomètres sans aucune perte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MTU' and should I change it?",
+    "output": "MTU (Maximum Transmission Unit) is the size of the largest 'packet' your network can send. Standard is 1500. In 2026, unless you are an expert fixing a very specific lag issue, **don't touch it**. Changing it blindly can cause websites to stop loading entirely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ 'Bit' والـ 'Byte' في سرعة الإنترنت؟",
+    "output": "الخدعة التسويقية الكبرى! شركات الإنترنت تبيعك بالـ **Bit** (صغير)، لكن التحميل يظهر لك بالـ **Byte** (كبير). الـ Byte الواحد فيه 8 Bits. فإذا كانت سرعتك 100 'ميغا'، فأنت تحمل فعلياً بـ 12.5 'ميغا' في الثانية. دائماً اقسم سرعة الشركة على 8 لتعرف الحقيقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'VPN' de niveau routeur ?",
+    "output": "C'est quand vous installez le VPN directement dans votre box internet. En 2026, cela signifie que TOUS vos appareils (télé, console, frigo) sont protégés et localisés ailleurs sans installer d'application sur chacun. C'est la protection logistique globale pour toute la famille.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Day' in 2026 cybersecurity?",
+    "output": "A Zero-Day is a security hole that was just discovered, and the software creator has had 'zero days' to fix it. In 2026, these are the most dangerous threats because no antivirus can block them yet. Keeping your devices updated is your only logistical defense.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني 'الرقابة الأبوية' (Parental Control) في الراوتر؟",
+    "output": "هي لوحة تحكم تسمح لك بتحديد وقت الإنترنت لأطفالك أو حجب مواقع معينة. في 2026، يمكنك حتى برمجة الراوتر ليقطع الإنترنت عن بلايستيشن الابن الساعة 10 ليلاً تلقائياً. هي أداة تربوية لوجستية بامتياز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le Wi-Fi 7 est-il appelé '802.11be' ?",
+    "output": "C'est son nom technique officiel donné par l'IEEE. Chaque génération a son code (n, ac, ax, be). En 2026, 'be' signifie que le routeur peut utiliser trois bandes de fréquence en même temps pour atteindre des vitesses qui dépassent les câbles classiques. C'est le futur du sans-fil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and how do I test it?",
+    "output": "Bufferbloat is when your router's 'buffer' gets full, causing huge lag spikes. In 2026, you test it by running a speed test while someone else is watching YouTube. If your ping jumps from 20ms to 200ms, you have bufferbloat. High-end routers with 'Smart Queue Management' fix this easily.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل 'إطفاء' المودم ليلاً يطيل عمره؟",
+    "output": "نظرياً، نعم لتقليل الحرارة. لكن عملياً، المودمات مصممة لتعمل 24/7. في 2026، كثرة الإطفاء والتشغيل تسبب 'صدمات كهربائية' صغيرة للمكونات. الأفضل هو تركه يعمل، إلا إذا كنت ستغيب عن البيت لأسبوع؛ عندها افصله لحمايته من الصواعق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Proxy' ?",
+    "output": "Un proxy est un intermédiaire. Vous demandez au proxy, et le proxy demande au site pour vous. En 2026, c'est moins sécurisé qu'un VPN mais c'est très utile pour contourner des blocages simples ou pour accélérer l'accès à certains contenus en entreprise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Network Neutrality' in 2026?",
+    "output": "It's the principle that ISPs must treat all data equally. They shouldn't make Netflix slow just because Disney+ paid them more money. In 2026, it’s a huge logistical and legal debate about keeping the internet a fair and open highway for everyone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني 'تغيير القناة' (Channel) في إعدادات الواي فاي؟",
+    "output": "لأن الواي فاي مثل الراديو. إذا كان جيرانك كلهم على القناة 6، سيحدث تداخل. في 2026، الراوترات الذكية تختار القناة تلقائياً، لكن أحياناً التدخل اليدوي لاختيار قناة فارغة (مثل 1 أو 11) يسرع الإنترنت بشكل مذهل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les fichiers 'Zip' sont-ils moins utiles qu'avant ?",
+    "output": "Parce qu'avec la fibre en 2026, gagner 2 Mo sur un fichier de 100 Mo n'a plus d'importance. De plus, la plupart des formats modernes (MP4, JPG) sont déjà compressés à leur maximum. On utilise encore le Zip surtout pour regrouper plusieurs fichiers en un seul, pas pour gagner du temps de téléchargement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Anycast' routing?",
+    "output": "Anycast is a routing trick where multiple servers share the same IP. When you send a request, it goes to the server physically closest to you. In 2026, this is why global sites like Facebook load instantly—you're actually talking to a server just a few kilometers away.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping' وما هي القيمة 'الممتازة'؟",
+    "output": "البينغ هو سرعة رد فعل الإنترنت. في 2026، إذا كنت تلعب أونلاين: تحت **20ms** أنت ملك، بين **20-60ms** أنت في وضع جيد، فوق **100ms** ستبدأ بالشعور باللاغ. البينغ المنخفض أهم من السرعة العالية في الألعاب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Convergence numérique' ?",
+    "output": "C'est quand votre téléphone, votre télé, votre montre et votre voiture utilisent tous la même connexion et les mêmes services. En 2026, la logistique de vos données est partout ; vous commencez un film sur votre frigo intelligent et vous le finissez sur votre tablette. Tout est lié.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Port Forwarding' and why do I need it for a Minecraft server?",
+    "output": "Your router is like a guard. By default, it blocks outsiders from entering your PC. Port Forwarding tells the guard: 'If someone asks for port 25565, let them in to my PC'. In 2026, it’s essential if you want your friends to join a game you are hosting at home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب أن أعطي 'الباسوورد' الخاص بي لأي شخص؟",
+    "output": "لأن من يملك الباسوورد يملك الوصول لكل أجهزتك. في 2026، يمكن لشخص تقني متصل بشبكتك أن يرى المواقع التي تزورها أو حتى يخترق كاميرات المراقبة. إذا كنت كريماً، فعل 'شبكة الضيوف' (Guest Network) وأعطهم باسوورد مؤقتاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi est-il plus lent le soir à 20h ?",
+    "output": "C'est l''heure de pointe' numérique. Tout le quartier se connecte pour regarder des films en 4K. Même avec la fibre, le 'hub' local peut saturer. En 2026, c'est un problème de logistique de quartier : trop de voitures sur la même route au même moment.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Ethernet over Power' (Powerline Adapters)?",
+    "output": "It’s a device that sends internet through your home's electrical wiring. In 2026, it’s a great way to get internet to a room where Wi-Fi can't reach and you can't drill holes for cables. It turns your electric sockets into data ports. Magic, right?",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'VLAN' ولماذا تستخدمه الشركات؟",
+    "output": "الـ **VLAN** يقسم الشبكة الواحدة لعدة شبكات وهمية. مثلاً: شبكة للموظفين، شبكة للكاميرات، وشبكة للزوار. في 2026، هذا يمنع الزائر من الوصول لملفات الشركة السرية حتى لو كان متصلاً بنفس الكابل. قمة التنظيم اللوجستي والأمني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Firewall' (Pare-feu) ?",
+    "output": "C'est un logiciel ou un boîtier qui filtre tout ce qui entre et sort de votre réseau. En 2026, il décide qui a le droit de passer et qui reste à la porte. C'est la douane de votre ordinateur. Sans lui, n'importe quel robot pirate pourrait entrer chez vous en une seconde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Multi-Link Operation' (MLO)?",
+    "output": "MLO allows your phone to connect to 2.4GHz, 5GHz, and 6GHz **all at the same time**. In 2026, if one frequency gets blocked by a wall, the data instantly switches to the other without dropping the connection. It’s like driving on three highways simultaneously for zero lag.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المودم 'إعادة ضبط' (Restart) عندما يثقل؟",
+    "output": "المودم فيه ذاكرة (RAM) صغيرة. مع الوقت في 2026، تمتلئ هذه الذاكرة بأخطاء صغيرة وعمليات عالقة. 'الريستارت' يفرغ الذاكرة تماماً ويبدأ من جديد بصفحة بيضاء. هي الحركة السحرية التي تحل 90% من مشاكل الإنترنت في العالم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles sous-marins sont-ils si importants ?",
+    "output": "Parce qu'ils transportent 99% du trafic internet mondial. En 2026, les satellites ne servent que pour les zones désertiques. Sans ces câbles géants au fond des océans, il n'y aurait pas de connexion entre les continents. C'est la colonne vertébrale logistique de l'humanité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SFP+' and how is it different from 'SFP'?",
+    "output": "SFP handles up to 1 Gbps. **SFP+** is the 2026 upgrade that handles **10 Gbps**. They look identical, but the internal logic is 10 times faster. It’s the difference between a regional road and a massive international expressway.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن للهاكرز اختراق 'الثلاجة الذكية'؟",
+    "output": "نعم، وبكل سهولة إذا لم تكن محمية. في 2026، أي جهاز متصل بالإنترنت هو باب محتمل. الهاكر قد لا يهتم بماذا تأكل، لكنه قد يستخدم ثلاجتك كجزء من 'جيش بوتات' لمهاجمة مواقع عالمية. لا تهمل تحديث برمجيات أجهزتك المنزلية.",
+    "lang": "ar"
+  }
+]

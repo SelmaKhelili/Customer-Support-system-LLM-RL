@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Expliquez l'utilité d'une 'Zone de Confiance' (Trust Zone) dans une architecture Zero Trust.",
+    "output": "Dans une architecture Zero Trust, les zones de confiance ne sont pas basées sur l'emplacement physique (comme le LAN), mais sur des micro-périmètres définis par des politiques. Chaque ressource (application, base de données) est isolée. L'accès d'une zone à une autre nécessite une vérification d'identité et de contexte systématique, garantissant qu'un utilisateur compromis dans une zone ne peut pas accéder automatiquement aux autres.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح الفرق بين الـ 'Standard ACL' والـ 'Extended ACL' من حيث مكان التنسيب (Placement).",
+    "output": "الـ ACL القياسية (Standard) تُوضع عادةً 'أقرب ما يمكن للوجهة' لأنها تفحص عنوان المصدر فقط، ووضعها في البداية قد يمنع حركة مرور مرغوب بها لشبكات أخرى. أما الـ ACL الموسعة (Extended)، فتُوضع 'أقرب ما يمكن للمصدر' لأنها تفحص تفاصيل دقيقة (المصدر، الوجهة، المنفذ)، مما يوفر استهلاك موارد الشبكة عبر إسقاط الحزم غير المرغوب بها فور دخولها للشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'Jumbo Frames' and the risk of misconfiguring them in a heterogeneous network.",
+    "output": "Jumbo Frames are Ethernet frames with more than 1500 bytes of payload (typically up to 9000 bytes). They reduce CPU overhead by decreasing the number of packets to process. The risk of misconfiguration occurs if a switch or host in the path does not support them; packets will be dropped or fragmented, leading to severe performance degradation or 'Path MTU Discovery' issues that can break connections entirely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un 'Container Sidecar' et pourquoi est-il utilisé ?",
+    "output": "Un Sidecar est un conteneur secondaire qui s'exécute dans le même 'Pod' qu'un conteneur applicatif principal. Il est utilisé pour ajouter des fonctionnalités périphériques sans modifier le code de l'application, comme la collecte de logs, la surveillance (monitoring), la gestion de la sécurité (proxy de service mesh) ou la synchronisation de fichiers de configuration.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'Split-Brain' في أنظمة الـ Clustering وكيف يتم حله؟",
+    "output": "يحدث الـ Split-Brain عندما ينقطع الاتصال بين خادمين في 'عنقود' واحد، مما يجعلهما يعتقدان أن كل منهما هو الوحيد النشط، فيحاولان الكتابة على نفس البيانات في نفس الوقت مما يسبب تلفها. يتم حله باستخدام تقنية 'Quorum' (التصويت بالأغلبية) أو 'Fencing' (عزل العضو المتعطل آلياً عبر قطع الكهرباء عنه لضمان وجود قائد واحد فقط).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Traffic Policing' vs 'Traffic Shaping' in Quality of Service (QoS)?",
+    "output": "Policing drops traffic that exceeds a defined rate limit, resulting in a 'jagged' traffic flow and potential retransmissions (ideal for non-critical data). Shaping buffers excess traffic in a queue and delays it to maintain a smooth, steady rate. Shaping is better for preventing packet loss but introduces latency, making it less suitable for real-time voice but better for general data stability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le rôle du protocole 'BGP Community' dans le routage internet.",
+    "output": "Une BGP Community est une étiquette numérique (Tag) ajoutée à un préfixe IP pour regrouper des routes ayant des caractéristiques communes. Les administrateurs utilisent ces tags pour appliquer des politiques de routage complexes, comme demander à un fournisseur de ne pas annoncer une route vers un pays spécifique ou de modifier la priorité locale (Local Preference) de manière groupée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'Ephemeral Port' وفيمَ يُستخدم؟",
+    "output": "المنافذ المؤقتة هي نطاق من أرقام المنافذ (عادةً من 49152 إلى 65535) يخصصها نظام التشغيل تلقائياً لطلبات الاتصال الصادرة من العميل. عندما تفتح موقعاً، يختار متصفحك منفذاً مؤقتاً ليكون 'عنوان العودة' للبيانات القادمة من الخادم؛ وبمجرد إغلاق الاتصال، يتم تحرير هذا المنفذ ليستخدمه برنامج آخر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Forward Error Correction' (FEC) in high-speed optical networking?",
+    "output": "FEC is a technique used to control errors in data transmission over unreliable or noisy communication channels. The sender adds redundant data (error-correcting code) to its messages. This allows the receiver to detect and correct a certain number of errors without needing a retransmission, which is vital for 100G/400G links where signal degradation is high and retransmission latency is unacceptable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une 'Attaque par canal auxiliaire' (Side-channel attack) ?",
+    "output": "C'est une attaque qui ne cible pas directement une faille logicielle, mais qui exploite des informations physiques émises par le matériel pendant le traitement des données. Cela inclut la mesure de la consommation électrique, des émanations électromagnétiques ou même du temps d'exécution (timing attacks) pour déduire des clés de chiffrement ou des données secrètes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A security researcher mentions 'Perfect Forward Secrecy' (PFS). How does it protect past communications if a server's private key is stolen today?",
+    "output": "PFS ensures that a unique session key is generated for every single connection using a temporary (ephemeral) exchange, like Elliptic Curve Diffie-Hellman (ECDHE). Because these session keys are never stored and are not derived from the server's long-term private key, an attacker who steals the private key in the future cannot use it to decrypt recorded traffic from the past.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'Head-of-Line Blocking' (HOL) dans le contexte de HTTP/1.1 par rapport à HTTP/2.",
+    "output": "Dans HTTP/1.1, si une requête dans une connexion TCP est lente ou bloquée, toutes les requêtes suivantes dans la file d'attente doivent attendre qu'elle soit terminée. C'est le blocage HOL. HTTP/2 résout ce problème au niveau applicatif en introduisant le multiplexage, permettant d'envoyer plusieurs requêtes et réponses simultanément sur une seule connexion TCP sans qu'une réponse lente ne bloque les autres.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'Honeytoken' وفيمَ يُستخدم في الكشف عن الاختراقات؟",
+    "output": "الـ Honeytoken هو بيانات وهمية (مثل اسم مستخدم وكلمة مرور غير حقيقية أو ملف يبدو حساساً) تُوضع عمداً في النظام. لا يحتاج أي موظف حقيقي للوصول لهذه البيانات؛ فإذا تم استخدامها أو محاولة فتح الملف، فهذا يعني يقيناً وجود متسلل أو موظف غير مصرح له، مما يسمح لفرق الأمن بالتحرك فوراً بناءً على هذا التنبيه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the difference between 'Inline' and 'Out-of-band' (Tap/SPAN) deployment of an IDS/IPS?",
+    "output": "An Inline deployment places the security device directly in the path of traffic (like a transparent bridge). This allows it to physically block malicious packets (IPS mode) but introduces a potential point of failure. An Out-of-band deployment receives a copy of the traffic via a network tap or SPAN port. It can detect threats (IDS mode) without adding latency or risk of downtime, but it cannot block the initial malicious packet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la fonction d'un 'ASIC' (Application-Specific Integrated Circuit) dans un commutateur haute performance ?",
+    "output": "Un ASIC est une puce électronique conçue pour effectuer une tâche spécifique (comme le routage de paquets) à une vitesse matérielle câblée, plutôt que de s'appuyer sur un processeur (CPU) polyvalent. Cela permet de traiter des millions de paquets par seconde avec une latence quasi nulle, ce qui est indispensable pour les réseaux de centres de données modernes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'BGP Route Hijacking' وكيف يتم تنفيذه؟",
+    "output": "اختطاف BGP يحدث عندما يقوم نظام مستحي (AS) بالإعلان عن مسارات لشبكات لا يملكها فعلياً. إذا كانت هذه الإعلانات 'أكثر تحديداً' (Longest Prefix Match) أو كان لها سمات أفضل، فسيقوم الإنترنت بتوجيه حركة المرور للمهاجم بدلاً من صاحب الشبكة الحقيقي، مما يسمح للمهاجم بالتنصت على البيانات أو تعطيل الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'Gratuitous ARP' and name a situation where it is used.",
+    "output": "A Gratuitous ARP is an ARP packet sent where the source and destination IP are the same, and it is not in response to a request. It is used to update the ARP tables of other devices on the network. A common situation is during an HA (High Availability) failover: when a backup firewall becomes active, it sends a Gratuitous ARP so the switch updates its MAC table to point the IP to the new device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Salage' (Salting) des mots de passe et pourquoi est-ce crucial ?",
+    "output": "Le salage consiste à ajouter une chaîne de caractères aléatoire unique à chaque mot de passe avant de le hacher (hash). C'est crucial car cela garantit que deux utilisateurs ayant le même mot de passe auront des hachages différents. Cela rend les 'Rainbow Tables' (tables de hachage pré-calculées) inutilisables pour les attaquants, les forçant à craquer chaque mot de passe individuellement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو دور الـ 'Virtual Routing and Forwarding' (VRF) في الشبكات الكبيرة؟",
+    "output": "تقنية VRF تسمح بوجود عدة جداول توجيه مستقلة ومنعزلة داخل راوتر فيزيائي واحد. هذا يشبه تقسيم الراوتر إلى عدة 'راوترات افتراضية'. يُستخدم هذا بشكل أساسي في شبكات مزودي الخدمة لعزل حركة مرور العملاء المختلفين عن بعضهم البعض، حتى لو كانوا يستخدمون نفس نطاقات عناوين IP الداخلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Route Leaking' between VRFs and how is it typically achieved?",
+    "output": "Route Leaking is the process of allowing routes to be shared between isolated VRF instances. This is typically achieved using BGP Route Targets (RT). By exporting a route with a specific RT from one VRF and importing that same RT into another, you can allow communication for specific services (like a shared management server) while keeping the rest of the VRFs isolated.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'Micro-segmentation' dans le cadre du SDN.",
+    "output": "La micro-segmentation est une technique de sécurité qui permet de diviser un centre de données en zones de sécurité très granulaires, jusqu'au niveau de la charge de travail individuelle (VM ou conteneur). Contrairement à la segmentation par VLAN, elle permet de définir des règles de pare-feu 'Est-Ouest' qui empêchent un attaquant de se déplacer latéralement entre les serveurs au sein d'un même réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح وظيفة بروتوكول الـ 'LACP' (Link Aggregation Control Protocol).",
+    "output": "هو بروتوكول معيار دولي (802.3ad) يُستخدم لدمج عدة روابط فيزيائية بين جهازين لتظهر كرابط منطقي واحد. يقوم LACP بالتفاوض تلقائياً بين الطرفين للتأكد من سلامة الروابط وتوزيع حمل البيانات عليها، وفي حال تعطل أحد الكوابل، يقوم البروتوكول بإخراجه من المجموعة فوراً دون انقطاع الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'Egress Filtering' and why it's a critical part of a defense-in-depth strategy.",
+    "output": "Egress Filtering is the practice of restricting outbound traffic from an internal network to the internet. It is critical because it can prevent compromised internal systems from communicating with a Command & Control (C2) server or exfiltrating stolen data. By only allowing specific protocols (like HTTPS or DNS), you limit an attacker's ability to use the network for malicious purposes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une 'Attaque par réflexion' dans un déni de service (DDoS) ?",
+    "output": "Dans une attaque par réflexion, l'attaquant envoie des requêtes à des serveurs tiers légitimes (comme des serveurs DNS ou NTP) en usurpant l'adresse IP de la cible. Les serveurs tiers renvoient alors leurs réponses volumineuses vers la cible. Cela masque l'identité de l'attaquant et multiplie souvent la puissance de l'attaque par un facteur d'amplification important.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي ميزة الـ 'BGP Graceful Restart'؟",
+    "output": "هي ميزة تسمح للراوتر بالاستمرار في تمرير بيانات المستخدم (Forwarding) حتى لو تعطل برنامج الـ BGP أو تمت إعادة تشغيله. يقوم الراوتر بإبلاغ جيرانه أنه في حالة إعادة تشغيل ويطلب منهم عدم حذف مساراته من جداولهم لفترة وجيزة، مما يمنع انقطاع الخدمة العالمي أثناء عمليات الصيانة البسيطة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'NIC Offloading' and how does it help server performance?",
+    "output": "NIC Offloading refers to the network card performing certain data processing tasks that the CPU would normally handle, such as calculating checksums or segmenting TCP packets (TSO). By offloading these repetitive, resource-intensive tasks to the specialized hardware on the NIC, the server's CPU is freed up to process application-level tasks, significantly improving overall system efficiency.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez la différence entre 'Docker Swarm' et 'Kubernetes' (K8s).",
+    "output": "Docker Swarm est l'outil d'orchestration natif de Docker, privilégiant la simplicité et une installation rapide pour les petits environnements. Kubernetes est une plateforme d'orchestration beaucoup plus vaste et complexe, conçue par Google, offrant des fonctionnalités avancées comme l'auto-réparation, la mise à l'échelle automatique et une gestion fine des ressources pour les très grands clusters de production.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'Ephemeral Ports' وفيمَ تُستخدم؟",
+    "output": "المنافذ المؤقتة هي أرقام منافذ يتم تخصيصها تلقائياً من قبل نظام التشغيل لطلبات الاتصال الصادرة (مثل متصفح يطلب موقعاً). بمجرد انتهاء الجلسة، يتم تحرير المنفذ. تتراوح هذه المنافذ عادة في النطاق من 49152 إلى 65535، وهي ضرورية لتمييز الردود القادمة من الخادم وتوجيهها للتطبيق الصحيح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe 'Packet Fragmentation' and why it's considered a security risk.",
+    "output": "Packet fragmentation occurs when a packet is too large for the MTU of a network path and is broken into smaller pieces. It is a security risk because attackers can use 'Fragment Overlap' attacks to bypass firewalls or IDS. By sending fragments that overlap in malicious ways, an attacker might trick a security device into seeing a safe packet, while the target OS reassembles it into malicious code.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Spooling' en informatique ?",
+    "output": "Le Spooling (Simultaneous Peripheral Operations On-line) est une technique qui consiste à placer des données dans une zone d'attente temporaire (généralement sur disque) avant qu'elles ne soient traitées par un périphérique plus lent, comme une imprimante. Cela permet au processeur de continuer à exécuter d'autres tâches sans être bloqué par la lenteur du périphérique physique.",
+    "lang": "fr"
+  }
+]

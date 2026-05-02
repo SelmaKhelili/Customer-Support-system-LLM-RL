@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use my mobile hotspot to connect my smart TV?",
+    "output": "Yes, but streaming high-definition video will consume your data very quickly. Ensure you have an unlimited or high-capacity data plan.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو رمز تفعيل باقة 'الابتعاث' للطلاب في الخارج؟",
+    "output": "لتفعيل باقة المبتعثين، أرسل كلمة 'مبتعث' إلى الرقم 900. تمنحك هذه الباقة أسعاراً مخفضة جداً على المكالمات والبيانات الدولية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je avoir deux numéros différents sur la même carte SIM ?",
+    "output": "Généralement non, mais vous pouvez utiliser un téléphone Dual-SIM avec une carte physique et une eSIM pour avoir deux numéros actifs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check the signal strength (dBm) on my Android phone?",
+    "output": "Go to Settings > About Phone > Status > SIM Status. Look for 'Signal Strength' measured in dBm (e.g., -90 dBm).",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إخفاء شبكة الواي فاي الخاصة بي؟",
+    "output": "من إعدادات الراوتر، ابحث عن خيار 'SSID Broadcast' وقم بتعطيله. سيتعين عليك إدخال اسم الشبكة يدوياً في أجهزتك للاتصال بها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How can I set up a port forwarding rule for my security camera?",
+    "output": "Access your router's web interface, navigate to 'Advanced' > 'Port Forwarding', and enter the camera's internal IP and the specific port (e.g., 80 or 554).",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي الخطوات اللازمة لطلب تعويض عن انقطاع الخدمة؟",
+    "output": "يمكنك رفع تذكرة شكوى عبر التطبيق توضح فترة الانقطاع، وسيقوم قسم علاقات العملاء بمراجعة الطلب وإضافة رصيد تعويضي لحسابك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon quartier sera bientôt fibré ?",
+    "output": "Consultez notre 'Carte de déploiement fibre' sur le site web. Les zones en bleu clair sont en cours de travaux et seront actives sous 3 à 6 mois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I want to change the DNS servers on my router to Google DNS.",
+    "output": "In your router settings, go to 'LAN' or 'DHCP Server' and change the Primary DNS to 8.8.8.8 and Secondary DNS to 8.8.4.4.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل ميزة 'الرصيد الاحتياطي'؟",
+    "output": "خدمة الرصيد الاحتياطي تمنحك 5 ريالات إضافية عند وصول رصيدك للصفر. لتفعيلها، أرسل الكود 105 إلى الرقم 900.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser mon forfait mobile pour ma box 4G de secours ?",
+    "output": "Oui, si votre offre inclut une 'deuxième SIM internet', vous pouvez l'insérer dans votre box 4G pour pallier une coupure de fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Bridge Mode' on a modem and when should I use it?",
+    "output": "Bridge Mode turns off the modem's routing functions, allowing you to use your own high-end router to manage the network exclusively.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أواجه مشكلة في ظهور اسم المتصل عند استقبال مكالمات دولية.",
+    "output": "تأكد من حفظ الرقم في جهات الاتصال بالصيغة الدولية الكاملة (مثال: +44...) لضمان تعرف الهاتف على هوية المتصل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer mon téléphone pour qu'il ne se connecte qu'au Wi-Fi 5GHz ?",
+    "output": "Dans les paramètres Wi-Fi avancés, si votre téléphone le permet, choisissez 'Bande de fréquence Wi-Fi' et sélectionnez '5 GHz uniquement'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check if my device supports eSIM without opening the box?",
+    "output": "Check the specifications on the box for 'eSIM support' or a second IMEI number (IMEI2), which usually indicates eSIM capability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني إلغاء فاتورة صدرت بالخطأ؟",
+    "output": "يجب عليك تقديم 'اعتراض على الفاتورة' عبر التطبيق مع شرح السبب. سيتم تعليق المطالبة المالية حتى انتهاء التحقيق الفني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la consommation moyenne de données pour une heure de Netflix en HD ?",
+    "output": "Le streaming en HD consomme environ 3 Go par heure. Assurez-vous d'avoir une offre adaptée ou utilisez le Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How can I check the health status of my fiber ONT device?",
+    "output": "Check the lights on the ONT. A solid green 'PON' light means the signal is healthy; a red 'ALM' or 'LOS' light indicates a physical fiber break.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أقوم بتحديث بيانات الهوية الخاصة بشريحتي؟",
+    "output": "يمكنك تحديث بياناتك عبر تطبيق 'نفاذ' الوطني أو بزيارة أقرب فرع لنا وتقديم بطاقة الهوية الأصلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment limiter le débit montant (upload) pour certains appareils ?",
+    "output": "Cette option est disponible dans les paramètres de 'Contrôle de bande passante' de votre routeur sous l'onglet 'Egress Bandwidth'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between a 4G and a 4G+ connection?",
+    "output": "4G+ uses 'Carrier Aggregation' to combine multiple frequencies, resulting in speeds that are up to twice as fast as standard 4G.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد الاشتراك في باقة 'الألعاب' التي تعطي بينج منخفض.",
+    "output": "باقة 'Gamer Pass' توفر لك أولوية في حركة المرور (Priority Routing) لخوادم الألعاب العالمية لتقليل الـ Ping.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je suspendre mon abonnement pendant un déménagement ?",
+    "output": "Oui, vous pouvez demander une 'mise en veille' de votre ligne pour une durée de 1 à 3 mois moyennant des frais réduits.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I clear the cache on my TV set-top box if it's lagging?",
+    "output": "Go to Settings > Storage & Reset > Cached Data and select 'Clear'. Alternatively, unplug the power for 30 seconds and restart.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خدمة 'الرد التلقائي' عند السفر؟",
+    "output": "يمكنك تفعيل 'خارج المكتب' لبريدك الإلكتروني، أما للمكالمات فيمكنك ضبط رسالة ترحيبية في البريد الصوتي توضح تواجدك خارج البلاد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I need to configure a DMZ for my gaming console. How do I do it?",
+    "output": "Find the 'DMZ' setting in your router's security menu, enter the static IP address of your console, and enable it to open all ports for that specific device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل مفتاح الـ 5G على شريحتي القديمة؟",
+    "output": "إذا كانت شريحتك تدعم 4G، يمكنك تفعيل الـ 5G بإرسال '5G' إلى 900 أو عبر التطبيق، بشرط أن يكون هاتفك يدعم التقنية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon répéteur Wi-Fi divise-t-il ma vitesse par deux ?",
+    "output": "Les répéteurs classiques utilisent la même bande pour recevoir et réémettre le signal, ce qui réduit la bande passante disponible de 50%.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set up a guest Wi-Fi with a captive portal for my cafe?",
+    "output": "This requires a business-grade router. In the 'Guest Network' settings, enable 'Captive Portal' to require users to agree to terms or enter a code.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة الأجهزة المتصلة بالراوتر الخاص بي حالياً.",
+    "output": "ادخل إلى إعدادات الراوتر واختر 'قائمة الأجهزة المتصلة' (Connected Devices) لرؤية كافة الهواتف والحواسيب وعناوين الـ IP الخاصة بها.",
+    "lang": "ar"
+  }
+]

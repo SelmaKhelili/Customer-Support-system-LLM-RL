@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Smart Immigration' systems in 2026?",
+    "output": "Using AI to match the skills of foreign experts with the specific needs of Algerian industrial zones. In 2026, it’s the logistics of 'Talent Import'—filling the gaps in our economy with precision.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تعتبر 'البطاقة الذهبية' أداة للعدالة الضريبية؟",
+    "output": "لأنها تظهر الدخل الحقيقي للمهن الحرة، مما يسمح بفرض ضرائب عادلة تدعم المشاريع الوطنية. في 2026، هي 'لوجستية المساهمة'؛ الجميع يدفع نصيبه العادل لبناء غد أفضل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Décrets d'Application' sont-ils publiés instantanément en 2026 ?",
+    "output": "Grâce à une rédaction législative assistée par IA qui vérifie la cohérence avec les autres lois. C'est la logistique de la 'Rapidité Juridique' : plus de flou, plus d'attente pour appliquer la loi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Civic Crowdsourcing' for legislation?",
+    "output": "A platform where citizens can suggest amendments to a law before it’s voted. In 2026, it’s the logistics of 'Collective Intelligence'—laws made by the people, for the people.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف غيرت 'الرقمية' مهنة المحضر القضائي في الجزائر؟",
+    "output": "أصبح التبليغ يتم عبر 'الرسالة النصية الرسمية' الموثقة تقنياً بدلاً من الورق. في 2026، هي 'لوجستية الفعالية القضائية'؛ لا مفر من العدالة، والتبليغ يصلك أينما كنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Souveraineté des Algorithmes' ?",
+    "output": "C'est l'assurance que les IA utilisées par l'État sont développées localement pour respecter nos valeurs. En 2026, c'est la logistique de 'l'Identité Numérique' : on ne dépend plus de technologies étrangères.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Managed Water Distribution' rights?",
+    "output": "Algorithms that ensure fair water pressure for all neighborhoods, preventing some areas from being dry while others waste. In 2026, it’s the logistics of 'Essential Equity'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'الجامعات' هي مراكز تفكير للحكومة في 2026؟",
+    "output": "عبر ربط مخابر البحث ببيانات الدولة الحقيقية لحل مشاكل النقل أو الصحة. في 2026، هي 'لوجستية المعرفة التطبيقية'؛ العلم في خدمة الإدارة، والقرار مبني على الدليل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le 'Zéro Papier' est-il un objectif de sécurité nationale ?",
+    "output": "Parce que le papier brûle ou se perd, alors que les données cryptées et dupliquées survivent à tout. En 2026, c'est la logistique de la 'Continuité de l'État' en toute circonstance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart Subsidy' system?",
+    "output": "Subsidies that target individuals directly on their 'Gold Card' based on income, instead of lowering prices for everyone. In 2026, it’s the logistics of 'Social Fairness'—supporting those who really need it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'خرائط الفقر' الرقمية في توجيه التنمية؟",
+    "output": "عبر تحديد 'مناطق الظل' التي تحتاج لمستشفيات أو طرقات بناءً على بيانات العيش الحقيقية. في 2026، هي 'لوجستية التوازن الجهوي'؛ لا منطقة منسية في جزائر الرقمنة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Protection des Lanceurs d'Alerte' numérique ?",
+    "output": "Une plateforme cryptée où un citoyen peut dénoncer une corruption sans que son identité puisse être tracée. C'est la logistique du 'Courage Civique' protégé par la technologie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Blockchain Identity' for 2026 refugees?",
+    "output": "Providing a secure digital ID to displaced persons so they can access health and education services with dignity. In 2026, it’s the logistics of 'Humanitarian Innovation' in the Maghreb.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تم دمج 'البرمجة' في تكوين كل موظفي الدولة؟",
+    "output": "لأن الموظف يجب أن يفهم كيف تعمل الأدوات التي يستخدمها ليطور خدمته بنفسه. في 2026، هي 'لوجستية التطوير الذاتي' للمؤسسات؛ الإدارة أصبحت ذكية بذكاء أفرادها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Ambassades' algériennes sont-elles des 'Hubs Digitaux' ?",
+    "output": "Pour permettre à la diaspora de voter et de renouveler ses documents en ligne sans voyager. En 2026, c'est la logistique de la 'Proximité Mondiale' : l'Algérie est partout où sont ses enfants.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Open Data Portal' for Algerian startups?",
+    "output": "A website where the state shares non-private data about traffic, weather, and trade. In 2026, it’s the logistics of 'Entrepreneurial Fuel'—startups build apps using the state’s raw data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف غير 'الذكاء الاصطناعي' ميزانية الدولة في 2026؟",
+    "output": "أصبح يتنبأ بالعجز أو الفائض قبل شهور ويقترح تعديلات فورية لتفادي الأزمات. في 2026، هي 'لوجستية الحوكمة المالية'؛ تسيير الدولة بعقلانية الأرقام لا بتقديرات البشر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Réconciliation Administrative' ?",
+    "output": "Un programme qui efface les erreurs bureaucratiques du passé grâce à un audit massif par IA. En 2026, c'est la logistique du 'Nouveau Départ' : remettre les compteurs à zéro entre le citoyen et l'État.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Tele-Justice' for remote Saharan areas?",
+    "output": "Using high-speed satellite links to allow citizens in deep oases to have their hearings with judges in Algiers. In 2026, it’s the logistics of 'Geographic Equality'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'البيئة' شرطاً في كل صفقة حكومية 2026؟",
+    "output": "لأن الدولة ترفض تمويل أي مشروع يضر بالأجيال القادمة، والـ AI يراقب الأثر الكربوني. في 2026، هي 'لوجستية المسؤولية'؛ مشاريع الدولة خضراء بالضرورة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le 'Droit à l'Oubli' est-il appliqué en Algérie ?",
+    "output": "Pour permettre aux citoyens d'effacer leurs erreurs de jeunesse des bases de données publiques après un certain temps. C'est la logistique de la 'Rédemption' numérique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart Urban Defense'?",
+    "output": "Using sensors to detect natural threats like forest fires or floods and alerting the 'Protection Civile' in milliseconds. In 2026, it’s the logistics of 'Total Vigilance'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'البطاقة الذهبية' في القضاء على طوابير 'السي سي بي'؟",
+    "output": "عبر تحويل كل المعاملات لتطبيقات الهاتف؛ البريد أصبح لخدمة الطرود وليس لسحب الأموال. في 2026، هي 'لوجستية الراحة'؛ بريد الجزائر في هاتفك، والوكالة لخدمات أرقى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi l'Audit Citoyen' des travaux publics ?",
+    "output": "Une application où l'on scanne le QR code d'un chantier pour voir le budget, le délai et l'entreprise responsable. C'est la logistique de la 'Vigilance Populaire' : tout le monde surveille tout.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Algorithmic Fairness' in civil service exams?",
+    "output": "AI grading systems that ensure no candidate is favored due to their name or city. In 2026, it’s the logistics of 'Pure Merit'—the best minds get the job, regardless of their 'Maârifa'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تم ربط 'الجمارك' بـ 'الضرائب' في نظام واحد؟",
+    "output": "لمنع تضخيم الفواتير وتهريب العملة الصعبة عبر تقاطع البيانات آلياً. في 2026، هي 'لوجستية حماية الاقتصاد'؛ كل دورو يدخل أو يخرج مراقب بذكاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le 'Code de la Justice' de 2026 est-il disponible en Open Source ?",
+    "output": "Pour que chacun puisse vérifier comment l'IA judiciaire prend ses décisions. C'est la logistique de la 'Vérité Algorithmique' : pas de boîte noire dans la justice algérienne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart Parking' as a civic duty?",
+    "output": "Using sensors to ensure handicap parking spots are never taken by unauthorized cars. In 2026, it’s the logistics of 'Respect'—technology enforcing the rights of the vulnerable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف غير 'العمل عن بعد' هيكلة الوزارات في الجزائر؟",
+    "output": "تحولت الوزارات لمراكز تفكير صغيرة، بينما الموظفون ينجزون مهامهم من ولاياتهم الأصلية. في 2026، هي 'لوجستية اللامركزية'؛ الدولة حاضرة في كل مكان دون الحاجة لمبانٍ ضخمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 sont-ils des 'Bureaux de Vote' ?",
+    "output": "Grâce au vote électronique sécurisé par blockchain, plus besoin de se déplacer. C'est la logistique de la 'Participation Massive' : voter devient aussi simple que d'envoyer un message.",
+    "lang": "fr"
+  }
+]

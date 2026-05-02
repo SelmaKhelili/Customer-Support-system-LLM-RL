@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Est-ce que je peux brancher un Switch Ethernet sur ma box fibre ?",
+    "output": "Absolument ! Un Switch est comme une multiprise pour internet. Si votre box n'a que 4 ports et que vous avez 6 appareils à brancher, le Switch réglera le problème sans aucune perte de vitesse sensible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet die every time the landline phone rings?",
+    "output": "Classic 'Splitter' issue! Your ADSL filter (that little white box) is either broken or missing. It’s failing to separate the phone's voice signals from the internet data. Replace it with a new one and the ringing won't kill your connection anymore.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل 'إطفاء المودم في الليل' يطيل عمره الافتراضي؟",
+    "output": "ليس بالضرورة. الأجهزة الإلكترونية تتأثر أكثر بعملية 'التشغيل والإطفاء' المتكررة بسبب تمدد وتقلص المكونات بالحرارة. الأفضل تركه شغالاً، إلا إذا كنت ستغيب عن البيت لأيام أو في حالة وجود عواصف رعدية قوية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma prise murale est en 'T' ou en 'RJ11' ?",
+    "output": "La prise en 'T' est l'ancien standard (grosse prise avec 3 broches). La RJ11 est le petit carré moderne. Si vous avez une prise en T, utilisez un adaptateur ou, mieux, demandez à un électricien de la remplacer par une RJ11 pour éviter les faux contacts.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set a 'Static IP' on Windows 11?",
+    "output": "Go to Settings > Network & Internet > Wi-Fi > Hardware Properties. Click 'Edit' next to IP assignment, change it to 'Manual', and toggle IPv4. Enter your IP (like 192.168.1.50). It’s perfect for ensuring your PC always has the same 'seat' in the network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على 'بينغ' عالي في الألعاب رغم استخدام الألياف البصرية؟",
+    "output": "الألياف تقلل البينغ داخل الجزائر، لكن إذا كان سيرفر اللعبة في أمريكا، فالإشارة ستقطع آلاف الكيلومترات في قاع المحيط. تأكد من اختيار سيرفرات 'Europe' في ألعابك للحصول على أفضل تجربة (بينغ بين 40 و 70ms).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je mettre ma box dans un placard pour ne pas voir les fils ?",
+    "output": "C'est l'idée la plus efficace pour... ne plus avoir de Wi-Fi ! Le bois et le métal du placard étouffent les ondes. Une box doit être 'fière' et visible. Placez-la en hauteur pour que les ondes 'arrosent' toute la pièce sans obstacles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3' and should I use it?",
+    "output": "WPA3 is the newest security standard. It's much harder to hack than WPA2. If your router and phone both support it, USE IT. However, some older devices (like old Smart TVs) might not connect. If that happens, stick to WPA2-AES for compatibility.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة قوة اشتراكي (4 ميغا، 10، 20) من داخل المودم؟",
+    "output": "ادخل لصفحة الإعدادات وابحث عن **Status** ثم **DSL**. ابحث عن كلمة 'Line Rate' أو 'Actual Rate'. ستجد هناك رقمين (الرفع والتحميل). إذا وجدت 10240 Kbps مثلاً، فأنت تملك اشتراك 10 ميغا حقيقي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion bugue quand mon voisin utilise sa perceuse ?",
+    "output": "Les moteurs électriques (perceuse, vieux frigo) génèrent des interférences électromagnétiques qui perturbent les câbles en cuivre de l'ADSL. La solution ? Passer à la Fibre Optique, car le verre est insensible aux interférences électriques !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam - No Internet Connection' while browsing works?",
+    "output": "Steam is pickier than Chrome. It uses specific ports that might be blocked by your Windows Firewall. Go to 'Allow an app through firewall' and make sure Steam has both 'Public' and 'Private' boxes checked. A quick restart of Steam usually helps too.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تغيير 'القناة' (Channel) للواي فاي لزيادة السرعة؟",
+    "output": "نعم! إذا كان جيرانك كلهم يستخدمون القناة 1، فستصبح الإنترنت ثقيلة بسبب الزحام. جرب القنوات 6 أو 11 في تردد 2.4GHz. استخدم تطبيق 'WiFi Analyzer' لترى أي قناة هي الأقل ازدحاماً في منطقتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un répéteur Wi-Fi à l'extérieur ?",
+    "output": "Un répéteur standard n'aime pas l'humidité ni le soleil d'Alger. Si vous voulez du Wi-Fi au jardin, il vous faut un modèle 'Outdoor' certifié IP65. Sinon, mettez un répéteur standard à l'intérieur, juste à côté d'une fenêtre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I hide my Wi-Fi name (SSID) for extra security?",
+    "output": "You can, but it’s more of a 'false sense of security.' Hackers can still find hidden networks easily. Plus, it’s annoying because you have to type the name manually on every new device. A strong password (WPA2/3) is much more effective than hiding.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي لمبة 'WPS' ولماذا تومض أحياناً؟",
+    "output": "إذا كانت تومض، فهذا يعني أن المودم ينتظر جهازاً جديداً للاتصال بدون كلمة سر. إذا لم تكن أنت من ضغط على الزر، فمن الأفضل تعطيل هذه الخاصية من الإعدادات، لأنها ثغرة أمنية قد يستغلها الغرباء للدخول لشبكتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon débit est divisé par deux en CPL ?",
+    "output": "Le CPL dépend de la qualité de vos câbles électriques. Si votre installation est ancienne ou si vous utilisez une multiprise, le signal est 'grignoté'. Branchez toujours vos boîtiers CPL directement sur la prise murale pour un débit maximum.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I enable 'Bridge Mode' on my fiber ONT?",
+    "output": "Bridge Mode turns your ONT into a 'dumb pipe,' letting your own high-end router handle all the smart stuff. You usually need to call technical support or find the 'WAN Configuration' tab to change 'Route' to 'Bridge'. Don't do it unless you have a second router ready!",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر 'طول كابل الإيثرنت' على سرعة الإنترنت؟",
+    "output": "طالما أن طول الكابل أقل من 100 متر، فلن تلاحظ أي فرق في السرعة. كابلات الـ Cat6 الحديثة مصممة لنقل البيانات بسرعة هائلة عبر مسافات طويلة داخل البيت أو المكتب بدون أي ضياع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est piratée par un 'Keylogger' ?",
+    "output": "Une box ne peut pas avoir de Keylogger (qui enregistre les touches du clavier). Par contre, un intrus peut changer vos DNS pour vous rediriger vers de faux sites. Si vous avez un doute, faites un 'Factory Reset' et changez votre mot de passe admin.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is my Wi-Fi speed much slower than my Ethernet speed?",
+    "output": "Physics! Wi-Fi waves lose energy passing through air and walls. Also, Wi-Fi is 'Half-Duplex' (can't talk and listen at the same exact micro-second), whereas Ethernet is 'Full-Duplex.' If you want 100% of your speed, use a cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا أفعل إذا نسيت كلمة سر 'صفحة إعدادات المودم'؟",
+    "output": "الحل الوحيد هو عمل 'Reset' كامل للجهاز بضغط زر صغير خلف المودم بإبرة لمدة 10 ثوانٍ. سيعود المودم لحالة المصنع، وستصبح كلمة السر هي المكتوبة في الملصق خلف الجهاز (غالباً admin). لكن حذار، ستمسح كل إعدادات الإنترنت أيضاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux regarder la télé via internet avec 4 Mbps ?",
+    "output": "C'est très juste. Pour une chaîne en SD (qualité simple), ça passe. Pour de la HD, vous aurez des coupures fréquentes (buffering). Pour profiter de l'IPTV confortablement, il est recommandé d'avoir au moins 10 ou 15 Mbps stables.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Windows cannot connect to this network' after a power outage?",
+    "output": "Your router might have assigned your PC's IP to another device during the reboot. Go to your Wi-Fi settings on Windows, 'Forget' the network, and then reconnect. It forces a fresh 'IP handshake' and usually fixes the conflict.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المودم 'Username' و 'Password' للخدمة (PPPoE)؟",
+    "output": "هذه هي 'بطاقة الهوية' الخاصة بخطك. بدونها، المودم يتصل بالأسلاك لكن شركة الاتصالات لا تعرف من أنت لتسمح لك بالمرور. تجد هذه البيانات في عقد الاشتراك الخاص بك، وهي تختلف تماماً عن كلمة سر الواي فاي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon iPhone se déconnecte du Wi-Fi quand il est en veille ?",
+    "output": "C'est une fonction d'économie d'énergie d'iOS. Pour éviter cela, assurez-vous que votre box n'utilise pas un canal trop encombré. Vous pouvez aussi désactiver 'Assistance Wi-Fi' dans les réglages cellulaires pour forcer l'iPhone à rester sur le Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latent Heat' and can it kill my router?",
+    "output": "Routers don't like being in 'Hot Pockets.' If you put your router inside a small cabinet with no airflow, the heat builds up (latent heat) and can melt internal solder or crash the CPU. Give your router at least 10cm of space on all sides to 'breathe.'",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني منع أجهزة معينة من الاتصال بالويفي في ساعات محددة؟",
+    "output": "نعم، ابحث عن خاصية **Parental Control** أو **Access Control**. يمكنك إدخال 'عنوان MAC' الخاص بهاتف طفلك مثلاً، وبرمجة المودم ليقطع عنه الإنترنت تلقائياً من الساعة 10 ليلاً حتى 7 صباحاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que la poussière peut ralentir ma connexion fibre ?",
+    "output": "Si de la poussière entre *à l'intérieur* du connecteur optique (le petit embout vert ou bleu), oui, cela peut bloquer le laser et couper la connexion. Mais sur le boîtier extérieur, aucun risque. Gardez juste les connecteurs bien fermés !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I improve my Zoom call quality on a slow connection?",
+    "output": "Turn off your HD video in Zoom settings. HD video uses 3x more bandwidth. Also, close any background apps like OneDrive, Dropbox, or Windows Update. If you can, use a wired headset—it uses less data processing than a Bluetooth one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'Site non sécurisé' عند الدخول لمواقع معينة؟",
+    "output": "هذا يعني أن الموقع لا يستخدم شهادة SSL (تشفير). إذا كان الموقع لمدونة أو أخبار فلا بأس، لكن **لا تدخل أبداً** بيانات بطاقتك البنكية أو كلمات سر حساسة في موقع يظهر لك هذا التنبيه.",
+    "lang": "ar"
+  }
+]

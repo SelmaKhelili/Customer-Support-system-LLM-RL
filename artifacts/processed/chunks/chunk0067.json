@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Why do speed test websites show higher speeds than my actual downloads?",
+    "output": "Speed tests measure your connection in 'Megabits' (Mb), while file downloads are shown in 'Megabytes' (MB). There are 8 bits in a byte. So, if a speed test says you have an 80 Mbps connection, your actual real-world download speed is around 10 MB/s.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر مواقع قياس السرعة أرقاماً أعلى من سرعة التحميل الفعلية للملفات؟",
+    "output": "مواقع القياس تستخدم 'الميجابت' (Mb)، بينما التحميل الفعلي يحسب بـ 'الميجابايت' (MB). كل 8 بت تساوي 1 بايت. لذا، إذا أعطاك موقع القياس سرعة 80 ميجابت، فسرعة التحميل الحقيقية لملفاتك ستكون حوالي 10 ميجابايت في الثانية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les tests de vitesse affichent des résultats plus élevés que mes téléchargements ?",
+    "output": "Les tests de vitesse mesurent en 'Mégabits' (Mb), alors que les navigateurs affichent les téléchargements en 'Mégaoctets' (Mo ou MB). Il y a 8 bits dans un octet. Un test affichant 80 Mbps équivaut donc à environ 10 Mo/s en réalité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it better to leave my router on auto-channel or choose one manually?",
+    "output": "If you live in a dense area, manually analyzing the Wi-Fi environment with an app and locking your router to the least crowded channel is better. 'Auto' modes sometimes aggressively switch channels constantly, which actually drops your devices temporarily during the transition.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الأفضل ترك قناة المودم على الوضع التلقائي (Auto) أم اختيارها يدوياً؟",
+    "output": "إذا كنت في منطقة مزدحمة، فالأفضل فحص الشبكات المحيطة بتطبيق واختيار القناة الأقل ازدحاماً يدوياً. الوضع التلقائي يقوم أحياناً بتبديل القنوات بشكل متكرر، مما يتسبب في فصل الأجهزة مؤقتاً أثناء التبديل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Vaut-il mieux laisser mon routeur sur canal auto ou le choisir manuellement ?",
+    "output": "En zone dense, il vaut mieux scanner le Wi-Fi avec une application et verrouiller le canal le moins encombré. Le mode 'Auto' change parfois de canal trop souvent, ce qui déconnecte temporairement vos appareils lors de la transition.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet completely stop working during a power outage, even though my router is on a UPS?",
+    "output": "Your router may have power, but the ISP's local distribution boxes on the street rely on electricity too. If the neighborhood loses power and the ISP's street cabinet doesn't have a backup battery, the signal stops before it even reaches your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينقطع الإنترنت تماماً عند انقطاع الكهرباء، رغم أن المودم موصول ببطارية احتياطية (UPS)؟",
+    "output": "المودم الخاص بك يعمل، لكن صناديق التوزيع التابعة للشركة في الشارع تحتاج للكهرباء أيضاً. إذا انقطعت الكهرباء عن الحي ولم تكن كبائن الشركة مزودة ببطاريات احتياطية، فإن الإشارة تتوقف قبل أن تصل إلى منزلك أصلاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon internet coupe lors d'une panne de courant, alors que ma box est sur onduleur ?",
+    "output": "Votre box a du courant, mais les boîtiers de distribution de votre opérateur dans la rue en ont besoin aussi. Si le quartier est coupé et que l'armoire de rue n'a pas de batterie de secours, le signal s'arrête avant d'arriver chez vous.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Will connecting too many smart home devices slow down my Wi-Fi?",
+    "output": "Yes. Smart bulbs and plugs use very little bandwidth, but they take up a 'slot' in the router's communication table. Cheaper routers start choking when handling more than 20-30 devices simultaneously. If you have many smart devices, upgrade to a Wi-Fi 6 router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل توصيل الكثير من الأجهزة المنزلية الذكية يبطئ الواي فاي؟",
+    "output": "نعم. المصابيح والمقابس الذكية تستهلك القليل من السرعة، لكنها تشغل 'مكاناً' في جدول تواصل المودم. أجهزة المودم الرخيصة تبدأ في الاختناق عند التعامل مع أكثر من 20-30 جهازاً في وقت واحد. رَقِّ إلى مودم Wi-Fi 6 لحل هذه المشكلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Connecter trop d'appareils domotiques va-t-il ralentir mon Wi-Fi ?",
+    "output": "Oui. Les ampoules connectées utilisent très peu de débit, mais elles occupent une 'place' dans le routeur. Les box bas de gamme saturent au-delà de 20-30 appareils connectés en même temps. Pour beaucoup d'objets, passez à un routeur Wi-Fi 6.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use an old router just as a switch to connect more Ethernet cables?",
+    "output": "Yes! Turn off the Wi-Fi on the old router, disable its DHCP server (so it doesn't fight your main router for IP distribution), and connect your devices. It will act purely as a dumb switch, giving you extra wired ports.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام مودم قديم كمجرد موزع (Switch) لزيادة منافذ الإيثرنت؟",
+    "output": "نعم! قم بإيقاف بث الواي فاي في المودم القديم، وعطل خادم DHCP (حتى لا يتصارع مع المودم الرئيسي لتوزيع الـ IP). سيعمل عندها كموزع غبي، ويمنحك منافذ سلكية إضافية للأجهزة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un vieux routeur comme simple switch pour brancher plus de câbles ?",
+    "output": "Oui ! Désactivez le Wi-Fi du vieux routeur et surtout son serveur DHCP (pour qu'il ne se batte pas avec la box principale pour donner des IP). Il agira alors comme un simple switch, vous offrant des ports supplémentaires.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is there a difference between a Cat5e and a Cat6 Ethernet cable for gigabit internet?",
+    "output": "Both support 1 Gigabit speeds, but Cat6 has thicker wires and better internal shielding. If you are running cables next to electrical wires or over long distances, Cat6 prevents interference much better. For a short 1-meter run from modem to PC, you won't notice a difference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل هناك فرق بين كابل إيثرنت Cat5e و Cat6 لسرعات الجيجابت؟",
+    "output": "كلاهما يدعم سرعة 1 جيجابت، لكن Cat6 يمتلك أسلاكاً أسمك وعزلاً داخلياً أفضل. إذا كنت تمرر الكابل بجوار أسلاك الكهرباء أو لمسافة طويلة، فإن Cat6 يمنع التشويش بشكل أفضل بكثير. للمسافات القصيرة جداً، لن تلاحظ فرقاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Y a-t-il une différence entre un câble Ethernet Cat5e et Cat6 pour la fibre ?",
+    "output": "Les deux supportent 1 Gigabit, mais le Cat6 a des fils plus épais et un meilleur blindage. Si le câble passe près de fils électriques ou sur une longue distance, le Cat6 bloque bien mieux les interférences. Sur 1 mètre de distance, aucune différence visible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet drop every time the landline phone rings?",
+    "output": "If you're on ADSL, you are missing a microfilter (splitter), or the one you have is broken. The microfilter separates the high-frequency internet data from the low-frequency voice signal. Without it, the ringing voltage literally crashes the internet signal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينقطع الإنترنت في كل مرة يرن فيها الهاتف الأرضي؟",
+    "output": "إذا كنت تستخدم ADSL، فأنت تفتقد للمفلتر (Splitter) أو أنه معطل. الفلتر يفصل ترددات الإنترنت العالية عن إشارة الصوت المنخفضة. بدونه، فإن رنين الهاتف يسبب صدمة كهربائية تسقط إشارة الإنترنت فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon internet coupe à chaque fois que le téléphone fixe sonne ?",
+    "output": "Si vous êtes en ADSL, il vous manque un filtre maitre, ou le vôtre est cassé. Le filtre sépare les hautes fréquences (internet) de la voix. Sans lui, la tension de la sonnerie fait littéralement crasher le signal internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can a bad power adapter make my router behave weirdly?",
+    "output": "Absolutely. Over time, power adapters degrade and provide unstable voltage. If your router randomly reboots, drops Wi-Fi randomly, or acts sluggish, a failing power brick is the number one physical cause. Try replacing it with one that matches the voltage and amperage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My fiber router has a blinking red LOS light. What does this mean?",
+    "output": "LOS stands for Loss of Signal. A blinking red light means the optical signal has been physically broken. This usually happens if the delicate fiber cable inside your home is bent too sharply, or if the connection was disconnected at the street cabinet. You need to call support for a technician visit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "يوجد ضوء أحمر وامض باسم LOS في مودم الألياف الخاص بي. ماذا يعني هذا؟",
+    "output": "يرمز LOS إلى فقدان الإشارة. الضوء الأحمر الوامض يعني أن الإشارة الضوئية قد انقطعت فعليا. يحدث هذا عادة إذا تم ثني كابل الألياف الرقيق داخل منزلك بشكل حاد، أو إذا تم فصل الاتصال من كابينة الشارع. تحتاج إلى الاتصال بالدعم لطلب زيارة فني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon routeur fibre a un voyant rouge LOS qui clignote. Qu'est-ce que cela signifie ?",
+    "output": "LOS signifie Perte de Signal. Un voyant rouge clignotant indique que le signal optique a ete physiquement rompu. Cela arrive souvent si le cable fibre fragile chez vous est trop plie, ou si la connexion a ete debranchee dans l'armoire de rue. Vous devez contacter le support pour l'intervention d'un technicien.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I inserted a new SIM card but I cannot access the mobile internet.",
+    "output": "You likely need to configure your Access Point Name settings. Go to your phone settings, find the mobile networks menu, and add the specific APN details provided by your carrier. Once saved, turn airplane mode on and off, and your data should start working.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بإدخال شريحة هاتف جديدة لكنني لا أستطيع الوصول إلى بيانات الهاتف.",
+    "output": "ربما تحتاج إلى تكوين إعدادات اسم نقطة الوصول أو APN. اذهب إلى إعدادات هاتفك، وابحث عن قائمة شبكات الهاتف المحمول، وأضف تفاصيل APN الخاصة التي توفرها شركة الاتصالات الخاصة بك. بمجرد الحفظ، قم بتشغيل وضع الطيران وإيقافه، وستعمل البيانات لديك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai insere une nouvelle carte SIM mais je n'ai pas acces a l'internet mobile.",
+    "output": "Vous devez probablement configurer le Nom du Point d'Acces ou APN. Allez dans les parametres de votre telephone, trouvez le menu des reseaux mobiles, et ajoutez les details APN fournis par votre operateur. Une fois enregistre, activez puis desactivez le mode avion, et vos donnees devraient fonctionner.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is a Mesh Wi-Fi system better than using a standard Wi-Fi extender?",
+    "output": "Yes, absolutely. Standard extenders create a separate network name and cut your speed in half because they have to talk to the router and your phone at the same time. Mesh systems use a dedicated hidden channel to communicate with each other, giving you seamless coverage and full speed everywhere.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل نظام شبكة Mesh Wi-Fi أفضل من استخدام مقوي واي فاي عادي؟",
+    "output": "نعم، بالتأكيد. المقويات العادية تنشئ اسم شبكة منفصل وتقطع سرعتك إلى النصف لأنها تضطر للتحدث مع المودم وهاتفك في نفس الوقت. تستخدم أنظمة Mesh قناة مخفية مخصصة للتواصل مع بعضها البعض، مما يمنحك تغطية سلسة وسرعة كاملة في كل مكان.",
+    "lang": "ar"
+  }
+]

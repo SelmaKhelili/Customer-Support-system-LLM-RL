@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف يمكنني حظر المواقع الإباحية من المودم؟",
+    "output": "أسهل طريقة هي استخدام DNS الخاص بـ OpenDNS FamilyShield (208.67.222.123). ضعه في إعدادات المودم وسيقوم بحظر هذه المواقع تلقائياً على كل الأجهزة الموصولة بالشبكة، سواء كانت هواتف أو حواسيب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le 'Gaming Mode' sur mon routeur fonctionne vraiment ?",
+    "output": "C'est un mélange de marketing et de réalité. Il active généralement la QoS pour donner la priorité aux paquets 'Gaming'. Cela ne baissera pas votre ping miracleusement, mais cela empêchera votre ping de monter si quelqu'un lance un téléchargement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet stop working when it rains? (On Fiber)",
+    "output": "On Fiber, rain shouldn't affect the signal at all (light isn't bothered by water). If it happens, check your power supply or look for water leaking into the outdoor junction box. Unlike ADSL, Fiber is physically immune to electromagnetic interference from storms.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Beamforming'؟",
+    "output": "بدلاً من بث الواي فاي في كل الاتجاهات كالمصباح، تقوم تقنية 'Beamforming' بتركيز الإشارة وتوجيهها مباشرة نحو هاتفك كالكشاف. هذا يزيد من قوة الإشارة واستقرارها في الأماكن البعيدة عن المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne supporte 500 Mbps ?",
+    "output": "Si vous avez l'offre Fiber (FTTH), votre ligne supporte techniquement jusqu'à 10 Gbps. La seule limite est l'offre que vous payez et la qualité de votre matériel (routeur et câbles). Si vous êtes en VDSL, vous serez limité à 100 Mbps maximum.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is an 'ONT' vs a 'Router'?",
+    "output": "The **ONT** is the little box where the fiber cable enters; it converts light into electricity. The **Router** is what creates your Wi-Fi. In many Algerian setups, these are combined into one 'Idoom' device, but pro users often use a separate ONT and a high-end Router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقوية الواي فاي باستخدام ورق الألمنيوم؟",
+    "output": "نظرياً نعم، الألمنيوم يعكس الموجات. لكن عملياً، النتيجة تكون غالباً غير مستقرة وتشوه الإشارة. بدلاً من 'الحلول الترقيعية'، فكر في وضع المودم في مكان مرتفع ومركزي في المنزل؛ هذا سيصنع فرقاً أكبر بكثير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléchargement Steam est lent ?",
+    "output": "Vérifiez vos paramètres Steam : changez la région de téléchargement pour 'France' ou 'Italy'. Parfois, le serveur par défaut est saturé. Assurez-vous aussi que l'option 'Limiter la bande passante' est décochée dans les paramètres de téléchargement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it okay to use a 5-meter Ethernet cable?",
+    "output": "Yes! Ethernet cables (Cat6) can go up to 100 meters without losing a single bit of speed. A 5-meter cable is perfect and will always be 10 times more stable than the best Wi-Fi connection in the world.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'Guest Network'؟",
+    "output": "هي شبكة واي فاي ثانية منفصلة للضيوف. فائدتها أن الضيوف لا يستطيعون الدخول لملفات حاسوبك أو أجهزتك الخاصة، ويمكنك إطفاء شبكتهم أو تغيير باسووردها في أي وقت دون التأثير على عائلتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser ma box contre le piratage ?",
+    "output": "1. Changez le mot de passe d'administration (pas juste le Wi-Fi). 2. Utilisez le cryptage WPA2-AES ou WPA3. 3. Désactivez le WPS. 4. Cachez votre SSID si vous êtes vraiment paranoïaque. Avec ça, vous êtes plus sûr que 99% des utilisateurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latent Lag'?",
+    "output": "It's when your ping is low (e.g., 40ms) but the game still feels 'heavy' or sluggish. This is usually caused by **Packet Loss**. Your data is reaching the server, but some pieces are disappearing on the way. Check your cable or call your ISP to reset your line port.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب وضع المودم في المطبخ؟",
+    "output": "المطبخ هو 'مقبرة' الواي فاي. الميكروويف، الثلاجة (المعدن)، والرطوبة كلها أعداء للموجات. الميكروويف تحديداً يعمل على نفس تردد الواي فاي (2.4GHz) وسيقوم بقطع الإنترنت في كل مرة تسخن فيها الأكل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je partager ma fibre avec mon voisin d'en face ?",
+    "output": "Techniquement oui avec un pont Wi-Fi (Ubiquiti), mais contractuellement c'est interdit par Algérie Télécom (usage strictement privé). De plus, si votre voisin télécharge des contenus illégaux, c'est votre nom qui apparaîtra sur le contrat. À vos risques et périls !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bridge Mode'?",
+    "output": "Bridge Mode turns your Idoom modem into a 'dumb' pipe, passing all the work to a much better external router. This avoids 'Double NAT' and lets you use advanced features like VPN servers or detailed traffic monitoring that basic modems don't have.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تؤثر المرآة على إشارة الواي فاي؟",
+    "output": "نعم، وبشكل كبير! المرايا تحتوي على طبقة معدنية رقيقة تعكس موجات الواي فاي تماماً كأنها حائط من حديد. إذا كان المودم بجانب خزانة بها مرآة كبيرة، فستلاحظ 'منطقة ميتة' خلف تلك المرآة مباشرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment réinitialiser ma box aux paramètres d'usine ?",
+    "output": "Cherchez le petit trou marqué 'Reset' à l'arrière. Utilisez un trombone et maintenez-le enfoncé pendant 10 à 15 secondes jusqu'à ce que tous les voyants clignotent. Attention : vous devrez tout reconfigurer (identifiants, nom Wi-Fi, etc.).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is 5GHz Wi-Fi better for apartments?",
+    "output": "In apartments, everyone uses 2.4GHz, and there are only 3 non-overlapping channels (1, 6, 11). It's a traffic jam. 5GHz has dozens of channels, meaning you won't be fighting for space with your neighbor's router. It's the only way to get stability in 2026.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Airtime Fairness'؟",
+    "output": "تخيل أن المودم يتحدث مع الأجهزة. بدون هذه الميزة، الجهاز القديم والبطيء يأخذ وقتاً طويلاً ويجعل الجميع ينتظر. مع 'Airtime Fairness'، المودم يعطي وقتاً متساوياً للجميع، مما يمنع الأجهزة القديمة من إبطاء الهواتف الجديدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Peut-on brancher un disque dur sur le port USB de la box ?",
+    "output": "Oui, si votre box supporte le partage de fichiers (Samba/FTP). Cela vous permet de créer un petit 'Cloud' local pour partager des films ou des documents entre tous les PC et téléphones de la maison. C'est très pratique mais souvent un peu lent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' in a speed test?",
+    "output": "Jitter is the variation in your ping. If your ping is 40ms, then 100ms, then 50ms, you have high jitter. This is terrible for voice calls and gaming. It usually means your connection is unstable—check your Wi-Fi signal or your Ethernet cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينصح التقني بوضع المودم في مكان مرتفع؟",
+    "output": "لأن موجات الواي فاي تنتشر للأسفل وللخارج مثل المظلة. إذا وضعت المودم على الأرض، فنصف الإشارة سيذهب للجيران في الأسفل أو يضيع في السجاد. وضعه فوق خزانة خشبية يضمن توزيع الإشارة بشكل أفضل في الغرف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble Ethernet est un Cat5 ou Cat6 ?",
+    "output": "C'est écrit sur la gaine du câble en petits caractères. Si c'est un **Cat5**, il est limité à 100 Mbps. Si c'est un **Cat6**, il supporte jusqu'à 1000 Mbps (1 Gbps). Pour la fibre moderne, le Cat6 est indispensable pour ne pas brider votre vitesse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I secure my Smart Home devices from hackers?",
+    "output": "Put your cameras and smart bulbs on a separate **Guest Network**. This way, if a cheap smart bulb gets hacked, the hacker can't reach your main PC or banking info. Also, change the default passwords on every smart device you buy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'VLAN ID' ولماذا يطلبه الراوتر الجديد؟",
+    "output": "هو رقم تعريفي يستخدم لفصل خدمات الإنترنت عن الهاتف والتلفزيون. في شبكة اتصالات الجزائر، غالباً ما يكون **10** أو **100**. بدون إدخال هذا الرقم في إعدادات الراوتر الخارجي، لن تشتغل الإنترنت حتى لو كان اليوزر والباسوورد صحيحين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi l'upload est-il plus bas que le download en Algérie ?",
+    "output": "C'est la nature des connexions grand public (Asymétriques). La plupart des gens téléchargent beaucoup plus qu'ils n'envoient. Algérie Télécom réserve donc plus de 'voies' pour le téléchargement. Pour un upload élevé, il faut passer aux offres professionnelles ou au très haut débit (500M/1G).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use an old ADSL router as a Wi-Fi extender?",
+    "output": "Yes! Disable 'DHCP' on the old router, give it a unique IP (like 192.168.1.2), and connect it to your main Fiber box with an Ethernet cable. It’s a great way to recycle old tech and cover a dead spot in your house for free.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المودم 'Username' و 'Password' للاتصال بالإنترنت؟",
+    "output": "هذه هي بيانات **PPPoE** الخاصة باشتراكك. هي التي تخبر سيرفرات الشركة أنك 'فلان' ولديك اشتراك بسرعة معينة. تجد هذه البيانات في العقد الورقي الذي وقعته؛ حافظ عليها لأنها 'مفتاح' دخولك للشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que la fibre optique craint le froid ?",
+    "output": "Pas du tout. La fibre est faite de verre et supporte des températures extrêmes (de -40°C à +80°C). Contrairement aux vieux câbles en cuivre qui se contractent et se dilatent, la fibre est d'une stabilité exemplaire, hiver comme été.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SSID Broadcast'?",
+    "output": "It's the feature that tells the world 'I am here!'. If you disable SSID Broadcast, your Wi-Fi becomes invisible to anyone scanning. You'll have to manually type the name on every device. It's 'security through obscurity'—not perfect, but helpful.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I change the automated voicemail instructions to Spanish?",
+    "output": "Yes, log into your voicemail, press 4 for Personal Options, press 4 for Language Options, and select Spanish. The prompts will now play in Spanish.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I don't want a voicemail box. Can you disable it entirely?",
+    "output": "Certainly. I have disabled the voicemail feature on the network side. When people call and you don't answer, it will simply ring until it disconnects.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I have a voicemail icon on my screen but no new messages.",
+    "output": "This is a common notification glitch. Try calling your own number, leaving yourself a new voicemail, and then deleting it. This usually clears the stuck icon.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My grandmother left me a voicemail before she died. How do I save it forever?",
+    "output": "Open Visual Voicemail, tap her message, select the 'Share' icon, and save the audio file to your Google Drive or iCloud so it is backed up off the network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I get my voicemails emailed to me as audio files?",
+    "output": "Yes, our 'Premium Voicemail' feature includes Voicemail-to-Email. I can activate this add-on for $2.99/month, and you can enter your email address in the app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone is broken, how do I check my voicemail from a friend's phone?",
+    "output": "Dial your own 10-digit number. When your greeting starts playing, press the '*' (star) key, and enter your voicemail PIN when prompted.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to switch from my physical SIM card to an eSIM.",
+    "output": "Go to Settings > Cellular on your phone. If your device supports it, tap 'Convert to eSIM' and follow the on-screen steps. Once done, remove the physical card.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I tried to download an eSIM but it says the transfer failed.",
+    "output": "Ensure you are connected to a strong Wi-Fi network. If it failed, delete the failed eSIM profile, restart your phone, and scan the QR code to try again.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone says 'Invalid SIM' at the top of the screen.",
+    "output": "This means the phone is either locked to another carrier, or the SIM card is damaged. Try putting the SIM in another phone to see if the issue follows the card.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My SIM card is lost, how do I get a new one?",
+    "output": "You can walk into any of our retail stores with your ID to get a free replacement SIM instantly, or order one through the app to be shipped to you in 2 days.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone is asking for a PUK code.",
+    "output": "You entered your SIM PIN incorrectly too many times. Log into your account online, go to 'Device Settings', and click 'Get PUK Code' to unlock it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The SIM tray is stuck and won't pop out.",
+    "output": "Ensure you are using the proper SIM ejector tool, not a needle. Push firmly straight into the hole. If it won't budge, visit a repair shop to avoid breaking the pins.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I just take my SIM card out and put it in a new phone?",
+    "output": "Yes! As long as the new phone is unlocked and compatible with our network, moving your active SIM card will instantly transfer your phone number and service.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I activate a travel eSIM for my upcoming trip?",
+    "output": "Purchase the travel eSIM online. They will email you a QR code. Go to Settings > Cellular > Add eSIM, and scan the QR code. Keep it turned off until you land.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I have three old eSIM profiles on my phone, should I delete them?",
+    "output": "Yes, deleting inactive eSIM profiles frees up memory and prevents connection conflicts. Go to Cellular settings, tap the old plan, and select 'Delete eSIM'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Where do I find the ICCID number for my SIM?",
+    "output": "The 20-digit ICCID is printed directly on the physical SIM card. You can also find it in your phone's Settings > General > About under the 'Physical SIM' section.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The light on my home internet router is solid red.",
+    "output": "A solid red light indicates no network connection. Please check that the optical/coaxial cable is securely plugged into the wall, and restart the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My Wi-Fi keeps dropping randomly throughout the day.",
+    "output": "Intermittent drops are usually caused by interference. Try moving the router away from microwaves, baby monitors, and thick walls, or change the Wi-Fi channel in the admin settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My download speed is fast, but my upload speed is almost zero.",
+    "output": "Slow upload speeds can indicate line noise. Please check that all coaxial cables are tightened with a wrench. If it persists, we will need to send a technician.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change the channel on my Wi-Fi to avoid neighbor interference?",
+    "output": "Log into your router's IP address (usually 192.168.1.1). Go to Wireless Settings, change the Channel from 'Auto' to 1, 6, or 11 for the 2.4GHz band, and save.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The Wi-Fi doesn't reach my upstairs bedroom.",
+    "output": "You likely need a Wi-Fi extender or a mesh network system. We rent mesh pods that pair perfectly with your gateway to push the signal to dead zones.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My laptop won't accept my new Wi-Fi password.",
+    "output": "You need to 'forget' the old network first. On Windows, go to Wi-Fi settings, click 'Manage known networks', select your network name, and click 'Forget'. Then reconnect.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I block a specific device from using my home Wi-Fi?",
+    "output": "Log into the router portal, go to 'Access Control' or 'MAC Filtering'. Add the MAC address of the device you want to ban, and set the rule to 'Deny'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up a separate Wi-Fi password for guests?",
+    "output": "Log into your router portal and look for 'Guest Network'. Enable it, give it a different name (like 'MyHouse_Guest'), and assign a simple password for your visitors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The customer service bot said to reboot my ONT. What is that?",
+    "output": "The ONT (Optical Network Terminal) is the small white box usually mounted on your wall where the fiber optic cable enters the house. Just unplug its power cord for 30 seconds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I've tried everything and the internet is still down. I need a tech.",
+    "output": "I understand. I have run diagnostics and I see a fault on the line. I am scheduling a technician to visit your home tomorrow between 8 AM and 12 PM.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My TV remote turns the channels, but won't change the volume.",
+    "output": "The remote needs to be paired to your TV brand. Hold the 'Setup' button, enter the 4-digit code for your TV brand found in the manual, and test the volume.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My TV screen is completely blue and says 'No Signal'.",
+    "output": "Your TV is on the wrong input. Use the original remote that came with your TV (not the cable remote), press the 'Input' or 'Source' button, and select HDMI 1.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The actor's lips are moving but the sound comes a second later.",
+    "output": "Audio desync can be annoying. Reboot your cable box first. If it continues, go to the cable box audio settings and adjust the 'Audio Delay' or 'Lip Sync' slider.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I subscribe to ESPN but the channel says 'Not Authorized'.",
+    "output": "Let's refresh your channel lineup. I am sending an authorization signal to your box right now. It will reboot, and your missing channels should appear in 5 minutes.",
+    "lang": "en"
+  }
+]

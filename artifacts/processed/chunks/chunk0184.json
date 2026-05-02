@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I was charged for a boxing match I never ordered.",
+    "output": "I apologize for the confusion. I have reviewed your account and removed the PPV charge. I've also set up a purchase PIN to prevent unauthorized orders in the future.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My TV service is completely down, I need a technician.",
+    "output": "I'm sorry for the inconvenience. I've run remote diagnostics and the box isn't responding. I have scheduled a technician to arrive tomorrow between 1 PM and 4 PM.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My cable box is making a loud buzzing noise and feels very hot.",
+    "output": "Please unplug the box immediately to prevent a fire hazard. I am processing a free equipment replacement. You can swap it at a local store or I can mail a new one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I add the Starz premium channel to my TV package?",
+    "output": "You can add it directly using your TV remote. Go to channel 300, press 'Select' to subscribe, and the channel will unlock instantly for $8.99/month.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm not using the gigabit internet speed, can I downgrade to save money?",
+    "output": "Certainly. We can lower your speed to the 300 Mbps tier, which will save you $20 a month. The change will take effect on your next billing cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How much does it cost to upgrade my fiber to 1 Gigabit?",
+    "output": "Upgrading to our 1 Gbps tier costs an additional $15 per month. I can provision your modem for the new speed right now without needing a technician.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I get a static IP for my home business?",
+    "output": "Static IP addresses require migrating to a 'Small Business' fiber plan. The transition is seamless, and a single static IP costs $15/month.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am moving. Can I take my home phone number with me?",
+    "output": "If you are moving within the same local calling area, yes, you can keep your number. Let's schedule your move order and confirm the address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change my voicemail language from Spanish to English?",
+    "output": "Call your voicemail, press '4' for Personal Options, then press '4' again for Language Settings, and select '1' for English.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I don't want people leaving me messages. Disable my voicemail.",
+    "output": "I have deactivated the voicemail feature on the network side. Callers will now just hear ringing until the call drops.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone goes to voicemail too quickly. Can you extend the ring time?",
+    "output": "Yes, open your phone's dialer, dial **61*+18001234567*11*30# (replace with your voicemail routing number) to set the ring time to 30 seconds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I forward all my calls to my office phone?",
+    "output": "Dial *72 followed by the 10-digit number you want to forward calls to, then press call. You'll hear a confirmation tone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I turn off call forwarding?",
+    "output": "To deactivate call forwarding and receive calls on your mobile device again, simply dial *73 and press call.",
+    "lang": "en"
+  },
+  {
+    "instruction": "There is absolutely no cell service at the new park downtown.",
+    "output": "Thank you for reporting this dead zone. I am submitting an RF (Radio Frequency) ticket to our engineering team so they can investigate coverage improvements in that area.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you provide microcell network extenders for homes with bad signal?",
+    "output": "We offer LTE Network Extenders for $250. They plug into your home router to create a localized cell signal. However, using the free 'Wi-Fi Calling' feature on your phone does the exact same thing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How much is my Samsung Galaxy S21 worth for a trade-in?",
+    "output": "Currently, a Galaxy S21 in good working condition without screen damage will yield a $400 promotional credit towards a new device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I mailed my trade-in phone a week ago, did you get it?",
+    "output": "I see the tracking number. It was received by our warehouse yesterday and is currently pending inspection. You will receive an email confirmation within 3 business days.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to cancel the pre-order for the new iPhone.",
+    "output": "Since the device hasn't shipped yet, I have successfully canceled the pre-order. The pending charge on your credit card will drop off within 48 hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I add my wife as an authorized user so she can upgrade her phone?",
+    "output": "Log into your account, go to 'Profile' > 'Authorized Users', and add her name. She will need to show her ID at the store to access the account.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I remove an authorized user from my account?",
+    "output": "You can remove their access via the mobile app under 'Account Management' > 'Authorized Users', or I can do it for you right now.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Am I eligible to upgrade my phone yet?",
+    "output": "Yes, you have paid off 100% of your device installment plan, meaning you are fully eligible for a new phone upgrade with no early buyout fees.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the fee if I cancel my contract early?",
+    "output": "Since you are on an installment plan, there are no early termination fees. However, you will be required to pay the remaining balance of your device immediately upon cancellation.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I lost my phone! Please suspend my service so no one uses it.",
+    "output": "I have immediately suspended your line and blocked the device's IMEI to protect your account. Let me know when you are ready to order a replacement.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I found my phone! How do I restore my service?",
+    "output": "That's great news! I have un-suspended your line. Please restart your phone, and your service should be fully operational in about two minutes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I update my billing address on file?",
+    "output": "You can update your billing address by logging into your account online, navigating to 'Billing Settings', and editing your address details.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Please stop sending me marketing texts and calls.",
+    "output": "I have updated your privacy preferences and opted you out of all promotional communications. It may take up to 72 hours for the changes to fully process.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment configurer le prélèvement automatique pour ma facture ?",
+    "output": "Connectez-vous à votre Espace Client, allez dans la rubrique 'Factures', sélectionnez 'Mode de paiement' et choisissez 'Prélèvement automatique'. Renseignez ensuite votre IBAN.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux changer mes coordonnées bancaires (IBAN).",
+    "output": "Rendez-vous sur l'application mobile, onglet 'Profil', puis 'Coordonnées bancaires'. Entrez votre nouvel IBAN et validez avec le code de sécurité reçu par SMS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment obtenir mon code RIO pour changer d'opérateur ?",
+    "output": "Pour obtenir votre code RIO (Relevé d'Identité Opérateur), appelez gratuitement le 3179 depuis la ligne concernée. Un serveur vocal vous le dictera et vous l'enverra par SMS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon téléphone est bloqué sur votre réseau, comment le désimlocker ?",
+    "output": "Le désimlockage est gratuit. Munissez-vous de votre code IMEI (tapez *#06#) et faites la demande dans votre espace client. Nous vous enverrons le code de déblocage par email.",
+    "lang": "fr"
+  }
+]

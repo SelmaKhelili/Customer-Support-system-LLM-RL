@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi la 'Cryptographie à Clé Isolée' (Key-Insulated Crypto) pour les portefeuilles crypto de 2026 ?",
+    "output": "La **Cryptographie à Clé Isolée** divise votre clé de sécurité en deux parties : une sur votre appareil et une sur un serveur sécurisé. En 2026, la partie 'serveur' change toutes les heures. Si un pirate vole la clé sur votre téléphone, elle devient inutile après 60 minutes. Cela offre une sécurité quasi-totale pour vos actifs numériques, car le pirate devrait pirater votre téléphone ET le serveur de clés simultanément dans un délai très court.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Spectral Fingerprinting' for 2026 IoT security?",
+    "output": "**Spectral Fingerprinting** analyzes the unique, microscopic imperfections in a device's radio transmitter. In 2026, even if a hacker 'clones' your smart lock's ID and MAC address, they cannot replicate the specific 'noise pattern' of its hardware. The router recognizes that the 'fingerprint' is wrong and blocks the connection, effectively ending the threat of 'device spoofing' in the smart home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني نظام التشغيل 2026 تفعيل 'المزامنة العصبية' (Neural Sync) عند استخدام سماعات الـ VR؟",
+    "output": "ميزة **Neural Sync** في 2026 تقوم بمزامنة معدل تحديث الصور في نظارة الواقع الافتراضي مع 'تردد استجابة العصب البصري' الخاص بك. هذا يقلل التأخير المدرك (Perceived Latency) إلى الصفر تقريباً. من خلال 'قراءة' توقيت النبضات العصبية عبر مستشعرات في إطار النظارة، تضمن الشبكة أن الصورة تظهر في اللحظة التي يتوقعها دماغك تماماً، مما يقضي على دوار الحركة نهائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles de charge 2026 intègrent-ils un protocole 'Handshake Électrique' ?",
+    "output": "En 2026, pour éviter les incendies dus aux batteries bas de gamme, les câbles utilisent un **Handshake Électrique** crypté. Le câble interroge la puce de gestion de la batterie de l'appareil pour vérifier son état de santé et sa capacité réelle. Si le protocole ne valide pas l'authenticité de la batterie ou si une surchauffe est détectée, le câble coupe physiquement le courant, protégeant vos appareils contre les chargeurs défectueux ou contrefaits.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Fog-RAN' (Fog Radio Access Network) in 2026 smart districts?",
+    "output": "**Fog-RAN** decentralizes the network by turning every smart streetlamp and traffic light into a mini-server in 2026. Instead of sending all data back to a central cloud, 'Fog' nodes process data locally. If a self-driving car needs to avoid a collision, the decision is made at the nearest streetlamp (the Fog node) in under 1ms, ensuring safety speeds that a distant cloud server could never achieve.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'الترددات الصامتة' (Silent Spectrums) في اتصالات الطوارئ 2026؟",
+    "output": "تقنية **Silent Spectrums** هي ترددات محجوزة قانونياً وتقنياً في 2026 لا تظهر في عمليات المسح العادية. يتم تفعيلها فقط في حالات الكوارث الكبرى. عندما تتعطل كل الشبكات العامة، تظل هذه 'القنوات الصامتة' نظيفة تماماً من التداخل، مما يسمح لأجهزة الإنقاذ بالتواصل عبر مسافات طويلة جداً وبسرعات عالية لتبادل الخرائط الحرارية وبيانات المفقودين دون أي عوائق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Routage par Géofencing' (Geofencing Routing) pour les enfants en 2026 ?",
+    "output": "Le **Routage par Géofencing** permet aux parents de 2026 de configurer le réseau pour que le smartphone d'un enfant ne puisse se connecter qu'aux antennes situées dans une zone précise (ex: l'école ou le trajet du bus). Si l'appareil tente de se connecter à une antenne hors-zone, la connexion est bridée et une alerte est envoyée. C'est une sécurité réseau physique qui s'ajoute au GPS pour protéger les mineurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm setting up a 2026 'Quantum-Safe' office. Why should I use 'Liquid-Core Fiber' instead of standard silica glass fiber?",
+    "output": "In 2026, **Liquid-Core Optical Fiber (LCOF)** is preferred for Quantum Key Distribution (QKD) because the liquid medium (typically specialized fluorocarbons) can be dynamically adjusted to change its refractive index. This allows the network to 'tune out' quantum decoherence caused by physical vibrations or temperature shifts in the building. LCOF also supports higher power thresholds for 'Non-Linear' signal processing, which is essential for the 2026 'All-Optical' encryption standards that protect against future quantum-brute-force attacks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Neural-Sensing Mesh' وكيف يساعد في أمان المنازل في 2026؟",
+    "output": "تقنية **Neural-Sensing Mesh** في 2026 تحول إشارات الواي فاي في منزلك إلى 'رادار عصبي'. النظام لا يكتشف الحركة فقط، بل يحلل كيفية اضطراب الموجات حول جسم الإنسان لتمييز 'بصمة المشية' (Gait Analysis). يمكنه التفريق بين أفراد الأسرة والغرباء، وحتى رصد معدل ضربات القلب والتنفس عن بُعد. إذا دخل شخص غريب، يتعرف النظام على أنه 'غير مخول' بناءً على نمط حركته الحيوي ويطلق الإنذار فوراً دون الحاجة لكاميرات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Handshake par Rétrodiffusion Atmosphérique' (Atmospheric Backscatter) en 2026 ?",
+    "output": "En 2026, pour les capteurs IoT ultra-basse consommation, on utilise la **Rétrodiffusion Atmosphérique**. Au lieu d'émettre un signal radio coûteux en énergie, le capteur 'réfléchit' et module les ondes radio déjà présentes dans l'air (provenant de la 5G ou de la TV). La 'Mise en relation' (Handshake) se fait en modifiant la signature électromagnétique de l'environnement immédiat du capteur, ce qui permet de transmettre des données sur des kilomètres en utilisant 1000 fois moins d'énergie qu'un émetteur classique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Self-Healing Silicon' in 2026 high-availability routers?",
+    "output": "In 2026, mission-critical routers feature **Self-Healing Silicon** containing micro-reservoirs of conductive material. If a circuit trace is damaged by an electrical surge or physical stress, the material is drawn to the break via 'Electro-Migration' to physically repair the connection. Combined with AI that reroutes logic paths around permanent failures, these 2026 routers can maintain 99.9999% uptime even in harsh industrial or space environments where physical repairs are impossible.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ترفض متصفحات 2026 الدخول إلى المواقع التي لا تدعم 'بروتوكول الهوية اللامركزية' (DID)؟",
+    "output": "في 2026، أصبح **(DID)** هو المعيار الذهبي للخصوصية. بدلاً من تخزين بياناتك لدى خادم الموقع (مما يجعلك عرضة للاختراق)، يرسل متصفحك 'إثباتاً رياضياً' لهويتك دون كشف بياناتك الحقيقية. ترفض المتصفحات المواقع القديمة لأنها تعتبرها 'عالية المخاطر'؛ فعدم دعم DID يعني أن الموقع يحاول 'جمع بياناتك' بشكل غير آمن، وهو سلوك يتم حظره برمجياً في معايير الإنترنت الحديثة لحماية المستخدم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les smart-cities de 2026 utilisent-elles des 'Antennes de Gravité' ?",
+    "output": "C'est un terme vulgarisé pour les **Grids de Micro-Tendance**. En 2026, ces capteurs ne mesurent pas la gravité, mais les micro-vibrations des infrastructures via la fibre optique (DAS). Ils permettent au réseau de la ville de 'sentir' le poids du trafic en temps réel et d'ajuster les fréquences 6G pour privilégier les zones où la densité de population augmente soudainement (par exemple, à la sortie d'un métro).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Spectral Polymorphism' in 2026 military-grade Wi-Fi?",
+    "output": "**Spectral Polymorphism** is a 2026 anti-jamming technique where the signal constantly changes its 'shape'—switching between different frequencies, modulations, and pulse durations in a non-linear pattern. To an eavesdropper or a jammer, the transmission looks like white noise. Only the synchronized receiver knows the 'Polymorphic Sequence' to reconstruct the data, making it the most secure wireless link available in 2026.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التوجيه القائم على المحتوى' (Content-Centric Networking) في 2026؟",
+    "output": "في 2026، انتقلنا من بروتوكول IP (أين الجهاز؟) إلى CCN (ما هو المحتوى؟). عندما تطلب فيديو مشهور، لا يذهب الطلب إلى خادم بعيد؛ بل يقوم الشبكة بالبحث عن 'نسخة مخبأة' (Cache) في أقرب راوتر أو حتى هاتف جارك الذي شاهد الفيديو للتو. هذا يقلل التأخير بنسبة 90% ويوفر استهلاك البيانات العالمي لأن المعلومة تتحرك لأقصر مسافة ممكنة داخل 'خلايا' الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Cryptographie Homomorphe' appliquée au Cloud en 2026 ?",
+    "output": "La **Cryptographie Homomorphe** permet de traiter des données sans jamais les déchiffrer. En 2026, vous pouvez envoyer vos dossiers médicaux cryptés à un serveur d'IA pour analyse ; l'IA effectue les calculs sur les données 'brouillées' et vous renvoie un résultat crypté. Le serveur n'a jamais accès à vos informations en clair, garantissant une confidentialité totale même en cas de piratage du centre de données.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic Network Slicing' for 2026 autonomous emergency vehicles?",
+    "output": "**Dynamic Network Slicing** allows the 2026 6G core to instantly carve out a 'Virtual Private Lane' for an ambulance or fire truck. When an emergency is detected, the network reallocates bandwidth from non-essential services (like video streaming or software updates) in a 1km radius around the vehicle. This ensures the ambulance has 100% signal reliability for its remote-surgery tools and traffic-light pre-emption systems.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يستخدم جراحو 2026 'شبكات اللمس الفائق' (Ultra-Haptic Networks)؟",
+    "output": "هذه الشبكات في 2026 تتميز بتأخير 'شبه صفري' (أقل من 0.5 ملي ثانية). في الجراحة عن بُعد، يحتاج الطبيب إلى 'الشعور' بمقاومة الأنسجة عبر القفازات الذكية. إذا تأخرت إشارة 'اللمس' عن صورة الفيديو، يفقد الجراح الدقة. تقنية **Ultra-Haptic** تدمج بيانات اللمس والصوت والصورة في حزمة واحدة ذات أولوية قصوى، مما يجعل الجراحة عبر القارات تبدو وكأنها تتم في نفس الغرفة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon smartphone 2026 affiche-t-il 'Connexion par Symbiose' (Symbiotic Link) ?",
+    "output": "La **Connexion par Symbiose** est une fonction de 2026 où votre téléphone utilise les capteurs et l'antenne d'un autre appareil proche (comme votre montre ou votre voiture) pour renforcer son propre signal. Si vous êtes dans un sous-sol, votre téléphone 'emprunte' la connexion satellite de votre voiture restée dehors via un lien ultra-rapide. Les appareils travaillent ensemble comme un seul organisme pour garantir que vous ne perdez jamais le réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Atomic-Scale Data Sharding' in 2026 blockchain nodes?",
+    "output": "**Atomic-Scale Sharding** breaks the 2026 global ledger into trillions of micro-shards, each the size of a single transaction. Instead of every node storing the whole chain, they store 'Probabilistic Witnesses.' In 2026, this allows a smartwatch to act as a full-validator node, as the storage and compute requirements are reduced by 99.9% while maintaining the mathematical security of the entire decentralized network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Spectrum Foraging' وكيف يطيل عمر بطارية هواتف 2026؟",
+    "output": "تقنية **Spectrum Foraging (البحث عن الترددات)** تجعل الهاتف يبحث عن 'أقل الترددات ازدحاماً' وأكثرها كفاءة طاقية في كل ثانية. في 2026، بدلاً من التمسك بتردد 5G قوي ولكنه مستنزف للبطارية، قد ينتقل الهاتف لتردد راديو منخفض الطاقة 'مهجور' لإرسال إشعارات الخلفية. هذا الذكاء في اختيار التردد المناسب للمهمة المناسبة يقلل استهلاك مودم الشبكة للطاقة بنسبة تصل إلى 40%.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Routage Élastique' (Elastic Routing) pour les événements VR en direct de 2026 ?",
+    "output": "Le **Routage Élastique** est une technologie de 2026 qui adapte la résolution de votre flux VR en fonction de l'endroit où vous 'regardez'. Si vous tournez la tête vers la gauche, le réseau alloue 90% de la bande passante à cette zone précise de l'image, tout en dégradant la zone que vous ne voyez pas. Cela permet de diffuser des mondes virtuels d'une fidélité incroyable sans saturer votre connexion internet domestique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Explain the concept of 'Beamforming' in 802.11ac/ax Wi-Fi standards.",
+    "output": "Beamforming is a signal processing technique that uses multiple antennas to direct radio waves toward a specific client device rather than broadcasting in all directions. By adjusting the phase and amplitude of the signals from different antennas, the router creates constructive interference at the receiver's location, improving signal strength, range, and throughput.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Load Average' sous Linux et comment interpréter ses trois valeurs ?",
+    "output": "Le Load Average représente la charge système moyenne (nombre de processus en attente ou utilisant le CPU) sur des périodes de 1, 5 et 15 minutes. Sur un système mono-cœur, une valeur de 1.00 signifie que le CPU est utilisé à 100 %. Sur un système multi-cœurs, il faut comparer ces valeurs au nombre total de cœurs pour déterminer si le système est saturé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي وظيفة الـ 'Access Control List' (ACL) بنوعيها القياسي (Standard) والموسع (Extended)؟",
+    "output": "تُستخدم الـ ACL لفلترة حركة المرور. الـ ACL القياسية تقوم بالفلترة بناءً على 'عنوان مصدر IP' فقط وتوضع عادة بالقرب من الوجهة. أما الـ ACL الموسعة، فتقوم بالفلترة بناءً على 'عنوان المصدر، عنوان الوجهة، نوع البروتوكول (TCP/UDP)، ورقم المنفذ'، مما يوفر تحكماً أدق وتوضع عادة بالقرب من المصدر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Route Summarization' (Supernetting) and why is it used in large networks?",
+    "output": "Route summarization is the process of advertising multiple contiguous networks as a single, shorter prefix. For example, summarizing four /24 networks into one /22. This reduces the size of routing tables, saves memory and CPU on routers, and hides network instability (flapping links) in one part of the network from the rest of the infrastructure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la différence entre un 'Container Registry' et un 'Container Runtime' ?",
+    "output": "Un 'Registry' (comme Docker Hub) est un dépôt centralisé où les images de conteneurs sont stockées et partagées. Un 'Runtime' (comme containerd ou CRI-O) est le logiciel installé sur l'hôte qui est responsable de l'exécution effective des conteneurs en gérant leur cycle de vie et l'isolation des ressources.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح فكرة الـ 'Anycast' وكيف تساهم في تقليل زمن الاستجابة (Latency).",
+    "output": "الـ Anycast هي تقنية توجيه تسمح لعدة خوادم موزعة جغرافياً بمشاركة نفس عنوان IP. عندما يطلب المستخدم خدمة (مثل DNS)، يقوم بروتوكول التوجيه بتوجيه الطلب إلى 'أقرب' خادم فعلي منه. هذا يقلل المسافة التي تقطعها البيانات، مما يؤدي إلى سرعة استجابة أعلى وتوزيع أفضل للأحمال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A network engineer needs to implement 'Port Security'. What is the 'Violation Mode: Restrict'?",
+    "output": "In 'Restrict' mode, when a violation occurs (e.g., an unauthorized MAC address connects), the switch drops packets from the offending source and increments the security violation counter. Unlike 'Shutdown' mode, the port remains up and functional for authorized devices, and a SNMP trap or syslog message is typically sent to alert the administrator.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le principe du 'Shadow IT' et les risques associés pour une entreprise.",
+    "output": "Le Shadow IT désigne l'utilisation de logiciels, d'appareils ou de services cloud par des employés sans l'approbation ou la supervision du département informatique. Les risques incluent des failles de sécurité non colmatées, des fuites de données non contrôlées, des problèmes de conformité (RGPD) et une inefficacité des coûts due à la duplication des services.",
+    "lang": "fr"
+  }
+]

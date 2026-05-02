@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "هل يمكنني تغيير 'اسم' المودم ليظهر للناس بشكل مضحك؟",
+    "output": "طبعاً! يمكنك تسميته 'Gendarmerie Nationale' أو 'Virus_Detected' لإبعاد الجيران المتطفلين. تغيير الاسم (SSID) سهل جداً من إعدادات الواي فاي ولا يؤثر أبداً على سرعة الإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Extender' sans fil si ma box est à l'étage ?",
+    "output": "Oui, mais placez l'extender **au milieu de l'escalier** ou dans le couloir, pas dans la zone où il n'y a plus de signal. Un extender a besoin de bien capter la box pour pouvoir 'répéter' un signal de qualité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set up a 'Static IP' for my PlayStation 5?",
+    "output": "Go to PS5 Settings > Network > Set Up Internet Connection. Choose Manual. Use IP: **192.168.1.100**, Mask: **255.255.255.0**, Gateway: **192.168.1.1**. This prevents IP conflicts and helps keep your NAT Type stable for online play.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع الدخول لصفحة المودم 192.168.1.1؟",
+    "output": "تأكد أولاً أنك متصل بالواي فاي الخاص بالمودم. إذا كنت تستخدم **VPN**، قم بإيقافه فوراً لأنه يمنعك من رؤية الأجهزة المحلية. إذا لم ينجح الأمر، جرب متصفحاً آخر أو استخدم كابل إيثرنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse fibre ne dépasse pas 90 Mbps alors que j'ai 300 Mbps ?",
+    "output": "C'est le signe classique d'un **câble Ethernet limité à 100 Mbps** (Cat5) ou d'un port LAN 'Fast Ethernet'. Pour dépasser 100 Mbps, tout votre équipement (câble et PC) doit être compatible **Gigabit (1000 Mbps)**. Vérifiez vos câbles !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it safe to share my Wi-Fi password via QR Code?",
+    "output": "Yes, it's safer than writing it on a piece of paper! The QR code just encodes the text. Just make sure you only show the code to people you trust, as they will have full access to your network once they scan it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر 'المطر' على سرعة الألياف البصرية؟",
+    "output": "لا، الألياف البصرية محصنة تماماً ضد المطر والرطوبة لأنها تنقل الضوء داخل زجاج معزول. الـ ADSL هو من يتأثر بالمطر لأن الماء قد يدخل لأسلاك النحاس ويسبب تشويشاً. الألياف هي ملكة الاستقرار في الشتاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer les publicités directement depuis ma box ?",
+    "output": "Changez vos serveurs DNS pour ceux d'**AdGuard DNS** (94.140.14.14). Cela filtrera une grande partie des publicités et des traqueurs sur tous les appareils de la maison (TV, téléphones, PC) sans installer d'application.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Packet Loss' in Fortnite?",
+    "output": "Packet loss means data is getting 'lost' between you and the server. This is almost always a Wi-Fi issue. Use an Ethernet cable. If you can't, try changing your Wi-Fi channel to one that isn't being used by your neighbors (use an app like Wi-Fi Analyzer).",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحتاج لـ 'فلتر' (Splitter) في خيط الهاتف؟",
+    "output": "الفلتر يقوم بفصل إشارة 'الصوت' عن إشارة 'الإنترنت'. بدونه، ستسمع وشوشة في الهاتف، والإنترنت ستنقطع في كل مرة ترفع فيها السماعة. هو قطعة صغيرة لكنها ضرورية جداً لاستقرار الـ ADSL.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher ma box sur un panneau solaire ?",
+    "output": "Oui, à condition d'avoir un régulateur de tension stable à 12V. Les box n'aiment pas les variations. Si votre installation solaire est bien faite, c'est un excellent moyen d'avoir un internet gratuit et écologique !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I see who is currently connected to my Wi-Fi?",
+    "output": "Log into your router (192.168.1.1) and look for **'DHCP Client List'** or **'Connected Devices'**. It will show you the names of all phones, TVs, and PCs currently using your bandwidth. If you see 'Unknown,' it's time to change the password!",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام 'خيط إيثرنت' بطول 50 متر؟",
+    "output": "نعم، كابلات الإيثرنت (Cat6) تعمل بكفاءة عالية حتى طول 100 متر بدون فقدان في السرعة. يمكنك ربط غرفتين بعيدتين أو حتى جارك الموثوق بكابل طويل دون خوف من ضياع الإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box fibre a-t-elle besoin d'un boîtier ONT séparé ?",
+    "output": "L'ONT est le traducteur : il transforme le signal lumineux de la fibre en signal électrique pour votre routeur. Certaines box récentes l'ont intégré à l'intérieur, d'autres non. C'est juste une question de modèle de matériel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi doesn't have a valid IP' on a Chromebook?",
+    "output": "Click the time > Settings > Network > Wi-Fi. Click the small arrow next to your network and select **'Forget'**. Then, turn Wi-Fi off and back on. Re-entering the password fresh usually fixes the handshake issue on ChromeOS.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل لمبة 'WLAN' في المودم؟",
+    "output": "WLAN تعني 'الشبكة اللاسلكية'. إذا كانت مشتعلة، فالواي فاي شغال. إذا كانت تومض بسرعة، فهناك أجهزة تقوم حالياً بنقل البيانات. إذا كانت مطفأة، فالواي فاي معطل ويمكنك تشغيله من الزر الخلفي أو الإعدادات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma box pour charger mon téléphone via le port USB ?",
+    "output": "Oui, mais ce sera très lent. Le port USB d'une box délivre très peu d'ampérage (environ 0.5A). C'est suffisant pour une urgence, mais cela prendra des heures pour charger un smartphone moderne. Utilisez plutôt votre chargeur mural.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I disable 'IPv6' and why would I want to?",
+    "output": "Some older apps and websites glitch when they see an IPv6 address. To disable it on Windows: Network Settings > Change Adapter Options > Right-click Wi-Fi > Properties > Uncheck 'Internet Protocol Version 6'. It can sometimes solve weird connection issues.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تمديد 'خيط الألياف الأصفر' بنفسي؟",
+    "output": "لا تحاول ذلك أبداً! هذا الخيط يحتوي على زجاج رقيق جداً. أي ثنية خاطئة أو كسر داخلي سيؤدي لفقدان الإنترنت تماماً. إذا أردت تغيير مكان المودم، اتصل بالتقني لعمل تمديد احترافي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I changed my Wi-Fi password but my old laptop is still connected. Is my router haunted?",
+    "output": "Not haunted, just efficient! Routers don't usually kick off active sessions immediately. To force everyone out, you need to go to your router settings and click 'Reboot' or 'Restart.' Once it wakes up, it will demand the new 'secret handshake' from every device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر شبكة 5GHz في هاتفي رغم أن المودم يدعمها؟",
+    "output": "هناك احتمالان: إما أن هاتفك قديم ولا يدعم هذه التقنية، أو أن المودم مضبوط على 'قناة' (Channel) لا يراها الهاتف. جرب الدخول للإعدادات وتغيير قناة الـ 5GHz إلى رقم محصور بين 36 و 48. ستظهر الشبكة فجأة وكأنها سحر!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le 'Mode Éco' de ma box réduit ma vitesse internet ?",
+    "output": "Généralement oui. Le Mode Éco réduit souvent la puissance du processeur et la portée du Wi-Fi pour économiser quelques centimes d'électricité. Si vous voulez profiter de vos 100 Mbps partout, désactivez-le. Gardez la pleine puissance pour vos téléchargements !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 80' to host a private website at home?",
+    "output": "Technically yes, Port 80 is for HTTP. But be careful: many ISPs block incoming traffic on Port 80 to prevent people from running commercial servers. If it doesn't work, try Port 8080—it’s the classic 'back door' for home developers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط مودمين في نفس البيت بخط هاتف واحد؟",
+    "output": "لا يمكنك تشغيلهما 'معاً' في نفس الوقت على نفس الخط، لأن الإشارة ستتصادم (Conflict). لكن يمكنك استخدام مودم واحد كجهاز رئيسي، وربط الثاني معه عن طريق كابل LAN ليصبح 'موزعاً' (Access Point) في غرفة أخرى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box chauffe plus quand je regarde du streaming en 4K ?",
+    "output": "Le streaming 4K demande un énorme travail de 'décodage' et de transfert de données au processeur de la box. C'est comme faire courir un marathon à votre modem. Assurez-vous qu'il n'est pas enfermé dans un meuble TV fermé, sinon il risque de s'éteindre par sécurité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix the 'DNS_PROBE_FINISHED_NO_INTERNET' error on Chrome?",
+    "output": "Your browser is basically saying 'I can't find the map to the internet.' Open Command Prompt as Admin and type `ipconfig /flushdns`. This clears the old, broken maps and forces your PC to ask the router for a fresh path.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'DMZ' وهل هي آمنة للبلايستيشن؟",
+    "output": "الـ DMZ تفتح جميع الأبواب (Ports) لجهاز واحد. هي ممتازة للبلايستيشن لتحصل على 'NAT Type 1' وتتخلص من اللاغ، وهي آمنة نسبياً للكونسول. لكن **إياك** أن تضع حاسوبك الشخصي في الـ DMZ، لأنه سيصبح مكشوفاً تماماً للمخترقين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble RJ11 (téléphone) de 30 mètres ?",
+    "output": "C'est déconseillé. Plus le câble RJ11 est long, plus le signal ADSL s'affaiblit et devient sensible aux parasites électriques (frigo, clim). Si vous devez éloigner la box, préférez un long câble Ethernet (RJ45), qui est blindé et ne perd pas de vitesse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My Wi-Fi signal is full in the kitchen, but I can't send a WhatsApp message. Why?",
+    "output": "This is 'Phantom Wi-Fi.' Your phone sees the router, but the router can't 'hear' your phone back. The kitchen is full of metal and tiles that reflect signals. Try moving your router to a more central, open area—away from the fridge!",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف أن شخصاً ما يسرق الإنترنت من جهازي؟",
+    "output": "ادخل لصفحة المودم (192.168.1.1) وابحث عن قائمة 'DHCP Client List'. إذا وجدت أسماء أجهزة غريبة (مثل iPhone-de-Karim وأنت لا تملك أيفون)، فقم بتغيير كلمة السر فوراً وعطل خاصية الـ WPS.",
+    "lang": "ar"
+  }
+]

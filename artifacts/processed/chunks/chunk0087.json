@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "المودم يظهر ضوءا برتقاليا بدلا من الأخضر، ما المشكلة؟",
+    "output": "الضوء البرتقالي في معظم الأجهزة يعني أن هناك اتصالا بالشبكة لكنه ضعيف أو أن السرعة محدودة بـ 100 ميجابت بدلا من 1000. تأكد من جودة الكابل الموصل بالكمبيوتر أو أعد تشغيل الجهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma tablette ne capte plus le WiFi dans ma chambre ?",
+    "output": "Il est possible qu'un nouvel objet metallique ou un miroir ait ete place entre vous et la box. Essayez de reorienter les antennes de votre routeur ou d'installer un repeteur pour etendre la couverture.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser ma box dans une autre maison ?",
+    "output": "Non, votre box est liee logiquement a votre ligne physique et a votre adresse. Si vous l'emmenez chez un ami, elle ne pourra pas s'authentifier sur le reseau car l'identifiant de la ligne sera different.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi la difference entre le WiFi 6 et le WiFi 5 ?",
+    "output": "Le WiFi 6 est plus rapide, mais surtout plus intelligent. Il peut gerer beaucoup plus d'appareils connectes en meme temps sans ralentissement. C'est comme passer d'une route a deux voies a une autoroute a six voies.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon fils joue en ligne et ca fait ramer mon Netflix, pourquoi ?",
+    "output": "Le jeu en ligne demande une stabilite constante. Si votre connexion est saturee, le routeur doit choisir quel paquet envoyer en premier. Vous devriez activer la fonction QoS pour equilibrer le trafic entre les deux usages.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse est plus basse que ce que j'ai paye ?",
+    "output": "La vitesse annoncee est souvent le maximum théorique par cable. En WiFi, vous perdez naturellement 20 a 30% de la vitesse a cause de l'air et des obstacles. Testez toujours avec un cable ethernet pour verifier la vitesse réelle de votre ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box fait un petit bruit de sifflement, est-ce dangereux ?",
+    "output": "C'est probablement ce qu'on appelle le Coil Whine, un sifflement des composants electriques. Ce n'est pas dangereux, mais cela peut indiquer que le bloc d'alimentation commence a fatiguer. Contactez-nous pour un echange si cela devient genant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment bloquer l'acces internet de mon ado apres 22h ?",
+    "output": "Vous pouvez configurer un planning d'acces dans l'interface de votre box. Il suffit de selectionner son appareil et de definir les plages horaires ou le WiFi lui sera refuse automatiquement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que je peux brancher un disque dur sur ma box ?",
+    "output": "Oui, si votre box possède un port USB. Cela vous permet de partager vos photos et films avec tous les appareils de la maison comme un petit serveur personnel. Verifiez le formatage du disque (souvent FAT32 ou NTFS).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai recu un mail disant que ma facture est impayee, est-ce un vrai ?",
+    "output": "Attention au phishing ! Verifiez toujours l'adresse de l'expéditeur. Nous ne vous demanderons jamais vos coordonnees bancaires par mail. Connectez-vous directement a votre espace client securise pour verifier votre solde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma connexion coupe des que j'utilise le telephone fixe",
+    "output": "C'est un problème classique sur les lignes ADSL. Cela signifie que votre filtre ADSL est defectueux ou mal branche. Assurez-vous que chaque prise telephonique utilisee possede un filtre propre et fonctionnel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My neighbor says my router is interfering with his baby monitor",
+    "output": "Older baby monitors use the 2.4GHz frequency, just like WiFi. You should switch your router to a different channel or move it further away from the wall shared with your neighbor to reduce the noise.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is an IP address and why do I have one?",
+    "output": "An IP address is like your digital home address. It allows the internet to know exactly where to send the data you requested, like a YouTube video, so it doesnt end up on someone elses screen.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my WiFi speed drop when I move to the balcony?",
+    "output": "Outdoor walls are often reinforced with thicker concrete or insulating foil, which are very good at blocking radio waves. Glass doors can also reflect the signal back inside, leaving you with a very weak connection outside.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use an old router as a range extender?",
+    "output": "Yes, if you can run an ethernet cable to it and set it to Access Point mode. It is much more effective than a wireless extender because it gets the full internet speed directly from the source via the cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between MegaBITS and MegaBYTES?",
+    "output": "Internet speed is measured in bits, while file size is measured in bytes. There are 8 bits in a byte. So, a 100Mbps connection actually downloads at about 12.5 Megabytes per second.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I have 5 bars of WiFi but the internet is still slow",
+    "output": "WiFi bars only show the strength of the connection between your device and the router. It doesnt mean the internet coming into the router from the street is fast. The issue is likely with the provider or the main cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Should I choose WPA2 or WPA3 for my security?",
+    "output": "WPA3 is the latest and most secure standard. However, some older devices cannot connect to it. If all your gadgets are new, use WPA3; if you have trouble with older ones, stick with WPA2-AES for now.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can a virus slow down my internet connection?",
+    "output": "Yes, some malware uses your internet in the background to send spam or perform attacks. If your connection is slow only on one specific computer, you should run a deep antivirus scan on that device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is DNS and why should I change it?",
+    "output": "DNS is like a phonebook that turns google.com into numbers. Sometimes our default phonebook is slow. Changing to Google or Cloudflare DNS can make websites feel like they load faster by finding the address quicker.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Will a better router reduce my gaming lag?",
+    "output": "A better router helps if your current one is overwhelmed by too many devices. However, lag is mostly determined by your physical distance from the game server and the quality of the cables in your neighborhood.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يجب أن أضع المودم في مكان مرتفع؟",
+    "output": "إشارات الواي فاي تنتشر للأسفل وللخارج مثل المظلة. وضع المودم على الأرض يعني أن نصف الإشارة يمتصه السيراميك والأساسات. وضعه على رف مرتفع يضمن توزيعا أفضل وأوسع في أرجاء المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل سلك التليفون القديم ينفع لخدمة الفايبر؟",
+    "output": "لا، الفايبر يستخدم كابلات زجاجية لنقل الضوء، بينما سلك التليفون النحاسي القديم ينقل نبضات كهربائية. سيقوم الفني بتمديد سلك جديد كليا لمنزلك لضمان السرعة العالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو الـ Ping المثالي للألعاب؟",
+    "output": "للألعاب التنافسية، أي شيء أقل من 50 مللي ثانية يعتبر ممتازا. من 50 إلى 100 مقبول، لكن إذا تجاوز الـ 150 ستلاحظ تقطعا في الحركة وتأخرا في الاستجابة للأوامر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا يطلب المودم تحديث النظام (Firmware Update)؟",
+    "output": "هذه التحديثات تسد ثغرات أمنية قد يستغلها المخترقون، وتحسن من أداء الواي فاي وتوافق الجهاز مع الهواتف الجديدة. لا تقم أبدا بفصل الكهرباء أثناء عملية التحديث حتى لا يتلف الجهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني تشغيل بلايستيشن 5 عبر الواي فاي؟",
+    "output": "يمكنك ذلك، لكن للألعاب أونلاين ننصح دائما باستخدام كابل الشبكة. الواي فاي قد يعاني من تداخلات لحظية تسبب (Lag) مفاجئ يخرجك من المباراة، بينما الكابل يوفر استقرارا تاما.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا لا تصل السرعة كاملة في غرفتي البعيدة؟",
+    "output": "كل جدار تمر من خلاله الإشارة يقلل السرعة. في الغرف البعيدة، قد تصلك إشارة ضعيفة لا تدعم السرعة القصوى لباقاتك. الحل هو استخدام مقويات إشارة أو نظام Mesh لتقوية الشبكة هناك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل ضوء الـ DSL الثابت يعني أن الانترنت يعمل؟",
+    "output": "ثبات ضوء الـ DSL يعني أن هناك حرارة في الخط وتوصيلا مع السنترال، لكنه لا يضمن وجود انترنت. يجب أن يكون ضوء Internet أو الـ كره الأرضية أخضر أيضا ليعمل التصفح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أعرف استهلاكي من الجيجات هذا الشهر؟",
+    "output": "أفضل طريقة هي الدخول لتطبيقنا على هاتفك أو موقعنا الرسمي وتسجيل الدخول بحسابك. ستجد عدادا يوضح لك بالضبط كم استهلكت وكم تبقى لك من باقتك الشهرية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل الفايبر يتأثر بالرياح الشديدة؟",
+    "output": "الكابلات المدفونة تحت الأرض لا تتأثر، لكن إذا كانت الكابلات معلقة على أعمدة، فقد تسبب الرياح الشديدة اهتزازا أو انقطاعا في السلك إذا لم يكن مثبتا جيدا. نادرا ما يحدث هذا في الظروف العادية.",
+    "lang": "ar"
+  }
+]

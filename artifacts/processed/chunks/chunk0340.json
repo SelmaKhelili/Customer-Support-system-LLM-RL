@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Upstream Power' in modem settings?",
+    "output": "It measures the strength of the signal your modem sends back to the ISP. If this value is too high (above 50 dBmV), it means your modem is 'shouting' to be heard through a bad line. This usually leads to frequent disconnects. It’s a sign your outdoor wiring needs help.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تختفي شبكة الـ 5GHz أحياناً من القائمة؟",
+    "output": "قد يكون الراوتر قد قام بتفعيل خاصية 'DFS' للبحث عن رادارات جوية، مما يعطل التردد مؤقتاً. أو أنك اخترت قناة عالية جداً لا يدعمها هاتفك. حاول تثبيت القناة على **36 أو 44** في إعدادات الراوتر، فهي القنوات الأكثر توافقاً مع جميع الأجهزة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le mode 'Éco' de ma box réduit ma vitesse ?",
+    "output": "Oui, souvent. Le mode Éco réduit la puissance du signal Wi-Fi et met parfois les ports Ethernet en mode 100 Mbps au lieu de 1 Gbps pour économiser quelques watts. Si vous voulez de la performance brute en 2026, désactivez toutes les options d'économie d'énergie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Stubby' antenna?",
+    "output": "A stubby antenna is a short, small antenna often used on compact routers or IoT hubs. They are discreet but have very low gain. If you want to cover a whole house, avoid stubby antennas and look for routers with long, external high-gain antennas.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حماية أطفالي من 'تيك توك' و 'يوتيوب' في أوقات الدراسة؟",
+    "output": "استخدم خاصية **URL Filtering** في المودم. أضف كلمات مثل `tiktok.com` و `youtube.com` إلى القائمة السوداء وقم بتفعيلها خلال ساعات المذاكرة. بعض الراوترات الحديثة تملك تطبيقاً على الهاتف يتيح لك فعل ذلك بضغطة زر واحدة (Pause Internet).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléchargement s'arrête à 99% ?",
+    "output": "C'est souvent dû à l'antivirus qui scanne le fichier avant de le finaliser, ou à un problème de 'reconstruction' des segments par votre gestionnaire de téléchargement (IDM). Vérifiez aussi que vous avez assez d'espace disque ; Windows a besoin d'un peu de marge pour finir l'écriture.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3-SAE'?",
+    "output": "SAE stands for Simultaneous Authentication of Equals. It’s the core of WPA3 security. It makes it impossible for hackers to use 'offline dictionary attacks' to crack your Wi-Fi password. In 2026, if your router supports WPA3-SAE, use it—it’s the gold standard for home safety.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يفضل استخدام كابل 'SFTP' بدلاً من 'UTP'؟",
+    "output": "كابل **SFTP** مغلف بطبقة حماية من القصدير تمنع التشويش الكهرومغناطيسي. إذا كنت ستمرر الكابل بجانب أسلاك الكهرباء في المنزل، فاستخدام SFTP ضروري لمنع ضياع البيانات. أما الـ **UTP** فهو بسيط وغير محمي، يصلح للمسافات القصيرة بعيداً عن الكهرباء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment tester la qualité de ma ligne sans faire de Speedtest ?",
+    "output": "Faites un 'Ping Test' prolongé vers un serveur stable (ex: `ping 8.8.8.8 -t` sur Windows). Si vous voyez des 'Délais d'attente dépassés' ou des variations brusques (de 40ms à 200ms), votre ligne est instable, même si le Speedtest affiche un bon débit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'VDSL Vectoring'?",
+    "output": "It’s a technology for copper lines that works like noise-canceling headphones. It cancels out the interference between different phone lines in the same cable, allowing VDSL to reach speeds up to 100 Mbps or 200 Mbps. It's the 'last breath' of copper tech before Fiber takes over.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Gateway'؟",
+    "output": "هو عنوان 'البوابة' التي يمر عبرها كل شيء في شبكتك للوصول للإنترنت، وهو غالباً عنوان المودم نفسه (**192.168.1.1**). إذا فقد جهازك هذا العنوان، فلن تستطيع تصفح أي موقع لأن جهازك لا يعرف أين يرسل البيانات للخروج للعالم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi est plus rapide sur mon PC que sur mon téléphone ?",
+    "output": "Les PC portables ont de la place pour de grandes antennes Wi-Fi cachées dans l'écran. Les téléphones ont des antennes minuscules coincées entre la batterie et l'écran. En 2026, un PC avec une carte Wi-Fi 6E aura toujours l'avantage sur un smartphone, même haut de gamme.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Network Congestion'?",
+    "output": "Think of it as a traffic jam. It happens when too many people use the same 'road' (bandwidth) at the same time. In 2026, this usually happens at the ISP level during major events (like a World Cup final) or locally if 5 people are streaming 4K in the same house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقوية الواي فاي بتغيير 'الدولة' (Country) في الإعدادات؟",
+    "output": "نعم، في بعض الراوترات، اختيار 'United States' يرفع قوة البث قليلاً لأن القوانين هناك تسمح بقدرة إرسال أعلى من أوروبا. لكن احذر، فقد تتداخل مع ترددات غير مسموح بها محلياً وتسبب مشاكل في الاتصال لبعض أجهزتك القديمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment redémarrer ma box à distance ?",
+    "output": "Si vous avez un routeur moderne avec une application (TP-Link Cloud, Asus Router App), vous pouvez le faire depuis n'importe où dans le monde via la 4G. Sinon, vous devez activer l'option 'Remote Management' dans l'interface, mais c'est moins sécurisé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Guest Network' isolation?",
+    "output": "It’s a setting that allows guests to use your internet but prevents them from seeing your private files, your smart cameras, or your printer. In 2026, always use this when giving your Wi-Fi password to visitors—keep your digital 'living room' private.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينطفئ المودم تلقائياً عند تحميل ملفات كبيرة؟",
+    "output": "هذا دليل قاطع على مشكلة في **الطاقة**. التحميل المكثف يرفع من استهلاك المعالج للكهرباء؛ إذا كان 'الترانسفو' قديماً أو ضعيفاً، فإنه يفشل في تزويد المودم بالطاقة اللازمة فينطفئ الجهاز. استبدل المحول بآخر أصلي (12V/2A) وسيزول المشكل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre Wi-Fi Direct et le Wi-Fi classique ?",
+    "output": "Le Wi-Fi classique passe par un routeur. Le **Wi-Fi Direct** permet à deux appareils (comme deux téléphones ou une télé et un téléphone) de se connecter directement sans routeur. C'est ce qui est utilisé pour le transfert de fichiers ultra-rapide ou le partage d'écran (Miracast).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' vs 'Bandwidth'?",
+    "output": "Bandwidth is how much water can flow through a pipe (speed). Latency is how long it takes for the first drop to arrive (ping). For Netflix, you want bandwidth. For gaming or Zoom calls, you want low latency. You can have a huge pipe that is very long—slow to start, but fast once it flows.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Static DHCP'؟",
+    "output": "تسمح لك بحجز عنوان IP معين لجهاز معين (مثل الطابعة أو البلايستيشن) بحيث لا يتغير أبداً حتى لو أعدت تشغيل المودم. هذا يسهل عليك الوصول لتلك الأجهزة دائماً عبر نفس العنوان دون الحاجة للبحث عنها في كل مرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon routeur a 6 antennes ? Est-ce plus puissant ?",
+    "output": "Pas forcément plus 'puissant' (la limite légale est la même), mais plus 'intelligent'. Plus d'antennes permettent de mieux gérer le **Beamforming** et le **MU-MIMO**, offrant une connexion plus stable à 10 personnes en même temps. C'est une question de capacité, pas de force brute.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SSH' access on a router?",
+    "output": "SSH is a secure way to access your router's command line. It’s for power users who want to configure advanced settings or scripts that aren't available in the web menu. Unless you are a Linux pro, keep SSH **disabled** to prevent hackers from brute-forcing your router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يسخن كابل الألياف البصرية؟",
+    "output": "في الحقيقة، كابل الألياف **لا يسخن أبداً** لأنه لا ينقل تياراً كهربائياً. إذا شعرت بحرارة، فهي آتية من المودم نفسه وانتقلت للرأس البلاستيكي للكابل. تأكد من أن المودم في مكان جيد التهوية لأن الحرارة هي العدو الأول للإلكترونيات في صيف الجزائر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise un répéteur sur mon Wi-Fi ?",
+    "output": "Dans votre liste d'appareils (DHCP Client List), cherchez des adresses MAC qui commencent par les mêmes 6 chiffres que des marques de répéteurs (comme TP-Link ou Xiaomi). Si vous voyez un appareil inconnu qui reste connecté 24h/24, c'est probablement un répéteur caché.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi Protected Setup' (WPS) button?",
+    "output": "It’s a button that lets you connect devices without typing a password. While convenient, it’s a massive security hole. In 2026, most experts recommend disabling it entirely in the settings because it can be easily bypassed by simple hacking tools.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تركيب 'مروحة' صغيرة للمودم؟",
+    "output": "نعم، وهي فكرة عبقرية خاصة في المناطق الحارة. مروحة USB بسيطة توضع تحت المودم يمكن أن تخفض حرارته بـ 15 درجة، مما يطيل عمره الافتراضي ويمنع تقطعات الإنترنت الناتجة عن تشنج المعالج بسبب الحرارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon ping est meilleur en 4G qu'en ADSL ?",
+    "output": "C'est possible si votre ligne ADSL est vieille et pleine de 'bruit' (parasites). La 4G LTE-Advanced en 2026 offre une latence très faible vers les serveurs locaux. Cependant, la fibre (FTTH) reste imbattable et sera toujours meilleure que la 4G et l'ADSL réunis.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jumbo Frames'?",
+    "output": "Jumbo Frames are Ethernet packets larger than the standard 1500 bytes. They can speed up file transfers between PCs on your local network. However, don't enable them unless **every** device on your network supports them, or you'll experience weird connection drops.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي وظيفة 'السبليتر' (Splitter) في خطوط الـ ADSL؟",
+    "output": "هو مرشح (Filter) يقوم بفصل ترددات الصوت عن ترددات الإنترنت. بدونه، ستسمع 'وشوشة' قوية عند رفع سماعة الهاتف، وقد تنقطع الإنترنت في كل مرة يتصل فيها شخص ما بالهاتف الثابت. في الألياف البصرية، لا نحتاج للسبليتر أبداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment optimiser mon routeur pour Netflix 4K ?",
+    "output": "1. Utilisez la bande 5 GHz. 2. Réglez la largeur de canal sur 80 MHz. 3. Assurez-vous que personne ne fait de 'Torrent' en même temps. Netflix 4K demande environ 25 Mbps stables ; si votre Wi-Fi fluctue, la qualité tombera en 1080p instantanément.",
+    "lang": "fr"
+  }
+]

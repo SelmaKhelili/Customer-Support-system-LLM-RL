@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment savoir si quelqu'un 'vampirise' mon Wi-Fi ?",
+    "output": "Regardez la liste des 'Connected Devices' dans votre interface de gestion. Si vous voyez un appareil nommé 'Android-7482' alors que tout le monde a un iPhone chez vous, vous avez un squatteur. En 2026, changez immédiatement votre mot de passe et désactivez le WPS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Beamforming' and how does it help a moving target?",
+    "output": "Beamforming allows the router to focus the signal directly toward your device rather than broadcasting it everywhere. In 2026, as you walk through your house with a laptop, the router 'steers' the beam to follow you, maintaining a much stronger connection than old routers could.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تختفي الإنترنت عند هطول الأمطار الغزيرة؟",
+    "output": "في الألياف البصرية، هذا لا يحدث عادة لأن الكابلات تحت الأرض ومحمية. لكن في الـ ADSL القديم، مياه الأمطار قد تدخل في 'علب التوزيع' في الشارع وتسبب تماساً كهربائياً (Short circuit) في أسلاك النحاس، مما يؤدي لانقطاع الخدمة حتى تجف الأسلاك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Traceroute' et à quoi ça sert ?",
+    "output": "C'est une commande qui montre le chemin exact de vos données vers un site. Si votre jeu lag en 2026, un traceroute permet de voir si le problème est chez vous (1er saut), chez Algérie Télécom (2ème saut) ou sur le serveur du jeu en Europe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SSID Stealth' (Hidden SSID)?",
+    "output": "It's hiding your Wi-Fi name so others can't see it. While it sounds safe, it’s actually quite useless in 2026 because simple software can find hidden networks. Plus, it can make it harder for your own devices to reconnect quickly after a reboot.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حظر المواقع الإباحية من المودم نهائياً؟",
+    "output": "أفضل طريقة في 2026 هي استخدام **DNS عائلي**. غير عناوين الـ DNS في المودم إلى `1.1.1.3` و `1.0.0.3` (Cloudflare Families). سيقوم المودم تلقائياً بحجب تلك المواقع عن كل الأجهزة المتصلة بالواي فاي دون الحاجة لتثبيت برامج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse de téléchargement est différente de celle du Speedtest ?",
+    "output": "Le Speedtest mesure la capacité de votre ligne, mais votre téléchargement réel dépend aussi du serveur en face. Si vous téléchargez un fichier depuis un petit site saturé en 2026, vous n'irez jamais à 300 Mbps, même avec la meilleure fibre du monde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' vs 'Jitter'?",
+    "output": "Latency is the delay (ex: 50ms). Jitter is the *variation* in that delay. If your ping is 50, then 200, then 40, that's high jitter. For a 2026 video call, high jitter is worse than high latency because it makes the audio 'stutter' and cut out.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Airtime Fairness' ولماذا هي مهمة؟",
+    "output": "تمنع هذه الميزة الأجهزة القديمة والبطيئة من 'احتلال' وقت المودم. بدونها، المودم ينتظر الجهاز البطيء حتى ينهي كلامه، مما يبطئ الأجهزة السريعة. في 2026، تفعيلها يضمن أن هاتفك الجديد سيحصل على سرعته الكاملة حتى لو كان هناك حاسوب قديم متصل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment redémarrer sa box à distance ?",
+    "output": "Si votre box le permet, connectez-vous à l'interface via votre téléphone, allez dans 'System Tools' et cliquez sur 'Reboot'. En 2026, certaines box ont même une application mobile dédiée qui permet de faire cela en un clic sans bouger du canapé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MU-MIMO'?",
+    "output": "It stands for Multi-User Multiple Input Multiple Output. It allows your router to talk to multiple devices **simultaneously** rather than one by one. In a house with 10+ devices in 2026, MU-MIMO is what prevents the Wi-Fi from 'choking' when everyone is online.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب بعض المواقع إغلاق الـ 'VPN' للدخول؟",
+    "output": "لأن الـ VPN يمنحك هوية مجهولة، وتستخدمه بعض أنظمة الحماية كـ 'غطاء' للهجمات الإلكترونية. في 2026، البنوك وخدمات البث (مثل Netflix) تمنع الـ VPN للتأكد من أنك في بلدك الأصلي ولحماية حسابك من الاختراق من دول أخرى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Double NAT' ?",
+    "output": "C'est quand vous avez deux routeurs l'un après l'autre qui essaient tous les deux de gérer le réseau. Cela crée des problèmes majeurs pour les jeux en ligne et la domotique. En 2026, la solution est de mettre votre premier modem en mode 'Bridge'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Preamble Puncturing'?",
+    "output": "In older Wi-Fi, if a small part of a channel was busy, the whole channel was blocked. Preamble Puncturing in 2026 allows the router to 'cut out' the busy part and use the rest of the channel anyway. It’s like being able to drive around a single pothole instead of closing the whole road.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تحسين 'البينغ' (Ping) في الألعاب بدون تغيير المودم؟",
+    "output": "1. استخدم كابل إيثرنت (أهم خطوة). 2. أغلق تطبيقات التحميل في الخلفية (مثل Steam أو التورنت). 3. تأكد من اختيار 'أقرب سيرفر' في إعدادات اللعبة (عادة أوروبا). في 2026، هذه الخطوات تقلل البينغ بنسبة تصل لـ 40%.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les box chauffent-elles autant ?",
+    "output": "Ce sont de petits ordinateurs qui travaillent 24h/24. En 2026, avec les débits de la fibre, le processeur interne doit calculer des millions de paquets par seconde. Assurez-vous de ne pas poser votre box sur un autre appareil chaud comme un décodeur TV.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'IPv6' and why should I care in 2026?",
+    "output": "The world ran out of IPv4 addresses years ago. IPv6 provides trillions of new addresses. For you, it means a more direct connection to websites and potentially lower lag in gaming, as it removes the need for 'NAT' which can slow down data processing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'Band Steering'؟",
+    "output": "هي ميزة تجعل المودم يقرر عنك؛ إذا كنت قريباً منه، سيوصلك بتردد **5GHz** السريع تلقائياً. وإذا ابتعدت، سينقلك لتردد **2.4GHz** الأقوى في الاختراق. في 2026، هي ميزة رائعة لمن لا يريد تغيير الشبكات يدوياً كلما تحرك في البيت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment cacher ses dossiers sur un réseau local ?",
+    "output": "Désactivez le 'Partage de fichiers et d'imprimantes' dans les paramètres réseau de Windows. En 2026, si vous êtes sur un réseau Wi-Fi partagé (comme une colocation), c'est essentiel pour éviter que vos voisins ne voient vos photos ou documents personnels.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'PoE' (Power over Ethernet)?",
+    "output": "PoE allows you to power a device (like a security camera or a Wi-Fi access point) through the same Ethernet cable that carries data. In 2026, it’s the cleanest way to install smart devices without having to run power cables to every corner of your house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ 'ONT' والـ 'Modem' في تقنية الألياف؟",
+    "output": "الـ **ONT** هو الجهاز الصغير الذي يحول 'الضوء' القادم من الكابل إلى إشارة كهربائية. المودم (أو الراوتر) هو الذي يوزع هذه الإشارة كواي فاي. في مودمات اتصالات الجزائر لعام 2026، غالباً ما يكون الجهازان مدمجين في علبة واحدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi est-il plus lent sur mon téléphone que sur mon PC ?",
+    "output": "Cela peut venir de la puce Wi-Fi de votre téléphone qui est moins puissante, ou du fait que votre PC est branché en Ethernet. En 2026, un PC fixe avec une bonne carte réseau sera toujours plus performant qu'un smartphone, surtout pour les gros téléchargements.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'BSS Coloring'?",
+    "output": "It's a Wi-Fi 6 feature that 'tags' your network with a color. If your neighbor’s Wi-Fi uses a different color, your router will ignore their interference. This is why 2026 Wi-Fi works so much better in crowded apartment buildings than older versions.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني برمجة المودم ليغلق الواي فاي تلقائياً في الليل؟",
+    "output": "ادخل للإعدادات وابحث عن **Wi-Fi Schedule**. يمكنك تحديد وقت (مثلاً من 12 ليلاً إلى 7 صباحاً) ليقوم المودم بإطفاء الموجات تماماً. هذا مفيد لتقليل استهلاك الكهرباء، تقليل الإشعاع أثناء النوم، ومنع الأطفال من السهر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Serveur DNS' ?",
+    "output": "C'est l'annuaire d'Internet. Quand vous tapez `google.com`, le DNS traduit cela en une adresse IP (des chiffres). En 2026, utiliser un DNS rapide comme celui de Cloudflare (1.1.1.1) peut rendre votre navigation beaucoup plus réactive qu'avec le DNS par défaut.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency Compensation' in online gaming?",
+    "output": "It’s a trick used by game developers to make the game feel fair even if players have different pings. In 2026, if you have 40ms and your enemy has 80ms, the server 'rewinds' time slightly to see if your shot actually hit. It's not perfect, but it makes online gaming possible.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا أفعل إذا نسيت كلمة سر 'لوحة تحكم' المودم (Admin)؟",
+    "output": "لا يوجد حل إلا عمل 'Reset' كامل للمودم عبر الضغط بفتحة صغيرة خلف الجهاز بـ 'إبرة' لمدة 10 ثوانٍ. تحذير: هذا سيمسح كل الإعدادات بما فيها اسم المستخدم وكلمة سر اشتراك الإنترنت، لذا تأكد من توفرها لديك قبل البدء في 2026.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la 5G ne remplace-t-elle pas la Fibre ?",
+    "output": "La 5G est rapide mais instable (le signal peut être bloqué par la pluie ou les murs). La Fibre est une connexion physique constante. En 2026, la Fibre reste le 'socle' du domicile pour le travail et le jeu, tandis que la 5G est la solution de secours ou de mobilité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Half-Duplex' vs 'Full-Duplex'?",
+    "output": "Half-Duplex is like a walkie-talkie (one speaks at a time); old Wi-Fi works like this. Full-Duplex is like a phone call (both speak at once); Ethernet works like this. In 2026, Ethernet feels 'snappier' because it doesn't have to wait for the other side to stop talking.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Upstream' ولماذا هو مهم لصناع المحتوى؟",
+    "output": "الـ Upstream هو سرعة 'الرفع'. إذا كنت تريد عمل 'بث مباشر' (Live) أو رفع فيديو ليوتيوب في 2026، فأنت بحاجة لسرعة رفع عالية. الألياف البصرية هي الوحيدة التي توفر رفعاً قوياً ومستقراً، بعكس الـ ADSL الذي كان الرفع فيه ضعيفاً جداً.",
+    "lang": "ar"
+  }
+]

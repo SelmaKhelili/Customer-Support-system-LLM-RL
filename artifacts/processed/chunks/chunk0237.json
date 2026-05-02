@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je avoir un historique de mes paiements sur les 12 derniers mois ?",
+    "output": "Oui, connectez-vous à votre espace client et allez dans 'Historique des Transactions'. Vous pouvez télécharger un récapitulatif annuel en format Excel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني حظر رقم معين من إرسال رسائل نصية لي؟",
+    "output": "يمكنك القيام بذلك من إعدادات الرسائل في هاتفك (قائمة الحظر). نحن لا نوفر حظراً للرسائل النصية الفردية على مستوى الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the 'Ping of Death' and is my router protected against it?",
+    "output": "It's an old cyber-attack involving oversized packets. Modern routers have built-in SPI Firewalls that automatically drop such malicious traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si j'ai gagné au tirage au sort de la semaine ?",
+    "output": "Les gagnants sont contactés personnellement par téléphone par nos services officiels. Nous ne demandons jamais de codes secrets par SMS pour retirer un prix.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يطلب مني التطبيق الوصول إلى 'موقعي الجغرافي'؟",
+    "output": "نحتاج للوصول للموقع لمساعدتك في العثور على أقرب وكالة تجارية ولتحديد جودة التغطية في منطقتك لتحسين الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I set up a fixed phone for an elderly person who only wants to use a corded phone?",
+    "output": "You can connect any standard analog phone to the 'Phone' port of our Fiber/ADSL modem. It will work exactly like a traditional landline.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser mon modem 4G dans un autre pays avec une SIM locale ?",
+    "output": "Seulement si le modem est 'désimlocké'. Nos modems sont généralement verrouillés sur notre réseau. Contactez le support pour le déverrouillage après la fin du contrat.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'الرد الآلي' في حال كان هاتفي خارج التغطية؟",
+    "output": "يمكنك تفعيل خدمة البريد الصوتي. اطلب *21*555#؛ سيتم تحويل كل من يتصل بك إلى بريدك الصوتي عندما يكون هاتفك مغلقاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to link my mobile account to my Google Assistant to check my balance by voice.",
+    "output": "You can do this via the 'Actions on Google' in your Assistant settings. Search for our official 'Telecom Bot' and link your account using your phone number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est éligible au VDSL 50 Mbps ?",
+    "output": "Cela dépend de la distance entre votre maison et le répartiteur (MSAN). Si vous êtes à moins de 800 mètres, vous pouvez atteindre 50 Mbps sans problème.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل كود الشحن *124* رغم أن البطاقة جديدة؟",
+    "output": "تأكد من أنك لم تخدش الأرقام بشكل يغير معالمها. إذا لم يعمل، يمكنك إرسال صورة البطاقة عبر التطبيق وسنقوم بشحنها لك يدوياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل ميزة 'قفل الشريحة' برمز PIN لمنع سرقة بياناتي؟",
+    "output": "انتقل إلى إعدادات الهاتف > الأمان > قفل بطاقة SIM. فعل الخيار وأدخل رمز PIN الافتراضي (عادة 0000). ننصحك بتغييره فوراً لرمز سري خاص بك لضمان عدم استخدام الشريحة في جهاز آخر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am getting an 'RRC Connection Reject' error on my 4G modem. What does this mean?",
+    "output": "This error indicates that the cell tower is currently at maximum capacity and cannot accept new connections. Try restarting your modem to force it to connect to a different, less congested sector.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment puis-je configurer mon propre serveur DNS (comme Cloudflare) sur mon routeur ?",
+    "output": "Accédez à l'interface du routeur, allez dans 'Paramètres LAN' ou 'DHCP'. Remplacez les DNS automatiques par 1.1.1.1 et 1.0.0.1. Cela peut améliorer la vitesse de résolution des sites web.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني تحويل رصيد 'البيانات' (Data) فقط من هاتف إلى آخر؟",
+    "output": "لا، خدمة تحويل الرصيد الحالية تشمل الرصيد المالي فقط. لا يمكن تحويل باقات الإنترنت المفعلة أو أحجام البيانات المتبقية بين الأرقام.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My laptop connects to Wi-Fi but says 'No Internet' while my phone works fine.",
+    "output": "This is likely a DNS cache or IP conflict on your laptop. Open Command Prompt as admin and type 'netsh winsock reset' then 'ipconfig /flushdns' and restart your computer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux demander un relevé de mes connexions internet pour une procédure juridique ?",
+    "output": "Oui, mais ces informations sont confidentielles. Elles ne peuvent être délivrées qu'en réponse à une réquisition officielle des autorités judiciaires ou de la police.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي الخطوات اللازمة لتغيير اسم صاحب العقد في حال الوفاة؟",
+    "output": "يجب على أحد الورثة التوجه للوكالة التجارية مع شهادة الوفاة، الفريضة، وبطاقة هويته الشخصية لنقل العقد لاسمه وضمان استمرار الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I disable 'WPS' on my D-Link router to prevent unauthorized access?",
+    "output": "Login to 192.168.0.1, go to 'Advanced' > 'Wi-Fi Protected Setup' and uncheck the 'Enable' box. This blocks PIN-based hacking attempts on your Wi-Fi.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse de téléchargement est divisée par deux quand je connecte un deuxième décodeur TV ?",
+    "output": "Chaque décodeur réserve une partie de votre bande passante (environ 4 à 8 Mbps) pour garantir une image fluide. C'est ce qu'on appelle la 'priorisation du flux vidéo'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تفعيل ميزة 'التنبيهات' عندما يقترب جهازي من استهلاك كامل سعة الباقة.",
+    "output": "تطبيقنا يرسل تنبيهات تلقائية عند استهلاك 80% و100%. يمكنك أيضاً ضبط 'حد البيانات' من إعدادات الأندرويد ليفصل الإنترنت تلقائياً عند الوصول للسعة المحددة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the difference between 2.4GHz and 5GHz Wi-Fi bands?",
+    "output": "2.4GHz has a longer range but lower speeds and more interference. 5GHz offers much higher speeds and less lag but has a shorter range and struggles with walls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment bloquer l'accès internet à un appareil spécifique à des heures précises ?",
+    "output": "Utilisez la fonction 'Contrôle Parental' ou 'Time Management' dans votre modem. Vous pouvez définir un planning hebdomadaire pour chaque adresse MAC connectée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني استخدام شريحة الهاتف العادية في جهاز 'راوتر 4G'؟",
+    "output": "نعم، ستعمل الشريحة، ولكن من الأفضل استخدام شرائح 'البيانات' المخصصة للمودم لأنها توفر باقات بحجم أكبر وأسعار أفضل للاستهلاك المنزلي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm experiencing 'Packet Loss' during video calls. How can I fix this?",
+    "output": "Packet loss is often caused by Wi-Fi interference. Try switching to a 5GHz band, move closer to the router, or use an Ethernet cable for a direct connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je recharger mon compte via un virement bancaire direct ?",
+    "output": "Le virement bancaire direct est réservé aux clients 'Entreprise'. Pour les particuliers, nous recommandons l'utilisation de l'application mobile avec une carte CIB ou Edahabia.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ماذا أفعل إذا نسيت رمز الـ PUK الخاص بشريحتي؟",
+    "output": "يمكنك العثور على رمز PUK خلف البطاقة البلاستيكية التي جاءت فيها الشريحة، أو عبر تطبيقنا في قسم 'معلومات الشريحة'، أو بالاتصال بخدمة العملاء 100.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I upgrade the RAM or storage on my provided Android TV box?",
+    "output": "The hardware on the provided TV box is fixed and cannot be upgraded. However, you can add external storage (USB drive or SD card) to install more apps.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si quelqu'un a essayé de pirater mon compte client ?",
+    "output": "Vérifiez l'historique des connexions dans l'onglet 'Sécurité' de votre espace client. Si vous voyez des adresses IP ou des appareils inconnus, changez votre mot de passe immédiatement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'تجوال البيانات' (Data Roaming) عند السفر لفرنسا.",
+    "output": "تأكد أولاً من تفعيل 'التجوال' من إعدادات الهاتف، ثم اشترك في 'باقة جواز سفر أوروبا' عبر الكود *100# لضمان عدم احتساب رسوم خارج الباقة.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ماذا يعني الرمز '1000Base-T' المكتوب على الراوتر؟",
+    "output": "يعني أن منافذ الإيثرنت في هذا الجهاز تدعم سرعة تصل إلى **1000 ميغابت (1 جيجابايت)** في الثانية. هذا ضروري جداً في 2026 إذا كان اشتراكك 200 ميغا أو أكثر؛ لأن المنافذ القديمة ستخنق السرعة عند 100 ميغا فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble Ethernet est trop vieux ?",
+    "output": "Regardez l'inscription sur la gaine. Si vous voyez **Cat5** (tout court), il est limité à 100 Mbps. Si c'est **Cat5e** ou **Cat6**, il peut gérer 1 Gbps. Si le connecteur bouge ou si les fils sont apparents, jetez-le : un câble abîmé crée des déconnexions aléatoires insupportables.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MU-MIMO' and do I need it for 2 people?",
+    "output": "MU-MIMO allows the router to talk to multiple devices at once. Even for 2 people, it’s useful if both are streaming 4K or gaming. Think of it as a supermarket with 4 checkout lanes instead of 1. Even with a small line, 4 lanes move faster. In 2026, it's a 'must-have'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يختفي الواي فاي عند تشغيل 'المكنسة الكهربائية'؟",
+    "output": "المحركات الكهربائية القديمة في المكانس تولد 'ضجيجاً كهرومغناطيسياً' قوياً يتداخل مع تردد 2.4GHz. هو تشويش مؤقت يختفي بإطفاء المكنسة. الحل؟ انتقل لتردد **5GHz** فهو محصن ضد هذا النوع من الضجيج المنزلي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les adresses IP publiques changent-elles tout le temps ?",
+    "output": "C'est l'IP dynamique. Algérie Télécom possède moins d'adresses IP que d'abonnés. Ils 'prêtent' donc une adresse à votre box quand elle se connecte. Si vous redémarrez, l'adresse est rendue et une autre vous est attribuée. C'est aussi une petite sécurité contre les hackers qui ciblent une IP fixe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'BSS Coloring' in plain English?",
+    "output": "In a crowded apartment in Algiers, everyone’s Wi-Fi is shouting. BSS Coloring 'paints' your data so your phone knows to ignore the neighbor's 'shouting'. It drastically reduces interference in city areas. It's a key feature of Wi-Fi 6 and 7.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حظر شخص 'محدد' من اليوتيوب فقط؟",
+    "output": "هذا صعب مباشرة من المودم العادي. الأفضل هو استخدام تطبيق **YouTube Kids** للأطفال، أو إعدادات 'العائلة' في جوجل. من المودم، يمكنك فقط حظر موقع يوتيوب بالكامل (youtube.com) عبر خاصية الـ URL Filter.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que redémarrer ma box tous les jours l'abîme ?",
+    "output": "Non, au contraire. Ça permet de vider la mémoire tampon (cache) et de rafraîchir la connexion avec le central. En 2026, beaucoup de routeurs ont une option pour se redémarrer automatiquement à 4h du matin. C'est une excellente habitude pour garder une ligne stable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' and why does it feel like 'heavy air'?",
+    "output": "Latency is the delay. High latency feels like you're moving through honey—you click, and things happen half a second later. In 2026, we don't care about 'speed' as much as we care about 'instant response'. Fiber is the best way to get that 'instant' feeling.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب أن أترك اسم الشبكة 'Idoom_Fiber_XXXX'؟",
+    "output": "لأن هذا الاسم يخبر الجميع (بما فيهم الهاكرز) بنوع المودم الذي تملكه بالضبط. بمجرد معرفة الموديل، يمكنهم البحث عن ثغراته الأمنية المعروفة. غير الاسم لشيء عشوائي لتصعيب المهمة عليهم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma carte réseau est 'Gigabit' ?",
+    "output": "Sur Windows, allez dans les paramètres réseau > État > Propriétés du matériel. Si vous voyez 'Vitesse de connexion : 1000/1000 Mbps', c'est du Gigabit. Si c'est '100/100', votre PC est limité et ne pourra jamais dépasser 100 Mbps, même avec une fibre de 1 Giga.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Configuration Networking'?",
+    "output": "It’s why you can just plug in a printer and your phone 'finds' it without you typing IP addresses. It uses protocols like mDNS and Bonjour. It's magic when it works, and a nightmare to troubleshoot when it doesn't. A quick router reboot usually fixes it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لـ 'القطط' أن تفسد الإنترنت؟",
+    "output": "نعم، وبطريقتين! الأولى هي مضغ كابل الألياف البصرية الرقيق (مما يكسر الزجاج داخله)، والثانية هي الجلوس فوق المودم لأنه دافئ، مما يسد فتحات التهوية ويؤدي لارتفاع حرارته وتهنيجه. أبقِ أليفك بعيداً عن أجهزتك!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les téléchargements s'arrêtent à 99% ?",
+    "output": "Ce n'est pas votre internet, c'est votre antivirus ou votre navigateur qui 'scanne' le fichier final pour vérifier s'il n'y a pas de virus avant de vous le donner. Soyez patient, le dernier 1% est le plus important pour votre sécurité !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7's 320MHz Channel'?",
+    "output": "It's a super-wide lane. Wi-Fi 5 had 80MHz, Wi-Fi 6 had 160MHz. Wi-Fi 7 doubles it again. It allows for insane speeds but it's very sensitive to interference. In a crowded city like Algiers, you might only be able to use it if you are in the same room as the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني الرمز 'RJ45'؟",
+    "output": "هو الاسم التقني للرأس البلاستيكي الموجود في نهاية كابل الإيثرنت. الـ 'RJ' تعني **Registered Jack**. هو المعيار العالمي الذي يربط العالم ببعضه منذ عقود، وما زال هو الملك في 2026 عندما يتعلق الأمر بالاستقرار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser sa caméra Wi-Fi contre les voyeurs ?",
+    "output": "1. Changez le mot de passe par défaut (admin/admin). 2. Désactivez le 'Cloud' si vous ne l'utilisez pas. 3. Mettez à jour le firmware de la caméra. 4. Si possible, placez-la sur un réseau 'Guest' pour qu'elle n'ait pas accès à vos autres données.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and how do I test for it?",
+    "output": "Packet loss is when data 'drops' mid-air. To test, open CMD and type `ping google.com -n 50`. If the result says anything other than '0% loss', your connection is unstable. This is usually caused by bad Wi-Fi signal or a damaged cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تعمل 'سرعة 1 جيجا' على الواي فاي؟",
+    "output": "لأن الواي فاي يضيع جزءاً كبيراً من السرعة في الهواء بسبب التشفير والتدخلات. حتى مع Wi-Fi 6، ستحصل غالباً على 600-800 ميغا. للحصول على الـ 1 جيجا كاملة، يجب أن تستخدم كابل إيثرنت **Cat6a** أو **Cat7**.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les sites sont plus lents à charger le dimanche ?",
+    "output": "En Algérie, le dimanche est le premier jour de la semaine de travail. Les bureaux, les banques et les écoles se connectent tous en même temps le matin. C'est l'heure de pointe du réseau national. Le débit est là, mais les serveurs mettent plus de temps à répondre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Beamforming'?",
+    "output": "Imagine a light bulb vs a flashlight. Standard Wi-Fi is a light bulb (shines everywhere). **Beamforming** is a flashlight; the router 'finds' your phone and focuses the signal directly toward it. It improves range and speed significantly in 2026 devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط مودمين في منزل واحد؟",
+    "output": "لا يمكنك تفعيل اشتراكين على خط واحد، لكن يمكنك ربط المودم الأول بالثاني عبر كابل إيثرنت. المودم الثاني يعمل كـ 'موزع' (Access Point). هذه أفضل طريقة لتغطية الطابق الثاني من منزلك بالإنترنت دون فقدان السرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Proxy' ?",
+    "output": "C'est un intermédiaire. Vous demandez au Proxy, et le Proxy demande au site pour vous. C'est moins complet qu'un VPN car ça ne crypte souvent que le navigateur, pas tout votre PC. En 2026, c'est surtout utilisé pour contourner des blocages scolaires ou de bureaux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPS' and why should I turn it off right now?",
+    "output": "WPS lets you connect with a PIN or a button. The problem? The PIN is very easy for hackers to crack using 'Brute Force' apps. Turning it OFF is the single best thing you can do for your Wi-Fi security today. Use a strong password instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا كان 'البينغ' يرتفع فجأة أثناء اللعب؟",
+    "output": "تأكد من عدم وجود تحديثات ويندوز في الخلفية، أو أن أحداً في المنزل بدأ يشاهد فيديو 4K. إذا كان كل شيء هادئاً، فالمشكلة قد تكون من 'حرارة المودم'. أطفئه لخمس دقائق واتركه يبرد، وسيعود البينغ للاستقرار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le Wi-Fi 7 est rétrocompatible ?",
+    "output": "Oui, absolument. Votre vieux téléphone de 2015 pourra toujours se connecter à une box Wi-Fi 7 de 2026. Mais il ne profitera pas des nouvelles vitesses. C'est comme faire rouler une vieille voiture sur une autoroute toute neuve : ça marche, mais vous n'irez pas plus vite.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and why is it a nightmare?",
+    "output": "It happens when you have two routers plugged into each other. Your data has to pass through two 'checkpoints', which breaks gaming, port forwarding, and VPNs. Fix it by putting the first router in **Bridge Mode**.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصل الإنترنت لغرفة النوم رغم أنها قريبة من الصالون؟",
+    "output": "قد يكون الحائط الفاصل يحتوي على 'خرسانة مسلحة' كثيفة أو تمر داخله أنابيب مياه أو أسلاك كهربائية كثيرة. المعادن والمياه هي ألد أعداء الواي فاي. جرب تغيير زاوية المودم قليلاً أو استخدم جهاز **Mesh** صغير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment nettoyer physiquement son routeur ?",
+    "output": "Utilisez une bombe d'air sec pour chasser la poussière des grilles d'aération. Ne passez jamais de chiffon mouillé ! La poussière bloque la chaleur et peut faire ralentir les performances de votre fibre. Un petit coup de propre tous les 6 mois suffit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Static IP' and do you need it?",
+    "output": "A Static IP never changes. You only need it if you're hosting a website, a professional server, or complex CCTV system. For 99% of people in 2026, the standard Dynamic IP is better for privacy and completely free.",
+    "lang": "en"
+  }
+]

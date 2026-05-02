@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je utiliser un 'Câble plat' Ethernet pour passer sous une porte ?",
+    "output": "Oui, les câbles Ethernet plats sont conçus pour ça. Ils sont moins blindés que les câbles ronds mais pour des distances de moins de 10 mètres, ils fonctionnent parfaitement et ne perdent aucune vitesse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 22' for SFTP? Why is it usually Port 22?",
+    "output": "Yes, Port 22 is the standard for SSH/SFTP. It's Port 22 because it was assigned by IANA in the 90s. We don't block it, but since it's a very common port, expect a lot of 'bots' trying to knock on your door. Use keys, not passwords!",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'إنترنت مجاني' عبر نقاط 'ويفي' العامة.",
+    "output": "نوفر نقاط واي فاي عامة في بعض الساحات والمرافق. للدخول، ابحث عن شبكة باسم شركتنا، افتح المتصفح، وأدخل رقم هاتفك. ستصلك رسالة بها كود التفعيل لتستمتع بإنترنت مجاني لفترة محدودة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I have a 1Gbps Fiber plan, but my download speed is stuck at 100Mbps. My cable is fine. What gives?",
+    "output": "The 'fine' cable might be the culprit. If it's labeled 'Cat5', it physically cannot exceed 100Mbps. You need at least a 'Cat5e' or 'Cat6' cable. Also, check your computer's LAN port; older laptops often have 'Fast Ethernet' (100Mbps) ports instead of 'Gigabit' (1000Mbps) ports.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إعداد 'VLAN' لتشغيل جهاز الاستقبال (IPTV) الخاص بي بشكل أفضل؟",
+    "output": "لتشغيل IPTV بسلاسة، يجب ضبط 'VLAN ID' المخصص للخدمة في إعدادات المودم (عادة ما يكون 10 أو 100 حسب المنطقة). هذا يسمح للمودم بإعطاء أولوية لبيانات الفيديو، مما يمنع التقطيع حتى لو كان هناك تحميل ملفات في نفس الوقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que l'adresse IP publique de ma box change à chaque redémarrage ?",
+    "output": "Oui, pour les particuliers, nous utilisons des adresses IP dynamiques. Si vous éteignez votre box pendant quelques minutes, le serveur DHCP vous attribuera une nouvelle IP au redémarrage. Utile pour contourner certains blocages temporaires sur le web !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm setting up a smart home with 50+ devices. Will your standard modem handle it?",
+    "output": "Honestly? Probably not. Standard ISP modems usually struggle after 20–25 simultaneous Wi-Fi connections. For 50+ devices, you should buy a dedicated 'Wi-Fi 6 Mesh' system, plug it into the modem, and let it handle the heavy lifting while the modem just acts as a gateway.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المودم 'رمز PIN' عند محاولة الاتصال بشبكة الـ 4G؟",
+    "output": "هذا يعني أن شريحة SIM الخاصة بك محمية برمز. يمكنك إدخال الرمز (الافتراضي عادة 0000) من خلال صفحة إعدادات المودم (192.168.1.1). لتجنب هذا الإزعاج مستقبلاً، يمكنك تعطيل طلب رمز الـ PIN نهائياً من إعدادات الأمان في المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un module SFP direct dans mon propre routeur au lieu de votre ONT ?",
+    "output": "C'est complexe. Notre réseau utilise une authentification par numéro de série (SN) et mot de passe (SLID). Si votre routeur permet de cloner ces informations sur le module SFP, cela peut fonctionner, mais nous ne fournissons pas de support technique pour cette configuration 'custom'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between '2.4GHz' and '5GHz' Wi-Fi? Which one should I use?",
+    "output": "Think of 2.4GHz as a 'truck' (slow but goes far/through walls) and 5GHz as a 'sports car' (very fast but only for short distances). Use 5GHz for gaming and 4K streaming in the same room, and 2.4GHz for browsing in the garden or through thick walls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد حظر جميع الأجهزة من الواي فاي ما عدا هاتفي الشخصي. كيف؟",
+    "output": "استخدم خاصية 'MAC Filtering'. أدخل لصفحة المودم، ابحث عن 'Wireless MAC Filter'، اختر 'Whitelist' وأضف عنوان الـ MAC الخاص بهاتفك فقط. هكذا، حتى لو عرف أي شخص كلمة السر، لن يستطيع الاتصال أبداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon téléphone affiche 'Appels d'urgence uniquement' alors que j'ai du réseau. Pourquoi ?",
+    "output": "Cela arrive souvent si votre carte SIM est mal insérée ou si elle est désactivée (abonnement non payé ou ligne expirée). Testez la SIM dans un autre téléphone ; si le problème persiste, il faudra demander un duplicata en agence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I forward 'Port 80' to host a small local website?",
+    "output": "Yes, you can. Just ensure your web server has a static local IP (like 192.168.1.50) so the rule doesn't break when the device reboots. Be aware that hosting a public site on a residential line exposes your home network to more scans and probes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تؤثر الرطوبة في الجدران على سرعة الـ ADSL؟",
+    "output": "نعم، وبشكل كبير! الرطوبة قد تسبب تآكلاً (أكسدة) في الأسلاك النحاسية داخل علبة الهاتف أو في المقبس الجداري. إذا لاحظت تقطعاً في الإنترنت عند هطول الأمطار، فمن الضروري فحص التوصيلات وتنظيفها من الصدأ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux limiter la bande passante de mes enfants depuis le modem ?",
+    "output": "Oui, la plupart de nos modems récents disposent d'une fonction 'QoS' (Quality of Service) ou 'Bandwidth Control'. Vous pouvez entrer l'adresse IP de leur appareil et limiter leur vitesse à 2 Mbps, par exemple, pour garder toute la puissance pour votre travail.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix the 'DNS Server Not Responding' error on Windows?",
+    "output": "Try the 'Power Cycle' first: unplug the modem for 30 seconds. If that fails, manually set your DNS to Google (8.8.8.8 and 8.8.4.4) in your network adapter settings. This bypasses local DNS glitches and is usually much faster.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو 'رصيد الاحتياط' وكيف أستخدمه؟",
+    "output": "رصيد الاحتياط هو خدمة تمكنك من الحصول على مبلغ صغير (مثلاً 50 دج) عندما ينفد رصيدك تماماً. اطلب الكود *100# واختر 'SOS'. سيتم خصم هذا المبلغ تلقائياً مع عمولة بسيطة عند أول عملية شحن قادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je déplacer ma prise de fibre optique dans une autre chambre ?",
+    "output": "La fibre est extrêmement fragile (c'est du verre). Ne tentez pas de la déplacer vous-même car une micro-pliure peut couper le signal. Vous devez demander une intervention technique via le 100 pour qu'un technicien déplace la prise proprement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 22' for SSH safely? I keep seeing login attempts in my logs.",
+    "output": "Port 22 is a magnet for bots. To stay safe, change the 'External Port' in your router to something random like 4422, and forward it to internal Port 22. Also, disable password login and use SSH Keys—it's much more secure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف كم بقي لي من الجيغابايت في باقة الإنترنت؟",
+    "output": "أسهل طريقة هي استخدام تطبيقنا الرسمي أو الاتصال بالكود *100#. ستظهر لك الكمية المتبقية من البيانات وتاريخ انتهاء الصلاحية. ننصحك بتفعيل تنبيهات الاستهلاك لتجنب انتهاء الباقة فجأة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le voyant 'LOS' de mon modem clignote en rouge. Que faire ?",
+    "output": "Le voyant LOS (Loss of Signal) signifie que le signal optique est coupé. Vérifiez que le câble jaune n'est pas débranché ou plié. Si tout semble correct, le problème vient du réseau extérieur. Appelez le service technique, car vous ne pouvez pas le réparer vous-même.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have an 'Open NAT' on my PC but 'Strict NAT' on my Xbox. Why?",
+    "output": "Consoles often need specific ports that PCs don't use. Ensure 'UPnP' is enabled in your modem settings. If that doesn't help, give your Xbox a static IP and put it in the 'DMZ'—this opens all ports for the console and should give you an 'Open NAT'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع شحن رصيدي باستخدام بطاقة تعبئة قديمة؟",
+    "output": "تأكد من تاريخ صلاحية البطاقة المكتوب في الخلف. إذا كانت الصلاحية منتهية، فلن يقبلها النظام. أيضاً، تأكد من إدخال الأرقام الـ 16 بشكل صحيح. إذا قمت بإدخالها خاطئة 5 مرات، سيتم حظر عملية الشحن مؤقتاً لحمايتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est éligible au VDSL ?",
+    "output": "Le VDSL dépend de votre distance par rapport au central (MSAN). Si vous êtes à moins de 800 mètres, vous pouvez atteindre 50 Mbps. Vous pouvez vérifier l'éligibilité sur notre site web ou en demandant un test de ligne en agence commerciale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 443' for a VPN to bypass a firewall?",
+    "output": "Yes, Port 443 (HTTPS) is rarely blocked since most websites use it. Setting your VPN (like OpenVPN) to use TCP Port 443 is a classic trick to get connected in restricted environments like offices or hotels.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تغيير اسم شبكة الواي فاي إلى اسم مخفي. هل هذا مفيد للأمان؟",
+    "output": "إخفاء الشبكة (Hide SSID) يجعلها غير مرئية للبحث العادي، لكن المحترفين يمكنهم العثور عليها بسهولة. هي خطوة جيدة للخصوصية، لكن الأهم هو استخدام كلمة سر قوية بتشفير WPA2 أو WPA3 لضمان حماية حقيقية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux brancher deux modems sur la même ligne téléphonique ?",
+    "output": "Non, une ligne ADSL/VDSL ne peut synchroniser qu'un seul modem à la fois. Si vous branchez un deuxième modem, ils entreront en conflit et aucun des deux ne fonctionnera correctement. Pour étendre le réseau, utilisez un routeur ou un répéteur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi doesn't have a valid IP configuration' on Android?",
+    "output": "Go to your Wi-Fi settings, long-press your network, and select 'Forget'. Then reconnect. If it still fails, change the IP settings from 'DHCP' to 'Static' and manually enter an IP like 192.168.1.15. This often bypasses DHCP handshake bugs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني دفع فاتورة الإنترنت من الخارج؟",
+    "output": "نعم، يمكنك استخدام تطبيقنا أو الموقع الرسمي والدفع بواسطة البطاقة البنكية الدولية (Visa/Mastercard) عبر بوابات الدفع الإلكتروني المتاحة. ستتم العملية فوراً ويتم تمديد اشتراكك تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon débit chute drastiquement le soir à partir de 20h. Est-ce normal ?",
+    "output": "C'est ce qu'on appelle la 'saturation de l'heure de pointe'. Beaucoup d'utilisateurs se connectent simultanément dans votre quartier. Si vous êtes en ADSL, c'est courant. Passer à la Fibre Optique résout généralement ce problème car la capacité est bien plus grande.",
+    "lang": "fr"
+  }
+]

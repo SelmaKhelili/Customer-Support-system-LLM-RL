@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I ordered a new phone yesterday, how do I track the shipping?",
+    "output": "You can track it in the app under 'My Orders'. I also see the UPS tracking number just generated; it should be delivered by tomorrow evening.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I don't like the color of the new phone I bought. Can I return it?",
+    "output": "Yes, we have a 14-day return policy. You can bring it to any retail store with the box and receipt. Please note there is a $35 restocking fee.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I add insurance to my new phone?",
+    "output": "You have 30 days from purchase to add device protection. You can add the $15/month insurance plan via the app under 'Device Management' > 'Add Protection'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I broke my phone. How do I file an insurance claim?",
+    "output": "To file a claim, visit our partner portal at Asurion.com/claims. Have your phone number and device make/model ready. The deductible is $99 for a full replacement.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I cancel my phone insurance?",
+    "output": "You can cancel device protection at any time. Log into your account, go to 'Add-ons', select the insurance plan, and click 'Remove Feature'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I join your customer rewards program?",
+    "output": "Our rewards program is free to join! Open the app, tap the 'Rewards' icon at the bottom, and click 'Enroll'. You'll start earning points on your next bill.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up TTY mode for the hearing impaired?",
+    "output": "On iPhone, go to Settings > Accessibility > RTT/TTY and turn it on. On Android, go to Settings > Accessibility > Hearing enhancements to enable TTY modes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I receive my monthly bill in Braille?",
+    "output": "Absolutely. We provide alternative billing formats free of charge. I have updated your account preferences, and your future statements will be mailed in Braille.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you offer a discount for seniors?",
+    "output": "Yes, we offer an 'Unlimited 55+' plan that gives customers aged 55 and older a $15 monthly discount per line. You can verify your age online to switch.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I apply for the first responder discount?",
+    "output": "We appreciate your service. Please visit our website's 'First Responder' page and verify your status using the ID.me portal. The 20% discount will apply immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am a teacher, how do I get the education discount?",
+    "output": "Teachers get $10 off per month. Visit our 'Education Offers' page, upload a recent pay stub or your faculty ID, and the discount will be added to your account.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change my account language preference to Spanish?",
+    "output": "Log into your account, go to 'Profile Settings', and under 'Communication Preferences', select 'Español'. All future emails and bills will be in Spanish.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How can I find the nearest retail store?",
+    "output": "You can use the 'Store Locator' feature in our app or website. Enter your zip code, and it will show you the closest locations and their operating hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I book an appointment so I don't have to wait in line at the store?",
+    "output": "Yes! Use the Store Locator online, select your preferred location, and click 'Book Appointment'. You can choose a date and time that works best for you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to file a formal complaint about a rude store employee.",
+    "output": "I sincerely apologize for that experience. I am opening a feedback ticket right now. Please tell me the store location and date so I can escalate this to the district manager.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am not satisfied with this answer. I want to speak to a supervisor.",
+    "output": "I understand your frustration. Please hold for just a moment while I transfer you to the floor supervisor, who will be able to assist you further.",
+    "lang": "en"
+  },
+  {
+    "instruction": "¿Cómo pago mi factura por teléfono?",
+    "output": "Puede pagar llamando al 611 desde su celular. El sistema automatizado le guiará paso a paso para procesar su pago con tarjeta de crédito de forma segura.",
+    "lang": "es"
+  },
+  {
+    "instruction": "Mi internet en casa está muy lento hoy.",
+    "output": "Vamos a solucionarlo. Por favor, desconecte el enrutador de la corriente eléctrica por 30 segundos, vuelva a conectarlo y espere a que las luces se enciendan por completo.",
+    "lang": "es"
+  },
+  {
+    "instruction": "Voy a viajar a México, ¿necesito comprar un plan de roaming?",
+    "output": "No es necesario. Las llamadas, textos y datos en México y Canadá ya están incluidos de forma gratuita en su plan ilimitado actual. Úselo como si estuviera en casa.",
+    "lang": "es"
+  },
+  {
+    "instruction": "¿Cómo puedo cambiar mi plan a uno más económico?",
+    "output": "Puede cambiar de plan fácilmente en nuestra aplicación. Vaya a 'Mi Plan', seleccione 'Cambiar Plan' y elija la opción que mejor se adapte a su presupuesto.",
+    "lang": "es"
+  },
+  {
+    "instruction": "Me enviaron un chip nuevo (SIM). ¿Cómo lo activo?",
+    "output": "Para activarlo, inserte el chip en su teléfono apagado. Enciéndalo y vaya a nuestra página web de activación, donde deberá ingresar el número de 20 dígitos impreso en el chip.",
+    "lang": "es"
+  },
+  {
+    "instruction": "¿Cómo configuro mi buzón de voz por primera vez?",
+    "output": "Para configurarlo, mantenga presionado el número '1' en el teclado de su teléfono. Siga las instrucciones del sistema para crear una contraseña y grabar su saludo.",
+    "lang": "es"
+  },
+  {
+    "instruction": "¡Perdí mi celular! ¿Qué debo hacer para que no lo usen?",
+    "output": "Lamento escuchar eso. Voy a suspender su línea inmediatamente para bloquear el uso de datos y llamadas. Cuando consiga un teléfono nuevo, llámenos para reactivarla.",
+    "lang": "es"
+  },
+  {
+    "instruction": "Quiero cancelar mi servicio de televisión.",
+    "output": "Lamento que desee cancelar. Para procesar la baja de su servicio de televisión, necesito verificar su PIN de seguridad. Deberá devolver los equipos en una tienda en los próximos 14 días.",
+    "lang": "es"
+  },
+  {
+    "instruction": "¿Cómo puedo desbloquear mi teléfono para usarlo en otro país?",
+    "output": "Si su teléfono ya está pagado por completo, podemos desbloquearlo. Iniciaré la solicitud ahora, y recibirá un correo electrónico con las instrucciones en 24 a 48 horas.",
+    "lang": "es"
+  },
+  {
+    "instruction": "Quiero agregar una nueva línea para mi hijo.",
+    "output": "¡Excelente! Puede agregar una línea ingresando a su cuenta en línea. Vaya a 'Administrar Dispositivos' y seleccione 'Agregar una Línea'. Le enviaremos un nuevo chip gratis.",
+    "lang": "es"
+  },
+  {
+    "instruction": "Comment activer ma nouvelle carte SIM ?",
+    "output": "Pour activer votre carte SIM, insérez-la dans le téléphone, connectez-vous au Wi-Fi, et visitez notre site web d'activation. Entrez le numéro à 20 chiffres de la carte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon téléphone n'a plus de réseau depuis ce matin.",
+    "output": "Veuillez activer le mode Avion pendant 10 secondes, puis désactivez-le. Si cela ne fonctionne pas, redémarrez votre téléphone pour forcer la reconnexion aux antennes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment changer mon forfait pour avoir plus de données ?",
+    "output": "Vous pouvez modifier votre forfait depuis notre application mobile. Allez dans l'onglet 'Mon Forfait', choisissez une nouvelle offre avec plus de gigas, et validez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma facture est beaucoup trop élevée ce mois-ci !",
+    "output": "Je comprends votre inquiétude. Vérifions ensemble. Il semble que vous ayez des frais de hors-forfait liés à des appels internationaux. Je peux vous proposer une option adaptée.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "My phone isn't connecting to any network in London.",
+    "output": "Let's force it to find a partner tower. 1. Go to Settings > Cellular > Network Selection. 2. Turn off 'Automatic'. 3. Wait for the list to load, then select a major network like Vodafone or EE.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm going on a cruise. Is there a package for that?",
+    "output": "Yes, we have maritime packages. 1. Log into your account online. 2. Search 'Cruise Plan'. 3. Select your cruise line from the dropdown to ensure compatibility, then purchase the package before you board.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How much does it cost to call Japan from the US?",
+    "output": "To check specific international rates: 1. Go to our website and click 'International Calling'. 2. Type 'Japan' in the search bar. It will display the per-minute rate for both landlines and mobiles.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I text an international number?",
+    "output": "To text abroad: 1. Open your messaging app. 2. In the recipient field, press and hold '0' to type the '+' symbol. 3. Enter the country code, followed by the phone number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I check my voicemail while traveling?",
+    "output": "To access messages overseas: 1. Dial your own 10-digit mobile number. 2. When your greeting begins, press the '*' key. 3. Enter your voicemail PIN. Standard roaming per-minute rates apply.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I cancel the monthly international plan now that I am home?",
+    "output": "Welcome back! 1. Open the carrier app. 2. Go to 'My Plan' > 'Add-ons'. 3. Find the International Monthly Pass. 4. Tap 'Remove' and confirm to stop future billing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I transfer my eSIM to my new iPhone?",
+    "output": "Transferring is seamless. 1. Place both iPhones near each other. 2. On the new iPhone, go to Settings > Cellular > Add eSIM. 3. Choose 'Transfer from Nearby iPhone' and follow the prompts.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I got a new physical SIM in the mail. How do I activate it?",
+    "output": "Let's get you connected. 1. Insert the SIM into your phone. 2. Go to our activation website on Wi-Fi. 3. Enter the 20-digit ICCID number printed on the new SIM card. 4. Restart your phone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone is asking for a PUK code! What is that?",
+    "output": "Don't guess it, or the SIM will permanently lock! 1. Log into your online account from a computer. 2. Go to 'Devices' > 'Unlock SIM'. Your unique 8-digit PUK code will be displayed there.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone says 'No SIM' but the card is inside.",
+    "output": "This is often just dust. 1. Eject the SIM tray. 2. Wipe the gold contacts on the SIM gently with a dry microfiber cloth. 3. Blow into the phone's SIM slot. 4. Reinsert and reboot.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change my SIM card PIN?",
+    "output": "Adding a SIM PIN prevents theft. 1. On iPhone: Settings > Cellular > SIM PIN. On Android: Settings > Security > SIM lock. 2. Enter your current PIN (default is usually 1111), then enter your new one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up Dual SIM for my work and personal lines?",
+    "output": "To manage two lines: 1. Ensure both your physical SIM and eSIM are active. 2. Go to Settings > Cellular. 3. Tap 'Default Voice Line' and choose your personal number. 4. Tap 'Cellular Data' and assign it to the desired line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use rubbing alcohol to clean my SIM card?",
+    "output": "Yes, but sparingly. 1. Apply a tiny drop of 70%+ isopropyl alcohol to a Q-tip. 2. Gently dab the gold contacts. 3. Wait 60 seconds for it to completely evaporate before putting it back in the phone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I lost my SIM. How do I order a replacement?",
+    "output": "I'm sorry you lost it! 1. Log into the app. 2. Go to 'Manage Lines'. 3. Select the affected line and tap 'Order Replacement SIM'. It will ship to your billing address in 2-3 days.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I convert my physical SIM to an eSIM on the same phone?",
+    "output": "To digitize your SIM on an iPhone: 1. Go to Settings > Cellular. 2. Tap 'Convert to eSIM'. 3. Follow the on-screen instructions. Once complete, you can remove and discard the plastic SIM.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Customer support asked for my EID number. Where is it?",
+    "output": "Your EID identifies your phone's eSIM chip. 1. Dial *#06# on your keypad. 2. A screen will pop up. The EID is the very long 32-digit number listed there.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I program my TV remote to control the volume?",
+    "output": "Let's pair the remote. 1. Hold the 'Setup' button until the LED blinks. 2. Press the 'TV' button. 3. Point it at the TV and hold 'OK' until the TV turns off. It's now paired.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My cable picture is completely frozen.",
+    "output": "A hard reset usually clears this up. 1. Unplug the power cord from your cable box. 2. Unscrew the coaxial cable from the wall. 3. Wait 30 seconds, reconnect everything, and let the box reboot.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I record a show that is currently playing?",
+    "output": "To start recording immediately: 1. While watching the show, press the red 'Record' button on your remote. 2. A prompt will appear confirming the recording has started and will end when the show finishes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The TV announcer is speaking Spanish, how do I change it back to English?",
+    "output": "You accidentally activated the Secondary Audio Program (SAP). 1. Press the 'Audio' or 'SAP' button on your remote. 2. Select 'English' from the dropdown menu and press OK.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I turn on subtitles for my cable box?",
+    "output": "To enable Closed Captions: 1. Press the 'Menu' button. 2. Go to 'Settings' > 'Accessibility'. 3. Highlight 'Closed Captioning' and toggle it to 'ON'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I lock adult channels on the TV?",
+    "output": "Parental locks are a great idea. 1. Press Menu and go to 'Parental Controls'. 2. Create a 4-digit PIN. 3. Select 'Lock by Rating' and choose 'TV-MA' and 'NC-17'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I order a boxing match on Pay-Per-View?",
+    "output": "To order the fight: 1. Tune to the PPV channel (usually in the 500s). 2. Highlight the event and press 'OK'. 3. Select 'Buy' and enter your purchase PIN to confirm.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is there a way to reboot my cable box from the app?",
+    "output": "Yes, you can do it remotely. 1. Open our app. 2. Go to 'TV Services'. 3. Select your cable box from the equipment list. 4. Tap 'Restart Device'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My TV says 'No Signal' but the cable box is turned on.",
+    "output": "This is an input issue. 1. Look behind your TV to see which HDMI port the cable box is plugged into (e.g., HDMI 1). 2. Use your TV's original remote, press 'Source' or 'Input', and select that exact HDMI port.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My DVR is 100% full. How do I delete old shows?",
+    "output": "Let's free up space. 1. Press the 'DVR' button on your remote. 2. Go to 'Saved Programs'. 3. Highlight the oldest folder, press 'Options', and select 'Delete All'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I block a telemarketer's phone number?",
+    "output": "Blocking is easy on modern phones. 1. Open your recent calls list. 2. Tap the info icon next to the spam number. 3. Scroll down and tap 'Block this Caller'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I forward my calls to my office number?",
+    "output": "To set up call forwarding: 1. Open your phone's dialer. 2. Dial *72 followed by your office number (e.g., *725551234). 3. Press Call. To deactivate it later, just dial *73.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How can I call someone without my caller ID showing?",
+    "output": "To hide your number for a single call: 1. Open the keypad. 2. Dial *67. 3. Dial the 10-digit phone number right after it and press call. Your ID will show as 'Private'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up my voicemail greeting for the first time?",
+    "output": "Let's personalize your mailbox. 1. Press and hold the '1' key on your dialer. 2. Enter a new PIN when prompted. 3. Follow the voice prompts to record your name and personal greeting.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Does enabling QoS limit my overall bandwidth?",
+    "output": "That's a very perceptive question. Yes, to work effectively, traditional QoS (Quality of Service) reserves a small percentage of your total bandwidth—usually about 10%—so it has breathing room to prioritize urgent traffic like voice calls or gaming over large downloads.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My logs show 'Teardown TCP connection'. Am I being hacked?",
+    "output": "Don't panic, your network is perfectly safe! 'Teardown' is just the normal networking term for a device politely closing a connection after it finishes loading a web page. Your firewall is just keeping a detailed diary of everyday traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I bridge your router and still use the ISP TV boxes?",
+    "output": "I understand you want to use your own mesh system! Unfortunately, if you put our provided router into true Bridge Mode, the IPTV boxes will lose their dedicated VLAN connection and stop working. A workaround is to put your mesh system in 'Access Point' mode instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أهلاً، هل يمكنني تقليل الـ Ping في لعبة فيفا بتغيير الـ MTU؟",
+    "output": "مرحباً بك! أتفهم أهمية البنج في الألعاب التنافسية. تغيير الـ MTU قد يساعد قليلاً إذا كان هناك فقدان للبيانات، ولكن العامل الأكبر للـ Ping هو المسافة الجغرافية لسيرفرات اللعبة واستخدام كابل إيثرنت بدلاً من الواي فاي. أنصحك بضبط الـ MTU على 1492 كحد أقصى لخطوطنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لدي كاميرات مراقبة، هل خدمة الـ DDNS مجانية في المودم؟",
+    "output": "أهلاً بك. نعم، المودم الخاص بنا يدعم خدمات DDNS مجانية مثل No-IP و DynDNS. هذه الميزة ستسمح لك بالوصول إلى كاميراتك من خارج المنزل حتى لو تغير عنوان الـ IP الخاص بك. هل تحتاج مساعدة في إعدادها؟",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني إخفاء اسم شبكة الواي فاي لحمايتها من الاختراق؟",
+    "output": "يسعدني توضيح ذلك! إخفاء الشبكة (Hidden SSID) يمنع ظهورها في قائمة الهواتف العادية، لكنه لا يحميها من المخترقين الذين يستخدمون برامج فحص الشبكات. الطريقة الأفضل والأكثر أماناً هي استخدام كلمة مرور معقدة وتشفير WPA3.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "جهازي يدعم واي فاي 6 ولكن المودم لدي قديم، هل يمكنكم استبداله؟",
+    "output": "مرحباً! يسعدنا دائماً ترقية أجهزتك لتواكب أحدث التقنيات. بما أن اشتراكك من فئة الفايبر المتقدمة، يمكنك تقديم طلب ترقية المودم إلى جهاز يدعم Wi-Fi 6 مجاناً عبر تطبيقنا، وسنقوم بتوصيله لك في أقرب وقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا أجد خيار 20/40/80 MHz في إعدادات الراوتر؟ ماذا أختار؟",
+    "output": "سؤال ممتاز! هذا الخيار يحدد 'عرض النطاق' للشبكة. لتردد 2.4GHz، أنصحك باختيار 20MHz لتجنب التشويش. أما لتردد 5GHz، فاختر 80MHz للحصول على أقصى سرعة ممكنة للأجهزة القريبة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل تفعيل خاصية الرقابة الأبوية يبطئ الانترنت؟",
+    "output": "أهلاً بك. تفعيل الرقابة الأبوية يتطلب من المودم فحص الروابط قبل فتحها، مما قد يضيف تأخيراً بسيطاً جداً (أجزاء من الثانية) في بداية تحميل الصفحة، لكنه لن يؤثر على سرعة التحميل الكلية أو مشاهدة الفيديوهات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "قمت بتوصيل سلك ايثرنت بالبلايستيشن ولكن السرعة تظهر 90 ميجا فقط؟",
+    "output": "أتفهم إحباطك! هذا يحدث عادة إذا كان سلك الايثرنت قديماً (Cat5) أو به قطع داخلي بسيط يجعله يعمل بسرعة 100 ميجا كحد أقصى. أرجو منك تجربة سلك جديد من نوع Cat6، وستصلك السرعة الكاملة بإذن الله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني استخدام راوتر 4G كخط احتياطي (Failover) مع الفايبر؟",
+    "output": "نعم بالتأكيد! بعض أجهزة الراوتر المتقدمة تدعم ميزة الـ Failover. يمكنك توصيل مودم الفايبر بمنفذ الـ WAN، ووضع شريحة 4G في الراوتر أو توصيلها بمنفذ الـ USB، وسيقوم الراوتر بالتبديل للـ 4G تلقائياً إذا انقطعت خدمة الفايبر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو الـ DMZ وهل تنصحني بتفعيله للكمبيوتر؟",
+    "output": "مرحباً. الـ DMZ يقوم بإخراج جهازك تماماً من جدار الحماية الخاص بالراوتر. نحن لا ننصح أبداً بتفعيله للكمبيوتر لأنه يجعله عرضة للاختراقات والفيروسات من الانترنت. يفضل استخدامه فقط لأجهزة الكونسول (مثل الإكس بوكس) كحل أخير لمشاكل الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لمبة الـ PON في المودم تومض ولا تستقر، ماذا يعني هذا؟",
+    "output": "أهلاً بك. وميض لمبة الـ PON يعني أن المودم يرى إشارة الفايبر ولكنه غير قادر على المصادقة مع مقسم الشركة (OLT). قد يكون هناك خطأ في رقم السيريال أو تحديث معلق. سأقوم بتحديث بياناتك من النظام الآن، يرجى إعادة تشغيل المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Bonjour, mon adresse IP est-elle dynamique ou statique avec la fibre ?",
+    "output": "Bonjour ! Chez nous, les adresses IP pour les connexions fibre résidentielles sont dynamiques par défaut. Cependant, elles changent très rarement. Si vous avez besoin d'une IP fixe pour un serveur, vous pouvez souscrire à l'option IP Statique depuis votre espace client.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "À quoi sert le bouton WPS sur ma box ?",
+    "output": "C'est une excellente question ! Le bouton WPS (Wi-Fi Protected Setup) vous permet de connecter un appareil (comme une imprimante ou un répéteur) à votre Wi-Fi sans avoir à taper le mot de passe long et complexe. Il suffit d'appuyer sur le bouton de la box, puis sur celui de l'appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi j'ai des coupures sur Netflix alors que le test de débit est parfait ?",
+    "output": "Je comprends votre frustration. Un test de débit mesure la vitesse brute, mais pas toujours la stabilité (le jitter ou les pertes de paquets). Cela peut aussi venir d'interférences Wi-Fi ponctuelles. Je vous conseille de connecter votre TV par câble Ethernet pour voir si le problème persiste.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que je peux remplacer la box par mon propre routeur Asus ?",
+    "output": "Oui, c'est tout à fait possible pour les utilisateurs avancés ! Il vous faudra configurer votre routeur Asus pour utiliser le VLAN approprié sur le port WAN et renseigner vos identifiants PPPoE. N'oubliez pas que nous ne pourrons pas assurer le support technique sur votre matériel personnel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Que signifie l'erreur 'DNS_PROBE_FINISHED_NXDOMAIN' sur Chrome ?",
+    "output": "Ne vous inquiétez pas, c'est un problème courant. Cela signifie que le serveur DNS de votre connexion n'arrive pas à traduire le nom du site web en adresse IP. Un simple redémarrage de votre box résout généralement ce blocage temporaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon ping est de 50ms vers Paris, est-ce normal pour la fibre ?",
+    "output": "Bonjour ! Le ping dépend entièrement de la distance physique entre votre domicile et le serveur cible. Si vous êtes dans le sud de la France ou à l'étranger, 50ms vers Paris est un délai normal et très correct pour jouer en ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi mon boîtier ONT est-il très chaud au toucher ?",
+    "output": "C'est normal qu'il soit tiède, car il convertit des signaux lumineux en électricité en permanence. Cependant, s'il est brûlant, assurez-vous qu'il n'est pas enfermé dans un meuble clos et qu'il est bien ventilé pour éviter une surchauffe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux passer au WiFi 6, dois-je changer tous mes anciens appareils ?",
+    "output": "Rassurez-vous, ce n'est pas nécessaire ! Le Wi-Fi 6 est totalement rétrocompatible. Vos anciens appareils se connecteront en utilisant les normes précédentes (Wi-Fi 4 ou 5) sans problème, tandis que vos nouveaux appareils profiteront de la pleine vitesse du Wi-Fi 6.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment ouvrir les ports pour mon serveur Minecraft ?",
+    "output": "C'est une belle initiative ! Pour cela, vous devez vous connecter à l'interface de votre box, aller dans la section 'Règles NAT' ou 'Transfert de port', et rediriger le port 25565 (TCP et UDP) vers l'adresse IP locale de l'ordinateur qui héberge le serveur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce utile d'utiliser des prises CPL avec la fibre ?",
+    "output": "Les prises CPL (Courant Porteur en Ligne) sont pratiques pour traverser des murs épais, mais elles sont souvent limitées par la qualité de votre réseau électrique. Pour profiter pleinement de la vitesse de la fibre, un câble Ethernet direct ou un système Wi-Fi Mesh est bien plus performant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the difference between DTIM Period 1 and 3?",
+    "output": "Hello! The DTIM period tells your battery-powered devices (like phones) how often to wake up and check for waiting data. A setting of 1 means they check constantly (better performance, worse battery). A setting of 3 saves battery but might slightly delay push notifications. We recommend 3 for home use.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use an SFP module instead of the standard RJ45 for my WAN?",
+    "output": "Hi there! If you're on our Pro tier and have your own enterprise routing gear like a UDM Pro, yes! You can bypass the ONT by inserting a compatible GPON SFP stick. Just provide us the MAC address so we can authenticate it on our OLT.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My neighbor has the same ISP. Are our fibers connected directly?",
+    "output": "Good question! While you both share the main fiber line running down the street, your connection is split at a passive optical splitter in a street cabinet. Your data is individually encrypted (using AES), so your neighbor cannot intercept or see your traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my router support VPN Passthrough if it doesn't have a VPN server?",
+    "output": "I can clear that up! VPN Passthrough simply allows VPN traffic originating from devices inside your network (like your work laptop running Cisco AnyConnect) to pass through the router's NAT firewall seamlessly without being blocked. It doesn't host the VPN itself.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is Bufferbloat and how do I fix an F rating on tests?",
+    "output": "I understand your concern! Bufferbloat happens when your router buffers too much data during heavy uploads, causing high latency for other tasks. You can fix this by enabling Smart Queue Management (SQM) or setting your QoS upload limit to about 90% of your actual speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Are powerline adapters good enough for gigabit speeds?",
+    "output": "While modern Powerline (AV1000/AV2000) adapters are incredibly convenient, they rarely reach true gigabit speeds due to electrical interference from appliances in your home. For maximum throughput, MoCA adapters (using TV coax cables) or direct Ethernet are much better options.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does a 'radar strike' on DFS channels mean?",
+    "output": "Hello! DFS channels share frequencies with weather and military radar. By law, if your router detects a radar signal on that channel, it must instantly evacuate the channel to avoid interference. This is why your Wi-Fi might drop briefly while the router moves to a new channel.",
+    "lang": "en"
+  }
+]

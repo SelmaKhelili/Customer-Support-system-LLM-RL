@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I find the 'P-TMSI' value and what is its role in mobile networks?",
+    "output": "The Packet Temporary Mobile Subscriber Identity (P-TMSI) is a temporary ID assigned by the network for paging and security. It is usually found in deep network logs or 'Field Test Mode' on some engineering handsets.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'الرقم الإضافي' (Virtual Number) وكيف تعمل؟",
+    "output": "هي خدمة تتيح لك الحصول على رقم ثانٍ يعمل على نفس شريحتك الحالية عبر تطبيق خاص؛ يمكنك استخدامه لاستقبال وإرسال المكالمات والرسائل دون الحاجة لشريحة فيزيائية ثانية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le débit en Wi-Fi est-il toujours inférieur au débit en Ethernet ?",
+    "output": "Le Wi-Fi est un média partagé sensible aux interférences, aux obstacles et à la distance. L'Ethernet offre une connexion dédiée, stable et sans interférences avec un protocole de transport plus efficace.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Half-duplex' vs 'Full-duplex' in networking equipment?",
+    "output": "Half-duplex allows data transmission in both directions but only one at a time (like a walkie-talkie). Full-duplex allows simultaneous two-way communication (like a telephone call or modern Ethernet).",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة المواقع التي تستهلك أكبر قدر من البيانات في منزلي؟",
+    "output": "إذا كان راوترك يدعم 'Traffic Analyzer'، يمكنك رؤية رسم بياني يوضح استهلاك كل تطبيق (مثل يوتيوب، نتفليكس) وكل جهاز متصل بالشبكة بشكل تفصيلي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Power over Ethernet' (PoE) pour alimenter mon routeur principal ?",
+    "output": "Seulement si votre routeur possède un port 'PoE-In'. Sinon, vous aurez besoin d'un 'PoE Splitter' pour séparer les données et l'alimentation DC à l'entrée du routeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I troubleshoot a 'No SIM' error on a phone that was working fine?",
+    "output": "First, restart the phone. If the error persists, clean the SIM gold contacts with a soft cloth. Finally, try the SIM in another phone to determine if the issue is with the card or the SIM tray.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'تنبيهات الدخول' لصفحة إعدادات الراوتر.",
+    "output": "في بعض أجهزة الراوتر المتقدمة، يمكنك تفعيل تنبيهات البريد الإلكتروني في قسم 'System Logs' ليرسل لك الراوتر رسالة فورية عند محاولة أي شخص تسجيل الدخول لصفحة الإعدادات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment forcer l'utilisation du DNS de Google sur un boîtier Android TV ?",
+    "output": "Allez dans Paramètres > Réseau et Internet > [Votre Wi-Fi] > Paramètres IP. Changez 'DHCP' en 'Statique' et entrez 8.8.8.8 dans le champ DNS 1.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Site Survey' in Wi-Fi deployment and why is it important?",
+    "output": "A Site Survey involves mapping the radio frequency (RF) environment of a building to identify dead zones and interference, ensuring optimal placement of access points for maximum coverage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني طلب 'شريحة بدل فاقد' وتفعيلها فوراً؟",
+    "output": "يمكنك طلبها عبر التطبيق واختيار 'eSIM' لتصلك وتتفعل خلال دقائق، أو طلب توصيل شريحة عادية لمنزلك وتوثيقها عبر تطبيق نفاذ عند الاستلام.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je limiter la bande passante de mon colocataire sans qu'il s'en aperçoive ?",
+    "output": "Oui, en utilisant le 'Bandwidth Control' dans les paramètres QoS de votre routeur. Vous pouvez limiter son adresse IP à un débit spécifique (ex: 10 Mbps) pour préserver votre propre connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check if my fiber optic line has 'Micro-bends' affecting performance?",
+    "output": "Micro-bends usually cause intermittent signal drops or high attenuation. You can check the 'Optical RX Power' in your modem; if it fluctuates wildly, the cable might be pinched or tightly coiled.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'اسم المستخدم' للواي فاي و 'اسم المستخدم' لصفحة الراوتر؟",
+    "output": "اسم مستخدم الواي فاي (SSID) هو ما يظهر للناس للاتصال بالشبكة، أما اسم مستخدم صفحة الراوتر فهو الكود السري (غالباً admin) الذي يتيح لك تغيير الإعدادات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm setting up a small home lab. Should I use a 'Layer 2' or a 'Layer 3' switch?",
+    "output": "A Layer 2 switch is sufficient for simple connectivity. However, a Layer 3 switch is better for a home lab as it can perform routing between VLANs locally, reducing the load on your main router and providing faster inter-VLAN speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma box internet est compatible avec le Wi-Fi 6E (6 GHz) ?",
+    "output": "Vérifiez l'étiquette sous votre box ou l'interface d'administration. Si vous voyez une option pour la bande '6 GHz' en plus du 2.4 GHz et 5 GHz, votre matériel supporte le Wi-Fi 6E.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'BSS Coloring' in Wi-Fi 6 and how does it help in crowded areas?",
+    "output": "BSS Coloring marks different networks with a 'color' tag. This allows your devices to ignore transmissions from neighboring Wi-Fi networks on the same channel, significantly reducing interference in apartments.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ 'Ping' والـ 'Jitter' في أداء الألعاب؟",
+    "output": "الـ Ping هو زمن وصول البيانات، بينما الـ Jitter هو التذبذب في هذا زمن. إذا كان الـ Jitter عالياً، ستواجه تقطيعاً مفاجئاً حتى لو كان الـ Ping منخفضاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني طلب تعويض عن فترة انقطاع الخدمة في الفايبر؟",
+    "output": "يجب رفع تذكرة شكوى عبر التطبيق توضح تاريخ وبداية ونهاية العطل. سيقوم النظام بمراجعة السجلات الفنية وإضافة رصيد تعويضي لفاتورتك القادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm setting up a small office. Should I use a 'Mesh' system or 'Access Points' with Ethernet backhaul?",
+    "output": "For a professional office, Access Points (APs) with Ethernet backhaul are superior. They provide a dedicated wired connection to each unit, ensuring full speed and lower latency. Mesh systems are easier to set up but often rely on wireless signals between nodes, which can be slowed down by walls and interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خاصية 'الانتظار' للمكالمات أثناء التحدث؟",
+    "output": "لتفعيل انتظار المكالمات، اطلب الكود *43# ثم اتصال. ستتلقى نغمة تنبيه إذا حاول شخص آخر الاتصال بك أثناء انشغالك بمكالمة أخرى، مما يتيح لك الرد أو تبديل المكالمات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer le filtrage par adresse MAC sur mon routeur ?",
+    "output": "Connectez-vous à l'interface de votre routeur, allez dans 'Sécurité' ou 'Contrôle d'accès', puis 'Filtrage MAC'. Ajoutez les adresses physiques de vos appareils et activez la 'Liste blanche' pour bloquer tout autre appareil inconnu.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and how does it affect my video calls?",
+    "output": "Packet loss occurs when data units fail to reach their destination. In video calls, this causes 'frozen' frames, robotic audio, or disconnected sessions. It is usually caused by network congestion or poor Wi-Fi signal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'تجوال البيانات' عند السفر للخارج.",
+    "output": "من إعدادات هاتفك، انتقل إلى 'الشبكات الخلوية' وقم بتفعيل خيار 'تجوال البيانات'. ننصحك بالاشتراك في باقة تجوال مخصصة عبر تطبيقنا قبل التفعيل لتجنب التكاليف المرتفعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre un IP publique fixe et une IP dynamique ?",
+    "output": "Une IP fixe ne change jamais, ce qui est idéal pour héberger des serveurs ou des caméras. Une IP dynamique change périodiquement (souvent à chaque redémarrage de la box), ce qui est la norme pour les connexions résidentielles classiques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update the firmware on my router for better security?",
+    "output": "Log into your router's admin page and look for 'System Tools' or 'Firmware Update'. Many modern routers have a 'Check for Updates' button; if not, download the file from the manufacturer's official website and upload it manually.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو رمز الـ PUK وكيف أحصل عليه إذا تم قفل شريحتي؟",
+    "output": "رمز PUK هو مفتاح فك القفل الشخصي. يمكنك العثور عليه مطبوعاً على الغلاف البلاستيكي الأصلي للشريحة، أو الحصول عليه فوراً عبر تسجيل الدخول إلى تطبيقنا أو الاتصال بخدمة العملاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble Ethernet Cat5e pour une connexion Fibre 1 Gbps ?",
+    "output": "Oui, le câble Cat5e supporte des débits allant jusqu'à 1 Gbps sur des distances allant jusqu'à 100 mètres. Pour des débits supérieurs (2.5 Gbps ou plus), il est préférable de passer à du Cat6 ou Cat6a.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and why is it a problem for gaming?",
+    "output": "Double NAT happens when you connect a router to another router provided by your ISP. This creates two private networks, which can block incoming connections, causing 'Strict NAT' issues in online games and preventing you from hosting matches.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة كمية البيانات المتبقية في باقتي؟",
+    "output": "يمكنك معرفة الرصيد المتبقي بإرسال رسالة نصية تحتوي على كود الاستعلام (مثل '1' إلى 900) أو ببساطة عبر فحص العداد المباشر في الصفحة الرئيسية لتطبيقنا.",
+    "lang": "ar"
+  }
+]

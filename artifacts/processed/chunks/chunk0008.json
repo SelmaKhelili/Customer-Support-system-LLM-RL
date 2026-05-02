@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Packet Loss' and why is it ruining my online game?",
+    "output": "Imagine mailing a 10-page letter, but the post office loses pages 3 and 7. That's packet loss. The game server has to stop everything and ask your computer to resend the missing data. This results in your character 'teleporting' or bullets not registering. It’s usually caused by interference on Wi-Fi or damaged cables outside your home. Plugging in an Ethernet cable is step one to fix it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أشترك في باقة ألياف 200 ميجا، لكن المودم قديم جداً. هل ترقية المودم ستزيد السرعة إلى 500 ميجا؟",
+    "output": "ترقية المودم لن تزيد السرعة الأساسية المبرمجة في عقدك؛ ستبقى سرعتك القصوى 200 ميجا. لكن! المودم الجديد سيوفر لك تغطية واي فاي أوسع، ويسمح لعدد أكبر من الأجهزة بالاتصال في نفس الوقت دون أن يعلق (بفضل معالج أفضل وتقنيات مثل Wi-Fi 6)، وسيجعل الـ 200 ميجا تصل كاملة لأجهزتك بشكل أكثر استقراراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai un 'Ping' de 5ms sur le test de débit, mais 60ms dans mon jeu. Pourquoi cette différence ?",
+    "output": "Le test de débit choisit toujours le serveur le plus proche de chez vous (souvent dans votre propre ville) pour afficher les meilleurs chiffres possibles. Mais les serveurs de votre jeu vidéo sont probablement situés dans un autre pays ! Les données doivent voyager physiquement plus loin, ce qui prend plus de temps. Un ping de 60ms reste d'ailleurs excellent pour jouer en ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can sunlight damage my fiber optic cables outside?",
+    "output": "If it's the correct type of cable, no. Outdoor fiber optic cables are built with heavily armored, UV-resistant black jackets specifically designed to withstand direct sunlight, rain, and freezing temperatures for decades. However, if a technician accidentally ran a white, indoor-only drop cable outside, the UV rays will eventually crack the plastic and ruin the cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "عندما ألعب، يقول لي النظام إن لدي (Double NAT). هل هذا بسبب شركة الاتصالات؟",
+    "output": "في الغالب لا. الـ Double NAT (النات المزدوج) يحدث عندما يكون لديك جهازا 'راوتر' يقومان بوظيفة توزيع العناوين في نفس الوقت. مثلاً: مودم الشركة متصل، وقمت أنت بشراء راوتر آخر لتقوية الإشارة وشبكته به دون تغيير إعداداته. لحل المشكلة، ادخل لإعدادات مودم الشركة وقم بتفعيل وضع (Bridge Mode)، أو قم بتحويل الراوتر الثاني إلى (Access Point).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma connexion internet par satellite s'arrête quand il neige beaucoup. Est-ce normal ?",
+    "output": "Oui, c'est le point faible des connexions par satellite. Les signaux radio haute fréquence envoyés depuis l'espace ont beaucoup de mal à traverser l'eau sous forme dense (comme la neige lourde ou la pluie torrentielle). L'accumulation de neige sur votre parabole bloque également le signal. Il faut parfois déneiger doucement la parabole (sans la désaxer !) pour retrouver internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet provider charge an 'equipment rental fee' instead of just selling me the router?",
+    "output": "It's a mix of business model and support logistics. Renting guarantees them a steady monthly revenue stream. But practically, it also ensures that if the equipment breaks, gets struck by lightning, or becomes obsolete (like moving from Wi-Fi 5 to Wi-Fi 6), they can swap it out for you for free without you having to buy a $200 device upfront every few years.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أمنع الأطفال من استخدام الإنترنت في وقت متأخر من الليل دون فصل المودم؟",
+    "output": "معظم أجهزة المودم الحديثة تحتوي على ميزة رائعة تسمى 'الرقابة الأبوية' (Parental Controls). من خلال الدخول لصفحة إعدادات المودم، يمكنك تحديد أجهزة الأطفال (هواتفهم أو أجهزة الآيباد) ووضع جدول زمني (Schedule) يفصل عنهم الإنترنت تلقائياً من الساعة 10 مساءً حتى 7 صباحاً، بينما يبقى الإنترنت يعمل في هاتفك أنت بشكل طبيعي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il vrai qu'il faut débrancher le boîtier ONT de la fibre optique avant de partir en vacances ?",
+    "output": "Ce n'est pas strictement obligatoire, mais c'est une excellente idée de le faire, avec la box internet ! Bien que la foudre ne circule pas dans le câble optique en verre, elle peut très bien passer par la prise électrique murale et griller votre matériel pendant un orage d'été. En plus, vous ferez des économies d'énergie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My phone connected to public Wi-Fi but says 'Connected without internet'. Why?",
+    "output": "This usually means you are connected to the physical Wi-Fi router, but the router itself has lost its connection to the outside world. It’s like picking up a house phone and getting dead air. Alternatively, on a public network, you might be trapped behind a 'Captive Portal' (a login page) that failed to load automatically. Try typing an unencrypted URL like 'example.com' to force the login page to appear.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بتوصيل شاشة ذكية (Smart TV) بشبكة واي فاي 5GHz لكن الإشارة ضعيفة، وشبكة 2.4GHz إشارتها قوية. أيهما أختار للمشاهدة؟",
+    "output": "هذا يعتمد على دقة المشاهدة! إذا كانت التلفزة قريبة نسبياً وتود مشاهدة محتوى 4K عالي الدقة، فالـ 5GHz هو الأفضل حتى لو كانت الإشارة 'متوسطة'، لأنه يوفر سرعة عالية. أما إذا كان التلفاز في غرفة بعيدة جداً ويفقد الاتصال باستمرار، فانتقل إلى 2.4GHz؛ السرعة ستكون أقل، لكن الإشارة ستكون أكثر استقراراً وتكفي لمشاهدة 1080p دون تقطيع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le mot de passe de ma box internet depuis mon smartphone en 4G ?",
+    "output": "Généralement, non. Pour des raisons de sécurité, l'interface de gestion de la box internet (le 192.168.1.1) n'est accessible que si vous êtes connecté au réseau local de la box (en Wi-Fi ou avec un câble). Cependant, si votre opérateur propose une application mobile dédiée au contrôle de la box (qui passe par leurs serveurs sécurisés), alors c'est possible même à distance en 4G !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I just moved into an apartment and there are 30 different Wi-Fi networks visible. Will this slow mine down?",
+    "output": "Yes, it creates a highly congested radio environment. If your router and your neighbors' routers are shouting on the exact same channel, it's like trying to have a conversation at a loud concert. To fix this, log into your router and switch to the 5GHz band (which has far more channels and shorter range, meaning less neighbor overlap) and set the channel selection to 'Auto'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لشركات الاتصالات معرفة كلمات السر الخاصة بحساباتي إذا لم أستخدم VPN؟",
+    "output": "لا تقلق، لا يمكنهم ذلك. في العصر الحالي، 99% من المواقع والتطبيقات (مثل فيسبوك، البنوك، جوجل) تستخدم بروتوكول التشفير (HTTPS). عندما ترسل كلمة السر الخاصة بك، يتم تحويلها إلى شيفرة معقدة. شركة الاتصالات تستطيع أن ترى 'إلى أين' تذهب (مثلاً، أنك متصل بموقع بنك كذا)، ولكنها لا تستطيع أبداً رؤية 'ماذا' ترسل أو تستقبل من بيانات، بما في ذلك كلمات السر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon répéteur Wi-Fi est branché, il s'allume, mais internet est toujours aussi lent. Pourquoi ?",
+    "output": "Le problème vient sûrement de son emplacement ! Si vous placez le répéteur dans la zone où vous captez déjà très mal (la 'zone morte'), il va simplement répéter un signal mauvais et lent. Le secret est de le brancher à mi-chemin, là où le signal de la box principale est encore fort (environ 3 barres), pour qu'il prenne un bon signal et le pousse plus loin.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "If I put my router on top of a metal filing cabinet, will it hurt the signal?",
+    "output": "Yes, significantly! Metal is Wi-Fi kryptonite. A large metal object like a filing cabinet or a refrigerator will block, reflect, and absorb the radio waves shooting downward or bouncing around. Your router needs to be placed on a non-metallic surface (like wood or glass), ideally as high up in the room as possible.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I’m seeing '5G UC' on my phone instead of just '5G'. Is that a different network?",
+    "output": "Yes, 'UC' stands for **Ultra Capacity**. While standard 5G is often just a slightly faster version of 4G, 5G UC means you are connected to 'mid-band' or 'millimeter wave' frequencies. It’s the difference between a side street and a 10-lane highway. You'll see speeds potentially hitting 500Mbps to 1Gbps in these zones.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'الشبكة غير متاحة' رغم وجود أبراج التغطية كاملة؟",
+    "output": "هذه الحالة تسمى 'وهم الأبراج'. أنت متصل ببرج الاتصالات، لكن هذا البرج لا يملك اتصالاً بالشبكة الأم (Backhaul)، أو أن شريحتك (SIM) لم تعد مفعلة برمجياً. جرب تفعيل 'وضع الطيران' لمدة 10 ثوانٍ ثم إطفاءه لإجبار الهاتف على إعادة تسجيل نفسه في قاعدة بيانات المشغل. إذا استمرت المشكلة، فقد تكون الشريحة قديمة وتالفة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux brancher un disque dur sur le port USB de ma Box internet ?",
+    "output": "Oui ! La plupart des Box modernes ont une fonction 'NAS' ou 'Serveur de fichiers'. En branchant votre disque dur, vous pouvez accéder à vos films ou photos depuis n'importe quel appareil connecté au Wi-Fi de la maison. Il suffit d'activer le partage de fichiers dans l'interface de gestion (192.168.1.1). C'est votre propre petit 'Cloud' privé sans abonnement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and why is it making my Xbox party chat fail?",
+    "output": "Double NAT happens when you connect a private router to your ISP’s modem without putting the modem in 'Bridge Mode.' Essentially, your data has to pass through two 'security gates' instead of one. This confuses game servers because they don't know where to send the incoming voice data. To fix it, disable the Wi-Fi/Routing on your ISP's box and let your own router handle everything.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تقليل استهلاك البيانات في يوتيوب، ما هي أفضل الإعدادات؟",
+    "output": "يوتيوب يستهلك الكثير من البيانات في وضع 'تلقائي'. اذهب إلى الإعدادات > تفضيلات جودة الفيديو، واختر 'توفير البيانات' (Data Saver). هذا سيجعل الفيديوهات تعمل بدقة 480p، وهي دقة كافية لشاشة الهاتف وتوفر لك أكثر من 60% من حجم البيانات مقارنة بدقة HD.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi est-il plus lent quand mon Bluetooth est activé sur mon téléphone ?",
+    "output": "C'est un problème de voisinage ! Le Wi-Fi (2.4GHz) et le Bluetooth utilisent exactement la même bande de fréquences. Sur les smartphones d'entrée de gamme qui n'ont qu'une seule antenne partagée, le Bluetooth 'coupe la parole' au Wi-Fi pour envoyer ses données. La solution est simple : connectez votre téléphone sur la bande **5GHz** de votre Wi-Fi, qui est totalement isolée du Bluetooth.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm traveling abroad. Is it cheaper to buy a local SIM or use an International Roaming Add-on?",
+    "output": "Usually, a local SIM or an eSIM is 80% cheaper. Roaming add-ons are convenient because you keep your number, but they often have strict daily limits. A local provider gives you 'native' speeds and much more data for the price of a coffee. If your phone supports eSIM, download an app like Airalo before you land; it’s the most painless way to stay connected.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن للمطر أو الغبار أن يؤثر على سرعة الإنترنت في الألياف البصرية (Fiber)؟",
+    "output": "مطلقاً. الألياف البصرية هي خيوط زجاجية تنقل الضوء، وهي محصنة تماماً ضد العوامل الجوية والتشويش الكهربائي. إذا شعرت ببطء أثناء العواصف، فالمشكلة ليست في الكابل، بل ربما في تذبذب التيار الكهربائي الذي يغذي المودم، أو في ضغط المستخدمين العالي على الشبكة لأن الجميع عالقون في منازلهم بسبب المطر!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si quelqu'un utilise mon Wi-Fi pour faire des choses illégales ?",
+    "output": "Vous ne pouvez pas voir ce qu'ils font précisément sans outils complexes, mais vous pouvez voir *qui* est là. Connectez-vous à votre interface de Box et cherchez la liste des 'Baux DHCP'. Si vous voyez 'Android-7492' alors que tout le monde a un iPhone chez vous, c'est un intrus. Changez votre clé WPA immédiatement. En tant que titulaire de la ligne, vous êtes légalement responsable de ce qui sort de votre connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my Wi-Fi speed drop by 50% when I go into the bedroom just 5 meters away?",
+    "output": "Check your walls. If your house has brick, concrete, or (the worst) foil-backed insulation, the Wi-Fi signal gets absorbed or reflected. 5GHz Wi-Fi is especially bad at passing through solid objects. You might need a 'Powerline Adapter' or a 'Mesh Node' in that bedroom to bridge the gap through the electrical wiring or a stronger wireless link.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ 4G والـ 4G+ التي تظهر أحياناً؟",
+    "output": "الـ 4G+ تعني 'تجميع الناقل' (Carrier Aggregation). هاتفك لا يتصل ببرج واحد بتردد واحد، بل يدمج ترددين أو أكثر معاً في وقت واحد لزيادة السرعة. تخيل أنها فتحت لك مسارين في الطريق السريع بدلاً من مسار واحد. ستحصل على سرعة تحميل أسرع واستجابة أفضل في المناطق المزدحمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma latence (ping) est instable sur Fortnite. Est-ce que le 'Fast Path' existe toujours ?",
+    "output": "Le 'Fast Path' était une option spécifique à l'ADSL pour supprimer la correction d'erreur et gagner du temps. En fibre optique, cela n'existe plus car la connexion est déjà ultra-rapide par défaut. Si votre ping saute, c'est probablement dû à des 'interférences Wi-Fi'. Passez sur un câble Ethernet Cat6 pour stabiliser votre connexion à 100%.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it okay to leave my 5G mobile hotspot running for 24 hours to use as home internet?",
+    "output": "You can, but your phone isn't built for it. Mobile hotspots generate intense heat and will eventually swell the battery (bloating) or damage the internal radio. Also, mobile towers prioritize 'fixed' home internet over 'mobile' hotspots during busy hours. If you need 24/7 internet, invest in a dedicated 5G Gateway/Router which has cooling fans and better antennas.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة قوة إشارة الـ 4G الحقيقية في منزلي بعيداً عن 'الأبراج' التقليدية؟",
+    "output": "الأبراج بالأعلى تقريبية. في هواتف أندرويد، اذهب إلى الإعدادات > حول الهاتف > الحالة > قوة الإشارة. سترى رقماً بالـ (dBm). إذا كان الرقم بين **-50 و -70** فالإشارة ممتازة. إذا وصل إلى **-110** فالإشارة ضعيفة جداً وستواجه تقطعات. الرقم الأقل (الأقرب للصفر) هو الأفضل دائماً.",
+    "lang": "ar"
+  }
+]

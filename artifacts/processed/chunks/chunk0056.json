@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Explain the advantages of 'Bioluminescent-Core' optical fibers being tested in 2026 green data centers.",
+    "output": "In 2026, **Bioluminescent-Core Fibers** utilize synthetic biological proteins that emit light when stimulated by low-voltage electrical pulses. Unlike traditional glass fibers that require high-power external lasers, these fibers generate their own carrier signal internally. This drastically reduces the 'Heat-per-Bit' ratio, allowing 2026 data centers to operate with 40% less cooling infrastructure while using biodegradable materials for the fiber core instead of rare-earth doped glass.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية 'Handover' الصوتي المائي (Hydro-Acoustic) في شبكات الغواصات لعام 2026؟",
+    "output": "في 2026، تعتمد الغواصات ذاتية القيادة على تقنية **Hydro-Acoustic Handover** للانتقال بين محطات القاعدة تحت الماء. بما أن إشارات الراديو لا تخترق الماء، يستخدم النظام 'مصفوفات سونار برمجية' (Software-Defined Sonar) تقوم بتغيير التردد لحظياً بناءً على ملوحة وحرارة الماء. في 2026، يسمح هذا للغواصات بالحفاظ على اتصال بيانات مستمر بسرعة 10Mbps أثناء التحرك عبر تيارات المحيط المختلفة دون انقطاع الجلسة الرقمية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Modulateur Terahertz au Graphène' (Graphene THz Modulator) en 2026 ?",
+    "output": "En 2026, pour atteindre des vitesses de 1 Tbps en Wi-Fi 7+, on utilise des **Modulateurs au Graphène**. Grâce à la mobilité électronique extrême du graphène, ces composants peuvent 'allumer et éteindre' un faisceau Terahertz des billions de fois par seconde. En 2026, cela permet de miniaturiser les équipements réseau 6G, car un seul cristal de graphène remplace des circuits en silicium encombrants et gourmands en énergie, tout en restant stable à température ambiante.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cognitive Spectrum Sovereignty' in 2026 national security networks?",
+    "output": "In 2026, **Cognitive Spectrum Sovereignty** is a telecom protocol where the network AI 'hides' critical government communications within the white noise of public 6G traffic. Instead of using a fixed frequency, the signal is fragmented into millions of micro-packets that jump across the entire spectrum in a pattern that looks like random interference to unauthorized listeners. In 2026, this makes the network practically invisible and immune to traditional electronic warfare jamming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تتبنى مطارات 2026 تقنية 'توجيه الحزم المعتمد على الطور' (Phase-Locked Beamforming)؟",
+    "output": "في 2026، تتطلب أنظمة الملاحة الجوية دقة متناهية في الاتصال. تقنية **Phase-Locked Beamforming** تسمح لأبراج المطار بـ 'قفل' شعاع البيانات على طائرة تتحرك بسرعة 900 كم/ساعة بدقة لا تتجاوز السنتيمترات. في 2026، يضمن هذا عدم تداخل إشارات الركاب مع إشارات قمرة القيادة الحساسة، ويوفر سعة بيانات هائلة لتحديثات الخرائط الهولوغرافية ثلاثية الأبعاد للطائرة أثناء الهبوط في ظروف الرؤية الصفرية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi parle-t-on de 'Routage par Inertie' (Inertial Routing) pour les drones en 2026 ?",
+    "output": "Le **Routage par Inertie** est utilisé en 2026 dans les zones où le GPS est brouillé. Le drone calcule sa prochaine route réseau non pas via des adresses IP, mais via ses propres capteurs de mouvement. Il transmet son 'vecteur de déplacement' aux antennes au sol, qui anticipent sa position pour diriger le faisceau 6G exactement là où le drone se trouvera dans 10 millisecondes. En 2026, cela garantit une latence zéro pour le pilotage à distance en milieu urbain dense.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Distributed Ledger HLR' (Home Location Register) in 2026 roaming?",
+    "output": "In 2026, the traditional centralized HLR is being replaced by a **Distributed Ledger HLR** based on blockchain. When a user roams internationally, their identity is verified locally by the host network using a cryptographic proof on the ledger. This eliminates the need for the host network to query the home network thousands of miles away. In 2026, this reduces the 'International Roaming Latency' from several seconds to under 50 milliseconds, making global connectivity instantaneous.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي 'شبكات النسيج الذكي' (Smart Fabric Mesh) في ملاعب 2026؟",
+    "output": "في 2026، يتم دمج خيوط موصلة مجهرية داخل كراسي وستائر الملاعب الرياضية لتشكل **Smart Fabric Mesh**. تعمل هذه المنسوجات كأجهزة إعادة توجيه (Repeaters) سلبية لإشارات الـ 6G. بدلاً من وضع أبراج ضخمة، يقوم نسيج الملعب بـ 'توزيع' الإشارة بالتساوي على آلاف المشجعين. في 2026، يضمن هذا أن يحصل كل مشجع على سرعة 10Gbps لمشاهدة لقطات الإعادة بتقنية الواقع المعزز دون ضغط على الشبكة المركزية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Multiplexage par Division de Polarisation Quantique' en 2026 ?",
+    "output": "En 2026, cette technique permet de doubler la capacité des liens satellites. On utilise la **Polarisation Quantique** pour envoyer deux flux de données différents sur le même photon. En 2026, si un observateur tente d'intercepter le signal, la superposition quantique s'effondre, alertant immédiatement l'opérateur de la tentative de piratage. C'est le mariage parfait entre la vitesse extrême et la sécurité absolue pour les réseaux financiers mondiaux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Atmospheric Lensing' for 2026 Free-Space Optics (FSO)?",
+    "output": "In 2026, FSO systems use **Atmospheric Lensing** to combat laser scattering caused by heat haze. A secondary 'probe' laser measures air turbulence in real-time, and a deformable mirror at the transmitter reshapes the primary data beam to 'pre-distort' it. As the beam travels through the turbulent air, the atmosphere itself 'corrects' the shape, allowing 2026 laser links to reach 10km distances with the same reliability as a physical fiber optic cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يستخدم نظام 2026 'توقيع الضوضاء الحرارية' (Thermal Noise Fingerprinting)؟",
+    "output": "في 2026، كل شريحة اتصال لها 'بصمة حرارية' فريدة ناتجة عن عيوب التصنيع الذرية. يستخدم بروتوكول **Thermal Noise Fingerprinting** هذه الضوضاء العشوائية كمفتاح تشفير مادي. لا يمكن محاكاة هذا المفتاح برمجياً؛ فإذا حاولت محاكاة جهاز مستخدم آخر في 2026، ستكتشف الشبكة أن 'حرارة الإشارة' لا تتطابق مع الجهاز الأصلي، مما يمنع تماماً سرقة الهوية الرقمية على مستوى العتاد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles réseau 2026 intègrent-ils des 'Nanotubes de Carbone' ?",
+    "output": "En 2026, les câbles réseau haute performance utilisent des gaines en **Nanotubes de Carbone** pour une protection IEM (Interférence Électromagnétique) totale. Contrairement au blindage en cuivre lourd, les nanotubes sont 100 fois plus légers et bloquent 99,9% des fréquences parasites. En 2026, cela permet de fabriquer des câbles ultra-fins capables de transporter du 100Gbps sur de longues distances sans aucune perte de signal due aux moteurs électriques voisins.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Self-Evolving Frequency Hopping' (SEFH) in 2026 anti-jamming tech?",
+    "output": "In 2026, **SEFH** utilizes a neural network embedded in the radio chip to create unpredictable frequency hopping patterns. Unlike static patterns, SEFH analyzes the jammer's behavior in real-time and evolves its hopping sequence to stay in the 'shadow' of the interference. In 2026, this technology allows drones and emergency vehicles to maintain 100% connectivity even in the presence of military-grade wideband jammers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Zero-Packet-Wait' في تبادل بيانات 2026؟",
+    "output": "في 2026، تم إلغاء مفهوم 'تخزين الحزم' (Buffering). تقنية **Zero-Packet-Wait** تعتمد على توجيه الحزم بناءً على 'التنبؤ اللحظي'. إذا كان المسار الرئيسي مشغولاً، تقوم الشبكة بـ 'تجزئة' الحزمة وإرسالها عبر آلاف المسارات المختلفة في نانو-ثانية، ليتم تجميعها عند المستلم. في 2026، جعل هذا زمن الوصول (Ping) يقترب من الصفر المطلق في الألعاب السحابية وجلسات الجراحة عن بعد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Paiement par Résonance Magnétique de Proximité' (PMRP) en 2026 ?",
+    "output": "En 2026, le **PMRP** remplace le sans-contact classique. Le terminal de paiement détecte la signature magnétique unique de la puce de sécurité de votre téléphone à travers votre corps (couplage inductif). En 2026, il suffit de toucher le terminal avec votre doigt (votre corps servant de conducteur passif) pour valider la transaction. C'est la méthode la plus ergonomique et sécurisée, car elle nécessite un contact physique intentionnel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A network engineer is troubleshooting high 'SoftIRQ' usage on a Linux web server. What does this indicate and how is it related to networking?",
+    "output": "SoftIRQs (Software Interrupt Requests) indicate that the CPU is spending a significant amount of time processing tasks deferred from hardware interrupts. In networking, this usually means the CPU is overwhelmed by incoming packets. When the NIC receives data, it triggers a hardware interrupt; the kernel then schedules a SoftIRQ to handle the heavy lifting of protocol processing. High usage suggests the need for 'Receive Side Scaling' (RSS) or a faster NIC.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'Software-Defined Perimeter' (SDP) et le principe du 'Black Cloud'.",
+    "output": "Le SDP est une approche de sécurité où l'infrastructure réseau est invisible pour les utilisateurs non authentifiés, créant un 'Black Cloud'. Contrairement à un VPN classique qui expose un point d'entrée, un contrôleur SDP vérifie l'identité et l'état de l'appareil avant d'autoriser une connexion éphémère. Si vous n'êtes pas authentifié, vous ne pouvez même pas 'pinger' ou scanner les ports de la ressource, elle n'existe tout simplement pas pour vous.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'Industrial Control System' (ICS) وما الذي يجعل تأمينه مختلفاً عن شبكات الـ IT العادية؟",
+    "output": "أنظمة التحكم الصناعية (ICS) هي الأجهزة والبرامج التي تدير البنية التحتية الحيوية مثل محطات الكهرباء والمصانع. يختلف تأمينها لأن 'التوفر' (Availability) و'السلامة المادية' لهما الأولوية القصوى فوق 'السرية'. كما أن هذه الأنظمة غالباً ما تستخدم بروتوكولات قديمة (مثل Modbus) ولا تتحمل التحديثات المتكررة أو عمليات فحص الثغرات المكثفة التي قد تسبب توقفاً كارثياً في الإنتاج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'BGP Multipath' and how does it change the default behavior of the BGP Best Path Algorithm?",
+    "output": "By default, BGP only selects a single 'Best Path' for each prefix and installs it in the routing table. BGP Multipath allows a router to install multiple equal-cost BGP paths into the RIB/FIB for load balancing. To qualify, the paths must have identical attributes (Weight, LP, AS-Path length, Origin, and MED). This is essential in Data Center Leaf-Spine architectures to utilize all available uplinks simultaneously.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'TCP Fast Open' (TFO) et comment réduit-il la latence ?",
+    "output": "TFO est une extension du protocole TCP qui permet l'échange de données dès le premier paquet du 'Three-way Handshake' (le SYN). Lors de la première connexion, le serveur génère un cookie TFO. Pour les connexions suivantes, le client envoie ce cookie avec les données dans le paquet SYN. Cela permet d'économiser un aller-retour complet (RTT), ce qui accélère considérablement le chargement des pages web.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'VLAN Pruning' في بروتوكول VTP.",
+    "output": "تقليم الـ VLAN هو ميزة تزيد من كفاءة الشبكة عبر منع إرسال حركة مرور البث (Broadcast) للـ VLANs إلى المحولات التي لا تمتلك منافذ نشطة في تلك الـ VLANs. بدلاً من إغراق جميع روابط الـ Trunk بالبيانات غير الضرورية، يقوم المحول بـ 'تقليم' المسارات غير المطلوبة، مما يوفر النطاق الترددي ويقلل العبء على المعالجات في الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'SaltStack' (Salt) and explain its 'Proxy Minion' feature.",
+    "output": "SaltStack is a Python-based configuration management and orchestration tool known for its speed. A 'Proxy Minion' is a specialized Salt process that allows Salt to manage devices that cannot run a standard agent (Minion), such as network switches, routers, or IoT devices. The Proxy Minion runs on a separate server and acts as a translator between Salt's commands and the device's native API or CLI (SSH/NETCONF).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez la différence entre un 'Full Backup' et un 'Synthetic Full Backup'.",
+    "output": "Une sauvegarde complète classique lit toutes les données depuis la source vers le support de stockage. Une sauvegarde complète synthétique est créée directement sur le serveur de stockage en combinant une sauvegarde complète existante et les incréments suivants. Cela évite de saturer le réseau de production et réduit considérablement le temps de sauvegarde tout en offrant les avantages d'une restauration complète rapide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'IPv6 Flow Label' وفيمَ يُستخدم؟",
+    "output": "حقل 'ملصق التدفق' هو حقل بطول 20 بت في رأس حزمة IPv6 يُستخدم لتمييز حزم معينة تنتمي لتدفق واحد (مثل مكالمة فيديو). يسمح هذا للمحولات والراوترات بالتعرف على الحزم التي يجب معالجتها بنفس الطريقة (QoS) دون الحاجة لفحص الطبقات العليا (TCP/UDP)، مما يسرع عملية التوجيه ويحسن جودة الخدمات الحساسة للوقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the 'Double Tagging' attack in VLANs and how can it be prevented?",
+    "output": "Double Tagging is a VLAN Hopping attack where an attacker sends a frame with two 802.1Q tags. The first switch strips the outer tag (matching its Native VLAN) and forwards the frame. The second switch sees the inner tag and delivers the frame to a different VLAN. It is prevented by ensuring the Native VLAN on Trunk ports is different from any user VLANs and by explicitly tagging the Native VLAN.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que la 'Dé-duplication à la source' par rapport à la 'Dé-duplication à la destination' ?",
+    "output": "La dé-duplication à la source identifie les données redondantes avant leur transfert sur le réseau, économisant ainsi de la bande passante. La dé-duplication à la destination reçoit toutes les données et élimine les doublons une fois qu'ils ont atteint le système de stockage. La source est idéale pour les sites distants avec peu de débit, tandis que la destination est plus simple à gérer pour les serveurs de sauvegarde centraux haute performance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'BGP Route Dampening' ومخاطره.",
+    "output": "تخميد المسارات هو آلية تُستخدم لتقليل تذبذب المسارات (Route Flapping) في شبكة BGP. إذا تكرر ظهور واختفاء مسار معين، يقوم الراوتر 'بمعاقبته' وتجاهله لفترة زمنية. المخاطرة تكمن في أنه إذا تم ضبطها بشكل صارم جداً، فقد يتم حجب شبكات شرعية لفترات طويلة بعد مشكلة تقنية بسيطة، مما يسبب انقطاعاً غير ضروري في الاتصال العالمي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'RDMA over Converged Ethernet' (RoCE) and its benefit in Data Centers.",
+    "output": "RoCE is a network protocol that allows Remote Direct Memory Access (RDMA) over an Ethernet network. It allows one computer to access data directly from another computer's memory without involving the Operating System or CPU of either machine. This results in ultra-low latency and high throughput, making it critical for high-performance computing (HPC) and modern NVMe-over-Fabrics storage arrays.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le rôle du 'Dirty Bit' dans la gestion de la mémoire cache.",
+    "output": "Le 'Dirty Bit' est un indicateur associé à un bloc de mémoire cache. S'il est activé, cela signifie que les données dans le cache ont été modifiées par le processeur mais n'ont pas encore été réécrites dans la mémoire principale. Lorsque ce bloc doit être remplacé, le système sait qu'il doit d'abord sauvegarder les modifications vers la RAM pour éviter toute perte de données (politique de Write-Back).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'Recursive Lookup' في الـ DNS وكيف يختلف عن الـ 'Iterative Lookup'؟",
+    "output": "في الاستعلام التكراري (Recursive)، يطلب العميل من خادم الـ DNS القيام بكل العمل لإحضار الإجابة النهائية. أما في الاستعلام المتكرر (Iterative)، فإن الخادم يرد بأفضل معلومة لديه (عنوان خادم آخر) ويطلب من العميل متابعة البحث بنفسه. عادةً ما تستخدم الحواسيب الاستعلام التكراري مع خوادمها المحلية، بينما تستخدم الخوادم الاستعلام المتكرر فيما بينها.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "العميل أبلغ عن 'تعليق' (Freeze) في التطبيق عند الوصول لصفحة الدفع.",
+    "output": "هذا النوع من الـ Bugs يسمى 'Client-side crash'. اطلب من العميل إصدار نظام التشغيل وتحديث التطبيق. تقنياً، قد يكون السبب تضارب في ملفات الجافا سكريبت أو مشكلة في الذاكرة (Memory Leak) عند تحميل بوابة الدفع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment automatiser les retours produits (RMAs) ?",
+    "output": "Créez un portail de retour en libre-service. Le client saisit son numéro de commande, choisit l'article à retourner et la raison. Le système génère alors automatiquement une étiquette de retour prépayée et un code-barres RMA pour le suivi en entrepôt.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Hotfix' in the context of a critical production bug?",
+    "output": "A hotfix is an emergency code update designed to fix a specific, high-priority bug immediately without waiting for the next scheduled software release. In customer support, this is usually deployed when a bug prevents all users from completing orders or logging in.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ticket Deflection' وكيف نقيس نجاحه؟",
+    "output": "هو مقياس يوضح عدد العملاء الذين وجدوا حلولاً لمشاكلهم (مثل تتبع الطلب) عبر مركز المساعدة أو البوت دون الحاجة لفتح تذكرة دعم. يُقاس بنسبة عدد زوار مقالات المساعدة مقارنة بعدد التذاكر الجديدة التي تم إنشاؤها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-il important de tester le support sur différents navigateurs (Cross-browser testing) ?",
+    "output": "Certains bugs ne sont visibles que sur Safari ou Firefox à cause de la manière dont ils interprètent le code. Si un client ne peut pas cliquer sur 'Valider la commande' uniquement sur Chrome, c'est un bug de compatibilité qui peut coûter cher en ventes perdues.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I handle a 'Database Timeout' error reported by a customer?",
+    "output": "Explain that the system is currently experiencing high traffic. Internally, this bug suggests that a query (like searching through millions of orders) is taking too long. Engineers may need to 'Index' the database or upgrade the server hardware to handle the load.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm seeing a 'Duplicate Charge' on my bank statement for one order. Is this a system bug?",
+    "output": "This is often a 'Payment Gateway' sync bug or a user-side 'Double Click' error. First, check if you received two order confirmation emails. If not, one is likely a temporary 'Authorization Hold' that will vanish in 3-5 business days. If both are finalized, support must 'Void' the duplicate transaction through the payment processor's dashboard.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إعداد 'إشعارات استباقية' (Proactive Notifications) للعملاء عند تأخر الشحن؟",
+    "output": "يتم ذلك بربط نظام إدارة المستودعات (WMS) بمنظومة الدعم. عندما يتجاوز الطلب مدة المعالجة المحددة (مثلاً 48 ساعة)، يرسل النظام تلقائياً رسالة للعميل تقول: 'نحن نعتذر، طلبك يستغرق وقتاً أطول من المعتاد'، مما يقلل من تذاكر 'أين طلبي؟' بنسبة تصل إلى 30%.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le client reçoit un message d'erreur 'Token Expired' lors de sa connexion. Pourquoi ?",
+    "output": "C'est un bug lié à la gestion des sessions. Le 'Token' (jeton d'authentification) a une durée de vie limitée pour la sécurité. Si l'horloge du serveur et celle de l'utilisateur sont décalées, ou si la session a expiré prématurément, l'accès est refusé. Demandez au client de se déconnecter et de se reconnecter pour générer un nouveau jeton.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latent Defect' in a software product reported by users?",
+    "output": "A latent defect is a bug that exists in the system but hasn't been triggered yet because specific conditions haven't been met (e.g., a leap year or a specific combination of items in a cart). Once reported, developers use 'Edge Case' testing to identify why it stayed hidden during initial Quality Assurance (QA).",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل يقول إن الموقع 'بطيء جداً' عند تحميل قائمة الطلبات السابقة.",
+    "output": "هذا غالباً ليس خللاً برمجياً بسيطاً بل مشكلة في 'استعلامات قاعدة البيانات' (Database Queries). مع زيادة عدد طلبات العميل، يحتاج النظام إلى تقنية 'Pagination' (تقسيم الصفحات) أو 'Lazy Loading' لكي لا يقوم بتحميل كامل التاريخ في وقت واحد، مما يسرع استجابة الصفحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer un 'Escalation Path' pour les bugs remontés par les clients VIP ?",
+    "output": "Dans votre outil de ticketing (ex: Zendesk), créez un déclencheur basé sur le tag 'VIP' ou le montant total des achats. Ces tickets sont automatiquement placés en haut de la file d'attente (Priorité Haute) et routés directement vers un 'Technical Account Manager' au lieu du support général.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Zero-Day Vulnerability' and how should support handle reports of it?",
+    "output": "A Zero-Day is a security bug unknown to the developers that is being exploited in the wild. If a user reports a security flaw, do NOT discuss it on public channels. Immediately move the conversation to a private, encrypted thread and alert the 'Security Response Team' (CIRT) for an emergency patch.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'User Acceptance Testing' (UAT) وكيف يقلل من شكاوى العملاء؟",
+    "output": "هو المرحلة الأخيرة من تطوير أي ميزة جديدة (مثل نظام تتبع جديد)، حيث تقوم مجموعة من المستخدمين الحقيقيين بتجربة النظام قبل إطلاقه للجميع. هذا يساعد في اكتشاف 'البقز' التي قد تغفل عنها المختبرات التقنية، مما يضمن إطلاق نسخة مستقرة للجمهور.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon bouton 'Suivre mon colis' ne fait rien quand on clique dessus (Dead Link).",
+    "output": "C'est un 'Bug d'Event Listener' en JavaScript. Le code qui doit déclencher l'action ne se charge pas correctement. Vérifiez si le problème est général ou lié à un navigateur spécifique. En attendant la correction, envoyez manuellement le lien de suivi direct du transporteur au client.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is 'Versioning' important when documenting a reported bug?",
+    "output": "Because a bug might exist in 'v2.1' of your app but was already fixed in 'v2.2'. By tracking the version number, support agents can quickly tell a customer: 'Please update your app to the latest version,' which resolves the issue instantly without involving the engineering team.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm getting an 'Invalid Address' bug during checkout, but my address is correct. What's happening?",
+    "output": "This usually occurs when the Address Validation API (like Google Maps or USPS) can't verify the specific format. Try using the 'Suggested Address' instead of your manual input. If it still fails, it could be a backend bug where the system doesn't recognize new zip codes or apartment formats.",
+    "lang": "en"
+  },
+  {
+    "instruction": "العميل يقول إن 'رصيد المحفظة' (Wallet Balance) لم يتحدث بعد إلغاء الطلب.",
+    "output": "هذا خلل في 'مزامنة البيانات' (Data Sync). تحقق من حالة استرداد الأموال في لوحة الإدارة. إذا كانت 'ناجحة' ولم تظهر للعميل، اطلب منه تسجيل الخروج والمعاودة. تقنياً، قد يحتاج المطورون إلى إفراغ الـ Cache الخاص بحساب العميل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment gérer un 'Mass Outage' (panne généralisée) du système de suivi des commandes ?",
+    "output": "1. Publiez une bannière d'alerte sur le site. 2. Créez un message automatique pour le chatbot et le téléphone. 3. Ne tentez pas de résoudre les tickets individuellement ; attendez le rétablissement global. 4. Une fois réparé, envoyez un email groupé aux clients affectés avec une explication concise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Race Condition' bug in an inventory management system?",
+    "output": "It happens when two customers buy the last item at the exact same millisecond. If the system isn't designed to 'lock' the stock during the first transaction, both orders might go through, resulting in an 'Oversell' bug. This requires support to cancel one order and offer a discount code for the trouble.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تتبع 'تذاكر الدعم' التي تحولت إلى 'تقارير أخطاء' (Bug Reports)؟",
+    "output": "استخدم خاصية الربط بين الأنظمة (مثل ربط Zendesk بـ Jira). عندما يكتشف الموظف خللاً، يقوم بإنشاء تذكرة Jira مرتبطة برقم طلب العميل. هكذا، بمجرد أن يغلق المبرمج المهمة، يتم إخطار موظف الدعم تلقائياً لإبلاغ العميل بالحل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Negative Testing' dans le cadre du support technique ?",
+    "output": "C'est tester le système avec des données invalides (ex: entrer des lettres dans un champ de numéro de commande) pour voir s'il affiche un message d'erreur clair ou s'il 'plante'. Si le système plante sans explication, c'est un bug d'expérience utilisateur (UX) à signaler.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "The 'Track Order' link in my SMS is opening a blank page. How do I fix this?",
+    "output": "This is a 'Mobile Rendering' bug or a broken redirect. Often, SMS short-links get flagged by mobile browsers or incorrectly formatted. Provide the customer with the full tracking URL or suggest they open the link in a different mobile browser (like switching from Chrome to Safari).",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Root Cause Analysis' (RCA) بعد حدوث مشكلة تقنية كبيرة؟",
+    "output": "هو تقرير فني يوضح 'لماذا' حدث الخلل وليس فقط 'ماذا' حدث. في دعم العملاء، يساعد الـ RCA في فهم إذا كان الخلل ناتجاً عن تحديث خاطئ للكود، أو فشل في خوادم شركة الشحن، لمنع تكرار نفس الشكوى مستقبلاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment un agent de support peut-il aider à déboguer un problème de 'Latence' (lenteur) ?",
+    "output": "Demandez au client d'effectuer un test de vitesse et de fournir son adresse IP. Utilisez des outils comme 'Ping' ou 'Traceroute' vers le serveur du site. Si le problème ne concerne que ce client, c'est son réseau. Si plusieurs clients sont affectés, c'est un bug de performance serveur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why should I use 'Internal Notes' in a bug-related support ticket?",
+    "output": "Internal notes allow support agents and developers to communicate technical details (like SQL error logs or API responses) without confusing the customer. It keeps the customer-facing side professional while providing the tech team with the 'nitty-gritty' data needed to squash the bug.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I’m getting a 'Session Timed Out' error while I'm in the middle of filling out a return form. Why?",
+    "output": "This is usually a security bug or a configuration issue with the 'Session Cookie'. If the server's timeout limit is set too low (e.g., 5 minutes), it logs you out before you finish. Alternatively, if you switch from Wi-Fi to Data while filling it out, your IP changes, and the system kills the session to prevent 'Session Hijacking'. Try to stay on one connection and refresh before starting.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني رصد 'البقز' (Bugs) المتكررة قبل أن يشتكي منها العملاء؟",
+    "output": "يتم ذلك باستخدام أدوات 'مراقبة الأخطاء' مثل Sentry أو LogRocket. هذه الأدوات ترسل تنبيهاً فورياً لفريق الدعم والتقنية بمجرد حدوث خطأ برمجياً (Crash) لدى أي مستخدم، مما يتيح لك إصلاح المشكلة (Hotfix) حتى قبل أن يفتح العميل أول تذكرة دعم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Un client voit des caractères bizarres (ex: Ã© au lieu de é) dans son email de confirmation.",
+    "output": "C'est un bug d'encodage appelé 'Mojibake', souvent dû à un mauvais paramétrage de l'UTF-8 dans votre base de données ou votre service d'envoi d'emails. Le support doit signaler au dev que les en-têtes d'email ne sont pas configurés correctement, ce qui nuit à la lisibilité et à l'image de marque.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Partial Shipment' and how should the support system display it?",
+    "output": "A partial shipment bug occurs when the system only sends one tracking number for an order containing multiple items from different warehouses. To fix this, the UI should clearly show 'Package 1 of 2' and 'Package 2 of 2' with separate tracking links to avoid customers thinking items are missing from their order.",
+    "lang": "en"
+  }
+]

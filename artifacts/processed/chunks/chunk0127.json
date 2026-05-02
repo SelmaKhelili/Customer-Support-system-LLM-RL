@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Mon téléphone d'occasion reconditionné est-il garanti ?",
+    "output": "Oui, nos smartphones reconditionnés sont testés, réinitialisés et couverts par une garantie de 12 à 24 mois selon le modèle, pour vous offrir la même sérénité qu'un achat neuf.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je acheter un téléphone seul, sans prendre de forfait ?",
+    "output": "Oui, vous pouvez acheter un téléphone nu ('désimlocké') dans nos boutiques ou en ligne. Il sera utilisable avec n'importe quel opérateur, mais il sera facturé au prix fort sans subvention opérateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "L'assurance mobile couvre-t-elle le vol à la tire ?",
+    "output": "Oui, l'assurance 'Tous Risques' couvre le vol par agression ou à la tire. Il faudra faire une déclaration à la police sous 48h et envoyer le dépôt de plainte à l'assureur pour recevoir un appareil de remplacement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le technicien fibre n'est pas venu au rendez-vous.",
+    "output": "Je suis sincèrement désolé pour ce contretemps. Il semble qu'il y ait eu un retard sur une intervention précédente. Je vous propose de reprogrammer un créneau prioritaire pour demain matin ou samedi. Nous appliquerons un geste commercial.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Faut-il l'accord du propriétaire pour installer la fibre ?",
+    "output": "Le technicien doit percer un trou pour passer le câble optique. Le 'Droit à la Fibre' vous autorise à le faire, mais il est de bon ton de prévenir votre propriétaire ou le syndic en appartement pour indiquer l'intervention.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Combien de temps dure l'installation de la fibre ?",
+    "output": "L'installation prend généralement entre 2 et 4 heures. Le technicien doit tirer le câble depuis l'armoire dans la rue, le faire passer dans les gaines de votre logement, poser la prise murale et configurer la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que l'installation fibre est payante ?",
+    "output": "Dans la majorité des cas, le raccordement standard est entièrement gratuit et pris en charge par l'opérateur. Des frais ne s'appliquent que si des travaux exceptionnels (goulottes aériennes, creusement de tranchée) sont nécessaires sur votre propriété.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le technicien dit que le fourreau est bouché, que faire ?",
+    "output": "Si le tuyau (fourreau) qui relie la rue à votre maison est bouché ou écrasé sur votre terrain privatif, les travaux de débouchage sont à la charge du propriétaire. Il faudra faire appel à une entreprise de terrassement ou un électricien.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Où placer la prise fibre dans mon salon ?",
+    "output": "Vous pouvez décider de l'emplacement avec le technicien. Choisissez un endroit central, proche du téléviseur et d'une prise électrique, pour optimiser la diffusion du Wi-Fi dans toute la maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je annuler ou reporter mon rendez-vous d'installation ?",
+    "output": "Oui, vous pouvez modifier votre rendez-vous jusqu'à 48h à l'avance sans aucun frais via votre Espace Client ou en nous appelant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment le câble fibre arrive-t-il dans mon appartement ?",
+    "output": "Le technicien utilise les gaines techniques existantes dans les parties communes (colonne montante), puis passe par les plinthes ou le plafond pour arriver discrètement jusque dans votre salon.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux déplacer ma box, pouvez-vous rallonger le câble fibre ?",
+    "output": "Le câble fibre optique est extrêmement fragile et ne peut pas être rallongé avec une simple prise comme le cuivre. Une intervention payante d'un technicien est nécessaire pour souder (épissure) une nouvelle fibre ou poser un câble plus long.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Avez-vous besoin d'entrer dans la maison ?",
+    "output": "Oui, la présence d'une personne majeure est obligatoire. Le technicien doit intervenir à l'extérieur mais aussi à l'intérieur pour fixer la prise terminale optique (PTO) et vérifier que la box synchronise bien.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai reçu un SMS me demandant de payer un colis bloqué, c'est vous ?",
+    "output": "Non, c'est une arnaque (Smishing). Nous ne demandons jamais de frais supplémentaires par SMS pour la livraison de votre box. Ne cliquez pas sur le lien et transférez ce SMS au numéro gratuit 33700 pour le signaler.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Quelqu'un a appelé pour me dire que ma ligne sera coupée si je ne donne pas mon RIB.",
+    "output": "C'est une fraude (Vishing). Nos agents ont déjà accès à vos dossiers et ne vous demanderont jamais votre RIB complet, ni votre code de carte bancaire par téléphone. Raccrochez immédiatement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je reçois des appels masqués toutes les nuits.",
+    "output": "Vous pouvez activer l'option 'Rejet des appels anonymes' gratuitement depuis votre compte. Tous les appels masqués seront automatiquement bloqués avant même que votre téléphone ne sonne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "On a commandé des iPhones avec mon compte à mon insu !",
+    "output": "C'est un vol d'identité (usurpation). Je bloque immédiatement ces commandes et votre compte. Vous devez déposer une plainte au commissariat et nous envoyer le récépissé. Notre service Fraude vous recontactera sous 48h.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi mon Espace Client est-il bloqué ?",
+    "output": "Le compte a été verrouillé suite à 5 tentatives de mot de passe erronées. C'est une mesure de sécurité. Je vous envoie un lien de réinitialisation sécurisé sur votre adresse e-mail de secours.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce normal que le conseiller me demande un code reçu par SMS ?",
+    "output": "Oui, si c'est vous qui avez appelé le service client, nous vous envoyons un code temporaire pour vérifier votre identité. En revanche, si on vous appelle à l'improviste et qu'on demande ce code, c'est un piratage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai cliqué sur un lien suspect, suis-je piraté ?",
+    "output": "Si vous n'avez rentré aucun mot de passe ni coordonnée bancaire sur la page web, le risque est faible. Par précaution, modifiez immédiatement le mot de passe de votre espace client et lancez une analyse antivirus sur votre appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment bloquer un numéro qui me harcèle par SMS ?",
+    "output": "Sur votre smartphone, ouvrez la conversation, appuyez sur le contact ou le numéro en haut, et sélectionnez 'Bloquer ce correspondant'. Vous ne recevrez plus ses appels ni ses messages.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux activer la validation à deux étapes (2FA) sur mon compte.",
+    "output": "C'est une excellente initiative. Allez dans Espace Client > Sécurité > Authentification renforcée. À chaque connexion depuis un nouvel appareil, vous devrez valider via l'application mobile ou par un code SMS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le réseau Wi-Fi public 'FreeWiFi' est-il sécurisé ?",
+    "output": "Les réseaux Wi-Fi ouverts dans les gares ou cafés ne sont pas chiffrés. Évitez de consulter vos comptes bancaires sur ces réseaux sans utiliser un VPN pour sécuriser vos données.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I change my phone number?",
+    "output": "Yes, you can change your phone number. You can pick a new number based on a specific zip code or area code. Note that there is a one-time $15 fee for changing your number unless it's due to persistent harassment.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I forgot my Wi-Fi password and I can't look at the router sticker.",
+    "output": "If your phone or computer is already connected to the Wi-Fi, you can view the password in your device's network settings. Alternatively, you can open our mobile provider app, and it will display your current Wi-Fi password right on the dashboard.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between Pre-paid and Post-paid?",
+    "output": "Prepaid means you pay upfront for a set amount of data and minutes; if you run out, service stops until you refill. Postpaid means you pay a monthly bill after using the service, typically requires a credit check, and includes device financing options.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you offer internet plans for low-income households?",
+    "output": "Yes, we participate in the Affordable Connectivity Program (ACP). If you qualify based on your income or participation in government assistance programs (like SNAP or Medicaid), you can receive high-speed home internet for as low as $0 per month.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use my phone as a mobile hotspot on the basic unlimited plan?",
+    "output": "Our basic unlimited plan includes 5GB of high-speed mobile hotspot data per month. Once you exceed 5GB, hotspot speeds are reduced to 600 kbps (3G speeds) for the rest of the billing cycle, which is fine for emails but slow for video.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I activate visual voicemail on my Android?",
+    "output": "Most Androids have Visual Voicemail built into the native Phone app. Open the Phone app, tap the Voicemail tab at the bottom, and follow the prompts. If it's not there, you can download our carrier-specific Visual Voicemail app from the Google Play Store.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Are you kidding me right now? A $35 activation fee just because I bought a phone from the Apple store and put your SIM in it? Reverse this immediately!",
+    "output": "I completely understand your frustration regarding that charge. The $35 fee covers the cost of registering the new IMEI on our network and provisioning the 5G profile. However, since you are a long-time customer and activated the device yourself, I will issue a one-time courtesy credit of $35 to your account right now.",
+    "lang": "en"
+  }
+]

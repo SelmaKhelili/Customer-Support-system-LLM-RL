@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je installer mon modem dans un coffret électrique en métal ?",
+    "output": "C'est une très mauvaise idée. Le métal agit comme une cage de Faraday et bloquera presque totalement votre signal Wi-Fi. Placez toujours le modem à l'extérieur, dans un endroit dégagé et central.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I change my 'Voicemail' language from French to English?",
+    "output": "Call 123, enter the 'Settings' menu (usually option 3 or 4), then look for 'Language Preferences'. Follow the voice prompts to select English as your primary language for the voicemail system.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع الدخول لموقع '192.168.1.1' من متصفح سفاري؟",
+    "output": "سفاري قد يحظر المواقع التي لا تستخدم 'HTTPS'. جرب كتابة العنوان كـ http://192.168.1.1 بدلاً من البحث عنه. إذا ظهر تحذير أمني، اختر 'إظهار التفاصيل' ثم 'متابعة للموقع' (Proceed).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM supporte la technologie VoLTE ?",
+    "output": "Toutes les cartes SIM vendues après 2020 sont compatibles VoLTE. Si votre puce est plus ancienne, elle affiche probablement '3G/4G'. Pour en être sûr, insérez-la dans un téléphone récent; si l'icône 'VoLTE' apparaît, c'est bon.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I request a 'Statutory Credit' if my internet was out for 3 days?",
+    "output": "Yes, if the outage was caused by a fault in our network. Please file a formal complaint through the app or website with your ticket number. We will calculate the credit based on your monthly subscription fee and the duration of the outage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الإنترنت' عبر الـ USSD بدون إنترنت.",
+    "output": "يمكنك دائماً تفعيل الباقات بطلب الكود *444# من هاتفك. هذه الخدمة تعمل عبر شبكة الاتصال العادية ولا تحتاج لتوفر رصيد إنترنت مسبق لتصفح القائمة وتفعيل الباقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma TV par internet saccade quand j'utilise mon PC ?",
+    "output": "Votre PC consomme probablement de la bande passante pour des mises à jour ou du cloud. Activez le 'QoS' dans votre modem pour donner la priorité au trafic 'IPTV' ou 'Video Streaming' afin de garantir une image fluide sur votre TV.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I enable 'USB Tethering' on my Android phone to give internet to my PC?",
+    "output": "Connect your phone to the PC via USB. Go to Settings > Connections > Mobile Hotspot and Tethering > toggle 'USB Tethering' ON. Your PC will treat your phone as a wired network connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصلني 'رسائل الواتساب' إلا عندما أفتح التطبيق؟",
+    "output": "هذا بسبب إعدادات 'تحسين البطارية' في هاتفك. تأكد من استثناء واتساب من تحسين البطارية، ومن تفعيل 'البيانات في الخلفية' (Background Data) لضمان بقاء التطبيق متصلاً حتى وهو مغلق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise un répéteur Wi-Fi sur mon réseau ?",
+    "output": "Dans la liste des appareils connectés (192.168.1.1), si vous voyez un appareil dont le nom commence par 'Extender' ou 'Repeater' et que ce n'est pas le vôtre, changez immédiatement votre mot de passe Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 25' for my local email server?",
+    "output": "Port 25 is blocked on most residential connections to prevent spamming. We recommend using port 587 (Submission) or 465 (SMTPS) which are secure and allowed on all our plans.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'تنبيه المكالمات الفائتة' بالرسائل النصية.",
+    "output": "لتفعيل الخدمة مجاناً، اطلب الكود *21*550#. ستصلك رسالة نصية فورية بكل رقم حاول الاتصال بك عندما كان هاتفك مغلقاً أو خارج منطقة التغطية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma consommation de data YouTube est en HD ou SD ?",
+    "output": "L'application YouTube règle la qualité automatiquement selon votre débit. Pour économiser vos données, allez dans les paramètres de l'application > Préférences de qualité vidéo, et choisissez 'Économiseur de données'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I disable 'WPS' on my D-Link router specifically?",
+    "output": "Go to Advanced > Wi-Fi Protected Setup. Uncheck the 'Enable' box and click Save. This is highly recommended as WPS is a major security vulnerability for home networks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'الشبكة غير متاحة' في المصعد؟",
+    "output": "المصاعد عبارة عن صناديق معدنية مغلقة تحجب موجات الراديو تماماً. هذا أمر طبيعي تقنياً، وستعود الإشارة للعمل بمجرد خروجك من المصعد أو فتح الباب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon adresse IP publique manuellement ?",
+    "output": "Sur une connexion ADSL/Fibre standard, votre IP est dynamique. Pour la changer, il suffit d'éteindre votre modem pendant 5 minutes puis de le rallumer. Le réseau vous attribuera généralement une nouvelle adresse IP.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I setup a 'Guest Wi-Fi' with a separate password?",
+    "output": "Log into your router, find 'Guest Network' or 'Multi-SSID'. Enable it, give it a name like 'Home_Guest', and set a different password. This keeps your main network and personal files private from visitors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على 'رقم PUK' بدون الذهاب للوكالة.",
+    "output": "يمكنك الحصول عليه فوراً من تطبيقنا الرسمي تحت قسم 'إدارة الشريحة'، أو بطلب الكود *100# من رقم آخر تابع لشركتنا واتباع الخطوات لإدخال رقمك الضائع واستلام كود الـ PUK الخاص به.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma puce est enregistrée à mon nom ?",
+    "output": "Envoyez un SMS vide au 999 ou composez le *155#. Vous recevrez un message contenant le nom du titulaire enregistré. Si ce n'est pas le vôtre, rendez-vous en agence avec votre pièce d'identité pour régulariser votre situation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'VoIP' applications like Skype on my mobile data plan?",
+    "output": "Yes, all our mobile data plans allow the use of VoIP apps like Skype, WhatsApp, and Zoom. There are no restrictions, but keep in mind that video calls consume about 10-15 MB per minute.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع الدخول إلى 'إعدادات المودم' من الخارج؟",
+    "output": "لأسباب أمنية، ميزة 'الإدارة عن بعد' (Remote Management) معطلة افتراضياً. لا ننصح بتفعيلها إلا إذا كنت خبيراً، ويفضل دائماً الوصول للإعدادات وأنت متصل بالشبكة المحلية فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Répéteur' Wi-Fi d'une autre marque avec ma box ?",
+    "output": "Oui, les répéteurs sont universels. Il suffit de les configurer pour qu'ils se connectent à votre signal actuel. Pour une configuration facile, utilisez le bouton WPS (à désactiver après la synchro) ou l'application du fabricant du répéteur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Intermittent' connection on my fiber line?",
+    "output": "Check the fiber jumper cable (the thin yellow one) for any sharp bends or dust on the connectors. If the cable is fine, log into the ONT and check for 'Optical Power' levels. If they are below -27dBm, a technician must clean the line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الإنترنت' لشهرين متتاليين.",
+    "output": "يمكنك تفعيل باقتين في نفس الوقت؛ سيتم جمع حجم البيانات وسيكون تاريخ الانتهاء هو الأبعد. لكن الأفضل هو تفعيل 'التجديد التلقائي' لضمان استمرار الخدمة دون تدخل يدوي كل شهر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est en mode '2.4GHz' ou '5GHz' ?",
+    "output": "Regardez les voyants sur la face avant du modem. S'il y a deux voyants Wi-Fi, vous utilisez les deux. Vous pouvez aussi voir deux noms de réseaux différents sur votre téléphone, souvent l'un se termine par '_5G'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I block 'In-App Purchases' through my phone bill?",
+    "output": "Yes, you can enable a 'Spending Limit' or 'Purchase Lock' in our mobile app's account settings. This will block any premium SMS or in-app charges from being billed to your mobile balance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الإنترنت' في هاتفي رغم أن الإشارة قوية؟",
+    "output": "تأكد من تفعيل 'بيانات الجوال' ومن وجود 'رصيد باقة' كافٍ. إذا كان كل شيء سليماً، فربما تحتاج لإعادة ضبط 'نقطة الوصول' (APN). اطلب الكود *#*#4636#*#* لتحديث إعدادات الشبكة يدوياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le mot de passe de mon espace client ?",
+    "output": "Oui, allez dans 'Mon Profil' > 'Sécurité'. Choisissez un mot de passe fort. Si vous l'avez oublié, utilisez le lien 'Mot de passe oublié' sur la page de connexion pour recevoir un lien de réinitialisation par e-mail ou SMS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update my 'Billing Email' address?",
+    "output": "Login to the Customer Space on our website. Under 'Contact Information', enter your new email and click 'Verify'. You will receive a code to confirm the change. All future bills will be sent to this new address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'ميزة إخفاء الظهور' في تطبيق الشركة.",
+    "output": "تطبيقنا لا يحتوي على ميزة 'ظهور' اجتماعية؛ هو مخصص فقط لإدارة حسابك وفواتيرك. معلوماتك وخصوصيتك محمية ولا يمكن للمشتركين الآخرين رؤية حالتك أو استهلاكك.",
+    "lang": "ar"
+  }
+]

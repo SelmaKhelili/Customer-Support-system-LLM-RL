@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I block specific URLs directly on the router?",
+    "output": "Yes, you can! Under the Parental Controls or Firewall sections of your router interface, you can add specific domains to a blacklist. Just keep in mind that modern HTTPS encryption sometimes makes it hard for simple routers to block sites effectively without advanced DNS filtering.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does a Syslog server do for my home network?",
+    "output": "Hello! A Syslog server is a centralized place (like a NAS or a Raspberry Pi) where your router can send all its activity logs. It's incredibly useful for power users who want to track connection drops, firewall blocks, and Wi-Fi authentications over a long period.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is an APC connector better than a UPC connector?",
+    "output": "Yes, for GPON networks! APC (Angled Physical Contact, green connector) has an 8-degree angle that forces reflected light into the cladding instead of back down the core. This prevents back-reflections from damaging the expensive laser at our exchange.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ IPv6 أسرع في التحميل من الـ IPv4؟",
+    "output": "أهلاً بك! نظرياً لا يوجد فرق كبير في سرعة التحميل القصوى بينهما. لكن الـ IPv6 قد يوفر استجابة (Ping) أسرع قليلاً لأنه يلغي الحاجة لعملية الترجمة المعقدة (NAT) التي يقوم بها الراوتر، مما يسهل الاتصال المباشر بالسيرفرات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا لا يدعم المودم خاصية الـ VPN Client؟",
+    "output": "مرحباً. المودمات السكنية العادية تأتي بمعالجات اقتصادية مخصصة لتوجيه البيانات فقط. تشفير الـ VPN للشبكة بالكامل يتطلب قوة معالجة كبيرة، وإذا تم تطبيقه على مودم عادي ستنخفض سرعتك إلى 20 ميجا أو أقل بسبب ضعف المعالج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أواجه تقطيعاً في مكالمات الواتساب فقط، ما الحل؟",
+    "output": "أتفهم إزعاجك. مكالمات الواتساب تستخدم بروتوكول UDP الحساس لتساقط الحزم (Packet Loss). جرب الدخول للراوتر وتغيير سيرفرات الـ DNS إلى Google (8.8.8.8)، وتأكد من عدم وجود جهاز آخر يستهلك الرفع (Upload) بشراهة أثناء المكالمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل تغيير الـ MTU إلى 1500 دائماً هو الأفضل؟",
+    "output": "ليس بالضرورة! رغم أن 1500 هو المعيار لشبكات الإيثرنت، إلا أن خطوط الانترنت التي تستخدم PPPoE تحتاج لإضافة بيانات للتحكم، مما يقلل الحجم الفعلي المتاح إلى 1492. وضعه على 1500 سيؤدي إلى 'تجزئة' البيانات (Fragmentation) وبطء التصفح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لدي نظام Smart Home كبير، الراوتر يعلق دائماً، ماذا أفعل؟",
+    "output": "أهلاً بك في عالم المنازل الذكية! أجهزة الـ IoT الكثيرة ترهق شريحة الواي فاي للراوتر العادي. أنصحك بشراء نظام Mesh متطور وربطه بمودمنا، أو شراء أجهزة ذكية تعمل ببروتوكول Zigbee أو Thread لأنها لا تتصل بالواي فاي مباشرة ولا ترهق الراوتر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أحمي جهازي من هجمات الـ DDoS؟",
+    "output": "مرحباً. الراوتر المنزلي مزود بحماية DoS أساسية تمنع الإغراق البسيط. لكن هجمات الـ DDoS الكبيرة تستهدف خط الانترنت نفسه وتسده من الخارج قبل أن يصل لبيتك. الحل الأفضل لتجنبها كلاعب هو إخفاء عنوان الـ IP الخاص بك باستخدام VPN أو عدم الضغط على روابط مشبوهة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الواي فاي يفصل كل بضع دقائق، هل الخلل من المودم؟",
+    "output": "مرحباً بك. الانقطاع المتكرر للواي فاي غالباً ما يكون بسبب تشويش راديو حاد من أجهزة محيطة، أو بسبب خاصية الـ 'Band Steering' التي تنقل هاتفك بين ترددي 2.4 و 5 باستمرار. جرب فصل الترددين بأسماء مختلفة وستلاحظ استقراراً فورياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو الـ Pi-hole وهل يمكن ربطه بالراوتر؟",
+    "output": "سؤال ممتاز! الـ Pi-hole هو سيرفر محلي (مثل جهاز Raspberry Pi) يمنع الإعلانات على مستوى الشبكة بالكامل. يمكنك ربطه عن طريق الدخول لإعدادات الـ DHCP في راوترنا وجعل عنوان הـ IP للـ Pi-hole هو الـ DNS الأساسي الذي يوزعه الراوتر لجميع أجهزتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا لمبة الـ LAN تومض رغم أن الكمبيوتر مغلق؟",
+    "output": "مرحباً. اللوحة الأم في جهاز الكمبيوتر الخاص بك غالباً تدعم خاصية 'Wake-on-LAN'. هذا يعني أن كرت الشبكة يبقى نشطاً بوضع الطاقة المنخفضة ومستعداً لتلقي إشارة لتشغيل الكمبيوتر عن بعد، لذلك يستمر التواصل البسيط مع الراوتر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل هناك خطورة من استخدام قنوات الواي فاي DFS؟",
+    "output": "لا توجد خطورة صحية أو قانونية عليك. الخطورة الوحيدة هي عدم الاستقرار؛ لأن القانون يُلزم الراوتر بالتوقف عن البث فوراً والانتقال لقناة أخرى إذا التقط إشارة رادار طقس، مما سيؤدي لفصلك من اللعبة أو المكالمة لثوانٍ معدودة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le protocole PCP pour le transfert de port ?",
+    "output": "Bonjour ! Le Port Control Protocol (PCP) est utilisé dans nos réseaux modernes avec CGNAT ou DS-Lite. Il permet à votre box de négocier automatiquement l'ouverture de ports directement avec nos équipements centraux, vous facilitant la vie pour le jeu en ligne ou le P2P.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je vois des 'CRC Errors' dans l'interface, est-ce grave ?",
+    "output": "Si vous n'en avez que quelques-unes par jour, c'est totalement normal (parasites passagers). Si elles augmentent par milliers en quelques minutes, cela indique une dégradation physique de votre ligne ou de vos connecteurs, et je devrai ouvrir un ticket d'intervention.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que l'utilisation du mode 'Éco' ralentit mon WiFi ?",
+    "output": "Bonjour ! Le mode Éco réduit généralement la puissance d'émission des antennes (par exemple à 50%) ou éteint certaines normes gourmandes. Votre débit maximal à proximité ne changera pas, mais la portée de votre Wi-Fi sera réduite. C'est idéal pour un petit appartement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment utiliser ma propre musique d'attente sur ma ligne VoIP ?",
+    "output": "Je comprends votre besoin. Cependant, les box résidentielles ne possèdent pas de fonction de standard téléphonique (IPBX) pour personnaliser la musique d'attente. Pour ces fonctionnalités avancées, il faudrait vous orienter vers une offre professionnelle ou utiliser un logiciel de VoIP tiers.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi l'IPv6 indique un masque en /56 au lieu de l'habituel sous-réseau IPv4 ?",
+    "output": "C'est la magie de l'IPv6 ! L'espace d'adressage est tellement vaste qu'on ne donne plus une seule adresse, mais un immense bloc (le /56 vous offre 256 sous-réseaux /64). Vous avez ainsi plus d'adresses pour votre domicile que tout l'Internet IPv4 réuni.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je changer le MTU sur ma connexion fibre ?",
+    "output": "Sur une connexion pure fibre (DHCP/IPoE), le MTU standard de 1500 est déjà parfait. Contrairement à l'ADSL (PPPoE) qui exigeait 1492, modifier le MTU sur la fibre risque seulement de causer une fragmentation inutile de vos paquets de données.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que ma box sauvegarde ma configuration si je fais un reset usine ?",
+    "output": "Attention, le bouton 'Reset' (avec le trombone) efface tout ! Cependant, dans l'interface d'administration, vous avez une option 'Sauvegarder la configuration'. Elle génère un fichier texte que vous pourrez réimporter après le reset pour retrouver vos paramètres.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon adresse MAC a été bannie d'un jeu, pouvez-vous la changer ?",
+    "output": "Je suis désolé d'entendre cela. L'adresse MAC est un identifiant matériel unique gravé dans la puce de votre console ou de votre carte réseau. En tant que FAI, nous ne pouvons pas la modifier. Vous devrez contacter le support du jeu ou utiliser une carte réseau externe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi le test Tracert montre de multiples lignes avec des étoiles (* * *) ?",
+    "output": "Bonjour ! Les étoiles dans un Traceroute signifient simplement qu'un des routeurs intermédiaires sur Internet est configuré pour ignorer les requêtes ICMP (Ping) afin d'économiser ses ressources. Cela ne veut pas dire que votre connexion est coupée, vos données continuent de passer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je nettoyer l'embout vert de la fibre avec un coton-tige ?",
+    "output": "Surtout pas ! Les fibres de coton peuvent rayer le cœur de verre microscopique ou y déposer de la poussière. Si la fibre a besoin d'être nettoyée, nos techniciens utilisent un stylo optique spécifique à un clic et de l'alcool isopropylique pur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my packet capture (Wireshark) show hundreds of ARP broadcasts?",
+    "output": "Hello! ARP broadcasts are completely normal on a local network. Every time a device wakes up or wants to talk to a local IP it hasn't spoken to recently, it shouts 'Who has this IP? Tell my MAC address.' It uses negligible bandwidth.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does enabling DoH (DNS over HTTPS) in my browser bypass my router's Parental Controls?",
+    "output": "That's a very sharp observation! Yes, it absolutely does. Because DoH encrypts DNS requests within regular HTTPS traffic, your router can no longer see which websites are being requested, rendering local URL filtering and family protection settings useless.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I have an asymmetric Gigabit plan (1000/50). Why isn't it symmetric like fiber?",
+    "output": "I understand your confusion! Your connection uses DOCSIS technology over a coaxial cable network, not FTTH (Fiber to the Home). Coax networks have limited frequency space dedicated to upstream traffic, which is why the upload speed is significantly lower.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use BGP protocol on my home connection?",
+    "output": "I applaud your networking knowledge! However, BGP (Border Gateway Protocol) requires an Autonomous System Number (ASN) and enterprise-grade peering agreements. We do not support BGP sessions on residential or standard small business lines.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between GPON and XGS-PON?",
+    "output": "Great question! GPON provides 2.5 Gbps downstream and 1.25 Gbps upstream shared across multiple homes. XGS-PON is the next generation, offering symmetrical 10 Gbps speeds. If you upgrade to our 2Gbps or higher plans, we install an XGS-PON terminal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can splitters in the Coax network ruin my signal-to-noise ratio (SNR)?",
+    "output": "Hello! Yes, every time a coaxial signal goes through a 2-way splitter, it loses about 3.5 dB of power. If you have unnecessary splitters hidden in your walls or attic, removing them or replacing them with a barrel connector can drastically improve your modem's SNR.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does a 'Beacon Interval' of 100 actually mean?",
+    "output": "Hello! Your router sends out 'beacons'—tiny signals shouting 'I am here, my name is WiFi!'—to help devices find the network. An interval of 100 means it broadcasts this beacon every 100 Time Units (which equals exactly 102.4 milliseconds).",
+    "lang": "en"
+  }
+]

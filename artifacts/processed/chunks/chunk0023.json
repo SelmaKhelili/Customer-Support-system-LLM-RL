@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I found a 'Latency Budget' setting in my router's gaming mode. What should I set it to?",
+    "output": "In 2026, you can tell your router exactly how much lag is acceptable. For competitive gaming, set it to **'Ultra-Low (5ms)'**. The router will then use **AI-Packet Prioritization** to jump your gaming data to the front of the queue, even dropping the quality of a background Netflix stream if necessary to keep your 'Latency Budget' intact.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المساعد الصوتي في 2026 معالجة البيانات 'على الحافة' (At the Edge)؟",
+    "output": "للحفاظ على خصوصيتك وسرعة الاستجابة. معالجة البيانات **At the Edge** تعني أن صوتك لا يغادر منزلك؛ بل يقوم الراوتر الذكي أو 'سيرفر الحي' بتحليل طلبك وتنفيذه. هذا يمنع الشركات الكبرى من تخزين تسجيلاتك في سحابة بعيدة ويجعل الرد فورياً (أقل من 10 ملي ثانية).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux fusionner ma connexion Fibre et ma 5G pour aller plus vite ?",
+    "output": "Oui, c'est ce qu'on appelle le **Hybrid-Access (Multi-Path TCP)** en 2026. Certains routeurs haut de gamme permettent d'utiliser les deux simultanément. Si vous téléchargez un fichier de 100 Go, le routeur prend 2 Gbps de la Fibre et 1 Gbps de la 5G pour vous donner un débit combiné de 3 Gbps. C'est aussi une sécurité : si l'un coupe, l'autre prend le relais sans micro-coupure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Ambient Power' for 2026 IoT sensors?",
+    "output": "It's the ability for tiny sensors to run **without batteries**. They harvest energy from the radio waves already in the air (Wi-Fi, 5G, and TV signals). In 2026, you can place moisture sensors in your garden or temperature sensors on your walls and they will work forever without ever needing a charge or a battery replacement.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'DNS-over-QUIC' ولماذا يجب أن أفعله في 2026؟",
+    "output": "هو أحدث بروتوكول لتشفير طلبات المواقع. مقارنة بـ DNS-over-HTTPS القديم، يتميز **DNS-over-QUIC** بأنه أسرع بكثير في 'المصافحة الأولى' مع المواقع ولا يتأثر بفقدان بعض حزم البيانات. تفعيله في 2026 يضمن أن مزود الخدمة لا يمكنه التجسس على المواقع التي تزورها، مع تسريع تصفحك بنسبة 15%.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléphone 2026 affiche 'VoNR' au lieu de 'VoLTE' ?",
+    "output": "Le **VoNR (Voice over New Radio)** est la voix native sur la 5G Standalone. Contrairement au VoLTE qui utilisait encore le cœur de réseau 4G, le VoNR offre une qualité audio 'Crystal Clear' en Ultra-HD et permet de rester en 5G ultra-rapide même pendant que vous téléphonez. Cela réduit aussi le temps de connexion de l'appel à moins d'une seconde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 8' and when should I stop buying Wi-Fi 7 devices?",
+    "output": "As of early 2026, **Wi-Fi 8 (802.11bn)** is still in the draft stage. Its focus is not on raw speed but on **'Reliability for All.'** It aims to ensure that even if 100 devices are connected, every single one gets a stable, jitter-free connection. Unless you are building a futuristic stadium or factory, Wi-Fi 7 is still the best high-end choice for the next 3–4 years.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف أن كابل الـ 'Ethernet' الخاص بي يدعم سرعة الـ 10 جيجابت؟",
+    "output": "يجب أن تجد مكتوباً عليه **Cat6A** أو **Cat7** أو **Cat8**. كابلات Cat6 العادية تدعم 10 جيجا لمسافات قصيرة فقط (حوالي 30-50 متر)، بينما Cat6A مصمم ليدعمها حتى 100 متر. إذا كان الكابل قديماً ومكتوباً عليه Cat5e، فلن تتجاوز سرعتك 1 جيجا مهما كانت قوة اشتراكك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Network Slicing' pour les services d'urgence ?",
+    "output": "En 2026, les pompiers et ambulances utilisent une 'tranche' de réseau 5G réservée. Même si le réseau est totalement saturé lors d'un festival ou d'une catastrophe, leurs communications et les flux vidéo de leurs drones passent en priorité absolue avec une garantie de débit de 100%. C'est une infrastructure virtuelle vitale qui sauve des vies.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My 2026 router has a 'Privacy Shield' LED that turns red. What does it mean?",
+    "output": "This indicates that an unauthorized **DNS Hijacking** or **MAC Spoofing** attempt was detected. In 2026, routers have built-in AI firewalls that monitor 'traffic patterns.' A red light means the router has detected a device trying to pretend to be your phone to steal data and has automatically quarantined that device for your safety.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما الفرق بين 'Cloud Gaming' و 'Edge Gaming' في 2026؟",
+    "output": "في الـ Cloud Gaming، السيرفر قد يكون في بلد آخر، مما يسبب تأخيراً (Lag). أما في **Edge Gaming**، فإن اللعبة تعمل على سيرفر موجود داخل 'كبينة الاتصالات' في حيك السكني. هذا يقلل البينغ (Ping) إلى أقل من 2 ملي ثانية، مما يجعل اللعب السحابي يبدو وكأن الجهاز موجود داخل غرفتك تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why does my school or work network require me to register my phone's MAC address, but it keeps changing every day?",
+    "output": "Modern smartphones use 'MAC Address Randomization' (or Private Wi-Fi Address) by default to prevent advertising trackers from identifying you across different public networks. However, secure networks like schools use MAC filtering to grant access. You need to go into your phone's Wi-Fi settings for that specific network and change the MAC address type from 'Randomized' to 'Device MAC' to stay connected.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كابل الفايبر انحاش قليلاً من المنفذ، فقمت بمسح الرأس الزجاجي بإصبعي قبل إعادته، والآن الإنترنت لا يعمل. لماذا؟",
+    "output": "هذا خطأ فادح في التعامل مع الألياف البصرية! الزيوت والأوساخ الطبيعية الموجودة على أطراف أصابعك تعمل كـ 'جدار' معتم يمنع نبضات الضوء من المرور عبر الزجاج الرقيق جداً. كابلات الفايبر تحتاج لأدوات تنظيف خاصة جداً تعتمد على الكحول المخصص (Isopropyl) وأقمشة خالية من الوبر. ستحتاج غالباً لطلب فني من الشركة لتنظيف المنفذ والكابل بجهاز خاص لعودة الإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon nouveau routeur propose du Wi-Fi 6E avec une bande 6 GHz. Est-ce que ça traverse mieux les murs que le 5 GHz ?",
+    "output": "Non, c'est l'inverse ! Plus la fréquence est élevée, plus la portée est courte et moins elle traverse les obstacles. Le 6 GHz est fantastique car c'est une bande totalement vide d'interférences, offrant des vitesses fulgurantes et un ping très bas. Cependant, il est conçu pour être utilisé dans la même pièce que le routeur. Dès que vous ajoutez un ou deux murs, le signal 6 GHz chutera plus vite que le 5 GHz.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Kill Switch' in my VPN app, and should I turn it on?",
+    "output": "Yes, you should absolutely turn it on! A Kill Switch is a vital security feature. If your VPN connection unexpectedly drops (due to server issues or network blips), your computer will normally reconnect to your regular, unencrypted ISP connection in milliseconds without you noticing. The Kill Switch actively monitors the VPN tunnel and instantly blocks all internet traffic if the VPN fails, ensuring your real IP address and data are never accidentally exposed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني توصيل أجهزة الـ Mesh Wi-Fi ببعضها عبر كابل شبكة، أم يجب أن تكون لاسلكية بالكامل؟",
+    "output": "توصيلها بكابل شبكة (Ethernet Backhaul) هو أفضل شيء يمكنك القيام به على الإطلاق! عند توصيل عقد الـ Mesh سلكياً، فإنك تحرر النطاق الترددي اللاسلكي (Wi-Fi) الذي كانت تستخدمه العقد للتواصل مع بعضها البعض. هذا يعني أن العقد ستكرس 100% من قدرتها اللاسلكية لبث الواي فاي لأجهزتك، مما يمنحك أقصى سرعة ممكنة وأقل تأخير (Ping) في كل زاوية من منزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma Xbox affiche une erreur 'Double NAT'. Qu'est-ce que cela signifie et comment le résoudre ?",
+    "output": "Le 'Double NAT' se produit lorsque vous avez deux routeurs connectés l'un à l'autre qui essaient tous les deux de gérer les adresses IP privées en même temps (par exemple, la box de votre fournisseur et un autre routeur Wi-Fi que vous avez acheté). C'est comme avoir deux facteurs qui trient le même courrier, ce qui ralentit tout et bloque les jeux en ligne. Pour résoudre ce problème, configurez la box de votre fournisseur en 'Mode Bridge' (Pont) ou configurez votre routeur personnel en 'Mode Point d'Accès'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have gigabit internet, but my PC wired directly to a switch only gets 95 Mbps. What is wrong?",
+    "output": "You are almost certainly using an old 'Fast Ethernet' (10/100) switch, or your Ethernet cable is physically damaged and has downgraded itself to 100 Mbps to prevent data loss. A 10/100 switch physically caps out at 100 Megabits per second, acting as a massive bottleneck. To fix this, you need to purchase an inexpensive 'Gigabit Ethernet' (10/100/1000) unmanaged switch, which will instantly unlock your full 1000 Mbps speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بتغيير استضافة موقعي الإلكتروني، لكنني ما زلت أرى النسخة القديمة من الموقع على حاسوبي، بينما يراها أصدقائي بالشكل الجديد. لماذا؟",
+    "output": "حاسوبك ونظام التشغيل يقومان بتخزين عناوين الـ DNS (ذاكرة التخزين المؤقت للـ DNS) لتسريع فتح المواقع التي تزورها باستمرار. جهازك لا يزال يتذكر عنوان الـ IP القديم لموقعك ولم يقم بتحديثه بعد. لحل هذه المشكلة في نظام ويندوز، افتح موجه الأوامر (CMD) واكتب الأمر (ipconfig /flushdns) واضغط Enter. هذا سيجبر حاسوبك على مسح الذاكرة القديمة وجلب العنوان الجديد فوراً من الشبكة العالمية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon manuel de caméra IP parle de 'PoE'. Qu'est-ce que c'est et ai-je besoin d'un adaptateur secteur ?",
+    "output": "PoE signifie 'Power over Ethernet' (Alimentation par le câble réseau). C'est une technologie brillante qui permet au câble Ethernet de transmettre à la fois les données internet et le courant électrique. Si vous branchez votre caméra sur un Switch PoE ou un injecteur PoE, vous n'avez absolument pas besoin de la brancher sur une prise de courant murale. Un seul câble fait tout, ce qui facilite énormément l'installation en extérieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do some tech guides suggest changing my router's MTU size to fix website loading issues?",
+    "output": "MTU (Maximum Transmission Unit) is the largest size a single data packet can be before it gets fragmented. Standard Ethernet MTU is 1500 bytes. However, some connections (like PPPoE used in DSL/Fiber) add extra routing data, making the packet too fat to fit through the ISP's pipes, causing packet loss and half-loading websites. Lowering the MTU slightly (e.g., to 1492 or 1480) leaves room for that extra data, stopping the fragmentation and fixing the loading issues.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يجب أن أجعل عرض النطاق (Channel Width) في إعدادات الراوتر 20MHz أم 40MHz لشبكة 2.4GHz؟",
+    "output": "استخدم دائماً 20MHz لشبكة 2.4GHz، خاصة إذا كنت تعيش في مبنى سكني أو منطقة مزدحمة. اختيار 40MHz يضاعف عرض 'الطريق' للبيانات، وهو أمر يبدو جيداً نظرياً، لكنه يجعلك تتداخل مع شبكات جيرانك بشكل كبير جداً، مما يؤدي إلى تلوث إشارتك وبطء شديد في السرعة وتذبذب في الـ Ping. استخدم النطاقات العريضة (مثل 80MHz و 160MHz) فقط مع شبكات 5GHz و 6GHz لأنها تحتوي على قنوات أكثر تباعداً وخالية من التشويش.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le réseau Wi-Fi public de l'hôtel ne fait pas apparaître la page pour accepter les conditions d'utilisation. Comment forcer cette page à s'ouvrir ?",
+    "output": "C'est un problème très fréquent. Parfois, le navigateur essaie par défaut de charger votre page d'accueil en HTTPS (sécurisé), et le portail captif de l'hôtel n'arrive pas à l'intercepter correctement car il ne peut pas lire le trafic chiffré. Pour forcer l'affichage de la page de connexion, ouvrez votre navigateur et tapez une adresse web non sécurisée (en HTTP simple), par exemple 'http://neverssl.com'. Le système de l'hôtel pourra alors intercepter cette requête et vous rediriger vers la page d'authentification.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My ping to a specific game server is randomly spiking, but streaming and speed tests are fine. Is it my ISP?",
+    "output": "Yes, it is very likely a 'routing' issue with your ISP. The internet is a web of interconnected networks. When you connect to a game server, your ISP chooses the path your data takes. Sometimes, to save money or due to a broken node, your ISP routes your gaming traffic through an inefficient path that bounces across the country before reaching the server. A gaming VPN can sometimes bypass this bad ISP routing by forcing a more direct path.",
+    "lang": "en"
+  },
+  {
+    "instruction": "تلفازي الذكي يدعم شبكات 5GHz ولديه منفذ إيثرنت (LAN) في الخلف. أيهما أفضل لمشاهدة نتفليكس بدقة 4K؟",
+    "output": "بشكل مفاجئ، شبكة الـ 5GHz اللاسلكية قد تكون أسرع في هذه الحالة! معظم الشركات المصنعة لأجهزة التلفاز (حتى الموديلات الباهظة) تضع منافذ إيثرنت قديمة من نوع (10/100 Mbps) لتوفير التكاليف، مما يحد سرعتك السلكية بـ 100 ميجابت. بينما إذا اتصل التلفاز بشبكة 5GHz جيدة قريبة منه، يمكنه بسهولة الوصول لسرعات تتجاوز 300 ميجابت، وهو أفضل لتحميل أفلام الـ 4K ذات الجودة العالية جداً دون تقطيع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce une bonne idée de cacher mon routeur Wi-Fi derrière ma grande télévision pour que ce soit plus esthétique ?",
+    "output": "C'est l'une des pires idées pour votre connexion ! Une télévision est un énorme panneau composé de métal, de composants électroniques et de verre. Elle agit comme un bouclier massif qui bloque, absorbe et réfléchit les ondes Wi-Fi. De plus, la chaleur générée par la télévision va faire surchauffer le routeur, ce qui réduit ses performances. Pour un signal optimal, le routeur doit être placé en hauteur, à découvert, et loin des autres gros appareils électroniques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I keep hearing about 'MLO' in the new Wi-Fi 7 standard. What does it actually do?",
+    "output": "MLO (Multi-Link Operation) is the biggest game-changer in Wi-Fi 7. Previously, your phone could only connect to one Wi-Fi band at a time (either 2.4GHz, 5GHz, or 6GHz). With MLO, a Wi-Fi 7 device can connect to multiple bands *simultaneously*. It can send data across both the 5GHz and 6GHz bands at the exact same time, drastically increasing total speed and reducing latency because it always uses the fastest available path instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تشغيل الـ VPN لتطبيق معين في هاتفي فقط، وترك باقي التطبيقات تعمل على الإنترنت المحلي لتجنب البطء؟",
+    "output": "نعم، يمكنك ذلك بالتأكيد! هذه الميزة تسمى (Split Tunneling) أو النفق المقسم. العديد من تطبيقات الـ VPN المدفوعة (وبعض المجانية) توفر هذه الخاصية في إعداداتها. عند تفعيلها، يمكنك تحديد قائمة بالتطبيقات التي تريد تشفير حركة مرورها (مثل متصفح معين أو تطبيق محظور)، بينما ستستمر باقي التطبيقات (مثل ألعاب الأونلاين أو تطبيقات البنوك المحلية التي قد تحظر الـ VPN) بالعمل على اتصالك المباشر والسريع دون تدخل من الـ VPN.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quand je tape 'ping google.com' dans l'invite de commande, ça s'arrête après 4 lignes. Comment le faire tourner en continu ?",
+    "output": "Par défaut sur Windows, la commande ping n'envoie que 4 paquets de test. Pour surveiller votre connexion en continu et repérer les micro-coupures de votre réseau, vous devez ajouter le paramètre '-t'. Tapez 'ping google.com -t' (avec un espace avant le tiret). Le test tournera à l'infini jusqu'à ce que vous l'arrêtiez manuellement en appuyant sur les touches 'Ctrl + C' de votre clavier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it safer to use UPnP or manual Port Forwarding to get an Open NAT type for gaming?",
+    "output": "Manual Port Forwarding is significantly safer. UPnP (Universal Plug and Play) allows *any* program on your network to ask the router to open a port, and the router blindly obeys. If a computer gets infected with malware, UPnP allows the malware to easily open ports to the outside world. Manual Port Forwarding requires you to be the gatekeeper, intentionally opening only the specific ports required for your specific game console.",
+    "lang": "en"
+  }
+]

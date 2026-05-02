@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "اشتريت هاتفا جديدا وهو الجهاز الوحيد الذي لا يمكنه الاتصال بالشبكة المنزلية.",
+    "output": "من المحتمل أنك قمت بتفعيل ميزة تصفية العناوين المادية في الماضي لزيادة الأمان. ستحتاج إلى تسجيل الدخول إلى إعدادات جهاز التوجيه وإضافة العنوان الفعلي لهاتفك الجديد إلى القائمة البيضاء المسموح لها بالاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "سرعة الإنترنت بطيئة جدا ولاحظت أن كابل الألياف الضوئية الأصفر مثني بشدة تحت الباب.",
+    "output": "كابلات الألياف الضوئية حساسة جدا للانحناءات الحادة لأنها تتسبب في تسرب الضوء من الألياف الزجاجية مما يضعف الإشارة. يرجى فرد الكابل بلطف وجعله يأخذ منحنى واسعا لتجنب الانكسار أو فقدان البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ينقطع اتصال الإنترنت في هاتفي بمجرد أن أستقبل مكالمة هاتفية عادية.",
+    "output": "يحدث هذا لأن هاتفك لا يستخدم تقنية نقل الصوت عبر شبكات الجيل الرابع المتطورة. تأكد من تفعيل هذه الميزة في إعدادات الاتصال الخلوي لتتمكن من تصفح الإنترنت وإجراء المكالمات في وقت واحد دون انقطاع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد حماية شبكتي اللاسلكية من الاختراق. ما هو أفضل إعداد للأمان؟",
+    "output": "ننصحك بتسجيل الدخول إلى جهاز التوجيه وتغيير بروتوكول التشفير إلى الإصدار الثالث من تقنية الوصول المحمي. هذا البروتوكول الحديث يوفر حماية قوية جدا ضد الهجمات الإلكترونية ويمنع محاولات تخمين كلمات المرور.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الهاتف الأرضي لا يصدر حرارة عند رفع السماعة ولكن الإنترنت يعمل بشكل ممتاز.",
+    "output": "هذا العطل يحدث عادة بسبب تلف في سلك الهاتف الداخلي أو مشكلة في الفلتر النحاسي الموزع. جرب توصيل جهاز الهاتف مباشرة بمقبس الحائط الرئيسي بدون الفلتر لمعرفة ما إذا كان سبب المشكلة من الهاتف أو من موزع الإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My browser says DNS server is not responding. How do I fix this?",
+    "output": "A DNS server translates website names into IP addresses. When it fails, you cannot load pages even if you are connected. You can fix this by changing your device network settings to use a public DNS like Google or Cloudflare, or by simply restarting your router to refresh its automatic settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "جهاز المودم الخاص بي ساخن جدا عند لمسه، هل هذا طبيعي؟",
+    "output": "من الطبيعي أن تصدر أجهزة المودم بعض الحرارة أثناء التشغيل. ومع ذلك، إذا كان الجهاز ساخنا جدا بحيث يصعب لمسه، فقد يكون ذلك بسبب ضعف التهوية. تأكد من وضعه في مكان مفتوح وتجنب وضعه داخل الخزانات أو بالقرب من مصادر الحرارة المباشرة لتجنب تلف المكونات الداخلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la difference entre les reseaux Wi-Fi 2.4 GHz et 5 GHz sur ma box ?",
+    "output": "Le reseau 2.4 GHz offre une meilleure portee et traverse mieux les murs, mais sa vitesse est limitee. Le reseau 5 GHz offre des vitesses beaucoup plus rapides, ideal pour le streaming en 4K, mais sa portee est plus courte. Il est conseille de connecter les appareils proches au 5 GHz.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have a gigabit fiber connection but my PC only gets 100 Mbps when plugged in.",
+    "output": "This is almost always caused by the Ethernet cable. If you are using an older Cat5 cable, it is physically limited to 100 Megabits per second. You need to upgrade to a Cat5e or Cat6 cable to allow the full gigabit speeds to reach your computer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بتفعيل خدمة التجوال الدولي ولكن هاتفي لا يتصل بأي شبكة في الخارج.",
+    "output": "قد تحتاج إلى اختيار الشبكة يدويا من إعدادات هاتفك بدلا من الاختيار التلقائي. اذهب إلى إعدادات شبكات الهاتف المحمول، وقم بإيقاف التحديد التلقائي، ثم اختر إحدى الشبكات المحلية الشريكة المتاحة في القائمة. تأكد أيضا من تفعيل تجوال البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon telephone refuse de se connecter a mon reseau Wi-Fi et affiche une erreur d authentification.",
+    "output": "Cela signifie que le mot de passe enregistre dans votre telephone est incorrect, peut-etre parce que vous l avez recemment change. Allez dans vos parametres Wi-Fi, selectionnez votre reseau et choisissez l option Oublier. Ensuite, reconnectez-vous en tapant le nouveau mot de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it safe to use the WPS button on my router to connect devices?",
+    "output": "WPS makes connecting easy by bypassing the password, but it is considered a security risk. The PIN system it uses can be cracked by hackers fairly quickly, granting them full access to your network. It is highly recommended to disable WPS entirely in your router administrator settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كم يستغرق تفعيل الشريحة الإلكترونية الجديدة بعد مسح الرمز؟",
+    "output": "في معظم الحالات، يتم تفعيل الشريحة الإلكترونية في غضون دقائق قليلة. ومع ذلك، قد يستغرق الأمر أحيانا ما يصل إلى ساعتين حتى تكتمل عملية التسجيل في أنظمة الشركة. إذا لم تعمل بعد هذه المدة، قم بإعادة تشغيل هاتفك لتحديث الاتصال بالشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon ping augmente soudainement quand quelqu un d autre telecharge un fichier a la maison ?",
+    "output": "C est un phenomene appele Bufferbloat. Lorsque votre connexion est saturee par un gros telechargement, le routeur met les petits paquets de donnees de votre jeu en attente. Vous pouvez resoudre cela en activant la fonction QoS dans votre routeur pour prioriser le trafic de jeu.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My smart TV constantly buffers when trying to watch 4K movies on Netflix.",
+    "output": "Smart TVs often have poor internal Wi-Fi antennas. 4K streaming requires a very stable connection. If your TV is far from the router, the wireless signal might be dropping packets. Try connecting the TV directly to the router using an Ethernet cable for a guaranteed stable stream.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أسمع صوت طنين مستمر في خط الهاتف الأرضي الخاص بي.",
+    "output": "يشير هذا الطنين عادة إلى وجود تداخل كهرومغناطيسي أو مشكلة في التأريض على الخط النحاسي. تأكد أولا من تركيب الفلتر الصغير بشكل صحيح على مقبس الحائط قبل الهاتف. إذا استمرت المشكلة، فقد يكون هناك عطل في الكابلات الخارجية ويجب إرسال فني للصيانة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le voyant PON de mon boitier fibre est completement eteint.",
+    "output": "PON signifie Passive Optical Network. Si ce voyant est eteint, cela indique que le boitier ne recoit aucune lumiere optique de la ligne. Le cable fibre est probablement coupe ou debranche soit chez vous, soit dans le boitier de raccordement de la rue. Une intervention technique est necessaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I cannot send or receive picture messages, but regular texts work fine.",
+    "output": "Picture messages require an active mobile data connection and correct Multimedia Messaging Service settings in your phone. Check your APN settings to ensure the MMS proxy and port numbers match your carrier requirements exactly. Wi-Fi alone cannot send MMS on most networks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تكون سرعة الرفع لدي أقل بكثير من سرعة التحميل؟",
+    "output": "تم تصميم معظم اتصالات الإنترنت المنزلية لتكون غير متماثلة. نظرا لأن المستخدمين العاديين يقومون بتنزيل محتوى مثل مقاطع الفيديو أكثر بكثير مما يقومون برفعه، تقوم الشركات بتخصيص عرض نطاق ترددي أكبر لسرعة التحميل. للحصول على سرعات متساوية، قد تحتاج إلى اشتراك أعمال مخصص.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mes boitiers CPL ne se synchronisent plus, les voyants rouges clignotent.",
+    "output": "Les adaptateurs CPL utilisent le reseau electrique de votre maison. Si les voyants sont rouges, ils n arrivent plus a communiquer. Debranchez-les, attendez quelques minutes, et rebranchez-les directement sur des prises murales. Evitez absolument de les brancher sur des multiprises.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is Double NAT and why is my Xbox warning me about it?",
+    "output": "Double NAT happens when you have two routers connected in sequence, and both are trying to manage local IP addresses. This creates a firewall conflict that blocks gaming traffic. To fix it, you must put the first ISP modem into bridge mode so only your primary router handles the routing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني الاتصال بشبكة واي فاي قمت بإخفائها سابقا؟",
+    "output": "للاتصال بشبكة مخفية، يجب عليك إدخال التفاصيل يدويا. اذهب إلى إعدادات الواي فاي في هاتفك، واختر إضافة شبكة. ستحتاج إلى كتابة اسم الشبكة بالضبط مع مراعاة الحروف الكبيرة والصغيرة، واختيار نوع التشفير، ثم إدخال كلمة المرور. بعد ذلك سيتصل الجهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mes appels coupent frequemment depuis que j ai active la fonction VoLTE.",
+    "output": "La VoLTE achemine vos appels vocaux via le reseau 4G au lieu du reseau classique. Si la couverture 4G est instable dans votre zone, l appel sera interrompu au lieu de basculer en douceur vers la 3G ou la 2G. Vous pouvez desactiver cette option dans les parametres cellulaires de votre smartphone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What are the benefits of switching from IPv4 to IPv6?",
+    "output": "IPv4 addresses have officially run out globally. IPv6 provides an almost infinite number of unique IP addresses, meaning every single device in your home can have a direct connection to the internet without needing NAT. It also improves routing efficiency and includes built-in security protocols.",
+    "lang": "en"
+  },
+  {
+    "instruction": "تم ثني كابل الألياف البصرية الأصفر الخاص بي بقوة، والآن لا يوجد إنترنت.",
+    "output": "كابلات الألياف البصرية تحتوي على زجاج دقيق جدا في الداخل لنقل الإشارات الضوئية. الثني الحاد أو الضغط القوي يؤدي إلى كسر هذا الزجاج الداخلي وإيقاف الإشارة تماما. لا يمكن إصلاح هذا الكابل بشريط لاصق ويجب استبداله بالكامل من قبل فني مختص.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer un appareil specifique sur mon reseau Wi-Fi ?",
+    "output": "Vous pouvez utiliser le filtrage d adresse MAC. Connectez-vous a l interface d administration de votre routeur, trouvez la section securite ou controle d acces. Ajoutez l adresse MAC unique de l appareil que vous souhaitez bloquer a la liste de refus. Il ne pourra plus se connecter meme avec le bon mot de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I need a static IP address for my home server. How do I get one?",
+    "output": "Most home internet plans use dynamic IPs that change periodically. You cannot simply set a static public IP on your router without your ISP permission. You must contact your internet service provider and request a dedicated static IP add-on, which usually incurs an additional monthly fee.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تخترق إشارة 5G الجدران بشكل جيد مثل إشارة 4G؟",
+    "output": "تستخدم شبكات 5G ترددات راديو أعلى بكثير لنقل كميات ضخمة من البيانات بسرعة فائقة. ومع ذلك، فإن موجات التردد العالي لها أطوال موجية أقصر، مما يجعلها تكافح لاختراق العوائق المادية مثل الجدران الخرسانية والنوافذ مقارنة بترددات 4G المنخفضة التي تنتقل لمسافات أبعد وتخترق المباني بسهولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon decodeur TV affiche le code d erreur S04 et l ecran reste noir.",
+    "output": "Ce code d erreur specifique indique une perte de synchronisation entre le decodeur TV et la box internet. Verifiez que le cable Ethernet entre les deux equipements est bien enfonce. Redemarrez d abord la box internet, attendez qu elle soit synchronisee, puis redemarrez le decodeur TV.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why should I enable the Guest Wi-Fi network for my visitors?",
+    "output": "A guest network provides a separate internet connection that is completely isolated from your main local network. This means visitors can browse the web safely, but they cannot access your smart home devices, shared network folders, or infect your personal computers with malware they might unknowingly carry.",
+    "lang": "en"
+  }
+]

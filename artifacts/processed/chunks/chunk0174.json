@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use my own mesh system with your modem?",
+    "output": "Yes, you can connect your mesh system. We will need to log into your modem and enable 'IP Passthrough' mode to ensure your mesh router handles the network routing correctly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What do the flashing blue lights on the gateway mean?",
+    "output": "Flashing blue lights indicate that the gateway is in pairing mode, searching for devices to connect via WPS. It should stop flashing after 2 minutes. You can also press the WPS button to cancel it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to open a port for my security cameras.",
+    "output": "Log into the gateway interface, navigate to 'Advanced', then 'Port Forwarding'. Add a new rule, select your camera's local IP, and enter the specific port numbers required by the manufacturer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My router is getting very hot to the touch.",
+    "output": "Ensure the router is in an open space, not enclosed in a cabinet, and that the vents are clear of dust. If it remains dangerously hot, unplug it immediately and we will replace it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I split my 2.4G and 5G networks into two names?",
+    "output": "In your router settings under 'Wireless', look for 'Band Steering' or 'Smart Connect' and disable it. This will allow you to assign a unique name and password to each frequency band.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I pay to have an ethernet jack installed in my office?",
+    "output": "Our technicians only install the primary internet drop. For internal home wiring and installing additional ethernet wall jacks, you will need to hire a local low-voltage electrician or A/V specialist.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I port my landline number to my cell phone?",
+    "output": "Landline ports can take up to 7 business days. You will need to provide the landline account number and a recent copy of the bill to initiate the transfer. Your landline must remain active during this process.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to add my wife as an authorized user.",
+    "output": "I can add her as an authorized user right now. She will be able to make changes, upgrade devices, and speak to support, but she will not be able to cancel the account or run credit checks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you offer a discount for multiple lines?",
+    "output": "Yes, our pricing is tiered. While a single line is $60, a family plan with 4 lines drops the cost down to just $30 per line. I can calculate the exact savings if you'd like to add lines.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I bought a used phone online, can I activate it here?",
+    "output": "Absolutely. First, let me check the IMEI number to ensure it is not reported stolen or still locked to another carrier. If it's clear, we can activate it with a new SIM card immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How much does it cost to replace a lost SIM card?",
+    "output": "If you visit a retail store, the replacement SIM fee is $10. However, if you have an eSIM-compatible device, I can provision a new eSIM for you over the phone right now for free.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I upgrade my phone if I have a cracked screen?",
+    "output": "You can upgrade, but you will not qualify for the standard trade-in promotional value due to the damage. We will assess a 'damaged device' fee, or you can fix the screen before trading it in.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to remove a line from my family plan.",
+    "output": "I can process the line cancellation for you. Please note that if there is an active device installment plan tied to that specific line, the remaining balance will be billed immediately on your next statement.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the fee to reconnect my suspended service?",
+    "output": "There is a standard $20 reconnection fee applied to your next bill once service is restored from a non-payment suspension. Paying your past due balance now will automatically reconnect the line within 15 minutes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use my account while traveling in Japan?",
+    "output": "Yes, Japan is covered under our International Daily Pass for $10 a day. You only get charged on the days you make a call, send a text, or use mobile data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I unlock my phone for international travel?",
+    "output": "I see your device is fully paid off. I have submitted the unlock request to the manufacturer. Please connect your phone to Wi-Fi and it will automatically unlock within 24 to 48 hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The audio is out of sync with the video on my TV.",
+    "output": "This lip-sync issue can happen with certain soundbars. Go to your TV Box settings, select 'Audio', and adjust the 'Audio Delay' slider until the voices match the picture.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I program my remote to control my TV volume?",
+    "output": "Hold the 'Setup' button until the light turns green. Then press the 'Vol +' button, followed by pointing the remote at the TV and holding the 'Power' button until the TV turns off.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to cancel the sports package.",
+    "output": "I can remove the premium sports tier from your account today. The change will take effect immediately, and your next bill will reflect the prorated credit for the remainder of the month.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My TV shows a 'No Signal' message on the screen.",
+    "output": "This message is generated by your TV, not the cable box. Please use your TV's original remote to change the 'Input' or 'Source' back to the HDMI port where the cable box is connected.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How can I record a series so I don't miss an episode?",
+    "output": "Find the show in the guide, press the 'Record' button twice. This will open the 'Series Recording' menu where you can choose to record only new episodes or all reruns as well.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I watch my DVR recordings on my phone?",
+    "output": "Yes, with our mobile TV app, you can stream your cloud DVR recordings anywhere, or download them directly to your device to watch offline when you don't have internet access.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The guide menu text is too small to read.",
+    "output": "We have an accessibility feature for that. Go to the main menu, navigate to 'Settings' > 'Accessibility', and enable 'Enhanced Text Readability'. This will significantly increase the font size of the guide.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I ordered a Pay-Per-View movie by mistake.",
+    "output": "If you have watched less than 5 minutes of the movie, I can reverse the charge. I'll credit the $19.99 back to your account now. Would you like me to enable a Purchase PIN to prevent this?",
+    "lang": "en"
+  },
+  {
+    "instruction": "My cable box keeps freezing and requires a reboot.",
+    "output": "Frequent freezing indicates a failing hard drive in the DVR or a weak signal from the wall. Let me dispatch a technician with a replacement box to ensure your service works perfectly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Are there any 4K channels available?",
+    "output": "Yes, we offer dedicated 4K channels for special sporting events and nature documentaries. Ensure you have our latest 4K TV Box and a compatible 4K television to view them.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Mon téléphone ne capte plus la 4G depuis la mise à jour.",
+    "output": "Essayez de réinitialiser vos paramètres réseau. Allez dans Réglages > Général > Transférer ou Réinitialiser > Réinitialiser > Réinitialiser les réglages réseau. Votre téléphone redémarrera.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment connaître mon numéro IMEI ?",
+    "output": "Pour afficher votre numéro IMEI, il vous suffit de composer le *#06# sur le clavier de votre téléphone. L'IMEI s'affichera instantanément sur votre écran.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma carte SIM est bloquée, on me demande le PUK.",
+    "output": "Votre code PUK à 8 chiffres se trouve sur le support plastique de votre carte SIM. Si vous l'avez perdu, je peux vous le communiquer après vérification de votre identité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux passer de mon forfait physique à une eSIM.",
+    "output": "C'est possible ! Je peux générer un QR code eSIM que vous recevrez par email. Assurez-vous d'être connecté en Wi-Fi avant de scanner le code pour télécharger le profil.",
+    "lang": "fr"
+  }
+]

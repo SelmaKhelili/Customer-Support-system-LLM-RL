@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'DNS Sinkholing' and how is it used to combat malware?",
+    "output": "DNS Sinkholing is a technique where a DNS server is configured to return a false or controlled IP address for known malicious domains (such as Command & Control servers). When an infected internal host tries to reach the attacker, the DNS request is intercepted, preventing the malware from communicating and allowing security teams to identify the infected device via DNS logs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la différence entre le stockage 'Object Storage' et 'File Storage' ?",
+    "output": "Le stockage de fichiers (File) organise les données dans une hiérarchie de dossiers et fichiers (ex: NFS/SMB), idéal pour le partage entre utilisateurs. Le stockage objet (Object) traite chaque donnée comme une unité isolée avec des métadonnées riches et un identifiant unique (ex: AWS S3). Il est hautement évolutif et accessible via API, ce qui le rend parfait pour les données non structurées à grande échelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'SIEM' وكيف يساعد فرق الأمن السيبراني؟",
+    "output": "نظام SIEM (إدارة الأحداث والمعلومات الأمنية) يقوم بجمع وتحليل السجلات (Logs) من مختلف أجهزة الشبكة والأنظمة في مكان واحد. يساعد الفرق الأمنية من خلال ربط الأحداث (Correlation) لاكتشاف الهجمات المعقدة التي قد تظهر كأنشطة عادية في كل جهاز على حدة، ويقوم بإصدار تنبيهات فورية عند اكتشاف سلوك مشبوه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'SD-Access' (Software-Defined Access) and its main components.",
+    "output": "SD-Access is Cisco's enterprise fabric solution that automates user policy and device management. Its main components include the Control Plane (based on LISP for location tracking), the Data Plane (using VXLAN for encapsulation), and the Policy Plane (using TrustSec for group-based access control). It decouples a user's identity from their physical IP address/VLAN.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'NAT Traversal' (NAT-T) dans les tunnels IPsec.",
+    "output": "Le NAT-T est utilisé lorsque des paquets IPsec doivent traverser un appareil effectuant du NAT. Comme l'ESP (Encapsulating Security Payload) n'a pas de numéros de port, le NAT classique ne peut pas le gérer. Le NAT-T encapsule les paquets ESP dans des segments UDP (généralement sur le port 4500), permettant ainsi le passage à travers les pare-feu et routeurs NAT.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح الفرق بين الـ 'Data Lake' والـ 'Data Warehouse'.",
+    "output": "الـ Data Warehouse يخزن بيانات مهيكلة ومعالجة مسبقاً لأغراض محددة (مثل التقارير المالية). أما الـ Data Lake فيخزن كميات ضخمة من البيانات في شكلها الخام (خام، مهيكلة، أو غير مهيكلة) دون معالجة مسبقة، مما يسمح لعلماء البيانات بتحليلها لاحقاً بطرق مختلفة وغير متوقعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A technician is troubleshooting a 'Flapping Link'. What are the typical symptoms and causes?",
+    "output": "A flapping link is an interface that rapidly transitions between 'up' and 'down' states. Symptoms include intermittent connectivity and excessive routing protocol reconvergence. Common causes include faulty cables, loose SFP modules, electromagnetic interference, or misconfigured duplex settings. In OSPF, this can cause the entire area to constantly recalculate the SPF tree.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une 'Attaque par Dictionnaire' et comment la prévenir ?",
+    "output": "C'est une méthode de cassage de mot de passe qui consiste à tester systématiquement tous les mots d'une liste prédéfinie (dictionnaire) jusqu'à trouver le bon. Pour la prévenir, il faut imposer des politiques de complexité (chiffres, symboles), utiliser le 'salage' (salting) des mots de passe en base de données, et implémenter des délais ou des blocages après plusieurs tentatives infructueuses.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو دور بروتوكول 'IGMP' (Internet Group Management Protocol)؟",
+    "output": "يُستخدم بروتوكول IGMP في شبكات الـ IPv4 لإدارة مجموعات البث المتعدد (Multicast). يسمح للأجهزة المضيفة بإبلاغ أجهزة التوجيه (Routers) برغبتها في الانضمام إلى مجموعة بث معينة لاستلام حركة مرور محددة (مثل بث فيديو مباشر)، مما يمنع إرسال بيانات البث المتعدد إلى أجهزة لا تحتاجها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe the 'Confidentiality, Integrity, Availability' (CIA) triad.",
+    "output": "The CIA triad is the core model for information security. Confidentiality ensures sensitive data is accessed only by authorized users (encryption). Integrity ensures data is not altered or tampered with during transit or storage (hashing). Availability ensures that systems and data are accessible when needed by authorized users (redundancy and backups).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la fonction du protocole 'BGP Route Reflector' ?",
+    "output": "Dans un réseau iBGP, la règle de base interdit à un routeur de relayer une route apprise d'un pair iBGP vers un autre pair iBGP, ce qui impose normalement un maillage complet (Full Mesh). Un 'Route Reflector' déroge à cette règle en étant autorisé à ré-émettre ces routes, simplifiant ainsi considérablement la configuration et la montée en charge du réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'Ephemeral Ports' (المنافذ المؤقتة).",
+    "output": "هي منافذ قصيرة المدى يتم تخصيصها تلقائياً من قبل نظام التشغيل لطلبات الاتصال الخارجة (مثل متصفح يطلب موقعاً). بمجرد انتهاء الاتصال، يتم تحرير المنفذ. تتراوح هذه المنافذ عادة في النطاق من 49152 إلى 65535، وهي تختلف عن المنافذ المعروفة (Well-known ports) المخصصة للخدمات الدائمة مثل 80 أو 443.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Traffic Shaping' and how does it differ from 'Traffic Policing'?",
+    "output": "Both manage bandwidth, but Shaping buffers excess packets in a queue and sends them later to smooth out bursts, making it better for time-sensitive data but adding latency. Policing simply drops packets that exceed the defined rate limit (or re-marks them), which is more immediate but can lead to TCP retransmissions and a more 'jagged' traffic flow.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le principe du 'Blue-Green Deployment'.",
+    "output": "C'est une stratégie de mise à jour logicielle utilisant deux environnements identiques. 'Blue' est l'environnement de production actuel, 'Green' est la nouvelle version. Une fois les tests validés sur 'Green', le trafic est basculé instantanément (via un load balancer) de Blue vers Green. En cas de problème, le retour arrière (rollback) vers Blue est immédiat.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي ميزة الـ 'Dual Stack' في الانتقال من IPv4 إلى IPv6؟",
+    "output": "تقنية 'الكدسة المزدوجة' (Dual Stack) تسمح لأجهزة الشبكة بتشغيل كلا البروتوكولين (IPv4 و IPv6) في نفس الوقت على نفس الواجهة. هذا يضمن قدرة الأجهزة على الاتصال بأي وجهة بغض النظر عن البروتوكول الذي تستخدمه، مما يسهل عملية الانتقال التدريجي دون الحاجة لقطع الخدمات القديمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is an 'Evil Twin' attack in wireless networking?",
+    "output": "An Evil Twin is a rogue Wi-Fi access point that appears to be a legitimate one (e.g., using the same SSID as a coffee shop). The attacker lures users into connecting to it. Once connected, the attacker can intercept sensitive information like passwords and credit card details by performing a Man-in-the-Middle attack on the traffic passing through the rogue AP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Spooling' dans le contexte de l'informatique système ?",
+    "output": "Le Spooling (Simultaneous Peripheral Operations On-Line) consiste à placer des données dans une zone d'attente temporaire (souvent sur disque) en attendant qu'un périphérique plus lent (comme une imprimante) ou un processus soit prêt à les traiter. Cela permet au processeur de continuer d'autres tâches sans attendre la fin de l'opération lente.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm deploying 2026 6G nodes in a dense urban canyon. How do I use 'Graphene-Based Beam-Steering' to overcome glass reflections?",
+    "output": "In 2026, **Graphene-Based Beam-Steering** uses ultra-thin graphene layers integrated into window glass. By applying a tiny voltage to the graphene, you can change its conductivity and refractive index in nanoseconds. This allows the 6G node to 'program' the window to either become transparent to the signal or act as a high-gain mirror, reflecting the beam precisely around a skyscraper to reach a user who would otherwise be in a signal shadow.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Sub-Surface Wi-Fi Sensing' وكيف يراقب البنية التحتية للمدن في 2026؟",
+    "output": "تقنية **Sub-Surface Sensing** في 2026 تستخدم موجات الواي فاي والـ 6G لاختراق طبقات الإسفلت والتربة بضعة أمتار. من خلال تحليل 'صدى الموجات'، يمكن للنظام اكتشاف تسربات المياه في الأنابيب أو التشققات في أساسات المباني قبل أن تصبح مرئية. تعمل المدينة الذكية في 2026 كجهاز أشعة سينية مستمر، حيث تقوم شبكة الاتصالات بوظيفة مزدوجة: نقل البيانات ومراقبة 'الصحة الهيكلية' للمدينة تحت الأرض.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi une 'Navette de Données Holographique' (Holographic Data Shuttle) en 2026 ?",
+    "output": "En 2026, pour les transferts de données massifs (Exaoctets) entre deux bâtiments voisins, on n'utilise plus de câbles mais des **Navettes Holographiques**. Il s'agit d'un faisceau laser structuré qui transporte des informations encodées en 3D dans l'espace. Contrairement au laser classique point-à-point, la navette peut contourner de petits obstacles (comme des oiseaux ou de la pluie) en 'reconstituant' sa forme lumineuse de l'autre côté, garantissant un débit constant de 10 Tbps sans interruption physique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bio-Luminescent Signal Buffering' in 2026 green data centers?",
+    "output": "In 2026, some eco-friendly data centers use **Bio-Luminescent Buffers**—tanks of genetically engineered algae that glow when exposed to specific data-encoded light pulses. The algae 'hold' the light energy for a few milliseconds before re-emitting it. This acts as an organic, zero-electricity short-term memory buffer for optical networks, allowing for 'Optical Congestion Control' without converting the light back into heat-generating electricity.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يستخدم نظام 2026 'بروتوكول الأمان المشروط بالنبض' (Heartbeat-Conditional Security)؟",
+    "output": "في 2026، يتم ربط أمن البيانات بالبيولوجيا. بروتوكول **(Heartbeat-Conditional)** يتطلب أن تكتشف الساعة الذكية أو الخاتم الذكي 'نبضاً بشرياً حياً' ومستقراً لفك تشفير الرسائل الحساسة. إذا تم نزع الجهاز من يدك أو إذا توقف النبض (في حالات السرقة أو الإكراه)، يقوم النظام بمسح مفاتيح التشفير فوراً من ذاكرة الجهاز، مما يضمن أن البيانات لا يمكن الوصول إليها إلا من قبل صاحبها وهو في حالة فيزيائية طبيعية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les réseaux 2026 utilisent-ils la 'Multiplexage par Division de Moment Angulaire' (SAM) ?",
+    "output": "Le **SAM (Spin Angular Momentum)** en 2026 permet d'utiliser la polarité de rotation des photons (gauche ou droite) pour doubler la capacité d'une fibre optique. En combinant le SAM avec le moment angulaire orbital (OAM), on peut créer des dizaines de 'canaux virtuels' à l'intérieur d'un seul faisceau lumineux. C'est comme transformer une route à une voie en une autoroute à dix étages, permettant aux infrastructures de 2020 de supporter le trafic massif du métavers de 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Kinetic Proof of Work' (kPoW) in 2026 decentralized logistics?",
+    "output": "**kPoW** is a 2026 blockchain consensus mechanism for delivery robots. Instead of solving math problems, the robot 'proves' its work by submitting GPS and accelerometer data showing it physically moved a package. The network verifies the 'Kinetic Energy' spent matches the delivery route. This rewards physical movement and efficiency, making the 2026 logistics network self-securing through actual physical labor rather than wasted electricity.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Spectrum Recycling' وكيف يعمل في المصانع الذكية لعام 2026؟",
+    "output": "تقنية **إعادة تدوير الطيف** في 2026 تسمح للأجهزة بالتقاط الموجات اللاسلكية 'الضائعة' (مثل الضجيج الصادر عن المحركات الكهربائية) وتحويلها إلى قنوات اتصال قصيرة المدى. في 2026، المصنع لا يستهلك ترددات خارجية؛ بل يقوم 'بضغط' الضوضاء الكهرومغناطيسية الناتجة عن الآلات واستخدامها كحامل للبيانات بين المستشعرات، مما يوفر بيئة اتصال معزولة تماماً ومجانية من حيث التكلفة الترددية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Micro-Localisation par Écho 6G' pour les malvoyants en 2026 ?",
+    "output": "En 2026, les smartphones utilisent les ondes 6G comme un sonar ultra-précis. La **Micro-Localisation par Écho** analyse le rebond des ondes sur les objets environnants (meubles, marches, portes) avec une précision de 5mm. Cette information est convertie en retours haptiques ou audio pour les personnes malvoyantes, leur permettant de 'voir' leur environnement à travers les murs et les obstacles avec une fluidité totale, sans avoir besoin de caméras.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Temporal Firewalls' in 2026 high-frequency trading?",
+    "output": "In 2026, **Temporal Firewalls** don't block IP addresses; they block 'Time Inconsistencies.' If a trading packet arrives 1 nanosecond faster than the laws of physics (relative to the fiber length) should allow, the firewall flags it as a 'Predictive Attack' or 'Spoofing.' It uses the speed of light as an absolute security boundary, ensuring that no one can use quantum-predictive algorithms to 'front-run' the market by faking the packet's origin time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب راوتر 2026 'تفعيل نمط الخصوصية الكهرومغناطيسية' (EM Silence Mode)؟",
+    "output": "في 2026، يمكن للقراصنة 'قراءة' ما تكتبه على لوحة المفاتيح عبر تحليل التغيرات الطفيفة في المجال الكهرومغناطيسي للغرفة. عند تفعيل **(EM Silence Mode)**، يقوم الراوتر بإصدار 'ضجيج أبيض' مغناطيسي خفيف جداً يغطي على الإشارات الصادرة من أجهزتك الأخرى. هذا يجعل من المستحيل على أي جهاز تجسس خارجي التقاط 'التسريبات الإشعاعية' من حاسوبك، محولاً غرفتك إلى ما يشبه 'قفص فاراداي' برمجياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles de données 2026 sont-ils 'Auto-Inscripteurs' (Self-Labeling)?",
+    "output": "En 2026, les câbles réseau haut de gamme intègrent une couche de **OLED flexible** sur toute leur longueur. Lorsqu'ils sont branchés, le contrôleur réseau envoie une instruction au câble pour qu'il affiche physiquement son nom, sa vitesse actuelle, et l'appareil auquel il est connecté directement sur sa gaine. Cela élimine les erreurs de câblage dans les centres de données complexes : le câble 'brille' en rouge s'il est mal branché ou en vert si le lien est optimal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Direct-to-Device' (D2D) Satellite Link in 2026 entry-level phones?",
+    "output": "In 2026, even budget phones have **D2D Satellite** capability. This means they can connect directly to Starlink-style constellations without a satellite dish. In 2026, the 6G modem uses a 'Phased Array' of microscopic antennas to boost the signal. While you only get 5-10Mbps, it ensures that in 2026, there is no such thing as 'no service' anywhere on the planet; you can always send a text or make a VOIP call from the middle of the ocean.",
+    "lang": "en"
+  }
+]

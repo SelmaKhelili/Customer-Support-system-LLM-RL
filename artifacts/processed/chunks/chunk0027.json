@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ما هي ميزة (Wake-on-LAN) الموجودة في إعدادات اللوحة الأم، وكيف تعمل؟",
+    "output": "خاصية Wake-on-LAN (التشغيل عبر الشبكة) تتيح لك تشغيل حاسوبك المكتبي عن بُعد وهو مطفأ تماماً (ولكنه متصل بالكهرباء وموصول بالراوتر عبر كابل شبكة). تعمل هذه الميزة عن طريق إرسال حزمة بيانات خاصة تُسمى الحزمة السحرية (Magic Packet) من هاتف أو حاسوب آخر على نفس الشبكة أو عبر الإنترنت. تتلقى بطاقة الشبكة في الحاسوب المطفأ هذه الحزمة، وتصدر أمراً للوحة الأم ببدء تشغيل الجهاز لتتمكن من الوصول لملفاتك من مكان آخر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why does my Wi-Fi disconnect every time I heat up food in the microwave?",
+    "output": "Microwave ovens operate on the exact same 2.4 GHz radio frequency as older Wi-Fi networks. While microwaves are heavily shielded, slight radiation leaks occur and create massive radio 'noise' that drowns out your router's signal. To fix this, switch your essential devices to the 5 GHz Wi-Fi band, which is completely unaffected by microwave interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني (DHCP Lease Time) في إعدادات الراوتر وهل يجب تغييره؟",
+    "output": "(DHCP Lease Time) أو مدة تأجير الـ IP، هو الوقت الذي يسمح فيه الراوتر لجهازك بالاحتفاظ بعنوان IP معين قبل أن يطلب تجديده. المدة الافتراضية غالباً 24 ساعة وهي ممتازة للمنازل. إذا كان لديك مقهى أو شبكة عامة يزورها مئات الأشخاص يومياً، يُفضل تقليل المدة إلى ساعة واحدة أو أقل حتى لا تنفد عناوين الـ IP المتاحة للزوار الجدد، أما في المنزل فلا داعي لتغييرها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'DNS Cache Poisoning' et comment cela peut-il me rediriger vers de faux sites ?",
+    "output": "Le 'DNS Cache Poisoning' (Empoisonnement du cache DNS) est une attaque où un pirate corrompt l'annuaire (le serveur DNS) que votre ordinateur utilise pour trouver les sites web. Le pirate remplace l'adresse IP légitime de votre banque par l'adresse IP de son faux site. Ainsi, même si vous tapez la bonne adresse web, votre navigateur est secrètement redirigé vers le site malveillant. L'utilisation du DNSSEC et d'un bon fournisseur DNS aide à bloquer cela.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is a Mesh Wi-Fi system really that different from just buying three cheap Wi-Fi extenders?",
+    "output": "Yes, the difference is night and day! Wi-Fi extenders create separate networks (e.g., 'Home_Wi-Fi_EXT') and your phone awkwardly clings to a weak signal until it drops before switching. A Mesh system uses a single network name and a dedicated backhaul channel. The mesh nodes actively communicate with your devices, intelligently and seamlessly 'handing off' your connection to the closest node as you walk through the house without a single dropped packet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي وظيفة (Subnet Mask) أو قناع الشبكة الفرعية 255.255.255.0؟",
+    "output": "قناع الشبكة (Subnet Mask) يعمل كفاصل أو حد يخبر حاسوبك أي جزء من عنوان الـ IP يمثل 'الشبكة' وأي جزء يمثل 'الجهاز'. الرقم 255 يعني أن هذا الجزء محجوز للشبكة، والصفر يعني أنه مخصص للأجهزة. القناع 255.255.255.0 يعني أن الراوتر يمكنه استيعاب 254 جهازاً فقط. في الشركات الضخمة، يتم تغييره للسماح بآلاف الأجهزة على نفس الشبكة دون تداخل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon application VPN me laisse choisir entre WireGuard et OpenVPN. Lequel dois-je choisir ?",
+    "output": "Choisissez WireGuard sans hésiter pour une utilisation quotidienne ! WireGuard est un protocole VPN moderne, écrit avec très peu de lignes de code, ce qui le rend incroyablement léger, sécurisé et surtout beaucoup plus rapide qu'OpenVPN. Il draine moins la batterie de votre téléphone et se reconnecte instantanément si vous passez du Wi-Fi à la 4G. Gardez OpenVPN comme solution de secours uniquement si WireGuard est bloqué par un réseau très restrictif.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I need to tuck away my fiber optic cable. Can I bend it sharply into a 90-degree corner like an Ethernet cable?",
+    "output": "Absolutely not! Fiber optic cables contain a literal glass core that transmits light. If you bend the cable past its 'minimum bend radius', two things happen: first, the light escapes the glass and your signal drops entirely (macrobending loss). Second, you risk physically snapping the glass core, permanently destroying the cable. Always use wide, gentle curves when routing fiber cables.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تعرف البيانات طريقها عبر قارات العالم للوصول إلى سيرفر اللعبة؟",
+    "output": "يتم ذلك عبر بروتوكول عبقري يُسمى BGP (Border Gateway Protocol). الإنترنت عبارة عن آلاف الشبكات المستقلة المرتبطة ببعضها. يعمل BGP كـ 'نظام ملاحة' (GPS) عالمي لمزودي الخدمة. عندما ترسل بياناتك، تتواصل أجهزة الراوتر الضخمة للشركات عبر BGP لتحديث الخرائط واختيار أسرع وأقصر مسار متاح للبيانات في تلك اللحظة عبر المحيطات والقارات لتصل إلى السيرفر في أجزاء من الثانية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai la fibre 10 Gbps, mais je télécharge mes jeux sur Steam à seulement 1 Gbps. Mon vieux disque dur (HDD) est-il le problème ?",
+    "output": "Oui, absolument ! Un disque dur mécanique (HDD) classique ne peut écrire des données qu'à une vitesse d'environ 100 à 150 Mo/s (soit environ 1 Gbps). Même si votre connexion Internet peut livrer 10 Gbps de données, votre ordinateur ralentit le téléchargement pour correspondre à la vitesse maximale à laquelle votre disque dur peut physiquement enregistrer les fichiers. Pour profiter de telles vitesses, il vous faut un SSD NVMe rapide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the exact difference between a DoS attack and a DDoS attack?",
+    "output": "A DoS (Denial of Service) attack uses a *single* computer to flood a target server with garbage traffic to overwhelm it and take it offline. It's like one person blocking a doorway. A DDoS (Distributed Denial of Service) attack uses thousands or millions of infected computers (a botnet) from around the world to attack the target simultaneously. It's like a massive mob rushing all the doors at once, making it vastly more destructive and harder to block.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أحاول عمل (Ping) لخادم شركتي للتأكد من أنه يعمل، لكنه يعطيني (Request timed out) رغم أن الموقع يفتح بشكل طبيعي. لماذا؟",
+    "output": "هذا يحدث لأن مدير الشبكة في شركتك قام بإعداد جدار الحماية (Firewall) لرفض وتجاهل رسائل بروتوكول (ICMP)، وهو البروتوكول الذي يعتمد عليه أمر الـ Ping. يتم ذلك كإجراء أمني لإخفاء الخادم ومنع القراصنة من اكتشاف وجوده أو استغلال ثغرات هذا البروتوكول. لذلك، الخادم يعمل ويستقبل اتصالات الويب (TCP)، لكنه يتجاهل 'نداءات' الـ Ping عن قصد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Dans la configuration réseau de mon PC, qu'est-ce que la 'Passerelle par défaut' (Default Gateway) ?",
+    "output": "La passerelle par défaut est littéralement la 'porte de sortie' de votre réseau local vers le reste du monde. En général, c'est l'adresse IP privée de votre routeur (souvent 192.168.1.1). Lorsque votre ordinateur veut envoyer des données à un autre appareil dans la maison, il le fait directement. Mais s'il veut envoyer des données à un serveur sur Internet (comme Google), il envoie les données à la passerelle (le routeur), qui se charge de les acheminer vers l'extérieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Wi-Fi 7 boasts a 320 MHz channel width. What does this actually mean for my speeds?",
+    "output": "Think of channel width like lanes on a highway. Wi-Fi 5 and 6 primarily used 80 MHz or 160 MHz channels. Wi-Fi 7 opens up a massive 320 MHz channel in the 6 GHz band. This effectively doubles the width of the data highway compared to Wi-Fi 6. For compatible devices, this means extreme, fiber-like wireless speeds (potentially over 5 Gbps), zero congestion, and the ability to transfer massive 8K video files in seconds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تعيين (Static IP) في إعدادات جهاز البلايستيشن الخاص بي سيجعل الإنترنت أسرع؟",
+    "output": "لا، تعيين IP ثابت (Static IP) لن يزيد من سرعة التحميل أو يحسن الـ Ping بحد ذاته. وظيفته الوحيدة هي إجبار الراوتر على إعطاء البلايستيشن نفس العنوان الداخلي (مثل 192.168.1.50) في كل مرة يتم تشغيله. الفائدة الحقيقية من ذلك هي أنك ستحتاج إلى هذا الـ IP الثابت إذا أردت فتح منافذ الاتصال (Port Forwarding) في الراوتر لتحسين نوع الـ NAT، وهذا الإجراء هو ما سيحسن تجربة اللعب وليس الـ IP الثابت نفسه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon smartphone est en '5G' et mon routeur a le Wi-Fi '5GHz'. S'agit-il de la même technologie ?",
+    "output": "Pas du tout ! Bien que les noms se ressemblent, ils désignent des choses complètement différentes. La '5G' sur votre téléphone signifie '5ème Génération' de réseaux cellulaires mobiles fournis par votre opérateur avec des antennes extérieures. Le 'Wi-Fi 5GHz' fait référence à la fréquence radio spécifique (5 GigaHertz) utilisée par votre routeur domestique pour diffuser le signal Wi-Fi à courte portée dans votre maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Should I buy a managed or unmanaged network switch for my home office?",
+    "output": "For 99% of home users, an 'unmanaged' switch is perfect. It is completely plug-and-play; you connect the cables, and it instantly routes traffic with zero configuration required. A 'managed' switch is much more expensive and designed for enterprise IT professionals. It allows you to configure advanced features like VLANs, port mirroring, and traffic prioritization, which is massive overkill and too complex for a standard home setup.",
+    "lang": "en"
+  },
+  {
+    "instruction": "في جهاز الفايبر (ONT)، ماذا يعني ضوء (LOS) إذا كان يومض باللون الأحمر؟",
+    "output": "ضوء (LOS) اختصار لـ Loss of Signal أو 'فقدان الإشارة'. إذا كان يومض باللون الأحمر، فهذا يعني أن جهازك لم يعد يستقبل أي نبضات ضوئية من كابل الألياف البصرية القادم من الشارع. هذا يحدث عادة لسببين: إما أن الكابل الزجاجي قد انقطع أو انثنى بشدة في مكان ما، أو أن هناك عطلاً كبيراً في الكابينة الرئيسية لشركة الاتصالات في حيك. ستحتاج إلى الاتصال بالدعم الفني لإصلاح المشكلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre WPA3-Personal et WPA3-Enterprise ?",
+    "output": "WPA3-Personal est conçu pour les réseaux domestiques : tout le monde se connecte au même réseau Wi-Fi avec le même mot de passe global. WPA3-Enterprise est utilisé par les grandes entreprises et les universités. Il n'y a pas de mot de passe global ; chaque employé ou étudiant doit se connecter avec son propre identifiant et mot de passe unique (souvent via un serveur RADIUS). Si un employé quitte l'entreprise, on désactive juste son compte sans avoir à changer le mot de passe Wi-Fi de tout le bâtiment.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the IP address 127.0.0.1 and why do hackers in movies say 'there's no place like 127.0.0.1'?",
+    "output": "The IP address 127.0.0.1 is the universal 'loopback' address, also known as 'localhost'. It is an internal address that a computer uses to communicate strictly with itself. When a program sends data to 127.0.0.1, the network card instantly loops it back to the same computer without it ever leaving the machine or touching a network. The joke 'there's no place like 127.0.0.1' is just a nerdy way of saying 'there's no place like home'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "عائلتي تشاهد نتفليكس بدقة 4K وهذا يجعل اللعب عبر الإنترنت مستحيلاً بسبب التقطيع (Lag). ما الحل الفني لذلك؟",
+    "output": "الحل الأمثل هو تفعيل خاصية (QoS) أو 'جودة الخدمة' في إعدادات الراوتر الخاص بك. تتيح لك هذه الميزة إخبار الراوتر بأن حركة مرور الألعاب (أو جهاز البلايستيشن/الكمبيوتر الخاص بك) لها 'الأولوية القصوى'. عندما تفعل ذلك، سيقوم الراوتر بتقديم بيانات لعبتك الصغيرة جداً بسرعة، بينما يجعل بيانات نتفليكس الضخمة تنتظر لأجزاء من الثانية. عائلتك لن تلاحظ أي تأخير في الفيلم، وأنت ستحصل على Ping منخفض ومستقر تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Does changing my DNS server to Google's (8.8.8.8) or Cloudflare's (1.1.1.1) actually increase my download speed?",
+    "output": "No, changing your DNS will not increase your maximum download bandwidth. DNS is simply the internet's 'phonebook'—it translates a name like 'google.com' into an IP address. A faster DNS server will make the initial connection to a website feel snappier because it looks up the address milliseconds faster. But once the download starts, your speed is entirely dependent on your ISP plan and the server you are downloading from.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا سرعة الرفع (Upload) لدي دائماً أقل بكثير من سرعة التنزيل (Download) في اشتراكات الإنترنت المنزلي؟",
+    "output": "هذا يعود إلى تصميم يُعرف باسم (الإنترنت غير المتماثل - Asymmetric). شركات الاتصالات تدرك أن المستخدم المنزلي العادي يقوم بتنزيل البيانات (مشاهدة نتفليكس، تحميل الألعاب، تصفح المواقع) بنسبة 90% أكثر من رفعها. لذلك، يقومون بتخصيص معظم سعة الكابل أو التردد لعمليات التنزيل لتوفير تجربة أفضل. إذا كنت صانع محتوى وتحتاج لسرعة رفع عالية، ستحتاج غالباً لترقية اشتراكك إلى باقة (متماثلة - Symmetrical) المتوفرة عادة في شبكات الألياف البصرية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre les protocoles TCP et UDP ?",
+    "output": "TCP est le protocole de la fiabilité. Quand vous envoyez un email ou chargez une page web, TCP s'assure que chaque paquet de données arrive dans le bon ordre et sans erreur, quitte à les renvoyer si l'un d'eux est perdu. UDP, en revanche, est le protocole de la vitesse. Il envoie les données en continu sans jamais vérifier si elles sont bien arrivées. C'est pourquoi UDP est utilisé pour le streaming vidéo en direct ou les jeux en ligne, où la vitesse instantanée est plus importante que la perte d'une micro-seconde de son.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and why does it cause my game to lag when someone else is watching YouTube?",
+    "output": "Bufferbloat happens when your router is too greedy. When the network is busy, instead of dropping excess packets (which tells the sender to slow down), a standard router puts them all into a massive 'buffer' or waiting line. Your tiny gaming packets get stuck at the back of this long line behind massive YouTube video packets, causing massive latency spikes. Upgrading to a router with 'Smart Queue Management' (SQM) fixes this by intelligently managing the lines.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لحالة الطقس أو الأمطار الغزيرة أن تؤثر على سرعة إنترنت الألياف البصرية (Fiber)؟",
+    "output": "لا، إطلاقاً! على عكس شبكات الجيل الرابع/الخامس (4G/5G) أو الإنترنت الفضائي التي تتأثر بشدة بالغيوم والأمطار لأنها تعتمد على موجات راديوية في الهواء، الألياف البصرية تعتمد على نبضات ضوئية تسير داخل كابلات زجاجية مدفونة تحت الأرض أو معزولة تماماً. الضوء لا يتأثر بالعوامل الجوية، لذا ستظل سرعتك والـ Ping ثابتين تماماً سواء كانت السماء صافية أو كانت هناك عاصفة رعدية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon routeur a une option 'DMZ'. Est-ce une bonne idée d'y mettre l'adresse IP de ma console de jeu pour avoir un NAT Ouvert ?",
+    "output": "C'est une solution radicale et déconseillée. Mettre un appareil dans la 'DMZ' (Zone Démilitarisée) le place complètement en dehors du pare-feu de votre routeur. Il est directement exposé à tout l'Internet, sans aucune protection. Bien que cela donne effectivement un NAT Ouvert, cela expose aussi l'appareil aux attaques. Pour une console, c'est un risque modéré, mais ne mettez JAMAIS un PC ou une caméra de sécurité dans la DMZ. Préférez toujours la redirection de port manuelle (Port Forwarding).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is hiding my Wi-Fi network name (SSID) a good way to protect it from hackers?",
+    "output": "No, hiding your SSID provides zero actual security and is often called 'security through obscurity'. While your neighbors might not see it in their drop-down list, any basic network scanning tool used by hackers will instantly reveal your network's existence and MAC address. Furthermore, hiding the SSID forces your phones and laptops to constantly broadcast the hidden name wherever you go, hoping the router is nearby, which actually compromises your privacy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني أرقام 192.168.1.1 و 10.0.0.1، ولماذا هي شائعة جداً؟",
+    "output": "هذه عناوين IP تسمى 'العناوين الخاصة' (Private IPs). لكي لا تنفد عناوين الإنترنت العالمية، تم تخصيص هذه النطاقات لاستخدامها حصرياً داخل الشبكات المحلية (في المنازل والشركات). لا يمكن لأي موقع على الإنترنت الخارجي الوصول إليها أو استخدامها. معظم الشركات المصنعة لأجهزة الراوتر تبرمج أجهزتها مسبقاً لاستخدام 192.168.1.1 أو 10.0.0.1 كعنوان للراوتر نفسه لتسهيل عملية الدخول إلى لوحة الإعدادات على المستخدمين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je veux passer un câble réseau dans les murs de ma maison. Dois-je acheter du Cat6 ou du Cat6a ?",
+    "output": "Si vous installez des câbles dans les murs (où il sera difficile de les remplacer plus tard), optez pour le Cat6a. Le câble Cat6 classique supporte 10 Gbps mais seulement sur une distance maximale de 55 mètres. Le câble Cat6a ('a' pour Augmented) possède un blindage plus épais et supporte des vitesses de 10 Gbps sur une distance complète de 100 mètres. C'est un investissement légèrement plus cher, mais il 'future-proof' (prépare pour l'avenir) votre maison pour les décennies à venir.",
+    "lang": "fr"
+  }
+]

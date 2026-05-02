@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "J'ai besoin d'ouvrir un port pour ma console de jeu.",
+    "output": "Réglons votre type NAT. 1. Connectez-vous à 192.168.1.1. 2. Allez dans 'Avancé' > 'Redirection de port'. 3. Ajoutez l'adresse IP de la console et les ports requis, puis enregistrez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment configurer le paiement automatique (AutoPay) ?",
+    "output": "Excellent choix ! 1. Connectez-vous à votre compte en ligne. 2. Allez dans 'Facturation'. 3. Cliquez sur 'S'inscrire à AutoPay'. 4. Ajoutez votre carte bancaire et validez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment passer à la facturation sans papier ?",
+    "output": "C'est un geste écologique ! 1. Ouvrez notre application. 2. Allez dans 'Paramètres' > 'Facturation sans papier'. 3. Activez l'option et confirmez votre adresse e-mail.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Il y a des frais inconnus sur ma facture. Comment contester ?",
+    "output": "Je comprends votre surprise. 1. Ouvrez l'application, section 'Facturation'. 2. Touchez la charge spécifique. 3. Sélectionnez 'Contester ces frais'. Notre système l'examinera immédiatement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai besoin d'un PDF de ma facture pour mon employeur.",
+    "output": "Je peux vous guider. 1. Connectez-vous sur le site web. 2. Cliquez sur 'Historique de facturation'. 3. À côté du mois souhaité, cliquez sur l'icône PDF pour télécharger le document.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je déplacer la date d'échéance de ma facture au 15 ?",
+    "output": "Nous pouvons l'ajuster. 1. Allez dans 'Paramètres du compte' sur l'application. 2. Touchez 'Date d'échéance'. 3. Sélectionnez le 15. Notez que la prochaine facture sera calculée au prorata.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I bought a phone from you but it says SIM Not Supported.",
+    "output": "It sounds like your phone is still locked to our network, but you are trying to use a different carrier's SIM. Since you purchased it recently, it must remain active on our network for 60 days before it can be unlocked.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I change my billing due date to the 15th?",
+    "output": "Yes, we can adjust your billing cycle. Please note that changing your due date will result in a prorated charge on your next bill to bridge the gap between the old and new cycles.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I was charged $20 for data overages, but I didn't get a warning.",
+    "output": "I apologize for the missing notification. Let me reverse that $20 overage charge for you as a one-time courtesy. Would you like to explore our unlimited data plans to prevent this in the future?",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I activate cellular on my new Apple Watch?",
+    "output": "Open the Watch app on your paired iPhone, tap 'Cellular', and select 'Set Up Cellular'. You will be prompted to log into your account and add the $10/month smartwatch plan.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm porting my number in, but I haven't received the text confirming it.",
+    "output": "Porting a number usually takes under 15 minutes, but can sometimes take up to 24 hours. Please keep your old SIM card in your phone until it loses service, which is the signal that the transfer is complete.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone says 'SIM not provisioned MM#2'.",
+    "output": "This error means the network does not recognize your SIM card. I will resend the activation signal. Please turn your phone completely off and back on in about two minutes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I still call 911 if I suspend my service?",
+    "output": "Yes. Even if your service is suspended for non-payment or marked as lost/stolen, federal regulations require that any mobile phone must be able to dial 911 and connect to emergency services.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My internet speed test shows 500Mbps, but my plan is 1Gbps.",
+    "output": "Speed tests over Wi-Fi are limited by the wireless protocol. To accurately test your 1Gbps connection, you must run the test on a computer connected directly to the router with a Cat6 Ethernet cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I lost the power adapter for my router.",
+    "output": "No worries! You can pick up a replacement power adapter for free at any of our retail locations, or I can ship one to your home for a small $5 shipping fee. Which do you prefer?",
+    "lang": "en"
+  },
+  {
+    "instruction": "I can't send photos to my friend who has an Android.",
+    "output": "Since you have an iPhone, messages to Androids use MMS instead of iMessage. Ensure that 'Send as SMS' and 'MMS Messaging' are both toggled on in your iPhone's Messages settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do I need a separate data plan for my iPad?",
+    "output": "If you want the iPad to have internet everywhere, yes, you need a $15 tablet data line. However, if you only use it at home or plan to use your phone's hotspot, you can stick to Wi-Fi only.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My account was suspended but I paid yesterday.",
+    "output": "I see your payment of $85 has posted successfully. Sometimes the automatic restoration gets stuck. I have manually lifted the suspension. Please restart your phone to reconnect to the network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I reactivate an old SIM card I found in my drawer?",
+    "output": "Once a SIM card is deactivated or replaced, it is permanently retired for security reasons. You will need a brand new SIM card, which we can provide at no cost.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My work VPN makes my internet crawl.",
+    "output": "VPNs encrypt your data and route it through distant servers, which inherently reduces speed. If your base internet works fine without the VPN, you should report this bottleneck to your company's IT department.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change my Wi-Fi network name?",
+    "output": "You can easily change your Wi-Fi name (SSID) and password through our mobile app under 'Network Management', or by logging into the router's web interface at 192.168.1.1.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I get a Static IP address for my residential line?",
+    "output": "Static IP addresses are currently only available on our Business Internet plans. Residential lines use dynamic IPs. You might want to look into a Dynamic DNS (DDNS) service as a free workaround.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The battery on the phone you sold me is swollen and pushing the screen out.",
+    "output": "This is a serious safety hazard. Please turn the phone off immediately and do not charge it. I am expediting a warranty replacement right now. Do not throw the swollen phone in the regular trash.",
+    "lang": "en"
+  },
+  {
+    "instruction": "There is a 1-900 number on my bill that I didn't dial.",
+    "output": "Let's look into that. It appears to be a premium-rate service call. Since you are disputing it, I will credit the charge and block all outbound premium calls from your line going forward.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I transfer my prepaid balance to a new postpaid account?",
+    "output": "Unfortunately, prepaid account balances are non-refundable and cannot be transferred to a postpaid billing account. I recommend using the remaining balance before making the switch.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My screen says PUK code required.",
+    "output": "A PUK code is needed because the SIM PIN was entered incorrectly too many times. I will text your PUK code to your alternate number on file. Please enter it carefully to avoid frying the SIM.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I receive text messages to my email address?",
+    "output": "Yes! People can send a text to your phone by emailing your 10-digit number followed by '@sms.ournetwork.com'. Any replies you send will go back to their email.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My caller ID shows someone else's name when I call people.",
+    "output": "When numbers are recycled, the national Caller ID database sometimes lags. I will submit a CNAM update request with your actual name. It usually takes 72 hours to propagate across all networks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I forward all my calls to my office number?",
+    "output": "To enable unconditional call forwarding, open your phone dialer, type *21* followed by your office number and #, then press call. To turn it off later, dial #21#.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change my voicemail language back to English?",
+    "output": "Dial into your voicemail, press 4 for personal options, then press 8 for language settings. Select 1 to change the automated prompts back to English.",
+    "lang": "en"
+  }
+]

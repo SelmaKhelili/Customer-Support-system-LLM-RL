@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف يمكنني تقليل الـ 'Ping' في لعبة ببجي موبايل؟",
+    "output": "1. استخدم الواي فاي 5GHz حصراً. 2. أغلق تطبيقات الخلفية (خاصة فيسبوك وإنستغرام). 3. تأكد من اختيار سيرفر 'Europe'. 4. إذا كنت تستخدم بيانات الهاتف، اجعل الشبكة على وضع '4G Only' لضمان عدم التحويل للـ 3G أثناء اللعب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment mettre à jour le firmware de ma box ?",
+    "output": "Pour les box Idoom, Algérie Télécom s'en charge à distance automatiquement. Pour vos routeurs personnels (Asus, TP-Link), allez dans 'System Tools' > 'Firmware Upgrade'. Une mise à jour peut corriger des bugs de connexion et améliorer la sécurité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Fast Roaming' (802.11r)?",
+    "output": "If you have a Mesh system, Fast Roaming allows your phone to switch from one node to another instantly as you walk through the house. Without it, your video call might drop for a second when you move from the living room to the bedroom.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني لمبة 'WLAN' في المودم؟",
+    "output": "تعني ببساطة أن الواي فاي شغال. إذا كانت تومض، فهناك بيانات يتم نقلها حالياً. إذا كانت منطفئة، فهذا يعني أن الواي فاي معطل؛ يمكنك تفعيله بالضغط على زر 'WLAN' في خلف المودم لمدة 3 ثوانٍ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion est lente quand je branche mon chargeur ?",
+    "output": "Certains chargeurs de mauvaise qualité (non originaux) créent des interférences électromagnétiques qui perturbent la puce Wi-Fi de votre téléphone ou du modem s'il est trop proche. Éloignez votre chargeur de la box pour voir si ça s'améliore.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is 500 Mbps enough for a 4K streaming family?",
+    "output": "500 Mbps is plenty! One 4K stream needs about 25 Mbps. You could technically have 20 people watching Netflix 4K at the same time and still have room for gaming. In 2026, 500 Mbps is the 'sweet spot' for large households.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تشغيل 'كاميرات المراقبة' على إنترنت 4G؟",
+    "output": "نعم، لكن احذر من استهلاك البيانات. الكاميرات تستهلك الكثير عند المشاهدة عن بعد بدقة عالية. يفضل ضبط جودة البث على 'SD' وتفعيل التنبيهات عند الحركة فقط للحفاظ على رصيد الجيغابايت لأطول فترة ممكنة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment changer le canal Wi-Fi pour éviter les interférences ?",
+    "output": "Allez dans les réglages WLAN, changez le 'Channel' de 'Auto' à un chiffre fixe. Pour le 2.4 GHz, utilisez uniquement les canaux **1, 6 ou 11**. Testez-les un par un pour voir lequel offre le meilleur débit stable chez vous.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cat 8' Ethernet cable? Do I need it?",
+    "output": "Cat 8 is designed for data centers and supports up to 40 Gbps. For a home in 2026, it is **overkill**. Cat 6 or Cat 6a is much cheaper, easier to bend around corners, and perfectly handles the 1 Gbps Fiber plans. Save your money.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب المودم تحديث الوقت والتاريخ؟",
+    "output": "إذا كان وقت المودم غير صحيح، فلن تعمل الكثير من المواقع (مثل يوتيوب أو المواقع البنكية) لأنها تعتمد على 'شهادات الأمان' التي تتطلب تطابق الوقت. تأكد من ضبط المنطقة الزمنية على (GMT+01:00) لتفادي هذه المشاكل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que les ondes Wi-Fi sont dangereuses pour le cerveau ?",
+    "output": "Selon les études scientifiques actuelles, les ondes Wi-Fi sont non-ionisantes et de très faible puissance (bien moins qu'un téléphone mobile). Cependant, par précaution, il est conseillé de ne pas dormir avec la box juste à côté de son oreiller. Le bon sens avant tout !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Limited Access' on my Wi-Fi?",
+    "output": "This usually means your device is connected to the router, but the router isn't connected to the internet. 1. Check your subscription. 2. Restart the modem. 3. Check if the 'Internet' light is green. It's like having a phone with no credit—the hardware works, but there's no service.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو أفضل مكان لوضع المودم في شقة F3؟",
+    "output": "أفضل مكان هو 'الرواق' (Couloir) أو الصالون، بشرط أن يكون في المنتصف تماماً. تجنب وضعه في أقصى زاوية في المنزل، لأن الإشارة ستضيع خارج الجدران ولن تصل للغرف البعيدة في الجهة الأخرى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma tablette ne supporte pas le Wi-Fi 5 GHz ?",
+    "output": "C'est une limitation matérielle. Beaucoup de tablettes anciennes ou d'entrée de gamme n'ont qu'une antenne 2.4 GHz pour réduire les coûts. Dans ce cas, vous êtes condamné à partager la bande encombrée avec vos voisins. Un bon argument pour un upgrade en 2026 !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Wireless Bridge'?",
+    "output": "A Wireless Bridge connects two separate wired networks over Wi-Fi. For example, if you have a shed 20 meters away with a PC but no cable, you can use two bridging devices to send the internet through the air without losing much speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر 'الديمو' (Démo) على سرعة الإنترنت؟",
+    "output": "إذا كان الديمو قديماً ويقوم بتحديث القنوات أو 'الشارينغ' باستمرار، فقد يستهلك جزءاً بسيطاً. لكن المشكلة الكبرى هي عندما يكون الديمو مربوطاً بالواي فاي وبعيداً عن المودم؛ فإنه يسبب 'ضجيجاً' في الشبكة يقلل من جودة الاتصال للجميع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma fibre est pliée ?",
+    "output": "Regardez le câble jaune. S'il présente un angle droit ou une pliure serrée, la lumière ne peut plus passer correctement. Contrairement au cuivre, la fibre doit toujours avoir une courbe douce. Une fibre pliée = perte de paquets et débit catastrophique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AP Isolation'?",
+    "output": "AP Isolation prevents wireless devices from communicating with each other. It’s perfect for hotels or cafes, but terrible for homes. If it's ON, you won't be able to cast YouTube to your TV or print from your phone. Make sure it's OFF for home use.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على 'بينغ' مرتفع رغم أنني الوحيد في المنزل؟",
+    "output": "قد يكون هناك 'تحديثات' في الخلفية (Windows Update) أو تطبيق في هاتفك يرفع الصور للسحابة (Google Photos). تأكد أيضاً من جودة الكابل؛ أحياناً يكون الكابل قديماً ويسبب ضياعاً في البيانات مما يرفع الـ 'بينغ' تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un VPN directement sur ma box Idoom ?",
+    "output": "Les box standard fournies ne le permettent pas. Pour cela, vous devez acheter un routeur compatible (comme un ASUS ou un routeur sous OpenWrt) et le brancher derrière votre box. Cela permet de protéger TOUS les appareils de la maison d'un seul coup.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi Steering'?",
+    "output": "It's a feature where the router automatically pushes your device to the best frequency. If you are close, it pushes you to 5GHz; if you walk away, it moves you to 2.4GHz. It's convenient but can sometimes cause a 1-second disconnect during the switch.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقوية إشارة الـ 4G بمصفاة الكسكس؟",
+    "output": "رغم أنها تبدو مضحكة، إلا أنها تعمل كمُجمع للموجات (Parabolic Reflector). لكنها ليست حلاً احترافياً وقد تسبب تداخلاً في الإشارة. الأفضل شراء 'Antenne Yagi' حقيقية ووضعها فوق السطح للحصول على سرعة ثابتة ومستقرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box redémarre toute seule ?",
+    "output": "Cela peut être dû à : 1. Une alimentation électrique instable (micro-coupures). 2. Une surchauffe. 3. Un firmware corrompu. Essayez de brancher la box sur un autre socle ou de changer le transformateur (12V) pour voir si le problème persiste.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find my router's default IP address?",
+    "output": "On most devices, it's **192.168.1.1** or **192.168.100.1**. You can find it on Windows by typing `ipconfig` in CMD and looking for 'Default Gateway'. On Mac, go to System Settings > Network > Advanced > TCP/IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'Smart Connect'؟",
+    "output": "هي ميزة تدمج ترددي 2.4GHz و 5GHz في اسم شبكة واحد. المودم يقرر تلقائياً أي تردد هو الأفضل لهاتفك في تلك اللحظة. هي تريحك من عناء التبديل يدوياً لكنها أحياناً تخطئ في التقدير؛ جربها وعطلها إذا لم تعجبك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le câble Ethernet plat est moins bon ?",
+    "output": "Les câbles plats sont très pratiques pour passer sous les portes, mais ils ont moins de blindage contre les interférences que les câbles ronds. Pour une courte distance (moins de 10m), c'est parfait. Pour de longues distances, préférez le câble rond classique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and how do I test it?",
+    "output": "Packet loss means some of your data never reaches its destination. It causes stuttering in games and broken audio. Test it by opening CMD and typing `ping google.com -t`. If you see 'Request timed out' frequently, you have packet loss. Call your ISP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر لي شبكة الـ 5GHz في هاتفي القديم؟",
+    "output": "لأن هاتفك القديم لا يحتوي على الهوائي اللازم لالتقاط هذا التردد (802.11ac/ax). هو يرى فقط تردد 2.4GHz التقليدي. لا يوجد حل برمج لهذا؛ الحل الوحيد هو شراء هاتف أحدث أو 'Dungle Wi-Fi' خارجي إذا كان حاسوباً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I just upgraded to 500 Mbps Fiber. Why is my download speed in the browser still only 30 MB/s?",
+    "output": "Ah, the classic 'Megabit vs. Megabyte' trap! Internet speed is measured in bits, but downloads are shown in bytes. Since $1 \text{ Byte} = 8 \text{ bits}$, a 500 Mbps connection maxes out at roughly 62.5 MB/s. If you're hitting 30 MB/s, you're likely on Wi-Fi or limited by the server's own upload speed. Try a wired connection to see the full 60+ MB/s.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تركيب خيط الألياف البصرية بنفسي داخل المنزل؟",
+    "output": "لا يُنصح بذلك أبداً. كابل الألياف ليس سلكاً نحاسياً عادياً؛ إنه زجاج رقيق جداً. أي ثنية خاطئة أو ضغط زائد سيؤدي لكسره داخلياً وفقدان الإشارة تماماً. اترك الأمر لتقنيي اتصالات الجزائر، فهم يملكون أدوات اللحام والقياس الخاصة (Splicer).",
+    "lang": "ar"
+  }
+]

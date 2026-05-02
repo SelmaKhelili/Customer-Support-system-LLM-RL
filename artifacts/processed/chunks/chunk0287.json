@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je installer un 'Switch' entre mon ONT et mon routeur perso ?",
+    "output": "C'est techniquement possible mais inutile pour la plupart des utilisateurs. Le port LAN de l'ONT ne peut donner qu'une seule adresse IP. Un switch doit normalement être placé 'après' le routeur pour distribuer l'internet à vos appareils.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 25565' for Minecraft? Is there any latency penalty?",
+    "output": "Port 25565 is perfect for Minecraft. There is zero latency penalty for opening a port; it's simply an 'open door' for traffic. The latency you feel is purely based on the distance between you and the players joining your server.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية حظر المواقع الإباحية من المودم نهائياً.",
+    "output": "أفضل طريقة هي استخدام 'DNS للحماية'. في إعدادات المودم، غير الـ DNS إلى: 1.1.1.3 و 1.0.0.3 (Cloudflare for Families). سيقوم هذا النظام بحجب المواقع غير اللائقة تلقائياً عن كل الأجهزة المتصلة بالبيت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM est 'HS' (hors service) ?",
+    "output": "Si votre téléphone affiche 'Pas de carte SIM' ou 'SIM non provisionnée' même après l'avoir nettoyée et insérée dans un autre téléphone, elle est probablement grillée. Un remplacement en agence prend moins de 5 minutes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi not showing up' on my Windows 11 laptop but it works on my phone?",
+    "output": "Your router might be using a Wi-Fi channel (like 12 or 13) that your laptop's region settings don't support. Log into the router and manually set the 2.4GHz channel to 1, 6, or 11. Your laptop should see it instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على 'NAT Type 3' في بلاي ستيشن 5؟ وكيف أجعله Type 2؟",
+    "output": "الـ Type 3 يعني أن جدار حماية المودم يقيد الاتصال. الحل هو تفعيل خاصية 'UPnP' في إعدادات المودم، أو وضع عنوان IP الخاص بالبلاي ستيشن في منطقة الـ DMZ. هذا سيحولك لـ Type 2 ويحسن اللعب الجماعي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Adaptateur USB vers Ethernet' sur ma Smart TV ?",
+    "output": "Oui, si votre TV est sous Android TV, beaucoup d'adaptateurs sont reconnus nativement. C'est une excellente astuce si le port Ethernet d'origine de votre TV est limité à 100 Mbps et que vous voulez plus de vitesse pour le streaming 4K.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 9000' for Portainer management? Is it secure?",
+    "output": "Yes, Port 9000 is open. It's secure as long as Portainer itself has a very strong password. For extra safety, you can use 'IP Filtering' in your router to only allow your specific office/work IP to access that port.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الإنترنت' عبر رصيد المكافأة (Bonus).",
+    "output": "للأسف، رصيد المكافأة (Bonus) مخصص فقط للمكالمات والرسائل النصية المحلية. لتفعيل باقات الإنترنت، يجب أن يتوفر لديك رصيد أساسي (Principal) كافٍ بقيمة الباقة التي اخترتها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est victime d'un 'Botnet' ?",
+    "output": "Si vos voyants LAN clignotent comme des fous même quand tout est éteint, ou si vous recevez des alertes de sécurité de votre banque, c'est possible. Faites un reset d'usine et surtout, désactivez l'accès à distance (Remote Management) du modem.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Time Synchronisation Failed' on my security cameras?",
+    "output": "Check if Port 123 (UDP) is blocked or if your DNS is failing. Security cameras need NTP (Network Time Protocol) to sync. Try manually setting the NTP server in your camera settings to 'pool.ntp.org'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة الإنترنت عند استخدام 'الميكروويف' في المطبخ؟",
+    "output": "الميكروويف يعمل على تردد 2.4 جيجا هرتز، وهو نفس تردد الواي فاي القديم. عندما يعمل، فإنه 'يشوش' على الإشارة. الحل هو استخدام تردد 5 جيجا هرتز في المودم، فهو محصن ضد تداخل الأجهزة المنزلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je demander une 'IP Fixe' pour mon serveur à domicile ?",
+    "output": "Pour les particuliers, l'IP est dynamique par défaut. Pour avoir une IP fixe, il faut passer sur un abonnement 'Professionnel'. Sinon, utilisez un service de DDNS (comme No-IP) qui est gratuit et fait exactement la même chose.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 1433' for SQL Server? My company needs remote access.",
+    "output": "Yes, Port 1433 is open. However, we strongly recommend using a VPN tunnel instead of opening SQL ports directly to the web, as databases are high-value targets for hackers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على 'كلمة السر' الافتراضية للواي فاي إذا مسحت الملصق.",
+    "output": "إذا كان الملصق ممسوحاً، يمكنك وصل المودم بحاسوب عبر كابل إيثرنت، الدخول لصفحة الإعدادات (192.168.1.1)، والذهاب لقسم 'Wireless Settings' لرؤية كلمة السر وتغييرها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble de fibre optique est 'plié' (Macrobend) ?",
+    "output": "Si votre débit est instable et que vous voyez une lumière rouge sur le voyant 'LOS', vérifiez le câble jaune. S'il est plié à angle droit, la lumière ne passe plus bien. Redressez-le avec précaution sans jamais le pincer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Could not obtain IP address' on a MacBook?",
+    "output": "Go to System Settings > Network > Wi-Fi > Details > TCP/IP and click 'Renew DHCP Lease'. This forces the MacBook to ask the router for a fresh IP address, clearing any local IP conflicts.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني تطبيق 'واتساب' تحديثاً رغم أنني أملك آخر نسخة؟",
+    "output": "قد يكون التاريخ والوقت في هاتفك غير دقيقين. واتساب يعتمد على الوقت العالمي للعمل؛ إذا كان هاتفك متأخراً أو متقدماً ببضع دقائق، فسيظن التطبيق أن نسخته قديمة ولن يفتح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Répéteur' et un 'CPL' en même temps sur mon réseau ?",
+    "output": "Oui, mais c'est une configuration 'bricolage' qui peut créer des boucles réseau. Il vaut mieux utiliser un système Wi-Fi Mesh unifié pour couvrir toute la maison sans saccades lors de vos déplacements entre les pièces.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 21' for FTP? Is it monitored by the ISP?",
+    "output": "Port 21 is open and we do not monitor your traffic. However, FTP is unencrypted. Anyone on the same public Wi-Fi could see your files. Use SFTP (Port 22) or FTPS (Port 990) for actual security.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية 'نقل ملكية' خط الهاتف الثابت لشخص آخر.",
+    "output": "يجب حضور الطرفين (المالك الحالي والجديد) للوكالة التجارية مع بطاقات الهوية. يتم ملء استمارة 'تنازل' وتنتقل الملكية والديون (إن وجدت) للمالك الجديد فوراً. العملية مجانية وبسيطة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est compatible avec la 'VDSL' ?",
+    "output": "Regardez les modes DSL dans l'interface de gestion. Si vous voyez 'G.993.2', elle est compatible VDSL2. Cela vous permet d'atteindre jusqu'à 50 Mbps ou 100 Mbps si vous êtes très proche du répartiteur (moins de 500m).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Strict NAT' on my PC for Call of Duty?",
+    "output": "Enable 'UPnP' in your router first. If it stays strict, go to 'Port Forwarding' and open UDP Ports 3074, 27014-27050. This tells the game server that your PC is ready to receive direct connections.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصلني رسائل التفعيل من المواقع العالمية (مثل باي بال)؟",
+    "output": "تأكد من أن رقمك مكتوب بالصيغة الدولية (+213). إذا كان الرقم صحيحاً، فالمشكلة غالباً من 'مزود الرسائل الدولي' للموقع. انتظر قليلاً وجرب في وقت لاحق، أو اختر 'التفعيل عبر اتصال هاتفي' إذا كان متاحاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le nom de mon réseau Wi-Fi depuis mon smartphone ?",
+    "output": "Absolument. Ouvrez votre navigateur mobile, allez sur 192.168.1.1, connectez-vous et cherchez 'WLAN Settings'. Vous pouvez renommer votre réseau 'C'est pas pour vous' ou n'importe quel autre nom drôle !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 8888' for my Python/Flask dev environment?",
+    "output": "Yes, Port 8888 is open and unrestricted. It's a great choice for development. Just remember to close it when you're done, as leaving development ports open can sometimes expose debug info to the world.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الرد التلقائي' عند وصول رسالة نصية لي.",
+    "output": "هذه الميزة موجودة في إعدادات تطبيق 'الرسائل' في هواتف أندرويد الحديثة (وضع السياقة أو وضع العمل). بمجرد تفعيله، سيقوم الهاتف بإرسال نص جاهز لكل من يراسلك يخبره أنك مشغول حالياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble fibre est cassé à l'intérieur de la gaine ?",
+    "output": "Si le voyant 'LOS' clignote en rouge et que le câble semble intact, la fibre est peut-être cassée à l'intérieur suite à une torsion excessive. Seul un technicien avec un 'Laser de test' (VFL) pourra confirmer la rupture.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Network Reset' loop in Windows 10?",
+    "output": "This usually happens if a 3rd party antivirus is fighting with Windows. Uninstall your antivirus, then run 'sfc /scannow' in the Command Prompt to fix corrupted system files, and the loop should stop.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر لي 'باقة الـ 1000 دج' في قائمة العروض أحياناً؟",
+    "output": "بعض العروض تكون 'موسمية' أو مخصصة لفئات معينة من الزبائن. إذا اختفت من القائمة، فقد تكون صلاحيتها قد انتهت أو تم استبدالها بعرض أفضل. تحقق دائماً من قسم 'العروض الحصرية' في التطبيق.",
+    "lang": "ar"
+  }
+]

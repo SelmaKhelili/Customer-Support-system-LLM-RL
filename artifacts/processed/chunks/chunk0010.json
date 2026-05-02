@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Is it true that closing the doors in my house can ruin my Wi-Fi signal?",
+    "output": "It depends on the door! A standard, hollow indoor wood door will only drop your signal slightly. However, if you close a heavy solid-core door, a metal-reinforced security door, or a bathroom door (where the walls around it have plumbing), you can severely degrade or block a 5GHz Wi-Fi signal. If you need good Wi-Fi in a room, keeping the door open genuinely helps.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My Smart TV constantly drops the Wi-Fi connection, but my phone right next to it works perfectly. Is the TV broken?",
+    "output": "It's likely not broken, just built cheaply! Most TV manufacturers cut costs by installing very basic Wi-Fi chips located behind the metal frame or screen panel, which severely blocks the signal. Your smartphone, on the other hand, is a premium communication device with advanced antennas. If possible, plug the TV directly into the router with an Ethernet cable, or buy a dedicated streaming stick (like a Roku or Apple TV) which has far better Wi-Fi hardware.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني دمج خطين إنترنت من شركتين مختلفتين في راوتر واحد لمضاعفة السرعة؟",
+    "output": "نعم، يمكنك ذلك باستخدام راوتر خاص يدعم ميزة 'Load Balancing' (موازنة الأحمال) ويحتوي على منفذي WAN. لكن يجب أن تعلم أن السرعة لن 'تندمج' في عملية تحميل واحدة. بمعنى أنك إذا قمت بدمج خطين بسرعة 100 ميجا، فلن تحمل ملفاً واحداً بسرعة 200 ميجا. لكن بدلاً من ذلك، يمكنك تحميل ملفين مختلفين في نفس الوقت، كل واحد منهما بسرعة 100 ميجا، مما يجعله حلاً ممتازاً للعائلات الكبيرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'utilise des boîtiers CPL (prises courantes) pour avoir internet dans ma chambre, mais la vitesse est catastrophique. Pourquoi ?",
+    "output": "Le CPL (Courant Porteur en Ligne) est génial sur le papier, mais il dépend entièrement de la qualité de votre réseau électrique ! Si votre maison est ancienne, si les câbles électriques sont vieux, ou si les deux boîtiers ne sont pas sur le même disjoncteur (la même phase), le signal va se dégrader énormément. De plus, ne branchez jamais un CPL sur une multiprise ; il doit toujours être branché directement sur la prise murale pour fonctionner correctement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'WPS' button on my router, and why did my IT friend tell me to disable it?",
+    "output": "WPS (Wi-Fi Protected Setup) was designed to let you connect devices (like printers) to your Wi-Fi by just pressing a physical button instead of typing a long password. However, it relies on an 8-digit PIN in the background. Hackers created automated tools that can guess this PIN (a brute-force attack) in a few hours, completely bypassing your strong Wi-Fi password. It's highly recommended to disable WPS in your router's settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بشراء سلك إيثرنت من نوع (Cat 8) غالي الثمن، فلماذا لم ينخفض الـ Ping في الألعاب؟",
+    "output": "لأن الـ Ping لا يعتمد على سعة الكابل بل على المسافة الجغرافية بينك وبين سيرفر اللعبة! كابل (Cat 8) مصمم لنقل بيانات تصل إلى 40 جيجابت في الثانية لخوادم الشركات الكبرى، لكنه لا يجعل البيانات تسافر عبر الإنترنت بشكل 'أسرع' من كابل (Cat 5e) العادي الذي يكلف دولارات قليلة. لقد دفعت مالاً إضافياً مقابل سعة لن تستخدمها أبداً في منزلك، وهذا لن يغير زمن الاستجابة (Ping) إطلاقاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la vitesse d'envoi (Upload) est-elle toujours beaucoup plus lente que la vitesse de téléchargement (Download) sur mon ADSL ?",
+    "output": "C'est un choix technique historique ! Les ingénieurs qui ont créé l'ADSL (Asymmetric Digital Subscriber Line) savaient que les utilisateurs normaux consomment beaucoup de données (regarder des vidéos, télécharger des images) mais en envoient très peu (cliquer sur un lien, envoyer un email). Ils ont donc 'découpé' les fréquences du câble en cuivre pour donner 90% de l'espace au téléchargement et seulement 10% à l'envoi. Avec la fibre optique, cette limite technique n'existe plus.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My network shows both 'IPv4' and 'IPv6'. Should I disable IPv4 to make it faster?",
+    "output": "Do not disable IPv4! IPv4 and IPv6 are simply two different address systems used by the internet. IPv6 was created because we literally ran out of IPv4 addresses globally. Most modern websites support both, but a massive portion of the older internet still *only* speaks IPv4. If you disable it, half of the websites and older games you try to access will simply fail to load.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الواي فاي يعمل بشكل ممتاز في كل المنزل، لكن في الشرفة ينقطع الاتصال تماماً رغم أنها قريبة. ما السبب؟",
+    "output": "السر يكمن في الزجاج! النوافذ والأبواب الزجاجية الحديثة (Double Glass) مصممة لعزل الحرارة والصوت، وتحتوي أحياناً على طبقة معدنية رقيقة جداً لعكس أشعة الشمس. هذه الطبقة تعمل كدرع عاكس (مرآة) لإشارات الواي فاي، وتمنعها من الخروج إلى الشرفة. لحل هذا، يمكنك وضع مقوي إشارة (Repeater) قريب من نافذة مفتوحة أو استخدام نقطة وصول خارجية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon FAI m'a envoyé un message me disant que mon ordinateur participe à un réseau 'Botnet'. Qu'est-ce que c'est ?",
+    "output": "C'est une alerte de sécurité critique ! Un 'Botnet' est une armée d'ordinateurs infectés contrôlée à distance par un hacker. Cela signifie qu'un de vos appareils (PC, caméra IP, ou même un frigo connecté) a été piraté par un virus. Le hacker l'utilise en arrière-plan, sans que vous le sachiez, pour envoyer du spam ou attaquer d'autres sites web. Vous devez immédiatement lancer un scan antivirus complet sur tous vos appareils.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' on my speed test, and why does it matter for video calls?",
+    "output": "Ping is the average time it takes data to reach the server, but Jitter is the *variation* in that time. Imagine a train schedule: Ping is how long the train takes, Jitter is how wildly the arrival times fluctuate. If your Jitter is high, voice and video packets arrive out of order or clumped together. This causes your voice to sound robotic, glitchy, or fast-forwarded during Zoom calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تركيب 'أنتينا' (هوائي) خارجي لراوتر 4G سيحل مشكلة بطء الإنترنت؟",
+    "output": "الأنتينا الخارجية تحل مشكلة 'ضعف الإشارة' فقط، ولا تحل مشكلة 'ازدحام البرج'. إذا كان الراوتر الخاص بك يظهر إشارة ضعيفة (شرطتين أو أقل) لوجودك في منطقة معزولة، فالأنتينا ستجلب إشارة أقوى وتزيد السرعة. لكن إذا كانت الإشارة لديك قوية (4 أو 5 شرطات) ومع ذلك الإنترنت بطيء، فالمشكلة أن البرج نفسه مزدحم بالمستخدمين، والأنتينا لن تفيدك في هذه الحالة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le réseau de l'hôtel me déconnecte d'internet toutes les heures et je dois me reconnecter. C'est un bug ?",
+    "output": "Non, c'est totalement intentionnel de la part de l'hôtel ! C'est ce qu'on appelle un 'Portail Captif' avec une durée de bail (DHCP lease) très courte. Ils font cela pour deux raisons : s'assurer que les personnes qui ne sont plus dans l'hôtel ne monopolisent pas les adresses IP du réseau, et parfois pour forcer les utilisateurs à revoir une page publicitaire ou les empêcher de lancer de très longs téléchargements.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I just installed a third-party firewall software on my PC. Do I still need my router's built-in firewall?",
+    "output": "Yes, they serve two different purposes! Your router's firewall is a 'hardware firewall' acting as the main gate to your castle; it blocks broad, automated attacks from the entire internet trying to scan your network. The software firewall on your PC is the internal guard; it monitors which specific programs on your computer are trying to sneak data *out* to the internet. Keep both enabled for proper security.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تغيير الـ (DNS) في جهاز البلايستيشن إلى (8.8.8.8) يمنع التقطيع (اللاق) في الألعاب؟",
+    "output": "للأسف، هذه خرافة منتشرة بين اللاعبين. الـ DNS وظيفته الوحيدة هي ترجمة أسماء المواقع (مثل google.com) إلى أرقام IP قبل أن يبدأ الاتصال. بمجرد أن يعرف البلايستيشن عنوان سيرفر اللعبة ويبدأ اللعب، ينتهي دور الـ DNS تماماً. التقطيع (اللاق) أثناء اللعب يتعلق بمدى استقرار خط الإنترنت لديك (الـ Ping والـ Packet Loss)، ولا علاقة للـ DNS به على الإطلاق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon PC de bureau n'a pas de carte Wi-Fi. Puis-je utiliser mon smartphone Android comme 'récepteur' Wi-Fi ?",
+    "output": "Oui, c'est une excellente astuce de dépannage ! Connectez votre smartphone au réseau Wi-Fi de votre maison. Ensuite, branchez-le à votre PC avec un câble USB. Dans les paramètres de votre téléphone, cherchez l'option 'Point d'accès et partage de connexion' et activez le 'Partage de connexion USB'. Votre PC détectera le téléphone comme une carte réseau filaire standard et aura accès à internet !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What exactly is 'Quality of Service' (QoS) on my router settings?",
+    "output": "QoS is like a traffic cop for your internet data. Without QoS, all data (a massive game download, a Netflix movie, and a Skype call) fights for the same space, causing the live call to stutter. When you enable QoS, you can tell the router to prioritize certain types of traffic. It holds back the background downloads just a tiny bit to give VIP express lanes to your gaming and video calls, ensuring they stay perfectly smooth.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لدي باقة إنترنت غير محدودة، فلماذا تصلني رسالة من مزود الخدمة بأنه سيتم تخفيض السرعة؟",
+    "output": "الكثير من باقات الإنترنت التي تسوق على أنها 'غير محدودة' (Uncapped) تخضع لسياسة تسمى 'الاستخدام العادل' (Fair Usage Policy). هذا يعني أن الباقة بلا حدود في سعة التحميل الإجمالية، ولكن إذا قمت بتحميل كميات هائلة من البيانات في وقت قصير جداً (مثلاً 500 جيجابايت في يوم واحد)، تقوم الشركة بتخفيض سرعتك مؤقتاً لحماية الشبكة من الانهيار وإعطاء فرصة لباقي المستخدمين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quand j'utilise un VPN, les sites web pensent que je suis un robot et me demandent de cliquer sur des feux de signalisation. Pourquoi ?",
+    "output": "C'est l'inconvénient des VPN ! Lorsque vous utilisez un VPN, vous partagez la même adresse IP publique avec des centaines ou des milliers d'autres utilisateurs du VPN. Les systèmes de sécurité des sites web (comme Cloudflare ou Google) voient un trafic massif et artificiel provenir de cette seule adresse IP. Pour s'assurer qu'il ne s'agit pas d'un script d'attaque (DDoS), ils vous imposent un test CAPTCHA pour prouver que vous êtes humain.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Should I turn on 'Band Steering' in my router settings?",
+    "output": "Usually, yes. 'Band Steering' combines your 2.4GHz and 5GHz Wi-Fi networks into a single name (SSID). The router then acts intelligently: when you walk far away into the yard, it seamlessly hands your phone over to the long-range 2.4GHz band. When you walk back into the living room next to the router, it steers you onto the ultra-fast 5GHz band. It takes the guesswork out of choosing the right network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن للمودم أن يتعرض للاختراق (Hacking) حتى لو كانت كلمة سر الواي فاي قوية جداً؟",
+    "output": "نعم، للأسف. كلمة سر الواي فاي تحمي 'الشبكة اللاسلكية'، لكن المودم نفسه كجهاز يمتلك نظام تشغيل (Firmware). إذا كان المودم قديماً جداً والشركة المصنعة توقفت عن إرسال تحديثات أمنية له، قد يكتشف المخترقون ثغرة في نظامه تمكنهم من الدخول إليه عبر الإنترنت مباشرة (منفذ الإدارة عن بعد) وتغيير إعداداته، حتى لو كانت كلمة سر الواي فاي معقدة. التحديث المستمر ضروري.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My router is 5 years old. Should I replace it even if it's still working?",
+    "output": "Probably. A 5-year-old router likely uses **Wi-Fi 5 (802.11ac)**. In 2026, with 4K streaming and dozens of smart devices, an old processor struggles to juggle the traffic, leading to 'random' reboots or slow speeds. Upgrading to a Wi-Fi 6 or 7 router isn't just about speed; it's about the ability to handle more devices without crashing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل هناك تطبيق حقيقي يزيد من سرعة الإنترنت كما نرى في الإعلانات؟",
+    "output": "بصراحة؟ لا. لا يوجد تطبيق يمكنه 'تجاوز' السرعة التي يحددها لك مزود الخدمة أو الأسلاك الفيزيائية. معظم هذه التطبيقات هي مجرد برمجيات إعلانية (Adware). أقصى ما يمكن فعله هو تنظيف الذاكرة المؤقتة أو إغلاق تطبيقات الخلفية، لكنها لن تحول اتصال 10 ميغا إلى 100 ميغا أبداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon débit chute-t-il radicalement quand j'utilise mon micro-ondes ?",
+    "output": "C'est une interférence physique. Les anciens micro-ondes et le Wi-Fi **2.4GHz** fonctionnent sur la même fréquence. Si le blindage de votre four est vieux, il laisse fuiter des ondes qui 'écrasent' le signal Wi-Fi. La solution : passez vos appareils importants sur la bande **5GHz**, qui n'est pas affectée par les appareils de cuisine.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have full signal on my 4G, but I can't send a simple WhatsApp message. Why?",
+    "output": "This is often 'Network Congestion.' You have a strong physical link to the tower, but the tower's 'brain' is overloaded with too many users. Think of it as having a perfect phone line, but the person on the other end is in a room with 1,000 people screaming. Try toggling Airplane Mode to force a connection to a different frequency band.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصل سرعة الواي فاي إلى 100 ميغا رغم أنني مشترك في هذا العرض؟",
+    "output": "السرعة المعلنة هي سرعة 'الكابل'. الواي فاي يفقد حوالي 20% إلى 40% من قيمته بسبب العوائق، التداخل مع جيرانك، وبروتوكولات الأمان. إذا أردت الـ 100 ميغا كاملة، يجب أن تستخدم كابل إيثرنت. إذا كنت مصراً على الواي فاي، تأكد من استخدام تردد 5GHz وأنت في نفس الغرفة مع المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment protéger mon enfant des sites adultes sans installer de logiciel sur son téléphone ?",
+    "output": "Utilisez les **DNS Filtrés**. Dans les réglages de votre Box (ou directement dans le 'DNS Privé' du téléphone), entrez les adresses de **Cloudflare for Families** (1.1.1.3). Cela bloque automatiquement l'accès aux sites malveillants et aux contenus adultes au niveau du réseau, sans ralentir la connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'DMZ' setting in my router and should I use it for my PS5?",
+    "output": "DMZ (Demilitarized Zone) opens all ports for a specific device. It's the 'nuclear option' to fix strict NAT issues in gaming. While it's safe for a PlayStation or Xbox because they are closed systems, **never** put a PC or a laptop in the DMZ. It exposes them directly to the entire internet without a firewall, making them a target for hackers within minutes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "اشتريت 'مقوي إشارة' (Repeater) لكنه زاد الأمر سوءاً. لماذا؟",
+    "output": "المقوي هو 'ببغاء' إلكتروني. إذا وضعته في مكان تصل إليه الإشارة ضعيفة أصلاً، فهو سيقوم بتقوية إشارة ضعيفة ومشوشة. النتيجة هي واي فاي قوي لكن بإنترنت بطيء جداً. الحل هو وضعه في منطقة 'وسط' حيث لا تزال إشارة المودم جيدة، ليتمكن من نقلها بكفاءة للغرف البعيدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma connexion Fibre est tombée en panne après le passage du jardinier. Un rapport ?",
+    "output": "C'est fort probable. Contrairement aux câbles électriques, la fibre est un fil de verre très fragile enterré à faible profondeur. Un coup de pelle mal placé peut la briser net. Si votre voyant 'LOS' est rouge après des travaux extérieurs, ne cherchez pas plus loin : le câble est sectionné. Il faut une soudure optique par un technicien.",
+    "lang": "fr"
+  }
+]

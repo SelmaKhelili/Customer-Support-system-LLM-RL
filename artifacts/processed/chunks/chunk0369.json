@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا يطلب مني ويندوز اختيار 'شبكة عامة' أو 'خاصة'؟",
+    "output": "إذا اخترت 'خاصة'، سيسمح ويندوز للأجهزة الأخرى (مثل الطابعة) برؤية حاسوبك. إذا اخترت 'عامة' (في مقهى مثلاً)، سيختفي حاسوبك عن الأنظار لحمايتك. في 2026، كن حذراً دائماً واجعل شبكة البيت هي الوحيدة 'الخاصة'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les sites web utilisent-ils des 'CDN' comme Akamai ?",
+    "output": "Un CDN (Content Delivery Network) copie le contenu du site sur des serveurs partout dans le monde. En 2026, quand vous visitez un site américain, vous téléchargez en fait les images depuis un serveur en Europe ou en Afrique du Nord. C'est le secret d'un web ultra-rapide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MU-MIMO' vs 'SISO'?",
+    "output": "SISO (Single Input Single Output) is like a waiter who serves one person at a time. MU-MIMO (Multi-User) is like a waiter with 4 hands serving 4 people at once. In 2026, MU-MIMO is the reason why 10 people can use the same Wi-Fi without feeling slow.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'MAC Address' وهل يمكن تغييره؟",
+    "output": "هو 'رقم الهوية' الحقيقي والفيزيائي لكرت الشبكة في جهازك. لا يتغير عالمياً، لكن يمكن 'تزويره' برمجياً (Spoofing). في 2026، تستخدم الهواتف هذه الميزة (Random MAC) لحمايتك من التتبع عند الاتصال بشبكات الواي فاي العامة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Ligne de Vue' (Line of Sight) ?",
+    "output": "C'est crucial pour les technologies sans fil comme le Wi-Fi ou la 5G millimétrique. Si vous 'voyez' le routeur, le signal est pur. S'il y a un mur, le signal rebondit et s'affaiblit. En 2026, on essaie toujours de placer les bornes en hauteur pour maximiser cette ligne de vue.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Network Isolation' for IoT devices?",
+    "output": "It’s a security setting that prevents your smart fridge or light bulbs from talking to your main computer. In 2026, cheap IoT devices are often hacked, so 'isolating' them ensures that even if your fridge is compromised, your personal files stay safe.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصلني السرعة الكاملة عبر الواي فاي رغم أنني مشترك في 300 ميغا؟",
+    "output": "لأن الواي فاي يخضع لعوامل كثيرة: المسافة، الجدران، ونوع هاتفك. في 2026، أغلب الهواتف المتوسطة لا تستطيع تجاوز 200-250 ميغا فعلياً عبر الواي فاي. لتجربة السرعة الكاملة، يجب أن تستخدم كابل إيثرنت أو هاتفاً يدعم **Wi-Fi 6** على الأقل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles fibre sont-ils souvent jaunes ?",
+    "output": "C'est un code couleur international. Le jaune indique une fibre 'Monomode' (Singlemode), utilisée pour les longues distances sans perte. L'orange ou l'aqua indiquent souvent de la fibre 'Multimode' pour les réseaux locaux. En 2026, le jaune est ce qui arrive directement dans votre salon.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Fiber Cleaving'?",
+    "output": "It’s the process of cutting the fiber optic glass perfectly flat at a 90-degree angle. If the cut is jagged, the laser light will scatter. In 2026 logistics, technicians use high-precision diamond blades to ensure a 'clean cleave' before fusion splicing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'الرقابة الأبوية' (Parental Control) في المودم؟",
+    "output": "تسمح لك بتحديد 'ميزانية زمنية' لكل طفل؛ مثلاً يغلق الإنترنت عن بلايستيشن الابن الساعة 10 ليلاً تلقائياً. في 2026، يمكنك حتى حجب أنواع معينة من المواقع (مثل مواقع القمار أو العنف) بضغطة زر واحدة من هاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Nœud' de réseau ?",
+    "output": "C'est n'importe quel point de connexion dans un réseau : un routeur, un commutateur (switch) ou même votre PC. En 2026, plus il y a de nœuds entre vous et le serveur, plus la latence augmente. C'est pour ça qu'on cherche toujours le chemin le plus direct.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' in 2026 cloud gaming?",
+    "output": "Cloud gaming (like GeForce Now or Xbox Cloud) streams the game like a video. If your latency is above 40ms, you will feel a 'delay' between pressing a button and seeing the action. In 2026, fiber is the only way to make cloud gaming feel like a local console.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'بينغ' المنخفض أهم من 'السرعة العالية'؟",
+    "output": "يعتمد على نشاطك. لمشاهدة الأفلام، السرعة أهم. أما للألعاب أونلاين أو مكالمات الفيديو، فالـ **بينغ** هو الملك. في 2026، يمكنك أن تملك 1 جيجا سرعة، لكن إذا كان البينغ 200ms، فستخسر في أي لعبة 'فورتنايت' تلعبها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi Windows me dit 'Pas d'internet, sécurisé' ?",
+    "output": "Cela veut dire que vous êtes bien connecté à votre routeur (sécurisé), mais que le routeur lui-même n'a pas accès au web. En 2026, vérifiez si votre abonnement est expiré ou si le câble de rue n'a pas été coupé par des travaux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Traffic Shaping'?",
+    "output": "It’s a bandwidth management technique that delays certain types of data (like big downloads) to make sure other data (like a Zoom call) stays smooth. It’s like a traffic cop giving priority to an ambulance on a busy 2026 digital highway.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يجب 'إعادة تشغيل' المودم عندما تصبح الإنترنت بطيئة؟",
+    "output": "المودم هو حاسوب صغير يملك ذاكرة (RAM). مع الوقت، تمتلئ هذه الذاكرة بأخطاء صغيرة أو عمليات عالقة. إعادة التشغيل في 2026 'تنظف' الذاكرة وتبدأ الاتصال من جديد بصفحة بيضاء، مما يحل 90% من المشاكل العارضة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Provisioning' d'une ligne ?",
+    "output": "C'est l'étape où l'opérateur active officiellement votre profil technique sur ses serveurs. En 2026, même si le technicien a fini l'installation physique, vous devez parfois attendre quelques heures que le 'provisioning' soit validé pour que les voyants deviennent verts.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'UPnP' and why is it risky?",
+    "output": "Universal Plug and Play allows devices to open ports automatically for gaming. The risk is that a virus can also use it to open a 'backdoor' to your network. In 2026, security experts recommend disabling UPnP and opening ports manually for maximum safety.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Dual-Band' وكيف أستفيد منه؟",
+    "output": "يعني أن المودم يبث موجتين: **2.4GHz** (للمسافات البعيدة والسرعة العادية) و **5GHz** (للمسافات القريبة والسرعة الخارقة). في 2026، اربط هاتفك وبلايستيشن بـ 5GHz، واترك الأجهزة البسيطة مثل الطابعة وكاميرات المراقبة على 2.4GHz.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles Ethernet ont-ils 8 fils à l'intérieur ?",
+    "output": "Ces 8 fils sont torsadés par paires pour annuler les interférences électromagnétiques. En 2026, pour atteindre le Gigabit (1000 Mbps), le routeur utilise les 4 paires en même temps pour envoyer et recevoir des données à toute vitesse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Airtime Fairness'?",
+    "output": "It’s a feature that prevents old, slow devices from slowing down the whole Wi-Fi network. Instead of letting a slow device talk for as long as it needs, the router gives every device the same 'amount of time.' In 2026, this keeps your fast devices fast.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني 'إخفاء' شبكة الواي فاي الخاصة بي؟",
+    "output": "من إعدادات اللاسلكي، فعل خيار 'Hide SSID'. لن يظهر اسم الشبكة للآخرين، وسيكون عليك كتابة الاسم يدوياً للاتصال. في 2026، هي وسيلة جيدة لإبعاد الجيران المتطفلين، لكنها ليست حماية كاملة ضد الهاكرز المحترفين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Packet Drop' ?",
+    "output": "C'est quand un routeur est surchargé et décide de 'jeter' des morceaux de données à la poubelle pour ne pas exploser. En 2026, cela se traduit par des micro-coupures ou des images qui se figent pendant une vidéo. C'est souvent le signe d'une ligne saturée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Multi-RU'?",
+    "output": "In older Wi-Fi, if one person used a part of a channel, no one else could use the rest of it. In 2026, Multi-RU (Resource Units) allows the router to assign different parts of the same channel to different devices simultaneously. Efficiency at its peak.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تضعف الإنترنت عند استخدام 'توصيلة كهربائية' (Rallonge) رخيصة؟",
+    "output": "إذا كان المودم متصلاً بتوصيلة كهربائية بها أجهزة أخرى قوية (مثل مكواة أو مدفأة)، فقد يحدث 'ضجيج كهربائي' يؤثر على استقرار المودم. في 2026، حاول دائماً وضع قابس المودم في مأخذ حائط مباشر لضمان تيار مستقر ونظيف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les jeux mobiles demandent-ils d'activer la 'Localisation' pour le Wi-Fi ?",
+    "output": "Ce n'est pas (toujours) pour vous espionner ! Sur Android et iOS en 2026, connaître le nom du Wi-Fi permet techniquement de déduire votre position. Le système exige donc l'autorisation de localisation pour que l'app puisse accéder aux détails du réseau sans fil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Fiber to the Room' (FTTR)?",
+    "output": "FTTR is the ultimate 2026 luxury. Instead of one fiber cable to the living room, transparent, invisible fiber is run to every single room in the house. This eliminates Wi-Fi dead zones forever and gives every room 10 Gbps potential. No more walls blocking your fun.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني لمبة 'WLAN' في المودم؟",
+    "output": "تعني **Wireless Local Area Network**. إذا كانت تومض، فهذا يعني أن الواي فاي يرسل ويستقبل بيانات حالياً. إذا كانت منطفئة، فالواي فاي معطل ولن يجد أي هاتف شبكتك. يمكنك تفعيلها بضغطة زر صغيرة خلف أغلب مودمات 2026.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Bail statique' (Static DHCP) ?",
+    "output": "C'est dire au routeur : 'Donne toujours la même adresse IP à cette console précise'. C'est très utile en 2026 pour le port-forwarding ou pour s'assurer que votre imprimante reste toujours trouvable à la même adresse sans jamais changer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Spectrum Analysis' in Wi-Fi tools?",
+    "output": "It's a way to 'see' the invisible waves. A spectrum analyzer shows you which frequencies are busy and which are quiet. In 2026, high-end routers have this built-in to automatically jump to the cleanest frequency without you doing anything.",
+    "lang": "en"
+  }
+]

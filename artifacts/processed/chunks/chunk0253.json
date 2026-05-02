@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je avoir un 'Remboursement' si j'ai payé ma facture deux fois par erreur ?",
+    "output": "Le montant payé en trop ne sera pas remboursé en espèces, mais il sera déduit automatiquement de votre prochaine facture. Vous recevrez une facture à '0 دج' le mois suivant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يتم فصل الإنترنت تلقائياً كل ليلة عند الساعة 12 تماماً؟",
+    "output": "هذا قد يكون بسبب 'إعادة تعيين الجلسة' (Session Reset) من الشبكة لتجديد عنوان الـ IP، أو بسبب تفعيل 'جدول زمني' (Schedule) في إعدادات المودم يقوم بإطفاء الواي فاي ليلاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Port Forwarding' with a 4G Router? It's not working for me.",
+    "output": "Port Forwarding usually doesn't work on 4G because of 'CGNAT' (shared public IP). To make it work, you would need to subscribe to a 'Public IP' service or use a VPN with port-forwarding support.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est 'Piraté' par quelqu'un qui utilise mon Wi-Fi ?",
+    "output": "Vérifiez la liste des 'Clients Connectés' dans l'interface du modem. Si vous voyez un appareil inconnu, changez immédiatement votre mot de passe Wi-Fi et désactivez le bouton WPS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الرقم السري' لبطاقة الـ SIM لزيادة الأمان.",
+    "output": "اذهب إلى إعدادات الهاتف > الأمان > قفل بطاقة SIM. أدخل الكود الافتراضي (غالباً 0000) ثم اختر 'تغيير'. سيطلب منك الهاتف هذا الكود في كل مرة تشغل فيها الجهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني ربط كاميرات المراقبة (IP Camera) بالمودم لكي أراها من خارج المنزل؟",
+    "output": "تحتاج لتثبيت عنوان IP داخلي ثابت للكاميرا، ثم تفعيل خاصية 'Port Forwarding' في المودم وتوجيه المنفذ 80 أو 554 لعنوان الكاميرا. ننصح باستخدام خدمة DDNS إذا لم يكن لديك IP خارجي ثابت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm getting 'Destination Host Unreachable' when trying to ping my router. What does this mean?",
+    "output": "This means your computer cannot find a path to the router. Check if your Ethernet cable is plugged in or if your Wi-Fi is connected. It can also happen if your PC is on a different subnet (e.g., PC is 192.168.0.5 and router is 192.168.1.1).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux limiter la bande passante pour l'application Netflix sur mon routeur ?",
+    "output": "La plupart des modems ne peuvent pas limiter une 'application' spécifique, mais vous pouvez limiter le débit de l'appareil (TV ou Tablette) via le menu 'QoS' (Quality of Service) en définissant une priorité 'Basse'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل مفتاح الـ 4G (Dongle) في المناطق الريفية البعيدة؟",
+    "output": "المفتاح يحتوي على هوائي داخلي صغير. في المناطق الريفية، تكون الإشارة ضعيفة. جرب استخدام 'مودم 4G منزلي' مزود بهوائيات خارجية (Antennas) أو ضع المفتاح في منفذ USB موصل بكابل لتقريبه من النافذة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I change the 'Lease Time' of my DHCP server? My devices disconnect every 24 hours.",
+    "output": "In the DHCP Server settings, look for 'Address Lease Time'. Change it from 1440 (24 hours) to 10080 (7 days). This prevents the router from forcing a re-connection and IP reassignment every day.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est éligible à la Fibre Optique (FTTH) ?",
+    "output": "Vous pouvez tester votre éligibilité sur notre site web en saisissant votre numéro de ligne fixe ou votre adresse. Si un boîtier blanc avec un logo optique est installé dans votre immeuble, vous êtes probablement éligible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية منع الجيران من محاولة تخمين كلمة سر الواي فاي.",
+    "output": "أفضل وسيلة هي إخفاء اسم الشبكة (SSID Broadcast: Disable) وتفعيل 'تصفية العناوين' (MAC Filtering). بهذه الطريقة، حتى لو عرفوا كلمة السر، لن يتمكنوا من الاتصال إلا إذا أضفت أجهزتهم يدوياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Does your router support 'WPA3'? I want the highest security for my home network.",
+    "output": "Our latest Wi-Fi 6 modems support WPA3. To enable it, go to Wireless Security settings. Note that devices older than 2020 may not support WPA3 and will need you to select 'WPA2/WPA3 Mixed Mode'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Powerline' (CPL) si j'ai un compteur électrique triphasé ?",
+    "output": "Le CPL fonctionne mieux sur une seule phase. En triphasé, le signal peut être très faible s'il doit passer d'une phase à l'autre. L'utilisation d'un 'coupleur de phase' dans votre tableau électrique peut régler ce problème.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر لمبة 'ADSL' ثابتة ولكن لمبة 'Internet' لا تعمل؟",
+    "output": "ثبات لمبة ADSL يعني أن السلك سليم والحرارة واصلة. انطفاء لمبة Internet يعني وجود خطأ في 'اسم المستخدم' أو 'كلمة المرور' الخاصة بالاشتراك، أو أن رصيدك قد نفد. تأكد من إعدادات الـ PPPoE.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I configure a 'DMZ' for my Xbox to get an Open NAT type?",
+    "output": "Find your Xbox's IP address in its network settings. Then, in the router interface, go to Security > DMZ, enable it, and enter the Xbox's IP. This opens all ports for the console, ensuring a stable gaming connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la procédure pour résilier mon abonnement sans frais ?",
+    "output": "Vous pouvez résilier sans frais si votre période d'engagement (généralement 12 mois) est terminée. Envoyez une lettre de résiliation ou rendez-vous en agence avec votre modem pour clore le compte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تفعيل 'خدمة الرد الآلي' برسالة صوتية عندما أكون مشغولاً.",
+    "output": "يمكنك تفعيل 'البريد الصوتي' بطلب الكود *123#. سيتمكن المتصلون من ترك رسالة، ويمكنك سماعها لاحقاً بالاتصال على الرقم 555 من هاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Port 8080' for remote management? I want to access my router settings from work.",
+    "output": "Yes, enable 'Remote Management' in the Security settings and set the port to 8080. However, this is a security risk. If you do this, ensure you have a very strong admin password and use HTTPS if available.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi est-il plus lent sur mon téléphone que sur mon PC branché par câble ?",
+    "output": "Le câble Ethernet offre un débit dédié et stable. Le Wi-Fi subit des interférences (murs, micro-ondes, autres réseaux). De plus, les téléphones ont souvent des antennes moins puissantes que les PC portables ou fixes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة استهلاكي للبيانات في آخر ساعة فقط؟",
+    "output": "تطبيقنا يظهر الاستهلاك اليومي الكلي. لمراقبة الاستهلاك بالدقيقة أو الساعة، يمكنك الدخول لصفحة المودم (192.168.1.1) ومتابعة 'Traffic Statistics' التي تظهر العداد اللحظي للبيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I forgot my router's admin password. Not the Wi-Fi password, the login for 192.168.1.1.",
+    "output": "You must perform a 'Hard Reset'. Push a pin into the 'Reset' hole on the back for 10 seconds. The password will revert to the default (usually 'admin' or '1234') printed on the sticker underneath.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer le canal Wi-Fi pour passer de 2.4GHz à 5GHz ?",
+    "output": "Ce ne sont pas des canaux mais des 'bandes' différentes. Vous ne changez pas l'un pour l'autre; vous activez les deux. Si votre modem est 'Dual Band', connectez-vous au SSID qui finit par '_5G' pour plus de vitesse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا أحصل على رسالة 'خطأ في بطاقة SIM' عند تفعيل خدمة التجوال؟",
+    "output": "تأكد من أن خيار 'Roaming' مفعل في إعدادات الهاتف. إذا استمر الخطأ، فربما شريحتك قديمة (Legacy SIM) ولا تدعم الترددات الدولية؛ ستحتاج لاستبدالها بشريحة USIM حديثة من الوكالة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'IGMP Proxy' and should I enable it for my IPTV?",
+    "output": "Yes, enable 'IGMP Proxy' if your IPTV is stuttering or causing your Wi-Fi to crash. It helps the router manage multicast video streams more efficiently, preventing the data from flooding the entire network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment bloquer les appels masqués sur ma ligne mobile ?",
+    "output": "Vous pouvez activer l'option 'Rejet des appels anonymes' dans les paramètres d'appel de votre smartphone. Au niveau réseau, vous pouvez aussi taper le code *251# pour filtrer ces appels (si disponible sur votre forfait).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تحويل الرصيد من هاتفي إلى هاتف صديقي.",
+    "output": "استخدم خدمة 'سلكني' بطلب الكود *612#. ستحتاج لإدخال رقم الصديق والمبلغ. سيتم خصم المبلغ من رصيدك الأساسي مع رسوم بسيطة لعملية التحويل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My internet speed is fine, but my 'Ping' in Valorant is over 150ms. Why?",
+    "output": "High ping is caused by the physical distance to the game server or poor routing. Try connecting via Ethernet. If the game server is in Europe and you are in North Africa, a ping of 60-80ms is normal; 150ms suggests a routing issue.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux brancher un disque dur sur le port USB de mon modem ?",
+    "output": "Oui, si votre modem supporte la fonction 'Samba' ou 'FTP'. Une fois branché, vous pouvez accéder aux fichiers du disque dur depuis n'importe quel appareil connecté à votre Wi-Fi (Smart TV, PC, Smartphone).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة الإنترنت بشكل كبير في الليل؟",
+    "output": "هذا ما يسمى بـ 'وقت الذروة' (Peak Hours). يتصل آلاف المستخدمين في نفس الوقت بمحطة البث (البرج أو المقسم)، مما يقلل الحصة المخصصة لكل فرد. المشكلة تقل بشكل كبير في اشتراكات الألياف البصرية.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Why does my internet speed drop by 30% when I connect to a VPN, even if the VPN server is in my own city?",
+    "output": "This speed drop is caused by the encryption overhead. A VPN doesn't just reroute your traffic; it scrambles every piece of data using complex mathematical algorithms (like AES-256) so no one can read it. Your PC has to encrypt the data, send it, and the VPN server has to decrypt it. This heavy computational process takes time and adds extra data to the packets, inherently reducing your maximum throughput compared to a raw, unencrypted connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما الفرق بين مصطلح (الـ Ping) ومصطلح (الـ Latency)؟",
+    "output": "رغم أنهما يُستخدمان كمرادفين في عالم الألعاب، إلا أن هناك فرقاً تقنياً بسيطاً. الـ (Latency - الكمون) هو الوقت الذي تستغرقه البيانات للانتقال من جهازك إلى السيرفر في 'اتجاه واحد'. أما الـ (Ping) فهو أمر برمجي يقيس 'الرحلة الكاملة' (Round Trip Time)؛ أي الوقت الذي تستغرقه البيانات للذهاب إلى السيرفر والعودة مجدداً إلى جهازك. لذلك، عندما ترى Ping بمقدار 40ms، فهذا يعني أن البيانات استغرقت 20ms للذهاب و 20ms للعودة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le NAT Type 3 (Strict) sur ma PlayStation m'empêche de rejoindre mes amis. Que se passe-t-il exactement ?",
+    "output": "Un NAT Type 3 signifie que votre routeur agit comme un mur d'enceinte très strict. Il autorise votre console à sortir sur Internet, mais il bloque toutes les connexions entrantes non sollicitées. Pour héberger une partie ou utiliser le chat vocal (qui nécessitent que les données de vos amis entrent directement dans votre console), le routeur rejette leur connexion. Vous devez configurer l'UPnP ou ouvrir les ports spécifiques au PSN sur votre routeur pour passer en NAT Type 2.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DNS over HTTPS' (DoH) and why are web browsers enabling it by default?",
+    "output": "Traditionally, DNS requests (asking for a website's IP address) are sent in plain text. This means your ISP or a hacker in a coffee shop can easily read exactly which websites you are visiting. DoH encrypts these DNS requests inside normal HTTPS web traffic. It hides your browsing history from your ISP and prevents 'Man-in-the-Middle' attacks where someone intercepts the request to send you to a fake website. It's a massive upgrade for privacy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أواجه مشكلة في تغطية الواي فاي في منزلي الكبير، هل يجب أن أشتري راوتر بمئة دولار أم نظام Mesh بنفس السعر؟",
+    "output": "في المنازل الكبيرة (أو ذات الجدران الإسمنتية الكثيفة)، نظام الـ Mesh هو الفائز دائماً، حتى لو كان بسعر رخيص. مهما كان الراوتر الفردي باهظ الثمن وقوياً، فإن قوانين الفيزياء تمنع إشارته من اختراق عدة جدران بكفاءة، كما أن هاتفك لن يمتلك القوة الكافية لإرسال الإشارة عودةً للراوتر. نظام الـ Mesh يحل ذلك بوضع عدة أجهزة (عُقد) لتوزيع الإشارة في كل مكان، مما يوفر تغطية واسعة ومستقرة تفوق أي راوتر فردي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Peut-on brancher un câble Ethernet à l'envers, comme une clé USB ?",
+    "output": "Non, c'est impossible grâce à la conception physique du connecteur RJ45. Il possède un petit ergot en plastique (le clip) d'un côté et une forme asymétrique qui l'empêche d'entrer dans le port à l'envers. De plus, les câbles Ethernet sont dits 'droits' (ou croisés, bien que les routeurs modernes croisent automatiquement avec l'Auto-MDIX). Vous pouvez brancher l'extrémité A dans le PC et l'extrémité B dans le routeur, ou vice-versa, cela n'a aucune importance, la direction du câble est symétrique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "If an IP address has a '/24' at the end of it (like 192.168.1.50/24), what does the 24 mean?",
+    "output": "That '/24' is called CIDR notation, and it's a shorthand way of writing the Subnet Mask. The number 24 means that the first 24 bits (the first three blocks: 192.168.1) of the IP address belong to the Network, and the remaining 8 bits are left for the specific Devices. It is the exact mathematical equivalent of writing out the subnet mask 255.255.255.0. It just saves time and space for network engineers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينصحون بتحديث أجهزة الراوتر (Firmware) دائماً رغم أن الإنترنت يعمل بشكل جيد؟",
+    "output": "الراوتر هو بمثابة 'الباب الأمامي' لشبكتك المنزلية ويحتوي على نظام تشغيل صغير. القراصنة يكتشفون باستمرار ثغرات أمنية في هذه الأنظمة تتيح لهم اختراق الراوتر وتغيير إعداداته (مثل توجيهك لمواقع بنوك مزيفة دون علمك) أو إضافته لجيش من الروبوتات (Botnet) لشن هجمات إلكترونية. التحديثات لا تقدم ميزات جديدة فحسب، بل الأهم أنها تغلق هذه الثغرات الأمنية الخطيرة لحمايتك وحماية أجهزتك المتصلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon PC est juste à côté du routeur Wi-Fi, mais mon ping est toujours plus élevé qu'avec un câble. Pourquoi ?",
+    "output": "Même à 10 centimètres de distance, le Wi-Fi reste une technologie de diffusion par ondes radio dans un espace partagé. Le routeur doit constamment gérer les interférences environnantes et 'écouter' pour s'assurer qu'aucun autre appareil ne parle en même temps (CSMA/CA). Ce traitement des ondes radio et l'attente du signal clair ajoutent toujours un délai incompressible de quelques millisecondes. Un câble en cuivre dédie 100% de la voie à votre PC avec des signaux électriques instantanés, sans aucune attente.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi Roaming' protocols like 802.11r, 802.11k, and 802.11v in my Mesh settings?",
+    "output": "These are the secret ingredients that make a Mesh network seamless. Normally, a phone stubbornly holds onto a weak Wi-Fi signal until it completely drops. These protocols allow the Mesh nodes to talk to your phone in the background. They actively provide your phone with a map of nearby access points (11k), tell it when the current node is getting weak (11v), and securely pre-authenticate the phone to the next node (11r) so the handoff happens in milliseconds without interrupting a video call.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن للبرامج التي تدعي أنها تزيد سرعة الإنترنت (Internet Boosters) أن تفعل ذلك حقاً؟",
+    "output": "بشكل عام، لا، إنها مجرد وهم. سرعة الإنترنت القصوى الخاصة بك محددة فيزيائياً من قبل شركة الاتصالات ولا يمكن لأي برنامج تجاوز هذا الحد. بعض هذه البرامج قد تقوم بتعديل إعدادات الـ DNS أو إيقاف تحديثات ويندوز في الخلفية لمنع استهلاك النطاق الترددي، مما قد يُشعر بتصفح أفضل قليلاً. ولكن العديد من هذه البرامج مليئة بالإعلانات أو البرمجيات الخبيثة، والنتائج التي تقدمها يمكن تحقيقها يدوياً وبسهولة دون الحاجة لتثبيتها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How should I position the external antennas on my Wi-Fi router for the best coverage?",
+    "output": "Wi-Fi antennas broadcast a signal outwards perpendicular to the antenna itself, shaped roughly like a donut. If you point an antenna straight up, the signal spreads horizontally across the floor. If you point it horizontally, it broadcasts up and down to other floors. For a single-story home, leaving all antennas pointing straight up is best. For a multi-story home, keep some vertical for lateral coverage and angle some horizontally to push the signal up and down.",
+    "lang": "en"
+  },
+  {
+    "instruction": "جهازي يدعم الاتصال بشبكة 2.4GHz و 5GHz. أيهما أختار؟",
+    "output": "اختر 5GHz للأجهزة القريبة من الراوتر والتي تحتاج سرعة عالية جداً مثل أجهزة الألعاب والتلفاز الذكي (لمشاهدة 4K)، حيث توفر سرعات هائلة ولكنها لا تخترق الجدران جيداً. أما 2.4GHz، فاستخدمها للأجهزة البعيدة أو الأجهزة الذكية (كالمصابيح والمقابس) لأنها توفر سرعة أقل ولكن إشارتها قوية وتستطيع اختراق الجدران والوصول لمسافات أطول بكثير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "À quoi sert la technologie PoE (Power over Ethernet) sur les caméras de sécurité ?",
+    "output": "Le PoE permet de transmettre à la fois les données (connexion réseau) et l'alimentation électrique (courant) via un seul et même câble Ethernet classique (Cat5e/Cat6). Cela simplifie énormément l'installation des caméras de sécurité ou des points d'accès Wi-Fi au plafond, car vous n'avez pas besoin de faire installer une prise de courant murale à proximité de chaque appareil. Un simple câble relié à un switch PoE suffit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between a MAC address and an IP address?",
+    "output": "A MAC address is a physical, permanent serial number burned into your network card at the factory; it never changes and is used for local identification on your immediate hardware network. An IP address is a logical, temporary address assigned by your router or ISP; it changes depending on the network you join and is used to route your traffic across the global internet. Think of a MAC address as your permanent fingerprint, and the IP address as your current mailing address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يجب أن أستخدم ميزة (شبكة الضيوف - Guest Wi-Fi) بدلاً من إعطاء كلمة المرور لأصدقائي؟",
+    "output": "إعطاء كلمة المرور الرئيسية لضيوفك يمنحهم وصولاً كاملاً إلى شبكتك المحلية، مما يعني أنهم (أو الفيروسات المخفية في هواتفهم) يمكنهم نظرياً الوصول إلى حاسوبك الشخصي، الطابعة، أو الكاميرات الذكية. ميزة شبكة الضيوف تخلق شبكة إنترنت معزولة تماماً؛ تمنحهم اتصالاً بالإنترنت فقط وتمنعهم من رؤية أو التواصل مع أي من أجهزتك الخاصة، مما يوفر طبقة حماية ممتازة لبياناتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon téléphone se connecte au Wi-Fi de l'hôtel, mais m'affiche 'Connecté, aucun accès à Internet'. Pourquoi ?",
+    "output": "C'est parce que l'hôtel utilise un 'Portail Captif'. Le réseau Wi-Fi est ouvert pour s'y connecter, mais le routeur bloque tout accès à Internet tant que vous n'avez pas accepté les conditions ou entré un code sur une page web spécifique de l'hôtel. Parfois, cette page ne s'ouvre pas automatiquement. Ouvrez votre navigateur et essayez d'aller sur un site non sécurisé (comme http://neverssl.com). Cela forcera le routeur de l'hôtel à vous rediriger vers la page de connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My Xbox says I have a 'Double NAT' issue. What causes this?",
+    "output": "Double NAT happens when you have two separate routers on your network both trying to perform NAT (Network Address Translation) simultaneously. This usually occurs if you plug a personal mesh system or gaming router directly into an ISP-provided modem/router combo unit without putting the ISP unit into 'Bridge Mode'. The two routers essentially create two confusing layers of internal networks, which completely breaks incoming connections for game servers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل أمان (WEP) في الراوتر القديم الخاص بي لا يزال كافياً لحماية منزلي؟",
+    "output": "لا، تقنية WEP (Wired Equivalent Privacy) قديمة جداً ومليئة بالثغرات الأمنية الكارثية. يمكن لأي شخص مبتدئ لديه حاسوب عادي وبرامج مجانية متوفرة على الإنترنت اختراق شبكة الواي فاي واستخراج كلمة مرور WEP الخاصة بك في غضون دقيقتين فقط، مهما كانت معقدة. يجب عليك الترقية فوراً إلى راوتر حديث يدعم بروتوكولات WPA2 أو WPA3 لضمان حماية بياناتك من المتطفلين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Windows affiche une erreur : 'Conflit d'adresse IP détecté'. Que faire ?",
+    "output": "Ce message signifie que deux appareils sur votre réseau local (par exemple, votre PC et l'imprimante) essaient d'utiliser exactement la même adresse IP privée (ex: 192.168.1.15). C'est comme si deux maisons avaient le même numéro dans la même rue ; le routeur ne sait plus à qui livrer les paquets de données. Redémarrez simplement votre PC et votre routeur, le serveur DHCP leur attribuera automatiquement de nouvelles adresses distinctes pour résoudre le conflit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Are Powerline networking adapters just as good as running a real Ethernet cable?",
+    "output": "No, but they are a very convenient compromise. Powerline adapters send network data over your home's existing electrical wiring. While they provide much better stability and lower ping than cheap Wi-Fi extenders, they are highly susceptible to electrical interference. If you turn on a vacuum cleaner, a microwave, or a high-draw appliance, the powerline network signal degrades. A direct, physical Ethernet cable is the only way to guarantee 100% full speed and zero interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قرأت أن تغيير قيمة (MTU) في الراوتر قد يحل مشكلة عدم فتح بعض المواقع. ما هو MTU؟",
+    "output": "قيمة MTU (Maximum Transmission Unit) تمثل الحد الأقصى لحجم 'حزمة البيانات' الواحدة التي يمكن لجهازك إرسالها عبر الشبكة دفعة واحدة. الحجم الافتراضي هو 1500 بايت. إذا كان الاتصال يمر عبر شبكات معينة (مثل بعض أنواع VPN أو اتصالات الألياف عبر PPPoE)، قد يتم إضافة بيانات تغليف إضافية للحزمة مما يجعلها تتجاوز الحد المسموح وتُرفض، فلا يفتح الموقع. خفض قيمة MTU قليلاً في إعدادات الراوتر (إلى 1492 أو 1400) يحل هذه المشكلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si le lag dans mon jeu vient de mon Fournisseur d'Accès ou des serveurs du jeu ?",
+    "output": "Vous pouvez utiliser la commande 'tracert' (Traceroute) sur Windows. Ouvrez l'invite de commande et tapez 'tracert [adresse IP du serveur de jeu]'. Cette commande va lister chaque 'saut' (chaque routeur intermédiaire) entre votre PC et le serveur, en affichant le ping pour chaque étape. Si le ping explose de manière anormale dès le 2ème ou 3ème saut, c'est la faute de votre Fournisseur d'Accès. Si le ping reste bas jusqu'au tout dernier saut, c'est le serveur du jeu qui sature.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My network switch has normal Ethernet ports and a few empty slots labeled 'SFP'. What are they for?",
+    "output": "SFP (Small Form-factor Pluggable) ports are modular slots that allow you to connect the switch to different types of media, primarily fiber optic cables. Instead of a standard copper Ethernet cable that is limited to 100 meters, you can plug an SFP transceiver into that slot, attach a fiber optic cable, and connect to another network switch located in a different building miles away at incredibly high bandwidths.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة (Kill Switch) في برامج الـ VPN ولماذا يُنصح دائماً بتفعيلها؟",
+    "output": "ميزة (Kill Switch) هي أداة أمان طارئة ومهمة جداً. في بعض الأحيان، قد ينقطع اتصالك بسيرفر الـ VPN فجأة لجزء من الثانية. بدون هذه الميزة، سيعود جهازك فوراً لاستخدام اتصال الإنترنت العادي والمكشوف، مما يفضح عنوان الـ IP الحقيقي الخاص بك وموقعك. ميزة Kill Switch تراقب هذا الانقطاع، وتقوم بقطع الإنترنت تماماً عن جهازك فوراً لحين إعادة الاتصال الآمن والمشفر بالـ VPN، لضمان عدم تسريب بياناتك أبداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le Wi-Fi 6E est juste une simple mise à jour logicielle du Wi-Fi 6 ?",
+    "output": "Non, c'est une évolution matérielle majeure ! Alors que le Wi-Fi 4, 5 et 6 utilisaient les bandes de fréquences très encombrées de 2.4 GHz et 5 GHz (partagées avec vos voisins, les radars, le Bluetooth), le Wi-Fi 6E ouvre une toute nouvelle bande de fréquences vierge à 6 GHz. C'est comme si on construisait une nouvelle autoroute à 8 voies réservée exclusivement aux voitures de sport (appareils compatibles 6E), offrant des vitesses extrêmes sans aucune interférence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is DNSSEC and does it act like an antivirus to protect me from malware?",
+    "output": "DNSSEC (Domain Name System Security Extensions) does not protect against malware or viruses. Instead, it is a cryptographic system designed to prevent DNS spoofing. It adds digital signatures to DNS records. When your browser asks for 'bank.com', DNSSEC verifies the signature to guarantee that the IP address it received hasn't been maliciously altered by a hacker. It simply ensures you are actually navigating to your real bank, not a visually identical fake website.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الناس يستخدمون مصطلحي (مودم) و (راوتر) كأنهما نفس الشيء. هل هناك فرق؟",
+    "output": "نعم، الفرق جوهري. المودم (Modem) هو الجهاز الذي يتصل بشبكة شركة الاتصالات الخارجية (سواء عبر كابل نحاسي أو ألياف) ويترجم تلك الإشارة لتصبح قابلة للاستخدام في منزلك؛ فهو يمنحك اتصال إنترنت واحد فقط. أما الراوتر (Router)، فهو الجهاز الذي يأخذ هذا الاتصال من المودم ويقوم بإنشاء 'شبكة محلية' ليوزعه على جميع أجهزتك سواء عبر الكابلات أو الواي فاي. اليوم، تقوم معظم الشركات بدمج الجهازين في صندوق واحد، مما يسبب هذا الخلط الشائع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Tout mon réseau filaire de bureau est tombé en panne d'un coup. Un collègue dit que c'est une 'tempête de diffusion' (Broadcast Storm). Qu'est-ce que c'est ?",
+    "output": "Une tempête de diffusion se produit généralement lorsqu'une boucle (Loop) physique est créée par erreur dans le réseau. Par exemple, si quelqu'un branche les deux extrémités d'un même câble réseau dans le même switch, ou connecte deux switches entre eux avec deux câbles sans activer de protocole de protection (comme le Spanning Tree). Les paquets de données de diffusion tournent en rond à l'infini, se multiplient, saturent complètement le processeur du switch et font s'effondrer tout le réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I turned on 'AP Isolation' on my router. Now my phone can't cast to my smart TV. Why?",
+    "output": "AP (Access Point) Isolation is a strict security feature designed for public networks, like a coffee shop or hotel. When enabled, it physically prevents any wireless device on the network from communicating with any other wireless device on the same network. While it stops hackers from snooping on your laptop, it completely breaks local casting and smart home protocols, as your phone physically cannot talk to your TV locally anymore. You should disable it for home networks.",
+    "lang": "en"
+  }
+]

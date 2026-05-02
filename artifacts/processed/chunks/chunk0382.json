@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Cold Storage' for crypto-currency?",
+    "output": "It’s storing your digital money on a device that is NEVER connected to the internet (like a USB stick or a piece of paper). In 2026, it’s the only way to be 100% safe from hackers. If the logistics of the money are 'offline', the digital thieves are powerless.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني ويندوز 'إعادة التشغيل' بعد كل تحديث؟",
+    "output": "لأن التحديثات غالباً تغير ملفات 'أساسية' يستخدمها النظام حالياً. لا يمكنك تغيير عجلات السيارة وهي تسير! في 2026، إعادة التشغيل تسمح للنظام بوضع الملفات الجديدة في مكانها الصحيح بينما المحرك مطفأ. هي لحظة التنظيم اللوجستي للنظام.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Ray Tracing' dans les jeux de 2026 ?",
+    "output": "C'est une technique qui calcule le trajet de chaque rayon de lumière en temps réel. Ça permet d'avoir des reflets et des ombres ultra-réalistes. C'est une logistique de calcul monstrueuse que seules les cartes graphiques les plus chères de 2026 peuvent gérer sans ramer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic Refresh Rate' on 2026 phones?",
+    "output": "It’s when your screen is 120Hz while gaming (super smooth) but drops to 1Hz when you're looking at a photo. Logistically, this saves massive battery life because the screen only 'works' as hard as it needs to. It’s the ultimate smart management of visual energy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Sideloading' وهل هو خطر؟",
+    "output": "هو تثبيت تطبيقات من خارج 'المتجر الرسمي' (مثل ملفات APK). في 2026، هو حرية لوجستية رائعة، لكنه يفتح الباب للفيروسات لأن هذه التطبيقات لم يتم فحصها من قبل جوجل أو آبل. افعل ذلك فقط إذا كنت تثق بالمصدر 100%، وإلا فأنت تدعو الغرباء لبيتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles Ethernet ont-ils des catégories (Cat5, 6, 7, 8) ?",
+    "output": "Chaque catégorie définit la qualité du blindage et la fréquence supportée. En 2026, n'utilisez plus de Cat5. Pour la fibre 1Gbps, le Cat6 est le standard logistique idéal. Le Cat8 est pour les centres de données qui ont besoin de 40Gbps. C'est comme choisir la taille du tuyau d'eau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double-NAT' in simple terms?",
+    "output": "It’s like having two front doors to your house, one after the other. It makes it hard for guests (data) to find you. In 2026, if you connect a new router to your old ISP modem without 'Bridge Mode', you create a logistical mess that kills online gaming and remote access.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تختفي 'الشبكة' (Signal) في المصاعد؟",
+    "output": "لأن المصعد عبارة عن صندوق معدني مغلق، وهو ما يسمى في الفيزياء 'قفص فاراداي'. المعدن يمنع الأمواج الكهرومغناطيسية من الدخول أو الخروج. في 2026، أنت معزول لوجستياً عن العالم الخارجي بمجرد إغلاق باب المصعد، إلا إذا كان هناك 'موزع' صغير داخله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Keylogger' ?",
+    "output": "C'est un virus espion qui enregistre chaque touche que vous tapez sur votre clavier. En 2026, c'est l'arme préférée pour voler les mots de passe bancaires. La logistique de défense est simple : ne téléchargez rien d'illégal et utilisez un clavier virtuel pour vos codes secrets.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Ping of Death' (2026 context)?",
+    "output": "It’s a historical term for a huge packet that crashed old computers. In 2026, it’s mostly a legend, as modern systems ignore it. However, 'DDoS' is its successor: sending millions of tiny 'pings' to a site until it chokes. It’s a logistical blockade of a server's entrance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Mirroring' وكيف يفيدني في العمل؟",
+    "output": "هو عرض شاشة هاتفك على التلفاز أو الحاسوب لاسلكياً. في 2026، هو أداة لوجستية جبارة للاجتماعات؛ يمكنك عرض عرضك التقديمي (Presentation) من هاتفك مباشرة دون الحاجة لكابلات أو فلاش ديسك. البساطة هي قمة التنظيم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le format 'PDF' est-il universel ?",
+    "output": "Parce qu'il garantit que le document s'affichera EXACTEMENT de la même manière sur tous les appareils. En 2026, un PDF créé sur un Mac en Algérie aura le même aspect sur un téléphone au Japon. C'est la standardisation logistique de l'information visuelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Ethernet Over Power' (Powerline)?",
+    "output": "It’s a kit that uses your home’s electrical wiring to carry internet. In 2026, it’s the best way to get internet to a basement without drilling holes for cables. It’s like turning your power sockets into data ports. A clever reuse of existing home logistics.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب أن أترك 'اللابتوب' في الشاحن 24 ساعة؟",
+    "output": "في 2026، البطاريات أصبحت أذكى، لكن 'الحرارة' الدائمة تظل عدوة كيميائية. ترك الشاحن يولد حرارة مستمرة تقلل من عمر خلايا البطارية. الأفضل لوجستياً هو استخدامه كـ 'لابتوب'؛ اشحنه لـ 80%، استخدمه حتى 20%، وكرر. البطارية تحب الحركة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'QR Code' dynamique ?",
+    "output": "C'est un QR Code dont on peut changer le lien de destination sans changer le dessin. En 2026, c'est très utile pour la logistique : vous imprimez le code une fois sur un produit, et vous pouvez mettre à jour les infos ou les promos en temps réel sur internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Day' vulnerability in 2026?",
+    "output": "It's a security flaw that the developers don't know about yet. The term 'Zero-Day' means they have had zero days to fix it. In 2026, these are sold for millions on the dark web. It's the 'unlocked back door' in the logistical fortress of software.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Dark Web' وهل هو قانوني؟",
+    "output": "الدخول إليه قانوني، لكن أغلب ما يحدث داخله غير قانوني. هو جزء من الإنترنت يتطلب متصفحاً خاصاً (مثل Tor) للدخول. في 2026، هو مكان للتواصل السري للصحفيين، ولكنه أيضاً سوق للسلاح والبيانات المسروقة. هو 'القبو المظلم' في لوجستيات الشبكة العالمية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les consoles de 2026 n'ont-elles plus de lecteur CD ?",
+    "output": "Pour réduire les coûts de fabrication et nous pousser vers le tout-numérique. En 2026, la logistique de distribution est plus simple pour Sony ou Microsoft : ils n'ont plus à fabriquer, stocker et envoyer des boîtes en plastique. C'est l'économie du 'clic' total.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Multi-RU' for apartment dwellers?",
+    "output": "RU stands for Resource Unit. In older Wi-Fi, if a channel was slightly busy, your speed tanked. In 2026, Multi-RU allows the router to grab all the 'tiny pieces' of free air space to send your data. It's like finding every empty seat in a crowded theater instead of waiting for a whole empty row.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب بعض المواقع 'كابتشا' (CAPTCHA) معقدة؟",
+    "output": "لأن الذكاء الاصطناعي في 2026 أصبح قادراً على قراءة النصوص العادية وحل الصور البسيطة. الكابتشا أصبحت 'اختباراً لوجستياً' للوعي البشري؛ هي تطلب منك تمييز أشياء دقيقة لا يفهمها الروبوت بعد. هي وسيلة لمنع البوتات من إغراق السيرفر بطلبات وهمية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Réalité Augmentée' (AR) pour le shopping ?",
+    "output": "C'est voir un meuble ou un vêtement en 3D dans votre salon à travers votre téléphone avant de l'acheter. En 2026, c'est un outil logistique puissant : vous savez si le canapé rentre dans le coin AVANT qu'il ne soit livré. Moins de retours, plus de satisfaction.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency Compensation' in 2026 video calls?",
+    "output": "It’s a trick where the software (like Zoom or Teams) predicts your next movement when the internet lags for a microsecond. In 2026, it makes calls feel smooth even on bad connections. It’s a logistical 'lie' that makes digital life feel more human.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني 'النفايات الإلكترونية' (E-waste) في 2026؟",
+    "output": "هي كل الأجهزة القديمة التي نرميها. في 2026، أصبحت مشكلة عالمية لأنها تحتوي على مواد سامة ومعادن ثمينة. الإدارة اللوجستية للبيئة تطلب منا إعادة تدوير الهواتف القديمة بدلاً من رميها في القمامة، لاستخراج الذهب والنحاس وإعادة استخدامهما.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon adresse IP change-t-elle tout le temps ?",
+    "output": "Parce que votre opérateur possède un 'stock' d'adresses et les distribue dynamiquement. Dès que vous débranchez votre box, l'adresse est donnée à quelqu'un d'autre. En 2026, c'est une logistique d'économie : pourquoi vous laisser une adresse fixe si vous ne l'utilisez pas ?",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Anycast DNS' and why is 1.1.1.1 famous?",
+    "output": "Anycast means hundreds of servers around the world share the same IP. 1.1.1.1 (Cloudflare) is famous because it's usually the fastest. In 2026, when you use it, you're actually talking to a server just a few kilometers away from you. It's the shortest logistical path to the web.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب أن أثق بـ 'الواي فاي العام' في المقاهي؟",
+    "output": "لأن أي شخص في نفس المقهى يمكنه (بأدوات بسيطة) اعتراض بياناتك غير المشفرة. في 2026، قد يقوم هاكر بإنشاء شبكة وهمية بنفس اسم المقهى ليسرق حساباتك. إذا اضطررت لاستخدامه، شغل VPN فوراً؛ هو 'الدرع اللوجستي' الذي يحميك في الأماكن العامة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'NAS' pour une famille en 2026 ?",
+    "output": "C'est un petit boîtier avec des disques durs branché à votre réseau. C'est votre 'Cloud personnel'. Toute la famille peut y stocker des photos et des films sans payer d'abonnement à Google ou iCloud. C'est l'indépendance logistique des données familiales.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jumbo Frames' and should a normal user use them?",
+    "output": "Jumbo Frames increase the size of each data packet to 9000 bytes. In 2026, they are great for moving big files inside your home network, but they BREAK the internet connection if you try to use them on a normal website. For 99% of people, the logistical answer is: leave it off.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'SATA' وهل مات في 2026؟",
+    "output": "SATA هو المنفذ القديم للأقراص الصلبة. لم يمت تماماً، ولكنه أصبح مخصصاً للتخزين 'البطيء' والكبير (مثل أقراص 20 تيرا). للسرعة، نستخدم NVMe. SATA في 2026 هو مثل الشاحنة الكبيرة: بطيئة لكنها تحمل الكثير، بينما NVMe هو الدراجة النارية السريعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les processeurs ont-ils des 'Cœurs' (Cores) ?",
+    "output": "Pour faire plusieurs choses à la fois. Un processeur à 16 cœurs en 2026 peut calculer l'IA, gérer votre jeu et enregistrer votre écran simultanément sans ralentir. C'est la division logistique du travail : au lieu d'un seul génie débordé, on a une équipe de spécialistes.",
+    "lang": "fr"
+  }
+]

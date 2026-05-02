@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ماذا تفعل فتحة 'Phone' الموجودة خلف مودم الألياف؟",
+    "output": "هي لربط الهاتف الثابت. في نظام الألياف، لم يعد الهاتف يربط في الجدار مباشرة، بل يربط في المودم. بهذا تحصل على حرارة الهاتف الأرضي وتستفيد من المكالمات المجانية التي توفرها اتصالات الجزائر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble Ethernet est endommagé ?",
+    "output": "Si votre PC passe sans arrêt de 'Connecté' à 'Câble débranché', ou si votre vitesse est bloquée à 10 Mbps alors que vous avez la fibre, le câble est pincé ou un fil intérieur est coupé. Changez-le, ça coûte quelques dinars !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Your connection is not private' when accessing my router settings?",
+    "output": "Click 'Advanced' and then 'Proceed to 192.168.1.1 (unsafe)'. Browsers show this because the router's internal website doesn't have a global security certificate, but it's perfectly safe since it's inside your own home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يضر ترك المودم شغالاً طوال العام بدون إطفاء؟",
+    "output": "الأجهزة الحديثة مصممة لتبقى شغالة دائماً. لكن من الأفضل إطفاؤه لمدة 5 دقائق مرة في الأسبوع ليرتاح المعالج وتتفرغ الذاكرة. أيضاً، إطفاؤه أثناء العواصف الرعدية ضروري جداً لحمايته من الصواعق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi ne passe pas d'une chambre à l'autre ?",
+    "output": "C'est peut-être à cause du fer à béton dans vos murs. Le béton armé est une 'Cage de Faraday' qui emprisonne les ondes. Dans ce cas, un répéteur placé dans le couloir est la seule solution pour faire contourner l'obstacle au signal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the best DNS for privacy in 2026?",
+    "output": "For privacy, use **9.9.9.9** (Quad9). They don't log your data and they block malicious sites. Another good choice is **Cloudflare (1.1.1.1)** which is very fast but slightly more corporate. Avoid your ISP's default DNS if you want to stay private.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير اسم الواي فاي في مودم 'هواوي' الجديد؟",
+    "output": "ادخل للإعدادات، اذهب لتبويب 'WLAN'، ثم 'WLAN Basic Settings'. ستجد خانة 'SSID Name'. اكتب الاسم الذي يعجبك (مثلاً: Idoom_Fiber_Best) ثم اضغط 'Apply'. ستنقطع الإنترنت عن كل الأجهزة ويجب إعادة الاتصال بالاسم الجديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le 'Mode Éco' de la box réduit ma vitesse ?",
+    "output": "Souvent, oui. Le mode éco peut réduire la puissance de calcul du processeur ou la portée du signal Wi-Fi pour économiser quelques watts. Si vous avez besoin de performances maximales, désactivez-le dans les paramètres avancés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I forward a port for my Minecraft server?",
+    "output": "Find 'Port Forwarding' or 'Virtual Server' in your settings. Add a new rule: Port **25565**, Protocol **TCP/UDP**, and enter your PC's local IP address. Now your friends can join your world using your public IP!",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر شبكة 5GHz في هاتفي رغم أن المودم يدعمها؟",
+    "output": "هناك احتمالان: إما أن هاتفك قديم ولا يدعم هذا التردد، أو أنك لم تفعلها من إعدادات المودم. تأكد من تفعيل 'Dual Band' أو '5G Wireless' وأعطها اسماً مختلفاً لتميزها عن الشبكة العادية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma box comme un serveur de fichiers (NAS) ?",
+    "output": "Oui, si elle a un port USB. Branchez un disque dur et cherchez 'Samba' ou 'FTP Server' dans les réglages. Vous pourrez accéder à vos films et photos depuis n'importe quel appareil connecté au Wi-Fi. Un mini Netflix perso !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Ethernet doesn't have a valid IP configuration'?",
+    "output": "Open Command Prompt as Admin and type `netsh winsock reset` then `netsh int ip reset`. Restart your PC. This 'cleans' the network pipes of Windows and usually fixes that annoying IP error immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا أفعل إذا كان المودم يسخن كثيراً في الصيف؟",
+    "output": "تأكد من عدم وضعه فوق أجهزة أخرى (كالريسيفر). حاول رفعه قليلاً عن الطاولة باستخدام أغطية قارورات لترك الهواء يمر من تحته. السخونة العالية تسبب تقطع الإنترنت وتشنج المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer les pubs directement depuis ma box ?",
+    "output": "Utilisez le DNS d'**AdGuard** : Primary **94.140.14.14** et Secondary **94.140.15.15**. En changeant cela dans votre box, une grande partie des publicités sur les téléphones et tablettes de la maison disparaîtra automatiquement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Powerline Adapter' (CPL) and should I buy one?",
+    "output": "A Powerline adapter sends internet through your home's electrical wiring. It's great if you can't run a long Ethernet cable and your Wi-Fi is too weak to cross rooms. It's much more stable than a Wi-Fi repeater for gaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استعمال مودم 'D-Link' بدلاً من مودم اتصالات الجزائر؟",
+    "output": "نعم، في حالة الـ ADSL. ستحتاج فقط لإدخال إعدادات الـ VPI/VCI (وهي 0/38 في الجزائر) واسم المستخدم وكلمة السر الخاصة باشتراكك. أما في الألياف فالموضوع أصعب لأنك ستحتاج لبرمجة الـ ONT الخاص بهم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon PC se connecte au Wi-Fi du voisin au lieu du mien ?",
+    "output": "C'est parce que son signal est peut-être plus fort à cet endroit précis ou que vous avez cliqué sur 'Connexion automatique' chez lui. Allez dans vos paramètres réseau et mettez votre propre Wi-Fi en 'Priorité 1' ou oubliez le réseau du voisin.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam download speed keeps dropping to zero'?",
+    "output": "Steam often stops downloading to 'write' data to your disk. If you have an old HDD, it's struggling. Also, try changing the 'Download Region' in Steam settings to a different European country. Sometimes the local server route is just clogged.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني لمبة 'PON' عندما تكون خضراء وثابتة؟",
+    "output": "هذه أفضل علامة! تعني أن مودم الألياف متصل بنجاح مع الشركة وتم التعرف عليه. إذا كانت خضراء ولا توجد إنترنت، فالمشكلة في الإعدادات الداخلية (Username/Password) وليس في الكابل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher deux téléphones sur la même prise fibre ?",
+    "output": "Oui, il suffit d'utiliser un petit répartiteur RJ11 (une double prise). Vous branchez le répartiteur sur le port 'Phone' de la box, et vous pouvez y mettre deux téléphones fixes. Ils sonneront en même temps lors d'un appel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I see my Wi-Fi password on Windows if I forgot it?",
+    "output": "Go to Network and Sharing Center > Change adapter settings. Right-click your Wi-Fi > Status > Wireless Properties > Security tab. Check the 'Show characters' box. There it is—your secret code revealed!",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'بينغ' يتأثر بطول كابل الإيثرنت؟",
+    "output": "لا، طالما أن الكابل أقل من 100 متر. سرعة الكهرباء في النحاس هائلة جداً، ولن تلاحظ أي فرق بين كابل طوله متر واحد وكابل طوله 50 متراً. الكابل دائماً أسرع وأكثر استقراراً من الواي فاي مهما كان طوله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box fait un bruit de sifflement ?",
+    "output": "C'est probablement un 'coil whine' (sifflement de bobine) au niveau de l'alimentation. Ce n'est pas dangereux, mais c'est agaçant. Si c'est très fort, le transformateur est peut-être en train de lâcher. Pensez à le remplacer bientôt.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latent Heat' in routers?",
+    "output": "It's the heat that stays inside because of bad ventilation. Routers don't have fans, so they rely on air moving through the holes. If you cover those holes with a decorative cloth, you are creating latent heat that will eventually crash the system.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تفتح صفحة 192.168.1.1 في هاتفي؟",
+    "output": "تأكد أولاً أنك متصل بالواي فاي الخاص بذلك المودم. إذا كنت متصلاً ولا تفتح، جرب استخدام متصفح آخر أو اكتب العنوان كاملاً: `http://192.168.1.1`. بعض الهواتف تحاول البحث في جوجل بدلاً من الدخول للرابط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je mettre mon routeur à l'extérieur sous un abri ?",
+    "output": "C'est risqué à cause de l'humidité et de la poussière fine d'Algérie. Même sous abri, l'air salin ou le sable peut s'infiltrer et oxyder les circuits. Si vous devez le faire, utilisez un boîtier étanche spécialisé pour l'extérieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'DNS Server Not Responding'?",
+    "output": "Try restarting your router first. If that fails, manually set your DNS to 8.8.8.8 and 8.8.4.4. Sometimes the ISP's DNS servers go down, and switching to Google's public DNS fixes it instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'VPI' والـ 'VCI' الصحيح في الجزائر؟",
+    "output": "القيم الصحيحة لاتصالات الجزائر هي: VPI = 0 و VCI = 38. بدون هذه الأرقام، المودم لن يستطيع الاتصال بالخدمة حتى لو كانت لمبة الـ ADSL مشتعلة. تأكد من ضبطها في إعدادات الـ WAN.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion fibre est lente en Wi-Fi mais rapide en câble ?",
+    "output": "C'est la limite physique du Wi-Fi. Le Wi-Fi 2.4GHz dépasse rarement les 50-70 Mbps réels. Pour profiter de 200 ou 300 Mbps, vous devez absolument utiliser le Wi-Fi 5GHz ou, mieux encore, un câble Ethernet Cat6.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I hide my SSID to prevent hacking?",
+    "output": "You can, but it's like hiding your front door behind a curtain—professional hackers can still find it in seconds. It also makes it harder for you to connect new devices. A strong password and disabling WPS is much more effective.",
+    "lang": "en"
+  }
+]

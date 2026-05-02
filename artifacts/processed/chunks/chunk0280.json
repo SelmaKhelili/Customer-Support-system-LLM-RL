@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I update my router's 'Firmware'? There is no update button.",
+    "output": "Most of our modems are updated automatically (TR-069 protocol) by our technical team. If you want to do it manually, you must download the specific firmware file from the manufacturer's site and upload it via the 'System Tools' > 'Software Upgrade' menu.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي 'إعلانات منبثقة' في هاتفي حتى وأنا لا أستخدم المتصفح؟",
+    "output": "هذا يعني وجود 'تطبيق خبيث' (Adware) مثبت على هاتفك. اذهب إلى قائمة التطبيقات وابحث عن تطبيق ليس له أيقونة أو اسم غريب وقم بحذفه فوراً. الإنترنت لدينا لا يضيف إعلانات لجهازك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un répartiteur de fibre optique (Splitter) pour avoir deux box ?",
+    "output": "Non, cela ne fonctionnera pas. Une ligne fibre est authentifiée par un identifiant unique (SLID) côté central. Si vous voulez deux connexions indépendantes, vous devez souscrire à deux abonnements distincts.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 3306' for remote MySQL access? Is it safe?",
+    "output": "Port 3306 is open, but exposing it directly is a major security risk. Hackers constantly scan for open database ports. It's much safer to use an SSH tunnel (Port 22) to connect to your database locally through the tunnel.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية حظر شخص يسرق الواي فاي الخاص بي نهائياً.",
+    "output": "أفضل طريقة هي تفعيل 'تصفية العناوين الفيزيائية' (MAC Address Filtering). ادخل للمودم، أضف عناوين الـ MAC الخاصة بأجهزتك فقط إلى 'القائمة البيضاء' (Whitelist). بهذا، لن يستطيع أي جهاز غريب الاتصال حتى لو عرف كلمة السر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est en train de surchauffer ?",
+    "output": "Si le boîtier est très chaud au toucher et que vous remarquez des redémarrages intempestifs ou une baisse de débit soudaine, c'est la surchauffe. Placez-le verticalement et assurez-vous que les fentes d'aération ne sont pas obstruées.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have an 'IPv6' error on my PS5. How do I disable it in the router?",
+    "output": "Log into your router (192.168.1.1), go to 'Basic' or 'Network' settings, find the 'IPv6' tab, and toggle it to 'OFF'. Save and restart the router. Your PS5 will then default to IPv4, which is often more stable for gaming on our network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني 'متجر بلاي' تحديث التطبيقات عبر الواي فاي فقط؟",
+    "output": "هذا إعداد افتراضي لتوفير باقة بيانات المحمول. يمكنك تغييره بالذهاب إلى إعدادات متجر بلاي > الإعدادات المفضلة للشبكة > التنزيل التلقائي للتطبيقات > واختيار 'عبر أي شبكة'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Onduleur' (UPS) pour ma box internet ?",
+    "output": "C'est même fortement recommandé ! Un petit onduleur protégera votre box contre les micro-coupures et les surtensions, garantissant une connexion stable même pendant un court orage ou une baisse de tension.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'NAT Type: Strict' on my Xbox Series X?",
+    "output": "Assign a 'Static IP' to your Xbox, then go to your router's 'DMZ' settings and enter that IP. This opens all ports for the console, giving you 'Open NAT' for better matchmaking and voice chat.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'الرصيد الأساسي' و'رصيد المكافأة' (Bonus)؟",
+    "output": "الرصيد الأساسي يمكنك استخدامه لتفعيل الباقات أو المكالمات الدولية. أما رصيد المكافأة فهو مخصص للمكالمات والرسائل المحلية فقط ويكون له تاريخ صلاحية قصير (غالباً 30 يوماً) ولا يمكن تفعيل الباقات به.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM est compatible avec la 4G ?",
+    "output": "Regardez l'inscription sur la puce. Si vous voyez la mention '4G' ou 'USIM', elle est compatible. Si c'est une très vieille puce, elle ne captera que la 2G/3G. Vous pouvez demander un échange gratuit en agence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 5060' for my private VoIP server? My ISP modem uses it too.",
+    "output": "If your modem has built-in phone ports, it is likely using Port 5060 for its own VoIP. You should use a different port for your private server, like 5061 or 5070, to avoid conflicts and ensure your calls go through.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يختفي رصيد الإنترنت بسرعة عند استخدام 'تيك توك'؟",
+    "output": "تطبيق تيك توك يقوم بتحميل الفيديوهات التالية في الخلفية بجودة عالية. ننصح بتفعيل 'موفّر البيانات' (Data Saver) داخل إعدادات تيك توك لتقليل الاستهلاك بنسبة كبيرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je demander un remboursement pour une coupure internet de 48h ?",
+    "output": "Oui, si la coupure est due à un incident technique de notre côté, vous pouvez demander un geste commercial ou un prorata sur votre prochaine facture en vous présentant en agence après le rétablissement du service.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Authentication Error' on Wi-Fi when the password is 100% correct?",
+    "output": "This usually happens if your router's security protocol (like WPA3) isn't supported by your device. Try changing the security mode in the router to 'WPA2-PSK (AES)' which is the most compatible standard today.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية 'إخفاء' اسم شبكة الواي فاي الخاصة بي.",
+    "output": "في إعدادات الواي فاي بالمودم، ابحث عن خيار 'SSID Broadcast' وقم بتعطيله (Disable). ستحتاج بعدها لإضافة الشبكة يدوياً في أجهزتك بكتابة الاسم وكلمة السر بالضبط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma connexion fibre est 'mutualisée' ou 'dédiée' ?",
+    "output": "Pour les particuliers, c'est une connexion GPON (mutualisée), ce qui est standard. Le débit est partagé mais suffisant pour vos besoins. Les lignes 'dédiées' sont réservées aux entreprises (offres Pro) et coûtent beaucoup plus cher.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 21' for FTP? Is it blocked?",
+    "output": "Port 21 is open, but FTP is an unencrypted protocol. Anyone on the path could see your login credentials. We strongly suggest using SFTP (Port 22) or FTPS (Port 990) for secure file transfers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'الشبكة مشغولة' عند الاتصال برقم معين؟",
+    "output": "هذا يعني وجود ضغط كبير على البرج الذي تتصل منه أو البرج الذي يتواجد عنده الشخص الآخر. انتظر دقيقة ثم حاول الاتصال مجدداً، أو جرب إرسال رسالة نصية فهي تصل حتى في حالات الضغط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Convertisseur de média' pour ma fibre au lieu de votre modem ?",
+    "output": "Non, car notre réseau nécessite une authentification spécifique via le numéro de série du modem (ONT) que nous fournissons. Vous pouvez cependant brancher votre propre routeur derrière notre modem en mode 'Bridge'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi keeps disconnecting' only on my iPhone?",
+    "output": "Go to Settings > Wi-Fi > [Your Network] and turn off 'Private Wi-Fi Address'. Some routers get confused by the rotating MAC address feature on iPhones and drop the connection for security reasons.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'رصيد الطوارئ' عندما ينتهي رصيدي ليلاً؟",
+    "output": "يمكنك طلب الكود *100# واختيار خدمة 'رصيد احتياطي' (أو SOS). سيتم منحك مبلغاً صغيراً للمكالمات الطارئة أو حجم إنترنت بسيط، وسيتم خصمه تلقائياً عند أول عملية شحن قادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que l'humidité peut impacter mon débit ADSL ?",
+    "output": "Oui, absolument. L'humidité peut oxyder les fils de cuivre dans votre prise murale ou dans la boîte de distribution extérieure, créant des parasites. Si vous entendez des grésillements sur votre téléphone fixe, c'est le signe d'un problème d'humidité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 445' for file sharing over the internet?",
+    "output": "NO! Port 445 (SMB) is extremely dangerous and is the primary target for ransomware attacks like WannaCry. We strongly block it for your protection. Use a VPN if you need to access files from outside your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة الإنترنت عند استخدام 'البلوتوث' في نفس الوقت؟",
+    "output": "البلوتوث والواي فاي (2.4 جيجا) يعملان على نفس التردد. هذا يسبب تداخلاً. الحل هو استخدام تردد 5 جيجا للواي فاي إذا كان جهازك يدعمه، أو إطفاء البلوتوث عند الحاجة لسرعة إنترنت عالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je demander un changement de 'Passerelle' (Gateway) pour améliorer mon ping ?",
+    "output": "L'attribution de la passerelle est dynamique et gérée par notre cœur de réseau. Vous ne pouvez pas la choisir manuellement, mais redémarrer votre modem peut parfois vous assigner une passerelle différente avec un meilleur routage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Invalid MMI Code' when checking my balance?",
+    "output": "This often happens due to a temporary signal glitch. Try toggling 'Airplane Mode' ON and OFF to refresh the connection to the tower, then try the code again. Ensure you are not on '4G Only' mode if the code requires 3G/2G.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على 'تخفيض' للمتقاعدين في الفاتورة.",
+    "output": "نوفر عروضاً خاصة لفئات معينة. يرجى التوجه للوكالة التجارية ومعك 'بطاقة المتقاعد' وآخر فاتورة مسددة لتقديم طلب استشهاد بالوضعية والحصول على الخصومات المتاحة ضمن الاتفاقيات الحالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma consommation de data est 'normale' pour du streaming ?",
+    "output": "En moyenne, une heure de vidéo en HD (720p) consomme environ 1.5 Go. En 4K, cela peut monter à 7 Go par heure. Si votre forfait s'épuise vite, vérifiez la qualité par défaut dans les paramètres de vos applications (YouTube, Netflix).",
+    "lang": "fr"
+  }
+]

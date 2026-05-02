@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "شريحتي قديمة جداً ولا يظهر عندي الجيل الرابع (4G).",
+    "output": "الشرائح القديمة جداً (الجيل الثاني والثالث) لا تدعم تقنية 4G أو 5G. تحتاج إلى استبدال الشريحة الفعلية. يمكنك زيارة أقرب فرع واستبدالها مجاناً للحصول على أفضل سرعة متاحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أغير الرقم السري لتطبيق إدارة الحساب؟",
+    "output": "في شاشة الدخول للتطبيق، اضغط على 'نسيت كلمة المرور'. سيطلب منك النظام إدخال رقم هاتفك وسيرسل لك رمز تحقق في رسالة نصية لتتمكن من إنشاء كلمة مرور جديدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أستخرج كشف (برنت) بسجل المكالمات الصادرة؟",
+    "output": "يمكنك تحميل كشف مكالماتك المفصل (مكالمات ورسائل صادرة) للأشهر الستة الماضية مباشرة بصيغة PDF من خلال حسابك الإلكتروني على موقعنا تحت تبويب 'تفاصيل الفاتورة والاستخدام'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل توجد خصومات للطلاب أو المتقاعدين؟",
+    "output": "نعم، نقدم خصماً بنسبة 20% على الباقات المفوترة للطلاب والمتقاعدين. يرجى زيارة أي فرع ومعك بطاقتك الجامعية أو بطاقة التقاعد لتحديث بياناتك وتطبيق الخصم فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "إذا ألغيت عقدي الملتزم به، كم سيكون الشرط الجزائي؟",
+    "output": "رسوم إلغاء العقد المبكر تعتمد على الأشهر المتبقية في عقدك. إذا تبقى لك 4 أشهر على سبيل المثال، سيتم ضرب عدد الأشهر في قيمة رسوم الإلغاء الشهرية المحددة في عقدك ليظهر الإجمالي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لا أستطيع دفع الفاتورة اليوم، هل يمكنني تمديد المهلة؟",
+    "output": "نحن نقدر ظروفك. يمكنني منحك 'مهلة سداد' (وعد بالدفع) لتأجيل فصل الخدمة لمدة 7 أيام إضافية دون أي رسوم، لتتمكن من ترتيب أمورك وسداد الفاتورة بكل راحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I update the email address on my account?",
+    "output": "You can easily update your contact details online. Log into the app, go to 'Profile Settings', and edit your email address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I just got married, how do I change my last name on the bill?",
+    "output": "Congratulations! Please upload a copy of your marriage certificate in the 'Document Center' on our website, and we will update your name within 24 hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How can I transfer the billing responsibility of my number to my employer?",
+    "output": "You can start a Transfer of Billing online. Enter your employer's email in the 'Transfer Liability' section, and they will receive a link to accept.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm being deployed with the military, can I pause my service?",
+    "output": "Thank you for your service. We can suspend your line for up to 39 months with no fees. Please provide your deployment orders to process this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm back from my trip, how do I reactivate my suspended line?",
+    "output": "Welcome back! Just log into your online portal, select the suspended line, and click 'Restore Service' to reconnect immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My wife and I have separate accounts, can we combine them?",
+    "output": "Yes, combining accounts can save you money. The account owner of the line being moved needs to authorize a 'Transfer of Billing' to your account number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to cancel my service entirely.",
+    "output": "I'm sorry to see you go. To close your account permanently, please verify your account PIN, and I will process the cancellation for the end of your billing cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I keep running out of data, how do I upgrade to the unlimited plan?",
+    "output": "Upgrading is simple. Open the carrier app, tap 'My Plan', select 'Change Plan', and choose the Unlimited tier. It will take effect immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm paying too much, how do I downgrade my plan?",
+    "output": "We can switch you to a lower-tier plan to save money. Go to 'Plan Options' in your account and select a cheaper data bucket for your next billing cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The account holder passed away, how do I manage the account?",
+    "output": "I am so sorry for your loss. Please send a copy of the death certificate to our bereavement team, and we can close the account or transfer it to your name.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my first bill so high?",
+    "output": "Your first bill includes prorated charges. You are paying for the partial month you just used, plus your first full month in advance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I can't pay my full bill this week, can I get an extension?",
+    "output": "We can set up a payment arrangement. Go to 'Billing' in the app and select 'Schedule a Payment' to choose a date up to 14 days past your due date.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I accidentally paid my bill twice, how do I get a refund?",
+    "output": "I see the overpayment. I can leave it as a credit for next month, or I can process a refund back to your card, which takes 3-5 business days.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How can I check my remaining account balance?",
+    "output": "You can check your balance anytime by dialing *BAL# (*225#) from your phone. We will text you the current amount due immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I pay my bill over the phone?",
+    "output": "Yes, our automated phone system is available 24/7. Just dial 611, say 'Pay my bill', and follow the prompts to enter your card details.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use a Visa gift card to pay my phone bill?",
+    "output": "Absolutely. You can process it online just like a standard credit card. Make sure the gift card balance covers the exact amount you are trying to pay.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I was charged a late fee but I paid on time. Can you waive it?",
+    "output": "I apologize for the error. I've reviewed your payment history, and I am issuing a credit for the late fee right now. It will reflect in 24 hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "There is a weird $9.99 subscription charge on my bill.",
+    "output": "That looks like a third-party premium SMS charge. I have refunded it for you, and I am placing a block on your line to prevent these in the future.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I get a payment receipt for my records?",
+    "output": "Log into your account, go to 'Payment History', and click the transaction date. You will see an option to download or email the official receipt.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My business is tax-exempt, how do I remove taxes from my bill?",
+    "output": "Please email your state tax exemption certificate to tax-exempt@telecom.com with your account number, and we will update your billing profile.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My mobile data is completely dead, even though I have bars.",
+    "output": "Let's try a network refresh. Turn on Airplane Mode for 10 seconds, then turn it off. If that fails, go to Settings and 'Reset Network Settings'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My internet is incredibly slow today.",
+    "output": "You have exceeded your high-speed data cap for the month, so your speeds are currently throttled. Your fast data will reset on your next billing cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I buy a data top-up so my phone is fast again?",
+    "output": "You can purchase a high-speed data pass. Text 'BOOST' to 5555 to buy an extra 5GB for $10, which will apply to your account instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My data works perfectly, but I can't make phone calls.",
+    "output": "This sounds like a Voice over LTE (VoLTE) issue. Go to Settings > Cellular > Voice & Data, and make sure VoLTE is toggled on.",
+    "lang": "en"
+  }
+]

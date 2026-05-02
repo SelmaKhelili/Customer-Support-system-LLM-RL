@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "الناس يستخدمون كلمتي 'مودم' و 'راوتر' كأنهما نفس الشيء. ما الفرق الأساسي بينهما؟",
+    "output": "إنهما جهازان مختلفان تماماً! الـ 'مودم' (Modem) هو المترجم؛ يأخذ الإشارة التناظرية أو الضوئية القادمة من شركة الاتصالات في الشارع ويحولها إلى لغة رقمية يفهمها الكمبيوتر. أما الـ 'راوتر' (Router) فهو الموزع؛ لا يمكنه جلب الإنترنت من الشارع، بل يأخذ الإنترنت الرقمي من المودم ويقوم بتوزيعه (لاسلكياً عبر الواي فاي، وسلكياً عبر المنافذ) على جميع الهواتف والحواسيب داخل منزلك. غالباً ما تدمج الشركات الجهازين في صندوق واحد لسهولة الاستخدام ويطلق عليه (Modem/Router Combo).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I found a 'Quantum-Resistant' toggle in my 2026 VPN settings. Should I turn it on?",
+    "output": "Yes. In 2026, hackers use a technique called 'Store Now, Decrypt Later.' They steal your encrypted data today to crack it in a few years with quantum computers. Turning on **Post-Quantum Cryptography (PQC)** uses math that even future quantum computers can't solve, ensuring your private logs stay private for decades.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر سرعة الرفع (Upload) في الياف البصرية 2026 مساوية لسرعة التحميل (Download)؟",
+    "output": "هذا بفضل ترقية الشبكة إلى تقنية **XGS-PON**. في السابق (GPON)، كانت السرعة غير متماثلة. أما في 2026، أصبحت الألياف 'متماثلة' (Symmetric) لتدعم العمل عن بعد، ورفع فيديوهات 8K، والنسخ الاحتياطي السحابي الفوري بنفس سرعة التحميل، مما يلغي أي 'عنق زجاجة' للمبدعين والمبرمجين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Border Router' dans ma maison connectée en 2026 ?",
+    "output": "En 2026, c'est l'appareil qui fait le pont entre votre Wi-Fi et votre réseau **Thread**. Contrairement aux anciens hubs, un Border Router (souvent intégré à votre Apple TV, HomePod ou routeur Wi-Fi 7) permet à vos objets connectés de parler directement à Internet sans passer par un serveur tiers, réduisant la latence à presque zéro.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Preamble Puncturing' and how does it help my Wi-Fi 7 performance?",
+    "output": "Imagine a 16-lane highway where a crash blocks two middle lanes. In older Wi-Fi, the whole highway would close. In 2026, Wi-Fi 7 uses **Preamble Puncturing** to 'drive around' the blocked part (interference) and keep the other 14 lanes open. This allows you to maintain high speeds even if a neighbor’s old router is interfering with part of your signal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أحمي خصوصيتي من ميزة 'Wi-Fi Sensing' في راوترات 2026؟",
+    "output": "تقنية **Wi-Fi Sensing** تحلل انعكاسات الإشارة لرصد الحركة (بدون كاميرات). لحماية خصوصيتك، تأكد من الدخول لإعدادات الراوتر وتفعيل 'تشفير بيانات الاستشعار' أو إطفاء الميزة تماماً إذا كنت لا تستخدمها للأتمتة المنزلية. تأكد أيضاً أن الراوتر يحصل على تحديثات الأمان لمنع المتسللين من 'رؤية' خريطة تحركاتك داخل البيت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon smartphone affiche '5G-SA' au lieu de '5G' tout court ?",
+    "output": "La **5G Standalone (SA)** est la 'vraie' 5G de 2026. Elle ne dépend plus des antennes 4G pour fonctionner. Cela réduit considérablement votre consommation de batterie, diminue le temps de réponse (latence) à moins de 10ms, et permet des fonctionnalités avancées comme le 'Network Slicing' pour garantir un débit stable même dans une foule.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My 2026 router has an 'AI-PoE' port. What makes it different from standard Power-over-Ethernet?",
+    "output": "AI-PoE uses machine learning to monitor the health of the connected device (like a 4K security camera). If the camera freezes or behaves strangely, the router recognizes the power pattern and automatically 'power cycles' (restarts) that specific port to fix it. It's self-healing hardware maintenance that saves you a manual reset.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'RedCap' ولماذا هو مهم لساعتي الذكية في 2026؟",
+    "output": "هو اختصار لـ **Reduced Capacity**. صُمم في 2026 للأجهزة التي لا تحتاج لسرعات البرق (مثل الساعات والحساسات). بدلاً من استنزاف البطارية للاتصال بـ 5G كاملة، يوفر RedCap سرعة 'كافية' (حوالي 50 ميجا) مع استهلاك طاقة ضئيل جداً، مما يجعل البطارية تدوم لأسابيع مع بقاء الجهاز متصلاً بالشبكة دائماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la différence entre le Wi-Fi 7 et le futur 6G ?",
+    "output": "Le Wi-Fi 7 est une technologie locale (courte portée) disponible en 2026 pour votre maison. La **6G** est une technologie cellulaire mondiale prévue pour 2030. En 2026, nous testons déjà les fréquences 'Terahertz' pour la 6G, qui permettront des débits 100 fois plus rapides que la 5G actuelle, mais le Wi-Fi 7 restera votre pilier domestique pendant encore 5 à 10 ans.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Passkey' and why is my router's admin page forcing me to use it?",
+    "output": "A **Passkey** is the 2026 replacement for passwords. It uses your phone's fingerprint or face scan to create a secure, unhackable link to the router. Unlike a password, a Passkey can't be stolen in a phishing attack because it only works with your physical device. It makes your router admin page immune to 99% of remote hacking attempts.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت تطبيقات الـ VPN في 2026 توصف بأنها 'AI-Optimized'؟",
+    "output": "لأنها لم تعد تختار السيرفر بناءً على المسافة فقط. الـ **AI-VPN** يحلل نوع بياناتك لحظياً؛ فإذا كنت تلعب، يختار مساراً بأقل بينغ (Ping)، وإذا كنت تشاهد بثاً مباشراً، يختار مساراً بأعلى عرض نطاق، مع تغيير المسار 'تلقائياً' ودون انقطاع إذا لاحظ أي تباطؤ في الطريق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un câble Ethernet Cat5e pour une connexion 10 Gbps ?",
+    "output": "Techniquement non. Le **Cat5e** est limité à 1 Gbps. Pour profiter des nouvelles offres Fibre 10 Gbps de 2026, vous devez utiliser au minimum un câble **Cat6A** (jusqu'à 100m) ou un **Cat7/Cat8**. Utiliser un vieux câble briderait votre connexion ultra-rapide à seulement 10% de sa puissance réelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Semantic Networking' and why is it faster for AI apps?",
+    "output": "Semantic networking sends the 'meaning' of the data rather than the 'bits.' In 2026, an AI assistant doesn't need a high-res image of a cat; the network sends a tiny semantic code 'CAT-MODEL-01', and your phone's local AI reconstructs it. This reduces bandwidth usage by 90% while making the response feel near-instant.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التوأم الرقمي' (Digital Twin) التي تستخدمها شركات الإنترنت الآن؟",
+    "output": "في 2026، تملك شركة الاتصالات نسخة افتراضية كاملة من شبكتها. عندما تشتكي من عطل، يقومون بتجربة 'الإصلاح' في **التوأم الرقمي** أولاً لمعرفة الحل الأسرع قبل إرسال الفني لمنزلك. هذا قلل وقت إصلاح الأعطال الكبرى من أيام إلى ساعات قليلة فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma voiture 2026 a-t-elle besoin d'une connexion 'V2X' ?",
+    "output": "Le **V2X (Vehicle-to-Everything)** permet à votre voiture de 'parler' aux feux rouges et aux autres véhicules. En 2026, cela permet d'éviter des accidents : votre voiture freine car elle a reçu un signal du véhicule 3 voitures devant vous qui a pilé, avant même que vous ne puissiez le voir. C'est une sécurité réseau en temps réel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MLO' (Multi-Link Operation) in Wi-Fi 7?",
+    "output": "MLO is the 'holy grail' of 2026 Wi-Fi. In the past, your phone picked ONE band (2.4, 5, or 6GHz). With **MLO**, your phone uses ALL of them simultaneously. It aggregates the speed of all three into one massive pipe. If one band gets interference, the others carry the load, meaning your connection never lags or drops.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تفعيل 'IPv6-Only' في منزلي في 2026؟",
+    "output": "نعم، معظم مزودي الخدمة في 2026 يدعمون ذلك. التحول لـ **IPv6-Only** يزيل تعقيدات الـ NAT القديمة ويجعل اتصالك بالأجهزة الذكية والألعاب أسرع وأكثر أماناً. المواقع القديمة التي لا تدعم IPv6 سيتم فتحها عبر تقنيات 'ترجمة' (مثل DNS64) يقوم بها الراوتر تلقائياً دون أن تلاحظ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Green Networking' sur mon nouveau routeur ?",
+    "output": "Le **Green Networking** est une fonction de 2026 qui ajuste la consommation électrique du routeur selon l'usage. Si aucun appareil n'est actif (la nuit par exemple), le routeur réduit la puissance de ses antennes et éteint ses ports inutilisés pour économiser de l'énergie, tout en se réveillant en quelques millisecondes dès que vous touchez votre téléphone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I see 'L4S' mentioned in my video call settings. What does it do?",
+    "output": "L4S stands for **Low Latency, Low Loss, Scalable throughput**. It’s a 2026 standard that eliminates 'queuing delay.' Instead of your video freezing for 2 seconds when the network gets busy, L4S tells the server to instantly adjust the flow, keeping the motion perfectly fluid with zero stuttering, even on weak signals.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني 'الوكيل الذكي' (AI Agent) إذناً للتحكم في المودم؟",
+    "output": "في 2026، تستخدم شركات الدعم الفني **وكلاء ذكاء اصطناعي** لديهم القدرة على فحص إعدادات المودم وإصلاح التعارضات برمجياً فوراً. بدلاً من انتظار فني بشري، يقوم 'الوكيل' بتغيير القنوات أو إعادة ضبط البروتوكولات في ثوانٍ لحل مشكلة البطء التي تعاني منها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I found a 'DPI' setting in my business router. Should I enable 'Deep Packet Inspection'?",
+    "output": "In 2026, **DPI** is essential for security but can be resource-heavy. It allows the router to look *inside* data packets (not just the headers) to find hidden malware or unauthorized AI data scraping. Enable it if you have a modern multi-core router; however, if you notice your internet speed dropping, you may need a dedicated hardware firewall to handle the processing load.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Net-Neutrality' وكيف تؤثر القوانين الجديدة في 2026 على باقتي؟",
+    "output": "حيادية الإنترنت تعني أن شركة الاتصالات يجب أن تعامل كل البيانات بالتساوي. في 2026، تسمح بعض القوانين بـ **'التجزئة الإيجابية' (Positive Slicing)**، حيث يمكنك شراء باقة تضمن سرعة أعلى لتطبيقات التعليم أو الطب عن بعد دون إبطاء المواقع الأخرى. تأكد من قراءة شروط العقد لتعرف ما إذا كانت شركتك تمنح أولوية لتطبيقات معينة على حساب غيرها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la différence entre le Wi-Fi 7 et le 'Wi-Fi HaLow' ?",
+    "output": "Le Wi-Fi 7 est conçu pour la vitesse pure (vidéo 8K, gaming). Le **Wi-Fi HaLow** (802.11ah) est l'opposé : il fonctionne sur des fréquences basses (sous 1 GHz) pour traverser des murs épais et couvrir des distances allant jusqu'à 1 km. En 2026, on l'utilise surtout pour les caméras de jardin ou les capteurs agricoles qui n'ont pas besoin de beaucoup de débit mais d'une portée énorme.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'BGP Hijacking' and how does my ISP protect me in 2026?",
+    "output": "BGP Hijacking is when a rogue network 'lies' to the internet, claiming it is the fastest route to a site like Google, effectively stealing your traffic. In 2026, most ISPs have implemented **RPKI (Resource Public Key Infrastructure)**. This uses digital signatures to verify that the network claiming to be Google actually *is* Google, preventing your data from being rerouted to malicious servers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينصح فني الإنترنت بوضع المودم في 'منتصف البيت' وليس قرب النافذة؟",
+    "output": "إشارات الواي فاي في 2026 (خاصة تردد 6GHz) تنتشر بشكل دائري وتتأثر بشدة بالعوائق. وضعه قرب النافذة يعني أن نصف قوة الإشارة تذهب للشارع سدى. وضعه في المنتصف يضمن وصول الإشارة لجميع الغرف بالتساوي، كما يقلل من احتمالية 'تسرب' الإشارة للجيران، مما يحسن الأمان وسرعة الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma Box 2026 me propose-t-elle de créer un 'VLAN' pour mes invités ?",
+    "output": "Un **VLAN (Réseau Local Virtuel)** sépare physiquement vos invités de vos fichiers personnels. En 2026, avec la montée des malwares mobiles, si un ami connecte un téléphone infecté à votre Wi-Fi 'Invité', le virus ne pourra pas 'voir' ou attaquer votre ordinateur de travail ou votre NAS personnel. C'est une barrière de sécurité indispensable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Carrier-Grade NAT' (CGNAT) and why is it making my gaming laggy?",
+    "output": "CGNAT is used by carriers to share one public IP address among hundreds of customers because IPv4 addresses are scarce. In 2026, this 'double layer' of routing can cause issues with open NAT types in games. The best fix is to call your ISP and ask for a **Public IPv6 address**, which bypasses the NAT entirely and gives you a direct, lag-free connection to game servers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Dark Fiber' وهل يمكنني استئجاره لمنزلي؟",
+    "output": "الـ **Dark Fiber** هي ألياف بصرية تم تمديدها تحت الأرض لكنها غير 'مضاءة' (غير مستخدمة). في 2026، لا يمكن للأفراد استئجارها عادةً؛ فهي مخصصة للشركات الكبرى ومراكز البيانات التي تريد بناء شبكتها الخاصة وتركيب معدات الليزر الخاصة بها للتحكم الكامل في السرعة والأمان دون الاعتماد على مزود خدمة وسيط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Atténuateur Optique' et pourquoi le technicien en a mis un sur ma prise ?",
+    "output": "Si le signal laser qui arrive chez vous est trop puissant, il peut 'éblouir' et endommager le récepteur de votre Box. L'**atténuateur** agit comme des lunettes de soleil pour votre fibre : il réduit l'intensité du signal à un niveau parfait pour garantir une connexion stable sans erreurs de données. Ne le retirez surtout pas !",
+    "lang": "fr"
+  }
+]

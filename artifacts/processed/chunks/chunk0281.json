@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use 'Port 9000' for my self-hosted cloud? Is it restricted?",
+    "output": "Port 9000 is generally open and unrestricted. It's often used for web dashboards or development servers. Just make sure your local computer's firewall is also configured to allow traffic on that port.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع شحن رصيدي باستخدام 'بطاقة الذهبية' في تطبيقكم؟",
+    "output": "تأكد من تفعيل خدمة 'الدفع الإلكتروني' في بطاقتك. إذا كانت العملية تفشل في النهاية، فقد يكون هناك ضغط على سيرفرات 'بريد الجزائر'. جرب المحاولة مرة أخرى في وقت لاحق أو عبر الموقع الرسمي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je installer une antenne 4G extérieure sur mon modem ?",
+    "output": "Oui, si votre modem possède des connecteurs SMA à l'arrière. Une antenne extérieure peut considérablement améliorer la stabilité et la vitesse du signal, surtout si vous habitez dans une zone où les murs sont très épais.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'DNS Failure' on a Smart TV?",
+    "output": "Go to Network Settings on your TV, change the DNS from 'Automatic' to 'Manual', and enter 8.8.8.8 (Google) or 1.1.1.1 (Cloudflare). Smart TVs often have weak built-in DNS resolvers that benefit from these faster public ones.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية 'نقل' ملكية الخط لشخص آخر.",
+    "output": "يجب حضور الطرفين (المالك الحالي والمالك الجديد) للوكالة التجارية مع بطاقات الهوية الأصلية. يتم التوقيع على عقد 'تنازل'، وتنتقل ملكية الخط والالتزامات المالية للمالك الجديد فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est victime d'une attaque DDoS ?",
+    "output": "Si le voyant 'Internet' clignote frénétiquement alors qu'aucun de vos appareils n'est utilisé et que votre connexion est totalement bloquée, c'est possible. Éteignez votre modem pendant 10 minutes pour essayer d'obtenir une nouvelle adresse IP.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 1723' for PPTP VPN? Is it supported?",
+    "output": "Port 1723 is open for PPTP, but we strongly advise against it. PPTP is obsolete and has many security vulnerabilities. Use L2TP/IPsec (Ports 500/4500) or WireGuard (Port 51820) for much better protection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتم فصل الإنترنت عني في الساعة 12 ليلاً بالضبط؟",
+    "output": "تحقق من إعدادات 'التحكم الأبوي' أو 'جدولة الواي فاي' في المودم. قد يكون هناك ضبط مسبق يقوم بإيقاف الخدمة في وقت معين. إذا لم يكن كذلك، فقد يكون اشتراكك قد انتهى في هذا التوقيت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Switch' Ethernet pour connecter plusieurs PC ?",
+    "output": "Oui, un switch est le moyen le plus simple d'étendre vos ports filaires. Branchez un port du modem au switch, et vous pourrez alors connecter jusqu'à 4, 8 ou 16 autres appareils par câble sans aucune configuration requise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Mobile Data not working' after an Android update?",
+    "output": "First, try 'Reset Network Settings' in your phone's General Management menu. This will refresh your APN and cellular profiles. If that doesn't work, manually check if the APN 'internet.telecom.dz' is still selected.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة إنترنت' لشخص آخر كهدية.",
+    "output": "يمكنك ذلك عبر تطبيقنا: اختر 'شراء باقة'، ثم فعل خيار 'رقم آخر'. أدخل رقم هاتف الشخص وسوف يتم خصم قيمة الباقة من رصيدك وتفعيلها له فوراً مع وصول رسالة تأكيد له.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise mon Wi-Fi sans mon autorisation ?",
+    "output": "Connectez-vous à l'interface de votre modem (192.168.1.1) et cherchez la liste des 'Clients DHCP' ou 'Appareils connectés'. Si vous voyez un nom d'appareil que vous ne reconnaissez pas, changez immédiatement votre mot de passe Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 51820' for WireGuard? Is it faster than OpenVPN?",
+    "output": "Yes, Port 51820 is standard for WireGuard, and it is generally much faster and more efficient than OpenVPN, especially on mobile devices or lower-powered routers. It uses modern cryptography for top-tier security.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع إجراء مكالمات فيديو في 'واتساب' عبر بيانات المحمول؟",
+    "output": "تأكد من منح 'صلاحية الكاميرا والميكروفون' لتطبيق واتساب في إعدادات الهاتف. أيضاً، إذا كانت باقتك منتهية وتستخدم 'السرعة المخفضة'، فلن تكون كافية لإجراء مكالمات الفيديو بوضوح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un téléphone IP (VoIP) sur ma ligne fixe ADSL ?",
+    "output": "Nos lignes résidentielles sont optimisées pour les téléphones analogiques branchés sur le modem. Pour utiliser un téléphone IP 'natif' (RJ45), vous devrez configurer les identifiants SIP manuellement, ce qui est réservé aux offres professionnelles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam Download' being very slow despite fast fiber?",
+    "output": "In Steam Settings > Downloads, try changing the 'Download Region' to a different city or country nearby. Sometimes local servers are congested. Also, ensure 'Limit bandwidth' is turned OFF in the same menu.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على 'مودم' بديل في حال تعطل القديم.",
+    "output": "إذا كان المودم تحت الضمان (عام واحد عادةً)، يمكنك استبداله مجاناً من الوكالة التجارية. إذا انتهى الضمان، يمكنك شراء مودم جديد من الوكالة أو من أي محل معتمد، وسنساعدك في برمجته.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma prise murale est 'RJ11' ou 'RJ45' ?",
+    "output": "La prise RJ11 est petite (4 ou 6 fils) et sert pour le téléphone/ADSL. La prise RJ45 est plus large (8 fils) et sert pour le réseau local ou la fibre. Le câble du modem ADSL ne rentrera pas correctement dans une prise RJ45 sans adaptateur.",
+    "fr": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 32400' for my Plex Media Server?",
+    "output": "Yes, Port 32400 is the default for Plex. You need to forward this port in your router to your PC's internal IP to access your movies and music while you are away from home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي تنبيه 'قد يكون الموقع غير آمن' عند تصفح بعض المواقع؟",
+    "output": "هذا يعني أن الموقع لا يستخدم شهادة أمان (SSL/HTTPS) أو أن شهادته منتهية. ننصح بعدم إدخال أي بيانات شخصية أو أرقام بطاقات بنكية في المواقع التي تظهر هذا التنبيه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer la langue des SMS de notification (Solde, Info) ?",
+    "output": "Oui, vous pouvez choisir entre l'Arabe et le Français en appelant le service client au 100 ou via les paramètres de votre compte sur notre application mobile officielle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi signal strong but no internet' on an Android Tablet?",
+    "output": "Check if your 'Date and Time' are correct. If the tablet's time is wrong, it can't establish secure connections, making it look like the internet is down. Set time to 'Automatic' to fix this immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الإنترنت' في شريحة ثانية (Multi-SIM).",
+    "output": "خدمة Multi-SIM تسمح لك بمشاركة باقة الإنترنت على هاتفين أو هاتف وجهاز لوحي. يمكنك طلب تفعيلها من الوكالة التجارية مقابل رسوم رمزية؛ ستحصل على شريحة إضافية تعمل بنفس باقة بياناتك الأساسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble Ethernet est défectueux ?",
+    "output": "Si votre PC affiche 'Câble réseau non branché' par intermittence, ou si votre vitesse est bloquée à 100 Mbps alors que vous avez la fibre, le câble est probablement endommagé. Testez avec un autre câble court pour confirmer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 1701' for L2TP VPN? My router settings are confusing.",
+    "output": "Port 1701 (UDP) is for L2TP, but it usually works alongside Ports 500 and 4500 for IPsec encryption. In your router, look for 'VPN Passthrough' and make sure 'IPsec' and 'L2TP' are enabled first.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصلني رسائل تفعيل 'تلغرام' أو 'واتساب' على شريحتي؟",
+    "output": "تأكد من عدم وجود حظر على 'الأرقام القصيرة' في هاتفك. أيضاً، إذا كنت قد نقلت رقمك مؤخراً من مشغل آخر، قد يستغرق الأمر 48 ساعة حتى تعمل رسائل التأكيد الدولية بشكل صحيح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Répéteur Wi-Fi' avec une box fibre ?",
+    "output": "Oui, mais pour une box fibre, nous recommandons plutôt un système 'Wi-Fi Mesh'. Les répéteurs classiques divisent souvent le débit par deux, ce qui gâche la vitesse de votre fibre. Le Mesh maintient une vitesse élevée partout.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'IPv6: No Network Access' while IPv4 works fine?",
+    "output": "This is normal if your specific area or plan hasn't been migrated to IPv6 yet. As long as IPv4 is working, you will have full internet access. You can disable IPv6 in your PC's network adapter settings to stop the error message.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة إنترنت' لمدة سنة كاملة.",
+    "output": "نوفر باقات سنوية توفيرية تمنحك حجماً كبيراً من البيانات صالحاً لمدة 12 شهراً. يمكنك تفعيلها عبر الوكالة التجارية أو عبر تطبيقنا في قسم 'العروض الطويلة'. هي الخيار الأفضل لتجنب الشحن الشهري.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est 'Grid-locked' (bloqué sur un opérateur) ?",
+    "output": "Si vous insérez une carte SIM d'un autre opérateur et que le modem affiche 'SIM invalide' ou demande un 'Code de déverrouillage', il est bloqué. Nos modems vendus avec pack sont généralement bloqués pendant la durée de l'engagement.",
+    "lang": "fr"
+  }
+]

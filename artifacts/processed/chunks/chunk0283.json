@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا يتم استهلاك 'رصيد المكالمات' عند تصفح فيسبوك رغم وجود باقة إنترنت؟",
+    "output": "تأكد من أنك لا تستخدم تطبيق 'فيسبوك لايت' في وضع 'Free Mode'. أحياناً، إذا انتهت باقة الإنترنت، يبدأ الهاتف بسحب الرصيد الأساسي (Credit) لتغطية الاستهلاك. تأكد دائماً من وجود باقة نشطة عبر طلب *100#.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma prise murale est une prise 'Maître' ou une extension ?",
+    "output": "La prise maître est généralement celle qui se trouve le plus près de la porte d'entrée. Si vous branchez votre modem sur une extension (dans une chambre au fond), vous perdrez du débit à cause de la longueur du câblage interne. Utilisez toujours la prise principale pour de meilleures performances.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 32400' for Plex Media Server? My router says it's blocked.",
+    "output": "We don't block Port 32400. If your router says so, it's likely its internal firewall. You need to create a 'Port Forwarding' rule pointing Port 32400 to your computer's local IP. Once done, you'll be able to stream your movies from anywhere.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني الحصول على 'عنوان IP ثابت' (Static IP) لخط الإنترنت المنزلي؟",
+    "output": "الـ Static IP متاح رسمياً لعروض المؤسسات (Professional) فقط. بالنسبة للاشتراكات المنزلية، الـ IP متغير (Dynamic). يمكنك استخدام خدمات مثل 'No-IP' أو 'DynDNS' للحصول على اسم ثابت لجهازك حتى لو تغير الـ IP.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux payer ma facture via un terminal 'Easy' dans une supérette ?",
+    "output": "Oui, c'est tout à fait possible. Donnez simplement votre numéro de téléphone fixe ou votre identifiant client au commerçant. Le paiement est instantané et vous recevrez un ticket de confirmation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Mobile Data' not working after an iOS 17 update?",
+    "output": "Go to Settings > General > Transfer or Reset iPhone > Reset > Reset Network Settings. This is a common fix for post-update glitches as it clears outdated carrier profiles and forces a fresh connection to our towers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'حماية الأطفال' في المودم مباشرة.",
+    "output": "في إعدادات المودم (Parental Control)، يمكنك إضافة عناوين الـ MAC لأجهزة أطفالك وتحديد أوقات معينة لإطفاء الإنترنت عنها تلقائياً، أو حجب مواقع معينة بكلمات دلالية. إنها طريقة رائعة للنوم الهادئ!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble RJ11 de 15 mètres pour mon ADSL ?",
+    "output": "C'est possible, mais plus le câble RJ11 est long, plus le risque d'interférences et de perte de synchro est élevé. Si vous devez éloigner le modem, il vaut mieux utiliser un long câble Ethernet (RJ45) qui est blindé et sans perte de débit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 8008' for my Chromecast? It seems to be failing.",
+    "output": "Port 8008 is used for local communication. If it's failing, ensure 'AP Isolation' is turned OFF in your router's Wi-Fi settings. AP Isolation prevents devices from talking to each other, which is exactly how Chromecasts work.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الإنترنت' في هاتف آيفون 15 الجديد الخاص بي؟",
+    "output": "تحتاج لتفعيل 'البيانات الخلوية' والتأكد من إعدادات الـ APN. اذهب إلى الإعدادات > خلوي > شبكة البيانات الخلوية، واكتب 'internet' في خانة الـ APN. أحياناً يحتاج الهاتف لإعادة تشغيل بسيطة بعد وضع الشريحة لأول مرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est victime de 'Crosstalk' ?",
+    "output": "Si votre débit chute dès que votre voisin utilise son internet ou que vous entendez des bruits sur votre ligne fixe, c'est du crosstalk. C'est un problème de câblage physique dans le quartier. Signalez-le au 100 pour qu'un technicien vérifie l'isolation des paires de cuivre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Limited Connectivity' on my Smart TV?",
+    "output": "First, check the Date/Time settings on your TV; if they are wrong, the internet won't work. If that's okay, try changing the DNS to 8.8.8.8. Smart TVs often have basic network chips that struggle with automatic DNS assignments.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية 'حجز' اسم شبكة واي فاي للضيوف فقط.",
+    "output": "معظم مودماتنا تدعم ميزة 'Guest Network'. يمكنك تفعيلها من الإعدادات لإنشاء شبكة ثانية بكلمة سر مختلفة. الضيوف سيستمتعون بالإنترنت لكنهم لن يستطيعوا الوصول لملفاتك الخاصة أو أجهزتك الشخصية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je installer une antenne 4G MIMO sur mon toit ?",
+    "output": "Oui, si votre modem possède des ports SMA à l'arrière. Une antenne MIMO 2x2 ou 4x4 peut grandement améliorer le signal et la vitesse si vous êtes loin de l'antenne-relais. Attention à bien orienter l'antenne vers notre pylône le plus proche.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 22' for SSH? Is it safe?",
+    "output": "It's open, but exposing Port 22 to the whole internet is like leaving your front door unlocked. Use a non-standard port (like 4422) and forward it to 22, or better yet, use 'Key-based authentication' instead of passwords to keep the hackers at bay.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي إشارة '4G+' أحياناً و '4G' أحياناً أخرى؟",
+    "output": "الـ 4G+ تعني أن هاتفك يدمج ترددين أو أكثر في نفس الوقت لزيادة السرعة (Carrier Aggregation). هذا يعتمد على قوة الإشارة ومدى دعم البرج القريب منك لهذه التقنية. هي ميزة ممتازة لتحميل أسرع!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est 'Full-Stack IPv6' ?",
+    "output": "Visitez le site 'test-ipv6.com'. Si vous obtenez 10/10, votre réseau est prêt pour le futur. Si non, vérifiez que l'option IPv6 est activée dans les paramètres WAN de votre modem. La plupart de nos nouveaux équipements sont compatibles par défaut.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'DNS_PROBE_FINISHED_NXDOMAIN' on Chrome?",
+    "output": "This means the website address you typed doesn't exist or your DNS is failing. Try flushing your DNS cache: open Command Prompt and type 'ipconfig /flushdns'. If that doesn't work, manually set your DNS to Google's 8.8.8.8.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية 'إلغاء' باقة الإنترنت تماماً واسترجاع المبلغ.",
+    "output": "وفقاً للشروط، لا يمكن إلغاء الباقة واسترجاع المبلغ بمجرد تفعيلها. يمكنك استخدام حجم البيانات المتبقي حتى نهاية مدة الصلاحية، ولن يتم تجديد الباقة تلقائياً إذا لم يكن لديك رصيد كافٍ في الشهر القادم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Powerline' (CPL) pour connecter mon bureau ?",
+    "output": "Oui, le CPL est une excellente alternative quand le Wi-Fi ne passe pas les murs. Branchez un boîtier près du modem et l'autre dans votre bureau. Notez que la qualité dépend de votre installation électrique; évitez les multiprises pour un débit maximal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 53' for my own DNS server at home?",
+    "output": "Yes, Port 53 is open. However, make sure your server is not an 'Open Resolver' (it should only answer requests from your devices). Otherwise, it could be used in DDoS attacks, which might lead to your connection being suspended for security.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصلني رسائل الـ OTP من البنك على شريحتي؟",
+    "output": "تأكد من أنك لم تقم بحظر الأرقام القصيرة في إعدادات الرسائل. أيضاً، إذا كنت قد قمت بـ 'تحويل الرقم' مؤخراً، قد يستغرق الأمر 48 ساعة حتى تتعرف الأنظمة البنكية الدولية على المسار الجديد لرسائلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM est trop vieille ?",
+    "output": "Si votre puce affiche '2G' ou '3G' uniquement, ou si elle a plus de 5 ans, elle peut limiter vos performances. Les nouvelles cartes 'USIM' sont optimisées pour la 4G/5G. Vous pouvez l'échanger gratuitement dans n'importe quelle agence commerciale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam Download' being very slow despite 100Mbps fiber?",
+    "output": "In Steam Settings > Downloads, make sure the 'Download Region' is set to a nearby server (like France or Italy). Also, check if 'Limit bandwidth' is checked by mistake. Fiber is fast, but Steam needs to know it's allowed to use all of it!",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'رصيد الطوارئ' (SOS) عندما ينتهي رصيدي.",
+    "output": "بسيطة! اطلب الكود *100# واذهب لخدمة 'رصيد احتياطي'. سنقرضك مبلغاً صغيراً لتجري مكالماتك الضرورية، وسيتم خصمه تلقائياً عند أول عملية شحن تقوم بها لاحقاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser mon modem 4G à l'étranger ?",
+    "output": "Le modem fonctionnera physiquement, mais les tarifs de 'Roaming' (itinérance) sont très chers. Nous vous conseillons d'acheter une carte SIM locale dans le pays où vous voyagez et de l'insérer dans votre modem s'il est débloqué.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 51820' for WireGuard VPN? Is it restricted?",
+    "output": "Port 51820 (UDP) is fully open. WireGuard is actually the fastest and most modern VPN protocol we support. It's much lighter than OpenVPN and works perfectly on our fiber and 4G networks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة الإنترنت في الليل بين الساعة 8 و 11 مساءً؟",
+    "output": "هذا هو 'وقت الذروة'. الجميع يعود للمنزل ويبدأ بمشاهدة نتفليكس أو يوتيوب. هذا الضغط على الشبكة قد يسبب بطئاً طفيفاً. إذا كنت تستخدم الواي فاي، جرب التبديل لتردد 5 جيجا لتقليل التداخل مع الجيران.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box fibre est en train de faire une mise à jour ?",
+    "output": "Si le voyant 'Power' ou 'Internet' clignote de façon inhabituelle et que vous n'avez plus de connexion, ne débranchez rien ! Une mise à jour prend généralement 2 à 5 minutes. La box redémarrera toute seule une fois terminée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Authentication Error' on Wi-Fi even with the right password?",
+    "output": "This often happens on Android. Go to Wi-Fi settings, 'Forget' the network, and try connecting again. If it persists, check if your router's security is set to 'WPA3'; some older phones can't handle it and need you to switch back to 'WPA2-AES'.",
+    "lang": "en"
+  }
+]

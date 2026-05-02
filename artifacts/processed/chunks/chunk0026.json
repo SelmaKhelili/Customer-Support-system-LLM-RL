@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ما هو الفرق بين 'الألياف النشطة' (Active Optical Network) و 'الألياف الخاملة' (GPON)؟",
+    "output": "في الشبكة **الخاملة (GPON)**، يتم تقسيم إشارة الليزر من كابل واحد لخدمة 32 أو 64 جاراً، مما قد يسبب تباطؤاً وقت الذروة. أما في الشبكة **النشطة (AON)**، فلكل منزل كابل مخصص ومباشر من السنترال لا يتأثر بأي جار. في 2026، أصبحت شبكات AON هي المفضلة للمحترفين واللاعبين لأنها تضمن سرعة ثابتة 100% طوال الوقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon nouveau routeur 2026 possède-t-il une prise 'SFP28' ?",
+    "output": "La prise **SFP28** est l'évolution du SFP+. Elle permet de gérer des débits allant jusqu'à **25 Gbps**. En 2026, c'est indispensable si vous avez une offre fibre ultra-premium ou si vous voulez relier votre routeur à un serveur de stockage (NAS) professionnel pour transférer des vidéos 8K ou des bases de données massives en quelques secondes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' and why is it worse than high latency for my 2026 VR headset?",
+    "output": "Latency is the delay (the 'lag'), but **Jitter** is the *variation* in that delay. If your ping jumps from 10ms to 50ms and back to 10ms, your VR headset can't predict where your head is moving, causing 'motion sickness' and stuttering. In 2026, Wi-Fi 7's **MLO** feature virtually eliminates jitter by sending data over multiple bands at once to ensure a perfectly steady flow.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني استخدام 'الإنترنت الفضائي' كمقوي لشبكة الـ 5G في المناطق النائية؟",
+    "output": "في 2026، هناك أجهزة تسمى **'Multi-WAN Bonding Routers'**. يمكنك توصيل مودم Starlink ومودم 5G في نفس الجهاز. يقوم الراوتر بدمج السرعتين معاً؛ فإذا ضعفت إشارة الـ 5G بسبب الغيوم، يقوم الفضاء بتغطية النقص، والعكس صحيح. هذا يضمن لك إنترنت بسرعة تزيد عن 500 ميجا في أماكن لم يكن يصلها حتى خط هاتف نحاسي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Zero-Touch Provisioning' (ZTP) pour ma nouvelle ligne internet ?",
+    "output": "C'est la fin de la configuration manuelle en 2026. Avec le **ZTP**, dès que vous branchez votre Box au réseau, elle s'auto-identifie auprès de l'opérateur via un certificat cryptographique unique. Elle télécharge alors tous vos paramètres (Wi-Fi, mots de passe, services TV) en 30 secondes. Vous n'avez plus besoin d'entrer d'identifiants de connexion fastidieux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Network Forensics' and why is my 2026 antivirus asking to monitor my router?",
+    "output": "Modern antivirus in 2026 uses **Network Forensics** to look for 'lateral movement.' If a smart lightbulb in your kitchen gets hacked, the antivirus detects it trying to 'talk' to your laptop to steal files. By monitoring the router's traffic patterns, it can quarantine the infected lightbulb before the hacker can move deeper into your personal network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يصر مزود الخدمة على تركيب 'نقطة انتهاء بصرية' (ONT) منفصلة عن الراوتر؟",
+    "output": "جهاز الـ **ONT** هو المترجم الذي يحول ضوء الألياف إلى إشارات كهربائية. فصله عن الراوتر في 2026 يمنحك مرونة أكبر؛ حيث يمكنك ترقية الراوتر الخاص بك لتقنيات أحدث (مثل Wi-Fi 8 مستقبلاً) دون الحاجة لتغيير توصيلات الألياف البصرية الحساسة، كما أنه يسهل عملية استكشاف الأعطال عن بُعد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma Box affiche-t-elle 'WPA3-Enterprise' et dois-je l'utiliser ?",
+    "output": "Le **WPA3-Enterprise** est la version la plus musclée du cryptage Wi-Fi en 2026. Contrairement au WPA3-Personal qui utilise un mot de passe unique, la version Enterprise peut utiliser des certificats numériques pour chaque appareil. C'est l'idéal si vous avez un bureau à domicile avec des données sensibles, car cela rend le piratage par 'force brute' mathématiquement impossible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'FQ_CoDel' and how does it stop my family from lagging my games?",
+    "output": "FQ_CoDel is a 'Smart Queue' algorithm used in 2026 routers to fight **Bufferbloat**. When someone starts a big download, it usually fills up the router's memory 'bucket,' making your tiny gaming packets wait in line. FQ_CoDel creates multiple small 'buckets' so your gaming data can skip the line and get out instantly, regardless of how much Netflix the rest of the house is watching.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التوجيه القائم على التطبيق' (Application-Aware Routing) في راوتر 2026؟",
+    "output": "هذه الميزة تسمح للراوتر بالتعرف على 'نوع' البيانات؛ فهو يعلم أن بيانات 'تداول الأسهم' أهم من 'تحديثات ويندوز'. في 2026، يقوم الراوتر بتوجيه تطبيقات التداول عبر أسرع مسار (أقل بينغ)، بينما يترك التحديثات الكبيرة تمر عبر مسارات أبطأ وأكثر استقراراً، مما يضمن أداءً مثالياً للتطبيقات الحساسة للوقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Twin-Ax Cable' (DAC) pour mon réseau local ?",
+    "output": "Un câble **DAC (Direct Attach Copper)** est un câble court avec des modules SFP déjà intégrés aux extrémités. En 2026, c'est la solution la moins chère et la plus rapide pour relier votre Box à un switch 10 Gbps situé dans le même meuble. C'est beaucoup plus stable que le RJ45 et ça ne consomme presque aucune énergie, tout en éliminant toute latence de conversion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a VLAN and why do some tech enthusiasts use it at home?",
+    "output": "A Virtual Local Area Network (VLAN) splits a single physical network switch into multiple isolated logical networks. Enthusiasts use it to separate their secure devices (PCs, phones) from vulnerable IoT devices (smart cameras, cheap light bulbs). If a smart bulb gets hacked, the attacker is trapped in the IoT VLAN and cannot reach or compromise the main computers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يوجد تأخير في الصوت عند استخدام سماعة البلوتوث في ألعاب الرماية التنافسية؟",
+    "output": "البلوتوث يتطلب وقتاً لضغط الصوت في الهاتف وإرساله ثم فك ضغطه في السماعة، مما يسبب تأخيراً (Latency) يبلغ حوالي 150-200 مللي ثانية. في ألعاب الرماية حيث يكون لكل جزء من الثانية أهمية، هذا التأخير يجعلك تسمع صوت الطلقات أو خطوات الأعداء بعد حدوثها الفعلي. للألعاب التنافسية، استخدم دائماً سماعات سلكية أو سماعات لاسلكية تعتمد على تقنية تردد 2.4GHz عبر دونجل (Dongle) خاص لضمان استجابة فورية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre un Switch et un Hub réseau ?",
+    "output": "Un Hub est un équipement obsolète et 'stupide' : il reçoit des données sur un port et les crie (diffuse) sur tous les autres ports en même temps, ce qui crée des collisions et ralentit tout le réseau. Un Switch (commutateur) est intelligent : il mémorise les adresses MAC des appareils connectés et envoie les données uniquement au port de destination spécifique. N'achetez jamais de Hub, optez toujours pour un Switch.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My ping is low, but my online game still feels laggy and characters teleport. What is happening?",
+    "output": "You are likely experiencing 'Jitter' or 'Packet Loss'. Ping is just the average response time. Jitter measures how much that ping fluctuates. If your ping jumps rapidly from 20ms to 150ms and back, the server struggles to predict your movement, causing teleportation. Packet Loss means chunks of your data are never arriving at all, forcing the system to resend them and causing massive stuttering.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل صحيح أن وضع الراوتر بجوار المرايا الكبيرة يضعف إشارة الواي فاي؟",
+    "output": "نعم، صحيح تماماً! المرايا ليست مجرد زجاج، بل تحتوي على طبقة معدنية رقيقة جداً (غالباً من الفضة أو الألمنيوم) في الخلف لتعكس الضوء وتكون الصورة. هذه الطبقة المعدنية تعكس وتشتت موجات الواي فاي الراديوية بنفس الطريقة، مما يخلق 'نقاطاً ميتة' (Dead Zones) في الغرف التي تقع خلف المرآة مباشرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon réseau Wi-Fi est en WPA2. Dois-je passer au WPA3 dans les paramètres ?",
+    "output": "Oui, si vos appareils sont compatibles ! Le WPA3 offre une sécurité nettement supérieure. Il protège contre les attaques par force brute (où un pirate essaie des millions de mots de passe) grâce à un nouveau système d'authentification appelé SAE. De plus, il chiffre les données même sur les réseaux publics. Si votre routeur le propose, activez le mode 'WPA2/WPA3 Transition' pour garder la compatibilité avec vos anciens appareils.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is there a maximum length for an Ethernet cable before my internet slows down?",
+    "output": "Yes, the standard maximum run for Cat5e and Cat6 twisted-pair Ethernet cables is 100 meters (about 328 feet). Within that distance, you will get the full gigabit speed with zero signal degradation. If you run a continuous cable longer than 100 meters, the electrical signal becomes too weak, resulting in packet loss, constant disconnections, and massive speed drops.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الإنترنت يصبح بطيئاً جداً كل يوم من الساعة 8 مساءً حتى منتصف الليل، لماذا؟",
+    "output": "هذه الظاهرة تُعرف باسم 'أوقات الذروة' (Peak Hours). في هذا الوقت، يعود معظم الناس من أعمالهم ويبدأون في مشاهدة الفيديوهات أو اللعب. إذا كنت تستخدم إنترنت يعتمد على الكابلات النحاسية القديمة أو شبكات الجيل الرابع/الخامس (4G/5G)، فأنت تتشارك السعة الإجمالية للبرج أو الكابينة مع جيرانك. عندما يزيد الضغط بشكل هائل، تقل السرعة المخصصة لكل مستخدم. الألياف البصرية (الفايبر) هي الأقل تأثراً بهذه المشكلة لاحتوائها على سعات ضخمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi certains VPN sont-ils gratuits alors que d'autres coûtent cher ?",
+    "output": "L'entretien des serveurs VPN coûte énormément d'argent. Si un VPN est gratuit, c'est que VOUS êtes le produit. Beaucoup de VPN gratuits collectent discrètement vos données de navigation pour les revendre à des annonceurs, injectent des publicités, ou pire, utilisent votre bande passante dans le cadre d'un réseau botnet. Les VPN payants fiables facturent un abonnement pour garantir votre confidentialité et financer leur infrastructure de manière éthique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the Tor browser, and is it basically just a free VPN?",
+    "output": "Tor is not a VPN. While a VPN routes your traffic through a single encrypted server owned by a company, Tor bounces your traffic through at least three random, decentralized nodes run by volunteers globally. This makes Tor incredibly anonymous, virtually untraceable, and allows access to the 'Dark Web'. However, because of the multiple hops, Tor is extremely slow and completely unsuitable for streaming or gaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو هجوم (Phishing) أو التصيد الاحتيالي، وكيف أحمي نفسي منه؟",
+    "output": "التصيد الاحتيالي هو أن يرسل لك المخترق بريداً إلكترونياً أو رسالة تبدو وكأنها من بنكك أو شركة معروفة مثل جوجل، تطلب منك النقر على رابط لتحديث بياناتك أو تجنب إغلاق حسابك. الرابط يأخذك لموقع مزيف يشبه الحقيقي تماماً، وعند إدخال كلمة مرورك، تُرسل مباشرة للمخترق. لحماية نفسك، لا تنقر أبداً على الروابط في الرسائل المزعجة، وتأكد دائماً من صحة عنوان الموقع (URL) في الأعلى قبل إدخال أي بيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon ordinateur me demande de faire une mise à jour du 'Firmware' de mon routeur. Est-ce risqué ?",
+    "output": "C'est très important de la faire, mais il faut être prudent. Les mises à jour de firmware (logiciel interne) corrigent des failles de sécurité critiques et améliorent les performances. Cependant, si le routeur perd l'alimentation électrique (coupure de courant) pendant l'installation, sa mémoire peut être corrompue et il peut devenir inutilisable (brické). Ne l'éteignez surtout pas pendant le processus et utilisez de préférence une connexion filaire pour lancer la mise à jour.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can a bad or old HDMI cable cause input lag in gaming?",
+    "output": "A standard digital HDMI cable either works perfectly or it doesn't. If the picture displays without flickering or 'snow', the cable itself isn't adding latency. However, if you try to play in 4K at 120Hz, an older HDMI 1.4 cable lacks the bandwidth, forcing the system or TV to drop the refresh rate down to 60Hz. A lower refresh rate mathematically increases the time between frames, which makes the game feel heavier and creates input lag.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر كثرة التبويبات (Tabs) المفتوحة في المتصفح على سرعة الإنترنت؟",
+    "output": "لا يؤثر على 'سرعة اتصالك بالإنترنت' القادمة من الراوتر، لكنه يؤثر بشدة على 'أداء حاسوبك'. كل تبويب مفتوح يستهلك جزءاً من الذاكرة العشوائية (RAM) وقدرة المعالج. عندما تمتلئ الذاكرة، يصبح المتصفح بطيئاً جداً في معالجة وعرض صفحات الويب الجديدة، مما يجعلك تظن خطأً أن الإنترنت هو البطيء، بينما المشكلة الحقيقية هي اختناق موارد جهازك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Packet Loss' et comment puis-je le tester ?",
+    "output": "Le Packet Loss (perte de paquets) survient lorsque des morceaux de données que vous envoyez ou recevez n'atteignent jamais leur destination. Cela provoque des téléportations dans les jeux ou des voix robotiques sur Discord. Pour tester, ouvrez l'invite de commande Windows (cmd) et tapez 'ping google.com -n 50'. Cela enverra 50 requêtes. À la fin, regardez le résumé : si vous avez autre chose que 0% de perte, vous avez un problème d'instabilité sur votre ligne ou votre Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do I get a warning that 'Your connection is not private' when visiting a website?",
+    "output": "Your web browser is warning you that the website's SSL/TLS security certificate is invalid, expired, or missing. This means the connection between your computer and the site is not securely encrypted (it's using HTTP instead of HTTPS). Anyone on the same network could potentially intercept and read the data you send to that site, like passwords or credit card numbers. It is highly recommended to leave the site immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "جهازي اللوحي متصل بشبكة الواي فاي بقوة إشارة كاملة، لكن التطبيقات لا تُحمل شيئاً وتظهر بلا إنترنت.",
+    "output": "الإشارة القوية (علامة الواي فاي الممتلئة) تعني فقط أن جهازك اللوحي والراوتر يتواصلان بشكل ممتاز لاسلكياً. لكن هذا لا يضمن أن الراوتر نفسه متصل بالإنترنت الخارجي بنجاح! المشكلة تكمن في المسافة بين الراوتر وشركة الاتصالات. تأكد من أن كابل الإنترنت الرئيسي أو كابل الفايبر موصول بالراوتر جيداً، وتفقد ضوء (Internet) أو (WAN) في الراوتر؛ إذا كان أحمر أو مطفأً، قم بإعادة تشغيل الراوتر أو اتصل بمزود الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la fonction d'un Pare-feu (Firewall) matériel dans mon routeur par rapport à l'antivirus de mon PC ?",
+    "output": "L'antivirus sur votre PC analyse les fichiers que vous téléchargez ou ouvrez pour détecter des logiciels malveillants de l'intérieur. Le Pare-feu matériel (intégré à votre routeur) est le garde de sécurité à la porte extérieure de votre maison. Il bloque proactivement les tentatives de connexion suspectes venant d'Internet et les balayages de ports avant même qu'ils n'atteignent vos ordinateurs, offrant une première ligne de défense invisible mais indispensable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I accidentally spilled water on my laptop. If it's connected to the router via Ethernet, can the water travel and damage the router too?",
+    "output": "While extremely rare, it is physically possible. If the water creates a short circuit across the laptop's internal power rails and the Ethernet port's pins, it could send an electrical surge down the Ethernet cable. However, practically all modern routers and network cards have built-in isolation transformers designed specifically to absorb electrical surges and ground loops, meaning your router will almost certainly survive without any damage.",
+    "lang": "en"
+  }
+]

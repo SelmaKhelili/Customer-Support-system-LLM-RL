@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الرنين الدولي' لكي أسمع رنة البلد الذي أتصل به.",
+    "output": "هذه الميزة تعتمد على شبكة البلد المستقبل للمكالمة ولا يمكن ضبطها من جانبنا. الرنة التي تسمعها هي الإشارة المرسلة من المزود الدولي للطرف الآخر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My Fiber ONT is showing a solid green 'Power' and 'PON' light, but 'Internet' is red.",
+    "output": "Green PON means your fiber link is healthy. Red Internet means an authentication failure. Check if your bill is unpaid or if your PPPoE credentials were changed. Try a 30-second power cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser ma propre 'Box Android' à la place du décodeur TV officiel ?",
+    "output": "Oui, vous pouvez installer notre application officielle sur votre Box Android. Cependant, certaines chaînes premium en direct ne sont accessibles que via le décodeur matériel fourni pour des raisons de droits.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي خطوات التنازل عن خط هاتف أرضي لشخص آخر؟",
+    "output": "يجب حضور الطرفين (المتنازل والمتنازل له) إلى الوكالة التجارية مع بطاقات الهوية، صك مشطوب للمتنازل له، وآخر فاتورة مدفوعة لإتمام إجراءات نقل الملكية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Is there a way to see which specific app is consuming most of my 4G data right now?",
+    "output": "On Android, go to Settings > Connections > Data Usage > Mobile Data Usage. It will show a list of apps ranked by consumption. On iPhone, look under Settings > Cellular.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment activer la 'Voix sur Wi-Fi' (VoWiFi) sur mon iPhone ?",
+    "output": "Allez dans Réglages > Téléphone > Appels Wi-Fi. Activez l'option. Cela vous permettra de passer des appels clairs même sans couverture réseau mobile, tant que vous êtes sur un Wi-Fi stable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يتم فصل الإنترنت عندما أستخدم المصعد في العمارة؟",
+    "output": "هذا يحدث غالباً بسبب 'التداخل الكهرومغناطيسي' من محركات المصعد إذا كانت كابلات الإنترنت تمر بجانب بئر المصعد بدون عزل كافٍ (Shielding). ننصح باستخدام كابلات CAT6A المعزولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I upgrade my 20Mbps ADSL to 100Mbps Fiber without changing my phone number?",
+    "output": "In most cases, yes. We can port your existing landline number to the new Fiber (FTTH) infrastructure during the migration process. Check availability for your building first.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi mon crédit 'Bonus' ne fonctionne pas pour les appels internationaux ?",
+    "output": "Le crédit bonus est généralement restreint aux appels nationaux (vers tous les réseaux locaux). Les appels internationaux et les services premium (SMS surtaxés) doivent être payés depuis le crédit principal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية إخفاء اسم شبكة الواي فاي (SSID) في مودم هواوي.",
+    "output": "ادخل إلى WLAN Settings > WLAN Basic Settings. ابحث عن خيار 'Hide SSID' أو 'Broadcast SSID' وقم بتعطيله. ستحتاج بعدها لإدخال اسم الشبكة يدوياً في أجهزتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'Bridge Mode' on my ZTE router to use my own mesh system?",
+    "output": "Go to Network > WAN Connection. Create a new connection or modify the existing one, changing 'Mode' from 'Route' to 'Bridge'. Note that this will disable the ZTE's built-in Wi-Fi and DHCP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je payer ma facture par virement bancaire ?",
+    "output": "Le virement est réservé aux entreprises. Pour les particuliers, nous recommandons le paiement via l'application mobile, les bornes de paiement en agence ou par chèque.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ماذا أفعل إذا سقط المودم في الماء؟",
+    "output": "افصله عن الكهرباء فوراً. لا تحاول تشغيله. جففه بقطعة قماش واتركه في مكان جيد التهوية لمدة 48 ساعة. إذا لم يعمل، يجب استبداله لأنه لا يشمله الضمان في حالة سوء الاستخدام.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I found a 'Unknown Device' in my network list called 'Espressif'. Should I be worried?",
+    "output": "Don't worry. 'Espressif' is the chip manufacturer for many smart home devices like smart bulbs, plugs, or cameras. Check if you recently added any IoT devices to your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est compatible avec l'IPv6 ?",
+    "output": "Connectez-vous à l'interface du modem (192.168.1.1). Si vous voyez un onglet 'IPv6' dans les paramètres WAN ou LAN, votre modem est compatible et prêt pour la nouvelle génération d'adresses.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني زيادة سعة 'الرفع' (Upload) فقط في اشتراك الألياف؟",
+    "output": "سرعة الرفع مرتبطة بباقة التحميل المختارة (عادة تكون بنسبة 1:1 أو 1:2 في الألياف). لا نوفر حالياً خياراً لزيادة الرفع بشكل منفصل للاشتراكات المنزلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use a VPN on my work laptop if I'm connected to your 4G network?",
+    "output": "Yes, our network supports all major VPN protocols (OpenVPN, IPsec, WireGuard). If you face issues, ensure your APN is set to 'internet.telecom' and not a restricted 'WAP' profile.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse Wi-Fi est divisée par deux quand j'utilise mon casque Bluetooth ?",
+    "output": "Le Bluetooth et le Wi-Fi 2.4GHz utilisent la même fréquence. Cela crée des interférences. Passez votre Wi-Fi sur la bande 5GHz pour éliminer ce conflit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خدمة انتظار المكالمات' (Call Waiting) في الهاتف الثابت.",
+    "output": "ارفع السماعة واطلب الكود *43#. ستسمع نغمة تأكيد. الآن يمكنك استقبال مكالمة ثانية أثناء التحدث ووضع المتصل الأول على الانتظار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I report a cell tower that was damaged by a storm?",
+    "output": "Please provide the exact location or the GPS coordinates via our app's 'Report Issue' section. You can also call 121. Our technical team is dispatched 24/7 for infrastructure damage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment obtenir un duplicata de ma facture de l'année dernière ?",
+    "output": "Connectez-vous à votre E-Espace Client. Vous pouvez consulter et télécharger vos factures au format PDF pour les 24 derniers mois dans l'onglet 'Historique de Facturation'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر رسالة 'غير مسجل في الشبكة' (Not registered on network) بشكل مفاجئ؟",
+    "output": "قد يكون السبب خللاً مؤقتاً في الشريحة أو انقطاع في البرج القريب. جرب تفعيل 'وضع الطيران' ثم إيقافه، أو أعد تشغيل الهاتف لتحديث الاتصال بالشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the 'DMZ' setting used for in a home router?",
+    "output": "DMZ (Demilitarized Zone) exposes one specific device (like a gaming console) directly to the internet, bypassing the firewall. It's useful for fixing NAT issues but is risky for PCs due to security vulnerabilities.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer mon adresse IP de dynamique à statique ?",
+    "output": "Pour les particuliers, nous proposons l'option 'IP Fixe' pour un supplément mensuel. Cela est utile si vous hébergez un serveur ou des caméras de surveillance accessibles à distance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية حظر المواقع الإباحية من المودم مباشرة لجميع أجهزة المنزل.",
+    "output": "أفضل طريقة هي تغيير الـ DNS في المودم إلى 208.67.222.123 (OpenDNS Family). سيقوم هذا بحظر المحتوى غير اللائق تلقائياً على كل هاتف أو حاسوب متصل بالواي فاي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check my fiber optic signal strength (RX Power) from the modem interface?",
+    "output": "Go to Status > Optical Information. Look for 'RX Optical Power'. A healthy signal is typically between -15 dBm and -25 dBm. If it's -27 dBm or lower, your internet may drop.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si quelqu'un utilise mon compte pour acheter des 'VOD' ?",
+    "output": "Consultez la rubrique 'Mes Achats' sur votre décodeur ou votre facture détaillée. Pour éviter cela, nous vous conseillons de définir un 'Code Parent' pour valider chaque achat.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يتم استهلاك رصيد الإنترنت بسرعة عند مشاهدة 'تيك توك'؟",
+    "output": "تطبيق تيك توك يعرض فيديوهات عالية الدقة تلقائياً. ننصح بتفعيل وضع 'Data Saver' داخل إعدادات التطبيق لتقليل جودة الفيديو وتوفير ما يصل إلى 50% من البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Port Forwarding' if my router is behind another router (Double NAT)?",
+    "output": "Port forwarding won't work easily with Double NAT. You must either set the first router to 'Bridge Mode' or forward the ports on both routers to the internal device's IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser ma carte SIM algérienne en France pour recevoir des SMS ?",
+    "output": "Oui, si le 'Roaming' est actif. La réception de SMS à l'étranger est gratuite. Assurez-vous d'avoir un peu de crédit principal pour maintenir la ligne active sur le réseau partenaire.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Est-ce que la poussière peut ralentir mon Wi-Fi ?",
+    "output": "La poussière ne ralentit pas les ondes, mais elle bouche les aérations. Si votre box surchauffe, son processeur réduit sa vitesse pour ne pas fondre. Un petit coup d'air sec tous les 6 mois dans les fentes de votre modem peut vous sauver de baisses de débit inexpliquées.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and how do I test for it?",
+    "output": "Bufferbloat is when your router's 'queue' gets too full, causing lag spikes during heavy use. Go to **waveform.com/tools/bufferbloat**. If you get a 'C' or 'F' grade, your router is struggling. You'll need to enable **SQM (Smart Queue Management)** to keep your gaming smooth.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل توجد فائدة من شراء كابل إيثرنت Cat8 للمنزل؟",
+    "output": "حالياً؟ لا، هي مجرد خسارة مال. Cat8 مصمم لمراكز البيانات والسرعات التي تصل لـ 40 Gbps. في منزلك بالجزائر، حتى مع أسرع اشتراك ألياف بصرية، لن تتجاوز 1 Gbps. كابل **Cat6** أو **Cat6a** كافٍ ووافي ويوفر لك الكثير من المال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi 'saute' quand j'utilise mon casque Bluetooth ?",
+    "output": "C'est l'interférence de la bande 2.4 GHz. Le Bluetooth et le Wi-Fi se battent pour la même place. En 2026, la solution est simple : passez vos appareils importants sur le **5 GHz** ou le **6 GHz**. Le 2.4 GHz doit être réservé aux ampoules connectées et aux vieux gadgets.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MAC Address Randomization' on my phone?",
+    "output": "It’s a privacy feature. Instead of showing its real 'ID' to every Wi-Fi you join, your phone makes up a fake one. This prevents stores or public places from tracking your movements. If you use 'MAC Filtering' at home, you might need to disable this for your home network to stay connected.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Airtime Fairness' في الراوترات الحديثة؟",
+    "output": "تخيل أن عندك جهازاً قديماً جداً (بطيء) وجهازاً حديثاً. بدون هذه الميزة، الجهاز البطيء سيأخذ وقتاً طويلاً لإرسال بياناته ويجعل الجميع ينتظر. 'عدالة وقت البث' تعطي كل جهاز وقتاً متساوياً، مما يمنع الأجهزة القديمة من خنق سرعة الشبكة بالكامل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment limiter la vitesse internet de mon frère sans qu'il le sache ?",
+    "output": "Allez dans l'onglet **QoS** (Quality of Service) de votre routeur. Identifiez son appareil (via l'adresse MAC) et fixez une limite de 'Bandwidth' (ex: 10 Mbps). Il aura toujours internet, mais il ne pourra plus monopoliser toute la fibre pour ses téléchargements de jeux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is 100 Mbps enough for a family of 4 in 2026?",
+    "output": "It’s the absolute minimum. Between 4K streaming, TikTok, gaming, and smart home devices, 100 Mbps will feel 'tight' if everyone is active. For a comfortable 2026 experience, **300 Mbps** is the sweet spot where you stop worrying about who is doing what on the internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة 'بينغ' سيرفرات الألعاب قبل الشراء؟",
+    "output": "استخدم موقع **CloudPing.info** (لسيرفرات AWS) أو **WonderNetwork**. بما أن معظم الألعاب تستخدم سيرفرات في أوروبا (فرنسا، ألمانيا)، توقع بينغ يتراوح بين **35ms و 60ms** على خط الألياف البصرية في الجزائر. إذا كان أعلى من 100ms، فهناك مشكلة في المسار (Routing).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion fibre est lente le soir à 21h ?",
+    "output": "C'est l'heure de pointe internationale. Même si la fibre est 'dédiée' chez vous, le lien international de l'Algérie peut être saturé par des millions d'utilisateurs simultanés. Si le problème ne survient que le soir, c'est une congestion au niveau du fournisseur, pas chez vous.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Triple-Play' service?",
+    "output": "It's an ISP package that includes three services over one Fiber line: **Internet, Landline Phone (VoIP), and Television (IPTV)**. In Algeria, 'Idoom Fiber' is a classic Triple-Play service, although many users prefer using their own IPTV providers instead of the official one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل كابل 'الفايبر' الأصفر حساس للكسر؟",
+    "output": "جداً! هو عبارة عن شعرة زجاجية رقيقة جداً. إذا قمت بطيّه بزاوية حادة (مثل طي الورقة)، سيتكسر الزجاج داخلياً ولن يمر الضوء. يجب دائماً لفه بشكل دوائر واسعة. إذا رأيت ضوءاً أحمر يتسرب من جانب الكابل، فهذا يعني أنه مكسور ويجب تبديله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment cacher mon activité internet de mon fournisseur (ISP) ?",
+    "output": "Utilisez un **VPN** avec un protocole moderne comme **WireGuard**. Cela crypte tout votre trafic. Votre fournisseur verra que vous envoyez des données, mais il ne pourra pas savoir si vous regardez YouTube, si vous lisez un mail ou quel site vous visitez. C'est le seul rempart efficace en 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What happens if I use a 5GHz channel above 149?",
+    "output": "In many countries (including parts of North Africa), these are 'High Power' channels. They offer better range but some older European-spec phones might not see them. If your devices are a mix of Global and US models, stick to channels **36 to 48** for maximum compatibility.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا كانت لمبة 'LOS' تومض بالأحمر؟",
+    "output": "هذا يعني 'Loss of Signal'. الضوء لا يصل للمودم. 1. تأكد من أن الكابل الأصفر مركب جيداً. 2. تفقد الكابل الخارجي في الشرفة؛ ربما انقطع بسبب الرياح أو قطة. 3. إذا كان كل شيء سليماً، فالمشكلة من السنترال (انقطاع عام). اتصل بـ 100 فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le mode 'Éco' de ma box est utile ?",
+    "output": "Il permet d'économiser quelques centimes d'électricité par mois, mais il réduit souvent la puissance du Wi-Fi et met les ports Ethernet en veille. En 2026, si vous voulez une maison connectée réactive, mieux vaut **désactiver le mode Éco** pour garantir une stabilité 24h/24.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set up a 'Pi-hole' in 2026?",
+    "output": "You need a Raspberry Pi or an old laptop. Install the Pi-hole software and set it as your router's DNS. It will 'sinkhole' all ad domains before they even reach your devices. It’s like a physical shield that blocks ads for every device in your house, even inside apps.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب أن أترك 'الواي فاي' بدون كلمة سر؟",
+    "output": "بعيداً عن 'سرقة' السرعة، أي شخص يتصل بشبكتك يمكنه (ببعض المهارة) التجسس على المواقع التي تزورها، أو الأسوأ، القيام بأعمال غير قانونية باستخدام عنوان الـ IP الخاص بك، مما يضعك في مسؤولية قانونية مباشرة. 'الأمان يبدأ بكلمة سر قوية'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon iPhone dit 'Sécurité faible' sur mon Wi-Fi ?",
+    "output": "C'est parce que votre routeur utilise le protocole WPA ou WPA2 (TKIP). Apple exige désormais le **WPA2 (AES)** ou le **WPA3**. Allez dans les réglages de sécurité de votre box et changez le mode de cryptage. Cela rendra votre connexion plus sûre et fera disparaître l'avertissement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latent Heat' in router hardware?",
+    "output": "It's the heat that builds up inside a router's casing during high-speed Fiber transfers. If your router feels hot to the touch, the 'Latent Heat' can cause the Wi-Fi chip to drift in frequency, leading to disconnects. Keep your router vertical or on a stand to let it breathe.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أمنع أطفالي من الدخول للمواقع الإباحية من المودم؟",
+    "output": "أسهل طريقة هي تغيير الـ DNS في المودم إلى **Cloudflare for Families**. استخدم العناوين: `1.1.1.3` و `1.0.0.3`. ستقوم هذه الخدمة بحجب المواقع المشبوهة تلقائياً عن كل الأجهزة المتصلة بالمنزل دون الحاجة لتثبيت أي برامج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise mon Wi-Fi ?",
+    "output": "Téléchargez l'application **Fing** sur votre téléphone. Elle scannera votre réseau et vous donnera la liste de tous les appareils connectés (marques, adresses IP). Si vous voyez 'iPhone de Mouloud' alors que vous n'avez pas d'iPhone, il est temps de changer votre mot de passe !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the '5GHz Band Steering'?",
+    "output": "It’s a feature where the router combines the 2.4GHz and 5GHz networks into one name. The router then 'steers' your device to the best band. It sounds great, but sometimes it fails and keeps you on the slow 2.4GHz. Pro tip: Give them different names to choose yourself.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة التحميل عند استخدام 'بلوتوث' في نفس الوقت؟",
+    "output": "لأن موجات البلوتوث والواي فاي (تردد 2.4GHz) يتصادمان مثل سيارتين في طريق ضيق. الحل الجذري هو استخدام تردد **5GHz** للإنترنت، فهو بعيد تماماً عن تردد البلوتوث ولن يتأثرا ببعضهما إطلاقاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box redémarre toute seule tous les jours ?",
+    "output": "Cela peut être dû à une mise à jour automatique ratée, ou plus probablement à une micro-coupure d'électricité. En Algérie, le réseau électrique peut être instable. Un petit **onduleur (UPS)** dédié au modem peut régler ce problème et vous garder connecté même pendant les coupures.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it worth upgrading to a Wi-Fi 6E mesh system?",
+    "output": "Only if you live in a large house with many walls and have a gigabit connection. Wi-Fi 6E adds the **6GHz band**, which is like having a private highway. If you have 100Mbps or a small apartment, a standard Wi-Fi 6 Mesh is more than enough and costs half the price.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping' المثالي للألعاب أونلاين؟",
+    "output": "تحت **20ms** (ممتاز جداً - ألياف بصرية)، بين **40ms و 70ms** (جيد جداً للعب التنافسي)، فوق **100ms** ستبدأ بملاحظة تأخر (Lag). في الجزائر، البينغ يعتمد كثيراً على السيرفر؛ إذا كان السيرفر في فرنسا، 40ms هي النتيجة الذهبية التي نطمح لها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment ouvrir un port pour mon serveur Minecraft ?",
+    "output": "Allez dans 'Forwarding' ou 'Port Mapping'. Entrez l'adresse IP locale de votre PC et le port **25565**. Cela permet aux joueurs extérieurs de traverser le pare-feu de votre box pour rejoindre votre monde. N'oubliez pas de fixer l'IP de votre PC avant pour que ça ne saute pas.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Configuration Networking'?",
+    "output": "It’s a set of technologies (like mDNS) that lets you plug in a printer or a camera and have it 'just work' without you typing IP addresses. In 2026, it’s why your phone can find your Spotify speaker instantly. It’s magic, until it breaks and you need to reboot everything.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تفتح بعض المواقع إلا عند استخدام الـ VPN؟",
+    "output": "قد يكون الموقع محجوباً في بلدك، أو أن هناك مشكلة في الـ 'Routing' بين مزود الخدمة وسيرفر الموقع. الـ VPN يغير مسار البيانات ليأتي من بلد آخر، مما يحل مشكلة الحجب أو المسارات المعطلة. أحياناً يكون السبب ببساطة هو سجلات الـ DNS المعطلة.",
+    "lang": "ar"
+  }
+]

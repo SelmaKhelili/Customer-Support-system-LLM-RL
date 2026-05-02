@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'SSID Broadcast'?",
+    "output": "It’s the feature that makes your Wi-Fi name visible to others. If you disable it, your Wi-Fi becomes 'invisible'. You'll have to manually type the name on every new device you want to connect. High security, but high annoyance!",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على 'بينغ' عالٍ في الألعاب رغم أن سرعتي 100 ميغا؟",
+    "output": "لأن السرعة (الباندويث) تختلف عن زمن الاستجابة (البينغ). يمكنك أن تملك طريقاً واسعاً جداً (سرعة) لكنك تسير فيه ببطء (بينغ). البينغ يعتمد على المسافة للسيرفر وجودة التوجيه. استخدم كابل إيثرنت لتقليله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser mon Wi-Fi sans changer le mot de passe ?",
+    "output": "Utilisez le 'Filtrage MAC'. Vous enregistrez les adresses physiques de vos appareils autorisés dans le modem. Même si quelqu'un trouve votre mot de passe, il sera bloqué car son appareil n'est pas dans votre liste blanche.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the best Wi-Fi security setting in 2026?",
+    "output": "**WPA3** is the best, but if your older devices don't support it, use **WPA2-AES**. Avoid 'WEP' or 'WPA-TKIP' at all costs—they can be cracked in minutes by anyone with a YouTube tutorial and a laptop.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة 'موديل' المودم الخاص بي؟",
+    "output": "اقلب المودم؛ ستجد ملصقاً أبيض فيه معلومات كثيرة. ابحث عن كلمة 'Model' (مثلاً: ZTE F660 أو Huawei HG8245H). معرفة الموديل ضرورية عند البحث عن شروحات الإعدادات في يوتيوب أو جوجل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser ma box Idoom comme un serveur de fichiers ?",
+    "output": "Oui, si elle possède un port USB. Branchez une clé USB ou un disque dur, activez le partage 'Samba' ou 'FTP' dans les réglages. Vous pourrez accéder à vos films et photos depuis tous les appareils de la maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'ERR_INTERNET_DISCONNECTED' on Chrome?",
+    "output": "This is a local issue. 1. Check if the Wi-Fi is actually ON. 2. Restart the browser. 3. Disable your Antivirus/VPN temporarily. 4. If nothing works, the 'Network Reset' option in Windows settings is your best friend.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Gateway' وكيف أجده؟",
+    "output": "هو عنوان 'البوابة' التي تدخلك لإعدادات المودم. غالباً ما يكون 192.168.1.1. يمكنك إيجاده في ويندوز بفتح CMD وكتابة `ipconfig`؛ الرقم الموجود بجانب Default Gateway هو ما تبحث عنه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon téléphone marque 'Connecté, pas d'internet', que faire ?",
+    "output": "Vérifiez la date et l'heure de votre téléphone. Si elles sont fausses, les certificats de sécurité bloquent internet. Si c'est correct, essayez de désactiver le Wi-Fi et de le rallumer, ou redémarrez votre box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet speed drop at 8 PM every night?",
+    "output": "It's the 'Netflix Rush Hour'. Everyone in your building or neighborhood gets home and starts streaming. This congests the local node. It's a physical limitation of shared infrastructure. Fiber suffers much less from this than ADSL.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل لمبة 'WPS' عندما تومض؟",
+    "output": "تعني أن المودم يبحث عن جهاز ليرتبط به دون كلمة سر. إذا لم تكن أنت من ضغط الزر، فهذا يعني أن هناك شخصاً يحاول اختراق شبكتك عبر هذه الثغرة. الأفضل إغلاق هذه الخاصية نهائياً من الإعدادات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un amplificateur Wi-Fi dans une grande villa ?",
+    "output": "Oui, mais attention : un amplificateur (répéteur) réduit souvent le débit par deux. Pour une villa, préférez un système 'Mesh' ou tirez des câbles Ethernet vers des points d'accès secondaires pour garder toute la puissance de la fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I see my Wi-Fi password on a Mac?",
+    "output": "Open 'Keychain Access', search for your Wi-Fi name, double-click it, and check the 'Show password' box. You'll need your Mac's login password to see it. It's much easier than resetting the whole router!",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Bridge Mode' ومتى أحتاجه؟",
+    "output": "هو وضع يجعل المودم مجرد 'جسر' يمرر البيانات فقط. تحتاجه إذا كان لديك راوتر احترافي (مثل Asus ROG) وتريد أن يقوم هو بكل العمل (توزيع الواي فاي، الحماية، الألعاب) بدلاً من مودم اتصالات الجزائر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion est lente sur mon vieux PC portable ?",
+    "output": "Votre vieux PC a probablement une carte Wi-Fi limitée à 54 Mbps ou 150 Mbps. De plus, son processeur peut avoir du mal à décrypter les données d'une connexion fibre ultra-rapide. Un petit adaptateur Wi-Fi USB moderne (Wi-Fi 5 ou 6) peut lui redonner une seconde jeunesse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latent Heat' in routers?",
+    "output": "It's the heat that builds up inside when the router is covered or placed in a cramped space. High heat slows down the CPU, causing lag and crashes. Always keep your router in an open, airy spot to prevent performance drops.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف سرعة الرفع (Upload) الخاصة بي؟",
+    "output": "ادخل لموقع speedtest.net واضغط GO. الرقم الثاني الذي يظهر هو الرفع. في الجزائر، الرفع غالباً ما يكون 10% من سرعة التحميل في ADSL، لكنه يصل لـ 50 أو 100 ميغا في الألياف، وهو مهم جداً لإرسال الملفات واليوتيوب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer le Wi-Fi pour mes invités sans donner mon mot de passe ?",
+    "output": "Activez le 'Guest Network' (Réseau Invité) dans les paramètres sans fil. Donnez-lui un nom comme 'Guest_Wifi' et un mot de passe simple. Vous pourrez même programmer sa désactivation automatique après quelques heures.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Windows was unable to connect to this network'?",
+    "output": "Go to 'Manage Known Networks', find your Wi-Fi, and click 'Forget'. Then, scan again and re-enter the password. This clears old security tokens that often cause this generic error after a router update or password change.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني لمبة 'DSL' عندما تومض ولا تثبت؟",
+    "output": "تعني أن المودم يحاول 'مزامنة' الخط مع السنترال ولكنه يفشل. السبب قد يكون خيطاً مقطوعاً، رطوبة في المقبس، أو مشكلاً تقنياً في السنترال نفسه. إذا استمر الوميض لأكثر من 10 دقائق، اتصل بالدعم التقني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce dangereux de laisser la box allumée 24h/24 ?",
+    "output": "Non, elles sont conçues pour ça. La consommation électrique est très faible. Par contre, il est sain de la redémarrer une fois par semaine pour vider la mémoire cache et éviter les petits bugs de connexion qui s'accumulent avec le temps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WLAN Partition'?",
+    "output": "It's a security feature that prevents Wi-Fi devices from 'talking' to each other. If enabled, your phone can't see your printer or your Chromecast. Keep it disabled for home use, but enable it if you're sharing your Wi-Fi with strangers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقوية الويفي باستخدام 'علبة كوكاكولا'؟",
+    "output": "نعم، هذه خدعة قديمة لكنها تعمل! قص علبة ألمنيوم وضعها خلف هوائي المودم بشكل مقوس. الألمنيوم سيعكس الأمواج التي كانت تضيع خلف المودم ويوجهها للأمام. هي حل يدوي بسيط لتحسين التغطية في اتجاه واحد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box siffle quand je télécharge ?",
+    "output": "C'est le bruit des composants électriques (bobines) sous forte charge. Plus vous demandez de débit, plus ils travaillent et vibrent. Si le sifflement est très aigu et permanent, testez avec une autre prise ou un autre bloc d'alimentation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Limited or no connectivity' on an Android phone?",
+    "output": "Go to Wi-Fi settings, long-press your network, and select 'Modify'. Change IP Settings to 'Static'. Enter IP: 192.168.1.50, Gateway: 192.168.1.1, and DNS: 8.8.8.8. This manually forces the connection and usually works.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تفتح صفحة 'قوقل' وتظهر لي رسالة 'Site not secure'؟",
+    "output": "تأكد من تاريخ وساعة جهازك (الهاتف أو الكمبيوتر). إذا كان التاريخ قديماً (مثلاً 2015)، فإن متصفح قوقل سيرفض الاتصال لأن شهادات الأمان لا تتطابق. ضبط الوقت يحل المشكلة فوراً في 90% من الحالات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I subscribed to the 1 Gbps (1000 Mbps) Fiber offer. Do I need a special cable?",
+    "output": "Yes! Your old Cat5 cable is limited to 100 Mbps. For 1 Gbps, you absolutely need a **Cat6** or **Cat6a** Ethernet cable. Also, ensure your PC has a 'Gigabit' network card. Without these, you're paying for a Ferrari but driving it through a narrow alleyway.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يدعم مودم 'إيدوم فيبر' تقنية Wi-Fi 7 الجديدة؟",
+    "output": "المودمات الافتراضية التي توفرها اتصالات الجزائر حالياً تدعم Wi-Fi 6 كأقصى حد. إذا أردت Wi-Fi 7، عليك شراء راوتر خارجي (مثل TP-Link Archer BE series) وربطه بالمودم. ستحصل على سرعات خيالية وزمن استجابة (Ping) أقل بكثير، خاصة إذا كان هاتفك يدعم هذه التقنية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon débit fibre chute le soir alors que l'offre est 'illimitée' ?",
+    "output": "Illimité veut dire que vous pouvez consommer autant de Go que vous voulez, mais la 'bande passante' est partagée. Le soir, tout le quartier se connecte en même temps sur le même répartiteur (PBO). C'est comme une autoroute : elle est gratuite et infinie, mais s'il y a trop de voitures à 20h, ça bouchonne !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MLO' in the new Wi-Fi 7 routers?",
+    "output": "MLO (Multi-Link Operation) allows your phone to connect to both 5GHz and 6GHz bands **at the same time**. In older routers, you could only pick one. This means if one band gets interference, the other keeps your game or video call running perfectly. It's a game-changer for stability.",
+    "lang": "en"
+  }
+]

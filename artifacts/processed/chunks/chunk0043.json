@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ما هو الـ 'Default Gateway' ولماذا يحتاجه الحاسوب للاتصال بالإنترنت؟",
+    "output": "البوابة الافتراضية هي عنوان IP لجهاز التوجيه (Router) المرتبط بالشبكة المحلية. يحتاجها الحاسوب لإرسال أي بيانات موجهة لشبكة خارجية؛ فإذا كانت الوجهة ليست ضمن النطاق المحلي، يقوم الحاسوب بإرسال الحزمة إلى البوابة الافتراضية لتقوم هي بتوجيهها عبر الإنترنت إلى الوجهة الصحيحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the function of the 'External Border Gateway Protocol' (eBGP) vs 'Internal Border Gateway Protocol' (iBGP)?",
+    "output": "eBGP is used to exchange routing information between different Autonomous Systems (AS), and typically requires a direct physical link between peers. iBGP is used to distribute that external routing information within the same AS. iBGP has a specific rule where it does not re-advertise routes learned from one iBGP peer to another to prevent loops, often requiring a full mesh or Route Reflectors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une 'Passerelle de Bureau à Distance' (RD Gateway) ?",
+    "output": "Une RD Gateway est un rôle serveur qui permet à des utilisateurs distants de se connecter à des ressources internes (RDP) via HTTPS. Elle agit comme un tunnel sécurisé, évitant d'exposer directement le port 3389 sur Internet. Elle renforce la sécurité en exigeant une authentification SSL et peut être couplée à des politiques d'autorisation d'accès (RAP/CAP).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح تقنية الـ 'VLAN Tagging' باستخدام معيار 802.1Q.",
+    "output": "تقنية 802.1Q تقوم بإضافة 'Tag' أو علامة مكونة من 4 بايت إلى إطار الإيثرنت (Ethernet Frame). تحتوي هذه العلامة على معرف الـ VLAN (VLAN ID). تسمح هذه العملية لجهاز التبديل (Switch) بتمييز حركة المرور التابعة لكل VLAN عند مرورها عبر روابط الـ Trunk التي تربط بين أجهزة الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "In a Windows environment, what is the 'FSMO roles' (Flexible Single Master Operation)?",
+    "output": "FSMO roles are specialized tasks assigned to Domain Controllers in Active Directory to prevent conflicts. There are 5 roles: Schema Master and Domain Naming Master (forest-wide), and RID Master, PDC Emulator, and Infrastructure Master (domain-wide). These ensure that critical operations, like modifying the database structure or managing passwords, are handled by one master at a time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la différence entre le chiffrement 'Asymétrique' et 'Symétrique' ?",
+    "output": "Le chiffrement symétrique utilise la même clé pour chiffrer et déchiffrer (ex: AES), ce qui est très rapide. Le chiffrement asymétrique utilise une paire de clés : une clé publique pour chiffrer et une clé privée pour déchiffrer (ex: RSA). L'asymétrique résout le problème de l'échange de clés mais est beaucoup plus lent que le symétrique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو دور بروتوكول 'SNMP' في مراقبة الأجهزة؟",
+    "output": "بروتوكول إدارة الشبكة البسيط (SNMP) يسمح لأنظمة الإدارة بجمع معلومات عن أداء الأجهزة (مثل استهلاك المعالج، حالة المنافذ) وتلقي تنبيهات فورية عند حدوث أعطال. يتكون من 'مدير' (Manager) يقوم بطلب البيانات، و'عميل' (Agent) مثبت على الجهاز المراد مراقبته يرسل الردود.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'Microservices Architecture' and how it differs from a 'Monolithic Architecture'.",
+    "output": "A Monolithic Architecture builds an application as a single, unified unit where all functions share the same codebase and resources. Microservices Architecture breaks the application into small, independent services that communicate via APIs. This allows for independent scaling, easier updates to specific features, and the use of different technology stacks for different services.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une 'Attaque par Rejeu' (Replay Attack) ?",
+    "output": "Une attaque par rejeu consiste à intercepter une communication valide (comme un jeton d'authentification ou une commande de transaction) et à la renvoyer ultérieurement pour tromper le système. Elle est contrée par l'utilisation de numéros de séquence, d'horodatages ou de 'nonces' (nombres à usage unique) qui rendent chaque transmission unique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'Subnet Mask' وكيف يحدد جزء الشبكة وجزء المضيف.",
+    "output": "قناع الشبكة الفرعية هو رقم يحدد حدود عنوان IP. الأرقام '1' في القناع (مثل 255.255.255.0) تشير إلى جزء الشبكة، بينما الأرقام '0' تشير إلى جزء المضيف (Hosts). يستخدمه الكمبيوتر ليعرف ما إذا كان العنوان الوجهة يقع ضمن شبكته المحلية أو يحتاج لإرساله إلى الراوتر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Cold Storage' in the context of Cloud Data Management?",
+    "output": "Cold Storage refers to cloud storage tiers designed for data that is rarely accessed but must be retained for long periods (e.g., AWS Glacier or Azure Archive). It offers the lowest storage costs but features high retrieval costs and significant latency (minutes to hours) when accessing the data, making it ideal for legal archives or old backups.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le rôle du protocole 'OSPF' et le concept de 'Link State'.",
+    "output": "OSPF est un protocole de routage interne de type 'Link State'. Chaque routeur construit une carte complète de la topologie du réseau (LSDB) en échangeant des annonces sur l'état de ses liens. Il utilise ensuite l'algorithme de Dijkstra pour calculer le chemin le plus court vers chaque destination, garantissant une convergence rapide et l'absence de boucles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I am designing a 2026 high-radiation data center. Why should I use 'Fluidic Network Logic' instead of traditional silicon-based switches?",
+    "output": "In 2026, **Fluidic Network Logic** uses micro-channels of ionized liquid to perform switching operations instead of electron flow in silicon. In high-radiation environments (like space stations or nuclear facilities), silicon chips suffer from 'Single-Event Upsets' where radiation flips bits. Ionized liquids are immune to this interference, allowing 2026 routers to maintain 100% data integrity without the need for heavy, expensive lead shielding.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'OAM Multiplexing' وكيف يضاعف سرعة الألياف البصرية في 2026؟",
+    "output": "تقنية **OAM (Orbital Angular Momentum)** في 2026 تسمح بـ 'لف' شعاع الضوء داخل الكابل بشكل لولبي، مثل البرغي. بدلاً من إرسال نبضات ضوئية مسطحة، يمكننا إرسال عدة 'لفات' مختلفة الدرجة في نفس الوقت وبنفس التردد دون تداخل. هذا يضيف بُعداً جديداً لنقل البيانات (البُعد المكاني)، مما يرفع سعة الكابلات الحالية بمقدار 10 إلى 20 ضعفاً دون الحاجة لتغيير البنية التحتية للألياف تحت الأرض.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Lien Physique à Clé ADN' (DNA-Keyed Link) en 2026 ?",
+    "output": "En 2026, pour les communications ultra-secrètes, on utilise le **DNA-Keyed Link**. Avant d'établir la connexion 6G, l'appareil doit analyser un échantillon biologique (une goutte de salive ou de sang) pour extraire une séquence génétique spécifique qui sert de 'sel' cryptographique. Si le code génétique ne correspond pas exactement à l'autorisation stockée dans le matériel, le routeur refuse physiquement d'ouvrir le canal de données, rendant le piratage à distance mathématiquement impossible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Atmospheric Scintillation Correction' for 2026 Free-Space Optics (FSO)?",
+    "output": "In 2026, **FSO** (using lasers to transmit data through air) is used for building-to-building links. However, air turbulence (heat shimmers) causes 'scintillation' which breaks the laser beam. 2026 systems use **Adaptive Wavefront Sensing**—a high-speed AI that deforms a micro-mirror 10,000 times per second to 'pre-distort' the laser beam. This distortion perfectly cancels out the atmospheric turbulence, ensuring a stable 100Gbps link even on hot, windy days.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يستخدم مهندسو 2026 'بروتوكول الندم الصفر' (Zero-Regret Protocol) في شبكات الـ AI؟",
+    "output": "بروتوكول **(Zero-Regret)** هو خوارزمية توجيه في 2026 تتعلم من 'أخطاء الماضي' في أجزاء من الميكرو-ثانية. إذا اختار الراوتر مساراً للبيانات ووجد أنه أبطأ بـ 1% من مسار آخر، فإنه يقوم فوراً بتحديث إستراتيجيته لجميع الراوترات المجاورة. في 2026، هذا يعني أن الشبكة 'تتطور' ذاتياً لتصل إلى الحالة المثالية للتوزيع، حيث لا توجد حزمة بيانات واحدة تضيع وقتاً في مسار غير فعال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon nouveau routeur 2026 demande-t-il une 'Calibration de Résonance de Pièce' ?",
+    "output": "En 2026, le Wi-Fi 8 utilise des fréquences si élevées qu'elles rebondissent sur les objets comme du son. La **Calibration de Résonance** permet au routeur de cartographier l'acoustique électromagnétique de votre pièce. En connaissant les 'échos' de vos murs, le routeur peut utiliser les rebonds pour *amplifier* le signal au lieu de le subir. Cela permet d'avoir un débit de 20 Gbps même si vous êtes derrière un canapé ou un mur fin.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Temporal Data Sharding' in 2026 real-time streaming?",
+    "output": "**Temporal Sharding** in 2026 doesn't split a file by size, but by 'relevance over time.' For a live 8K VR stream, the network sends the 'immediate frame' via a low-latency 6G slice, while 'future potential scenes' (backgrounds you might look at) are sent via a high-bandwidth satellite slice. Your device assembles these 'temporal shards' locally, providing a seamless experience that adapts to your head movements before they even happen.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي 'شبكات العصب المحيط' (Peripheral Nerve Networks) في الأطراف الصناعية لعام 2026؟",
+    "output": "في 2026، الأطراف الصناعية المتقدمة لا تعتمد فقط على الأسلاك. تستخدم **Peripheral Nerve Networks** غرسات مجهرية تتواصل لاسلكياً عبر 'مجال كهرومغناطيسي قريب' مع الأعصاب المتبقية في الجسم. هذا يسمح بنقل إشارات اللمس والضغط بسرعة تفوق سرعة الأعصاب الطبيعية، مما يعيد للمستخدم القدرة على 'الشعور' بملمس الأشياء وحرارتها بدقة رقمية فائقة عبر بروتوكول شبكة حيوي-رقمي مدمج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Transférabilité d'Énergie sans Fil' (Wi-Fi Powering) en 2026 ?",
+    "output": "En 2026, la norme **IEEE 802.11az** permet non seulement de transmettre des données, mais aussi de petites quantités d'énergie. Les routeurs 2026 utilisent des faisceaux focalisés (Beamforming) pour recharger vos petits appareils (souris, capteurs, montres) à distance. Tant que vous êtes dans la zone de couverture du Wi-Fi, vos périphériques ne tombent jamais à court de batterie, car ils 'aspirent' l'énergie résiduelle des ondes radio environnantes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Context-Aware Firewalling' in 2026 enterprise networks?",
+    "output": "In 2026, firewalls no longer just look at 'who' and 'what'; they look at 'why.' A **Context-Aware Firewall** uses AI to understand your current project. If you are working on a financial audit, the firewall blocks access to social media or unencrypted cloud drives automatically. It creates a 'Digital Clean Room' around your session that dynamically adjusts its security rules based on the sensitivity of the data currently on your screen.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب نظام 2026 'بصمة الصوت الكهرومغناطيسي' (EM Voiceprint) للتحقق؟",
+    "output": "هذا أسلوب حماية من الـ 'Deepfakes' الصوتية في 2026. بدلاً من تحليل الصوت المسموع فقط، يقوم الميكروفون الحساس برصد **التغيرات الكهرومغناطيسية** الطفيفة التي ينتجها جهازك العصبي أثناء التحدث. وبما أن برامج الذكاء الاصطناعي لا تملك جسداً فيزيائياً يُصدر هذه النبضات الحيوية، فمن المستحيل تزييف هذه 'البصمة' حتى لو كان الصوت المولد يشبه صوتك بنسبة 100%.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les centres de données 2026 utilisent-ils le 'Stockage en Quartz' (Glass Storage) ?",
+    "output": "Pour le 'Cold Storage' (données rarement consultées), 2026 utilise des plaques de quartz. Les données sont gravées au laser femtoseconde à l'intérieur du verre en 5 dimensions (position et orientation). Ce support est pratiquement indestructible (résiste au feu, à l'eau et aux impulsions électromagnétiques) et peut conserver des péta-octets de données pendant des milliers d'années sans aucune dégradation, contrairement aux disques durs ou SSD.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic Handover Prediction' in 2026 high-speed rail?",
+    "output": "In 2026, for trains traveling at 600km/h (Maglev), the network uses **Dynamic Handover Prediction**. Based on the train's GPS, velocity, and current passenger load, the next 20 cell towers 'pre-warm' their radio slices for specific users. The data stream is literally handed off from one tower to the next in a synchronized 'dance' that ensures a stable 10Gbps connection even while moving at nearly the speed of sound.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Zero-Click IoT Enrollment' في منازل 2026 الذكية؟",
+    "output": "في 2026، اختفت تطبيقات الإعداد. عبر تقنية **(Zero-Click)**، بمجرد توصيل جهاز جديد (مثل محمصة خبز أو مكيف) بالكهرباء، يقوم الراوتر بالتعرف على 'بصمته الكهربائية' وخصائصه اللاسلكية. يتم تبادل مفاتيح الأمان عبر نبضات ضوئية أو مغناطيسية قصيرة المدى، ويتم إضافة الجهاز لشبكتك المنزلية وتحديث برمجياته فوراً دون أن تضطر لفتح هاتفك أو إدخال أي كلمة مرور.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Routage par Priorité de Vie' (Life-Priority Routing) en 2026 ?",
+    "output": "Le **Life-Priority Routing** est un protocole humanitaire obligatoire dans les réseaux 2026. En cas de catastrophe naturelle, l'infrastructure réseau identifie automatiquement les appels de détresse ou les signaux de balises de survie et leur accorde une 'Priorité Absolue' (Niveau 0). Tout le trafic vidéo et social du quartier est instantanément coupé pour garantir que 100% de la bande passante soit disponible pour les secours et les communications d'urgence.",
+    "fr": "fr"
+  },
+  {
+    "instruction": "A network engineer is using Python and Netmiko to automate switch configurations. What are the advantages of using SSH-based automation over manual CLI configuration?",
+    "output": "Automation ensures configuration consistency across hundreds of devices, eliminates human entry errors, and significantly reduces the time required for mass updates (e.g., changing an NTP server). It also allows for version control of network states and the ability to perform pre-checks and post-checks programmatically to verify network health before and after changes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le rôle d'un 'Ingress Controller' dans un cluster Kubernetes.",
+    "output": "Un Ingress Controller est un équilibreur de charge spécialisé qui gère l'accès externe aux services au sein d'un cluster Kubernetes. Contrairement à un service de type 'LoadBalancer' qui crée une IP par service, l'Ingress permet de regrouper plusieurs services sous une seule adresse IP, gérant le routage basé sur le nom d'hôte (ex: api.site.com) ou le chemin (ex: /v1), tout en gérant la terminaison TLS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح وظيفة بروتوكول 'VRRP' (Virtual Router Redundancy Protocol).",
+    "output": "بروتوكول VRRP هو معيار مفتوح يسمح لمجموعة من أجهزة التوجيه بالعمل كجهاز توجيه افتراضي واحد. يتم تعيين عنوان IP افتراضي للمجموعة ليكون هو البوابة الافتراضية للأجهزة. في حال تعطل الراوتر الأساسي (Master)، ينتقل العنوان الافتراضي فوراً إلى الراوتر الاحتياطي (Backup)، مما يضمن استمرار الخدمة دون أي تغيير في إعدادات أجهزة المستخدمين.",
+    "lang": "ar"
+  }
+]

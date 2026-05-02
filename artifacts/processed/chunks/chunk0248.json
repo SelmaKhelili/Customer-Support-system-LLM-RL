@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف يمكنني معرفة 'صلاحية' شريحتي مسبقة الدفع؟",
+    "output": "اطلب الكود *100#؛ سيظهر لك الرصيد وتاريخ انتهاء الصلاحية. تذكر أن عدم الشحن لأكثر من 90 يوماً قد يؤدي إلى إيقاف الشريحة نهائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I change the Wi-Fi channel to avoid interference from my neighbors?",
+    "output": "In Wireless Settings, change 'Channel' from 'Auto' to a specific number. For 2.4GHz, use channels 1, 6, or 11. For 5GHz, any channel above 100 usually has less congestion.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi mon téléchargement s'arrête-t-il à 99% ?",
+    "output": "C'est souvent dû à un antivirus qui scanne le fichier à la fin ou à un problème de cache navigateur. Essayez de vider le cache ou d'utiliser un gestionnaire de téléchargement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي ميزة 'تثبيت البرامج' (Sideloading) في جهاز التلفزيون الخاص بكم؟",
+    "output": "جهازنا يدعم نظام أندرويد، لذا يمكنك تثبيت تطبيقات من متجر Google Play. لا ننصح بتحميل ملفات APK من مصادر مجهولة للحفاظ على أمان الجهاز واستقراره.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I pay my bill using a foreign Visa or Mastercard?",
+    "output": "Currently, our online payment portal only accepts local cards (CIB and Edahabia). For international cards, you may need to use a third-party payment aggregator if available.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne ADSL est 'bridée' par mon installation intérieure ?",
+    "output": "Si vous entendez des grésillements sur votre téléphone fixe, cela signifie que vos câbles sont vieux ou humides. Un mauvais filtre ADSL peut aussi 'brider' votre vitesse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الوضع الليلي' لتقليل إضاءة المودم.",
+    "output": "بعض موديلات المودم الحديثة توفر خيار 'LED Control' في الإعدادات المتقدمة، حيث يمكنك إطفاء الأضواء أو جدولتها لتنطفئ تلقائياً خلال الليل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I clear the 'ARP table' on my router to resolve IP conflicts?",
+    "output": "The most effective way is to reboot the router. If you have CLI access, you can use the command 'clear arp-cache'. This forces the router to re-learn the MAC addresses of all devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je demander une intervention technique un jour férié ?",
+    "output": "Nos équipes de garde interviennent les jours fériés uniquement pour les pannes collectives majeures. Les problèmes individuels sont traités dès le premier jour ouvrable suivant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا تفتح صفحة الإعدادات 192.168.1.1 رغم أنني متصل بالواي فاي؟",
+    "output": "تأكد من عدم استخدام VPN أو Proxy. جرب متصفحاً آخر أو ادخل العنوان يدويًا: http://192.168.1.1. إذا لم تفتح، قد يكون عنوان المودم مختلفاً (مثل 192.168.0.1).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Wi-Fi 6' (802.11ax) on a 10-year-old laptop?",
+    "output": "The laptop can connect to a Wi-Fi 6 router using its old hardware, but it will only work at 'Wi-Fi 4' speeds. To get full Wi-Fi 6 benefits, you would need to upgrade the laptop's internal card.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment résilier mon option 'Musique Illimitée' ?",
+    "output": "Envoyez 'STOP' au 660 par SMS ou désactivez l'option directement depuis l'application mobile dans l'onglet 'Mes Services'. La résiliation est immédiate.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على 'رصيد مجاني' عند شحن 1000 دج.",
+    "output": "نحن نقدم عروض 'الضعف' (Bonus 100%) في أيام الجمعة أو المناسبات الخاصة. تابع إشعارات التطبيق لتعرف متى يكون العرض متاحاً لكي تستفيد من الرصيد الإضافي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What happens to my data if I don't use it all before the month ends?",
+    "output": "For standard plans, unused data expires. However, if you have a 'Data Rollover' enabled plan, the remaining GBs will be added to your next month's allowance if you renew on time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser mon modem 4G comme un simple 'Switch' sans carte SIM ?",
+    "output": "Oui, les ports LAN fonctionneront toujours pour créer un réseau local entre vos ordinateurs, mais vous n'aurez bien sûr aucun accès à internet sans la puce active.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يتم حظر حسابي في 'واتساب' عند استخدام شبكة الشركة؟",
+    "output": "نحن لا نحظر واتساب. حظر الحساب يتم من شركة واتساب نفسها، عادةً بسبب إرسال رسائل عشوائية (Spam) أو استخدام نسخ غير رسمية من التطبيق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'USB Print Server' on my router?",
+    "output": "Plug your printer into the router's USB port. Enable 'Print Server' in the settings. On your PC, add a network printer using the router's IP address (192.168.1.1).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon téléphone est 'compatible 4G' en Algérie ?",
+    "output": "Votre téléphone doit supporter les fréquences LTE Band 3 (1800MHz) ou Band 20 (800MHz). Vous pouvez vérifier cela dans les paramètres réseau ou sur le site GSMarena.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية استرجاع رمز الـ PUK الخاص بشريحتي.",
+    "output": "يمكنك العثور عليه خلف البطاقة البلاستيكية التي كانت تحتوي الشريحة، أو عبر تطبيقنا في قسم 'معلوماتي'، أو بالاتصال بخدمة العملاء 100 من أي رقم آخر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I set a 'Maximum Download Speed' for my guest Wi-Fi network?",
+    "output": "Yes, many routers have a 'Bandwidth Control' or 'QoS' feature. You can limit the Guest SSID to a specific speed (e.g., 5Mbps) to ensure it doesn't slow down your main network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer le mot de passe de mon espace client ?",
+    "output": "Oui, allez dans 'Paramètres' > 'Sécurité'. Nous vous enverrons un code de validation par SMS pour confirmer que vous êtes bien le propriétaire de la ligne avant le changement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل مفتاح الـ 4G (Dongle) على جهاز الماك بوك؟",
+    "output": "تحتاج لتثبيت التعريفات (Drivers) الخاصة بنظام macOS. إذا كان إصدار نظامك حديثاً جداً، قد تحتاج لتحميل التحديث من موقع الشركة المصنعة للمفتاح (مثل هواوي أو ZTE).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I fix 'MTU Size' issues that cause websites to load partially?",
+    "output": "The default MTU is usually 1500. For some DSL lines, reducing it to 1492 or 1450 in the WAN settings can fix packet fragmentation and speed up website loading.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM est trop vieille (physiquement) ?",
+    "output": "Si vous voyez des rayures profondes sur la partie dorée ou si vous perdez le signal dès que vous bougez le téléphone, votre SIM est usée. Un remplacement en agence coûte environ 200 DA.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'المكالمات الجماعية' لـ 5 أشخاص.",
+    "output": "اتصل بالشخص الأول، ثم اضغط 'إضافة مكالمة' واتصل بالثاني، ثم 'دمج'. كرر العملية حتى يصل العدد لـ 5. تأكد أن هاتفك وشريحتك يدعمان هذه الخاصية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'UPnP' for my IP camera setup?",
+    "output": "UPnP makes setup easy as it opens ports automatically. However, for security, we recommend 'Manual Port Forwarding' instead to have better control over which ports are open.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je demander une suspension de ligne si je pars étudier à l'étranger ?",
+    "output": "Oui, vous pouvez demander une suspension pour 'études' jusqu'à 12 mois. Vous devrez fournir un certificat de scolarité ou une preuve d'inscription à l'étranger.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر سرعة الإنترنت قوية في 'Speedtest' ولكن التحميل بطيء جداً؟",
+    "output": "هذا قد يشير إلى 'توجيه' (Routing) سيئ للخوادم الدولية أو ضغط على السيرفر الذي تحمل منه. سبيد تيست يختار أقرب سيرفر محلي، وهو لا يعكس دائماً تجربة التحميل الحقيقية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'MAC Address Randomization' for privacy on my phone?",
+    "output": "In Android, go to Wi-Fi settings > [Your Network] > Privacy. Select 'Use Randomized MAC'. This prevents the router from tracking your specific device identity over time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem a été réinitialisé (Reset) par erreur ?",
+    "output": "Si le nom de votre Wi-Fi est redevenu le nom par défaut (ex: 'ZTE-1234') and que votre mot de passe habituel ne fonctionne plus, c'est que le modem a été réinitialisé.",
+    "lang": "fr"
+  }
+]

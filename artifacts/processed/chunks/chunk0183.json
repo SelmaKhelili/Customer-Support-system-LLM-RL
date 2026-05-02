@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I setup my voicemail box?",
+    "output": "Dial the answering machine service number provided by your carrier. A voice menu will guide you to record your personal greeting message.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أقوم بإعداد صندوق البريد الصوتي الخاص بي؟",
+    "output": "اطلب رقم خدمة الرد الآلي المقدم من شركة الاتصالات الخاصة بك. سترشدك قائمة صوتية لتسجيل رسالة الترحيب الشخصية الخاصة بك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer ma boite vocale de repondeur?",
+    "output": "Appelez le numero de messagerie fourni par votre operateur. Un menu vocal vous guidera pour enregistrer votre message de accueil personnel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I want to redirect incoming calls to another number.",
+    "output": "Open your phone dialer and type star two one star followed by the destination number and hash. Press call to activate the forwarding service.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد إعادة توجيه المكالمات الواردة إلى رقم آخر.",
+    "output": "افتح طالب الهاتف واكتب نجمة اثنان واحد نجمة متبوعا بالرقم الوجهة ومربع. اضغط على اتصال لتفعيل خدمة إعادة التوجيه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je veux rediriger mes appels entrants vers un autre numero.",
+    "output": "Ouvrez le clavier de votre telephone et tapez etoile deux un etoile suivi du numero de destination et diese. Appuyez sur appeler pour activer le renvoi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check my current data usage for this billing cycle?",
+    "output": "You can view your real-time data usage by logging into our mobile app and tapping the 'Usage' tab on the home screen.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to add parental controls to my child's phone line.",
+    "output": "You can activate the 'Family Protect' feature in your online account under 'Line Settings' to block mature content and set screen time limits.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can you remove the block on international calling from my account?",
+    "output": "I have successfully removed the international dialing block. You can now make calls abroad, subject to standard international per-minute rates.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I received an alert about a suspicious login attempt from another state.",
+    "output": "Please reset your password immediately via the 'Security' section of the app. I am also forcing a logout on all currently active sessions to protect your account.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My dog chewed my cable TV remote. How do I get a new one?",
+    "output": "I can ship a replacement remote to your home address for a $15 fee, or you can pick one up for free at any of our local retail stores.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to switch from my prepaid plan to a monthly postpaid contract.",
+    "output": "We can migrate your number. We'll need to run a quick credit check, and then you can select one of our unlimited postpaid plans. Shall we proceed?",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I check the remaining balance on my prepaid account?",
+    "output": "Simply dial *777# from your prepaid phone and press call. A message will pop up instantly displaying your available credit balance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I refill my prepaid service using a refill card?",
+    "output": "Dial *888*, followed by the PIN on the back of your refill card, followed by the # sign, then press call to instantly load the funds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does your home internet service provide dynamic or static IPs?",
+    "output": "Our residential plans include dynamic IP addresses by default. Static IP addresses are available as an add-on for our business class customers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does your network currently support IPv6 routing?",
+    "output": "Yes, our entire fiber and cellular network is fully dual-stacked and supports both IPv4 and IPv6 routing natively.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My game console says my NAT type is strict. How do I open it?",
+    "output": "Log into your router's interface at 192.168.1.1, navigate to 'Gaming/Port Forwarding', and enable UPnP (Universal Plug and Play) to open your NAT.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to cancel the monthly insurance on my device.",
+    "output": "I have removed the device protection plan from your account. This will lower your next monthly bill, but please note you are now liable for any damages.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the return policy for a phone case I bought yesterday?",
+    "output": "Accessories can be returned within 14 days of purchase with the original receipt and packaging at any of our retail locations.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to buy a fast charger for my new Samsung phone.",
+    "output": "We sell 25W and 45W USB-C fast chargers in our online store and retail shops. You can order one through the app for next-day delivery.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My headphone jack stopped working completely.",
+    "output": "Try cleaning the port gently with compressed air. If it's a hardware failure and the phone is under warranty, we can initiate a repair ticket for you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My Wi-Fi calls keep dropping when I walk outside my house.",
+    "output": "This happens when the phone transitions from Wi-Fi to cellular. Ensure your cellular signal is strong outside, or turn off Wi-Fi before leaving the house to prevent the handoff drop.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I requested a number port yesterday. What is the status?",
+    "output": "I checked the port status, and your previous carrier has released the number. Please restart your phone to finalize the activation on our network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I activate a data plan for my iPad?",
+    "output": "Go to Settings > Cellular Data on your iPad, select 'Add a New Plan', choose our network, and log into your account to add it for $15/month.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My smartwatch isn't syncing messages from my phone.",
+    "output": "Ensure Bluetooth is on. If it has its own cellular plan, try resetting network settings on the watch and ensure 'NumberSync' is active in your online account.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you offer fleet management tracking for business accounts?",
+    "output": "Yes, our Business Solutions team offers GPS fleet tracking devices and software. I can transfer you to a business specialist to discuss pricing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I update the tax exemption certificate on my enterprise account?",
+    "output": "Please email a PDF copy of your renewed state tax exemption certificate to taxforms@telecom.com, and we will update your billing profile within 48 hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I recently got divorced and need to change the last name on my bill.",
+    "output": "Please upload a copy of your court decree or updated driver's license to the 'Document Center' in your account, and we will update your legal name.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can my partner and I merge our two separate accounts to get a discount?",
+    "output": "Yes, merging accounts allows you to benefit from multi-line discounts. One of you needs to initiate a 'Transfer of Billing' to the other's account number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to separate my phone line from my parents' family plan.",
+    "output": "Your parents need to authorize a release on their account first. Once done, you can create your own account and assume liability for your phone number.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I plug a standard printer into the router's USB port?",
+    "output": "Yes, many of our routers support USB Print Sharing. Once plugged in, the router acts as a print server, allowing any computer on your Wi-Fi network to send documents to that printer wirelessly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm missing ABC and CBS after the thunderstorm.",
+    "output": "Severe storms can knock out localized broadcast antennas. Since your premium cable channels are working, this means the issue is at the local network's transmitting tower. They usually restore feeds within a few hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I connect the TV box using Wi-Fi instead of a coax cable?",
+    "output": "Yes! Our newest generation of set-top boxes are fully wireless. They only need to be plugged into a power outlet and connected to your home Wi-Fi, allowing you to place TVs anywhere in the house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I block movies rated R from my kids?",
+    "output": "Press the 'Menu' button on your remote, navigate to 'Settings', then 'Parental Controls'. You can create a PIN and set the movie lock to block anything rated R, NC-17, or TV-MA.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My DVR is 100% full. How do I delete old shows fast?",
+    "output": "Go to your 'Saved Recordings' menu. Instead of deleting one by one, use the 'Manage' option to select entire folders or series, and use the 'Delete All' function to free up space instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The audio on the football game is suddenly in Spanish.",
+    "output": "You accidentally activated the SAP (Secondary Audio Program) track! To fix this, press the 'Options' or 'Audio' button on your remote while watching the game, and switch the language track back to English.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to add HBO for the new season of a show.",
+    "output": "I can easily add the Max premium package to your account right now for $15/month. It will activate on your cable box within 10 minutes, and you'll also get app access. Shall I proceed?",
+    "lang": "en"
+  },
+  {
+    "instruction": "My cable remote changes the channels but won't turn off my TV.",
+    "output": "The remote has lost its pairing with your television brand. Hold the 'Setup' button until the light flashes, press the TV power button, and aim it at the TV while holding 'OK' until the TV turns off to re-sync it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does the new cable box support Picture-in-Picture (PiP)?",
+    "output": "Our latest cloud-based set-top boxes no longer support hardware PiP. However, our Sports App on the box allows you to snap a secondary live game to the side of your screen while watching the main broadcast.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I access Netflix through my cable box?",
+    "output": "Yes! You don't need a separate smart TV. Just press the 'Apps' button on your remote or go to channel 300, select Netflix, and log in with your credentials to stream directly through our box.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does the picture look blurry on my new 4K TV?",
+    "output": "Your TV box might still be outputting at 720p. Go to the TV Box settings, find 'Video Output' or 'Display Resolution', and change it to 2160p (4K) or 1080p to match your new television's quality.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My smart blinds won't connect to my new mesh network.",
+    "output": "Mesh networks broadcast 5GHz and 2.4GHz under one name. Smart blinds only use 2.4GHz and often get confused. Let me temporarily disable your 5GHz band for 15 minutes so your blinds can lock onto the 2.4GHz signal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up port forwarding for my Plex server?",
+    "output": "Log into your router's admin page, go to the 'Advanced' or 'Firewall' section, and find 'Port Forwarding'. Add a new rule forwarding external port 32400 to the internal IP address of your Plex server computer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Should I assign a static IP to my smart door lock?",
+    "output": "Yes, assigning a static IP (DHCP reservation) to critical smart home devices like door locks or cameras is a great idea. It prevents IP conflicts and makes the device respond much faster to your app commands.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is it bad to have 40 devices on my 2.4GHz band?",
+    "output": "While 40 devices won't crash a modern router, the 2.4GHz band only has 3 non-overlapping channels. Too many devices taking turns talking can create 'airtime congestion', leading to delayed responses from your smart lights.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do I need a separate IoT VLAN for my smart home?",
+    "output": "A VLAN (Virtual LAN) is excellent for security. It isolates cheap, potentially vulnerable smart devices from your main computers. Our advanced routers allow you to create an isolated IoT network specifically for this purpose.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My smart thermostat drops offline every night at 2 AM.",
+    "output": "If it drops at the exact same time every night, it's likely your router's nightly channel optimization feature running. I can log in and fix your 2.4GHz Wi-Fi to channel 6 permanently to stop these disconnects.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my baby camera feed lagging by 5 seconds?",
+    "output": "A 5-second delay is common if the camera is routing the video through the manufacturer's cloud servers before sending it back to your phone. Check if the camera app has a 'Local Viewing' or 'Direct Connect' mode.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My robot vacuum says the Wi-Fi password has invalid characters.",
+    "output": "Some older IoT devices have poorly written firmware that cannot process special characters like '!@#$' in Wi-Fi passwords. Try changing your password to only use letters and numbers, and try connecting again.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My garage door opener says 'weak signal' but my phone has full bars there.",
+    "output": "Phones have large, high-quality Wi-Fi antennas. Garage openers have tiny, cheap antennas and sit behind thick motors and metal tracks. You may need to put a Wi-Fi extender directly inside the garage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use a MoCA adapter to wire my smart TV?",
+    "output": "Yes! MoCA adapters are brilliant. They let you send a wired Ethernet connection over the existing coaxial TV cables in your walls, giving your smart TV a flawless, buffer-free connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I got a text saying my telecom bill is suspended and a link to pay.",
+    "output": "Do not click that link! That is a common 'smishing' scam. We will never send you a text message asking for direct payment information via a link. Please delete the text and block the number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I stop you from selling my location data?",
+    "output": "We respect your privacy. You can easily opt out of all third-party data sharing and targeted advertising by logging into your account, navigating to 'Privacy Settings', and toggling off 'Data Sharing'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change the admin password of my router?",
+    "output": "Go to 192.168.1.1, log in using the credentials on the router's sticker. Then navigate to 'System Tools' or 'Administration' to change the admin password. Write it down, because if you forget it, you'll need to factory reset.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I got an email saying my account was accessed from another state.",
+    "output": "If you are not using a VPN, this is a major security red flag. I am forcing a logout on all active web sessions right now. Please check your email to immediately reset your account password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I turn on two-factor authentication (2FA) for my account?",
+    "output": "Yes, we strongly recommend it. You can enable 2FA in your account security settings. You can choose to receive a security code via SMS or use an Authenticator app every time you log in.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is there a way to block all unknown callers completely?",
+    "output": "Yes, on most modern smartphones, you can turn on 'Silence Unknown Callers'. This will automatically send any number not saved in your contacts straight to voicemail without your phone ever ringing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is public Wi-Fi safer than using your cellular network?",
+    "output": "No, it's the opposite! Open public Wi-Fi can be intercepted by hackers on the same network. Your cellular 5G connection is heavily encrypted point-to-point and is significantly safer for banking and sensitive data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I see a strange device called 'HonHai Precision' on my network.",
+    "output": "Don't panic! HonHai Precision is the manufacturing name for Foxconn. They build Wi-Fi chips for hundreds of companies, including Sony, Amazon, and Nintendo. It's likely just your smart TV or game console.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What's the difference between WPA2 and WPA3 security?",
+    "output": "WPA3 is the newest security standard. It offers much stronger encryption and protects your network against brute-force password guessing attacks. Always use WPA3 if your devices support it.",
+    "lang": "en"
+  }
+]

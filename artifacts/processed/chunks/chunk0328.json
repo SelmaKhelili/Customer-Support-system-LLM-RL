@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment limiter la bande passante de YouTube sur ma box ?",
+    "output": "La plupart des box standard ne permettent pas de limiter une application spécifique. Cependant, vous pouvez limiter la vitesse totale de l'appareil (ex: la tablette du petit) à 2 Mbps via le 'Bandwidth Control'. Cela forcera YouTube à passer en 480p automatiquement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'No internet, secured' on a Windows laptop?",
+    "output": "1. Forget the network and reconnect. 2. Open CMD as Admin and type `ipconfig /flushdns`. 3. Restart your laptop. 4. If it fails, check if your ISP bill is paid! Sometimes the 'secured' part just means the Wi-Fi link is okay, but the 'road' to the world is closed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل فتحة 'Phone' الموجودة خلف مودم الألياف؟",
+    "output": "تستخدم لربط الهاتف الثابت. في نظام الألياف، الهاتف لا يخرج من الجدار بل من المودم. يمكنك ربط أي هاتف لاسلكي أو عادي بهذه الفتحة والحصول على حرارة الخط (Tonalité) والاتصال دولياً أو محلياً كالمعتاد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je peindre ma box pour qu'elle s'accorde avec ma déco ?",
+    "output": "C'est déconseillé. La peinture peut boucher les trous de ventilation et provoquer une surchauffe. De plus, certaines peintures contiennent des particules métalliques qui peuvent bloquer le signal Wi-Fi. Utilisez plutôt un cache-box en bois ou en plastique aéré.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MTU Discovery'?",
+    "output": "It's a feature where your router 'negotiates' the best packet size with the website's server. Keep it enabled! It prevents data from getting stuck or lost, especially when using complex connections like Fiber-to-the-Home (FTTH) in Algeria.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حظر الهواتف الغريبة من دخول شبكتي نهائياً؟",
+    "output": "استخدم خاصية 'MAC Filter' في وضع 'Whitelist'. قم بإضافة عناوين الـ MAC الخاصة بهواتف عائلتك فقط. هكذا، حتى لو عرف الجيران كلمة السر، لن يستطيعوا الاتصال لأن المودم لا يعرف 'الهوية الفريدة' لأجهزتهم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box Idoom 4G est plus rapide avec une antenne externe ?",
+    "output": "L'antenne externe (souvent placée sur le toit) capte le signal direct de la tour Algérie Télécom sans passer par les murs de votre maison. Cela réduit le 'bruit' et améliore la stabilité du signal (RSRP/SINR), ce qui se traduit par un meilleur débit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'The connection was reset' in my browser?",
+    "output": "This usually happens when your internet 'hiccups' for a millisecond. 1. Refresh the page. 2. Check your Ethernet cable for loose pins. 3. Disable your Antivirus web-shield temporarily to see if it's the culprit. Often, it's just a temporary routing glitch at the ISP level.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني وجود 'غبار' كثيف داخل فتحات المودم؟",
+    "output": "الغبار هو العدو الصامت؛ هو يعمل كـ 'غطاء' يحبس الحرارة داخل المكونات الإلكترونية. مع الوقت، هذا يسبب بطء الإنترنت أو تكرار إعادة التشغيل تلقائياً. استخدم بخاخ هواء مضغوط لتنظيفه مرة كل بضعة أشهر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I bought a 2.5 Gbps Switch. Do I need to change my Cat5e cables for my 1 Gbps Fiber plan?",
+    "output": "Cat5e *can* handle 1 Gbps up to 100 meters, but it’s pushing it. If you’ve invested in a 2.5 Gbps switch, go for **Cat6** or **Cat6a**. It ensures zero data loss and handles the higher frequency (250MHz vs 100MHz) much better. Don't let a $5 cable bottle-neck your $200 setup.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تؤثر الرطوبة في المناطق الساحلية (مثل جيجل أو وهران) على كابل الألياف البصرية؟",
+    "output": "الألياف البصرية نفسها (الزجاج) لا تتأثر بالرطوبة، لكن 'الموصلات' (Connectors) البلاستيكية والمعدنية قد تتعرض للتآكل أو تجمع الأوساخ بمرور الوقت. إذا كنت تسكن قرب البحر، تأكد من إبقاء المودم في مكان جاف ونظف رأس الكابل الأصفر بالكحول الطبي إذا لاحظت تراجعاً في الإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma PS5 affiche 'NAT Type 3' alors que j'ai la fibre ?",
+    "output": "Le NAT Type 3 signifie que votre pare-feu bloque les communications avec les autres joueurs. Pour passer en **Type 2**, allez dans les paramètres du modem, cherchez 'UPnP' et activez-le. Si ça ne suffit pas, attribuez une IP fixe à votre console et placez-la en 'DMZ'. Vous trouverez enfin des parties en ligne sans attendre !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SQM' and why are gamers in 2026 obsessed with it?",
+    "output": "SQM (Smart Queue Management) is a feature in high-end routers that prevents 'Bufferbloat'. It ensures that even if someone is uploading a massive file, your gaming packets stay at the front of the line. It effectively kills lag spikes. If your router supports OpenWrt or is a modern gaming router, turn it on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب مني مصلحة الزبائن 'إعادة تشغيل المودم' (Redémarrer) دائماً كحل أول؟",
+    "output": "لأن المودم جهاز كمبيوتر صغير. مع الوقت، تمتلئ ذاكرته المؤقتة (RAM) بالأخطاء أو 'الجلسات' العالقة. إطفاؤه لمدة 30 ثانية يفرغ هذه الذاكرة ويجبره على طلب عنوان IP جديد وبدء اتصال نظيف مع السيرفر. 70% من المشاكل تنتهي هنا فعلياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un amplificateur de signal Wi-Fi extérieur pour mon jardin ?",
+    "output": "Oui, il existe des points d'accès extérieurs (Outdoor AP) comme la gamme TP-Link Omada ou Ubiquiti. Ils sont étanches (IP65) et résistent à la chaleur d'Alger. Il faut les relier par un câble Ethernet à votre box intérieure. C'est idéal pour avoir la fibre même en sirotant un thé dans le jardin.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix the 'Wi-Fi keeps disconnecting' on my Windows 11 laptop?",
+    "output": "Go to 'Device Manager' > 'Network Adapters' > Right-click your Wi-Fi card > 'Properties'. Under 'Power Management', uncheck **'Allow the computer to turn off this device to save power'**. Windows often 'sleeps' your internet to save battery, which causes those annoying drops.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'Idoom Fiber' و 'Idoom VDSL'؟",
+    "output": "الألياف (Fiber) تصل حتى منزلك بكابل زجاجي وسرعتها تصل لـ 1 غيغا. أما الـ VDSL فهي تستخدم كابل النحاس القديم لكن بتقنية مطورة تصل لـ 50 أو 100 ميغا كأقصى حد. إذا كان منزلك يدعم الألياف، فلا تتردد؛ فهي أسرع، أثبت، ولا تتأثر بالأمطار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon débit fibre est excellent en téléchargement mais très lent en 'Upload'. Est-ce normal ?",
+    "output": "En Algérie, les offres fibre sont asymétriques. Pour une offre 100 Mbps, l'upload est généralement de 10 ou 20 Mbps. C'est suffisant pour le cloud et les appels vidéo, mais si vous êtes un streamer pro, vous aurez besoin de l'offre 500 Mbps ou 1 Gbps pour avoir un upload plus confortable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Preamble Puncturing'?",
+    "output": "In older Wi-Fi, if a small part of a frequency band was used by a neighbor, the whole band was blocked. Wi-Fi 7 can 'puncture' a hole in that interference and use the rest of the band anyway. It's like a car that can shrink to fit through a gap in traffic—pure efficiency.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حماية المودم من 'الصواعق' خلال العواصف الرعدية؟",
+    "output": "أفضل حماية هي نزع كابل الكهرباء وكابل الهاتف/الألياف تماماً من المودم عند اشتداد الرعد. الصاعقة قد تنتقل عبر الكابلات النحاسية وتحرق المودم والأجهزة الموصولة به. إذا كنت لا تريد نزعه، استخدم 'Para-surtenseur' ذو جودة عالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le 'Cloud Gaming' (Xbox Game Pass) fonctionne bien en Algérie en 2026 ?",
+    "output": "Avec la fibre 100 Mbps et un ping stable (via câble Ethernet), c'est jouable ! Le défi reste la distance des serveurs. Pour une expérience fluide sans saccades, assurez-vous que personne d'autre ne télécharge sur le réseau et utilisez le serveur le plus proche (souvent en Europe du Sud).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I log into my Huawei HG8245H router settings?",
+    "output": "Connect to your Wi-Fi, open a browser, and type **192.168.1.1** or **192.168.100.1**. The default login is usually `telecomadmin` with the password `admintelecom`. Once inside, change the password immediately to secure your home network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر لي شبكة الـ 5GHz في قائمة الشبكات بهاتفي؟",
+    "output": "هناك احتمالان: إما أن هاتفك قديم ولا يدعم تردد 5GHz، أو أن المودم قام بدمج الترددين تحت اسم واحد (Smart Connect). يمكنك الدخول لإعدادات المودم وفصل الترددين (SSID 1 و SSID 2) لتتمكن من اختيار التردد الذي تريده يدوياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher mon téléphone fixe directement sur la prise murale avec la fibre ?",
+    "output": "Non. Avec la technologie FTTH, votre ligne fixe passe par internet (VoIP). Vous devez impérativement brancher votre téléphone sur le port **TEL 1** à l'arrière du modem. Si vous le branchez au mur, vous n'aurez pas de tonalité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' and how does it affect my Zoom calls?",
+    "output": "Jitter is the variation in your ping. If your ping jumps from 20ms to 200ms and back, that's high jitter. It causes audio to cut out or voices to sound like robots. To minimize it, switch from Wi-Fi to a stable Ethernet connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تغيير 'مكان' المودم من غرفة لغرفة أخرى؟",
+    "output": "إذا كان لديك كابل ألياف طويل بما يكفي، فنعم. لكن احذر، كابل الألياف حساس جداً للثني القوي. إذا كان الكابل يخرج من الجدار في الصالون، لا يمكنك نقله للغرفة إلا بتمديد كابل إيثرنت طويل من المودم إلى الغرفة الأخرى ووضع راوتر هناك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si quelqu'un utilise un logiciel pour 'voler' mon Wi-Fi ?",
+    "output": "Si votre débit chute inexplicablement et que les voyants de la box clignotent comme des fous alors que vos appareils sont éteints, c'est suspect. Installez l'application **Fing** sur votre téléphone ; elle vous listera tous les appareils connectés avec leur nom et leur marque.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it safe to use a Public Wi-Fi in Algiers with a VPN?",
+    "output": "Yes, using a VPN is mandatory for public Wi-Fi. It encrypts your data, so even if the Wi-Fi owner is malicious, they can't see your passwords or bank details. Without a VPN, connecting to a public network in a café or airport is like leaving your front door wide open.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني 'G.Vectoring' في إعدادات مودم الـ VDSL؟",
+    "output": "هي تقنية لتقليل 'التشويش' (Crosstalk) بين أسلاك النحاس في العمارة. إذا كان السنترال يدعمها، تفعيلها سيجعل اتصالك أكثر استقراراً وسرعة. هي مثل عازل الصوت الذي يمنع ضجيج الجيران من الوصول إليك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma télé intelligente ne se connecte plus après une coupure de courant ?",
+    "output": "Les Smart TV gardent parfois une 'adresse IP fantôme'. Éteignez la télé, débranchez-la de la prise secteur pendant 60 secondes, puis rallumez-la. Cela force la télé à demander une nouvelle adresse IP fraîche à votre modem.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا لا أستطيع تفعيل 'نقطة الاتصال' (Hotspot) في هاتف الأيفون؟",
+    "output": "اذهب إلى الإعدادات > خلوي > شبكة البيانات الخلوية، وفي قسم 'نقطة اتصال شخصية'، اكتب كلمة 'internet' في خانة APN. سيظهر خيار الهوت سبوت في الإعدادات الرئيسية فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne fixe est compatible avec le Fax ?",
+    "output": "Toutes nos lignes fixes classiques et fibre sont compatibles avec le Fax. Assurez-vous simplement de brancher votre télécopieur sur le port TEL du modem et de régler la vitesse de transmission sur 'Lente' (9600 bps).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I request a 'Change of Number' while keeping my current SIM?",
+    "output": "No, a change of number requires a new SIM card to be provisioned. You must visit an agency to select a new number and pay a small fee for the SIM replacement while keeping your existing contract details.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'وضع الضيف' (Guest Network) في المودم.",
+    "output": "ادخل لصفحة 192.168.1.1، اذهب لـ WLAN > Guest Network. فعل الخيار وقم بتسمية الشبكة بـ 'Guest'. هذا سيسمح لأصدقائك باستخدام الإنترنت دون الوصول لملفاتك الخاصة أو أجهزتك الشخصية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Powerline' (CPL) pour la TV 4K ?",
+    "output": "Oui, le CPL est excellent pour la TV car il offre une stabilité supérieure au Wi-Fi. Veillez à utiliser des boîtiers certifiés '1000 Mbps' ou plus pour garantir un flux 4K sans aucune saccade.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check if my 'Auto-Renewal' for the monthly bundle is active?",
+    "output": "Check the 'My Subscriptions' section in the app. If auto-renewal is on, it will show the next renewal date. Ensure you have enough balance 24 hours before that date to avoid service interruption.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر لي 'أيقونة الـ 4G' رغم أنني في وسط المدينة؟",
+    "output": "تأكد من أن 'نمط الشبكة' في هاتفك مضبوط على (4G/3G/2G Auto). إذا كان مضبوطاً على (3G Only)، فلن تظهر الأيقونة. أيضاً، تأكد من تفعيل البيانات الخلوية من لوحة التحكم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est piraté par le port 'WPS' ?",
+    "output": "Si vous n'avez pas utilisé le bouton WPS mais que de nouveaux appareils apparaissent, désactivez le WPS immédiatement dans les réglages. C'est une faille connue que les hackers utilisent pour entrer sans mot de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Voicemail' to record my own custom greeting?",
+    "output": "Yes, call 123, go to 'Personal Greetings' and follow the prompts to record your voice. Callers will hear your message before they leave their own voicemail, making it more professional.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'إنترنت الأشياء' (IoT) لمنزلي الذكي.",
+    "output": "تحتاج لتوصيل أجهزتك بالواي فاي (تردد 2.4GHz غالباً). إذا كانت الأجهزة تحتاج للوصول من الخارج، ننصح باستخدام تطبيق 'Smart Home' الخاص بنا أو تفعيل خدمة DDNS في المودم لتسهيل التحكم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm getting 'NAT Type 3' on my PlayStation 5. I can't join party chats. How do I change it to Type 2?",
+    "output": "To get NAT Type 2, you need to enable 'UPnP' in your router settings (under Advanced > Forwarding). Alternatively, set a static IP for your PS5 and put that IP in the 'DMZ' section of the router. This opens the necessary ports for gaming services.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينقطع الإنترنت كلما استعملت فرن الميكروويف في المطبخ؟",
+    "output": "أفران الميكروويف تعمل على تردد 2.4GHz، وهو نفس تردد الواي فاي التقليدي، مما يسبب تداخلاً قوياً. لحل المشكلة، حاول تغيير قناة الواي فاي في المودم إلى القناة 1 أو 11، أو استخدم تردد 5GHz إذا كان جهازك يدعمه لأنه لا يتأثر بالميكروويف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon débit fibre est passé de 100 Mbps à 10 Mbps depuis ce matin. Pourquoi ?",
+    "output": "Une chute aussi brutale suggère souvent un problème de câble local. Vérifiez si votre câble Ethernet est bien de catégorie 5e ou 6. Si vous êtes en Wi-Fi, essayez de redémarrer l'ONT (boîtier fibre) et le routeur pour réinitialiser la session.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I suspect someone is using a 'Wi-Fi Jammer' near my house. My signal disappears and reappears constantly.",
+    "output": "If your signal drops to zero instantly in specific rooms, it could be interference or a jammer. Try changing your Wi-Fi frequency to 5GHz, as most basic jammers only target the 2.4GHz band. If the problem persists, please report it to the telecommunications regulatory authority.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'خاصية حماية الأطفال' من المحتوى الإباحي في اليوتيوب؟",
+    "output": "يمكنك تفعيل 'وضع تقييد المحتوى' (Restricted Mode) من إعدادات تطبيق يوتيوب مباشرة. للحماية الشاملة، يفضل استخدام تطبيق 'YouTube Kids' أو تفعيل DNS مخصص للعائلة مثل (1.1.1.3) في إعدادات المودم لحجب هذه المواقع عن جميع الأجهزة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser mon propre routeur ASUS à la place du modem Huawei fourni ?",
+    "output": "Oui, mais vous devez garder le modem Huawei pour la conversion du signal (ONT). Branchez votre routeur ASUS sur le port LAN1 du Huawei, puis configurez le Huawei en 'Mode Bridge' (Pont) pour que l'ASUS gère entièrement votre réseau et votre sécurité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My phone says 'SIM Not Provisioned' after I just bought a new card. What's wrong?",
+    "output": "This usually means the SIM card hasn't been activated on our system yet. Activation can take up to 24 hours. Try restarting your phone. If it still doesn't work by tomorrow, please visit the store where you bought it to ensure the registration was completed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية استرجاع 'رقم الهاتف الثابت' المرتبط بالألياف البصرية.",
+    "output": "رقم هاتفك الثابت يبدأ بـ 023 (أو حسب منطقتك). يمكنك العثور عليه في عقد الاشتراك الخاص بك، أو بالدخول إلى صفحة إعدادات المودم (192.168.1.1) في قسم 'VoIP Status' حيث يظهر الرقم المسجل برمجياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment limiter la bande passante pour mon colocataire qui télécharge trop ?",
+    "output": "Vous pouvez utiliser la fonction 'QoS' (Quality of Service) ou 'Bandwidth Control' dans l'interface du modem. Identifiez son appareil par son adresse MAC et fixez une limite de vitesse (ex: 5 Mbps) pour préserver le débit pour les autres utilisateurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I lost my phone and I'm worried about my 'Mobile Money' account. Help!",
+    "output": "Please call our emergency line 100 immediately to block your SIM card. Once the SIM is blocked, your Mobile Money wallet is safe as it requires a PIN. You can then visit an agency to issue a replacement SIM with your balance intact.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل تطبيق 'نتفليكس' في التلفاز رغم أن المتصفح يفتح المواقع؟",
+    "output": "قد يكون السبب هو 'تاريخ ووقت' الجهاز غير المضبوطة، مما يمنع خدمات التشفير من العمل. تأكد من ضبط الساعة على 'تلقائي'. إذا استمر المشكلة، جرب مسح ذاكرة التخزين المؤقت لتطبيق نتفليكس أو تحديثه من متجر التطبيقات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre un câble RJ45 Cat5 et Cat6 ?",
+    "output": "Le câble Cat5 est limité à 100 Mbps, tandis que le Cat6 peut supporter jusqu'à 10 Gbps et offre une meilleure protection contre les interférences. Pour une connexion Fibre, le Cat6 est fortement recommandé pour profiter du plein débit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check my 4G signal parameters (RSRP and RSRQ) on a ZTE router?",
+    "output": "Log into 192.168.1.1, go to 'Settings' > 'Network Settings' > 'Mobile Network' > 'Device Information'. Look for RSRP (Signal strength) and RSRQ (Signal quality). Values closer to 0 (e.g., -70 RSRP) indicate a perfect signal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد منع جاري من سرقة الواي فاي حتى لو كان يعرف كلمة السر.",
+    "output": "أفضل طريقة هي تفعيل 'تصفية العناوين المادية' (MAC Filtering). أضف عناوين الـ MAC الخاصة بأجهزتك فقط إلى القائمة المسموح بها (Whitelist). بهذا، لن يستطيع أي جهاز آخر الاتصال حتى لو أدخل كلمة السر الصحيحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je recharger mon compte internet avec une carte Edahabia qui n'est pas à mon nom ?",
+    "output": "Oui, absolument. Vous pouvez utiliser n'importe quelle carte Edahabia ou CIB valide sur notre portail de paiement. Il suffit de saisir le numéro de la ligne à recharger et les informations de la carte de paiement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I get a 'DNS Probe Finished No Internet' error on Chrome. What should I do?",
+    "output": "This means your computer can't translate website names into IP addresses. Try clearing your DNS cache: open Command Prompt as admin and type 'ipconfig /flushdns'. If that fails, manually set your DNS to 8.8.8.8 in your network settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة التحميل بشكل كبير في الليل؟",
+    "output": "في ساعات الذروة (بين 8 مساءً و11 ليلاً)، يزداد الضغط على الشبكة المحلية في منطقتك. إذا كنت تستخدم الـ 4G، فهذا ناتج عن ازدحام البرج. أما في الألياف، فقد يكون السبب هو ضغط خوادم المواقع التي تحمل منها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment désactiver le WPS pour sécuriser mon réseau ?",
+    "output": "Allez dans l'interface du routeur (192.168.1.1), onglet 'WLAN' ou 'Wireless', puis cherchez 'WPS Settings'. Cochez 'Disable'. Cela empêche les applications de piratage d'utiliser cette faille pour deviner votre mot de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use an 'Ethernet over Power' (PLC) adapter for my fiber connection?",
+    "output": "Yes, PLC adapters are great for extending internet to rooms where Wi-Fi is weak. Plug one near the router and the other near your PC. Just ensure they are plugged directly into wall sockets, not power strips, for best performance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على 'عنوان IP ثابت' (Static IP) لكاميرات المراقبة.",
+    "output": "عناوين الـ IP الثابتة متوفرة حالياً للمشتركين في عروض 'المؤسسات' (Professional/Business). للمشتركين المنزليين، ننصح باستخدام خدمة DDNS المتوفرة في المودم، فهي تؤدي نفس الغرض مجاناً.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "أحتاج إلى تفعيل وضع الجسر لتوصيل جهاز جدار حماية خاص بشركتي",
+    "output": "سنقوم بتحويل منفذ الشبكة الأول إلى وضع الجسر عن بعد من طرفنا يرجى إعداد اتصال نقطة إلى نقطة في جهازك الخاص ليعمل كبوابة رئيسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment redemarrer ma box internet facilement",
+    "output": "Debranchez simplement le cable electrique de la prise murale patientez une dizaine de secondes puis rebranchez le fermement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma connexion est totalement coupee comment faire",
+    "output": "Veuillez verifier attentivement que tous les cables sont bien branches derriere l appareil et redemarrez votre modem principal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ou puis je trouver mon mot de passe wifi",
+    "output": "Le mot de passe par defaut est imprime clairement sur une etiquette autocollante placee sous votre routeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma facture mensuelle est devenue tres chere",
+    "output": "Nous pouvons analyser votre consommation de donnees et vous proposer un abonnement beaucoup plus adapte a vos besoins actuels.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment modifier le nom de mon reseau sans fil",
+    "output": "Vous pouvez changer le nom de votre reseau directement depuis notre application mobile dans la rubrique de gestion avancee.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le voyant de la fibre est rouge fixe depuis ce matin",
+    "output": "Un voyant rouge fixe signale une perte totale du signal optique. Veuillez verifier que le petit cable blanc n est pas plie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le service est tres lent tous les soirs de la semaine",
+    "output": "Cela est souvent lie a la saturation des ondes sans fil. Essayez de brancher votre console ou television avec un cable reseau direct.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Quelles sont les methodes pour payer mon abonnement",
+    "output": "Le reglement de la facture peut se faire en ligne par carte bancaire securisee ou bien directement dans toutes nos boutiques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Faut il obligatoirement un technicien pour installer la fibre",
+    "output": "Oui un professionnel qualifie doit intervenir a votre domicile pour souder le cable optique et configurer la prise terminale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je demenage dans une autre ville le mois prochain",
+    "output": "Veuillez nous communiquer votre future adresse au plus vite pour que nous puissions transferer votre ligne sans aucune coupure de service.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon tunnel VPN IPsec refuse de monter la phase deux",
+    "output": "Cela est probablement du au blocage systematique des paquets ESP. Assurez vous que la fonction de traversee NAT est bien activee sur votre pare feu local.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Avez vous volontairement bloque le port 25 pour mes serveurs de messagerie",
+    "output": "Oui le port de messagerie sortant est verrouille par defaut pour lutter contre les courriers indesirables. Vous devez utiliser notre serveur relais officiel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "La delegation de prefixe reseau ne fonctionne pas sur mon routeur personnel",
+    "output": "Notre infrastructure centrale necessite que votre materiel envoie une requete de configuration avec l option specifique de delegation activee.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je rencontre des erreurs de fragmentation avec une taille maximale fixee a 1500",
+    "output": "Notre methode d encapsulation ajoute des octets de controle supplementaires. Veuillez reduire cette valeur a 1492 pour eviter toute fragmentation des donnees.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le protocole de passerelle vocale de la box modifie mes entetes de telephone",
+    "output": "Cette fonction est integree a notre materiel pour les usages standards. Pour un standard telephonique professionnel nous vous conseillons le mode pont.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le signal optique recu par le terminal est a moins 30 decibels au laser",
+    "output": "Une telle attenuation indique une courbure excessive du cable ou une soudure degradee dans la rue. Une equipe technique de niveau superieur va intervenir.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon adresse publique change automatiquement toutes les 24 heures",
+    "output": "Les offres residentielles utilisent par definition des adresses dynamiques changeantes. Pour heberger des serveurs il faut souscrire a une option d adresse fixe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Les requetes vers mon serveur de noms local semblent etre interceptees",
+    "output": "Nous ne detournons jamais le trafic des serveurs de noms. Verifiez simplement que votre navigateur internet ne force pas une resolution securisee en arriere plan.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Impossible de joindre ma camera de securite depuis mon lieu de travail",
+    "output": "Le systeme de partage d adresse bloque naturellement les connexions entrantes non sollicitees. Vous devez basculer votre profil sur une adresse IP publique dediee.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le point d acces sans fil bloque mysterieusement mes trames de multidiffusion",
+    "output": "Il faut imperativement desactiver le filtre de blocage du trafic local dans les reglages de securite avances de votre point d acces principal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use a custom provider like Cloudflare for my internet browsing",
+    "output": "Yes you can log into the advanced router interface and change the default domain name servers to any third party provider you prefer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My download speed is incredibly fast but my upload speed is terribly slow",
+    "output": "Standard cable internet plans use asynchronous technology meaning upload bandwidth is naturally much smaller than download bandwidth to accommodate normal browsing habits.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I setup parental controls to protect my young children",
+    "output": "You can block specific unapproved websites and set automatic bedtime schedules using the family management section of our primary mobile application.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why am I getting connection timeout errors on my new smart plug",
+    "output": "Cheap smart plugs usually only operate on the older 2.4 frequency band. You must temporarily disable the modern 5 frequency while completing the initial setup.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Are there any hidden data caps on my residential home plan",
+    "output": "Your current subscription includes truly unlimited data so you will never be charged extra fees regardless of how much media you stream or download.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I accidentally cut the very thin white wire outside my house",
+    "output": "That is the main delicate fiber optic transmission line. You will lose all services until our specialized repair team can securely splice a brand new cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does heavy rain and bad weather affect my fiber connection speed",
+    "output": "Underground fiber optic glass is completely immune to water and weather but heavy storms can sometimes cause electrical power outages at our local distribution nodes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I accurately test my actual maximum internet speed",
+    "output": "Connect a modern laptop directly to the main modem port using a high quality ethernet cable and run a local speed test to get the most accurate result.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is a network ping spike and why do I keep getting them during matches",
+    "output": "Ping spikes happen when a small packet of data gets delayed in transit usually caused by someone else in the house suddenly starting a massive download.",
+    "lang": "en"
+  }
+]

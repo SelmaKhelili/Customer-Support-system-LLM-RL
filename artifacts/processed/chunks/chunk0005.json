@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I have an 'Unlimited' mobile data plan, but my speeds crawled to 3G speeds after two weeks. Is this a scam?",
+    "output": "It's not a scam, but it is a bit of marketing magic called the **Fair Usage Policy (FUP)**. Read the fine print: 'Unlimited' usually means unlimited *access* to the internet, not unlimited *high-speed* data. Once you hit a certain threshold (like 50GB or 100GB), the network intentionally throttles your speed to prevent network congestion for everyone else.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بتمرير كابل الألياف البصرية (Fibre) تحت السجاد، والآن الإنترنت لا يعمل. ما المشكلة؟",
+    "output": "كابل الألياف البصرية مصنوع من زجاج نقي دقيق جداً (بسمك شعرة الإنسان) ينقل الضوء. عندما قمت بوضعه تحت السجاد والمشي عليه، أو إذا قمت بثنيه بزاوية حادة (أكثر من 90 درجة)، فقد انكسرت الشعرة الزجاجية بالداخل أو انعكس الضوء ولم يعد يصل. ستحتاج إلى تقني لقص الكابل ولحامه من جديد بجهاز خاص.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi je n'arrive pas à ouvrir les ports de ma box pour mes caméras de sécurité ?",
+    "output": "Vous êtes probablement derrière un **CGNAT** (Carrier-Grade NAT). Comme il n'y a plus assez d'adresses IPv4 dans le monde, votre opérateur partage une seule adresse IP publique entre plusieurs clients. Vous n'avez donc pas votre propre IP publique directe, ce qui rend l'ouverture de ports impossible. Appelez votre service client et demandez une 'IP publique full stack' ou passez en IPv6.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Should I use 2.4GHz or 5GHz on my home router?",
+    "output": "Think of 2.4GHz as a marathon runner: it’s slow, but it can go very far and easily pass through thick walls. Think of 5GHz as a sprinter: it is incredibly fast, but it gets tired quickly and hates walls. Use 5GHz for your gaming console, PC, and TV in the same room. Use 2.4GHz for smart home devices and phones when you're out in the yard.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينتهي رصيد الإنترنت (4G) في هاتفي رغم أنني لا أقوم بتحميل أفلام؟",
+    "output": "التطبيقات في الخلفية هي 'اللصوص الصامتون'. النسخ الاحتياطي لصور جوجل أو iCloud، تحديثات التطبيقات، والأسوأ من ذلك كله: الفيديوهات عالية الدقة التي تعمل تلقائياً في إنستغرام وتيك توك. نصف ساعة من التمرير في تيك توك قد تستهلك 1 جيجابايت من البيانات. قم بتفعيل وضع 'توفير البيانات' في هاتفك واجعل التحديثات عبر الواي فاي فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il vrai que changer de DNS peut accélérer ma navigation ?",
+    "output": "Oui et non. Le DNS est comme l'annuaire téléphonique d'internet (il traduit 'google.com' en adresse IP). Changer les DNS de votre opérateur pour ceux de Cloudflare (1.1.1.1) ou Google (8.8.8.8) accélère le *temps de réponse* de vos recherches, donc les pages commencent à charger plus vite. Mais cela n'augmentera pas votre vitesse de téléchargement brut pour les gros fichiers.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My phone says I have 4 bars of 5G at the stadium, but nothing is loading. Why?",
+    "output": "You have a strong signal to the cell tower, but the tower itself is choked. Imagine a highway with perfect asphalt (your 5G signal), but there are 50,000 cars trying to exit at the exact same time (everyone at the stadium). The cellular backhaul is congested. Your best bet is switching your phone back to 4G or even 3G temporarily, as those bands might have less traffic at that specific moment.",
+    "lang": "en"
+  },
+  {
+    "instruction": "البينغ (Ping) يرتفع عندي في الألعاب كل يوم بعد الساعة 8 مساءً، لماذا؟",
+    "output": "هذا ما يسمى باختناق وقت الذروة (Prime-time Congestion). بعد الساعة 8 مساءً، يعود الجميع من العمل ويبدأون في مشاهدة الفيديوهات، التحميل، ولعب الألعاب في حيك. الكابل الرئيسي الذي يغذي منطقتك يصل إلى أقصى قدرته الاستيعابية. إذا كنت تستخدم ADSL، فهذه مشكلة شائعة. الحل الجذري هو الانتقال للألياف البصرية التي توفر سعة شبكة أكبر بكثير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Les adaptateurs CPL (prise électrique) sont-ils meilleurs que le Wi-Fi pour mon PC de bureau ?",
+    "output": "En général, le CPL offre une connexion plus *stable* que le Wi-Fi (moins de variations de ping), ce qui est idéal pour les jeux en ligne. Cependant, la vitesse dépend entièrement de la qualité de votre réseau électrique. Si votre maison est ancienne ou si le CPL est branché sur une multiprise avec un réfrigérateur, le signal sera bruité et la vitesse s'effondrera.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it safe to connect to the free airport Wi-Fi without a VPN?",
+    "output": "It's highly risky. Public open networks don't use encryption, meaning anyone connected to that same Wi-Fi can easily use 'packet sniffing' software to read the data leaving your device. While most major websites use HTTPS (which secures the site itself), a hacker can still see *which* sites you are visiting or try Man-in-the-Middle attacks. Always use a VPN on public Wi-Fi.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف إذا كان جيراني يسرقون الواي فاي الخاص بي؟",
+    "output": "أسهل طريقة هي الدخول إلى صفحة إعدادات المودم (غالباً عبر كتابة 192.168.1.1 في المتصفح) والبحث عن قسم 'Devices' أو 'DHCP Clients'. هناك سترى قائمة بكل الهواتف والحواسيب المتصلة. إذا وجدت جهازاً لا تعرفه، فقم فوراً بتغيير كلمة سر الواي فاي واحرص على اختيار تشفير WPA2 أو WPA3.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Roaming' et comment éviter des factures de 500 euros en voyage ?",
+    "output": "Le Roaming (itinérance) est lorsque votre téléphone se connecte à un réseau étranger. Les données coûtent alors une fortune (souvent 10€ le Mo hors UE). Pour éviter la crise cardiaque à votre retour : avant de prendre l'avion, désactivez les 'Données à l'étranger' dans vos réglages. Achetez ensuite une carte eSIM prépayée (comme Airalo) ou une puce locale dès votre arrivée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I just switched from a physical SIM to an eSIM. Can I switch it between phones easily?",
+    "output": "Unlike a physical piece of plastic you can easily pop out and swap, eSIMs are tied directly to the digital hardware of your phone. To move an eSIM to a new phone, you typically have to delete it from the old device first and then request a new QR code or digital transfer from your carrier's app. It’s more secure against theft, but slightly more annoying if you swap phones often.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ضوء 'LOS' في مودم الألياف البصرية الخاص بي يضيء باللون الأحمر، ماذا يعني؟",
+    "output": "ضوء LOS (Loss of Signal) باللون الأحمر هو بمثابة صافرة إنذار تعني أن المودم لا يتلقى أي ضوء من كابل الفايبر. هذا يحدث غالباً لسببين: إما أن الكابل انقطع في مكان ما (داخل المنزل أو في الشارع)، أو أن هناك عطل مركزي من مزود الخدمة. لا تحاول العبث بالإعدادات، فهذه مشكلة فيزيائية وتحتاج للاتصال بخدمة الزبائن لإرسال تقني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon opérateur m'envoie-t-il un message disant que j'ai consommé 80% de ma data alors qu'on est le 5 du mois ?",
+    "output": "Plusieurs coupables possibles : un smartphone qui a téléchargé une grosse mise à jour système (iOS/Android) via la 4G au lieu du Wi-Fi, ou vos applications comme Netflix/Spotify qui téléchargent automatiquement les épisodes pour le mode hors-ligne. Allez dans les réglages 'Réseau cellulaire' de votre téléphone pour identifier l'application qui a siphonné vos données.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My VPN slows down my gigabit connection to 200Mbps. Is the VPN provider scamming me?",
+    "output": "No, that’s just physics and cryptography at work. A VPN has to take every single piece of data leaving your PC, encrypt it with complex math, send it to a server in another country, decrypt it, and then send it to the website. That heavy processing takes time and overhead. Even the absolute best premium VPNs running lightweight protocols like WireGuard will cap out around 300-500Mbps.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أواجه تقطعات مستمرة في الواي فاي، وقال لي أحدهم أن أغير 'القناة' (Channel). ما المقصود بذلك؟",
+    "output": "الواي فاي عبارة عن موجات راديو مقسمة إلى 'قنوات'. إذا كنت تسكن في عمارة وتستخدم نفس القناة (مثلاً القناة 6) التي يستخدمها 5 من جيرانك، فستحدث تداخلات وتشويش، تماماً كأن يتحدث 6 أشخاص في نفس الغرفة بصوت عالٍ. ادخل لإعدادات المودم وغير القناة إلى 1، 6، أو 11 بالنسبة لتردد 2.4GHz، وستلاحظ استقراراً فورياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je viens de passer à la Fibre mais mon PC de bureau télécharge toujours à la même vitesse qu'avant. Pourquoi ?",
+    "output": "Le goulot d'étranglement s'est simplement déplacé ! Votre Box reçoit bien la vitesse de la Fibre, mais si vous utilisez un vieux câble Ethernet (Cat5) ou une carte réseau de PC datant de 10 ans limitée à '100 Mbps', vous ne pourrez jamais dépasser cette limite physique. Vérifiez que votre câble porte la mention 'Cat5e' ou 'Cat6' et que votre carte mère est 'Gigabit'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and how does it ruin my gaming?",
+    "output": "Bufferbloat happens when your router buffers (stores) too much data while someone else in the house is heavily downloading or uploading. This creates a massive traffic jam. Your game's tiny packets of movement data get stuck in line behind your sibling's massive 4K movie download packets, causing intense latency spikes. Fixing it requires enabling SQM (Smart Queue Management) in your router settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل حقاً المودم يستهلك طاقة كهربائية كبيرة ويجب إطفاؤه في الليل؟",
+    "output": "في الواقع، المودم يستهلك كهرباء أقل بكثير مما تتخيل (حوالي 5 إلى 12 واط كحد أقصى)، ما يعادل مصباح LED صغير. تركه يعمل طوال الليل يكلفك بضعة سنتيمترات نقدية في الشهر. بل على العكس، الأجهزة المصممة للبقاء قيد التشغيل (مثل المودم) قد تتلف دوائرها الكهربائية بسرعة أكبر بسبب صدمة الإقلاع المتكررة (إطفاء وتشغيل يومي).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon téléphone indique 'Appels Wi-Fi' (VoWiFi). Ça sert à quoi ?",
+    "output": "C'est une fonction géniale si vous habitez dans une zone où le réseau mobile passe mal (comme un sous-sol ou une maison aux murs très épais). Au lieu de chercher l'antenne relais de votre opérateur, votre téléphone fait transiter vos appels vocaux et SMS classiques de manière invisible via votre box Wi-Fi. Cela ne vous coûte rien de plus, ça utilise juste internet comme pont.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is my PS5 downloading games at only 30Mbps when my internet speed is 500Mbps?",
+    "output": "Because Sony's servers are the bottleneck, not your internet! When millions of people are downloading the latest Call of Duty update at the same time, the PlayStation Network limits everyone's speed so their servers don't crash. Put your console in 'Rest Mode'—it pauses background tasks and usually speeds up the download significantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لدي إنترنت ألياف بصرية سريع، لكن اشتراك الـ IPTV يتقطع دائماً أثناء مباريات كرة القدم المهمة. هل تقومون بحظر السيرفرات؟",
+    "output": "نحن لا نحظر مبارياتك! المشكلة تكمن في سيرفر الـ IPTV الذي تشترك فيه. هذه السيرفرات غير الرسمية غالباً ما تعتمد على أجهزة رخيصة لا تتحمل ضغط مئات الآلاف من المستخدمين الذين يتصلون في نفس اللحظة لمشاهدة المباريات الكبرى. الإنترنت لديك مثل طريق سريع فارغ، لكن باب الملعب (السيرفر) ضيق جداً ومزدحم!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le voyant 'LOS' clignote en rouge sur mon boîtier fibre. Qu'est-ce que je dois faire ?",
+    "output": "LOS signifie 'Loss of Signal' (Perte de signal). C'est le signal de détresse de votre box ! Ça veut dire que la lumière laser n'arrive plus jusqu'à chez vous. Soit le câble optique a été plié ou cassé dans votre maison, soit un technicien a débranché votre ligne par erreur dans l'armoire de rue. Ne touchez à rien et appelez le support, un technicien doit intervenir avec un laser de test.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between Wi-Fi 6 and Wi-Fi 6E? Is the 'E' just marketing?",
+    "output": "For once, it's not just marketing! Wi-Fi 6 uses the same crowded 2.4GHz and 5GHz bands we've used for years. The 'E' in 6E stands for 'Extended' and it unlocks a massive, brand-new 6GHz band. Think of it as a VIP highway built right above the regular highway, completely empty and free from your neighbors' interference. But, you need a 6E-compatible phone to drive on it!",
+    "lang": "en"
+  },
+  {
+    "instruction": "اشتريت هاتفاً جديداً والإنترنت (4G) لا يعمل رغم أن المكالمات تعمل. ما الحل؟",
+    "output": "هاتفك الجديد لا يعرف 'عنوان' بوابة الإنترنت الخاصة بنا! تحتاج إلى إعداد ما يسمى بـ APN (نقاط الوصول). اذهب إلى إعدادات شبكة الجوال، أضف APN جديد، واكتب اسم الشركة في خانة الاسم وكلمة 'internet' في خانة الـ APN. احفظ الإعدادات، أعد تشغيل الهاتف، وستظهر لك علامة الـ 4G فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je risque une amende si je télécharge des torrents ?",
+    "output": "L'opérateur télécom ne surveille pas activement ce que vous téléchargez. Par contre, les autorités surveillent les réseaux publics de torrents. Si votre adresse IP publique est repérée en train de partager un film protégé par des droits d'auteur, ils nous demandent de vous identifier, et nous y sommes légalement obligés. Utilisez des plateformes légales pour dormir sur vos deux oreilles !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Should I set up a 'Guest Wi-Fi' network, or just give my friends the main password?",
+    "output": "Always use the Guest Wi-Fi! Giving out your main password is like handing over the master keys to your house. Your main network connects to your smart cameras, personal computers, and hard drives. A Guest network creates an invisible wall, giving them an internet connection but keeping them locked out of your internal devices. Plus, it's easier to change the guest password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أحاول فتح منافذ (Port Forwarding) في راوتر 4G للعب أونلاين ولكن لا ينجح الأمر. لماذا؟",
+    "output": "لأنك لست متصلاً بالإنترنت مباشرة! شبكات الـ 4G تستخدم تقنية تسمى CGNAT. هذا يعني أنك تتشارك نفس عنوان الـ IP العام (Public IP) مع مئات المستخدمين الآخرين في نفس المنطقة. لا يمكنك فتح منافذ لأنك لا تملك الـ IP لوحدك. الحل الوحيد لفتح المنافذ هو الحصول على اشتراك إنترنت أرضي (ADSL أو ألياف).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quand je passe un appel téléphonique, mon téléphone quitte la 4G et passe en 3G. C'est normal ?",
+    "output": "Oui, si la fonction 'VoLTE' (Voice over LTE) n'est pas activée ! Historiquement, la 4G était conçue uniquement pour internet, pas pour la voix. Donc, le téléphone 'rétrograde' en 3G pour gérer l'appel. Si vous voulez surfer sur internet à haute vitesse pendant que vous êtes au téléphone, allez dans vos réglages cellulaires et activez la VoLTE (Appels 4G).",
+    "lang": "fr"
+  }
+]

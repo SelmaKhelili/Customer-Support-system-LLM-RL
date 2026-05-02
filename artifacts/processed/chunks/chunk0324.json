@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا تومض لمبة 'Internet' بسرعة كبيرة؟",
+    "output": "هذا يعني أن هناك تبادلاً كثيفاً للبيانات (تحميل أو مشاهدة فيديو). الوميض هو دليل على أن المودم يقوم بعمله. إذا كانت اللمبة ثابتة والإنترنت مقطوعة، فهذا يعني أن المودم متصل بالشبكة ولكنه لم يحصل على 'هوية' (IP) من الشركة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux mettre ma box derrière la télé ?",
+    "output": "Mauvaise idée. La structure métallique de la télé et ses composants électroniques bloquent et parasitent les ondes Wi-Fi. Votre signal sera bien plus faible de l'autre côté du salon. Placez-la sur un meuble dégagé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Band Steering'?",
+    "output": "It's a feature where the router automatically pushes faster devices to the 5GHz band and slower/faraway ones to 2.4GHz. It prevents the slow devices from clogging up the high-speed lane. Turn it on for a more intelligent network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة رقم هاتفي الثابت من المودم؟",
+    "output": "ادخل لصفحة الإعدادات، ابحث عن تبويب 'Voice' أو 'VoIP'. ستجد خانة مكتوب فيها 'User Name'؛ الرقم الموجود هناك (يبدأ بـ 023 أو 025 مثلاً) هو رقم هاتفك الثابت المرتبط بالألياف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment réinitialiser un modem Idoom Fiber sans le bouton reset ?",
+    "output": "Si vous avez accès à l'interface web, allez dans 'System Management' > 'Device Management' et cliquez sur 'Restore Default'. C'est plus propre que d'utiliser un cure-dent dans le petit trou arrière, et ça fait la même chose.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi doesn't have a valid IP configuration' on a Laptop?",
+    "output": "Open Device Manager, right-click your Wi-Fi adapter, and select 'Uninstall device'. Don't worry, just restart your laptop. Windows will automatically reinstall the driver with fresh, clean settings. This fixes 90% of software-related Wi-Fi bugs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني 'Dual Band' المكتوبة على علبة المودم؟",
+    "output": "تعني أن المودم يبث موجتين: 2.4GHz (للمسافات البعيدة) و 5GHz (للسرعات العالية). هو مثل وجود طريقين في منزلك؛ واحد للشاحنات البطيئة والآخر للسيارات السريعة. تأكد دائماً من ربط هاتفك بموجة الـ 5GHz لأفضل أداء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le canal Wi-Fi pour éviter les interférences ?",
+    "output": "Oui, c'est même conseillé si vous vivez dans un bâtiment avec beaucoup de voisins. Sur le 2.4GHz, utilisez les canaux **1, 6 ou 11**. Sur le 5GHz, le canal **36 ou 44** est généralement très stable et moins encombré.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'TWT' (Target Wake Time) in Wi-Fi 6 routers?",
+    "output": "TWT allows the router to tell your phone exactly when to 'wake up' its Wi-Fi chip to receive data and when to sleep. This significantly saves battery life on your smartphone and laptop. It's like having a scheduled appointment instead of waiting in line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'السبليتر' (Splitter) مع مودم الألياف؟",
+    "output": "لأن 'السبليتر' مخصص للـ ADSL فقط لفصل تداخل الترددات في النحاس. في الألياف، الهاتف يخرج مباشرة من المودم. لا تضع أي سبليتر بين علبة الجدار والمودم؛ الكابل الأصفر يجب أن يركب مباشرة في فتحة PON.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est piratée ?",
+    "output": "Si vous voyez des sites web bizarres s'ouvrir tout seuls, ou si vous remarquez que vos paramètres DNS ont changé sans votre accord. Un autre signe : votre voyant internet clignote énormément alors que tous vos appareils sont éteints.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I limit the Wi-Fi speed for a specific guest?",
+    "output": "In newer ZTE/Huawei routers, look for 'Bandwidth Control' or 'QoS'. You can assign a maximum speed (e.g., 5 Mbps) to a specific device's MAC address. They can browse the web, but they won't lag your Netflix stream or your game.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Mu-MIMO'؟",
+    "output": "تسمح للمودم بالتحدث مع عدة أجهزة في نفس اللحظة. في المودمات القديمة، كان المودم يتحدث مع جهاز واحد ثم ينتقل للثاني بسرعة البرق. مع Mu-MIMO، يمكنه إرسال البيانات لأربعة هواتف معاً، مما يقلل الانتظار واللاغ بشكل كبير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je installer ma box dans la cuisine ?",
+    "output": "Mauvaise idée ! La vapeur, la graisse de cuisson et surtout le micro-ondes vont détériorer les composants et perturber le signal. Gardez votre box dans un endroit sec et propre comme le salon ou un couloir central.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check my data usage on Algeria Telecom 4G LTE?",
+    "output": "Go to **192.168.8.1** in your browser. Log in (usually admin/admin) and look for the 'Statistics' or 'Data Usage' tab. It will show exactly how many GBs you have left from your 1TB or monthly plan.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا احترق 'ترانسفو' (محول) المودم؟",
+    "output": "لا تحاول إصلاحه. اشترِ واحداً جديداً بنفس القوة: غالباً يكون 12 فولت (12V) و 1.5 أو 2 أمبير (2A). تأكد أن رأس القابس يطابق فتحة المودم. استخدام محول بقوة فولت أعلى (مثل 19V) سيحرق المودم فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer le filtrage parental sur ma box Idoom ?",
+    "output": "Allez dans 'Security' > 'Parental Control'. Vous pouvez définir des plages horaires (ex: couper le Wi-Fi à 22h pour les enfants) ou bloquer des mots-clés spécifiques. C'est un bon moyen de gérer le temps d'écran en famille.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'UPnP' and why is it sometimes dangerous?",
+    "output": "UPnP lets apps open ports on your router automatically for gaming or calls. It’s convenient but dangerous because malware could also open a 'backdoor' to your PC. If you're a high-security user, disable it and open ports manually.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'Incorrect Password' رغم أنني متأكد منها؟",
+    "output": "تأكد من لغة لوحة المفاتيح في هاتفك (فرنسية أو إنجليزية) ومن حالة الحروف (كبيرة أو صغيرة). أيضاً، بعض الأجهزة لا تقبل الرموز الخاصة المعقدة. جرب تغيير كلمة السر في المودم إلى شيء بسيط بالحروف والأرقام فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble de fibre optique de 50 mètres ?",
+    "output": "Techniquement oui, la fibre ne perd pas de signal sur cette distance. Mais vous ne trouverez pas de câble jaune pré-connecté aussi long facilement. Il vaut mieux laisser la box près de l'entrée et tirer un câble Ethernet (Cat6) vers la pièce voulue.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find my MAC address on an Android phone?",
+    "output": "Go to Settings > About Phone > Status (or Hardware Information). Look for 'Wi-Fi MAC address'. It looks like this: `00:0A:95:9D:68:16`. You need this if you want to set up special security rules on your router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني 'ONU' و 'ONT'؟",
+    "output": "هما نفس الشيء تقريباً؛ الجهاز الذي يركبه لك التقني (المودم). ONT تعني Optical Network Terminal. وظيفته تحويل إشارات الضوء القادمة من الألياف إلى إشارات كهربائية (إنترنت) يفهمها هاتفك وحاسوبك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est compatible Wi-Fi 6 ?",
+    "output": "Regardez sous la box ou sur l'étiquette. Si vous voyez le standard **802.11ax**, c'est du Wi-Fi 6. Si vous voyez 802.11ac, c'est du Wi-Fi 5. Le Wi-Fi 6 est bien meilleur pour gérer plusieurs téléphones connectés en même temps sans ramer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Guest Network' isolation?",
+    "output": "When you create a Guest Wi-Fi, ensure 'SSID Isolation' is ON. This means your guests can use the internet, but they cannot see each other's phones or access your main network's files. It’s like having a separate guest house for your internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل الواي فاي في الطابق الثاني من منزلي؟",
+    "output": "إشارة الواي فاي تضعف جداً عند اختراق 'الدالة' (الأسمنت المسلح). الحل ليس مودم أقوى، بل وضع 'نقطة وصول' (Access Point) في الطابق الثاني مربوطة بكابل إيثرنت مع المودم الرئيسي. هذا هو الحل الوحيد المضمون.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment changer mon adresse IP sans redémarrer ma box ?",
+    "output": "Sur une box Idoom Fiber, c'est impossible car l'IP est liée à votre session PPPoE. Vous devez obligatoirement 'déconnecter' et 'reconnecter' la session dans l'interface ou éteindre/rallumer la box pour obtenir une nouvelle IP publique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam content servers unreachable' in Algeria?",
+    "output": "This is often a DNS or routing glitch. 1. Go to Steam Settings > Downloads > Clear Download Cache. 2. Change the download region to 'Marseille' or 'Frankfurt'. This forces Steam to use a different route that might be cleaner than the local one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'DMZ' وهل هي آمنة؟",
+    "output": "تسمح بفتح كل بوابات الإنترنت لجهاز واحد (مثل البلايستيشن). هي رائعة للألعاب لأنها تحل مشاكل الـ NAT، لكنها **غير آمنة** للحواسيب لأنها تتركها مكشوفة تماماً للهجمات. استخدمها فقط مع أجهزة الألعاب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse est limitée à 10 Mbps sur mon PC ?",
+    "output": "Vérifiez si votre carte réseau n'est pas réglée sur '10 Mbps Half Duplex'. Allez dans les propriétés de la carte réseau > Configuration > Avancé > Vitesse et Duplex. Réglez-le sur 'Négociation automatique' ou '1.0 Gbps Full Duplex'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Ping' and how can I lower it?",
+    "output": "Ping is the travel time of data. To lower it: 1. Use an Ethernet cable (NEVER Wi-Fi for gaming). 2. Close all background apps like OneDrive or Chrome. 3. Make sure no one else is watching 4K YouTube on your network while you play.",
+    "lang": "en"
+  }
+]

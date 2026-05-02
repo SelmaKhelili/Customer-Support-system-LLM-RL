@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Si j'achete mon propre routeur haut de gamme, dois-je toujours utiliser la vilaine box du FAI ?",
+    "output": "Dans presque toutes les installations fibre et VDSL modernes, oui. La box du FAI contient un modem physique qui authentifie votre ligne aupres de l'armoire de rue avec une technologie proprietaire. Vous ne pouvez pas brancher un cable telephonique ou fibre brut dans un routeur de magasin classique. Vous devez brancher le nouveau routeur a la box du FAI.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My phone battery drains incredibly fast when I am in a building with 1 bar of 4G signal. Why?",
+    "output": "When cellular reception is poor, your phone panic-searches for a better connection. The phone modem dramatically increases its transmission power to try and yell louder to reach the distant cell tower through the concrete walls. This massive burst of radio power drains your battery rapidly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "تستنزف بطارية هاتفي بسرعة لا تصدق عندما أكون في مبنى به شريط واحد من إشارة 4G. لماذا؟",
+    "output": "عندما يكون استقبال الهاتف الخلوي ضعيفا، يبحث هاتفك بجهد عن اتصال أفضل. يزيد المودم الداخلي للهاتف من قوة الإرسال بشكل كبير ليحاول الصراخ بصوت أعلى للوصول إلى البرج الخلوي البعيد عبر الجدران الخرسانية. هذا الاندفاع الهائل لطاقة الراديو يستنزف بطاريتك بسرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "La batterie de mon telephone se vide tres vite quand je suis dans un batiment avec 1 barre de 4G. Pourquoi ?",
+    "output": "Quand la reception reseau est mauvaise, votre telephone cherche desesperement une meilleure connexion. Le modem du telephone augmente considerablement sa puissance d'emission pour essayer de crier plus fort vers l'antenne eloignee a travers les murs en beton. Cette decharge massive d'energie radio vide votre batterie tres rapidement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I leave my router turned off for a month while I am away on vacation?",
+    "output": "It is safe, but be aware that some ISPs monitor lines for automatic diagnostics. If a line is dead for 30 days, their automated systems might assume the line is abandoned and lower its digital profile to stabilize the grid. When you return, it might take a few days or a support call for speeds to return to normal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I brought my unlocked phone to your network but I cannot send picture messages or use mobile data.",
+    "output": "You need to update your Access Point Name settings. Go to your network settings and add a new APN profile using the exact values provided on our support page to route data correctly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My gaming console warns about a Strict NAT type and I cannot join voice chats.",
+    "output": "This happens when two routers are chained together. You need to log into your service provider modem and enable Bridge Mode so your personal router can manage the network IP assignments directly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The PON indicator on my fiber box is blinking green continuously.",
+    "output": "A blinking PON light means the terminal is trying to establish a connection with our central office but failing. We may need to reauthorize your device serial number in our system. Please contact us to refresh your profile.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My older laptop cannot find my new Wi-Fi 6 router network.",
+    "output": "Older wireless adapters sometimes do not recognize the new AX standard. You can resolve this by updating your laptop network drivers or by accessing the router settings to enable legacy compatibility mode.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Websites take ten seconds to start loading but then download very fast.",
+    "output": "This delay is usually caused by slow domain name resolution. You can fix this by changing the primary and secondary DNS server addresses in your router settings to faster public servers like those from Google or Cloudflare.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I cannot access my home storage drive from outside my local network.",
+    "output": "To access local storage remotely you must set up port forwarding. Log into your router and map the specific port your drive uses to its static local IP address to allow external traffic through the firewall.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone shows full 5G outside but immediately drops to LTE when I enter a building.",
+    "output": "High frequency 5G bands offer great speeds but struggle to penetrate solid structures like concrete walls. Your phone automatically switches to lower frequency LTE bands indoors to maintain a stable connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am trying to host a multiplayer server but my friends cannot connect to my public IP address.",
+    "output": "Our network utilizes Carrier Grade NAT to share public IPv4 addresses among multiple users which blocks incoming connections. You will need to request a dedicated static IP address to host external servers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I upgraded to a gigabit fiber plan but my desktop computer is only getting a hundred megabits per second.",
+    "output": "Check the ethernet cable connecting your computer to the router. Older Cat5 cables are physically limited to lower speeds. Upgrading to a Cat5e or Cat6 cable will unlock your full gigabit bandwidth.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is it better to connect my mesh network nodes with ethernet cables or leave them wireless?",
+    "output": "Wiring your mesh nodes is called a wired backhaul and it is highly recommended. It dedicates all the wireless bandwidth to your devices resulting in significantly lower latency and higher speeds across your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Le voyant LOS de mon boitier fibre optique clignote en rouge.",
+    "output": "Le voyant rouge LOS indique une perte totale du signal optique. Cela signifie que le cable en fibre de verre est probablement plie ou coupe. Une intervention technique est necessaire pour verifier la ligne physique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Quelle est la difference entre les reseaux 2.4 GHz et 5 GHz de ma box ?",
+    "output": "La bande 2.4 GHz offre une plus grande portee et traverse mieux les murs mais est plus lente. La bande 5 GHz fournit des vitesses nettement superieures mais sur une distance plus courte et sans obstacles majeurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je suis en voyage et j ai active l itinerance mais je n ai pas internet.",
+    "output": "Assurez vous que les parametres de votre point d acces reseau sont configures pour l itinerance internationale. Verifiez aussi dans votre espace client que l option de donnees a l etranger n est pas bloquee.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J entends des gresillements sur ma ligne fixe et ma connexion ADSL coupe souvent.",
+    "output": "Ce probleme est typiquement lie a un filtre ADSL defectueux. Ce filtre separe la voix des donnees internet. Essayez de remplacer le filtre branche sur votre prise murale principale pour stabiliser la ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon ordinateur affiche un message indiquant un conflit d adresse IP.",
+    "output": "Cela se produit quand deux appareils de votre maison tentent d utiliser la meme adresse locale en meme temps. Redemarrez votre routeur pour forcer le serveur DHCP a redistribuer de nouvelles adresses a tous vos equipements.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je capte tres mal le reseau mobile a l interieur de ma maison de campagne.",
+    "output": "Vous pouvez activer la fonction Appels Wi Fi dans les reglages de votre smartphone. Cela utilisera votre connexion internet fixe pour faire passer vos appels cellulaires et vos messages avec une qualite parfaite.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mes appels video laguent enormement quand une personne de la maison telecharge un gros fichier.",
+    "output": "C est un probleme de saturation de bande passante. Vous pouvez activer la qualite de service dans les parametres de votre routeur pour donner une priorite maximale au trafic video sur les gros telechargements.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma connexion internet devient tres lente des que j active mon VPN pour le teletravail.",
+    "output": "Un reseau prive virtuel chiffre toutes vos donnees et les redirige vers un serveur distant ce qui reduit forcement la vitesse. La perte de debit depend de la puissance du cryptage et de l eloignement physique du serveur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Apres une coupure de courant ma box ne demarre plus et un seul voyant clignote.",
+    "output": "Votre modem est probablement bloque en mode de recuperation suite a un echec de demarrage. Utilisez un petit outil pour maintenir le bouton de reinitialisation enfonce pendant trente secondes afin de restaurer les parametres d usine.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon reseau sans fil est tres lent le soir dans mon appartement.",
+    "output": "Dans un immeuble les box de vos voisins creent des interferences sur les memes frequences. Connectez vous a l interface de votre box et changez le canal de diffusion manuellement pour choisir une frequence moins encombree.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "تومض لمبة الإنترنت باللون الأحمر ولا يمكنني تصفح أي مواقع.",
+    "output": "هذا يعني أن المودم يفشل في المصادقة مع خوادم الشركة. يرجى الدخول إلى صفحة إعدادات المودم والتأكد من إدخال اسم المستخدم وكلمة المرور الخاصة باشتراكك بشكل صحيح دون أي مسافات إضافية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد استخدام راوتر ألعاب احترافي بدلا من جهاز الشركة. كيف أربط بينهما؟",
+    "output": "للحصول على أفضل أداء يجب عليك الدخول إلى إعدادات مودم الشركة وتفعيل وضع الجسر. هذا سيجعل المودم يعمل كمستقبل للإشارة فقط بينما يتولى راوتر الألعاب الخاص بك عملية توزيع العناوين وإدارة الشبكة بالكامل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لدي العديد من الأجهزة الذكية في المنزل وبعضها يرفض الاتصال بالشبكة اللاسلكية رغم صحة كلمة المرور.",
+    "output": "قد يكون جهاز التوجيه الخاص بك قد استنفد جميع عناوين الشبكة المحلية المتاحة. يمكنك حل هذه المشكلة بالدخول إلى الإعدادات وزيادة النطاق الرقمي لخادم توزيع العناوين لاستيعاب عدد أكبر من الأجهزة المتصلة في نفس الوقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الإشارة الخلوية معدومة في القبو ولا أستقبل أي مكالمات.",
+    "output": "يمكنك التغلب على هذه المشكلة باستخدام جهاز مقوي إشارة داخلي. يتم تركيب هوائي على السطح لالتقاط الإشارة وتمريرها عبر كابل إلى وحدة داخلية تبث التغطية الخلوية داخل القبو.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "قمت بإخفاء اسم شبكة الواي فاي والآن لا أعرف كيف أربط تلفازي الذكي بها.",
+    "output": "للاتصال بشبكة مخفية يجب عليك إدخال البيانات يدويا في إعدادات التلفاز. اختر إضافة شبكة جديدة ثم اكتب اسم الشبكة بدقة وحدد نوع التشفير الصحيح وأخيرا أدخل كلمة المرور الخاصة بك للاتصال.",
+    "lang": "ar"
+  }
+]

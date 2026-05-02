@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I enable 'Guest Network Isolation' and why is it important?",
+    "output": "In your Guest Network settings, check 'Isolate' or 'Access Intranet: Disable'. This prevents guests from seeing or accessing your private devices (like NAS, printers, or cameras) while still letting them use the internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الإنترنت' في الخارج (Roaming) بأقل تكلفة.",
+    "output": "تجنب استخدام الإنترنت بالتعريفة العادية في الخارج. ننصح بتفعيل 'جواز سفر الإنترنت' (Roaming Pass) قبل مغادرتك عبر تطبيقنا؛ سيعطيك حجماً محدداً من البيانات بسعر ثابت ومعقول جداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box chauffe trop ?",
+    "output": "Si le boîtier est brûlant au toucher et que vous remarquez des déconnexions fréquentes ou un ralentissement du Wi-Fi, elle surchauffe. Placez-la verticalement dans un endroit aéré et évitez de poser des objets dessus.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Dynamic DNS' with my own custom domain name?",
+    "output": "Yes, if your domain provider (like Namecheap or Google Domains) supports DDNS. You will need to enter the provider's API credentials into your router's DDNS settings to link your custom domain to your home IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يختفي 'رصيد المكالمات' الخاص بي دون أن أتصل بأحد؟",
+    "output": "تحقق من 'الاشتراكات النشطة'؛ ربما أنت مشترك في خدمة رسائل إخبارية أو ألعاب تخصم رصيداً يومياً. يمكنك إلغاء جميع هذه الخدمات بطلب الكود *154# واختيار 'إلغاء الكل'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon adresse IP de 'France' à 'Algérie' sur mon téléphone ?",
+    "output": "Votre adresse IP dépend du réseau auquel vous êtes connecté. Si vous êtes en Algérie et que vous voyez une IP française, c'est que vous utilisez probablement un VPN. Désactivez-le pour retrouver votre IP locale algérienne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'DHCP Lookup Failed' on my Android device?",
+    "output": "This happens when your phone can't get an IP from the router. Try restarting the router first. If it persists, set a 'Static IP' in your phone's Wi-Fi settings (e.g., 192.168.1.50) to bypass the DHCP process.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الجيل الخامس' (5G) في هاتف هواوي.",
+    "output": "اذهب إلى الإعدادات > شبكة الجوال > البيانات الخلوية > وضع الشبكة المفضل، واختر '5G/4G/3G/2G تلقائي'. تأكد أيضاً من أنك في منطقة تدعم الـ 5G ومن استخدام شريحة USIM متوافقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble de fibre optique est 'plié' au-delà du seuil critique ?",
+    "output": "Si la gaine présente une marque blanche ou une pliure à angle droit, la fibre interne est probablement endommagée. Le signal sera soit très faible (latence élevée), soit inexistant (voyant LOS rouge).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I request a 'Usage Report' for my child's SIM card to see which apps they use?",
+    "output": "We only track data volume (how many MBs), not specific app usage, for privacy reasons. To monitor specific apps, we recommend using 'Google Family Link' or 'Apple Screen Time' on the child's device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع إجراء 'مكالمات فيديو' عبر تطبيق فيسبوك ماسنجر؟",
+    "output": "تأكد من تحديث التطبيق ومنح 'صلاحيات الكاميرا والميكروفون'. إذا كانت جودة الإنترنت ضعيفة، قد يمنع التطبيق الفيديو تلقائياً. جرب الاتصال عبر الواي فاي بدلاً من بيانات الهاتف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Onduleur' de PC pour mon modem ?",
+    "output": "Oui, c'est tout à fait possible et recommandé. Cela protégera le modem contre les coupures de courant et les variations de tension, vous permettant de garder internet durant les petites pannes électriques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I enable 'IPv6' on my TP-Link router?",
+    "output": "Go to Advanced > IPv6. Enable the switch, select 'Dynamic IP' (SLAAC) as the connection type, and ensure 'Share same PPPoE session with IPv4' is checked. This allows you to browse modern IPv6-only websites.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الإنترنت' عبر جهاز الصراف الآلي (ATM).",
+    "output": "حالياً، يمكنك 'شحن الرصيد' فقط عبر ATM. بعد الشحن، يجب عليك الدخول لتطبيقنا أو طلب الكود *444# لاختيار الباقة التي تريدها وتفعيلها باستخدام الرصيد الذي شحنته.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma connexion est bridée à cause d'un téléchargement illégal ?",
+    "output": "Nous ne pratiquons pas de bridage ciblé basé sur le contenu. Si votre vitesse chute, c'est généralement dû à une saturation locale ou un problème technique. Vérifiez toujours si vous n'avez pas atteint votre quota mensuel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 3306' to access my MySQL database remotely?",
+    "output": "Yes, but this is extremely risky. Port 3306 is a major target for brute-force attacks. We recommend using an SSH Tunnel (Port 22) to access your database securely instead of opening 3306 directly to the internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتم قطع 'الإنترنت' عني عند هطول الأمطار الغزيرة؟",
+    "output": "هذا يشير غالباً لوجود رطوبة في 'علبة التوزيع' الخارجية أو تضرر في عوازل الكابلات النحاسية (ADSL). يرجى تقديم طلب صيانة لفحص الكابلات الخارجية والتأكد من عزلها جيداً ضد مياه الأمطار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon décodeur TV par satellite pour un décodeur IPTV ?",
+    "output": "Oui, si vous avez une connexion internet haut débit (Fibre ou ADSL > 10 Mbps). L'IPTV offre plus de services interactifs (Replay, VOD) et ne nécessite pas de parabole sur votre toit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Authentication Error' on my Wi-Fi even though the password is correct?",
+    "output": "Try changing the 'Encryption Type' in your router from 'WPA2/WPA3 Mixed' to 'WPA2-AES' only. Some older devices get confused by the mixed mode and fail to authenticate even with the right password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خدمة الرقم الخاص' (Private Number) عند الاتصال.",
+    "output": "هذه الخدمة مخصصة لجهات معينة وبشروط محددة. للأفراد، يمكنك تجربة إخفاء معرف المتصل من إعدادات الهاتف، ولكن معظم الشبكات الحديثة تحجب هذه المكالمات أو تظهرها كـ 'رقم غير معروف'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est compatible avec la 'Fibre 1 Giga' ?",
+    "output": "Vérifiez si les ports Ethernet à l'arrière sont marqués 'GE' (Gigabit Ethernet) ou si le modèle est récent (après 2022). Si les ports sont 'FE' (Fast Ethernet), vous serez limité à 100 Mbps même avec un forfait 1 Giga.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 5060' for my own SIP server at home?",
+    "output": "Port 5060 is often used by the modem's built-in VoIP service. To use your own SIP server, you might need to use an alternative port like 5061 or disable the modem's internal telephony service first.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي 'سرعة منخفضة' جداً في سبيد تست (Speedtest)؟",
+    "output": "تأكد من إغلاق جميع التحميلات وتطبيقات البث قبل الاختبار. جرب تغيير 'الخادم' (Server) في تطبيق سبيد تست إلى خادم تابع لشركتنا للحصول على أدق نتيجة لسرعة خطك الفعلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je demander un remboursement pour un forfait activé par erreur ?",
+    "output": "Une fois qu'un forfait est activé et que la consommation a commencé, il n'est plus remboursable. Si vous ne l'avez pas du tout utilisé, contactez immédiatement le service client pour une éventuelle annulation exceptionnelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I enable 'MAC Address Filtering' on a Huawei HG8245H?",
+    "output": "Go to Security > WLAN MAC Filter Configuration. Enable the filter, select 'Whitelist' to only allow your devices, and click 'New' to add your device's MAC address. This is the strongest way to prevent unauthorized Wi-Fi access.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'إنترنت مجاني' ليلاً كما كان سابقاً.",
+    "output": "عروض الإنترنت المجاني الليلي تم استبدالها بـ 'باقات ليلية' غير محدودة بأسعار رمزية جداً. يمكنك تفعيلها عبر الكود *444# والاستمتاع بالتحميل طوال الليل دون القلق من استهلاك باقتك الأساسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I performed a factory reset on my modem and now the internet light is red. What did I do wrong?",
+    "output": "When you factory reset, you erase your 'PPPoE' credentials (your specific internet username and password). You need to log back into 192.168.1.1 and re-enter them. If you don't have them, check your original contract or call 100 to have them resent via SMS.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تصلني رسائل باستهلاك 80% من الباقة وأنا لم أستخدم الإنترنت كثيراً هذا اليوم؟",
+    "output": "قد يكون هاتفك قام بتحديث التطبيقات تلقائياً أو مزامنة الصور مع السحابة (Cloud) في الخلفية. تأكد من إيقاف 'التحديث التلقائي' عبر بيانات الهاتف في متجر التطبيقات، وتحقق من إحصائيات الاستهلاك في إعدادات جهازك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux demander un technicien pour déplacer ma prise téléphonique dans une autre chambre ?",
+    "output": "Oui, c'est une intervention appelée 'Déplacement de prise'. Vous pouvez en faire la demande en agence. Des frais d'intervention et de câblage seront ajoutés à votre prochaine facture, car cela nécessite du matériel supplémentaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm using a dual-SIM phone. Can I use data from your SIM and calls from another operator simultaneously?",
+    "output": "Yes, modern dual-SIM phones allow you to assign 'Data' to one SIM and 'Calls/SMS' to another. Just go to Settings > SIM Card Manager and select our SIM for the 'Data' connection to enjoy your active bundle.",
+    "lang": "en"
+  }
+]

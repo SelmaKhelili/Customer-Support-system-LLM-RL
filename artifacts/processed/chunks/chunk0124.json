@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I return my rented equipment?",
+    "output": "You can drop the equipment off at any of our retail stores, or request a prepaid shipping label through your online portal to mail it back to us via the post office free of charge.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can someone else manage my account?",
+    "output": "Yes, you can add an 'Authorized User' (like a spouse or roommate) through your account settings. They will be able to call support, upgrade plans, and pay bills, but they cannot cancel the service.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is there a discount for paperless billing?",
+    "output": "Yes! We offer a monthly discount if you enroll in AutoPay and Paperless Billing. It saves you money and helps the environment. You can activate this in the 'Billing' section of your app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is a 'Traceroute' and how does it help?",
+    "output": "Traceroute is a diagnostic tool that maps the exact path your data takes across the internet, hopping from router to router. It helps our advanced tech team pinpoint exactly where your connection is slowing down or failing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my router have a USB port?",
+    "output": "The USB port allows you to plug in a flash drive or external hard drive to share files easily across your home network. Some routers also allow you to plug in a 4G LTE USB modem for backup internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can an IP conflict break my network?",
+    "output": "Yes! An IP conflict happens when two devices are assigned the same local IP address. They will fight for the connection, causing both to drop offline. Restarting the router will clear the DHCP table and fix this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does a 'Spoofed MAC address' mean?",
+    "output": "MAC spoofing is when a device temporarily changes its hardware identifier. Modern smartphones do this by default ('Private Wi-Fi Address') to protect your privacy, but it can sometimes interfere with router parental controls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can a bad power supply reduce internet speeds?",
+    "output": "It's uncommon, but yes. If the router's power adapter is failing and not providing enough current, the router's processor will throttle down or the Wi-Fi radios will weaken, causing slow speeds or random reboots.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do I need a Cat6 cable for Gigabit internet?",
+    "output": "Older cables like Cat5 are physically limited to 100Mbps. Cat6 cables have tighter twisted wire pairs and better shielding, which allows them to carry a full Gigabit (1000Mbps) of data without interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is UPnP and is it a security risk?",
+    "output": "Universal Plug and Play allows devices (like consoles) to automatically open firewall ports they need. While convenient for gaming, it can be a security risk as malicious software could theoretically use it to open ports without your permission.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does a VPN hide my IP address?",
+    "output": "Yes. When you use a VPN, websites and online games will only see the IP address of the VPN server you connected to, keeping your actual home IP address and geographical location hidden.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use my laptop as a Wi-Fi hotspot?",
+    "output": "Yes! Both Windows and Mac allow you to share your internet connection. This is useful if you have a wired connection to the laptop and want to broadcast a Wi-Fi signal to your phone in a hotel room.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What happens during a localized network outage?",
+    "output": "During a local outage, a physical line may be cut or a neighborhood node has lost power. Our dispatch team is alerted automatically. Your router will usually show a red light until our field technicians repair the physical damage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi ma facture a augmenté de 5€ ce mois-ci ?",
+    "output": "Cette augmentation correspond à la fin de votre remise promotionnelle de 12 mois. Votre forfait est passé à son tarif standard. Je peux vérifier si de nouvelles offres sont disponibles pour vous.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment puis-je payer ma facture en retard ?",
+    "output": "Vous pouvez régler votre facture immédiatement depuis votre espace client en ligne, via notre application mobile par carte bancaire, ou en appelant notre serveur vocal interactif gratuit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai été facturé pour des appels hors forfait, pourquoi ?",
+    "output": "Ces frais correspondent à des appels vers des numéros spéciaux ou surtaxés (commençant souvent par 08). Ces numéros ne sont pas inclus dans les appels illimités de votre forfait.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux changer la date de mon prélèvement automatique.",
+    "output": "C'est tout à fait possible. Nous proposons les dates du 5, 10 ou 15 du mois. Laquelle préférez-vous ? Je ferai la modification, qui sera effective dès le mois prochain.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment obtenir une facture détaillée pour mes impôts ?",
+    "output": "Vous pouvez télécharger vos factures détaillées des 24 derniers mois directement au format PDF depuis la rubrique 'Factures' de votre espace client.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon prélèvement a été rejeté, que faire ?",
+    "output": "Je vois qu'il y a eu un rejet bancaire. Pour éviter la suspension de votre ligne, je vous invite à régler le solde par carte bancaire aujourd'hui. Pensez également à vérifier vos coordonnées bancaires (RIB).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pouvez-vous annuler les frais de retard de 10€ ?",
+    "output": "Puisque vous êtes un client fidèle et que c'est votre premier retard cette année, j'ai le plaisir de vous accorder un geste commercial et d'annuler ces frais de retard.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "À quoi correspondent les 'Achats multimédias' sur ma facture ?",
+    "output": "Ce sont des abonnements tiers (jeux, sonneries, dons) souscrits via votre mobile. Je peux vous désabonner et bloquer ces achats pour éviter de futurs frais.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je vous quitte, comment récupérer le prorata de mon mois ?",
+    "output": "Lors de la résiliation, votre dernière facture sera éditée au prorata des jours d'abonnement utilisés. Si vous avez trop payé, le remboursement se fera automatiquement sur votre compte bancaire d'ici 10 jours.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment modifier mon RIB ?",
+    "output": "Vous pouvez modifier vos coordonnées bancaires en toute autonomie sur l'application mobile, rubrique 'Moyens de paiement'. Un SMS de confirmation vous sera envoyé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je utiliser mon forfait en Suisse ?",
+    "output": "La Suisse n'est généralement pas incluse dans l'Europe pour nos forfaits standards. L'utilisation de données ou les appels y seront facturés en hors forfait. Je vous conseille d'activer le 'Pass Suisse' avant de partir.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je pars au Japon, combien coûte internet ?",
+    "output": "Le tarif standard au Japon est élevé. Je vous recommande notre Pass Évasion à 29€, qui inclut 10 Go d'internet et 30 minutes d'appels valables pendant 31 jours.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je n'ai pas de réseau à l'étranger, que faire ?",
+    "output": "Assurez-vous que l'option 'Itinérance des données' est activée dans les réglages de votre téléphone. Vérifiez également que l'option gratuite 'Communiquer depuis l'étranger' est bien active sur votre espace client.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment éviter le hors forfait en vacances ?",
+    "output": "Le plus sûr est de désactiver l'itinérance des données (roaming) sur votre smartphone. Vous pouvez aussi demander le blocage complet des usages hors forfait depuis votre application mobile.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je envoyer des SMS depuis l'Espagne vers la France ?",
+    "output": "Oui, si vous avez un forfait avec appels/SMS illimités, les SMS envoyés depuis la zone Europe vers la France sont inclus sans surcoût.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Les appels reçus à l'étranger sont-ils payants ?",
+    "output": "En Europe, la réception d'appels est gratuite. En revanche, si vous voyagez hors d'Europe (comme aux USA ou en Asie), recevoir un appel vous sera facturé à la minute selon le tarif en vigueur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon téléphone s'est connecté sur un réseau maritime !",
+    "output": "Les réseaux de croisière ou ferries passent par satellite et sont très chers. J'ai bloqué ces usages satellitaires sur votre ligne et je vais ajuster la facturation de ce hors forfait à titre exceptionnel.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "My kids ordered 10 movies on the TV remote. Please tell me you can refund this.",
+    "output": "Kids will be kids! Since you are a long-time customer and this is the first time it has happened, I will issue a one-time courtesy refund for all 10 movies. I strongly suggest we set up a Purchase PIN on your cable box right now so they can't do this again.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I have an IPv6 /56 block. How do I configure reverse DNS delegation for it?",
+    "output": "For IPv6 reverse DNS (rDNS) delegation on a /56 block, we require you to host your own name servers. Please provide me with the primary and secondary NS records for your domain, and I will submit a ticket to our engineering team to create the NS delegation records in our zone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm sorry, I didn't realize the data plan didn't include tethering. Can I add it?",
+    "output": "No need to apologize! Yes, we can easily add hotspot tethering to your current plan. The add-on provides 15GB of high-speed tethering data for $10 a month. I can activate it for you right now, and it will be ready to use in about 5 minutes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my 5G slower than my old 4G? This makes no sense.",
+    "output": "That can definitely be confusing. Sometimes, if you are at the very edge of a 5G tower's range, the phone desperately clings to a weak 5G signal instead of switching to a stronger, closer 4G signal. You can temporarily turn off 5G in your cellular settings to force the phone onto the faster 4G network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Absolutely brilliant service. My internet goes out the exact minute my important meeting starts.",
+    "output": "I know the timing couldn't be worse, and I apologize for the interruption to your meeting. Your modem rebooted to install a mandatory security patch. It should be back online within 60 seconds. In the future, you can schedule these automatic updates for the middle of the night via the app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "عندي مشكلة في شبكة 5G، تعمل فقط في الشارع وتفصل داخل المنزل.",
+    "output": "إشارات 5G عالية التردد تواجه صعوبة في اختراق الجدران السميكة والعوازل في المنازل مقارنة بـ 4G. الحل الأفضل هو الاعتماد على شبكة الواي فاي المنزلية وتفعيل خدمة 'VoWiFi' لضمان جودة المكالمات داخل المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد شراء رقم مميز لشركتي، هل توفرون أرقاماً تبدأ بـ 05000؟",
+    "output": "نعم، نوفر باقة 'أرقام النخبة' للشركات. الأرقام التي تبدأ بتسلسلات مميزة مثل 05000 متوفرة عبر مزاداتنا الإلكترونية أو من خلال قسم مبيعات كبار الشخصيات. سأقوم بتحويلك لمسؤول مبيعات الشركات لعرض القائمة المتاحة والأسعار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني تقسيط فواتيري المتأخرة لتجنب فصل الخدمة؟",
+    "output": "بالتأكيد، نحن نتفهم الظروف الطارئة. لقد راجعت حسابك، وبإمكاني تفعيل 'خطة سداد مرنة' لك. ستقوم بدفع 25% من المبلغ الإجمالي الآن، وسيتم تقسيم الباقي على الفواتير الثلاثة القادمة، مع ضمان عدم انقطاع الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني منع استقبال المكالمات من خارج الدولة نهائياً؟",
+    "output": "لتجنب المكالمات الدولية المزعجة، يمكنني تفعيل خاصية 'حظر المكالمات الدولية الواردة' من النظام لدي مجاناً. هذا سيمنع أي رقم دولي من الاتصال بك، بينما ستستمر في استقبال المكالمات المحلية بشكل طبيعي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "فاتورة الهاتف تأتيني باسم والدي المتوفى، أريد نقلها لاسمي.",
+    "output": "عظم الله أجركم، ورحم والدكم. لنقل ملكية الخط باسمك، ستحتاج لزيارة أي فرع رئيسي ومعك شهادة الوفاة، بالإضافة إلى هويتك الشخصية. الإجراء مجاني تماماً وسيتم نقل الرقم ونقاط المكافآت لحسابك الجديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أواجه مشكلة مع كابل الفايبر في الشارع، لقد سقط ويسد طريق السيارات!",
+    "output": "هذا يشكل خطراً كبيراً! يرجى عدم لمس الكابل والابتعاد عنه. لقد قمت برفع حالة طوارئ حمراء (Red Alert) لفريق الصيانة الميدانية. سيصلون إلى موقعك خلال أقل من 30 دقيقة لتأمين الكابل وإصلاح العطل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لا أريد أي رسائل إعلانية منكم بعد اليوم، أزعجتوني!",
+    "output": "أعتذر لك عن هذا الإزعاج، من حقك التمتع بالخصوصية. لقد قمت الآن بإدراج رقمك في 'القائمة السوداء الدعائية' (DND). لن تتلقى بعد الآن أي رسائل ترويجية أو عروض، وستقتصر الرسائل على الفواتير والإشعارات الهامة فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "صديقي يستطيع استخدام الإنترنت في المترو تحت الأرض وأنا لا، لماذا؟",
+    "output": "هذا يعتمد على نوع الهاتف وتقنية استقبال الهوائي فيه. تأكد من تفعيل خاصية VoLTE و تجوال البيانات. كما أن بعض عربات المترو القديمة تعيق الإشارة بشكل أكبر من غيرها. شبكتنا تغطي معظم محطات المترو الرئيسية بفعالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لو سمحت، أريد تحويل خطي من فاتورة شهرية إلى مسبق الدفع (شحن).",
+    "output": "يمكننا تلبية طلبك. لتحويل الخط إلى مسبق الدفع، يجب أولاً تسديد كامل المستحقات للفاتورة الحالية المفتوحة. بعد ذلك، سيتم التحويل مجاناً، وستفقد أي مميزات تراكمية مرتبطة بنظام الفاتورة. هل أبدأ في الإجراء؟",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أشكرك على مساعدتك لي في ضبط الإعدادات، أنت موظف رائع وتستحق الترقية.",
+    "output": "شكراً جزيلاً لك على هذه الكلمات اللطيفة! هذا من دواعي سروري وواجبي تجاهك. سعادتك بالخدمة هي أكبر مكافأة لي. أتمنى لك يوماً رائعاً، ولا تتردد في الاتصال بنا متى احتجت لأي مساعدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Is there any way to recover my old phone number? I cancelled it last week.",
+    "output": "Usually, disconnected numbers are held in an 'aging pool' for 30 to 45 days before being recycled and given to a new customer. Since it's only been a week, I can easily pull it from the pool and reactivate it for you right now.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can you explain why my upload speed is perfectly fine, but my download is completely dead?",
+    "output": "That's an interesting symptom. It usually indicates massive downstream noise on the coaxial line, or an issue with the receiver part of your modem, while the transmitter is still working. I will send a refresh signal to the modem, but we will likely need a technician to check the lines.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Are your DNS servers down? I can't load websites by name, but I can ping IP addresses.",
+    "output": "Spot on. Yes, we are currently experiencing a regional outage with our primary DNS resolvers. You can temporarily change the DNS settings on your router or computer to a public DNS like Google (8.8.8.8) or Cloudflare (1.1.1.1) to bypass our servers and get back online immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Wow, thank you so much for waiving that fee! I really appreciate your help today.",
+    "output": "You are very welcome! It was my pleasure to get that sorted out for you. I know nobody likes surprise fees. If you need anything else, we are always here. Have a fantastic rest of your day!",
+    "lang": "en"
+  },
+  {
+    "instruction": "I just want to close my account. Don't offer me discounts, don't transfer me, just close it.",
+    "output": "I completely respect your decision, and I will not try to keep you or offer any promotions. I am processing the cancellation immediately. Your service will end at midnight tonight, and you will receive a final, prorated bill in the mail next week.",
+    "lang": "en"
+  },
+  {
+    "instruction": "This stupid app keeps crashing every time I try to pay my bill! Fix it now!",
+    "output": "I know it's incredibly frustrating when an app refuses to work right when you need it. The issue is likely a corrupted temporary file on the device. Let's fix it: 1. Open your phone's Settings. 2. Go to 'Apps' and select our app. 3. Tap 'Storage', then hit 'Clear Cache'. 4. Force close the app and reopen it. You should be able to pay your bill now.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Hello, could you kindly help me set up Call Forwarding? I'm traveling and need calls sent to my work phone.",
+    "output": "Hello! I'd be happy to help you get that set up for your trip. You can do this directly from your keypad. 1. Open your phone app. 2. Dial *72 followed by the 10-digit number you want to forward calls to (e.g., *725551234567). 3. Press Call and listen for the confirmation tone. To turn it off when you return, just dial *73.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My kids changed the Wi-Fi password and forgot it! We have no internet. How do I reset it?",
+    "output": "Oh no, kids will be kids! Don't worry, we can reset the router to its factory defaults to get you back online. 1. Leave the router powered on. 2. Find the tiny 'Reset' pinhole on the back. 3. Use a paperclip to press and hold the button inside for exactly 15 seconds. 4. Wait 3 minutes for the router to reboot. You can then log in using the default password printed on the sticker on the back.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm panicking! My iPhone screen is completely frozen and I can't turn it off or do anything!",
+    "output": "Take a deep breath, we can force the phone to reboot without losing any of your data. Since it's a newer iPhone, follow these exact steps quickly: 1. Press and quickly release the Volume Up button. 2. Press and quickly release the Volume Down button. 3. Press and hold the Side Power button. Keep holding it for about 10-15 seconds until the screen goes black and the Apple logo appears.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Explain to me how to block these relentless scam calls. They call me 10 times a day!",
+    "output": "I completely understand how maddening those relentless spam calls are. Let's block them at the network level using our free spam filter. 1. Download our official carrier app if you haven't already. 2. Log in and navigate to the 'Security' tab. 3. Toggle the switch for 'Scam Block' to the ON position. This will automatically stop known fraudulent numbers from ever ringing your phone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to connect my smart bulb, but it says it only works on 2.4GHz. How do I split my Wi-Fi?",
+    "output": "Smart devices can be very picky about networks! Since your router uses Band Steering (combining 2.4 and 5GHz), we need to separate them temporarily. 1. Open our internet app and go to 'Network Settings'. 2. Tap 'Advanced Settings' and turn off 'Band Steering'. 3. Rename the 5GHz network slightly (like adding '-5G' to the end). 4. Connect your bulb to the original 2.4GHz network name. Once connected, you can turn Band Steering back on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Sorry to bother, but how do I set up my voicemail? It just rings and hangs up on people.",
+    "output": "It's no bother at all! Setting up your voicemail only takes a minute. 1. Open your phone dialer and press and hold the number '1'. This will speed-dial the voicemail system. 2. When prompted, enter a 4 to 15 digit PIN of your choice. 3. Follow the voice prompts to record your personal greeting. Once you hang up, it will be fully active.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my Apple Watch not connecting to the cellular network? I pay $10 a month for this!",
+    "output": "I hear your frustration; paying for a service you can't use is annoying. It sounds like the eSIM profile didn't sync properly to the watch. Let's fix it through your iPhone. 1. Open the 'Watch' app on your iPhone. 2. Tap 'Cellular'. 3. If you see our network listed, tap the 'i' icon and select 'Remove'. 4. Tap 'Set Up Cellular' to redownload a fresh profile to the watch. Restart the watch, and it should connect.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Please help, my phone is talking to me! Every time I touch the screen it reads out loud and I can't scroll!",
+    "output": "Don't panic! You accidentally turned on an accessibility feature called VoiceOver (or TalkBack on Android). To turn it off: 1. If you are on an iPhone, simply ask Siri 'Turn off VoiceOver'. 2. If you are on Android, ask Google Assistant 'Turn off TalkBack'. If voice assistants are disabled, press and hold both the Volume Up and Volume Down buttons simultaneously for 3 seconds to disable it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I clear the cache on my web browser? My IT guy said to do it but didn't tell me how.",
+    "output": "I'd be glad to help you with that! Clearing the cache fixes a lot of website loading errors. If you are using Chrome on your computer: 1. Click the three dots in the top right corner. 2. Hover over 'More tools' and click 'Clear browsing data'. 3. Check the boxes for 'Cookies' and 'Cached images'. 4. Click 'Clear data' and then refresh the page you were trying to load.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف تعمل تقنية (MAC Spoofing) التي يستخدمها البعض لتخطي حظر شبكات الواي فاي؟",
+    "output": "عنوان (MAC) هو رقم تسلسلي فريد مدمج في بطاقة الشبكة الخاصة بجهازك. عندما يقوم مدير الشبكة بحظر جهازك، فهو يضع هذا العنوان في 'القائمة السوداء' للراوتر. تقنية (MAC Spoofing) تعتمد على استخدام برنامج أو تطبيق يقوم بإخفاء العنوان الحقيقي المؤشر في نظام التشغيل، وبث عنوان MAC وهمي أو عشوائي جديد تماماً. عندما يرى الراوتر هذا العنوان الجديد، يعتقد أنه جهاز مختلف تماماً لم يسبق له الاتصال، فيسمح له بالدخول متخطياً الحظر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "À quoi sert la fonction 'DMZ' sur ma box Internet et dois-je l'activer pour ma console de jeu ?",
+    "output": "La DMZ (Zone Démilitarisée) est une fonction qui place un appareil spécifique complètement en dehors du pare-feu protecteur de votre routeur, exposant tous ses ports directement à Internet. C'est la solution nucléaire pour régler les problèmes de NAT strict sur une console. C'est relativement sûr pour une PlayStation ou une Xbox (car elles ont des systèmes fermés), mais vous ne devez JAMAIS mettre un PC Windows dans la DMZ, car il se ferait infecter par des bots automatisés en quelques minutes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I am using a VPN, but a test site says I have a 'DNS Leak'. What does this mean?",
+    "output": "When you type 'google.com', your computer needs to translate that into an IP address using a DNS server. A VPN is supposed to route this request through its own secure, encrypted DNS servers. A 'DNS Leak' happens when a flaw in your system's network configuration causes these translation requests to bypass the VPN tunnel and go to your default ISP's DNS servers instead. This means your ISP can still see every website you are visiting, completely defeating the privacy purpose of the VPN.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أرى أحياناً صفحة مكتوب عليها 'Checking your browser before accessing' من شركة Cloudflare قبل دخول بعض المواقع؟",
+    "output": "خدمة Cloudflare تعمل كدرع حماية ضخم يقف بينك وبين الخادم الحقيقي للموقع. عندما يتعرض موقع ما لهجوم (DDoS) حيث تحاول آلاف الروبوتات الوهمية الدخول إليه في نفس الوقت لإسقاطه، يقوم مدير الموقع بتفعيل وضع 'الحماية القصوى'. هذه الصفحة التي تراها هي اختبار أمني سريع (تحدي جافا سكريبت) للتأكد من أنك إنسان حقيقي تستخدم متصفحاً طبيعياً، ولست روبوتاً مبرمجاً للمشاركة في الهجوم، مما يحمي الموقع من الانهيار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre un NAS (Network Attached Storage) et un SAN (Storage Area Network) dans une entreprise ?",
+    "output": "Un NAS est un simple boîtier de stockage branché sur le réseau local standard (Ethernet) ; il partage des fichiers complets (comme des documents Word ou des vidéos) pour les employés, comme le ferait un mini-serveur de fichiers. Un SAN est un réseau très complexe, distinct et ultra-rapide (souvent en fibre optique) qui relie des baies de disques directement aux serveurs. Le SAN ne partage pas de 'fichiers', il fournit des blocs de stockage bruts que le serveur voit comme s'il s'agissait de ses propres disques durs internes physiques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Spanning Tree Protocol' (STP) and why is it essential in large corporate networks?",
+    "output": "In large networks, administrators purposefully connect network switches together with multiple redundant cables. That way, if one cable gets cut, the network stays up. However, these loops cause 'broadcast storms' where data packets echo infinitely, crashing the network in seconds. STP is a genius protocol that maps the network and logically disables the redundant links to prevent the loop. If the active cable breaks, STP detects the failure and instantly re-enables the backup link to restore connectivity.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد فتح بورت (Port Forwarding) في الراوتر لكاميرات المراقبة، لكن مزود الخدمة أخبرني أنني على نظام (CGNAT). ماذا يعني ذلك؟",
+    "output": "بسبب نفاد عناوين (IPv4)، لم تعد شركات الاتصالات قادرة على إعطاء عنوان IP عام حقيقي لكل منزل. نظام CGNAT (Carrier-Grade NAT) يعني أن شركة الاتصالات تضعك أنت ومئات من جيرانك خلف 'راوتر عملاق' خاص بها، وتمنحكم جميعاً عنوان IP عام واحد مشترك. نظراً لأنك لا تملك الـ IP العام بشكل حصري، فإن إعدادات فتح البورت (Port Forwarding) في الراوتر المنزلي الخاص بك لن تعمل أبداً، لأن الطلبات الخارجية ستصطدم بجدار الحماية الخاص براوتر الشركة ولن تصل إليك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne une attaque de type 'Man-in-the-Middle' (MitM) sur un réseau Wi-Fi public ?",
+    "output": "Imaginez que vous parlez à votre banquier à travers une cloison, mais qu'un escroc se trouve entre vous deux. Dans une attaque MitM, le pirate utilise un logiciel pour tromper votre ordinateur et le routeur public. Votre PC pense que le pirate est le routeur, et le routeur pense que le pirate est votre PC. Tout votre trafic Internet passe désormais par l'ordinateur du pirate en premier. Sans chiffrement (HTTPS/VPN), il peut lire en clair vos messages, voler vos mots de passe de session et même modifier les pages web que vous consultez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How does my data actually find its way across the global internet? What is BGP?",
+    "output": "The internet is a massive 'network of networks' owned by different companies and governments. BGP (Border Gateway Protocol) is the postal routing system of the internet. It is a protocol used by massive core routers to exchange maps and routing information. When you request a website hosted in Japan from your home in the US, BGP dynamically evaluates all the possible global paths, considers which undersea cables are currently congested or offline, and calculates the single fastest route to deliver your data packets.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يحذر الخبراء دائماً من استخدام شبكات الواي فاي العامة المفتوحة (بدون كلمة مرور) في المقاهي والمطارات؟",
+    "output": "الشبكات المفتوحة التي لا تتطلب كلمة مرور تعني أن إشارة الواي فاي يتم بثها في الهواء بدون أي تشفير. أي شخص يجلس في المقهى ولديه برنامج مجاني لالتقاط الحزم (Packet Sniffer) يمكنه 'التنصت' على كل ما ترسله وتستقبله من موجات الراديو. إذا كنت تتصفح مواقع غير مشفرة (HTTP) أو تستخدم تطبيقات غير آمنة، يمكن للمخترق سرقة كلمات المرور، أو قراءة محادثاتك، أو حتى اختطاف جلستك والدخول إلى حساباتك وكأنه أنت. استخدام VPN هو الحل الوحيد لتشفير بياناتك في هذه الأماكن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles sous-marins qui relient les continents utilisent-ils de la fibre optique plutôt que du cuivre, qui serait plus solide ?",
+    "output": "Le cuivre est limité par l'atténuation du signal et les interférences électromagnétiques ; sur de longues distances, le signal électrique se dégrade tellement qu'il faudrait des milliers de répéteurs coûteux sous l'eau pour traverser un océan, et la bande passante serait ridicule. La fibre optique, utilisant la lumière, peut transporter des Térabits de données par seconde sur des centaines de kilomètres avec une perte de signal minime et aucune interférence électromagnétique. Sa légèreté et sa capacité astronomique la rendent indispensable pour l'épine dorsale d'Internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I am buying a network switch for security cameras. What is the difference between standard PoE, PoE+, and PoE++?",
+    "output": "It all comes down to the amount of electrical wattage the switch can push through the Ethernet cable. Standard PoE (802.3af) provides up to 15.4 Watts, which is fine for basic fixed IP cameras or VoIP phones. PoE+ (802.3at) provides up to 30 Watts, necessary for modern Pan-Tilt-Zoom (PTZ) cameras with motors, or Wi-Fi 6 Access Points. PoE++ (802.3bt) pushes up to 60W or even 90W, used to power small computer terminals, high-end displays, or massive outdoor camera rigs with heaters.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ (Default Gateway - البوابة الافتراضية) في إعدادات شبكة الويندوز؟",
+    "output": "البوابة الافتراضية هي عنوان الـ IP الخاص بالراوتر المنزلي الذي يربط شبكتك الداخلية بشبكة الإنترنت (غالباً ما يكون 192.168.1.1). عندما يريد حاسوبك إرسال بيانات إلى جهاز آخر، فإنه يبحث أولاً في شبكتك المحلية. إذا لم يجد الجهاز المطلوب (مثلاً أنت تحاول فتح موقع جوجل)، فإنه يقوم بإرسال هذه البيانات فوراً إلى 'البوابة الافتراضية' (الراوتر)، لأن الراوتر هو الباب الوحيد الذي يمتلك خريطة الطريق للخروج من شبكتك المنزلية والوصول إلى العالم الخارجي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Que fait exactement la commande 'ping' en arrière-plan lorsque je l'utilise dans l'invite de commande ?",
+    "output": "La commande ping n'utilise pas de ports TCP ou UDP. Elle utilise un protocole de contrôle spécial appelé ICMP (Internet Control Message Protocol). Lorsque vous lancez un ping, votre ordinateur envoie un paquet 'Echo Request' (Demande d'écho) à l'adresse cible. Si la cible existe et n'est pas bloquée par un pare-feu, elle renvoie un paquet 'Echo Reply' (Réponse d'écho). Votre ordinateur chronomètre le temps exact écoulé entre l'envoi de la demande et la réception de la réponse, calculant ainsi la latence en millisecondes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My new phone supports '802.11ax' but my router is '802.11ac'. What do these letters mean?",
+    "output": "These are the technical IEEE standards for Wi-Fi generations. '802.11ac' is Wi-Fi 5, and '802.11ax' is Wi-Fi 6. The newer Wi-Fi 6 (ax) introduces advanced features like OFDMA and better MU-MIMO, which allows the router to talk to dozens of devices simultaneously with much lower latency and better battery life for your phone. Since Wi-Fi is backwards compatible, your new phone will still connect perfectly to your older router, but it will only operate at the older, slower Wi-Fi 5 standards until you upgrade the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تقوم الشركات الكبيرة بتقسيم شبكاتها (Subnetting) بدلاً من وضع جميع الأجهزة على شبكة واحدة كبيرة؟",
+    "output": "الشبكات الكبيرة التي تحتوي على آلاف الأجهزة تولد كمية هائلة من 'حزم البث' (Broadcast Traffic)، وهي رسائل تُرسل لجميع الأجهزة للتعارف والبحث. إذا وُضعت كلها في شبكة واحدة، سيتسبب هذا الضجيج في اختناق الشبكة وبطء شديد. عملية التقسيم (Subnetting) تعني تقسيم هذه الشبكة العملاقة إلى أحياء صغيرة معزولة (شبكات فرعية). هذا يمنع الضجيج من الانتشار، يزيد من سرعة نقل البيانات، ويوفر أماناً عالياً، حيث يمكن منع شبكة قسم المحاسبة من التواصل مع شبكة قسم الضيوف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm seeing 'Quantum-Safe' handshake warnings on my 2026 legacy server. Is my RSA-2048 key still valid?",
+    "output": "In 2026, RSA-2048 is considered 'Critically Vulnerable' due to the rapid advancement of Shor’s Algorithm simulations. While a full-scale quantum attack is still rare, most 2026 compliance standards (like NIST's latest directives) require a move to **Post-Quantum Cryptography (PQC)** such as **ML-KEM (Kyber)**. You should update your TLS stack to a hybrid mode that uses both RSA (for legacy compatibility) and a Quantum-Safe lattice-based algorithm to ensure your data isn't 'Harvested Now, Decrypted Later.'",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Zero-G Wi-Fi' وهل يختلف عن الراوتر العادي في 2026؟",
+    "output": "تقنية **Zero-G Wi-Fi** مصممة خصيصاً للمحطات الفضائية والسياحة المدارية في 2026. الاختلاف الجوهري ليس في الأمواج، بل في 'إدارة المسارات'؛ ففي بيئة انعدام الجاذبية، تتحرك الأجسام (والبشر) في أبعاد ثلاثية كاملة، مما يسبب تداخلات مفاجئة. يستخدم هذا الراوتر **مصفوفات هوائي كروية** تقوم بتتبع المستخدمين في فضاء ثلاثي الأبعاد وتوجيه 'حزم ضيقة' (Beamforming) تضمن عدم انقطاع الاتصال حتى أثناء الدوران أو الطفو.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Communication Moléculaire' pour les nanobots médicaux en 2026 ?",
+    "output": "La **Communication Moléculaire** est une méthode de mise en réseau utilisée à l'intérieur du corps humain en 2026. Au lieu d'utiliser des ondes radio (qui peuvent chauffer les tissus), les nanobots libèrent des molécules spécifiques (comme des ions ou des protéines) pour transmettre des informations. Le réseau détecte la concentration de ces molécules pour déclencher une action, comme la libération ciblée d'un médicament dans une zone précise du flux sanguin.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'XR-Slice Orchestration' and why is it needed for 2026 city tours?",
+    "output": "In 2026, city-wide Mixed Reality (XR) tours involve hundreds of users seeing the same 3D overlays. **XR-Slice Orchestration** is a 5G-Advanced feature that creates a 'Spatial Compute Slice.' This slice guarantees that the GPS-to-Visual latency stays under 7ms. Without this orchestration, the 3D 'ghost' buildings or historical guides would drift and lag as you walk, causing 'VR Sickness' even in an outdoor physical environment.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب مني منصة الألعاب في 2026 تفعيل 'ترميز الـ AI للبيانات' (Neural Codec)؟",
+    "output": "بدلاً من إرسال بكسلات الصورة التقليدية، يقوم **Neural Codec** في 2026 بإرسال 'أوصاف رياضية' للمشهد. يقوم الذكاء الاصطناعي في جهازك بإعادة بناء الصورة بدقة 4K بناءً على هذه الأوصاف الصغيرة. هذا يقلل من حجم البيانات المرسلة بنسبة 80%، مما يتيح لك اللعب بجودة سينمائية حتى لو كان اتصالك بالإنترنت ضعيفاً أو غير مستقر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma montre 2026 utilise-t-elle le 'Body-Field Networking' (BAN) ?",
+    "output": "Le **BAN (Body Area Network)** en 2026 utilise le champ électrique naturel à la surface de votre peau pour connecter vos appareils (montre, écouteurs, patch santé). C'est beaucoup plus économe en énergie que le Bluetooth et virtuellement impossible à pirater de l'extérieur, car les données ne quittent jamais la proximité immédiate de votre corps. Pour voler vos données, un pirate devrait littéralement vous toucher physiquement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Non-Terrestrial Handover' and how does it affect 2026 airline Wi-Fi?",
+    "output": "In 2026, **Non-Terrestrial Handover** allows your device to switch seamlessly between ground-based 5G towers and Low-Earth Orbit (LEO) satellites without dropping a Zoom call. As an airplane leaves the coast, the network 'hands over' the session from the terrestrial tower to a Starlink or Kuiper satellite instantly. This eliminates the 'blackout zones' previously common during transoceanic flights.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Symmetric 10G' ولماذا هو المعيار الذهبي للمنازل في 2026؟",
+    "output": "في 2026، لم يعد 'التحميل' هو المهم فقط. مع انتشار البث المباشر بدقة 8K، والنسخ الاحتياطي السحابي الفوري، والعمل التعاوني في 'الميتافيرس'، أصبحت الحاجة لسرعة الرفع (Upload) مساوية للتحميل. تقنية **Symmetric 10G** توفر 10 جيجابت في الاتجاهين، مما يعني أن رفع ملف حجمه 100 جيجابايت يستغرق أقل من دقيقة، تماماً مثل تحميله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Holographic Reflector' (HR) dans mon bureau 2026 ?",
+    "output": "Un **Réflecteur Holographique** est un film passif appliqué sur les murs pour corriger les zones mortes de la 6G. Contrairement à un miroir classique, il peut être 'programmé' (via sa nanostructure) pour refléter les ondes radio dans une direction précise, même si l'angle d'incidence est différent. En 2026, cela permet d'amener le signal Terahertz derrière un pilier en béton sans installer de nouveau routeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Semantic Security' in 2026 AI-driven firewalls?",
+    "output": "**Semantic Security** moves beyond looking for 'bad code' and starts looking for 'bad intent.' In 2026, an AI firewall analyzes the *meaning* of the requests. If an IoT device is behaving within its technical limits but its 'logic' suggests it is slowly exfiltrating private conversation patterns, the semantic engine flags it as a breach. It protects against 'Slow-and-Low' attacks that traditional pattern-matching firewalls would miss.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر شبكة الواي فاي في 2026 بتردد '0.9 GHz' في المناطق الريفية؟",
+    "output": "هذا هو تردد **Wi-Fi HaLow (802.11ah)**. في 2026، يُستخدم في المناطق الريفية والمزارع الذكية لأنه يوفر تغطية تصل إلى كيلومتر كامل بجهاز واحد. السرعة ليست عالية (كافية للكاميرات والحساسات)، لكنه يخترق الأشجار والجدران الطينية بسهولة، مما يجعله الحل الأمثل لربط الأماكن البعيدة بالإنترنت دون الحاجة لأسلاك مكلفة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les routeurs 2026 utilisent-ils le 'Multipath QUIC' ?",
+    "output": "Le **Multipath QUIC (MPQUIC)** permet à votre appareil d'utiliser simultanément votre Wi-Fi et votre connexion 5G pour une seule et même tâche. En 2026, si votre Wi-Fi faiblit alors que vous téléchargez un gros fichier, le protocole bascule une partie des données sur la 5G de manière invisible. Cela garantit une vitesse maximale constante et une résilience totale : votre téléchargement ne s'arrête jamais, même si vous coupez le Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Predictive Spectrum Evacuation' and why did my 2026 router just reboot?",
+    "output": "In 2026, routers share frequencies with military or weather satellites. **Predictive Spectrum Evacuation** uses AI to 'hear' when a priority satellite is about to pass over your area. Instead of waiting for interference to happen, the router reboots or switches channels 30 seconds *before* the satellite arrives. This proactive move ensures you don't experience a sudden connection drop during critical tasks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Eco-Rating' لشبكات الـ 5G في 2026؟",
+    "output": "هو مؤشر يظهر بجانب علامة الشبكة في هاتفك يوضح مدى استهلاك البرج للطاقة المتجددة. في 2026، تلتزم شركات الاتصالات بشفافية الكربون؛ فإذا كان الـ **Eco-Rating** منخفضاً، قد يقوم هاتفك تلقائياً بتأجيل التحديثات الكبيرة لمنتصف الليل عندما يتوفر فائض من طاقة الرياح، مما يساعدك على تقليل بصمتك الكربونية الرقمية.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is the difference between 4G and LTE?",
+    "output": "LTE stands for 'Long Term Evolution' and is technically a bridge between 3G and true 4G. Nowadays, they are used interchangeably by marketing, but true 4G is slightly faster than basic LTE.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux brancher un téléphone de 1990 sur ma box ?",
+    "output": "Si le téléphone utilise des fréquences vocales (touches), oui. S'il utilise un cadran rotatif, la box ne comprendra pas le numéro composé. Vous aurez besoin d'un adaptateur spécifique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my WiFi signal bar fluctuate even if I don't move?",
+    "output": "Other devices in your house (like a Bluetooth speaker or a baby monitor) are turning on and off, creating temporary interference that forces your device to struggle for a clear signal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Firmware' ولماذا يحتاج المودم لتحديثه؟",
+    "output": "هو 'نظام التشغيل' الخاص بالمودم. التحديثات تصلح الثغرات الأمنية التي قد يستغلها المخترقون وتضيف ميزات جديدة لتحسين جودة الواي فاي وتوافقه مع الهواتف الحديثة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use a long extension cord for my router's power?",
+    "output": "Yes, extending the power cord is fine. However, extending the internet cable (DSL or Fiber) too far can lead to signal degradation or physical breakage. Keep the router close to the internet jack.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my upload speed always lower than my download?",
+    "output": "Most people download much more than they upload (watching vs. posting). ISPs design the 'pipes' to be wider for incoming traffic to satisfy the needs of the majority of home users.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment éteindre le WiFi la nuit sans débrancher la box ?",
+    "output": "La plupart des box proposent un 'Planning WiFi' dans leurs réglages. Vous pouvez programmer l'extinction automatique du signal sans couper le téléphone fixe ou les appareils branchés par câble.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Dynamic IP' and why does it change?",
+    "output": "It's like a temporary hotel room number for your house on the internet. We give you a new one periodically to manage our pool of addresses efficiently. It doesn't affect your browsing experience.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تؤثر الرطوبة العالية في الجو على سرعة الانترنت؟",
+    "output": "بالنسبة للفايبر، لا تؤثر أبداً. أما بالنسبة لأسلاك النحاس القديمة، فقد تتسبب الرطوبة في تآكل التوصيلات الخارجية مما قد يؤدي لبطء أو تقطع في الخدمة بمرور الوقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why does my smart TV prefer 2.4GHz over 5GHz WiFi?",
+    "output": "5GHz is faster but has trouble going through the TV's own internal components and the wall behind it. The TV chooses 2.4GHz because the signal is 'stronger' and more stable, even if it's slower.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I paint my router to match my living room walls?",
+    "output": "It's a bad idea. Paint can act as an insulator, making the router run hot. Also, metallic-based paints can act as a shield, blocking your WiFi signal from leaving the device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping' ولماذا يكرهه اللاعبون؟",
+    "output": "البنج هو الوقت الذي تستغرقه البيانات للسفر من جهازك للسيرفر والعودة. البنج العالي يعني 'تأخر' في الحركة؛ فمثلاً تضغط على زر القفز في اللعبة ولكن الشخصية تقفز بعد ثانية كاملة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble Ethernet de 50 mètres ?",
+    "output": "Oui, les câbles Ethernet (Cat6) fonctionnent parfaitement jusqu'à 100 mètres sans aucune perte de vitesse. C'est une excellente solution pour amener internet à l'autre bout d'une maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why did my internet stop working after I moved the furniture?",
+    "output": "You may have accidentally pinched the fiber optic cable behind a desk or heavy cabinet. Fiber is made of glass and 'kinking' it will snap the internal core, killing the signal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن اختراق الواي فاي إذا كان الاسم مخفياً (Hidden SSID)؟",
+    "output": "نعم، إخفاء الاسم لا يحمي الشبكة؛ فالمخترقون يستخدمون برامج ترى الشبكات المخفية بسهولة. الحماية الحقيقية تكمن في استخدام كلمة مرور قوية وتشفير WPA2 أو WPA3.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the 'Reset' button vs 'Restart'?",
+    "output": "Restarting (unplugging) just reboots the brain. Resetting (pushing the tiny hole with a pin) wipes all your passwords and settings back to factory defaults. Use Reset only as a last resort.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma box est trop vieille ?",
+    "output": "Si elle ne supporte pas le WiFi 5 (802.11ac) ou si elle n'a que des ports Ethernet 100 Mbps alors que vous avez une offre fibre, il est temps de demander un modèle plus récent à votre opérateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my WiFi work better when I open the door?",
+    "output": "Solid wood or metal-reinforced doors are physical obstacles. Opening the door creates a 'clear line of sight' for the radio waves to travel directly to your device without being absorbed by the wall.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما فائدة الـ 'Guest Network' (شبكة الضيوف)؟",
+    "output": "تسمح لأصدقائك باستخدام الانترنت دون إعطائهم كلمة سر شبكتك الأساسية. والأهم أنها تمنعهم من الوصول لملفاتك الخاصة أو طابعتك أو أجهزتك الذكية المرتبطة بالشبكة الرئيسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I plug my router into a UPS (Battery Backup)?",
+    "output": "It's a great idea. A UPS will keep your internet running during a power outage (since the fiber network usually stays powered), and it protects the router from electrical surges.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is the '6' in WiFi 6 better for range or speed?",
+    "output": "Both, but primarily for 'efficiency'. It handles many devices at once much better than older versions, so your speed stays high even when everyone in the house is online at the same time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi ma tablette se déconnecte quand je m'éloigne de 5 mètres ?",
+    "output": "Vous êtes probablement sur la fréquence 5GHz, qui est très rapide mais traverse mal les murs. Essayez de passer sur la fréquence 2.4GHz dans vos réglages pour avoir une meilleure portée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does the fiber cable use electricity to send data?",
+    "output": "No, it uses pulses of light. This is why fiber is immune to electrical interference from vacuum cleaners, power lines, or microwave ovens—things that often ruin traditional copper signals.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني تغيير القناة (Channel) في إعدادات المودم؟",
+    "output": "تخيل الواي فاي كإذاعة راديو. إذا كان جيرانك يستخدمون نفس القناة، فسيحدث تداخل وتشويش. اختيار قناة 'فارغة' يجعل اتصالك أسرع وأكثر استقراراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use my router as a range extender for another router?",
+    "output": "Some routers have a 'Bridge Mode' or 'Repeater Mode' in their settings. However, not all models support this, and it's often better to buy a dedicated mesh system for larger homes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Port Forwarding' and why does my game need it?",
+    "output": "It's like giving a guest a direct key to one specific room in your house. It tells the router to send all data for a specific game directly to your console, reducing lag and connection errors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Ma box clignote en rouge, que faire ?",
+    "output": "Un clignotement rouge indique généralement une perte totale de signal. Vérifiez que le câble fibre est bien enfoncé. Si c'est le cas, il y a probablement une panne sur le réseau dans votre quartier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it safe to have the router in my bedroom?",
+    "output": "Yes. The radio waves emitted by a router are 'non-ionizing' and very low power—much weaker than a cell phone. There is no scientific evidence that sleeping near a router is harmful to your health.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط طابعة قديمة بالمودم عبر الـ USB؟",
+    "output": "معظم المودمات الحديثة تدعم خاصية 'Print Server'. إذا قمت بتوصيل الطابعة، يمكنك الطباعة من أي جهاز في المنزل عبر الواي فاي، لكنها قد لا تدعم جميع أنواع الطابعات القديمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why does my laptop say 'Identifying...' for a long time?",
+    "output": "The laptop is waiting for the router to assign it an IP address. If it takes too long, the 'handshake' failed. Try turning your laptop's WiFi off and back on to force a new request.",
+    "lang": "en"
+  }
+]

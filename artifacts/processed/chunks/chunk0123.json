@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Je déménage, comment transférer mon abonnement ?",
+    "output": "Félicitations pour votre déménagement ! Connectez-vous à votre espace client au moins 15 jours avant la date prévue et sélectionnez 'Déménager mon offre'. Nous vérifierons l'éligibilité de votre nouveau logement pour organiser le raccordement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box fait un bruit bizarre, comme un sifflement.",
+    "output": "Ce sifflement aigu provient généralement du bloc d'alimentation de la box (phénomène de coil whine). Bien que ce ne soit pas dangereux, c'est très désagréable. Je vous envoie un nouveau câble d'alimentation dès aujourd'hui.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que je peux avoir deux box dans la même maison ?",
+    "output": "Sur une seule ligne fibre, vous ne pouvez avoir qu'une seule box principale. Pour étendre la couverture, nous vous recommandons d'utiliser un système Wi-Fi Mesh ou des répéteurs compatibles plutôt qu'une seconde box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير الرقم السري للواي فاي؟",
+    "output": "أهلاً بك! يمكنك تغيير الرقم السري بسهولة عبر الدخول لتطبيقنا واختيار 'إعدادات الشبكة'، أو عن طريق كتابة 192.168.1.1 في المتصفح وتسجيل الدخول باستخدام البيانات الموجودة خلف المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الانترنت يفصل عندي كل بضع دقائق.",
+    "output": "عذراً لمواجهة هذه المشكلة. الانقطاع المتكرر قد يدل على ارتخاء في سلك الفايبر أو مشكلة في كابينة الحي. يرجى التأكد من توصيل الأسلاك جيداً، وسأقوم بعمل فحص للخط من عندي الآن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل تؤثر الأمطار على سرعة الفايبر؟",
+    "output": "على عكس شبكات النحاس القديمة، تقنية الفايبر تعتمد على الضوء داخل زجاج محمي، لذلك هي لا تتأثر أبداً بالعوامل الجوية مثل الأمطار أو العواصف الكهرومغناطيسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو البنج (Ping) ولماذا هو مرتفع في الألعاب؟",
+    "output": "البنج هو الوقت الذي تستغرقه البيانات للسفر من جهازك لسيرفر اللعبة. ارتفاعه غالباً يكون بسبب بُعد سيرفر اللعبة جغرافياً (في دولة أخرى)، أو بسبب استخدامك للواي فاي بدلاً من سلك الشبكة المباشر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لمبة LOS تضيء باللون الأحمر في المودم.",
+    "output": "لمبة LOS الحمراء تعني فقدان الإشارة الضوئية تماماً. قد يكون سلك الفايبر مكسوراً أو هناك انقطاع عام في الحي. يرجى التأكد من عدم انثناء السلك الأصفر بشدة، وسأرفع لك طلب صيانة فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني إخفاء اسم شبكتي؟",
+    "output": "نعم بالتأكيد! يمكنك ذلك عبر الدخول لإعدادات المودم واختيار 'Hide SSID'. تذكر أنك ستحتاج لإدخال اسم الشبكة يدوياً في أجهزتك الجديدة لتتمكن من الاتصال بها بعد إخفائها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "سرعة التحميل ممتازة لكن الرفع (Upload) بطيء جداً.",
+    "output": "إذا كنت تستخدم باقة فايبر متماثلة، يجب أن تكون السرعتان متقاربتين. البطء في الرفع قد يكون بسبب ضغط في الشبكة الداخلية لديك أو إعدادات جدار الحماية. أرجو تجربة قياس السرعة باستخدام سلك ايثرنت للحصول على نتيجة دقيقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني حظر المواقع غير المرغوب فيها للأطفال؟",
+    "output": "يوفر المودم الخاص بنا ميزة 'الرقابة الأبوية'. يمكنك من خلالها تحديد الأجهزة الخاصة بأطفالك وحظر روابط معينة، أو تحديد أوقات محددة يقطع فيها الانترنت عن أجهزتهم لضمان نومهم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "المودم ساخن جداً، هل هذا طبيعي؟",
+    "output": "من الطبيعي أن ترتفع حرارة المودم قليلاً بسبب المعالجات الداخلية. لكن يرجى التأكد من وضعه في مكان مفتوح وجيد التهوية، وعدم وضعه داخل خزانة مغلقة أو فوق أجهزة إلكترونية أخرى لتجنب تعطله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد نقل المودم لغرفة أخرى، ماذا أفعل؟",
+    "output": "نقل المودم يتطلب وجود تمديدة فايبر جاهزة في الغرفة الجديدة. لا ننصح بنزع سلك الفايبر بنفسك لأنه حساس جداً وقابل للكسر. يمكنك حجز موعد عبر التطبيق ليقوم الفني بنقل نقطة الفايبر بشكل احترافي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is DOCSIS 3.1?",
+    "output": "DOCSIS 3.1 is the technology standard used by cable internet providers to deliver gigabit speeds over traditional coaxial TV cables. It uses advanced signal processing to drastically improve download speeds and reduce latency.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can a splitters cause my cable internet to drop?",
+    "output": "Yes! Every time the coaxial cable passes through a splitter, it loses signal strength. Too many splitters, or cheap unpowered ones, will degrade the signal so much that your modem will repeatedly disconnect.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do I have an ADSL microfilter on my wall jack?",
+    "output": "The microfilter separates the high-frequency internet signals from the low-frequency voice signals. Without it, you would hear loud static on your phone calls, and your internet would drop every time the phone rings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is symmetric gigabit possible on coaxial cable?",
+    "output": "Currently, typical coax networks offer high download speeds (like 1Gbps) but much lower upload speeds (like 50Mbps). True symmetrical gigabit speeds require pure Fiber to the Home (FTTH) infrastructure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is VDSL compared to ADSL?",
+    "output": "VDSL is a much faster version of ADSL, offering up to 100Mbps over copper phone lines, but it only works if you live very close to the street cabinet. ADSL is slower but works over longer distances.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I upgrade my router without changing my modem?",
+    "output": "Absolutely! If you have a separate modem and router setup, you can keep our modem and plug any standard consumer Wi-Fi router (like a Mesh system) into it via Ethernet to improve your home Wi-Fi coverage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does 'SNR' mean in my modem settings?",
+    "output": "SNR stands for Signal-to-Noise Ratio. It measures the quality of your connection. A higher number is better, meaning the internet signal is much stronger than the background electrical noise on the line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my internet drop when it rains heavily?",
+    "output": "If you have DSL or Cable internet, heavy rain can seep into old, cracked outdoor wiring or street cabinets, causing short circuits or signal degradation. Let us schedule a technician to inspect the outdoor lines.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is MoCA networking?",
+    "output": "MoCA uses the existing coaxial TV cables in your walls to transmit a high-speed wired network. It's a fantastic alternative to running new Ethernet cables if you need a reliable wired connection in another room.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does the length of the coax cable affect speed?",
+    "output": "Extremely long coaxial cable runs will experience 'attenuation' (signal loss). While it won't strictly lower the speed limit, a weak signal will cause packet loss and drops. Keep the cable from the wall to the modem as short as possible.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I update my payment method?",
+    "output": "You can update your credit card or bank details anytime by logging into your online account and navigating to the 'Billing' section, or directly through our official mobile app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm moving next week. Can I take the router with me?",
+    "output": "Yes! Please pack the router and its power supply. However, you must notify us so we can activate the service at your new address. Leave the white ONT box on the wall, as it belongs to the house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What happens when my promotional contract ends?",
+    "output": "Once your promotional period expires, your billing will automatically transition to the standard retail rate for your plan. We usually send an email reminder 30 days before this happens.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I pause my service while on vacation?",
+    "output": "Yes, we offer a 'Seasonal Hold' for up to 6 months per year for a small maintenance fee. This keeps your account active and saves you from paying the full monthly rate while you are away.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How long does it take for a payment to process?",
+    "output": "Credit card and debit payments process instantly and will reflect on your account immediately. Bank transfers (ACH) typically take 2-3 business days to clear and update in our system.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my first bill higher than expected?",
+    "output": "Your first bill usually includes prorated charges for the days you had service before the official billing cycle started, plus the standard advance charge for the upcoming month and any one-time installation fees.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do I have to pay an early termination fee if I cancel?",
+    "output": "If you are on a fixed-term contract and cancel before it ends, an early termination fee will apply. If you are on a month-to-month plan, there are no fees, but you must return the leased equipment.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "تم اختراق شبكتي، كيف أقوم بتغيير كلمة مرور مسؤول المودم وليس كلمة مرور الواي فاي؟",
+    "output": "يجب عليك الدخول إلى صفحة إعدادات المودم بكتابة عنوان IP مثل 192.168.1.1 في المتصفح. استخدم بيانات الدخول الافتراضية الموجودة خلف الجهاز. ابحث عن قسم الإدارة أو النظام، وهناك ستجد خيار تغيير كلمة مرور المسؤول. هذا يمنع أي شخص متصل بالشبكة من العبث بإعداداتك الحساسة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon adresse IPv6 commence par FE80, qu est-ce que cela signifie ?",
+    "output": "Les adresses IPv6 commencant par FE80 sont appelees des adresses link-local. Elles sont attribuees automatiquement par l appareil lui-meme pour communiquer uniquement avec d autres appareils sur le meme reseau local. Ces adresses ne sont pas routables sur internet et ne peuvent pas communiquer avec l exterieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can a bad HDMI cable interfere with my home Wi-Fi signal?",
+    "output": "Surprisingly, yes. Poorly shielded HDMI cables transmitting high-resolution 4K video can emit electromagnetic noise in the 2.4 GHz frequency band. If the cable is physically placed right next to a streaming box or router, this interference can severely degrade wireless performance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة ما إذا كان هاتفي مقفلا على شبكة معينة قبل السفر؟",
+    "output": "أفضل طريقة هي إيقاف تشغيل هاتفك وإدخال شريحة اتصال تابعة لشركة مختلفة تماما عن شركتك الحالية. إذا طلب منك الهاتف إدخال رمز فك قفل الشبكة أو ظهرت رسالة شريحة غير مدعومة عند التشغيل، فهذا يعني أن الهاتف مقفل. إذا التقط إشارة الشبكة الجديدة، فهو مفتوح وجاهز للسفر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les adresses MAC ont-elles des lettres et des chiffres ?",
+    "output": "Les adresses MAC utilisent le systeme hexadecimal, qui comprend les chiffres de 0 a 9 et les lettres de A a F. Ce systeme permet de representer des nombres beaucoup plus grands de maniere compacte. Les trois premiers groupes de l adresse identifient le fabricant du materiel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My provider upgraded my line to VDSL2, but the speed remained exactly the same as ADSL.",
+    "output": "VDSL2 utilizes higher frequencies to push more data, but these frequencies degrade extremely fast over distance. If your house is located further than 1.5 kilometers from the neighborhood street cabinet, the high-frequency VDSL signals will fade away, leaving you with speeds matching the older ADSL tech.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة تحويل المكالمات المشروط في إعدادات شبكة الهاتف المحمول؟",
+    "output": "تحويل المكالمات المشروط يتيح لك توجيه المكالمات الواردة إلى رقم آخر فقط في حالات معينة. على سبيل المثال، يمكنك ضبطه ليحول المكالمة فقط إذا كان خطك مشغولا بمكالمة أخرى، أو إذا لم تقم بالرد بعد رنين طويل، أو إذا كان هاتفك مغلقا أو خارج التغطية، بدلا من تحويل جميع المكالمات فورا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A quoi sert le bouton WPS a l arriere de mon imprimante sans fil ?",
+    "output": "Le bouton WPS permet une connexion Wi-Fi simplifiee sans taper de mot de passe. Vous appuyez d abord sur le bouton WPS de votre routeur internet, puis sur le bouton WPS de l imprimante dans les deux minutes qui suivent. Les deux appareils echangeront automatiquement les cles de securite.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What causes the Jitter metric to spike during a network speed test?",
+    "output": "Jitter measures the variance or inconsistency in your ping. If packet A takes 20ms and packet B takes 80ms, you have high jitter. This is usually caused by network congestion, poor Wi-Fi interference, or bad routing by your ISP, causing data to queue and delay randomly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر رسالة فشل مصادقة PDP عند محاولة تصفح الإنترنت من الهاتف؟",
+    "output": "هذا الخطأ يعني أن بروتوكول بيانات الحزمة الخاص بالشبكة رفض منح هاتفك عنوان IP للوصول إلى الإنترنت. يحدث هذا عادة بسبب وجود خطأ إملائي في إعدادات اسم نقطة الوصول APN، أو إذا كان رصيد بياناتك قد نفد، أو أحيانا بسبب تحديثات في نظام الفوترة لدى مزود الخدمة ويحتاج فقط لإعادة تشغيل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne le mode Pont ou Bridge sur un routeur ?",
+    "output": "Le mode pont desactive completement les fonctions de routage, de pare-feu et de Wi-Fi de votre box internet. La box agit alors comme un simple tuyau transparent qui transmet l adresse IP publique directement au routeur personnel haut de gamme que vous avez branche derriere elle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I found a setting called RTS Threshold in my router. Should I change it?",
+    "output": "RTS Threshold stands for Request to Send. It controls packet size management on extremely crowded wireless networks to prevent collisions. Unless you have dozens of devices actively fighting for bandwidth in a very noisy environment, lowering this value will just add overhead and reduce your overall speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "قمت بشراء هاتف ذكي من الخارج، ولكنه لا يدعم شبكات 4G في بلدي.",
+    "output": "تستخدم شركات الاتصالات في البلدان المختلفة نطاقات تردد راديو محددة لبث شبكات 4G. الهواتف المصنعة لمناطق جغرافية معينة قد لا تحتوي على الهوائيات الداخلية المطلوبة لالتقاط الترددات المستخدمة في بلدك. يجب دائما التحقق من توافق نطاقات الهاتف أو Bands مع مشغل الشبكة المحلي قبل الشراء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon ecran affiche echec de la carte SIM sans raison apparente.",
+    "output": "Les contacts metalliques dores de la carte SIM peuvent s oxyder avec le temps ou accumuler de la poussiere. Eteignez votre telephone, retirez la carte SIM, et frottez delicatement la puce avec une gomme a crayon ou un chiffon sec. Remettez-la en place et l erreur devrait disparaitre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet drop completely for exactly one minute every single night?",
+    "output": "This is often a scheduled maintenance feature or IP renewal protocol set by your ISP. Some consumer routers are forced to drop the connection briefly to renegotiate security keys and acquire a fresh dynamic IP address from the provider network to prevent static hosting without a license.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو عنوان IP الثابت وهل أحتاجه في منزلي لتصفح الإنترنت؟",
+    "output": "عنوان IP الثابت هو عنوان رقمي لا يتغير أبدا ويظل مخصصا لخطك بشكل دائم. أنت لا تحتاجه لتصفح الإنترنت أو اللعب. يستخدم هذا النوع بشكل أساسي من قبل الشركات أو الأفراد الذين يحتاجون إلى استضافة خوادم ويب خاصة بهم أو للوصول عن بعد إلى كاميرات المراقبة بشكل موثوق دون تغيير العنوان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le voyant DSL de ma box clignote en permanence mais ne se fixe jamais.",
+    "output": "Un voyant DSL qui clignote sans fin signifie que le modem tente de se synchroniser avec le central telephonique mais echoue. Cela indique generalement une coupure physique sur votre ligne en cuivre, un probleme au niveau de la prise murale, ou que l operateur n a pas encore active votre ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is Network Address Translation and why is it necessary?",
+    "output": "NAT acts as a translator between your local home devices and the global internet. Because there are not enough public IPv4 addresses for every device in the world, NAT allows all your phones and computers to share a single public IP address by assigning them temporary private addresses internally.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني استخدام تطبيق مصادقة على هاتفي بدلا من استقبال رسائل SMS للبنوك؟",
+    "output": "رسائل SMS غير مشفرة ويمكن اعتراضها. لاستخدام تطبيق مصادقة، يجب عليك تفعيل خيار المصادقة الثنائية في إعدادات حسابك البنكي أو بريدك الإلكتروني. سيظهر لك رمز مربع QR، قم بمسحه باستخدام تطبيق مصادقة مثل Google Authenticator، وسيقوم التطبيق بتوليد رموز آمنة تتغير كل 30 ثانية دون الحاجة للشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu est-ce que le mode d isolation du client sur les points d acces publics ?",
+    "output": "L isolation du client est une fonction critique de securite pour les reseaux de cafes ou d aeroports. Elle interdit strictement aux ordinateurs connectes au meme Wi-Fi de se voir ou de communiquer entre eux. Cela empeche les pirates de scanner le reseau pour trouver des dossiers non proteges sur votre appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My fiber installation includes a UPS box on the wall. What does it do?",
+    "output": "UPS stands for Uninterruptible Power Supply. It contains a rechargeable battery that kicks in immediately during a power outage. Since fiber optic lines do not carry their own electricity like old copper phone lines, the UPS ensures your home phone and internet continue to work during emergencies.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية التعديل أو QAM المستخدمة في المودم الخاص بي لزيادة السرعة؟",
+    "output": "تقنية تعديل السعة المتعامدة أو QAM هي طريقة متقدمة لتشفير كمية أكبر من البيانات في نفس الموجة اللاسلكية. كلما زاد الرقم، مثل الانتقال من 256 إلى 1024 QAM، زادت البيانات المرسلة في كل نبضة، مما يرفع السرعة بنسبة كبيرة، لكنه يتطلب إشارة نظيفة جدا بدون تشويش ليعمل بشكل صحيح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon VPN chute constamment lorsque je passe du Wi-Fi aux donnees cellulaires.",
+    "output": "Lorsque vous changez de reseau physique, votre appareil change d adresse IP locale. Les protocoles VPN traditionnels considerent cela comme une perte de connexion et doivent recommencer tout le processus de chiffrement. L utilisation d un protocole moderne comme WireGuard permet des transitions de reseau presque instantanees.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can a bad power supply adapter cause internet instability on my router?",
+    "output": "Absolutely. If the power brick is failing, it may deliver inconsistent voltage to the router hardware. This causes the internal chips to glitch or intentionally restart to prevent electrical damage. Always use the exact power adapter that came with your equipment to avoid random network dropouts.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لشبكة 5G أن تعطل أجهزة الملاحة في الطائرات كما سمعت؟",
+    "output": "التداخل المحتمل يكون فقط مع أجهزة مقياس الارتفاع الراداري في الطائرات القديمة، والتي تستخدم ترددات قريبة جدا من النطاق الترددي الذي تستخدمه بعض شبكات 5G الجديدة أو ما يسمى بـ C-Band. لتجنب أي خطر، تقوم شركات الاتصالات بإنشاء مناطق عازلة حول المطارات الكبرى حيث يتم تخفيض قوة بث أبراج الجيل الخامس.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A quoi sert le serveur DNS primaire et secondaire dans mes reglages ?",
+    "output": "Le serveur DNS traduit les noms de sites web en adresses numeriques. Le serveur secondaire agit comme une roue de secours automatique. Si le serveur primaire de votre operateur tombe en panne ou repond trop lentement, votre appareil enverra immediatement la requete au serveur secondaire pour eviter toute coupure de navigation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between a modem and an ONT?",
+    "output": "A modem modulates analog audio signals into digital data over old copper phone or cable lines. An Optical Network Terminal is used exclusively for fiber optics. It uses lasers to translate pulses of light directly into electrical Ethernet signals. Functionally they both bridge you to the internet, but use different physics.",
+    "lang": "en"
+  },
+  {
+    "instruction": "تصلني مكالمات احتيالية تظهر برقم محلي رغم أنها من الخارج، كيف يتم ذلك؟",
+    "output": "هذا يسمى انتحال معرف المتصل. يستخدم المحتالون برامج اتصال عبر الإنترنت VoIP لتغيير البيانات المرفقة بالمكالمة، مما يجعل شاشة هاتفك تعرض رقما محليا مزيفا لخداعك للرد. تعمل شركات الاتصالات حاليا على تطبيق بروتوكولات جديدة للتحقق من هوية المتصل وتصفية هذه المكالمات الوهمية من المصدر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "La fibre optique est-elle affectee par les orages et la foudre ?",
+    "output": "Contrairement aux anciens cables telephoniques en cuivre, la fibre optique est composee entierement de fils de verre et de plastique. Elle ne conduit aucune electricite. Par consequent, elle est totalement immunisee contre les interferences electromagnetiques et les surtensions causees par la foudre pendant les orages violents.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do some Wi-Fi 6 routers have a 2.5 Gbps WAN port?",
+    "output": "With the rollout of multi-gigabit fiber plans, standard 1 Gigabit Ethernet ports create a physical bottleneck. A 2.5 Gbps WAN port allows the router to ingest higher internet speeds from the modem, ensuring that there is plenty of bandwidth available to split among dozens of wireless devices.",
+    "lang": "en"
+  }
+]

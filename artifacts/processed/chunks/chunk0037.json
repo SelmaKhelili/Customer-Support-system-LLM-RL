@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi la 'Synchronisation Multimodale' dans les réunions XR de 2026 ?",
+    "output": "En 2026, une réunion XR (Réalité Étendue) combine la vue, le son et le toucher (haptique). La **Synchronisation Multimodale** garantit que ces trois flux arrivent exactement en même temps. Si le son arrive 10ms après l'image du mouvement des lèvres, votre cerveau rejette l'expérience. Le réseau 2026 ajuste dynamiquement la vitesse de chaque flux pour qu'ils soient parfaitement 'alignés' au niveau de votre casque, créant une illusion de présence totale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm designing a 2026 'Deep-Sea Mesh'. Why shouldn't I use traditional Blue-Light Lasers for node-to-node links at 1km depth?",
+    "output": "In 2026, while Blue-Light Lasers (450nm) offer high bandwidth, they suffer from extreme scattering due to 'Marine Snow' (organic detritus) at 1km depths. You should implement **Fluorescence-Based Optical Relays**. These 2026 systems use a wider beam that excites chlorophyll-like pigments in the water to 're-emit' the signal, creating a more robust, though slightly lower-bandwidth, link that is less susceptible to physical blockages by deep-sea fauna or particulate matter.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Entropy-Based Authentication' وكيف يحمي حساباتي في 2026؟",
+    "output": "تقنية **التوثيق القائم على الإنتروبيا (العشوائية)** في 2026 لا تعتمد على ما تعرفه (كلمة سر) بل على 'كيفية تفاعلك'. النظام يحلل آلاف المتغيرات الدقيقة: ضغط إصبعك على الشاشة، زاوية حمل الهاتف، وسرعة استجابتك للتنبيهات. هذا 'النمط السلوكي' فريد مثل بصمة الإصبع ويستحيل تزييفه بواسطة الذكاء الاصطناعي، لأنه يعتمد على العشوائية البيولوجية الحقيقية للمستخدم في تلك اللحظة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Bouclier de Fréquence Adaptatif' pour les maisons intelligentes de 2026 ?",
+    "output": "En 2026, avec la prolifération des réseaux 6G, la pollution électromagnétique est élevée. Le **Bouclier Adaptatif** est une peinture ou un papier peint intelligent dont la conductivité change selon un courant électrique faible. Vous pouvez le configurer pour bloquer les ondes provenant de vos voisins (pour éviter les interférences) tout en laissant passer les signaux de vos propres appareils internes, créant ainsi une 'bulle réseau' parfaitement propre et sécurisée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Reification' in 2026 AI-optimized data centers?",
+    "output": "**Packet Reification** is a 2026 process where the network switch uses an onboard 'Neural Engine' to predict the missing parts of a corrupted data packet instead of requesting a retransmission (ARQ). By analyzing the 'context' of the surrounding data stream, the AI can reconstruct the lost bits with 99.9% accuracy. This effectively eliminates 'Retransmission Latency,' which is the primary bottleneck for 2026 real-time global financial simulations.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر شبكة الواي فاي 2026 الخاصة بي كـ 'شبكة ميتة' (Ghost SSID) عندما لا أستخدمها؟",
+    "output": "هذه ميزة **'توفير الطاقة السلبي'** في معايير 2026. بدلاً من بث إشارة 'المنارة' (Beacon) باستمرار، يدخل الراوتر في حالة 'الاستماع السلبي'. بمجرد أن يقترب هاتفك المسجل، يرسل الهاتف نبضة 'إيقاظ' مشفرة تجعل الشبكة تظهر وتتصل في أقل من 10 ملي ثانية. هذا يقلل من التلوث اللاسلكي في منزلك ويوفر طاقة الكهرباء بنسبة تصل إلى 15%.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les drones de livraison 2026 utilisent-ils la 'Communication par Réflexion Solaire' ?",
+    "output": "En 2026, pour économiser la batterie, les drones n'activent pas toujours leur radio 5G/6G puissante. Ils utilisent des **Micro-Miroirs (MEMS)** pour refléter la lumière du soleil (ou des lasers au sol) vers une station de base. Ces flashs lumineux ultra-rapides transportent des données de télémétrie. C'est une méthode de communication 'zéro énergie' qui permet au drone de rester connecté tout en réservant toute sa puissance pour les moteurs de vol.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cross-Layer Intent Orchestration' (CLIO) in 2026 enterprise Wi-Fi?",
+    "output": "**CLIO** is a 2026 management standard where the application (like a 3D Metaverse Workspace) talks directly to the Physical Layer (PHY) of the router. Instead of the router guessing what the app needs, the app tells the router: 'I need 4ms latency for the next 30 seconds for a haptic sync.' The router then physically reconfigures its antenna beams and modulation scheme to prioritize that specific 'Intent' over all other background traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي 'الألياف البصرية المبردة' (Cryo-Fiber) ولماذا تُستخدم في حواسيب 2026 الفائقة؟",
+    "output": "تقنية **Cryo-Fiber** هي ألياف بصرية مصممة للعمل داخل غرف التبريد الشديد (قرب الصفر المطلق). في 2026، ومع ظهور الحواسيب الكمية التجارية، نحتاج لنقل البيانات من المعالج الكمي المبرد إلى الشبكة الخارجية دون إدخال أي 'حرارة'. هذه الألياف مصنوعة من مواد عازلة للحرارة تماماً لكنها تسمح بمرور الضوء، مما يحافظ على استقرار الكيوبتات (Qubits) الحساسة جداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Symphonie de Réseau' (Network Symphony) dans les smart-cities de 2026 ?",
+    "output": "La **Symphonie de Réseau** est un algorithme d'IA urbain qui synchronise les cycles de transmission de tous les routeurs d'un quartier. En 2026, pour éviter que les ondes ne s'entre-choquent, l'IA fait 'chanter' les routeurs à des moments précis (au niveau de la microseconde). Cela transforme le chaos radio en une structure ordonnée, augmentant la capacité totale de la ville de 400% sans ajouter aucune nouvelle antenne physique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic Metadata Stripping' in 2026 privacy-focused browsers?",
+    "output": "**Dynamic Metadata Stripping** is a hardware-level feature in 2026 network cards. As data leaves your computer, the card scans for 'leaky' info—like your device's exact battery level, screen resolution, or internal sensor IDs—which advertisers use for 'fingerprinting.' The 2026 card strips this metadata in real-time, replacing it with 'Generic Synthetic Data,' making your device look identical to millions of others on the web.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يستخدم مهندسو 2026 'بروتوكول التصحيح الهولوغرافي' (Holographic ECC)؟",
+    "output": "في سرعات الـ 6G الفائقة، تفشل طرق تصحيح الأخطاء التقليدية. **التصحيح الهولوغرافي** في 2026 يقوم بتوزيع بيانات التصحيح عبر 'أبعاد' متعددة (الزمن، التردد، والمساحة). إذا ضاع جزء من البيانات بسبب تداخل موجي، يمكن للراوتر 'إعادة بناء' المعلومة المفقودة من 'ظلها' الموجود في الأبعاد الأخرى، تماماً كما يمكن رؤية صورة هولوغرام كاملة حتى لو كُسر جزء من الزجاج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon nouveau téléviseur 2026 n'a-t-il plus de prise d'antenne ni de port Ethernet ?",
+    "output": "En 2026, les téléviseurs haut de gamme utilisent le **Wi-Fi 8 'In-Glass'**. L'antenne est directement intégrée dans la structure moléculaire du verre de l'écran. Cela permet une réception à 360 degrés sans aucune zone morte. Avec des débits stables de 20 Gbps sans fil, les ports physiques sont devenus obsolètes, car la connexion sans fil est désormais plus rapide et plus fiable que les anciens câbles en cuivre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Kinetic Energy Harvesting' for 2026 network cables?",
+    "output": "In 2026, some industrial Ethernet cables are wrapped in a **Piezoelectric Jacket**. As the cable vibrates due to nearby machinery or airflow, it generates small amounts of electricity. This power is used to run 'Active Signal Regenerators' inside the cable itself, allowing 2026 cables to maintain 100Gbps speeds over much longer distances (up to 500 meters) without needing an external power source.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Spectrum Foraging' في هواتف 2026 المتقدمة؟",
+    "output": "تقنية **Spectrum Foraging (البحث عن الترددات)** تسمح للهاتف بالبحث عن 'فجوات' صغيرة جداً وغير مستخدمة في أي تردد راديو متاح (حتى ترددات الراديو القديمة أو أجهزة اللاسلكي). في 2026، بدلاً من الانتظار للحصول على قناة كاملة، يقوم الهاتف بتجميع هذه 'الكسرات' من الترددات ودمجها معاً لإنشاء اتصال مستقر في المناطق التي تكون فيها الشبكة الرسمية ضعيفة جداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Latence Prédictive' (Anticipatory Latency) pour la chirurgie à distance en 2026 ?",
+    "output": "En 2026, même la vitesse de la lumière est trop lente pour certains actes chirurgicaux mondiaux. La **Latence Prédictive** utilise une IA qui 'prédit' le mouvement de la main du chirurgien 50ms avant qu'il ne se produise. Le robot distant commence le mouvement en avance. Si le chirurgien change d'avis, l'IA corrige instantanément. Cela donne l'impression d'une réponse immédiate, même à 10 000 km de distance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm setting up a 2026 'Smart-City' grid. How do I use 'Fluorescent Mesh' to improve 6G coverage in dark alleys?",
+    "output": "In 2026, **Fluorescent Mesh** refers to a sprayable, transparent polymer containing 'Meta-Surface' resonators. You apply this to the walls of narrow alleys. When 6G waves hit the surface, the resonators 're-emit' the signal at a slightly different phase to prevent destructive interference. This essentially turns the alley walls into active mirrors that 'fluoresce' radio waves, eliminating dead zones without the need for expensive wiring or power in every corner.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Neuro-Symmetric Encryption' وكيف يرتبط بموجات الدماغ في 2026؟",
+    "output": "تشفير **Neuro-Symmetric** في 2026 هو تقنية تربط مفتاح التشفير بالحالة الحيوية للمستخدم. يتم توليد جزء من المفتاح بناءً على 'أنماط فريدة' في موجات الدماغ (EEG) يتم التقاطها عبر سماعات الرأس أو الغرسات. الميزة هنا هي أن البيانات لا يمكن فك تشفيرها إلا إذا كان صاحبها 'حاضراً وبحالة ذهنية مستقرة'؛ فإذا حاول شخص إجبارك على فتح ملف، سيتغير نمط موجات دماغك بسبب التوتر، مما يجعل المفتاح غير صالح ويقفل البيانات فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Nœud de Réseau Auto-Réparateur' (Self-Healing Node) en 2026 ?",
+    "output": "En 2026, les nœuds de réseau haut de gamme sont dotés d'une **Architecture Liquide**. Si un composant matériel (comme un amplificateur de signal) grille, le nœud utilise un réseau de micro-interrupteurs programmables (FPGA) pour détourner physiquement l'électricité vers des circuits de secours. De plus, une IA embarquée réécrit le micrologiciel en temps réel pour compenser la perte de puissance, garantissant que le réseau reste opérationnel à 90% jusqu'à l'arrivée d'un technicien.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Atmospheric RF Harvesting' for 2026 outdoor signage?",
+    "output": "**Atmospheric RF Harvesting** in 2026 utilizes the massive 'density' of 5G and 6G signals in the air as a power source. Outdoor digital signs are equipped with high-gain 'Rectennas' (rectifying antennas) that convert stray radio waves into DC electricity. While not enough to power a laptop, it is sufficient to run the E-Ink display and the low-power 6G controller of the sign indefinitely, making them completely independent of the power grid.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر رسالة 'تحذير من زمن انتقال الجاذبية' (Gravity Latency Warning) في اتصالات 2026 بعيدة المدى؟",
+    "output": "هذا التحذير يظهر في شبكات 2026 التي تستخدم **'الساعات الذرية البصرية'** لمزامنة البيانات بين مدن مختلفة. بسبب نظرية النسبية، يمر الوقت بشكل مختلف قليلاً حسب ارتفاع المدينة عن سطح البحر (تأثير الجاذبية). يقوم بروتوكول الشبكة بحساب هذا الفارق (بأجزاء من الفيمتو-ثانية) لضمان بقاء تدفق البيانات مشفراً ومزامناً بدقة مطلقة، وهو أمر بالغ الأهمية لمعاملات البورصة العالمية والأنظمة الكمية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les smartphones 2026 utilisent-ils le 'Multipath QUIC' sur trois réseaux simultanément ?",
+    "output": "Le **Multipath QUIC** de 2026 permet de fusionner votre Wi-Fi 7, votre 5G et votre liaison Satellite en un seul flux de données ultra-robuste. Si vous sortez de chez vous, le passage du Wi-Fi à la 5G est invisible (0ms de coupure) car les paquets sont déjà distribués sur les deux réseaux. En 2026, cela garantit que vos appels vidéo 'Holographiques' ne saccadent jamais, même lors de changements de réseaux brusques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Sub-Atomic Timing' and why is it used in 2026 'Dark-Fiber' networks?",
+    "output": "**Sub-Atomic Timing** refers to the use of 'Rydberg Atoms' as frequency standards in 2026 network switches. By measuring the energy states of these atoms, switches can achieve timing precision that is 1,000x higher than traditional rubidium clocks. This is used in 2026 'Dark-Fiber' to pack more data into the same fiber optic cable, as the 'gaps' between pulses can be narrowed down to the near-physical limit of light itself.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'الخصوصية التفاضلية للأجهزة' (On-Device Differential Privacy) في 2026؟",
+    "output": "في 2026، بدلاً من إرسال بياناتك الخام للسحابة لتحسين الذكاء الاصطناعي، يقوم هاتفك بإضافة 'ضجيج رياضي' متعمد لبياناتك قبل إرسالها. هذا الضجيج يحمي هويتك الفردية (لا يمكن لأحد معرفة أن هذه البيانات تخصك)، لكنه يسمح للشركة المطورة بمعرفة 'الأنماط العامة' لملايين المستخدمين. النتيجة هي ذكاء اصطناعي أذكى مع حماية خصوصية بنسبة 100%.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Topologie Sémantique' dans les réseaux d'entreprise 2026 ?",
+    "output": "La **Topologie Sémantique** abandonne la hiérarchie classique (Routeur -> Switch -> PC). En 2026, le réseau s'organise selon les 'groupes de travail'. Si dix employés collaborent sur un projet VR, le réseau crée dynamiquement un 'nuage privé' entre leurs appareils, utilisant le chemin physique le plus court (même via Bluetooth ou Wi-Fi Direct) pour minimiser la charge sur le serveur central et offrir une fluidité maximale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يستخدم عمال الإنقاذ في 2026 'أجهزة الراديو الإدراكية' (Cognitive Radios)؟",
+    "output": "أجهزة الراديو الإدراكية في 2026 لديها القدرة على 'فحص' الطيف الترددي بالكامل والعثور على أي فجوة غير مستخدمة (حتى لو كانت لملي ثانية واحدة) لإرسال البيانات. في حالات الكوارث حيث تكون الشبكات محطمة، تقوم هذه الأجهزة بالتنسيق فيما بينها لإنشاء 'شبكة طوارئ' من لا شيء، مستخدمة ترددات الراديو، التلفزيون، أو حتى أجهزة التحكم عن بعد لضمان وصول نداءات الاستغاثة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles sous-marins de 2026 intègrent-ils des 'Relais Optiques Quantiques' ?",
+    "output": "Les **Relais Quantiques** sont essentiels en 2026 pour le déploiement de l'Internet Quantique mondial. Contrairement aux répéteurs classiques qui amplifient la lumière (et détruisent les données quantiques), les relais quantiques utilisent 'l'échange d'intrication' pour transférer l'état des photons sur des milliers de kilomètres. Cela permet de connecter des ordinateurs quantiques entre continents avec une sécurité inviolable garantie par la physique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Distributed Spectrum Slicing' in 2026 6G trials?",
+    "output": "**Distributed Spectrum Slicing** allows private users to 'rent out' their unused Wi-Fi spectrum to the public 6G grid. In 2026, if your home router is idle, the carrier can use its 6GHz band as a micro-tower for passers-by. In return, you receive 'Network Credits' or a discount on your bill. This creates a dense, community-powered network that scales automatically based on where people are gathered.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Zero-Configuration Mesh' في أجهزة IoT المنزلية لعام 2026؟",
+    "output": "في 2026، اختفت عملية 'إعداد الواي فاي' للأجهزة الذكية. بمجرد إخراج ثلاجة أو لمبة ذكية من صندوقها، تتعرف تلقائياً على 'البصمة المغناطيسية' لمنزلك وتتصل بأقرب جهاز (مثل هاتفك أو التلفاز) باستخدام بروتوكول **Thread 2.0**. يتم تبادل مفاتيح الأمان عبر 'اللمس' أو 'التقارب'، مما يجعل بناء منزل ذكي عملية فورية بدون إدخال أي كلمات مرور.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Network Exposure API' pour les véhicules autonomes en 2026 ?",
+    "output": "L'**API d'Exposition Réseau** permet à une voiture autonome de 2026 de demander directement à l'antenne 5G/6G : 'Quel est le trafic réseau prévu sur les 500 prochains mètres ?'. Si l'antenne signale une congestion, la voiture peut ajuster sa vitesse ou changer d'itinéraire avant même de s'engager, transformant le réseau télécom en un véritable copilote prédictif pour la sécurité routière.",
+    "lang": "fr"
+  }
+]

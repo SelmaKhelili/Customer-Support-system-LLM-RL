@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف يمكنني طلب 'تقرير فني' عن جودة الخط الأرضي في منزلي؟",
+    "output": "يمكنك طلب فحص جودة الخط عبر التطبيق؛ سيقوم النظام بإجراء اختبار عن بُعد وإرسال فني إذا تبين وجود تداخل في الإشارة أو ضعف في سرعة الرفع والتحميل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Switch' derrière un répéteur Wi-Fi ?",
+    "output": "Oui, si votre répéteur possède un port Ethernet, vous pouvez y brancher un switch pour connecter plusieurs appareils en filaire (consoles, smart TV) à votre réseau étendu.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set a 'Data Limit' on my Android phone to avoid overage charges?",
+    "output": "Go to Settings > Connections > Data Usage > Billing cycle and data warning. Enable 'Set data limit' and choose the exact amount at which you want mobile data to automatically turn off.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'الرقم التسلسلي' للشريحة و 'رقم الهاتف'؟",
+    "output": "الرقم التسلسلي (ICCID) هو الهوية الفيزيائية للشريحة المكونة من 19 أو 20 رقماً، أما رقم الهاتف فهو الرقم الذي يستخدمه الناس للاتصال بك، ويمكن نقله من شريحة لأخرى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm setting up a small server. Should I use 'Port Forwarding' or a 'Reverse Proxy' like Nginx?",
+    "output": "For a single service, port forwarding is simpler. However, a Reverse Proxy is much more secure and flexible as it allows you to host multiple services on one IP, manage SSL certificates in one place, and hide your internal server structure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'وضع الطيران' مع الإبقاء على ميزة الـ Wi-Fi مفعلة؟",
+    "output": "قم بتفعيل 'وضع الطيران' أولاً من قائمة الإعدادات السريعة، ثم اضغط على أيقونة الـ Wi-Fi لتشغيلها مرة أخرى بشكل منفصل؛ سيبقى إرسال الجوال مغلقاً بينما يعمل الإنترنت اللاسلكي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin pirate mon Wi-Fi même si j'ai un mot de passe ?",
+    "output": "Consultez la liste des appareils connectés (DHCP Client List) dans votre interface routeur. Si vous voyez un appareil inconnu ou une adresse MAC suspecte, changez votre mot de passe pour un protocole WPA3.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Carrier Aggregation' (LTE-A) and how does it improve my mobile speed?",
+    "output": "Carrier Aggregation allows your phone to download data from multiple frequency bands simultaneously. It’s like turning a single-lane road into a multi-lane highway, significantly increasing peak data rates.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية حماية شبكة الواي فاي من هجمات 'تعطيل الخدمة' (DoS).",
+    "output": "تأكد من تحديث 'فيرموير' الراوتر لآخر إصدار، وتفعيل ميزة 'DoS Protection' في إعدادات الحماية المتقدمة بالراوتر، والتي تقوم بتصفية الحزم المشبوهة تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher un téléphone analogique sur le port 'TEL' de ma box fibre ?",
+    "output": "Oui, le port 'TEL' ou 'FXS' convertit le signal numérique en analogique, vous permettant d'utiliser votre téléphone fixe classique pour passer des appels via la ligne internet (VoIP).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I configure a 'Bridge' between two routers via Wi-Fi (WDS)?",
+    "output": "Enable 'WDS Bridging' on the secondary router, scan for your primary Wi-Fi, enter its password, and disable DHCP on the secondary router to ensure all devices get IPs from the main one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'النفاذ الوطني الموحد' عند تفعيل الشريحة؟",
+    "output": "هي ميزة تتيح لك توثيق ملكية الشريحة عبر حسابك في 'نفاذ' (أبشر) دون الحاجة لزيارة الفرع أو تقديم بصمة فيزيائية، مما يسهل عملية التفعيل الفوري.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment vérifier si mon câble Ethernet est un câble 'Droit' ou 'Croisé' ?",
+    "output": "Regardez les couleurs des fils à travers les connecteurs transparents. Si l'ordre est identique des deux côtés, c'est un câble droit. S'il diffère (normes T568A et T568B), c'est un câble croisé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MTU Discovery' and why is it useful?",
+    "output": "MTU Discovery automatically determines the largest packet size that can be sent across a network path without fragmentation, optimizing throughput and reducing transmission errors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تحويل المكالمات إلى رقم آخر عند انقطاع الشبكة فقط؟",
+    "output": "يمكنك استخدام الكود 62 متبوعاً بالرقم المراد التحويل إليه ثم #. سيتم تحويل المكالمات فقط إذا كان هاتفك مغلقاً أو خارج منطقة التغطية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box internet redémarre-t-elle toute seule la nuit ?",
+    "output": "C'est souvent dû à des mises à jour automatiques du micrologiciel (firmware) déployées par l'opérateur pendant les heures de faible utilisation pour ne pas perturber votre navigation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check for 'Bufferbloat' on my connection?",
+    "output": "Run a speed test that measures latency during upload and download bursts (like Waveform). If your ping spikes significantly during the test, your router is suffering from bufferbloat.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'التجوال الدولي' لرسائل المصرف فقط.",
+    "output": "استقبال الرسائل النصية أثناء التجوال مجاني ولا يحتاج باقة. تأكد فقط من تفعيل خيار التجوال في هاتفك؛ لن يتم خصم مبالغ إلا إذا قمت بإجراء مكالمة أو استخدمت البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment désactiver le protocole UPnP pour sécuriser mon réseau ?",
+    "output": "Connectez-vous à l'interface de votre routeur, allez dans l'onglet 'Avancé' ou 'Réseau', cherchez 'UPnP' et basculez l'interrupteur sur 'Désactivé' (Off).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Sticky IP' and how is it different from a Static IP?",
+    "output": "A Sticky IP is a dynamic IP that rarely changes because the DHCP server remembers your device for a long time. A Static IP is manually assigned and guaranteed to never change.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني طلب 'نقل ملكية' رقم جوال لشخص آخر؟",
+    "output": "يجب على الطرفين التوجه للفرع مع الهوية الوطنية، أو القيام بذلك عبر تطبيقنا من خلال خيار 'نقل ملكية الرقم' واتباع خطوات التوثيق عبر نفاذ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Power over Ethernet' (PoE) avec un switch non-PoE ?",
+    "output": "Oui, mais vous devrez ajouter un 'Injecteur PoE' entre le switch et l'appareil pour injecter le courant électrique dans le câble Ethernet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find the 'BSSID' of my Wi-Fi network on a Windows machine?",
+    "output": "Open the Command Prompt and type 'netsh wlan show interfaces'. The BSSID (the unique MAC address of the access point you are connected to) will be listed there.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية 'الهاتف السحابي' للمؤسسات؟",
+    "output": "هي تقنية تتيح للموظفين إجراء واستقبال مكالمات العمل عبر الإنترنت باستخدام أجهزتهم الخاصة أو هواتف IP دون الحاجة لتركيب سنترال فيزيائي في مقر الشركة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am experiencing 'DNS Leaks' even when my VPN is active. How can I fix this?",
+    "output": "A DNS leak happens when your queries go to your ISP's servers instead of the VPN's. To fix this, manually set your DNS servers in your OS to private ones like 1.1.1.1 or 8.8.8.8, and ensure 'IPv6' is disabled if your VPN doesn't support it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'خاصية حظر المكالمات' أثناء وجودي في اجتماع؟",
+    "output": "يمكنك تفعيل وضع 'عدم الإزعاج' (Do Not Disturb) من إعدادات هاتفك؛ سيقوم النظام بتحويل جميع المكالمات الواردة إلى الصامت أو البريد الصوتي مع السماح بمرور مكالمات 'المفضلين' فقط إذا اخترت ذلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre un 'splitter' ADSL et un filtre ADSL ?",
+    "output": "Le filtre se branche sur une prise murale pour nettoyer le signal d'un téléphone. Le splitter (répartiteur) sépare physiquement le signal en deux sorties distinctes : une pour le modem et une pour le téléphone fixe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Fast Roaming' (802.11r) and should I enable it on my home Mesh system?",
+    "output": "802.11r reduces the time it takes for a device to hand over from one AP to another. While great for seamless roaming, you should only enable it if all your devices are modern; older devices may fail to connect entirely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية استبدال نقاط المكافآت بخصم على جهاز ذكي جديد.",
+    "output": "يمكنك الدخول إلى متجرنا الإلكتروني عبر التطبيق، واختيار الجهاز المطلوب، وعند الوصول لصفحة الدفع اختر 'استخدام النقاط' وسيتم خصم القيمة المعادلة لنقاطك من سعر الجهاز الإجمالي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer le 'Multi-WAN' pour faire du 'Failover' avec une clé 4G ?",
+    "output": "Branchez votre clé 4G sur le port USB du routeur compatible, allez dans 'Internet Settings', configurez le port USB comme 'Secondary WAN' et réglez le mode sur 'Failover' (basculement en cas de panne).",
+    "lang": "fr"
+  }
+]

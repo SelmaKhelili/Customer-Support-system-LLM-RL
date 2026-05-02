@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا تظهر لي رسالة 'الذاكرة ممتلئة' عند استقبال رسائل نصية؟",
+    "output": "هذا يعني أن ذاكرة 'الشريحة' (SIM) ممتلئة. اذهب إلى إعدادات الرسائل في هاتفك واحذف الرسائل القديمة المخزنة على الشريحة، أو انقلها إلى ذاكرة الهاتف لتوفير مساحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma consommation de data est 'Hors Forfait' ?",
+    "output": "Sur nos offres actuelles, une fois le forfait épuisé, la connexion se coupe ou passe en débit réduit. Vous ne pouvez pas faire de hors-forfait data sauf si vous avez un compte rechargeable avec du crédit crédit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I get a 'New Phone' with my plan on an installment basis?",
+    "output": "Yes, we have 'Smart Bundles' that allow you to get a phone and pay monthly. This requires a credit check and a commitment period of 12 or 24 months. Visit a main agency to see available models.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الإنترنت' لليوم الواحد (24 ساعة).",
+    "output": "اطلب الكود *444# واختر 'الباقات اليومية'. تتوفر باقات تبدأ من 50 دج وتمنحك حجماً كافياً للتصفح والدردشة ليوم كامل. سيتم الخصم من رصيدك فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon décodeur TV par un modèle Android TV ?",
+    "output": "Oui, nous proposons désormais des box Android TV. Vous pouvez effectuer l'échange en agence moyennant des frais de mise à niveau. Cela vous permettra d'installer des apps comme YouTube ou Netflix.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Microphone' issues on my landline phone?",
+    "output": "Unplug the phone cable and plug it back in firmly. If the other person still can't hear you, try a different phone set. If the issue persists with all phones, there might be 'Static' or 'Noise' on your line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتم سحب رصيدي عند فتح 'بيانات الجوال' دون شراء باقة؟",
+    "output": "عند فتح البيانات دون باقة، يتم احتساب الاستهلاك بسعر 'التعريفة الأساسية' وهي مكلفة جداً. ننصح دائماً بشراء باقة قبل تفعيل البيانات لضمان عدم ضياع رصيدك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise un 'Brouilleur' de signal ?",
+    "output": "Si votre Wi-Fi et votre 4G tombent à zéro subitement dès que vous entrez dans une pièce précise, c'est possible. L'utilisation de brouilleurs est illégale; vous pouvez signaler cela aux autorités de régulation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'FaceID' to log into your mobile app?",
+    "output": "Yes, once you log in for the first time, go to App Settings > Security and enable 'Biometric Login'. You can then use FaceID or Fingerprint for faster and more secure access.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'المكالمات الدولية' لبلد معين.",
+    "output": "المكالمات الدولية مفعلة تلقائياً لمعظم الوجهات. تأكد فقط من استخدام المفتاح الدولي الصحيح (مثلاً 0033 لفرنسا). لبعض الوجهات البعيدة، قد تحتاج لطلب التفعيل من خدمة العملاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher mon modem sur une prise 'Multiple' avec d'autres appareils ?",
+    "output": "C'est possible, mais pour éviter les parasites électriques qui peuvent déconnecter votre ADSL, il est préférable de brancher le modem sur sa propre prise murale ou d'utiliser une multiprise de qualité avec filtre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update my 'Physical Address' for technical support visits?",
+    "output": "Address updates for technical interventions must be done in person at the agency to provide a fresh 'Proof of Residence'. This ensures our technicians go to the correct location for repairs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الواي فاي' في التلفاز الذكي رغم أنه قريب من المودم؟",
+    "output": "تأكد من تحديث 'تاريخ ووقت' التلفاز؛ إذا كانت غير صحيحة، فلن يعمل الإنترنت. أيضاً، جرب نسيان الشبكة وإعادة إدخال كلمة السر مع التأكد من أن التلفاز يدعم تردد المودم (2.4 أو 5 جيجا).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma demande de résiliation a été prise en compte ?",
+    "output": "Vous recevrez un e-mail de confirmation et un dernier SMS indiquant la date de fin de service. Votre accès à l'espace client sera restreint une fois le contrat définitivement clos.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I request a 'Paper Bill' to be sent to my home every month?",
+    "output": "By default, we are 'Paperless' to protect the environment. However, you can opt-in for paper billing in the app settings for a small monthly fee to cover printing and postage costs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'إنترنت مجاني' (Free Basics) إذا كان متاحاً.",
+    "output": "نحن لا نوفر خدمة Free Basics حالياً. لكن نوفر باقات اقتصادية جداً تبدأ من 30 دج تمنحك وصولاً أساسياً للدردشة وتصفح المواقع الضرورية لفترة محدودة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le mot de passe Wi-Fi via une commande SMS ?",
+    "output": "Non, pour des raisons de sécurité, le mot de passe Wi-Fi ne peut être changé que via l'interface du modem (192.168.1.1) ou via notre application officielle si votre modem est lié à votre compte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Echo' on my mobile calls?",
+    "output": "Echo is often caused by the other person's phone volume being too high or a poor signal. Try lowering your volume or moving to a place with better reception. If it happens on all calls, your SIM might need an update.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة الألياف البصرية عند استخدام 'VPN'؟",
+    "output": "الـ VPN يقوم بتشفير البيانات وإرسالها لخادم بعيد، مما يضيف 'رحلة إضافية' للبيانات. هذا يقلل السرعة ويزيد الـ Ping. جرب اختيار خادم VPN قريب من بلدك لتقليل هذا التأثير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma puce 4G est compatible avec le 'Modem Fixe' ?",
+    "output": "Toutes nos puces sont compatibles, mais les forfaits mobiles classiques peuvent être bridés s'ils sont utilisés dans un modem. Il est préférable d'utiliser une 'SIM Data' dédiée aux modems pour une performance maximale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I block my children's devices from the internet after 10 PM?",
+    "output": "Yes, use the 'Parental Control' or 'Time Settings' in your router. You can select specific devices (by MAC address) and set a schedule to block their internet access during sleeping hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'رصيد الطوارئ' للمكالمات الدولية.",
+    "output": "رصيد الطوارئ (*150#) صالح فقط للمكالمات المحلية والإنترنت الأساسي. لإجراء مكالمات دولية، يجب شحن رصيد حقيقي عبر البطاقة الذهبية أو بطاقات التعبئة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble de fibre optique de 20 mètres ?",
+    "output": "Oui, vous pouvez acheter une jarretière optique plus longue (jaune). Veillez simplement à ne pas faire de nœuds ou de pliures serrées, car cela briserait la fibre de verre à l'intérieur et couperait le signal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check if my 'Data Bundle' was successfully activated?",
+    "output": "You will receive a confirmation SMS immediately after activation. You can also dial *100# or check the 'Current Balance' section in our app to see the remaining megabytes and the expiry date.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر لي 'سرعة الـ 4G+' في هاتفي رغم توفرها؟",
+    "output": "تحتاج لهاتف يدعم 'دمج الترددات' (Carrier Aggregation). إذا كان هاتفك يدعمها، فتأكد من أنك في منطقة تغطية 4G+ قوية؛ حيث يتحول الهاتف تلقائياً للـ 4G العادية عند ضعف الإشارة لتوفير البطارية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est protégé contre les surtensions ?",
+    "output": "Nos modems ont une protection basique, mais en cas d'orage violent, il est fortement conseillé de débrancher la prise électrique et le câble ADSL/Fibre pour éviter que la foudre ne grille les circuits.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Public Wi-Fi' safely with your app?",
+    "output": "Our app uses SSL encryption, so your login data is safe. However, for maximum security on public Wi-Fi, we always recommend using a VPN to protect your other browsing activities from hackers on the same network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الفيديو' (Streaming Pack).",
+    "output": "اطلب الكود *444# واختر 'باقات الفيديو'. هذه الباقات تمنحك حجماً كبيراً مخصصاً لتطبيقات مثل يوتيوب ونتفليكس بأسعار تنافسية، مما يحافظ على باقتك الأساسية للأعمال الأخرى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le DNS directement sur ma Smart TV LG ?",
+    "output": "Oui, allez dans Paramètres > Réseau > Connexion Wi-Fi > Paramètres Avancés. Décochez 'Automatique' et entrez manuellement le DNS de votre choix (ex: 8.8.8.8). Cela règle souvent les problèmes d'apps qui ne chargent pas.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Dropped Calls' when moving between rooms?",
+    "output": "This happens when your phone switches between different cell towers or from 4G to 3G. Try setting your network mode to '4G Only' (if supported) or 'Auto' to ensure the smoothest transition possible.",
+    "lang": "en"
+  }
+]

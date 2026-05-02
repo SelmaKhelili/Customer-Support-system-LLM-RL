@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "هل يمكنني استعادة شريحتي المحروقة دون تغيير الرقم؟",
+    "output": "نعم، تفضل بزيارة الوكالة وسنقوم بإصدار شريحة جديدة لك بنفس الرقم ونفس الرصيد المتبقي فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I disable data roaming but keep voice roaming active?",
+    "output": "Go to your phone's 'Network Settings' and turn off 'Data Roaming'. You will still be able to receive and make calls/SMS.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je commander une deuxième télécommande pour mon décodeur ?",
+    "output": "Oui, vous pouvez en acheter une nouvelle dans nos agences pour 1200 DA. Elle sera déjà configurée pour votre appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل عرض 'مضاعفة الرصيد'؟",
+    "output": "هذا العرض متاح أحياناً خلال المناسبات والأعياد؛ ستصلك رسالة نصية تخبرك بشحن مبلغ معين للحصول على الضعف مجاناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني طلب تعويض مالي عن انقطاع الإنترنت لمدة تزيد عن 48 ساعة؟",
+    "output": "نعم، وفقاً لعقد الخدمة، يحق لك طلب تعويض أو خصم من الفاتورة القادمة إذا كان الانقطاع ناتجاً عن عطل فني في شبكتنا واستمر لأكثر من 24 ساعة عمل. يرجى تقديم طلب 'شكوى تعويض' عبر التطبيق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to set up 'Dynamic DNS' (DDNS) on my router because my IP changes every day.",
+    "output": "Most of our routers support No-IP or DynDNS. Go to 'Advanced Setup' > 'Dynamic DNS', enter your provider credentials and host name. This will link your changing IP to a fixed domain name.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelles sont les conditions pour résilier mon contrat sans payer les mois restants ?",
+    "output": "La résiliation sans frais est possible en cas de déménagement dans une zone non couverte, de licenciement (justifié par un document) ou de décès du titulaire. Sinon, les mois restants de l'engagement sont dus.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا تصل سرعة الـ 5G إلى 1 جيجابت كما هو معلن في الإعلانات؟",
+    "output": "السرعات المعلنة هي 'سرعات قصوى نظرياً'. السرعة الفعلية تعتمد على مدى قربك من البرج، عدد المستخدمين المتصلين في نفس الوقت، وتوافق معالج هاتفك مع ترددات الـ 5G المحلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I change the MTU size on my router to fix packet fragmentation issues?",
+    "output": "Login to the admin panel, go to 'WAN Settings'. The default MTU is 1492 for PPPoE. If you experience lag, try lowering it to 1450, but usually, the default is optimal for our fiber network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment puis-je limiter le débit Wi-Fi pour certains appareils de ma maison ?",
+    "output": "Utilisez la fonction 'QoS' (Quality of Service) ou 'Bandwidth Control' dans les paramètres de votre routeur. Vous pouvez y définir une vitesse maximale (ex: 5 Mbps) pour chaque adresse MAC.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل توفرون خدمة 'الرقم الموحد' (600) للشركات الصغيرة؟",
+    "output": "نعم، خدمة الرقم الموحد تتيح لعملائك الاتصال بك عبر رقم واحد لجميع فروعك. يمكنك تفعيلها عبر قسم 'حلول الأعمال' (Business Solutions) في موقعنا الإلكتروني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am receiving 'Spam' calls from my own number. How is this possible?",
+    "output": "This is a technique called 'Caller ID Spoofing'. Scammers use software to mimic your number. Do not answer; we are currently deploying STIR/SHAKEN protocols to block these forged calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-il possible d'acheter un répéteur Wi-Fi Mesh chez vous avec des points de fidélité ?",
+    "output": "Oui, si vous avez accumulé assez de points 'Privilège', vous pouvez obtenir un coupon de réduction totale ou partielle pour un système Mesh Wi-Fi dans nos boutiques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ماذا تفعل ميزة 'الإنترنت الآمن' (Safe Internet) وهل هي مجانية؟",
+    "output": "نعم، هي خدمة مجانية تقوم بفلترة المواقع الضارة وبرامج التجسس على مستوى الشبكة. يمكنك تفعيلها عبر إرسال 'SAFE' إلى الرقم 124.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I set up a secondary Wi-Fi network for my smart home devices (IoT)?",
+    "output": "Enable the 'Guest Network' in your router settings. Choose the 2.4GHz band specifically, as most IoT devices (cameras, bulbs) are more stable on this frequency than on 5GHz.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Mon abonnement Fibre a été suspendu par erreur alors que j'ai payé la facture.",
+    "output": "Nous vous présentons nos excuses. Si le paiement a été fait via une tierce partie, le traitement peut prendre 24h. Envoyez-nous la preuve de paiement via le chat pour un rétablissement immédiat.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية حماية حسابي في تطبيق الشركة باستخدام البصمة.",
+    "output": "توجه إلى إعدادات التطبيق > الأمان > تفعيل 'تسجيل الدخول بالبصمة' (Biometric Login). سيطلب منك التطبيق بصمتك في كل مرة تفتحه لزيادة الأمان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the 'SIM PIN2' code and where can I find it?",
+    "output": "PIN2 is used for specific features like Fixed Dialing Numbers (FDN). It is usually set to '0000' or '1111' by default. If blocked, you will need a PUK2 code from our support.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser mon forfait mobile pour payer mon abonnement Netflix ?",
+    "output": "Oui, via le service 'Direct Carrier Billing'. Allez dans les modes de paiement Netflix et choisissez 'Facturation par l'opérateur'. Le montant sera ajouté à votre facture mensuelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يمكنني تحويل الرصيد إلى رقم في شبكة أخرى؟",
+    "output": "خدمة 'تحويل الرصيد' متاحة فقط بين أرقام نفس الشبكة. لإرسال رصيد لشبكة أخرى، يمكنك استخدام تطبيقات الدفع الإلكتروني مثل 'بريدي موب'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "The battery of my portable 4G router is swelling. Is it dangerous?",
+    "output": "Yes, a swollen battery is a fire hazard. Please stop using it immediately, do not charge it, and bring it to our service center for a free replacement if it is under warranty.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon téléphone est compatible avec la 5G de 3.5 GHz ?",
+    "output": "Vérifiez si votre modèle supporte la bande 'n78'. C'est la bande principale utilisée pour notre déploiement 5G. Vous pouvez trouver cette info dans la fiche technique du constructeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أواجه مشكلة في تفعيل 'نغمة الرنين' (Ringback Tone) المتخصصة.",
+    "output": "لتفعيل نغمة المتصل، اطلب الكود *688# واختر النغمة التي تريدها. سيسمع المتصلون بك هذه النغمة بدلاً من الرنة التقليدية مقابل اشتراك أسبوعي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I request a detailed data log showing which websites I visited?",
+    "output": "For privacy reasons, we do not log or provide a history of specific URLs visited. We only provide the volume of data consumed per session.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Ma connexion ADSL se coupe à chaque fois que je reçois un appel sur le téléphone fixe.",
+    "output": "C'est un problème de 'filtre ADSL'. Assurez-vous que chaque prise téléphonique de la maison utilise un filtre (Splitter) pour séparer le signal voix du signal internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني الحصول على 'رقم مؤقت' لاستخدامه لمدة أسبوع واحد فقط؟",
+    "output": "لا نوفر أرقاماً مؤقتة، ولكن يمكنك شراء شريحة مسبقة الدفع بدون عقد وإلغاؤها في أي وقت تريده ببساطة عبر التوقف عن شحنها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to change the Wi-Fi password, but the admin page 192.168.1.1 is not loading.",
+    "output": "Try using 192.168.0.1 or 'tplinkwifi.net' depending on your modem model. Also, ensure you are connected to the router via cable or Wi-Fi before trying to access the page.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la différence entre le débit 'descendant' et le débit 'ascendant' ?",
+    "output": "Le débit descendant (Download) est la vitesse pour recevoir des données (Netflix, navigation), tandis que l'ascendant (Upload) sert à envoyer des fichiers ou passer des appels vidéo.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يتم استهلاك باقة الإنترنت بسرعة عند استخدام 'يوتيوب'؟",
+    "output": "اليوتيوب يستهلك الكثير من البيانات خاصة في دقة 4K أو HD. نوصي بضبط جودة الفيديو يدوياً على 480p من إعدادات التطبيق لتوفير الباقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use my fiber connection for a public cybercafé?",
+    "output": "Residential fiber is not for commercial redistribution. You should subscribe to our 'Business Pro' plan which includes a dedicated SLA and higher upload speeds for multiple users.",
+    "lang": "en"
+  }
+]

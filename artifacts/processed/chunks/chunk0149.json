@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I text someone back home while roaming?",
+    "output": "To text home: You must include your home country code. 1. Create a new message. 2. Enter '+' followed by your country code (e.g., +1 for the US) and the 10-digit number. 3. Send the message. Standard or travel pass SMS rates will apply.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I program my cable remote to control my TV's volume?",
+    "output": "To program the remote: 1. Point the remote at the TV. 2. Press and hold the 'Setup' button until the LED blinks twice. 3. Press the 'TV Power' button. 4. Press and hold the 'OK' button until the TV turns off. The remote is now paired.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My TV says 'No Signal' but the cable box is on.",
+    "output": "To fix No Signal: 1. Ensure the HDMI cable is firmly connected to both the box and the TV. 2. Look at the back of the TV to see which HDMI port is used (e.g., HDMI 2). 3. Use your original TV remote to change the TV's Input/Source to match that HDMI port.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I restart a live TV show from the beginning?",
+    "output": "To restart live TV: 1. Tune into the channel showing the program. 2. If the show supports the restart feature, a small prompt will appear on the screen. 3. Press the specific button indicated (usually the 'Rewind' or 'Select' button) to start from the beginning.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I manage my DVR recording space?",
+    "output": "To manage DVR storage: 1. Press the 'DVR' or 'List' button on your remote. 2. Go to 'Saved Programs'. 3. Highlight older shows you've already watched, press 'Options', and select 'Delete' to free up hard drive space for new recordings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I enable Closed Captioning on the cable box?",
+    "output": "To turn on CC: 1. While watching TV, press the 'Down' arrow or the '*' button to open the quick menu. 2. Navigate to 'CC' or 'Subtitles'. 3. Press OK to toggle them ON. You can customize the font size in the main settings menu.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The picture is frozen and pixelated on all channels.",
+    "output": "To fix pixelation: 1. Unplug the power from the cable box. 2. Unscrew the coaxial cable from the back of the box, wait 10 seconds, and screw it back in tightly. 3. Plug the power back in. If it persists, the external cable line may be damaged.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I rent a Pay-Per-View UFC event?",
+    "output": "To order PPV: 1. Press 'Guide' and navigate to the PPV channels (usually in the 500s or 800s). 2. Highlight the event and press OK. 3. Select 'Order' or 'Buy'. 4. Enter your purchase PIN to confirm. The event will auto-tune when it starts.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I cast from my phone app to my smart TV?",
+    "output": "To cast video: 1. Ensure your phone and Smart TV are connected to the exact same Wi-Fi network. 2. Open our streaming app on your phone and play a video. 3. Tap the 'Cast' icon (a rectangle with Wi-Fi waves) in the top corner. 4. Select your TV from the list.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I hide adult channels from the TV guide?",
+    "output": "To hide channels: 1. Press Menu and go to 'Settings'. 2. Select 'Parental Controls' and enter your PIN. 3. Select 'Hide Channels'. 4. Scroll through the guide and press OK on any channel you want to disappear. Exit to save.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My cable box keeps rebooting itself randomly at night.",
+    "output": "To address nightly reboots: 1. This is often the automatic nightly software update. 2. To change the time, go to Settings > Device Settings > Power Preferences. 3. Adjust the 'Daily Update Time' from 2 AM to a time when you are never watching TV.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I add an authorized user to my account?",
+    "output": "To add a user: 1. Log into your account portal. 2. Go to 'Profile Settings' > 'Account Users'. 3. Click 'Add Authorized User'. 4. Enter their name and phone number. They can now call support and make changes to the account on your behalf.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change my account security PIN?",
+    "output": "To change your PIN: 1. Open the carrier app. 2. Go to 'Account Settings' > 'Security'. 3. Select 'Change Account PIN'. 4. You will receive an SMS verification code. Enter it, then create your new 4-digit numeric PIN.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I transfer billing responsibility to my roommate?",
+    "output": "To transfer ownership: 1. You (the current owner) must log in and initiate a 'Transfer of Billing Responsibility' request in the account settings. 2. Enter your roommate's email. 3. They will receive an email link to accept the account, run a credit check, and set up billing in their name.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I unlock my account if I entered the wrong password too many times?",
+    "output": "To unlock your account: 1. Wait 30 minutes for the temporary lockout to expire. 2. Go to the login page and click 'Forgot Password'. 3. Authenticate using your email, phone number, and security questions to reset the password and regain access.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I update my contact email address?",
+    "output": "To change your email: 1. Log into your account. 2. Go to 'Profile'. 3. Next to your email address, click 'Edit'. 4. Enter the new email. 5. Check your new inbox for a verification email and click the confirmation link to finalize the change.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I temporarily suspend my line because I lost my phone?",
+    "output": "To suspend a line: 1. Log into your account immediately. 2. Go to 'Manage Devices' or 'Line Settings'. 3. Select the missing phone number. 4. Choose 'Suspend Service' and select 'Lost/Stolen' as the reason. This blocks all usage instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I view my upgrade eligibility date?",
+    "output": "To check upgrade status: 1. Open the mobile app. 2. Tap the 'Devices' or 'Shop' tab. 3. Select your current phone. 4. The screen will display whether you are 'Upgrade Eligible' or show the exact date or remaining balance required to upgrade.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I cancel an add-on service like Premium Voicemail?",
+    "output": "To remove an add-on: 1. Log into the web portal. 2. Go to 'Plan Details' > 'Manage Add-ons'. 3. Find Premium Voicemail in your active features. 4. Uncheck the box or click 'Remove', then confirm changes. The feature will be removed immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I link a second account under the same login?",
+    "output": "To link accounts: 1. Log into your primary account. 2. Go to 'Account Settings' > 'Link Accounts'. 3. Enter the account number and PIN for the second account (like your home internet). 4. Follow the prompts. Now you can manage both with one login.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I delete my online profile entirely?",
+    "output": "To delete your digital profile: 1. If you still have active services, you cannot delete the master profile. 2. If your account is fully closed, go to our privacy center at privacy.carrier.com. 3. Submit a 'Data Deletion Request' under consumer privacy laws.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I perform a speed test on my mobile device?",
+    "output": "To run a speed test: 1. Disconnect from Wi-Fi to test cellular data. 2. Download a trusted app like Ookla Speedtest. 3. Open the app, ensure it selects our carrier server, and tap 'Go'. It will measure your ping, download, and upload speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I clean my SIM card if it's not reading?",
+    "output": "To clean the SIM: 1. Power off the phone. 2. Eject the SIM tray using a SIM tool. 3. Gently wipe the gold contacts on the SIM card with a microfiber cloth and a tiny drop of rubbing alcohol. 4. Let it dry, reinsert, and power on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I disable location tracking on my phone?",
+    "output": "To disable location: 1. On iPhone: Go to Settings > Privacy & Security > Location Services, and toggle it off. 2. On Android: Go to Settings > Location, and turn off the 'Use location' switch. Note that mapping apps will no longer work accurately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I port my number out to another carrier?",
+    "output": "To port out: 1. Do NOT cancel your service with us yet. 2. Log into your app to request a 'Number Transfer PIN' (Port-out PIN). 3. Give this PIN, along with your account number, to your new carrier. They will pull the number and auto-cancel your line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I turn on two-factor authentication (2FA) for my carrier account?",
+    "output": "To enable 2FA: 1. Log into your account portal. 2. Go to 'Security Settings'. 3. Turn on 'Two-Step Verification'. 4. Choose your method: an Authenticator app (most secure) or SMS codes. 5. Scan the QR code or verify your number to finish setup.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I back up my contacts before swapping phones?",
+    "output": "To backup contacts: 1. On iPhone: Go to Settings > [Your Name] > iCloud, and ensure 'Contacts' is toggled on. 2. On Android: Go to Settings > Google > Backup, and tap 'Back up now'. Your contacts are now safe in the cloud.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I block a spam text message on an iPhone?",
+    "output": "To block spam texts: 1. Open the spam message. 2. Tap the sender's icon at the top. 3. Tap 'info'. 4. Scroll to the bottom and tap 'Block this Caller'. Also, tap the 'Report Junk' link if it appears below the message.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up a mobile hotspot limit so I don't go over?",
+    "output": "To set a hotspot limit: 1. On Android: Go to Settings > Network & internet > Hotspot & tethering. 2. Tap 'One-time data limit'. 3. Set the size (e.g., 5GB). The hotspot will automatically turn off when this limit is reached.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I figure out my device's MAC address?",
+    "output": "To find the MAC address: 1. On iPhone: Go to Settings > General > About > 'Wi-Fi Address'. 2. On Android: Go to Settings > About Phone > Status > 'Device Wi-Fi MAC address'. It looks like 1A:2B:3C:4D:5E:6F.",
+    "lang": "en"
+  }
+]

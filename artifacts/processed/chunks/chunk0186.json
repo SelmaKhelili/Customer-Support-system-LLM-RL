@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment suspendre ma ligne pendant mon séjour d'un an à l'étranger ?",
+    "output": "Vous pouvez demander une suspension volontaire de ligne pour un maximum de 6 mois, facturée 5€/mois. Au-delà, il vaut mieux résilier ou conserver un forfait basique à 2€.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je suis rentré de voyage, réactivez ma ligne.",
+    "output": "La demande est enregistrée. Votre ligne a été réactivée avec succès. Redémarrez votre téléphone d'ici quelques minutes pour retrouver votre réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai perdu ma carte SIM, comment en avoir une nouvelle ?",
+    "output": "Vous pouvez commander une nouvelle carte SIM dans votre Espace Client pour 10€, expédiée sous 48h, ou vous rendre en boutique pour l'obtenir immédiatement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment installer la eSIM sur mon smartphone Android ?",
+    "output": "Allez dans Paramètres > Connexions > Gestionnaire de carte SIM > Ajout d'un forfait mobile. Scannez le QR code que nous vous avons envoyé par e-mail pour activer la eSIM.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon ordinateur se connecte à mon partage de connexion mais n'a pas internet.",
+    "output": "Assurez-vous que les données mobiles sont activées sur votre téléphone. Si oui, essayez de réinitialiser les réglages réseau de votre smartphone et recommencez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma connexion 4G est très lente aujourd'hui.",
+    "output": "Il est possible que vous ayez dépassé votre quota de données (fair-use) et que votre débit soit réduit, ou bien qu'il y ait une saturation d'antenne temporaire dans votre zone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Quelle est la différence entre la 4G et la 5G ?",
+    "output": "La 5G offre des débits jusqu'à 10 fois plus rapides que la 4G et un temps de latence réduit, ce qui permet des téléchargements instantanés et une meilleure connexion dans les lieux bondés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux passer de l'ADSL à la fibre optique.",
+    "output": "Excellente idée. Je vois que votre domicile est éligible à la fibre. Nous allons procéder à la migration de votre offre et planifier un rendez-vous d'installation gratuit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Combien de temps dure l'intervention du technicien fibre ?",
+    "output": "L'installation de la fibre prend généralement entre 2 et 4 heures. Le technicien tirera le câble depuis la rue jusqu'à la prise optique qu'il installera dans votre salon.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Peut-on avancer la date d'intervention du technicien ?",
+    "output": "Je peux vérifier les désistements, mais nos plannings sont actuellement complets pour cette semaine. Le premier créneau disponible reste celui que vous avez déjà validé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je déménage, comment transférer ma ligne fixe ?",
+    "output": "Vous pouvez déclarer votre déménagement depuis l'application mobile. Il nous faut la date d'emménagement et la nouvelle adresse pour activer la ligne dans votre nouveau logement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je garder mon numéro fixe commençant par 01 en déménageant ?",
+    "output": "Oui, depuis la nouvelle réglementation, vous pouvez conserver votre numéro de téléphone fixe (qu'il soit géographique ou en 09) peu importe la région où vous déménagez en France.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon père est décédé, comment mettre le contrat à mon nom ?",
+    "output": "Toutes mes condoléances. Veuillez nous envoyer l'acte de décès accompagné du formulaire de cession de ligne signé, et nous transférerons la titularité du contrat à votre nom.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment regrouper mon forfait mobile et ma box internet sur la même facture ?",
+    "output": "Connectez-vous à votre Espace Client et cliquez sur 'Créer un pack'. Cela fusionnera vos contrats et vous fera bénéficier d'une remise multi-lignes de 5€ par mois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je divorce et je veux séparer mon numéro de la facture commune.",
+    "output": "Le titulaire principal doit faire une demande de 'cession de ligne' vers vous. Ensuite, vous pourrez créer votre propre compte avec vos coordonnées bancaires pour ce numéro.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je conteste les frais de roaming sur ma dernière facture.",
+    "output": "J'ai examiné votre dossier. Il s'avère que vous étiez à proximité d'une frontière suisse et que le téléphone s'est connecté au réseau non-européen. À titre commercial, je vous rembourse ces frais.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف أقوم بإعداد الدفع التلقائي لفاتورتي؟",
+    "output": "يمكنك إعداد الدفع التلقائي من خلال تطبيقنا عبر الدخول إلى 'الفواتير' > 'خيارات الدفع' وتفعيل 'الدفع التلقائي' باستخدام بطاقتك الائتمانية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد تغيير البطاقة البنكية المرتبطة بحسابي.",
+    "output": "لتحديث بيانات الدفع، سجل الدخول إلى حسابك، اذهب إلى 'إدارة البطاقات'، احذف البطاقة القديمة وقم بإضافة تفاصيل البطاقة الجديدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أحصل على رمز النقل للانتقال إلى مشغل آخر؟",
+    "output": "للحصول على رمز النقل (Port-out code)، أرسل رسالة نصية تحتوي على الرقم '8' إلى 900، وسيصلك الرمز فوراً لتقديمه للشركة الجديدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنكم فك تشفير هاتفي لاستخدامه مع شبكة أخرى؟",
+    "output": "نعم، بما أن فترة التزامك قد انتهت، قمت بتقديم طلب فك التشفير. ستتلقى رسالة نصية تحتوي على التعليمات في غضون 24 ساعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أفعل خدمة البريد الصوتي المرئي في الآيفون؟",
+    "output": "افتح تطبيق 'الهاتف'، واذهب إلى علامة تبويب 'البريد الصوتي'. اضغط على 'إعداد الآن' واتبع التعليمات لإنشاء كلمة مرور وتسجيل رسالة الترحيب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ضوء (LOS) في جهاز الألياف يومض باللون الأحمر.",
+    "output": "هذا يشير إلى انقطاع في إشارة الألياف البصرية. يرجى التأكد من عدم انثناء الكيبل الأصفر الرقيق بشكل حاد. إذا استمرت المشكلة، سنحتاج لإرسال فني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيبل الألياف خارج المنزل انقطع بسبب أعمال حفر.",
+    "output": "أعتذر عن هذا العطل الخارجي. لقد قمت برفع بلاغ طوارئ للشبكة، وسيتوجه فريق الصيانة الميداني لإصلاح الكيبل المقطوع في أقرب وقت ممكن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "إشارة الواي فاي لا تصل للطابق العلوي، هل أطلب مقوي إشارة؟",
+    "output": "نعم، ننصحك بجهاز 'Mesh Wi-Fi'. يمكنك طلبه من متجرنا الإلكتروني وسيقوم بتوسيع نطاق التغطية لتشمل الطابق العلوي بكفاءة عالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "نسيت كلمة مرور حسابي الإلكتروني، كيف أستعيدها؟",
+    "output": "في صفحة تسجيل الدخول، اضغط على 'نسيت كلمة المرور'. أدخل رقم هاتفك، وسنرسل لك رمز تحقق عبر رسالة نصية لإنشاء كلمة مرور جديدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هناك رسوم إضافية بقيمة 50 ريال لا أعرف مصدرها في الفاتورة.",
+    "output": "بعد مراجعة الفاتورة، تبين أن هذه الرسوم تخص مكالمات دولية قمت بإجرائها خارج الباقة. يمكنك الاطلاع على سجل المكالمات المفصل في تطبيقنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل توجد غرامة إذا ألغيت عقد الإنترنت المنزلي الآن؟",
+    "output": "نعم، بما أنك تلغي الخدمة قبل انتهاء عقد السنتين، سيتم تطبيق رسوم إلغاء مبكر تقدر بـ 50 ريالاً عن كل شهر متبقي في العقد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أعيد جهاز الراوتر بعد إلغاء الخدمة؟",
+    "output": "يمكنك تسليم جهاز الراوتر في أي من فروعنا الرئيسية خلال 15 يوماً من تاريخ الإلغاء لتجنب دفع رسوم عدم إرجاع الأجهزة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لم أستلم بوليصة الشحن لإرجاع الجهاز القديم.",
+    "output": "عذراً لذلك. لقد قمت بإعادة إرسال بوليصة الشحن المدفوعة مسبقاً إلى بريدك الإلكتروني. يرجى طباعتها ولصقها على الصندوق لتسليمه لشركة الشحن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أغير الرقم السري لشبكة الواي فاي؟",
+    "output": "ادخل إلى صفحة إعدادات الراوتر (عادةً 192.168.1.1)، واذهب إلى 'WLAN' أو إعدادات الشبكة اللاسلكية، وقم بتعديل حقل 'كلمة المرور' ثم احفظ التغييرات.",
+    "lang": "ar"
+  }
+]

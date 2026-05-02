@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف أجعل التحميل في 'ستيم' (Steam) أسرع في 2026؟",
+    "output": "1. استخدم كابل إيثرنت. 2. تأكد من أن 'منطقة التحميل' في الإعدادات مضبوطة على أقرب سيرفر (غالباً فرنسا أو إيطاليا للجزائريين). 3. عطل ميزة 'Allow downloads during gameplay' ليركز الحاسوب كل قوته على التحميل فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon routeur a-t-il un port USB ?",
+    "output": "Il peut servir à deux choses en 2026 : brancher une imprimante pour la partager avec tout le monde, ou brancher un disque dur pour créer votre propre 'Cloud' personnel (NAS). Certains s'en servent aussi pour brancher une clé 5G de secours en cas de coupure fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Fiber Attenuation'?",
+    "output": "It’s the loss of light intensity as it travels through the fiber. Every connector, splice, or bend adds attenuation. In 2026 logistics, we measure this in decibels (dB). If the loss is too high, the signal becomes unreadable, leading to the dreaded 'Red LOS' light.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Gateway' وكيف أستفيد منه؟",
+    "output": "هو عنوان 'المدخل' لشبكتك، وغالباً يكون **192.168.1.1**. هو العنوان الذي تكتبه في المتصفح لتدخل لإعدادات المودم، تغير الباسوورد، أو ترى من يسرق منك الإنترنت. في 2026، هو أهم رقم يجب أن تحفظه في منزلك الرقمي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Protection contre le Déni de Service' (DoS) ?",
+    "output": "C'est une option dans votre routeur qui empêche un pirate d'inonder votre connexion de requêtes inutiles pour la faire planter. En 2026, avec l'augmentation des cyberattaques, il est conseillé de laisser cette protection activée pour garder une ligne stable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Roaming' in a Mesh Wi-Fi system?",
+    "output": "Roaming is the ability of your phone to switch from one Mesh node to another as you walk through the house. In 2026, 'Fast Roaming' (802.11r) makes this switch happen in milliseconds, so your video call doesn't even flicker when you move from the kitchen to the bedroom.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'متصل، لا يوجد إنترنت' في ويندوز؟",
+    "output": "هذا يعني أن حاسوبك يرى المودم لكن المودم لا يرى العالم. الأسباب في 2026: 1. لم تسدد الفاتورة. 2. عطل في كابل الشارع. 3. المودم يحتاج تحديث إعدادات. جرب إطفاء المودم لـ 30 ثانية؛ هذه الحركة تحل 50% من الحالات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Loopback' ?",
+    "output": "C'est un test pour vérifier si une interface réseau fonctionne. On envoie une donnée à soi-même. Si elle revient, le matériel est OK. C'est souvent la première chose qu'un technicien vérifie en 2026 pour savoir si le bug vient de votre carte réseau ou du câble.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and why is it a problem for gamers?",
+    "output": "It happens when you have two routers in a row (ISP modem + your own router). It creates two layers of security that can block game servers from reaching you. In 2026, it causes 'Strict NAT' errors. The fix is setting your first modem to 'Bridge Mode'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة 'سرعة الرفع' (Upload) في خطي؟",
+    "output": "استخدم موقع **Speedtest.net**. في 2026، سرعة الرفع مهمة جداً لإرسال الملفات، مكالمات الفيديو، وبث الألعاب. في الألياف البصرية، يجب أن تكون سرعة الرفع حوالي 10% إلى 50% من سرعة التحميل حسب نوع اشتراكك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les ondes 5GHz ne traversent-elles pas bien les murs ?",
+    "output": "C'est une loi de la physique : plus la fréquence est haute, plus l'onde est courte et plus elle est bloquée par les obstacles denses. En 2026, la 5GHz est comme une lampe de poche : elle éclaire super bien la pièce où elle est, mais elle ne voit rien derrière la porte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Auto-Channel Selection'?",
+    "output": "It’s a feature where the router scans the area to see which Wi-Fi channels are crowded and automatically picks the quietest one. In 2026, this happens every few hours to ensure you are always on the fastest path without lifting a finger.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا فقدت 'كلمة سر' لوحة تحكم المودم؟",
+    "output": "إذا لم تغيرها، جرب `admin` / `admin`. إذا غيرتها ونسيتها في 2026، فلا يوجد حل سوى الضغط على زر **Reset** الصغير خلف الجهاز ليعود لحالة المصنع. تحذير: ستحتاج لإعادة إدخال كل إعدادات اشتراكك لتشتغل الإنترنت مجدداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Virtualisation de Réseau' (SDN) ?",
+    "output": "C'est une technologie pro qui permet de gérer tout un réseau via un logiciel au lieu de configurer chaque machine une par une. En 2026, c'est ce qui permet aux grands opérateurs d'Algérie de réparer des pannes logicielles à distance sans envoyer de technicien chez vous.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Oversubscription'?",
+    "output": "It's when an ISP sells more bandwidth than they actually have, assuming not everyone will use it at once. If your 100 Mbps fiber drops to 20 Mbps during 'peak hours' (8 PM to 11 PM) in 2026, you are likely experiencing oversubscription in your neighborhood.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What are those 'Undersea Cables' I keep hearing about in 2026?",
+    "output": "They are the spinal cord of the internet. Giant fiber optic pipes, about the thickness of a garden hose but armored like a tank, lying on the Mediterranean seabed. In 2026, cables like 'Medusa' connect Algiers directly to Marseille and Barcelona, carrying terabits of data per second. Without them, we'd be stuck with slow satellite lag.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي إعلانات عن أشياء كنت أتحدث عنها للتو؟ هل هاتفي يتجسس علي؟",
+    "output": "الحقيقة في 2026 ليست 'تجسساً صوتياً' بقدر ما هي 'ذكاء لوجستي'. الخوارزميات تعرف موقعك، وماذا بحث عنه أصدقاؤك، واهتماماتك السابقة. هي تتوقع ما تريده قبل أن تقوله. هاتفك لا يحتاج لسماعك؛ هو فقط يعرفك أكثر مما تعرف نفسك، وهذا أحياناً أكثر رعباً من التجسس.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Dark Fiber' (Fibre Noire) dans le domaine logistique ?",
+    "output": "C'est une infrastructure de fibre optique déjà installée sous terre mais qui n'est pas encore 'éclairée' par des lasers. En 2026, les entreprises les louent pour créer leurs propres réseaux ultra-privés et ultra-rapides sans passer par le trafic public. C'est l'équivalent d'avoir une autoroute vide rien que pour soi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and why does it make my 2026 gaming terrible?",
+    "output": "Bufferbloat happens when your router is 'too helpful.' It tries to queue up too much data during a download, which creates a massive traffic jam for your game packets. You might have 500 Mbps speed, but if your bufferbloat is bad, your ping will jump from 40ms to 400ms the moment someone starts a 4K stream.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لـ 'الميكروويف' أن يفسد مكالمة فيديو مهمة؟",
+    "output": "نعم، وبكل فخر! إذا كنت تستخدم تردد **2.4GHz** القديم، فالميكروويف يعمل على نفس التردد. تشغيل الميكروويف لتسخين الغداء قد يقطع إشارة الواي فاي تماماً أو يجعل صورتك 'بكسلات' مهزوزة. في 2026، الحل هو الانتقال لتردد **5GHz** أو **6GHz** الذي لا يهتم بشؤون المطبخ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les ports Ethernet sont-ils plus stables que le Wi-Fi 7 ?",
+    "output": "Même en 2026, l'air est un milieu 'partagé' et bruyant (interférences, murs, autres ondes). Un câble Ethernet est un tunnel de cuivre blindé et privé. Pas de collision de paquets, pas de baisse de signal. Pour le travail critique ou le gaming compétitif, le câble reste le roi incontesté de la logistique réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Edge Computing' in the context of 2026 smart cities?",
+    "output": "It's about bringing the 'brain' closer to the 'eyes.' Instead of sending data from a security camera in Oran to a server in the USA and back, the data is processed in a small box right there in the street. This makes reaction times—like detecting a traffic accident—happen in milliseconds instead of seconds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'MTU' ولماذا يحذر الجميع من تغييره؟",
+    "output": "الـ **Maximum Transmission Unit** هو حجم أكبر طرد بيانات يمكن إرساله. القيمة القياسية هي 1500. إذا جعلتها كبيرة جداً، ستضيع الطرود في الطريق. إذا جعلتها صغيرة جداً، ستستهلك الكثير من الوقت في إرسال طرود تافهة. في 2026، اتركه تلقائياً إلا إذا كنت خبيراً يبحث عن تقليل 'اللاغ' في سيرفرات محددة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la différence entre un 'Modem' et un 'Routeur' en 2026 ?",
+    "output": "Le modem est le traducteur : il transforme le signal de la rue (lumière ou électricité) en données internet. Le routeur est le policier : il distribue ces données à vos différents appareils. En Algérie, l'appareil blanc d'Algérie Télécom fait souvent les deux en même temps, mais les puristes ajoutent leur propre routeur pour plus de puissance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' and why is 20ms the magic number?",
+    "output": "Latency is the round-trip time for data. Under 20ms, the human brain perceives actions as 'instant.' In 2026, fiber optics finally make this possible for most users. If you have 20ms ping in a shooter game, you see the enemy at the same time they see you. Above 100ms, you're basically playing in the past.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة إذا كان كابل الألياف البصرية الخاص بي تالفاً؟",
+    "output": "انظر إلى جهاز الـ ONT أو المودم؛ إذا كانت لمبة **LOS** تومض باللون الأحمر، فهذا يعني أن 'الضوء' لا يصل. كابل الألياف رقيق جداً وزجاجي من الداخل؛ ثنية واحدة قوية أو ضغطة بباب الغرفة قد تكسره. في 2026، تذكر دائماً: الألياف تُعامل برقة، لا تشدها ولا تطويها بعنف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma vitesse de téléchargement est exprimée en 'Mo/s' et mon abonnement en 'Mbps' ?",
+    "output": "C'est l'astuce marketing classique. 8 bits = 1 Octet (Byte). Donc, si vous avez un abonnement de 100 Mbps, vous téléchargerez au maximum à 12,5 Mo/s. En 2026, beaucoup de gens pensent avoir un problème technique alors que c'est juste une question d'unités de mesure différentes. Divisez toujours par 8 !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'QoS' (Quality of Service) and do I need it for WFH?",
+    "output": "QoS is your router's VIP list. You can tell it: 'Always give priority to my Zoom calls and my work laptop.' If your kids start downloading a 100GB game in 2026, QoS will throttle their download just enough to keep your video call from freezing. It’s essential for domestic peace while working from home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Beamforming' في راوترات 2026؟",
+    "output": "بدلاً من أن يرسل الراوتر الإشارة في كل اتجاه مثل المصباح العادي، يقوم الـ **Beamforming** بتركيز الإشارة مثل 'كشاف الليزر' مباشرة نحو جهازك. هذا يعني إشارة أقوى، سرعة أعلى، وتداخل أقل حتى لو كنت في زاوية بعيدة من البيت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'SFP Port' sur un routeur haut de gamme ?",
+    "output": "C'est un port qui permet d'insérer directement un module fibre sans passer par un boîtier intermédiaire. En 2026, c'est très prisé par les technophiles en Algérie car cela réduit l'encombrement des câbles et permet une connexion plus 'pure' entre l'arrivée extérieure et le réseau local.",
+    "lang": "fr"
+  }
+]

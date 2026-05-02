@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I submit a formal complaint?",
+    "output": "I'm sorry we didn't meet your expectations. You can submit a formal grievance through the 'Contact Us' page on our site. It goes directly to our Executive Escalations team, who will respond within 2 business days.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do my smart lights go offline after a power outage?",
+    "output": "When power returns, your router takes about 3 minutes to boot up, but smart lights turn on instantly. Because the Wi-Fi isn't ready yet, the lights give up trying to connect. Restarting the lights usually fixes this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I connect my smart fridge to 5GHz Wi-Fi?",
+    "output": "Most smart home appliances only contain 2.4GHz Wi-Fi chips because 2.4GHz penetrates thick appliance metal and walls much better. You will likely need to connect it to your 2.4GHz network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My Ring doorbell video is very choppy.",
+    "output": "Doorbell cameras sit outside brick or stucco walls, which block Wi-Fi signals heavily. Even with fast internet, the camera's specific connection might be weak. Try moving a mesh node closer to the front door.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How does Thread differ from Wi-Fi for smart homes?",
+    "output": "Thread is a low-power mesh protocol created specifically for smart homes. Unlike Wi-Fi, Thread devices talk directly to each other, so if one device loses power, the others reroute the signal to stay online.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Should I assign static IP addresses to my smart home hubs?",
+    "output": "Yes! Assigning DHCP Reservations (static IPs) to your Hue Bridge or SmartThings hub ensures your apps can always find them locally without broadcasting discovery packets, making your smart home respond much faster.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My smart thermostat says 'No Wi-Fi' but my phone works fine.",
+    "output": "Thermostats are very sensitive to a feature called 'Band Steering'. If your router is constantly trying to push the thermostat to 5GHz, it will drop. Try setting up an isolated 2.4GHz Guest Network just for IoT devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does the ISP block ports needed for Home Assistant?",
+    "output": "We do not block standard residential ports except for Port 25 (email spam). If you are running Home Assistant, you are free to open Port 8123 or setup a Reverse Proxy to access it remotely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can a smart plug slow down my network?",
+    "output": "A single plug uses almost zero bandwidth (just kilobytes per day). However, if you have 60+ smart Wi-Fi devices, the sheer number of connections can overwhelm a basic router's memory, causing overall network lag.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my camera upload use so much monthly data?",
+    "output": "If your security cameras are set to record 24/7 continuously to the cloud in 1080p or 4K, they upload massive amounts of data. Switching them to 'Event/Motion Recording Only' will save hundreds of gigabytes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is Matter and does my router support it?",
+    "output": "Matter is a new universal smart home standard. Your router doesn't need to 'support' it directly, it just provides the Wi-Fi. As long as you have a Matter-enabled hub (like an Apple TV or Echo), your devices will work perfectly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use an old router as a switch?",
+    "output": "Yes! Just log into the old router, turn off its DHCP server, and connect it to your main router via a LAN port (not the WAN port). It will now function as a basic Ethernet switch.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is a SIM swap attack and am I protected?",
+    "output": "A SIM swap is when a hacker tricks a carrier into transferring your number to their SIM card to steal 2FA texts. We require your Voice PIN and push-notification approval to a trusted device before any SIM changes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my landline have static, but internet works?",
+    "output": "If you are on DSL, your DSL microfilter is either broken or plugged in backward. The filter's job is to strip the internet data 'hiss' out of the voice line. I can mail you a replacement filter for free.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does 'Symmetric NAT' mean on my PC?",
+    "output": "Symmetric NAT is the strictest form of NAT. It maps external ports differently for every single connection, making peer-to-peer gaming very difficult. You may need to enable Port Triggering or UPnP to bypass it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can a bad HDMI cable cause internet problems on my smart TV?",
+    "output": "Oddly, yes! Very cheap, unshielded HDMI cables can emit electromagnetic interference on the 2.4GHz frequency, causing your TV's Wi-Fi chip to drop the connection. Upgrading to a shielded HDMI cable solves this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you offer dedicated lines for businesses?",
+    "output": "Yes, we offer Dedicated Internet Access (DIA) for businesses. Unlike residential shared fiber, DIA provides a guaranteed, uncontended symmetrical speed with an SLA (Service Level Agreement) ensuring 99.99% uptime.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my mobile data turn off during a phone call?",
+    "output": "You are likely on an older 3G/LTE plan or your phone doesn't support VoLTE (Voice over LTE). Without VoLTE, your phone steps down to 3G for calls, which cannot handle voice and data simultaneously.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Fair Usage Policy' on an unlimited plan?",
+    "output": "To prevent abuse, the Fair Usage Policy (FUP) means that if you use an extreme amount of data (e.g., over 1 Terabyte on a mobile plan), we may temporarily slow your speeds during peak hours to protect network stability for everyone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can a solar flare knock out my internet?",
+    "output": "A massive solar flare (CME) can disrupt satellite communications, GPS, and cause electrical grid surges. However, terrestrial fiber optic cables buried underground are generally immune to space weather interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My building only allows one specific ISP, is that legal?",
+    "output": "In many regions, exclusive agreements between landlords and ISPs for 'wiring' are legal, though controversial. However, you always have the right to use wireless options like a 5G Home Internet gateway instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I port my home landline number to a mobile phone?",
+    "output": "Yes, you can! Porting a landline to a mobile SIM takes a bit longer than mobile-to-mobile, usually about 3 to 5 business days, but we handle all the background work for you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I forgot my voicemail password, how do I reset it?",
+    "output": "No problem! I can send a temporary password via SMS to your device right now. Once you receive it, call your voicemail and it will prompt you to create a new, personalized PIN.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I forward my calls to another number?",
+    "output": "You can easily set up call forwarding by dialing **21* followed by the 10-digit number you want to forward to, then press # and call. To disable it later, just dial ##21#.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I bought a new phone. How do I transfer my eSIM?",
+    "output": "To transfer your eSIM, connect your new phone to Wi-Fi. In your cellular settings, choose 'Add eSIM' and select 'Transfer from nearby iPhone/Android'. Make sure both devices have Bluetooth enabled.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why are my group texts coming in as individual messages?",
+    "output": "This usually means MMS (Multimedia Messaging Service) is turned off in your phone's settings. Please go to your message settings and ensure both 'Group Messaging' and 'MMS' are toggled on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do I need a special add-on to call the UK from the US?",
+    "output": "Standard international calling rates apply by default, which can be expensive. If you call the UK often, I highly recommend adding our 'Global Calling Pack' for $15/month to get unlimited calls to European landlines.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I know if I'm eligible for a phone upgrade?",
+    "output": "You can check your upgrade eligibility instantly in our mobile app under the 'Devices' tab. Generally, if you've paid off 50% of your current device installment, you are eligible to trade it in for a new one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can you unlock my phone? I'm traveling to Japan next week.",
+    "output": "If your device is fully paid off and has been active on our network for at least 60 days, we can certainly unlock it for you. Let me submit the unlock request; it usually completes within 24 hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My physical SIM card got bent. Do I have to pay for a new one?",
+    "output": "Ouch! We want to keep you connected, so if you visit any of our corporate retail stores with a valid ID, they will provide and activate a replacement physical SIM card completely free of charge.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "أريد إلغاء شريحة البيانات الإضافية في باقتي.",
+    "output": "لقد قمت برفع طلب إلغاء لشريحة البيانات. ستبقى الشريحة فعالة حتى نهاية دورتك الفوترية الحالية، وبعدها سيتم فصلها ولن تظهر رسومها في الفاتورة القادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أعرف متى يحق لي ترقية جوالي لآخر جديد؟",
+    "output": "يمكنك التحقق من أهليتك للترقية في أي وقت عبر إرسال الرمز 777 إلى رقم خدمة العملاء، أو عبر تطبيقنا في قسم 'الأجهزة الذكية' لترى المبالغ المتبقية وخيارات الترقية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لم أستلم ملصق الشحن لإرجاع جهازي القديم للترقية.",
+    "output": "أعتذر عن ذلك. لقد قمت الآن بإرسال ملصق الإرجاع المدفوع مسبقاً (بوليصة الشحن) إلى بريدك الإلكتروني. يمكنك طباعته وتسليم الجهاز لأقرب مكتب شحن معتمد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "طلبت نقل رقمي إليكم منذ يومين ولم يتم النقل.",
+    "output": "هناك تأخير من مزود الخدمة السابق بسبب وجود بيانات غير متطابقة (رقم الهوية أو الاسم). يرجى التأكد من تطابق بياناتك تماماً وسنقوم بإعادة رفع الطلب الآن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا تم رفض طلب فك شفرة جهازي ليعمل على شبكات أخرى؟",
+    "output": "يتم فك شفرة الأجهزة المباعة بنظام الأقساط فقط بعد سداد كامل قيمتها أو انتهاء فترة عقد الالتزام. بمجرد دفع الأقساط المتبقية، سيتم فك الشفرة تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I cannot send SMS, but I can receive them. Why?",
+    "output": "This is often due to an incorrect SMS Center (SMSC) number in your settings. Please check your message settings or dial *#*#4636#*#* to update the SMSC for your provider.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل ميزة التنبيه بالمكالمات المفقودة؟",
+    "output": "لتفعيل خدمة 'وصلني' للتنبيه بالمكالمات التي وصلتك أثناء إغلاق الهاتف، اطلب الكود *62*122#.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la procédure pour débloquer mon iPhone avec un autre opérateur ?",
+    "output": "Vous devez demander un désimlockage auprès de votre opérateur d'origine. Une fois validé, connectez votre iPhone à iTunes ou restaurez-le via iCloud.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My bill is higher than usual. Can you explain why?",
+    "output": "A higher bill can be caused by international calls, roaming charges, or one-time activation fees. You can view the itemized breakdown in the 'Billing' section of our app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني دفع فاتورتي باستخدام نقاط المكافآت؟",
+    "output": "نعم، يمكنك استبدال نقاط 'قطاف' أو 'مكافآت' لخصم جزء من قيمة فاتورتك عبر تطبيق الجوال تحت قسم الولاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer le service de conférence téléphonique ?",
+    "output": "Appelez le premier correspondant, appuyez sur 'Ajouter un appel', composez le deuxième numéro, puis appuyez sur 'Grouper les appels'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set up my email on my Android phone?",
+    "output": "Go to Settings > Accounts > Add Account > Email. Enter your address and password, and the system will automatically configure the server settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تحويل رصيد بيانات إلى رقم آخر.",
+    "output": "لتحويل البيانات، اطلب *170# واختر 'إهداء البيانات'، ثم أدخل رقم المستلم وسعة البيانات المطلوبة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai perdu ma connexion internet fibre, le voyant 'LOS' clignote en rouge.",
+    "output": "Le voyant LOS rouge indique une coupure de la liaison optique. Vérifiez que le câble blanc est bien branché. Si c'est le cas, un technicien doit intervenir.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the roaming rate for data in Turkey?",
+    "output": "In Turkey, our standard roaming rate is $0.05 per MB. We recommend activating the 'Global Travel Pass' for $20 to get 5GB of data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I optimize my 5G connection for low latency?",
+    "output": "To reduce latency on 5G, disable background data for non-essential apps and ensure you are in an area with '5G Standalone (SA)' coverage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ APN العام والـ APN الخاص للشركات؟",
+    "output": "الـ APN العام مخصص لجميع المستخدمين، بينما الـ APN الخاص يوفر شبكة معزولة وأكثر أماناً لربط موظفي الشركة بأنظمتها الداخلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer un compte SIP sur mon téléphone VoIP ?",
+    "output": "Entrez l'adresse du serveur SIP, votre identifiant et votre mot de passe dans les paramètres 'Comptes' de votre téléphone ou application VoIP.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm experiencing jitter during video calls on 5G. How can I fix it?",
+    "output": "Jitter is often caused by signal fluctuations. Try moving closer to a window or switching to a 5GHz Wi-Fi connection if available.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إعداد خدمة الربط البيني (Interconnect) لشركتي؟",
+    "output": "يجب التواصل مع قسم مبيعات الشركات لتوقيع اتفاقية الربط الفني وتحديد نقاط التبادل والسعات المطلوبة بين الشبكتين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la limite de bande passante pour une offre Fibre Pro ?",
+    "output": "Nos offres Fibre Pro peuvent atteindre jusqu'à 10 Gbps en téléchargement avec une garantie de débit de 95% du temps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use an eSIM and a physical SIM at the same time on my phone?",
+    "output": "Yes, most modern smartphones support Dual SIM Dual Standby (DSDS), allowing you to use one physical SIM and one eSIM simultaneously.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تفعيل ميزة التشفير للمكالمات الصوتية.",
+    "output": "شبكاتنا تدعم التشفير القياسي للمكالمات. للحصول على تشفير إضافي من طرف إلى طرف، ننصح باستخدام تطبيقات الاتصال المؤمنة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment tester la vitesse réelle de ma connexion 5G ?",
+    "output": "Utilisez l'application Speedtest et sélectionnez le serveur le plus proche de votre position pour obtenir un résultat précis en Mbps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Network Slicing' in 5G technology?",
+    "output": "Network Slicing allows operators to create multiple virtual networks with different performance characteristics on a single physical 5G infrastructure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I check my 5G balance?",
+    "output": "You can check your 5G balance by dialing *100# or via the 'MyAccount' app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل بطاقة SIM الجديدة؟",
+    "output": "لتفعيل شريحتك الجديدة، يرجى إدخالها في هاتفك وطلب الكود *123# واتباع التعليمات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon internet ne fonctionne pas, que faire ?",
+    "output": "Veuillez redémarrer votre routeur. Si le voyant reste rouge, contactez le support technique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I want to upgrade my data plan to unlimited.",
+    "output": "You can upgrade your plan through our mobile app under 'Plan Details' or by visiting any authorized retail store.",
+    "lang": "en"
+  },
+  {
+    "instruction": "نسيت رقم هاتفي، كيف أجده؟",
+    "output": "يمكنك معرفة رقم هاتفك بطلب الكود *555# أو من خلال إعدادات الهاتف في قسم 'حول الهاتف'.",
+    "lang": "ar"
+  }
+]

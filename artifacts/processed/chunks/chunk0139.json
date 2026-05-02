@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Est-ce que l'orage a pu griller ma box ?",
+    "output": "Oui, une surtension sur le réseau électrique peut tout à fait endommager l'alimentation de la box. Si elle ne s'allume plus du tout, je vais vous organiser un échange en boutique gratuit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je ne comprends pas ma première facture, pourquoi elle est si chère ?",
+    "output": "C'est une question fréquente ! La première facture comprend le prorata du mois en cours depuis votre activation, plus l'abonnement du mois suivant à l'avance, ainsi que les frais de mise en service.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment payer ma facture avec une autre carte bancaire ?",
+    "output": "Vous pouvez payer une facture ponctuellement avec une autre carte directement depuis l'application, rubrique 'Factures', puis cliquez sur 'Payer maintenant'. Cela ne changera pas votre IBAN pour les prélèvements futurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je suspendre mon abonnement internet pendant 3 mois ?",
+    "output": "Nous proposons une option de 'Suspension temporaire' pour un maximum de 6 mois, facturée 5€/mois. C'est idéal pour les résidences secondaires. Voulez-vous l'activer ?",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai été prélevé deux fois ce mois-ci, que se passe-t-il ?",
+    "output": "Je m'excuse pour cela. C'est probablement dû à un rejet initial de votre banque, suivi d'une représentation automatique. Je vérifie votre dossier et procéderai au remboursement du doublon immédiatement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment résilier l'option bouquet TV Sport ?",
+    "output": "Les bouquets TV sont sans engagement. Vous pouvez le résilier vous-même en allant sur la chaîne 1 de votre téléviseur, dans la rubrique 'Mon Compte', ou depuis votre espace client en ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon prélèvement a été rejeté, vais-je être coupé ?",
+    "output": "Ne vous inquiétez pas, vous ne serez pas coupé immédiatement. Vous disposez d'un délai de 15 jours pour régulariser votre situation par carte bancaire. Des frais de retard de 3€ s'appliqueront sur la prochaine facture.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Proposez-vous un tarif étudiant ?",
+    "output": "Absolument ! Sur présentation de votre carte étudiante valide, vous bénéficiez d'une réduction de 20% sur nos forfaits fibre et mobile pendant 1 an. Vous pouvez télécharger le justificatif dans l'espace client.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment changer le titulaire de la ligne suite à un décès ?",
+    "output": "Toutes mes condoléances. Pour le changement de titulaire ou la résiliation sans frais, veuillez nous envoyer un certificat de décès via notre formulaire de contact dédié, et notre service s'occupera du reste.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi la TVA est-elle différente sur ma facture TV ?",
+    "output": "C'est normal en France. L'accès à internet est soumis à la TVA standard de 20%, mais les services de télévision et de presse bénéficient d'un taux réduit de 10% ou 2,1%.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux une facture papier, est-ce possible ?",
+    "output": "Bien sûr. Par défaut, pour des raisons écologiques, vos factures sont numériques. Vous pouvez demander l'envoi d'une version papier chaque mois en activant l'option gratuite dans vos paramètres de facturation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف أفعل شريحة الـ eSIM الجديدة؟",
+    "output": "أهلاً بك! تفعيل الـ eSIM سهل جداً. فقط اتصل بشبكة واي فاي، افتح كاميرا هاتفك وامسح رمز الاستجابة (QR Code) الموجود في الكرت الذي استلمته، وسيقوم الهاتف بإرشادك لباقي الخطوات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "استنفدت باقة البيانات، هل يمكنني شراء جيجابايت إضافية؟",
+    "output": "نعم بالتأكيد! يمكنك إرسال رسالة قصيرة تحتوي على 'إكسترا' إلى رقم الخدمة، أو الدخول لتطبيقنا واختيار باقة الإنترنت الإضافية التي تناسبك وسيتم تفعيلها فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا تم خصم رصيدي بدون أن أقوم بأي مكالمة؟",
+    "output": "أتفهم قلقك. غالباً هذا يحدث بسبب ترك 'بيانات الهاتف' مفعلة دون وجود باقة إنترنت، مما يستهلك الرصيد بناءً على الاستخدام العادي (Pay as you go). أنصحك بإغلاق البيانات أو الاشتراك في باقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "جوالي ضاع، كيف أوقف الشريحة بسرعة؟",
+    "output": "يؤسفني سماع ذلك! لقد قمت بإيقاف شريحتك مؤقتاً في نظامنا لحماية رصيدك وبياناتك. يمكنك زيارة أقرب فرع لاستخراج شريحة بدل فاقد بنفس رقمك عند استعدادك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل خدمة التجوال الدولي تعمل تلقائياً في تركيا؟",
+    "output": "نعم، التجوال مفعل تلقائياً على خطك. ولكن لتجنب التكاليف المرتفعة، أنصحك بالاشتراك في 'باقة السفر' الأسبوعية التي توفر لك إنترنت ومكالمات بسعر ثابت أثناء إقامتك في تركيا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني تحويل رصيد من رقمي لرقم صديقي؟",
+    "output": "يمكنك تحويل الرصيد بسهولة عن طريق طلب الرمز التالي: *133*رقم صديقك*المبلغ#. ستصلك رسالة تأكيد، علماً بأنه سيتم خصم رسوم تحويل بسيطة تبلغ نصف ريال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني تحويل شريحتي من مسبق الدفع إلى مفوتر؟",
+    "output": "بالتأكيد! يمكنك ترقية خطك إلى باقة مفوترة في أي وقت عبر التطبيق، وسيتم نقل أي رصيد متبقي كخصم في فاتورتك الأولى. هل ترغب في معرفة عروض المفوتر الحالية؟",
+    "lang": "ar"
+  },
+  {
+    "instruction": "شبكة الـ 5G لا تظهر في جهازي الآيفون 12.",
+    "output": "أرجو التأكد أولاً من تفعيل الـ 5G من إعدادات الهاتف (الإعدادات > خلوي > خيارات البيانات الخلوية > الصوت والبيانات واختر 5G Auto). إذا لم تظهر، فقد تحتاج لتحديث نظام التشغيل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف ألغي خدمة البريد الصوتي؟",
+    "output": "لإلغاء تحويل المكالمات إلى البريد الصوتي، يمكنك ببساطة طلب الرمز #002## من هاتفك والضغط على اتصال. هذا سيلغي جميع التحويلات النشطة على خطك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "تصلني رسائل إعلانية كثيرة من المتاجر، كيف أوقفها؟",
+    "output": "هذا مزعج بالفعل. يمكنك إيقاف الرسائل الدعائية عن طريق إرسال كلمة 'قف' أو 'Stop' للرقم المجاني 3311، وسيتم حجب رقمك من قوائم الإعلانات التسويقية لشركتنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الواي فاي يعمل لكن بعض المواقع محجوبة، لماذا؟",
+    "output": "أهلاً بك. قد يكون هذا بسبب تفعيل خدمة 'الإنترنت الآمن' للأسرة والتي تحجب المواقع غير المناسبة وتطبق البحث الآمن. يمكنك إيقاف هذه الميزة من خلال تطبيق المودم إذا كنت ترغب بذلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد ترقية باقة الفايبر من 200 إلى 500 ميجا.",
+    "output": "يسعدني مساعدتك في ذلك! الترقية تتم بشكل فوري من النظام ولا تتطلب تغيير المودم أو زيارة فني. هل أقوم باعتماد الترقية لباقة 500 ميجا الآن على حسابك؟",
+    "lang": "ar"
+  },
+  {
+    "instruction": "البلايستيشن يعطيني رسالة NAT Type 3.",
+    "output": "نوع النات 3 (Strict) يمنعك من اللعب السلس. لحل هذه المشكلة، يمكنني الدخول عن بعد وتفعيل خاصية الـ UPnP في إعدادات المودم الخاص بك، وسيتغير إلى النات المفتوح (Type 2).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أربط مقوي الإشارة (Extender) براوتر الشركة؟",
+    "output": "أسرع طريقة هي استخدام زر الـ WPS. اضغط على الزر في راوتر الشركة لمدة 3 ثوانٍ، ثم اضغط على نفس الزر في المقوي. سينتظر الجهازان ويتصلان تلقائياً خلال دقيقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل تقدمون جهاز راوتر مخصص للألعاب (Gaming Router)؟",
+    "output": "حالياً نقدم راوتر قياسي يدعم تقنية Wi-Fi 6 الممتازة للألعاب. إذا كنت تبحث عن ميزات ألعاب متقدمة جداً، أنصحك بشراء راوتر خاص بك وربطه بمودمنا بعد وضعه في وضع الجسر (Bridge Mode).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا ينقطع الانترنت عندما يرن هاتف المنزل الثابت؟",
+    "output": "هذه المشكلة تحدث عادة في خطوط الـ DSL القديمة إذا لم تكن تستخدم الفلتر (Splitter) بشكل صحيح. تأكد من وجود قطعة الفلتر الصغيرة قبل توصيل الهاتف الأرضي بالجدار لفصل الإشارات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "تطبيق الكاميرات لا يفتح إذا كنت خارج المنزل.",
+    "output": "هذا يعني أن الكاميرات تحتاج لفتح منافذ (Port Forwarding) في المودم لتتمكن من الوصول إليها من الخارج. راجع دليل الكاميرات لمعرفة رقم المنفذ المطلوب، وسأساعدك في إضافته للمودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لمبة PON مطفأة تماماً في جهاز الفايبر.",
+    "output": "انطفاء لمبة PON يعني عدم وجود إشارة ضوئية قادمة من الكابينة. الرجاء التحقق من عدم انقطاع السلك الأصفر الصغير. إذا كان سليماً، سأقوم برفع بلاغ عطل فني لزيارتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل أستطيع تغيير اسم الواي فاي للغة العربية؟",
+    "output": "تقنياً ممكن، ولكن لا ننصح به إطلاقاً. بعض الأجهزة القديمة والشاشات الذكية لا تدعم الحروف العربية في اسم الشبكة (SSID) وقد لا تتمكن من الاتصال. يفضل استخدام الحروف الإنجليزية.",
+    "lang": "ar"
+  }
+]

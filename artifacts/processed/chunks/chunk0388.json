@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا أصبحت 'السماعات اللاسلكية' لا تدوم طويلاً؟",
+    "output": "لأن بطارياتها مجهرية. في 2026، كثرة الشحن والتفريغ تنهك كيمياء البطارية الصغيرة بسرعة. نصيحة لوجستية: لا تترك السماعات في الشاحن طوال الليل بعد وصولها لـ 100%؛ الحرارة الزائدة هي العدو الأول للعمر الافتراضي للسماعات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le Bluetooth de 2026 est-il meilleur pour le gaming ?",
+    "output": "Grâce au standard 'LE Audio' qui réduit drastiquement la latence. Avant, il y avait un décalage entre le tir et le son. En 2026, le Bluetooth est enfin assez rapide pour la compétition. C'est une logistique sonore synchronisée à la milliseconde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Algorithmic Bias' in 2026?",
+    "output": "It’s when an AI makes unfair decisions because the data it was trained on was unfair. For example, a hiring AI that ignores women because it only saw male resumes in the past. In 2026, we are fighting to make the 'logistics of learning' more diverse and just.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping' ولماذا يكرهه هواة الألعاب في الجزائر؟",
+    "output": "الـ Ping هو الزمن الذي تستغرقه المعلومة للذهاب من جهازك إلى السيرفر والعودة. في الجزائر، لبعد السيرفرات في أوروبا، يكون الـ Ping مرتفعاً (مثلاً 60ms). هو 'زمن الرحلة اللوجستية'؛ كلما قل، زادت سرعة استجابة شخصيتك في اللعبة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Ray Tracing' en 2026 ?",
+    "output": "C'est une technologie qui calcule le trajet de chaque rayon de lumière pour créer des reflets et des ombres réalistes. En 2026, même les téléphones peuvent le faire. C'est la logistique de la lumière : au lieu de 'dessiner' une ombre, on la calcule physiquement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'VFR' (Variable Frame Rate) in video?",
+    "output": "It’s when a camera records more frames per second during fast action and fewer during still shots. In 2026, this saves storage without losing quality. It’s the logistical management of 'time' within a video file.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن اختراق 'الثلاجة الذكية'؟",
+    "output": "نعم، أي جهاز متصل بالإنترنت هو هدف محتمل. في 2026، الهاكرز قد لا يسرقون طعامك، لكنهم قد يستخدمون ثلاجتك كـ 'زومبي' للهجوم على مواقع أخرى. الأمان اللوجستي للبيت الذكي يبدأ بتغيير الباسوورد الافتراضي لكل جهاز جديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les écrans de 2026 sont-ils 'mat' ou 'anti-reflets' ?",
+    "output": "Pour améliorer le confort visuel. Les écrans brillants sont jolis mais inutilisables près d'une fenêtre à Alger. Le traitement mat diffuse la lumière au lieu de la réfléchir. C'est une logistique de la vision : moins de fatigue, plus de clarté.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Tokenization' in 2026 payment systems?",
+    "output": "It’s replacing your actual credit card number with a random 'token'. Even if the shop is hacked, the hackers only get a useless code. In 2026, Apple Pay and Google Pay use this logistical shield to keep your real money safe from digital pirates.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني وجود 'ثلاث كاميرات' في خلفية الهاتف؟",
+    "output": "كل كاميرا لها وظيفة لوجستية: واحدة 'واسعة' للمناظر الطبيعية، واحدة 'تيليفوتو' للتقريب، وواحدة 'أساسية' للتفاصيل. في 2026، الذكاء الاصطناعي يدمج الصور من الكاميرات الثلاث ليعطيك صورة واحدة مثالية. هو 'تكامل المهام' للحصول على أفضل نتيجة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon PC de 2026 a-t-il besoin de 32 Go de RAM ?",
+    "output": "Parce que les applications modernes et l'IA consomment énormément d'espace de travail. La RAM est le 'bureau' de l'ordinateur. En 2026, avec 100 onglets ouverts et un modèle d'IA en fond, 16 Go deviennent vite étroits. C'est une logistique de l'espace de réflexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart Caching' in 2026 browsers?",
+    "output": "It’s when your browser predicts which page you will click next and starts loading it in the background. If you’re right, the page opens instantly. It’s the logistics of 'anticipation'—saving you seconds by guessing your next move.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب أن أترك 'الشاحن' في المقبس دون هاتف؟",
+    "output": "لأنه يستمر في استهلاك كمية ضئيلة من الكهرباء (تسمى تيار الشبح). في 2026، مع ملايين الشواحن، يصبح هذا هدراً طاقياً كبيراً. كما أن المكونات الداخلية تبقى تحت الضغط، مما يقلل عمر الشاحن لوجستياً. افصله لتوفر المال وتحمي البيئة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Honeypot' en cybersécurité ?",
+    "output": "C'est un faux serveur conçu pour attirer les hackers comme un pot de miel attire les mouches. En 2026, les entreprises les utilisent pour étudier les techniques des pirates sans prendre de risques. C'est un 'piège logistique' pour mieux comprendre l'ennemi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Lossless Audio' in 2026 streaming?",
+    "output": "It’s music that hasn’t been compressed by removing details. You hear exactly what the artist recorded in the studio. In 2026, with fast 5G, we can afford the logistical weight of these huge files for the sake of pure sound quality.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Refresh Rate' في شاشات هواتف 2026؟",
+    "output": "هو عدد المرات التي تحدد فيها الشاشة صورتها في الثانية (مثلاً 120Hz). كلما زاد الرقم، كانت الحركة أكثر سلاسة عند التصفح أو اللعب. هي 'السيولة اللوجستية' للعين؛ بمجرد أن تعتاد على 120Hz، ستبدو لك الشاشات القديمة وكأنها تتعثر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les drones de 2026 sont-ils si silencieux ?",
+    "output": "Grâce à de nouvelles formes de pales de rotors et à des moteurs plus fluides. En 2026, la logistique de livraison par drone exige la discrétion pour ne pas polluer l'environnement sonore des villes. Le silence est une prouesse aérodynamique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Federated Learning' in 2026 AI?",
+    "output": "It’s when an AI learns from your data *on your phone* without ever sending the data to a central server. Your device sends only the 'knowledge' it gained. It’s the ultimate logistical compromise between smart AI and total privacy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تتعطل 'الفلاش ديسك' فجأة وتفقد البيانات؟",
+    "output": "الفلاش ديسك له عمر محدد بعدد 'مرات الكتابة'. في 2026، الأنواع الرخيصة تستخدم خلايا تخزين ضعيفة. كما أن فصلها أثناء العمل يسبب 'صدمة لوجستية' للكهرباء تؤدي لفساد البيانات. دائماً استخدم 'إخراج آمن' (Safe Eject)؛ هي ثانية واحدة تحمي ساعات من العمل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Charge Bidirectionnelle' des voitures en 2026 ?",
+    "output": "C'est la capacité de votre voiture à alimenter votre maison en cas de coupure de courant. La voiture devient une batterie géante. En 2026, c'est une logistique d'indépendance énergétique : votre véhicule ne sert plus seulement à rouler, mais à sécuriser votre foyer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Digital Twin' in 2026 logistics?",
+    "output": "It’s a perfect virtual copy of a physical object, like a factory or a city. In 2026, managers run simulations on the 'twin' to see what happens if a ship is late or a storm hits. It’s the logistical sandbox of the future: test in virtual, execute in real.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني أن التطبيق 'مفتوح المصدر' (Open Source)؟",
+    "output": "يعني أن الكود البرمجي متاح للجميع ليطلعوا عليه ويعدلوه. في 2026، هذه التطبيقات هي الأكثر أماناً لوجستياً لأن آلاف المبرمجين حول العالم يفحصونها بحثاً عن أخطاء. هي 'ديمقراطية رقمية' تمنع الشركات من إخفاء ثغرات تجسس خلف الكواليس.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la VR donne-t-elle le mal de mer à certains ?",
+    "output": "À cause de la 'Dissonance sensorielle'. Vos yeux disent à votre cerveau que vous courez, mais vos oreilles (l'équilibre) disent que vous êtes assis. En 2026, les casques haut de gamme utilisent des vibrations et une latence ultra-faible pour corriger ce bug logistique du cerveau humain.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic Voltage Frequency Scaling' (DVFS)?",
+    "output": "It’s a power-saving technique where the CPU lowers its speed and voltage when you aren't doing much. In 2026, this happens thousands of times a second. It’s the logistical management of electrons: why use a firehose to water a single flower?",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر 'نقطة برتقالية' في أعلى شاشة الآيفون؟",
+    "output": "هذا 'جاسوس الأمان'. في 2026، النقطة البرتقالية تعني أن تطبيقاً ما يستخدم 'الميكروفون' حالياً. إذا كنت لا تتحدث في الهاتف أو تسجل صوتاً، فهذا يعني أن هناك تطبيقاً يتنصت عليك. هي 'إشارة لوجستية' فورية لحماية خصوصيتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Data Lake' ?",
+    "output": "C'est un immense réservoir de données brutes qui n'ont pas encore été triées. En 2026, les entreprises y stockent tout en attendant que l'IA vienne y 'pêcher' des informations utiles. C'est la logistique du stockage massif avant le raffinage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Near-Field Communication' (NFC) beyond payments?",
+    "output": "In 2026, NFC is used to instantly pair headphones, share Wi-Fi passwords by tapping phones, or even open smart doors. It’s a logistical 'handshake' that only works within 4cm, making it incredibly secure and fast for local interactions.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Dark Mode' الحقيقي وكيف يوفر البطارية؟",
+    "output": "في شاشات OLED المنتشرة في 2026، اللون الأسود يعني أن البكسل 'منطفئ' تماماً ولا يستهلك طاقة. الوضع المظلم ليس مجرد شكل جمالي، بل هو استراتيجية لوجستية توفر حتى 30% من شحن البطارية. الأسود في 2026 يعني طاقة أكثر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les processeurs ont-ils besoin de 'Pâte thermique' ?",
+    "output": "Parce qu'à l'échelle microscopique, la surface du processeur et du radiateur n'est pas lisse. L'air entre les deux bloque la chaleur. La pâte thermique remplit ces trous pour créer une autoroute logistique pour la chaleur. Sans elle, votre PC de 2026 s'éteindrait en quelques secondes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SIM Swapping' in 2026 fraud?",
+    "output": "It’s when a hacker convinces your mobile carrier to move your phone number to their SIM card. They can then reset all your passwords via SMS. In 2026, the logistical defense is to use App-based authenticators (like Authy) instead of SMS for security. Your number is your identity; guard it.",
+    "lang": "en"
+  }
+]

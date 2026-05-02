@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use 'Port 1194' for my own OpenVPN server at home?",
+    "output": "Absolutely. Just set up the port forwarding on your router. Make sure your server's firewall (like UFW on Linux) also allows traffic on 1194. It's the most stable way to access your home files securely from anywhere.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع خدمة الإنترنت عند تلقي مكالمة هاتفية؟",
+    "output": "هذا يحدث غالباً بسبب غياب 'الفلتر' (Splitter) أو تلفه. الفلتر وظيفته فصل إشارة الهاتف عن إشارة الإنترنت. تأكد من وجود فلتر عند كل مقبس هاتف موصول بجهاز، وستحل المشكلة فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Switch' pour augmenter le nombre de ports de ma box ?",
+    "output": "Oui, c'est très simple. Branchez n'importe quel port LAN de votre box sur un port du Switch avec un câble Ethernet. Vous aurez alors 4, 8 ou 16 ports supplémentaires pour vos PC, consoles et TV connectées sans aucune configuration.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'High Ping' during rain or storms?",
+    "output": "For ADSL, rain can seep into old underground copper cables, causing 'line noise'. For 4G/5G, heavy rain physically blocks the signal (rain fade). If you have Fiber, your ping should stay stable regardless of the weather, as light isn't affected by moisture.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أحمي شريحتي من السرقة أو الضياع؟",
+    "output": "أول خطوة هي تفعيل رمز الـ PIN وتغييره من '0000' إلى رمز خاص بك. في حال ضياع الهاتف، اتصل بمصلحة الزبائن فوراً لتعطيل الشريحة، ثم توجه للوكالة لاستخراج واحدة جديدة بنفس الرقم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la durée de vie moyenne d'un modem ?",
+    "output": "Un modem dure généralement entre 3 et 5 ans. Avec le temps, les composants chauffent et s'usent, ce qui peut causer des redémarrages intempestifs ou une baisse de portée Wi-Fi. Si votre modem est très vieux, demandez un renouvellement en agence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 32400' for Plex? My router says it's blocked.",
+    "output": "We don't block 32400. If it's showing as blocked, it's likely a setting in your router's firewall or your Windows/Mac firewall. Add an exception for 'Plex Media Server' and make sure to check 'Manually specify public port' in the Plex settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع الوصول لصفحة المودم 192.168.1.1؟",
+    "output": "تأكد أولاً أنك متصل بشبكة المودم (سواء واي فاي أو كابل). إذا كنت تستخدم VPN، قم بإيقافه. جرب متصفحاً آخر أو اكتب العنوان كاملاً: http://192.168.1.1. إذا فشل كل شيء، قد يكون عنوان المودم قد تغير، جرب 192.168.0.1.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un répéteur Wi-Fi d'une autre marque avec ma box ?",
+    "output": "Oui, le Wi-Fi est un standard universel. Un répéteur TP-Link, Xiaomi ou Netgear fonctionnera parfaitement avec n'importe quelle box. Il suffit de suivre la procédure d'appairage (souvent via le bouton WPS) pour étendre votre couverture.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Mobile Data Not Working' after an Android update?",
+    "output": "Updates sometimes mess up the APN (Access Point Name) settings. Go to Settings > Network > Mobile Network > Access Point Names and click 'Reset to Default'. If that doesn't work, manually add our APN settings (usually 'internet').",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة اسم صاحب الرقم الذي يتصل بي. هل توفرون هذه الخدمة؟",
+    "output": "وفقاً لقوانين حماية الخصوصية، لا يمكننا الكشف عن هوية أصحاب الأرقام لأطراف خارجية. يمكنك استخدام تطبيقات معروفة مثل 'Truecaller'، أو في حال وجود إزعاج خطير، يمكنك تقديم شكوى لدى المصالح الأمنية المختصة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le mot de passe de ma box à distance ?",
+    "output": "Par sécurité, l'accès à l'interface de gestion est généralement limité au réseau local. Vous ne pouvez pas le changer depuis votre bureau, sauf si vous avez configuré un 'Accès à distance' (Remote Management) au préalable, ce qui est déconseillé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 21' for FTP? Is it secure?",
+    "output": "It works, but it is NOT secure. FTP sends your username and password in plain text. Use SFTP (Port 22) or FTPS (Port 990) instead. If you must use Port 21, only use it for public files that don't require sensitive logins.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تحويل رصيد الإنترنت من شريحتي لشريحة صديقي؟",
+    "output": "حالياً، يمكنك تحويل 'الرصيد المالي' فقط عبر خدمة (سلكني/Storm) وليس حجم البيانات (الجيغابايت). يمكن لصديقك استخدام الرصيد الذي أرسلته له لتفعيل باقة إنترنت خاصة به.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon débit est-il plus lent en Wi-Fi qu'avec un câble ?",
+    "output": "Le Wi-Fi subit des interférences (murs, micro-ondes, réseaux des voisins) et perd de la puissance avec la distance. Le câble Ethernet offre une connexion directe et stable sans perte. Pour les téléchargements lourds, le câble restera toujours roi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Strict NAT' on a Nintendo Switch?",
+    "output": "The Switch is notoriously picky. The only reliable fix for 'NAT Type D' is to give your Switch a static IP and put that IP in the router's DMZ. This bypasses the firewall entirely for the Switch and should give you 'NAT Type A'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'الألياف البصرية' (Fiber) والـ 'ADSL'؟",
+    "output": "الـ ADSL يستخدم أسلاك النحاس القديمة وسرعته محدودة وتتأثر بالمسافة. أما الألياف البصرية (Fiber) فتستخدم الضوء لنقل البيانات، وهي أسرع بكثير، أكثر استقراراً، ولا تتأثر بالمسافة أو التشويش الكهربائي. إنها مستقبل الإنترنت!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer l'accès internet d'un appareil spécifique à certaines heures ?",
+    "output": "Cherchez l'option 'Contrôle Parental' ou 'Time Settings' dans votre modem. Vous pouvez identifier l'appareil par son nom ou son adresse MAC et définir un planning (par exemple, couper le Wi-Fi du PC de 22h à 07h).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 1723' for PPTP VPN? My company requires it.",
+    "output": "Yes, Port 1723 is open for PPTP. However, be aware that PPTP is an old and vulnerable protocol. We suggest asking your IT department if they support L2TP/IPsec (Port 500/4500) or WireGuard for much better security.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'رنة المتصل' (Ranati)؟",
+    "output": "يمكنك تفعيل خدمة 'رنتي' بالاتصال بالكود المخصص لها أو عبر إرسال رسالة نصية. يمكنك اختيار مقاطع موسيقية أو أدعية ليسمعها من يتصل بك بدلاً من الرنة التقليدية. تذكر أنها خدمة باشتراك شهري.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma box 4G dans une autre ville ?",
+    "output": "Oui, les box 4G sont nomades par définition. Tant qu'il y a une couverture réseau dans votre nouvelle zone, votre box fonctionnera. C'est idéal pour les vacances ou les déplacements professionnels.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'IPv6: No Network Access'?",
+    "output": "Most sites still use IPv4, so you might not even notice it. However, if you want it fixed, check if IPv6 is enabled in your modem's WAN settings. If it is and still doesn't work, your local area might not support IPv6 yet. Don't worry, it won't affect your browsing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي إعلانات كثيرة عند تصفح موقعكم؟",
+    "output": "موقعنا الرسمي لا يحتوي على إعلانات منبثقة. إذا كانت تظهر لك، فمن المحتمل أن هاتفك أو متصفحك مصاب بـ 'Adware' (برمجيات إعلانية). جرب تنظيف المتصفح أو استخدام تطبيق 'AdBlock' لحماية خصوصيتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le fait de laisser ma box allumée 24h/24 consomme beaucoup d'électricité ?",
+    "output": "Une box consomme en moyenne entre 5 et 12 Watts, ce qui revient à environ 10 à 20 euros par an selon les tarifs. Il n'est pas nécessaire de l'éteindre la nuit, sauf si vous voulez réduire l'exposition aux ondes Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 53' for my own DNS server like Pi-hole?",
+    "output": "Yes, but only for your local network. Do NOT open Port 53 to the internet (WAN) unless you are an expert. An open DNS resolver can be used in 'DNS Amplification' DDoS attacks, which could get your connection flagged for abuse.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إلغاء اشتراكي في خدمة الرسائل الإخبارية؟",
+    "output": "عادة ما تكون هذه الخدمات عبر أرقام قصيرة (مثلاً 660). لإلغاء الاشتراك، أرسل كلمة 'STOP' أو 'إلغاء' في رسالة نصية لنفس الرقم الذي تصلك منه الرسائل، وستتوقف فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box redémarre-t-elle toute seule de temps en temps ?",
+    "output": "Cela peut être dû à une micro-coupure de courant, à une mise à jour automatique du firmware, ou à une surchauffe. Assurez-vous que votre box est dans un endroit aéré et non enfermée dans un meuble clos.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi Authentication Error' on a Smart TV?",
+    "output": "Smart TVs have basic Wi-Fi chips. Ensure your password doesn't contain special characters like '@' or '%', as some TVs struggle with them. Also, try changing the router's encryption from 'WPA3' back to 'WPA2-AES' for better compatibility.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد شراء مودم جديد. هل يمكنني استخدامه مباشرة؟",
+    "output": "إذا كان المودم من عندنا، سيحتاج لتفعيل بسيط في الوكالة. إذا اشتريته من السوق، ستحتاج لضبط إعدادات الـ APN (للـ 4G) أو إعدادات الـ PPPoE (للألياف/ADSL) باستخدام اسم المستخدم وكلمة السر الموجودين في عقدك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un VPN directement sur ma box ?",
+    "output": "La plupart des modems fournis par les opérateurs ne le permettent pas nativement. Pour cela, vous devrez brancher un routeur personnel (comme un Asus ou un GL.iNet) derrière la box et y configurer votre client VPN.",
+    "lang": "fr"
+  }
+]

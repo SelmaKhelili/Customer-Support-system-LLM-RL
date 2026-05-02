@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I accidentally spilled coffee on my router. Can I put it in rice?",
+    "output": "Please don't put it in rice! Rice leaves dust and starch residue inside the electronics, making things worse. Unplug it immediately so it doesn't short circuit. Let it dry completely in a well-ventilated area for at least 48 hours. If it smells like burnt plastic when you finally plug it back in, the coffee won—you’ll need a replacement.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل سيؤثر استخدام كابل شبكة (Ethernet) طوله 20 متراً على سرعة أو البينج؟",
+    "output": "إطلاقاً! كابلات الشبكة النحاسية مصممة لنقل البيانات بسرعات قصوى (1 جيجابت أو أكثر) دون أي فقدان للإشارة حتى طول 100 متر! كابل بطول 20 متراً لن يزيد الـ Ping حتى بمقدار ميلي ثانية واحدة. إنه الخيار الأفضل والمثالي لتوصيل أجهزة الألعاب والكمبيوتر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mes ampoules connectées perdent tout le temps le signal Wi-Fi. Que faire ?",
+    "output": "Les appareils domotiques (ampoules, prises) sont souvent très basiques et détestent le changement. Si votre box internet change automatiquement de canal Wi-Fi pour optimiser le réseau (fonction Auto-Channel), vos ampoules paniquent et se déconnectent. Allez dans l'interface de votre box, et fixez le canal du réseau 2.4 GHz (sur 1, 6 ou 11) pour stabiliser tout ça.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "If I reset my router to factory defaults, do I have to call my internet provider to activate it again?",
+    "output": "In most cases for Fiber (FTTH) or Cable internet, no. The modem automatically authenticates with our network using its physical MAC address, so it will pull the internet connection right back. However, if you are on an older ADSL/VDSL connection, you *will* need to re-enter your specific PPPoE username and password inside the router settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تغيير الـ IP الخاص بي سيسمح لي برفع الحظر (Unban) عن حسابي في لعبة معينة؟",
+    "output": "الشركات المطورة للألعاب أصبحت أذكى بكثير! حظر الـ IP القديم سهل التخطي بمجرد إعادة تشغيل المودم. لذلك، عندما تحظرك لعبة (مثل Valorant أو Call of Duty)، فإنها تقوم بحظر الـ HWID (الهوية المادية) لجهاز الكمبيوتر أو المنصة الخاصة بك (مثل اللوحة الأم أو بطاقة الشاشة). تغيير الإنترنت لن ينقذك، جهازك نفسه أصبح محظوراً!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la différence entre un réseau Wi-Fi 2.4 GHz et 5 GHz ?",
+    "output": "Pensez-y comme à des voitures. Le 2.4 GHz est un camion : il roule lentement, mais il est robuste et peut traverser les murs sans problème. Le 5 GHz est une Formule 1 : il est incroyablement rapide pour le téléchargement, mais s'arrête au premier obstacle (mur porteur, porte fermée). Utilisez le 5 GHz quand vous êtes dans la même pièce que la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why are my smart home devices struggling to connect to my new Wi-Fi 6 router?",
+    "output": "Many cheap smart home devices use very old Wi-Fi chips that get confused by the advanced 'ax' (Wi-Fi 6) protocols. They simply don't understand the language your new router is speaking. Most routers have a setting to turn off 'AX mode' on the 2.4GHz band specifically, reverting it to older Wi-Fi 4 standards. This lets your smart bulbs connect while keeping your 5GHz band blazing fast.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني إخفاء جهاز التوجيه (الراوتر) داخل خزانة معدنية لتجنب تشويه الديكور؟",
+    "output": "الخزانة المعدنية هي بمثابة 'سجن' لإشارات الواي فاي! يُعرف هذا في الفيزياء بـ 'قفص فاراداي' (Faraday Cage). المعدن سيعكس ويحجب كل الإشارات اللاسلكية تماماً، ولن تحصل على إنترنت خارج تلك الخزانة. إذا كان الديكور يهمك، ابحث عن أجهزة توجيه بتصميمات عصرية وأنيقة تندمج مع أثاثك ولا تحتاج لإخفائها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon FAI me facture-t-il l'intervention d'un technicien alors que c'est mon câble qui est cassé ?",
+    "output": "L'opérateur est responsable de la ligne jusqu'au 'point de terminaison' (la prise optique ou téléphonique murale chez vous). C'est ce qu'on appelle la limite de responsabilité. Si la panne est à l'extérieur, c'est gratuit. Mais si c'est votre chien qui a mangé le câble entre la prise murale et la box, c'est considéré comme une dégradation de l'équipement à votre domicile, et le déplacement vous sera facturé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My son says he is getting 'DDoS attacked' on Xbox and needs a new IP. What does that mean?",
+    "output": "A DDoS attack is a cyber attack where someone floods your router with useless junk data until your internet completely chokes and drops off line. It happens in toxic gaming lobbies when a sore loser finds your IP address. The easiest fix? Turn off your router for 10-15 minutes, or overnight, to force our network to assign you a brand-new IP address, shaking off the attackers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل ترك المودم يعمل 24 ساعة يقلل من عمره الافتراضي؟",
+    "output": "لا تقلق، أجهزة المودم مصممة هندسياً للعمل باستمرار دون توقف لسنوات. في الواقع، إطفاء وتشغيل المودم بشكل متكرر يومياً (الذي يسبب تغيرات حرارية مستمرة للمكونات الإلكترونية الدقيقة) قد يضره أكثر من تركه يعمل. ما لم تكن مسافراً لفترة طويلة، اترك المودم يعمل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce utile d'utiliser des DNS comme Cloudflare (1.1.1.1) au lieu de ceux de l'opérateur ?",
+    "output": "Souvent, oui ! Les DNS de votre FAI peuvent parfois être lents, surchargés, ou bloquer certains sites. Utiliser un DNS alternatif comme Cloudflare (1.1.1.1) ou Google (8.8.8.8) peut accélérer légèrement le temps d'ouverture des pages web et offre parfois plus de confidentialité ou contourne certains blocages locaux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I plug a standard house phone into the back of my fiber router to make calls?",
+    "output": "Yes, if your internet plan includes a VoIP (Voice over IP) telephone line! Look for the green or phone-labeled port on the back of the fiber router (often labeled FXS, Tel 1, or Line 1). Plug a standard analog phone in there. The router digitizes your voice and sends it over the fiber optic connection. No old copper phone lines needed!",
+    "lang": "en"
+  },
+  {
+    "instruction": "جهازي القديم لا يدعم الواي فاي، هل يمكنني توصيل هاتفي بالكمبيوتر لمشاركة إنترنت المودم؟",
+    "output": "نعم، هذه حيلة ممتازة تسمى (USB Tethering)! قم بتوصيل هاتفك بشبكة الواي فاي المنزلية بشكل طبيعي، ثم اربط هاتفك بالكمبيوتر عبر كابل USB. من إعدادات الهاتف (نقطة الاتصال والمشاركة)، قم بتفعيل 'مشاركة الاتصال عبر USB'. الكمبيوتر سيتعرف على الهاتف كأنه بطاقة شبكة سلكية وسيسحب الإنترنت منه بكفاءة عالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je dois percer un trou dans le mur, comment être sûr de ne pas couper le câble de la fibre ?",
+    "output": "Excellente précaution ! Les techniciens utilisent généralement les gaines électriques, téléphoniques ou de télévision existantes pour faire passer la fibre. Regardez où se trouvent vos prises électriques : les gaines montent souvent verticalement ou courent horizontalement. Si vous percez juste au-dessus ou en dessous d'une prise murale, vous prenez de gros risques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does having more devices connected to my Wi-Fi cost me more money on my monthly bill?",
+    "output": "Not at all! Your home internet bill is based on your speed tier (e.g., 500Mbps) or a total data cap for the month, not per device. You can connect 5 devices or 50 devices—the monthly cost remains exactly the same. However, with 50 devices, your internet might *feel* slower because they are all sharing that same 500Mbps bandwidth.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أعيش في منطقة تغطية 5G، فلماذا تظهر لدي علامة 5G لكن السرعة بطيئة جداً؟",
+    "output": "ظهور علامة الجيل الخامس (5G) في الهاتف يعني أنك متصل بـ 'أنتينا' الجيل الخامس، لكن هذا لا يضمن السرعة! إذا كانت الألياف البصرية التي تغذي برج الاتصالات نفسه ضعيفة، أو إذا كان البرج مزدحماً بآلاف المستخدمين في نفس اللحظة، ستعاني من بطء شديد. التكنولوجيا اللاسلكية قوية، لكنها تعتمد في النهاية على البنية التحتية السلكية للبرج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce qu'une multiprise 'parafoudre' protège vraiment ma box internet ?",
+    "output": "Oui et non. Elle protège efficacement contre les surtensions venant de l'alimentation électrique (la prise de courant). Cependant, si vous avez une connexion ADSL ou VDSL, la foudre peut aussi entrer par la ligne téléphonique en cuivre ! Pour être totalement protégé, il faut une multiprise parafoudre qui possède aussi des ports pour filtrer le câble téléphonique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my router have a USB port on it?",
+    "output": "It's a surprisingly handy feature! You can plug in a USB flash drive or external hard drive and turn your router into a mini 'NAS' (Network Attached Storage). This allows everyone on your Wi-Fi network to access the photos, movies, or files on that drive. You can also plug in an older, non-wireless printer to make it accessible to any computer in the house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يضر المغناطيس أجهزة المودم أو كابلات الألياف البصرية؟",
+    "output": "بالنسبة لكابلات الألياف البصرية: لا تتأثر أبداً بالمغناطيس لأنها تنقل الضوء عبر الزجاج، وليس الكهرباء. أما المودم نفسه، فالمغناطيسات العادية (مثل تلك الموجودة في مكبرات الصوت) لا تضره. لكن تجنب وضع مغناطيسات صناعية قوية جداً (Neodymium) بالقرب منه، فقد تتداخل مع مكوناته الإلكترونية الداخلية وتسبب مشاكل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi je ne capte presque plus le Wi-Fi dans ma salle de bain ?",
+    "output": "La salle de bain est l'ennemi juré du Wi-Fi ! Les ondes radio détestent trois choses : l'eau, le métal et le béton dense. Votre salle de bain contient de la tuyauterie en cuivre, un grand miroir (qui contient une fine couche de métal réfléchissant les ondes), et souvent du carrelage épais. C'est littéralement un bunker anti-Wi-Fi. La seule solution est d'ajouter un répéteur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I keep confusing 5G and 5GHz. Are they the same thing?",
+    "output": "Not at all, though the marketing makes it confusing! **5G** refers to the 5th generation of mobile cellular networks (what your phone uses outside). **5GHz** is a specific radio frequency used by your home Wi-Fi router. One is a mobile network from your carrier, the other is just the invisible wave carrying internet from your router to your laptop.",
+    "lang": "en"
+  },
+  {
+    "instruction": "وضعت المودم في المطبخ فوق الثلاجة، والآن إشارة الواي فاي ضعيفة جداً في الصالة. ما السبب؟",
+    "output": "أسوأ مكان للمودم هو المطبخ! المعادن الكبيرة (مثل الثلاجة) تعكس موجات الواي فاي، والأسوأ من ذلك هو الميكروويف الذي يعمل بتردد 2.4GHz، أي أنه يشوش على إشارة المودم تماماً عند تشغيله. المودم يحتاج إلى مكان مركزي، مرتفع، ومفتوح بعيداً عن الأجهزة الكهرومغناطيسية والمرايا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai changé le mot de passe de mon Wi-Fi, mais maintenant mon ordinateur refuse de s'y connecter. Il ne me demande même pas le nouveau code !",
+    "output": "C'est un classique. Votre ordinateur a mémorisé l'ancien mot de passe et essaie de forcer la connexion avec, ce qui crée un conflit de sécurité. Vous devez aller dans les paramètres réseau de votre PC, cliquer sur votre réseau Wi-Fi et sélectionner 'Oublier ce réseau'. Ensuite, reconnectez-vous, et il vous demandera le nouveau mot de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My son says we need 'Fiber' for his gaming, but we already have cable internet at 1 Gigabit. Is Fiber really better?",
+    "output": "Yes, especially for gaming. Cable internet (DOCSIS) uses copper wires and is typically 'asymmetrical'—you get 1 Gigabit download, but only maybe 35 Megabits upload. Fiber optic uses light through glass strands, offering 'symmetrical' speeds (1 Gig down AND 1 Gig up). More importantly, Fiber has significantly lower latency (ping) and is immune to electromagnetic interference, making it the ultimate choice for gaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أدخلت رمز PIN خاطئ ثلاث مرات، والآن شريحة الهاتف (SIM) مغلقة وتطلب رمز PUK. من أين أحصل عليه؟",
+    "output": "رمز PUK (Personal Unblocking Key) هو خط الدفاع الأخير لشريحتك. ستجده مطبوعاً على البطاقة البلاستيكية الكبيرة التي جاءت فيها الشريحة عند شرائها. إذا فقدتها، لا تحاول تخمين الرمز! إدخال PUK خاطئ 10 مرات سيؤدي إلى إتلاف الشريحة نهائياً. اتصل بخدمة الزبائن من هاتف آخر وسيعطونك الرمز بعد التأكد من هويتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un Switch Ethernet et est-ce que ça remplace ma Box ?",
+    "output": "Non, un switch ne remplace pas votre Box (routeur). Pensez à votre Box comme au cerveau qui distribue les adresses IP, et au Switch comme à une simple multiprise électrique, mais pour internet. Si vous n'avez que 4 ports à l'arrière de votre Box et que vous avez 8 appareils à brancher par câble, vous reliez un Switch à la Box pour avoir des prises supplémentaires.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I got an SMS from 'Telecom Support' saying my bill failed and giving me a link to update my credit card. Is this real?",
+    "output": "Stop! Do not click that link. That is a classic 'Smishing' (SMS phishing) scam. Telecom providers will never send you a random text asking you to update payment details via an unverified link. Always close the text, open your browser, and log directly into your carrier's official app or website to check your billing status.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كلما رن الهاتف الأرضي، ينقطع الإنترنت عندي. لماذا يحدث هذا؟",
+    "output": "أنت تستخدم إنترنت ADSL، والمشكلة عندك في قطعة صغيرة تسمى 'الفلتر' (Microfilter). خط الهاتف النحاسي يحمل إشارات الصوت (المكالمات) وإشارات البيانات (الإنترنت) معاً. الفلتر هو الذي يفصل بينهما. إذا كان الفلتر تالفاً أو غير مركب بشكل صحيح، فإن رنين الهاتف سيشوش على تردد الإنترنت ويفصله. قم بتغيير الفلتر وستحل المشكلة فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon téléphone se décharge super vite quand je fais un 'Partage de connexion' (Hotspot). C'est normal ?",
+    "output": "Totalement normal. Quand vous activez le point d'accès, votre téléphone fait un triple travail : il capte le signal 4G/5G de l'antenne, le convertit, et crée son propre mini-réseau Wi-Fi pour vos autres appareils. C'est extrêmement gourmand en énergie et ça fait chauffer le processeur. Branchez toujours votre téléphone sur secteur si vous partagez votre connexion longtemps.",
+    "lang": "fr"
+  }
+]

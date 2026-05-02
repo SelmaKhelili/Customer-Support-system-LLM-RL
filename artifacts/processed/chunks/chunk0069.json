@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi mon partage de connexion se desactive-t-il tout seul quand je verrouille mon ecran ?",
+    "output": "C'est une fonction d'economie d'energie agressive integree aux smartphones modernes. Si votre telephone detecte qu'aucun appareil ne telecharge activement des donnees pendant quelques minutes alors que l'ecran est verrouille, il coupe le point d'acces pour preserver la batterie. Vous pouvez desactiver ce delai dans les parametres du partage de connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I hear static and crackling noises when making a call on my landline telephone. What causes this?",
+    "output": "Static on a landline is almost always a physical line issue. It is caused by water leaking into the underground copper cables, a loose wire outside your house, or a broken microfilter on your wall socket. Unplug everything except one phone directly to the main socket to test if the problem is inside or outside your house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أسمع ضوضاء طقطقة وتشويش عند إجراء مكالمة على هاتفي الأرضي. ما سبب ذلك؟",
+    "output": "التشويش على الخط الأرضي يكون دائما تقريبا مشكلة مادية في الخط. يحدث ذلك بسبب تسرب المياه إلى الكابلات النحاسية تحت الأرض، أو سلك غير مثبت جيدا خارج منزلك، أو فلتر مكسور في مقبس الحائط. افصل كل شيء باستثناء هاتف واحد مباشرة بالمقبس الرئيسي لاختبار ما إذا كانت المشكلة داخل منزلك أم خارجه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'entends des gresillements et des craquements quand je passe un appel sur mon telephone fixe. Quelle en est la cause ?",
+    "output": "Les gresillements sur une ligne fixe sont presque toujours dus a un probleme physique. Cela est cause par une infiltration d'eau dans les cables en cuivre souterrains, un fil desserre a l'exterieur, ou un filtre defectueux sur votre prise murale. Debranchez tout sauf un telephone direct sur la prise principale pour tester si le probleme vient de l'interieur ou de l'exterieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I move my eSIM from my old broken phone to my new phone?",
+    "output": "Unlike a physical SIM, you cannot just swap an eSIM. Because it is a digital profile, you need to be connected to Wi-Fi on the new phone. You must go to your carrier app or website, request an eSIM replacement profile, and scan the newly generated QR code with your new phone's camera.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أنقل الشريحة الإلكترونية من هاتفي القديم المكسور إلى هاتفي الجديد؟",
+    "output": "على عكس الشريحة العادية، لا يمكنك فقط تبديل الشريحة الإلكترونية. نظرا لأنها ملف تعريف رقمي، يجب أن تكون متصلا بالواي فاي على الهاتف الجديد. يجب عليك الذهاب إلى تطبيق أو موقع شركة الاتصالات، وطلب ملف تعريف بديل للشريحة الإلكترونية، ومسح رمز الاستجابة السريعة الجديد بكاميرا هاتفك الجديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment transferer mon eSIM de mon ancien telephone casse vers le nouveau ?",
+    "output": "Contrairement a une SIM physique, on ne peut pas simplement echanger une eSIM. Comme c'est un profil numerique, vous devez etre connecte au Wi-Fi sur le nouveau telephone. Vous devez aller sur l'application ou le site de votre operateur, demander un renouvellement de profil eSIM, et scanner le nouveau QR code avec l'appareil photo du nouveau telephone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have a Wi-Fi 6 router, but my phone connects with a Wi-Fi 5 icon. Why?",
+    "output": "For a Wi-Fi 6 connection to happen, both the router and the client device must have Wi-Fi 6 hardware chips. If your phone is slightly older and only has a Wi-Fi 5 chip inside, it will connect at Wi-Fi 5 speeds. Routers are fully backward compatible with older devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لدي راوتر Wi-Fi 6، لكن هاتفي يتصل برمز Wi-Fi 5. لماذا؟",
+    "output": "لكي يحدث اتصال Wi-Fi 6، يجب أن يحتوي كل من الراوتر والجهاز المتصل على شرائح أجهزة Wi-Fi 6. إذا كان هاتفك أقدم قليلا ويحتوي فقط على شريحة Wi-Fi 5 بداخله، فسيتصل بسرعات Wi-Fi 5. أجهزة الراوتر متوافقة تماما مع الإصدارات السابقة للأجهزة القديمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai un routeur Wi-Fi 6, mais mon telephone se connecte avec une icone Wi-Fi 5. Pourquoi ?",
+    "output": "Pour avoir une connexion Wi-Fi 6, le routeur et l'appareil client doivent tous deux etre equipes de puces Wi-Fi 6. Si votre telephone est un peu plus ancien et ne possede qu'une puce Wi-Fi 5, il se connectera aux vitesses du Wi-Fi 5. Les routeurs sont entierement retrocompatibles avec les anciens appareils.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My ADSL upload speed is terrible compared to my download speed. Can this be fixed?",
+    "output": "Unfortunately, no. The A in ADSL stands for Asymmetric. This legacy technology was specifically designed to allocate 90% of the copper wire frequencies to downloading and only 10% to uploading, because early internet users mostly just browsed pages. To get equal upload speeds, you must upgrade to a fiber connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "سرعة الرفع في اتصال ADSL لدي سيئة جدا مقارنة بسرعة التحميل. هل يمكن إصلاح ذلك؟",
+    "output": "للأسف، لا. حرف A في كلمة ADSL يرمز إلى غير متماثل. تم تصميم هذه التقنية القديمة خصيصا لتخصيص 90% من ترددات الأسلاك النحاسية للتحميل و 10% فقط للرفع، لأن مستخدمي الإنترنت الأوائل كانوا يتصفحون الصفحات فقط. للحصول على سرعات رفع متساوية، يجب عليك الترقية إلى اتصال ألياف بصرية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon debit montant ADSL est terrible compare a mon debit descendant. Peut-on reparer cela ?",
+    "output": "Malheureusement, non. Le A de ADSL signifie Asymetrique. Cette ancienne technologie a ete specialement concue pour allouer 90% des frequences du cable en cuivre au telechargement et seulement 10% a l'envoi, car les premiers internautes ne faisaient que naviguer. Pour obtenir un debit montant egal, vous devez passer a la fibre optique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I found a setting called CGNAT in my router. Does this mean I am sharing an IP address?",
+    "output": "Yes, Carrier-Grade NAT means your ISP has run out of unique public IPv4 addresses. Instead of giving your house a direct address to the internet, they put your entire neighborhood behind one massive corporate router. This makes hosting local servers or port forwarding impossible without paying the ISP for a dedicated IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "وجدت إعدادا يسمى CGNAT في المودم الخاص بي. هل هذا يعني أنني أشارك عنوان IP الخاص بي؟",
+    "output": "نعم، يعني ذلك أن مزود الخدمة الخاص بك قد نفدت منه عناوين IPv4 العامة الفريدة. بدلا من إعطاء منزلك عنوانا مباشرا على الإنترنت، يضعون حيك بالكامل خلف راوتر شركة ضخم. هذا يجعل استضافة السيرفرات المحلية أو فتح المنافذ أمرا مستحيلا دون الدفع لمزود الخدمة للحصول على IP مخصص.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai trouve un parametre appele CGNAT dans mon routeur. Cela signifie-t-il que je partage une adresse IP ?",
+    "output": "Oui, le Carrier-Grade NAT signifie que votre FAI manque d'adresses IPv4 publiques uniques. Au lieu de donner a votre maison une adresse directe sur internet, ils placent tout votre quartier derriere un routeur geant. Cela rend impossible l'hebergement de serveurs locaux ou l'ouverture de ports sans payer le FAI pour une IP dediee.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do the little lights next to the Ethernet port on the back of my PC flicker in green and amber?",
+    "output": "Those are activity and link status lights. A solid green or amber light tells you the maximum speed of the physical connection like 100Mbps or 1Gbps, depending on the motherboard. The flickering light simply means that data packets are currently being sent or received across the cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تومض الأضواء الصغيرة بجوار منفذ الإيثرنت في الجزء الخلفي من حاسوبي باللونين الأخضر والكهرماني؟",
+    "output": "هذه هي أضواء النشاط وحالة الاتصال. يخبرك الضوء الأخضر أو الكهرماني الثابت بالسرعة القصوى للاتصال المادي مثل 100 ميجابت أو 1 جيجابت، اعتمادا على اللوحة الأم. الضوء الوامض يعني ببساطة أنه يتم حاليا إرسال أو استقبال حزم البيانات عبر الكابل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les petites lumieres a cote du port Ethernet a l'arriere de mon PC clignotent-elles en vert et orange ?",
+    "output": "Ce sont les voyants d'activite et d'etat du lien. Un voyant vert ou orange fixe indique la vitesse maximale de la connexion physique comme 100 Mbps ou 1 Gbps, selon la carte mere. Le voyant qui clignote signifie simplement que des paquets de donnees sont actuellement envoyes ou recus via le cable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it safe to drill a hole through my wall right next to where the fiber box is installed?",
+    "output": "No, it is highly risky. Technicians run the ultra-thin fiber optic cable inside the walls leading up to the box. If your drill bit nicks the cable even slightly, the internal glass will shatter. Replacing a severed in-wall fiber line is a complex process and ISPs charge hefty penalty fees for damage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل من الآمن حفر ثقب في جداري بجوار المكان الذي تم فيه تثبيت صندوق الألياف البصرية؟",
+    "output": "لا، إنه أمر محفوف بالمخاطر. يقوم الفنيون بتمرير كابل الألياف الرقيق جدا داخل الجدران المؤدية للصندوق. إذا لامست ريشة الحفر الكابل ولو قليلا، سيتحطم الزجاج الداخلي. استبدال خط الألياف المقطوع داخل الجدار عملية معقدة وتفرض شركات الاتصالات غرامات مالية كبيرة على التلف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il sur de percer un trou dans mon mur juste a cote de l'endroit ou est installe le boitier fibre ?",
+    "output": "Non, c'est tres risque. Les techniciens font passer le cable fibre optique ultra-fin a l'interieur des murs jusqu'au boitier. Si votre foret egratigne le cable meme legerement, le verre interne se brisera. Remplacer une fibre sectionnee dans un mur est complexe et les FAI facturent de lourdes penalites pour les degats.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My laptop disconnected from the Wi-Fi and gave an IP Conflict error. How do I solve this?",
+    "output": "An IP conflict happens when the router accidentally assigns the exact same local network address to two different devices. The easiest way to fix this is to turn on airplane mode on your laptop, unplug the router from the wall for 30 seconds to clear its temporary memory, and then reconnect.",
+    "lang": "en"
+  },
+  {
+    "instruction": "انفصل حاسوبي عن الواي فاي وأعطى خطأ تعارض IP. كيف أحل هذا؟",
+    "output": "يحدث تعارض IP عندما يقوم المودم عن طريق الخطأ بتعيين نفس عنوان الشبكة المحلية لجهازين مختلفين. أسهل طريقة لإصلاح ذلك هي تشغيل وضع الطيران في حاسوبي، وفصل المودم من الكهرباء لمدة 30 ثانية لمسح ذاكرته المؤقتة، ثم إعادة الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon PC portable s'est deconnecte du Wi-Fi et a affiche une erreur de Conflit IP. Comment resoudre cela ?",
+    "output": "Un conflit IP se produit lorsque le routeur attribue accidentellement la meme adresse locale a deux appareils differents. Le moyen le plus simple de corriger cela est d'activer le mode avion sur le PC, de debrancher le routeur pendant 30 secondes pour vider sa memoire temporaire, puis de se reconnecter.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I noticed my router logs show hundreds of DOS Attack blocked entries. Am I being targeted by hackers?",
+    "output": "Usually, no. Home routers have very sensitive built-in firewalls. Regular, harmless internet background noise, like an old server you used to play a game on sending a status ping, will be flagged by the router as a Denial of Service attack. As long as your internet is stable, it is just the firewall doing its job silently.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لاحظت أن سجلات المودم تعرض مئات الإدخالات المحظورة لهجمات DOS. هل أنا مستهدف من قبل القراصنة؟",
+    "output": "عادة، لا. تحتوي أجهزة المودم المنزلية على جدران حماية حساسة للغاية. ضوضاء خلفية الإنترنت العادية وغير الضارة، مثل سيرفر قديم كنت تلعب فيه ويرسل إشارة حالة، سيصنفها المودم على أنها هجوم حجب الخدمة. طالما أن الإنترنت لديك مستقر، فهذا مجرد جدار الحماية يقوم بعمله في صمت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai remarque que les journaux de mon routeur affichent des centaines d'attaques DOS bloquees. Suis-je cible par des hackers ?",
+    "output": "Generalement, non. Les routeurs domestiques ont des pare-feux integres tres sensibles. Le bruit de fond normal d'internet, comme un vieux serveur de jeu envoyant un ping d'etat, sera signale par le routeur comme une attaque par deni de service. Tant que votre connexion est stable, c'est juste le pare-feu qui fait son travail en silence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "If I buy my own premium router from a store, do I still need to use the ugly ISP modem?",
+    "output": "In almost all modern fiber and VDSL setups, yes. The ISP box contains a physical modem component that authenticates your specific line with the street cabinet using proprietary tech. You cannot plug a raw phone line or fiber cable into a normal store-bought router. You must connect the new router to the ISP box.",
+    "lang": "en"
+  },
+  {
+    "instruction": "إذا اشتريت راوتر احترافي خاص بي من المتجر، هل ما زلت بحاجة لاستخدام مودم الشركة القبيح؟",
+    "output": "في جميع إعدادات الألياف و VDSL الحديثة تقريبا، نعم. يحتوي صندوق الشركة على مكون مودم مادي يصادق على خطك مع كابينة الشارع باستخدام تقنية خاصة. لا يمكنك توصيل خط هاتف خام أو كابل ألياف في راوتر متجر عادي. يجب عليك توصيل الراوتر الجديد بصندوق الشركة.",
+    "lang": "ar"
+  }
+]

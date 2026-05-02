@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use 'Port Forwarding' for my security camera on a 4G connection?",
+    "output": "Most 4G connections use CGNAT, which prevents port forwarding. You would need to request a 'Public IP' service or use a P2P-capable camera.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est obsolète ?",
+    "output": "Si votre modem ne supporte que le Wi-Fi 2.4GHz ou s'il surchauffe souvent, il est peut-être temps de passer à un modèle bi-bande plus récent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تفعيل خدمة 'الرقم المجهول' لكي لا يظهر رقمي عند الاتصال.",
+    "output": "يمكنك تفعيل 'إخفاء الهوية' لمرة واحدة بإضافة #31# قبل الرقم الذي تتصل به، أو تفعيلها دائماً من إعدادات الاتصال في هاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I change the Wi-Fi encryption from TKIP to AES?",
+    "output": "In the 'Wireless Security' section, change the 'WPA Mode' to WPA2-PSK and the 'Encryption' to AES. This is more secure and allows for faster speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je partager mon abonnement TV avec mon voisin ?",
+    "output": "Non, l'abonnement est lié à une seule adresse physique. Le partage en dehors du domicile est une violation des conditions générales de vente.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا تصلني رسائل التأكيد عند الشراء عبر الإنترنت (3D Secure)؟",
+    "output": "تأكد من أن رقم هاتفك مربوط ببطاقتك البنكية لدى البنك. نحن نقوم بتمرير الرسائل فور وصولها من نظام البنك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I disable the 5GHz Wi-Fi and only use 2.4GHz to save energy?",
+    "output": "Yes, but the energy saving is negligible (less than 1 Watt). Disabling it might cause slower speeds for your modern devices like smartphones.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment configurer mon routeur pour qu'il redémarre tout seul chaque matin ?",
+    "output": "Certains routeurs ont une option 'Auto-Reboot' dans les 'Outils Système'. Vous pouvez programmer un redémarrage à 04:00 AM pour vider le cache.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تحويل 'شريحة إلكترونية' (eSIM) من هاتفك القديم للجديد؟",
+    "output": "يجب عليك حذف ملف الـ eSIM من الهاتف القديم أولاً (بشرط وجود إنترنت)، ثم مسح كود QR الجديد الذي نوفره لك على الهاتف الجديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am getting a 'Sim card registration failed' error after not using it for 8 months.",
+    "output": "If a prepaid SIM is not recharged or used for more than 6 months, it is automatically deactivated and the number is recycled. You will need to buy a new one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je brancher mon routeur sur un onduleur (UPS) en cas de coupure d'électricité ?",
+    "output": "Oui, c'est même recommandé. Un petit onduleur peut garder votre internet actif pendant 2 à 3 heures pendant une coupure de courant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يتم خصم 10 دج من رصيدي يومياً بدون سبب؟",
+    "output": "قد تكون مشتركاً في 'خدمة إخبارية' أو 'نغمات'. أرسل 'LIST' إلى 660 لمعرفة الخدمات النشطة وإلغائها فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I change the language of the TV interface on my decoder?",
+    "output": "Go to Settings > System Preferences > Language. You can choose between Arabic, French, and English for all menus and subtitles.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne Fibre est prête pour le 1 Gbps ?",
+    "output": "Toutes nos lignes Fibre (FTTH) sont compatibles. Cependant, vous aurez besoin d'un routeur avec des ports 'Gigabit Ethernet' et des câbles Cat6 pour en profiter.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'قفل التطبيق' الخاص بالشركة بكلمة سر.",
+    "output": "من إعدادات التطبيق، اختر 'الأمان والخصوصية' ثم 'قفل التطبيق'. يمكنك تعيين رمز PIN مكون من 4 أرقام لحماية بيانات استهلاكك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Visual Voicemail' on my iPhone with your network?",
+    "output": "Yes, we support Visual Voicemail on iPhone. Ensure your iOS is updated to the latest version and the feature will appear in the Phone app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je transférer mon crédit bonus vers un autre numéro ?",
+    "output": "Non, le crédit bonus est lié à votre ligne et ne peut pas être transféré. Seul le 'crédit principal' (rechargé) est transférable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا تظهر شبكة الواي فاي الخاصة بي في قائمة البحث أحياناً؟",
+    "output": "قد يكون المودم قد انتقل لقناة لاسلكية لا يدعمها جهازك. حاول إعادة تشغيل المودم ليختار قناة تلقائية (Auto Channel) متوافقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I report a physical damage to a phone pole in my street?",
+    "output": "Please take a photo and send it via the 'Report Infrastructure Issue' section in our app, or call 121 with the nearest pole number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Roaming International' et comment éviter les mauvaises surprises ?",
+    "output": "C'est l'usage de votre mobile à l'étranger. Pour éviter les gros frais, désactivez la data et achetez un 'Pass Voyage' avant de partir.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني تمديد صلاحية الباقة إذا لم أستهلكها بالكامل؟",
+    "output": "لا يمكن تمديد الصلاحية، ولكن إذا قمت بتجديد نفس الباقة قبل انتهائها بـ 24 ساعة، فسيتم ترحيل البيانات المتبقية للشهر القادم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use my telecom login to access public Wi-Fi at the airport?",
+    "output": "Yes, if you see our 'Telecom Hotspot' SSID, you can log in using your broadband credentials to enjoy free internet while waiting for your flight.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est piraté par un voisin ?",
+    "output": "Si votre connexion est anormalement lente, vérifiez la liste des appareils connectés. Si vous voyez un nom inconnu, changez votre clé WPA immédiatement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'المكالمات الجماعية' (Conference Call) لأكثر من 3 أشخاص.",
+    "output": "اتصل بالشخص الأول، ثم 'إضافة مكالمة' واتصل بالثاني، ثم اضغط 'دمج'. كرر العملية لإضافة حتى 5 أشخاص في نفس المكالمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check my data usage on a Mac computer?",
+    "output": "Go to 'Activity Monitor' > 'Network' tab. It shows the total data sent and received since the last time the Mac was turned on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je avoir un deuxième numéro sur la même carte SIM ?",
+    "output": "Nous ne proposons pas deux numéros sur une SIM physique, mais vous pouvez utiliser une eSIM comme deuxième numéro sur les téléphones compatibles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ماذا تفعل ميزة 'الرصد الأبوي' في تطبيق التلفزيون؟",
+    "output": "تسمح لك بحظر قنوات معينة أو تحديد ساعات مشاهدة للأطفال باستخدام رمز سري لا يمكن تجاوزه إلا من قبلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am getting a 'No SIM' error on my phone. I have tried cleaning it. What's next?",
+    "output": "The internal chip might be damaged. Try the SIM in another phone. If it still doesn't work, you need a SIM replacement at our store.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment configurer le 'DMZ' pour ma console de jeux ?",
+    "output": "Identifiez l'adresse IP de votre console, allez dans les paramètres 'Sécurité' du routeur, activez le DMZ et entrez l'IP de la console.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'الرصيد غير كافٍ' رغم أنني شحنت للتو؟",
+    "output": "قد يكون هناك 'تطبيق' في الخلفية استهلك الرصيد فور شحنه، أو أن لديك ديوناً سابقة من خدمة 'سلفني' تم خصمها تلقائياً.",
+    "lang": "ar"
+  }
+]

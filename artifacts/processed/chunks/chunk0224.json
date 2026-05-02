@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "The 'Submit Review' form keeps saying 'Invalid Input' even though I only wrote text. Why?",
+    "output": "This is a Regex Validation bug. The system is likely using a 'Regular Expression' to filter out bad words or code, but it's too strict and is flagging common punctuation (like apostrophes or dashes) as 'invalid'. It’s a logic error in the 'Sanitization' process that prevents legitimate feedback from being saved.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Elasticsearch' وكيف يساعد في البحث عن طلباتي بسرعة؟",
+    "output": "هو محرك بحث متقدم يقوم بتخزين بيانات الطلبات بطريقة تسهل العثور عليها بسرعة البرق. إذا كان البحث 'بطيئاً'، فهذا يعني أن هناك خللاً في تحديث الفهرس (Sync Bug)؛ حيث تضطر القاعدة للبحث في ملايين السجلات يدوياً بدلاً من استخدام الفهرس السريع المخصص للبحث.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne le 'Versioning' des APIs et pourquoi mon ancienne application ne marche plus ?",
+    "output": "Lorsqu'un système évolue, on crée une nouvelle version de l'API (ex: /v2/). Si l'entreprise désactive l'ancienne version (/v1/) sans prévenir, les clients utilisant une ancienne version de l'application rencontrent un bug de rupture de compatibilité (Breaking Change). Vous devez mettre à jour votre application pour rétablir la communication.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Environment Variables' and how did a leak cause a system outage?",
+    "output": "Environment variables store sensitive info like database passwords. If a developer accidentally hardcodes these or leaves them exposed in the frontend code, it creates a Security Leak bug. If the system detects this, it might automatically shut down to protect data, leading to a 'Service Unavailable' error for all customers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "رصيد الإنترنت الخاص بي ينفد بسرعة، كيف يمكنني معرفة التطبيقات المستهلكة؟",
+    "output": "يمكنك التحقق من استهلاك البيانات عبر إعدادات الهاتف في قسم 'اتصالات البيانات' أو عبر تطبيقنا الرسمي الذي يوضح تفاصيل استهلاك كل باقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My fiber optic connection is down and the LOS light is blinking red.",
+    "output": "A blinking red LOS light indicates a fiber break. Please check if the cable is plugged in correctly; if it is, we need to send a technician to check the external line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment puis-je transférer du crédit vers un autre numéro de la même ligne ?",
+    "output": "Composez le *120*montant*numéro de téléphone# puis appuyez sur appeler. Des frais de service de 10 DA seront appliqués.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "نسيت رمز الـ PUK الخاص بشريحتي، كيف أحصل عليه؟",
+    "output": "يمكنك العثور على رمز PUK مطبوعاً على غلاف الشريحة الأصلي، أو بالدخول إلى حسابك في موقعنا الإلكتروني، أو بالاتصال بخدمة العملاء من رقم آخر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to change my current postpaid plan to a prepaid one.",
+    "output": "To switch from postpaid to prepaid, you must visit our nearest branch to settle any outstanding bills and sign the conversion request.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quels sont les avantages de la nouvelle offre 'Infinity' ?",
+    "output": "L'offre 'Infinity' propose des appels illimités vers tous les réseaux nationaux et un volume data de 100 Go par mois pour 2000 DA.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل تتوفر تغطية 5G في منطقة برج بوعريريج؟",
+    "output": "نعم، تم تفعيل أبراج الـ 5G مؤخراً في معظم أحياء برج بوعريريج. يمكنك التأكد من التغطية الدقيقة عبر خريطة التغطية في تطبيقنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My international roaming is not working despite having a subscription.",
+    "output": "Please ensure that 'Data Roaming' is enabled in your phone settings and try to manually select a local partner operator in your current country.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Mon téléphone affiche 'Appels d'urgence uniquement' alors que j'ai du crédit.",
+    "output": "Cela peut être dû à une carte SIM mal insérée ou un problème de réseau local. Essayez de redémarrer votre téléphone ou de tester la SIM dans un autre appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني حظر المكالمات المزعجة أو الأرقام المجهولة؟",
+    "output": "يمكنك تفعيل خدمة 'قائمة الحظر' من إعدادات الاتصال في هاتفك، أو الاشتراك في خدمة 'كاشف الأرقام' المتقدمة عبر الكود *505#.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I received an SMS about a payment failure for my monthly subscription.",
+    "output": "This usually happens if there are insufficient funds or if your card has expired. Please update your payment method in the 'Billing' section of our app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-il possible de suspendre ma ligne temporairement pendant mon voyage ?",
+    "output": "Oui, vous pouvez demander une suspension temporaire de ligne pour une durée maximale de 3 mois via notre service client en ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي الأوراق المطلوبة لاستخراج شريحة بدل فاقد؟",
+    "output": "تحتاج فقط لإحضار بطاقة الهوية الوطنية الأصلية أو رخصة السياقة السارية المفعول والتوجه إلى أقرب وكالة تجارية تابعة لنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How can I set up a dedicated APN for my router?",
+    "output": "Log in to your router settings (usually 192.168.1.1), navigate to APN settings, and enter the name 'internet' with the username and password left blank.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je cumuler mon volume data restant pour le mois prochain ?",
+    "output": "Malheureusement, le volume data non consommé expire à la fin de la validité de la recharge, sauf pour les offres spécifiques 'Rollover'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تفعيل خدمة الإنترنت المنزلي عبر الألياف البصرية.",
+    "output": "يمكنك تقديم طلب عبر موقعنا الإلكتروني. سيقوم فريقنا التقني بزيارة منزلك خلال 48 ساعة لفحص الجدوى التقنية وتثبيت الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the procedure for reporting a fraudulent SMS?",
+    "output": "Please forward the suspicious SMS to the shortcode 3311. We will investigate the sender and take the necessary legal actions to protect our users.",
+    "lang": "en"
+  },
+  {
+    "instruction": "J'ai oublié le mot de passe de mon espace client, comment le réinitialiser ?",
+    "output": "Cliquez sur 'Mot de passe oublié' sur la page de connexion. Un lien de réinitialisation vous sera envoyé par e-mail ou par SMS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني دفع فاتورتي عبر بريد الجزائر (الذهبية)؟",
+    "output": "نعم، يمكنك دفع جميع فواتيرك عبر تطبيق 'بريدي موب' أو عبر تطبيقنا الرسمي باستخدام بطاقة الذهبية أو البطاقة البنكية CIB.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I have two different numbers linked to the same physical SIM card?",
+    "output": "Currently, we only support one number per SIM. However, if your phone supports eSIM, you can activate a second number digitally on the same device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment activer le service de messagerie vocale ?",
+    "output": "Pour activer votre messagerie vocale, composez le 555 et suivez les instructions vocales pour configurer votre message d'accueil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا سرعة الإنترنت بطيئة جداً في المساء؟",
+    "output": "قد يعود ذلك إلى ازدحام الشبكة في ساعات الذروة. جرب تغيير موقع المودم أو التبديل بين ترددات 2.4GHz و 5GHz لتحسين الإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I unsubscribe from value-added SMS services?",
+    "output": "You can view and cancel all active SMS subscriptions by sending 'STOP' to 660 or using the 'Services' tab in our mobile application.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que la 4G fonctionne dans le métro ?",
+    "output": "La couverture 4G est disponible dans la plupart des stations de métro des grandes villes. Nous travaillons actuellement à l'étendre aux tunnels.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تحويل هاتفي لاستقبال المكالمات على رقم آخر.",
+    "output": "يمكنك تفعيل تحويل المكالمات بطلب الكود *21*الرقم المراد التحويل إليه# ثم اتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What are the latest roaming packs for Saudi Arabia (Hajj/Umrah)?",
+    "output": "We offer a special 'Hajj Pack' with 10GB of data and 100 minutes of calls valid for 30 days for $25. Dial *150# to subscribe.",
+    "lang": "en"
+  }
+]

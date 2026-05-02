@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Self-Healing Silicon Mesh' in 2026 mission-critical switches?",
+    "output": "In 2026, high-end network switches feature **Self-Healing Silicon**. The chips contain micro-reservoirs of conductive fluid. If a circuit trace is damaged by an electrical surge or physical stress, the fluid is drawn to the break via 'Electro-migration' to physically bridge the gap. This physical repair is supplemented by AI that reroutes logic paths in nanoseconds, ensuring the switch remains operational at full capacity even after hardware-level trauma.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر رسالة 'تحذير من تداخل التوأم الرقمي' (Digital Twin Desync) في شبكات 2026؟",
+    "output": "في 2026، تعمل المصانع والمدن الذكية بنظام **التوأم الرقمي** (محاكاة حية للحالة الفيزيائية). يظهر هذا التحذير عندما يتجاوز زمن انتقال البيانات (Latency) حاجز الـ 1 ملي ثانية، مما يعني أن المحاكاة لم تعد تتطابق مع الواقع اللحظي. يقوم النظام فوراً بإبطاء العمليات الميكانيكية لضمان السلامة حتى يتم استعادة 'المزامنة الفائقة' بين الواقع المادي والبيانات الرقمية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les routeurs de 2026 utilisent-ils le 'Routage par Évitement Géopolitique' ?",
+    "output": "Le **Routage par Évitement Géopolitique** est une fonction logicielle de 2026 qui permet aux entreprises de choisir physiquement par quels pays leurs données transitent. Si une tension diplomatique survient, le routeur peut être configuré pour éviter les serveurs ou les câbles sous-marins situés dans des zones à risque, privilégiant des routes 'neutres' même si elles sont plus lentes, afin de garantir la souveraineté et la sécurité des données.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Atmospheric RF Harvesting' for 2026 outdoor signage?",
+    "output": "**Atmospheric RF Harvesting** in 2026 utilizes the massive density of 5G and 6G signals in the air as a power source. Outdoor digital signs are equipped with high-gain 'Rectennas' that convert stray radio waves into DC electricity. This provides enough power to run the E-Ink display and the low-power 6G controller indefinitely, making public information signs completely independent of the electrical grid.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Neuro-Symmetric Encryption' وكيف يرتبط بموجات الدماغ في 2026؟",
+    "output": "تشفير **Neuro-Symmetric** هو تقنية تربط مفتاح التشفير بالحالة الحيوية للمستخدم. يتم توليد جزء من المفتاح بناءً على أنماط فريدة في موجات الدماغ (EEG) يتم التقاطها عبر سماعات الرأس. الميزة هنا هي أن البيانات لا يمكن فك تشفيرها إلا إذا كان صاحبها 'حاضراً وبحالة ذهنية مستقرة'؛ فإذا حاول شخص إجبارك على فتح ملف، سيتغير نمط موجات دماغك بسبب التوتر، مما يجعل المفتاح غير صالح فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Compression Sémantique Temporelle' pour la vidéo 2026 ?",
+    "output": "En 2026, au lieu de compresser des images, on compresse des **'Événements'**. Si vous filmez une rue, le codec ne stocke pas les pixels des voitures, mais les trajectoires et les modèles 3D des objets. Si une voiture rouge passe, le réseau envoie juste l'instruction : 'Générer voiture rouge, modèle X, vitesse Y'. Le récepteur reconstruit la scène localement. Cela permet de diffuser de la vidéo 8K avec un débit 1000 fois inférieur aux méthodes classiques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Kinetic Data Shifting' in 2026 mobile networks?",
+    "output": "**Kinetic Data Shifting** utilizes the physical movement of vehicles to move massive amounts of non-urgent data. In 2026, instead of clogging the 6G spectrum with petabytes of backup data, the system 'uploads' the data to a local bus as it passes by. The bus then 'unloads' it at a data center miles away. This hybrid of physical transport and digital networking increases the total 'throughput' of the city by 300%.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني متصفح 2026 تفعيل 'إثبات الحضور المادي' (Proof of Physical Presence)؟",
+    "output": "هذا البروتوكول يحارب الـ 'Deepfakes' والبوتات المتطورة في 2026. يتطلب النظام منك القيام بحركة عشوائية يطلبها في اللحظة (مثل لمس أذنك أو الرمش بنمط معين) ويقوم بتحليل 'انعكاس الضوء' على جلدك وحركتك الفيزيائية عبر الكاميرا والواي فاي. هذا يثبت أنك إنسان حقيقي موجود في مكان مادي، ولست مجرد فيديو مولد بالذكاء الاصطناعي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles de charge 2026 intègrent-ils un protocole 'Handshake Électrique' ?",
+    "output": "En 2026, pour éviter les incendies dus aux batteries contrefaites, les câbles utilisent un **Handshake Électrique** crypté. Le câble interroge la puce de gestion de la batterie pour vérifier son état de santé et sa capacité réelle. Si le protocole ne valide pas l'authenticité de la batterie ou si une surchauffe est détectée, le câble coupe physiquement le courant, protégeant vos appareils contre les chargeurs défectueux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Orbital Edge Computing' in 2026 satellite networks?",
+    "output": "In 2026, satellites are no longer just mirrors; they are flying data centers. **Orbital Edge Computing** means the satellite processes your data (like AI-image analysis or weather modeling) *in space* before sending the results back down. This saves bandwidth and reduces latency, as the 'answer' comes directly from the sky rather than waiting for raw data to travel to Earth and back.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التبديل التلقائي للمحيط' (Ambient Switching) في سماعات 2026؟",
+    "output": "عبر تقنية **Ambient Switching**، تنتقل السماعة تلقائياً للجهاز الذي 'تركز' عليه بعينك أو تقترب منه في 2026. إذا كنت تشاهد التلفاز ثم نظرت لهاتفك، ينتقل الصوت فوراً للهاتف. يتم ذلك عبر تحليل 'مجال القرب' والبيانات القادمة من نظارات الواقع المعزز، مما يجعل تجربة الصوت متصلة ببيئتك المادية بالكامل دون الحاجة لضغط أي أزرار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Réseau de Confiance Zéro' (ZTNA) 2.0 pour les entreprises en 2026 ?",
+    "output": "Le **ZTNA 2.0** de 2026 part du principe que même l'intérieur de votre réseau est dangereux. Chaque micro-transaction de données nécessite une 'Micro-Validation' cryptographique. Le système vérifie non seulement votre identité, mais aussi l'état de santé de votre appareil et votre comportement habituel. Si vous essayez d'ouvrir 100 fichiers d'un coup, le réseau se 'verrouille' autour de vous instantanément pour empêcher une fuite.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A network engineer wants to influence inbound traffic from the internet using BGP. What is 'AS Path Prepending' and how does it work?",
+    "output": "AS Path Prepending is a technique where an administrator artificially lengthens the AS_PATH attribute of their own prefix when advertising it to specific neighbors. Since BGP prefers the shortest AS_PATH, external routers will see the prepended path as less desirable and choose an alternative entry point into the network, effectively allowing the engineer to control inbound traffic flow.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez l'utilité du protocole 'VRRP' (Virtual Router Redundancy Protocol).",
+    "output": "VRRP est un protocole de redondance qui permet à plusieurs routeurs physiques de partager une adresse IP virtuelle servant de passerelle par défaut. Un routeur est élu 'Maître' et répond aux requêtes ARP. Si le Maître tombe en panne, un routeur de secours prend le relais en moins d'une seconde, assurant une haute disponibilité sans aucune reconfiguration des clients sur le réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'Salt' في تشفير كلمات المرور ولماذا لا يكفي الـ 'Hash' وحده؟",
+    "output": "الـ Salt هو قيمة عشوائية تُضاف إلى كلمة المرور قبل تحويلها إلى Hash. الـ Hash وحده غير كافٍ لأن المهاجمين يستخدمون 'Rainbow Tables' (جداول مُعدة مسبقاً) لفك التشفير. الـ Salt يضمن أن نفس كلمة المرور لمستخدمين مختلفين ستنتج قيم Hash مختلفة تماماً، مما يجعل الهجمات المعتمدة على الجداول المعدة مسبقاً مستحيلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the difference between 'In-band' and 'Out-of-band' (OOB) management?",
+    "output": "In-band management uses the same network infrastructure and bandwidth as production traffic (e.g., SSH to a switch's VLAN IP). Out-of-band management uses a dedicated, separate physical network (like a console port or a dedicated 'MGMT' port) to access devices. OOB is critical because it allows administrators to access and fix a device even if the production network is down or suffering from a broadcast storm.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la fonction d'un 'Inode' dans un système de fichiers Linux ?",
+    "output": "Un Inode est une structure de données qui stocke les métadonnées d'un fichier (taille, permissions, propriétaire, horodatages) et les pointeurs vers les blocs de données sur le disque. Le nom du fichier lui-même n'est pas stocké dans l'inode, mais dans un répertoire. Si un système manque d'inodes, il ne pourra plus créer de nouveaux fichiers, même s'il reste de l'espace disque physique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'VLAN Trunking' والفرق بينه وبين 'Access Port'.",
+    "output": "منفذ الوصول (Access Port) يحمل حركة مرور لـ VLAN واحد فقط ويستخدم عادة لربط أجهزة المستخدمين. أما منفذ الـ Trunk، فيمكنه حمل حركة مرور لعدة VLANs في نفس الوقت عبر كابل واحد، ويستخدم لربط المحولات (Switches) ببعضها. يستخدم الـ Trunk معيار 802.1Q لإضافة 'Tag' لكل حزمة لتمييز الـ VLAN الذي تنتمي إليه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'Zero Trust Network Access' (ZTNA) and how it differs from a traditional VPN.",
+    "output": "A traditional VPN grants a user full access to a network segment once they are authenticated ('connect then verify'). ZTNA operates on the principle of 'verify then connect'. It provides access only to specific applications based on identity, device health, and context, rather than the entire network. Access is continuously re-evaluated, significantly reducing the risk of lateral movement by attackers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'Poison Reverse' dans les protocoles de routage.",
+    "output": "Le Poison Reverse est une extension du Split Horizon utilisée pour prévenir les boucles de routage. Lorsqu'un routeur informe ses voisins qu'un réseau est inaccessible, il annonce une métrique infinie (ex: 16 pour RIP) pour cette route. Cela force les voisins à ignorer immédiatement le chemin défaillant plutôt que d'attendre l'expiration des minuteurs, accélérant ainsi la convergence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Gateway' ولماذا يحتاجه الحاسوب للاتصال بالإنترنت؟",
+    "output": "البوابة الافتراضية هي عنوان الراوتر المرتبط بالشبكة المحلية. عندما يريد الحاسوب إرسال بيانات لعنوان خارج شبكته (مثل موقع ويب)، فإنه يرسلها للبوابة الافتراضية لأنها الجهاز الوحيد الذي يعرف كيف يوجه البيانات عبر الشبكات الأخرى وصولاً للإنترنت. بدونها، لا يمكن للجهاز التواصل إلا مع الأجهزة الموجودة معه في نفس الشبكة المحلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "An administrator sees 'Input Errors' on a fiber optic interface. What are the most likely causes?",
+    "output": "Input errors on fiber interfaces are typically caused by physical layer issues: dirty fiber connectors (the most common), a damaged or overly bent fiber patch cable, a failing SFP/SFP+ transceiver, or a mismatch in fiber types (e.g., plugging a single-mode cable into a multi-mode transceiver). Cleaning the connectors with specialized tools is always the first troubleshooting step.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une 'Attaque par Dictionnaire' et comment la prévenir ?",
+    "output": "C'est une méthode de cassage de mot de passe qui consiste à essayer systématiquement des milliers de mots courants, noms et mots de passe fréquents issus d'une liste (le dictionnaire). Pour la prévenir, il faut imposer des mots de passe complexes, implémenter un verrouillage de compte après plusieurs échecs, et utiliser l'authentification à deux facteurs (2FA).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح وظيفة بروتوكول الـ 'DHCP Snooping' في حماية الشبكة.",
+    "output": "هي ميزة أمان في المحولات (Switches) تمنع وجود خوادم DHCP غير مصرح بها (Rogue DHCP). يقوم المحول بتصنيف المنافذ إلى 'موثوقة' (متصلة بالخادم الحقيقي) و'غير موثوقة'. إذا حاول أي جهاز على منفذ غير موثوق إرسال رسائل عرض DHCP (Offer)، يقوم المحول بإسقاطها فوراً، مما يمنع المهاجمين من توزيع عناوين IP خاطئة وسرقة البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Anycast' routing and how is it used in DNS services?",
+    "output": "Anycast allows multiple physical servers to share the same IP address. In DNS, major providers (like Cloudflare or Google) use Anycast to broadcast their IP from hundreds of locations globally. When a user sends a query, BGP routing automatically sends it to the server that is topologically closest. This reduces latency and provides inherent DDoS protection by localizing attack traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez la différence entre une sauvegarde 'Incrémentielle' et 'Différentielle'.",
+    "output": "Une sauvegarde incrémentielle copie uniquement les fichiers modifiés depuis la toute dernière sauvegarde (quelle qu'elle soit). Une sauvegarde différentielle copie tous les fichiers modifiés depuis la dernière sauvegarde *complète*. L'incrémentielle est plus rapide à effectuer mais plus longue à restaurer, tandis que la différentielle est plus lente à sauvegarder mais simplifie la restauration.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو دور الـ 'Hypervisor' في الأنظمة الافتراضية؟",
+    "output": "الـ Hypervisor هو طبقة برمجية تسمح لعدة أنظمة تشغيل بالعمل على جهاز مادي واحد في نفس الوقت. يقوم بتقسيم موارد الجهاز (المعالج، الذاكرة، التخزين) وتوزيعها على الأجهزة الافتراضية، مع ضمان عزل كل نظام عن الآخر. يوجد نوعان: النوع 1 يعمل مباشرة على الأجهزة، والنوع 2 يعمل فوق نظام تشغيل موجود.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe 'Port Security' on a Cisco switch and the 'Sticky' MAC address feature.",
+    "output": "Port Security limits the number of MAC addresses allowed on a port to prevent CAM table attacks. The 'Sticky' feature allows the switch to dynamically learn the MAC address of the currently connected device and save it permanently to the running configuration. This way, if the device is unplugged and a different device is connected, the port will automatically shut down or restrict traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Spanning Tree Protocol' (STP) et quel problème résout-il ?",
+    "output": "STP (802.1D) est un protocole de couche 2 qui empêche la formation de boucles réseau dans les topologies disposant de liens redondants. Sans STP, les trames de broadcast tourneraient indéfiniment, créant une 'tempête de broadcast' qui saturerait le réseau. STP bloque logiquement certains chemins pour garantir qu'il n'existe qu'une seule route active entre deux points.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح الفرق بين الـ 'Public IP' والـ 'Private IP'.",
+    "output": "العنوان الخاص (Private IP) يُستخدم داخل الشبكات المحلية (مثل منزلك أو شركتك) ولا يمكن الوصول إليه مباشرة من الإنترنت. أما العنوان العام (Public IP)، فهو عنوان فريد عالمياً يُمنح لك من مزود الخدمة (ISP) ويُستخدم للتعريف بشبكتك على الإنترنت. يتم الربط بينهما عادة باستخدام تقنية الـ NAT.",
+    "lang": "ar"
+  }
+]

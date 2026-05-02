@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الألعاب' (Gaming Pack) لتقليل البينغ.",
+    "output": "يمكنك تفعيلها عبر تطبيقنا؛ هذه الباقة تقوم بتحسين 'المسارات' (Routing) مباشرة نحو خوادم الألعاب الكبرى مثل Valve و Riot لضمان أقل تأخير ممكن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use a 'Wifi Extender' with my Fiber modem?",
+    "output": "Yes, but extenders cut bandwidth by half. For Fiber, we strongly recommend a 'Mesh System' or 'Powerline Adapters' to maintain high speeds throughout your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser ma connexion pour faire du 'Cloud Gaming' (comme Xbox Cloud) ?",
+    "output": "Oui, mais cela nécessite une latence stable (Ping < 30ms). Nous recommandons vivement d'utiliser un câble Ethernet et une connexion Fibre pour cette activité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا أستطيع إرسال رسائل نصية (SMS) رغم وجود رصيد؟",
+    "output": "تأكد من رقم 'مركز الرسائل' (SMS Center) في إعدادات الرسائل بهاتفك. الرقم الصحيح لشبكتنا هو +213XXXXXXXXX. إذا كان خطأً، لن يتم إرسال أي رسالة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I block a specific IP address from accessing my router's admin page?",
+    "output": "Under Security > Local Management, you can define an 'Access Control List' (ACL) to only allow specific IP addresses (like your own laptop) to open the admin settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est en cours de maintenance ?",
+    "output": "En cas de maintenance prévue, nous envoyons un SMS 24h à l'avance. Vous pouvez aussi consulter la carte des pannes en temps réel sur notre site web officiel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'قفل التطبيق' الخاص بالشركة ببصمة الإصبع.",
+    "output": "من إعدادات التطبيق > الأمان، فعل خيار 'البصمة' (Biometric Lock). سيطلب منك التطبيق بصمتك في كل مرة تفتحه لحماية بياناتك الشخصية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I connect my smart fridge to the 5GHz Wi-Fi band?",
+    "output": "Most smart appliances only support 2.4GHz because they don't need high speeds and 2.4GHz has better range. Check your fridge manual; it likely won't see the 5GHz network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer le nom de mon Wi-Fi par un emoji ?",
+    "output": "Techniquement oui, mais certains anciens appareils ne pourront pas reconnaître le nom et ne pourront pas se connecter. Il est préférable d'utiliser des lettres et des chiffres.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر لمبة 'WLAN' مطفأة في المودم؟",
+    "output": "هذا يعني أن خاصية الواي فاي معطلة. اضغط على زر 'WLAN' خلف المودم لمدة 3 ثوانٍ لتفعيله مرة أخرى، وستظهر الشبكة في هاتفك فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I update the 'Firmware' of my 4G Router?",
+    "output": "Go to System Tools > Update. Most routers can check for updates online automatically. Do not turn off the power while the progress bar is moving, or you might brick the device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon forfait est 'illimité' ou s'il y a un seuil (FUP) ?",
+    "output": "Nos forfaits 'Illimités' ont un seuil d'usage équitable (FUP). Après avoir consommé par exemple 500 Go, la vitesse est réduite à 1 Mbps jusqu'à la fin du mois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'تحويل المكالمات' إلى رقم آخر.",
+    "output": "طلب الكود *21*الرقم# سيقوم بتحويل كل المكالمات الواردة للرقم الذي اخترته. للإلغاء، اطلب الكود #21#.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Dynamic DNS' (DDNS) with No-IP on your network?",
+    "output": "Yes. In the router's DDNS settings, select 'No-IP' as the service provider, enter your hostname and login details. This keeps your domain pointed to your home IP even when it changes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM a été 'clonée' ?",
+    "output": "Si vous perdez soudainement le signal et que quelqu'un d'autre reçoit vos appels/SMS, contactez-nous immédiatement pour bloquer la ligne. Le clonage physique est quasi impossible sur les puces USIM modernes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل الإنترنت في 'وضع التوفير الأقصى' للبطارية؟",
+    "output": "وضع التوفير الأقصى يقوم بإيقاف 'بيانات الخلفية' ويفصل الواي فاي لتوفير الطاقة. يجب عليك استثناء تطبيقات التواصل من وضع التوفير لكي تبقى متصلة بالإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check my 'Data Usage History' for the past 6 months?",
+    "output": "You can view your monthly consumption graphs in the 'My Account' section of our web portal. For older data, you would need to request a detailed PDF archive from support.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'VPN' pour accéder à Netflix US sur ma TV ?",
+    "output": "Nous ne bloquons pas les VPN, mais Netflix peut détecter et bloquer les adresses IP des serveurs VPN connus. Cela dépend de votre fournisseur VPN, pas de notre connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'المكالمات عبر الإنترنت' في تطبيق الواتساب.",
+    "output": "المكالمات مفعلة تلقائياً في واتساب. تأكد فقط من منح التطبيق صلاحية الوصول للميكروفون والكاميرا في إعدادات خصوصية هاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I request a 'Statutory Credit' if my internet was down for 5 days?",
+    "output": "Yes. If the outage was on our side and exceeded 48 hours, you are entitled to a pro-rated credit. Please file a formal claim via the app once the service is restored.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne fixe est compatible avec le service Fax ?",
+    "output": "Toutes nos lignes classiques et Fibre sont compatibles. Pour la Fibre, branchez simplement votre Fax sur le port 'TEL 1' de votre modem. Aucune configuration spéciale n'est requise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر سرعة الـ 4G ضعيفة جداً داخل الغرف الأرضية (القبـو)؟",
+    "output": "إشارات الراديو تجد صعوبة في اختراق الخرسانة والتربة. ننصح باستخدام 'مقوي إشارة' (Signal Booster) أو وضع المودم قرب نافذة في الطابق العلوي وتوصيل القبو بكابل Ethernet.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'IGMP Snooping' for better IPTV performance?",
+    "output": "Go to Advanced > LAN settings. Enabling IGMP Snooping ensures that IPTV traffic is only sent to the TV box and doesn't flood your entire Wi-Fi network with unnecessary data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer le propriétaire d'une ligne après un décès ?",
+    "output": "Oui. Un membre de la famille doit se présenter avec le certificat de décès, la 'Frédha' (acte de succession) et sa pièce d'identité pour transférer le contrat à son nom.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'رصيد الطوارئ' (سلفني) عندما ينتهي رصيدي.",
+    "output": "اطلب الكود *150# وسنقوم بإقراضك مبلغاً بسيطاً أو باقة إنترنت صالحة لـ 24 ساعة. سيتم خصم القيمة تلقائياً من أول عملية شحن تقوم بها لاحقاً.",
+    "ar": "ar"
+  },
+  {
+    "instruction": "Can I use 'Cloudflare DNS' (1.1.1.1) to bypass local website blocks?",
+    "output": "Cloudflare DNS can help with speed and privacy, but it won't bypass blocks implemented at the IP level by the national gateway. You would need a VPN for full access.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est en fin de vie (Obsolescence) ?",
+    "output": "Si votre modem redémarre tout seul sans raison, s'il chauffe excessivement ou s'il ne supporte que les normes Wi-Fi obsolètes (comme 802.11g), il est temps de demander un remplacement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا تعمل خدمة 'البريد الصوتي' في هاتفي؟",
+    "output": "تحتاج لتفعيلها أولاً بطلب الكود *123#. بعد التفعيل، سيتلقى المتصلون خيار ترك رسالة صوتية عندما يكون خطك مشغولاً أو مغلقاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I disable 'WPS' for security reasons?",
+    "output": "Login to the router, find the 'WPS' tab under 'Wireless', and set it to 'Disable'. This prevents hackers from using PIN brute-force attacks to join your Wi-Fi.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Splitter' pour brancher deux modems sur la même ligne ?",
+    "output": "Non. Une ligne physique ne peut supporter qu'une seule session de modem active à la fois. Utiliser deux modems créera des conflits de signal et aucun des deux ne fonctionnera.",
+    "lang": "fr"
+  }
+]

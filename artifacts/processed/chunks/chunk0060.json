@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'NVMe-over-Fabrics' (NVMe-oF) and how does it modernize the data center compared to iSCSI?",
+    "output": "NVMe-oF extends the high-speed, low-latency benefits of NVMe storage across a network (Ethernet, Fibre Channel, or InfiniBand). Unlike iSCSI, which uses the old SCSI command set designed for spinning disks, NVMe-oF uses a streamlined protocol with 64,000 parallel queues. This allows remote storage to perform nearly as fast as locally attached SSDs, making it essential for AI and real-time big data analytics.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'Micro-segmentation' et son rôle dans la prévention des mouvements latéraux d'un attaquant.",
+    "output": "La micro-segmentation consiste à diviser le réseau en zones de sécurité très fines, parfois jusqu'au niveau d'une seule machine virtuelle ou d'un conteneur. Contrairement aux pare-feux périmétriques, elle applique des règles de filtrage entre les serveurs d'un même VLAN (trafic Est-Ouest). Si un serveur est compromis, l'attaquant est bloqué par des politiques de sécurité strictes l'empêchant de rebondir vers d'autres cibles internes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'QUIC Protocol' ولماذا بدأت جوجل باستخدامه بدلاً من TCP في متصفحاتها؟",
+    "output": "بروتوكول QUIC هو بروتوكول نقل جديد يعمل فوق UDP. صممته جوجل لتقليل زمن الاستجابة؛ فهو يدمج عملية المصافحة (Handshake) الخاصة بالاتصال والتشفير في خطوة واحدة، ويحل مشكلة 'انسداد رأس الطابور' (Head-of-Line Blocking) التي يعاني منها TCP. هذا يعني أنه إذا فُقدت حزمة واحدة، فلن تتوقف باقي البيانات عن التدفق، مما يسرع تحميل المواقع بشكل ملحوظ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe 'BGP Route Reflection Clusters' and why the 'Cluster-ID' is vital for loop prevention.",
+    "output": "In large networks, multiple Route Reflectors (RRs) are used for redundancy within a cluster. The Cluster-ID is a unique identifier shared by these RRs. When an RR reflects a route, it adds its Cluster-ID to the 'CLUSTER_LIST' attribute. If an RR receives a route containing its own Cluster-ID, it knows the route has already been processed within its cluster and discards it to prevent a routing loop.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Kernel Bypass' et dans quels secteurs est-il crucial ?",
+    "output": "Le Kernel Bypass permet aux applications d'accéder directement au matériel réseau (NIC) sans passer par la pile réseau du noyau Linux. Cela élimine les interruptions et les copies de mémoire coûteuses en CPU. C'est crucial dans le 'High-Frequency Trading' (HFT) et les télécoms (5G/NFV) où chaque microseconde de latence économisée se traduit par un avantage financier ou technique majeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح وظيفة تقنية الـ 'Anycast RP' في شبكات البث المتعدد (Multicast).",
+    "output": "تسمح تقنية Anycast RP بوجود أكثر من 'نقطة التقاء' (Rendezvous Point) تحمل نفس عنوان IP في شبكة PIM. يتصل كل راوتر بأقرب RP جغرافياً له؛ وفي حال تعطل أحدها، يتم توجيه المستخدمين تلقائياً إلى الـ RP التالي عبر بروتوكولات التوجيه العادية. تضمن هذه التقنية توفراً عالياً وتوزيعاً أفضل للأحمال في خدمات البث المباشر الكبيرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'Ziti' (OpenZiti) and how it implements 'App-Embedded Networking'.",
+    "output": "OpenZiti is an open-source zero-trust networking platform. 'App-Embedded Networking' means that instead of using VPNs or hardware gateways, the networking and security logic is compiled directly into the application code via an SDK. This creates a secure, encrypted 'overlay' where the application can only talk to its intended backend, making the network completely invisible to external attackers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez la différence entre 'Horizontal Autoscaling' et 'Vertical Autoscaling' dans le Cloud.",
+    "output": "Le Horizontal Autoscaling (Scaling Out) consiste à ajouter de nouvelles instances (serveurs) pour répartir la charge. Le Vertical Autoscaling (Scaling Up) consiste à augmenter les ressources (CPU, RAM) d'une instance existante. Le horizontal est généralement préféré pour sa haute disponibilité, tandis que le vertical est utilisé pour les applications qui ne peuvent pas être facilement distribuées sur plusieurs serveurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي هجمة الـ 'ARP Poisoning' وكيف يمكن لتقنية 'Dynamic ARP Inspection' (DAI) منعها؟",
+    "output": "هجمة تسمم الـ ARP تحدث عندما يرسل المهاجم رسائل ARP مزيفة لربط عنوان الـ MAC الخاص به بعنوان IP البوابة الافتراضية، مما يسمح له باعتراض البيانات. تقنية DAI في المحولات (Switches) تقوم بفحص كل رسالة ARP ومقارنتها بقاعدة بيانات موثوقة (DHCP Snooping)؛ فإذا وجدت تعارضاً بين الـ IP والـ MAC، تقوم بإسقاط الحزمة فوراً وحماية الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'BGP Peer Steering' and how is it used in Traffic Engineering?",
+    "output": "BGP Peer Steering is a technique (often using Segment Routing) to force specific traffic flows to exit the network through a particular BGP peer, regardless of what the standard BGP best-path algorithm suggests. This allows ISPs to optimize costs by steering bulk traffic toward cheaper peering links or ensuring low-latency traffic takes the highest-quality path.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Congestion Window' (CWND) dans le protocole TCP ?",
+    "output": "Le CWND est une variable maintenue par l'émetteur TCP qui limite la quantité de données pouvant être envoyées avant de recevoir un accusé de réception. Contrairement à la fenêtre de réception (définie par le destinataire), le CWND est géré par l'algorithme d'évitement de congestion pour s'assurer que l'émetteur ne surcharge pas le réseau entre les deux points.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'Object Storage' ولماذا يعتبر أفضل من 'Block Storage' لتخزين الصور والفيديوهات؟",
+    "output": "تخزين الكائنات (Object Storage) يحفظ البيانات مع 'بيانات وصفية' (Metadata) غنية ومعرف فريد في مساحة مسطحة بدون مجلدات معقدة. هو أفضل للبيانات الضخمة لأنه غير محدود التوسع، وأرخص ثمناً، ويسمح بالوصول للبيانات عبر بروتوكول HTTP (API)، مما يجعله مثالياً لتطبيقات الويب التي تتعامل مع ملايين الصور والفيديوهات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe 'BGP Flowspec' (RFC 5575) and its role in automated DDoS mitigation.",
+    "output": "BGP Flowspec allows a router to distribute firewall-like rules (filtering based on port, protocol, or packet length) via BGP. In a DDoS attack, a central controller can send a Flowspec update to all edge routers to drop or rate-limit only the specific attack traffic. This is much more precise than 'Blackhole' routing, as it keeps legitimate traffic flowing to the victim.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'Serverless Computing' et son modèle de facturation.",
+    "output": "Le Serverless (ex: AWS Lambda) est un modèle où le fournisseur cloud gère entièrement l'infrastructure. Le développeur déploie uniquement son code (fonctions). La facturation est dite 'Pay-as-you-go' : on ne paie que pour le temps d'exécution exact et le nombre de requêtes. Si le code ne tourne pas, on ne paie rien, contrairement à une machine virtuelle classique facturée à l'heure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'VLAN Hopping' وكيف يمكن للمخترق استغلال الـ 'Native VLAN' لتنفيذه؟",
+    "output": "هو هجوم يسمح للمخترق بإرسال حزم من VLAN إلى VLAN آخر لا يملك صلاحية الوصول إليه. يتم ذلك عبر استغلال الـ Native VLAN من خلال 'التغليف المزدوج' (Double Tagging)؛ حيث يضيف المخترق وسمين (Tags) للحزمة، يقوم المحول الأول بإزالة الوسم الأول وتمرير الحزمة للـ Trunk، ليقوم المحول الثاني بقراءة الوسم الثاني وتوجيهها للـ VLAN المستهدف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'TCP Fast Open' (TFO) and how does it optimize the 3-way handshake?",
+    "output": "TFO allows data to be exchanged during the initial SYN packet of the 3-way handshake, rather than waiting for the handshake to complete. It uses a TFO cookie stored from a previous session to verify the client. This saves one full Round-Trip Time (RTT), making web page loading significantly faster, especially on mobile networks with high latency.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Shadow IT' et pourquoi représente-t-il un risque pour la sécurité ?",
+    "output": "Le Shadow IT désigne l'utilisation de services, logiciels ou matériels au sein d'une entreprise sans l'approbation du département informatique (ex: utiliser Dropbox au lieu du drive interne). Le risque est que ces outils ne respectent pas les politiques de sécurité ou de conformité (RGPD), créant des failles potentielles de fuite de données hors du contrôle de l'entreprise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح الفرق بين الـ 'Stateful Firewall' والـ 'Stateless Firewall'.",
+    "output": "الجدار الناري 'عديم الحالة' (Stateless) يفحص كل حزمة بشكل مستقل بناءً على القواعد فقط. أما 'ذو الحالة' (Stateful) فيراقب الجلسة كاملة؛ فهو يتذكر أنك طلبت موقعاً معيناً، وبالتالي يسمح للرد القادم من الموقع بالدخول تلقائياً دون الحاجة لقاعدة خاصة، مما يجعله أكثر ذكاءً وأماناً ضد الهجمات المعقدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'Egress Filtering' and why it's a vital part of a Data Loss Prevention (DLP) strategy.",
+    "output": "Egress Filtering is the practice of monitoring and restricting traffic leaving a network. It is vital for DLP because it blocks unauthorized attempts by compromised internal systems to communicate with Command & Control (C2) servers or upload stolen data to external repositories. By only allowing specific protocols and destinations, you limit the damage an attacker can do once inside.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le rôle du protocole 'SNMP' (Simple Network Management Protocol) dans la supervision.",
+    "output": "SNMP permet aux administrateurs de surveiller l'état des équipements réseau (routeurs, switches, serveurs). Il utilise des 'Agents' sur les appareils qui collectent des données (utilisation CPU, trafic des ports) et les envoient à une station de gestion centrale (NMS). Il permet aussi d'envoyer des 'Traps' (alertes automatiques) en cas de panne ou d'événement critique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A company's network team notices high latency and packet loss between two branch offices connected via a site-to-site IPsec VPN. How would you systematically troubleshoot this issue?",
+    "output": "Begin with a layered approach:\n\n1. **Physical/ISP layer**: Use `ping` and `traceroute` from both ends to identify where latency is introduced. Check interface error counters (`show interfaces`) for CRC errors, input/output drops, or resets indicating a physical or ISP problem.\n\n2. **IPsec tunnel health**: Run `show crypto ipsec sa` and `show crypto isakmp sa` on both VPN peers. Verify that Phase 1 (IKE) and Phase 2 (IPsec) SAs are established (state should be QM_IDLE for IKEv1, or ESTABLISHED for IKEv2). Look for packet encapsulation/decapsulation counters incrementing evenly.\n\n3. **MTU/MSS issues**: VPN encapsulation adds overhead (ESP header ~50 bytes). If the physical MTU is 1500, the effective payload is reduced. Enable `ip tcp adjust-mss 1360` on the tunnel interface and test with large pings (`ping -s 1400 -M do`) to identify fragmentation.\n\n4. **Routing**: Confirm that traffic destined for the remote subnet is routed into the tunnel (`show ip route`, `show crypto map`). Asymmetric routing can cause sessions to drop.\n\n5. **QoS and bandwidth**: If the ISP link is congested, use `show interfaces` to check output queue drops. Implement DSCP marking and a queuing policy to prioritize business-critical traffic.\n\n6. **Logs and debugs**: Use `debug crypto isakmp` and `debug crypto ipsec` (carefully in production) or check syslog for IKE renegotiation errors that could explain intermittent packet loss during rekey events.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le fonctionnement du protocole OSPF et comment il calcule le meilleur chemin dans un réseau.",
+    "output": "OSPF (Open Shortest Path First) est un protocole de routage à état de lien (Link-State) défini dans la RFC 2328. Voici son fonctionnement détaillé :\n\n**1. Découverte des voisins :** OSPF envoie des paquets Hello multicast (224.0.0.5) sur chaque interface activée. Deux routeurs deviennent voisins s'ils partagent le même Area ID, les mêmes timers Hello/Dead, le même type d'authentification et le même réseau.\n\n**2. Élection DR/BDR :** Sur les réseaux multi-accès (Ethernet), OSPF élit un Routeur Désigné (DR) et un Routeur Désigné de Secours (BDR) pour réduire le nombre d'adjacences. L'élection se base sur la priorité OSPF (0-255), puis sur le Router-ID le plus élevé.\n\n**3. Échange de LSA :** Chaque routeur génère des Link-State Advertisements (LSA) décrivant ses interfaces et ses liens. Ces LSA sont inondés dans toute la zone (Area) et stockés dans la Link-State Database (LSDB). Chaque routeur d'une même zone possède une LSDB identique.\n\n**4. Calcul SPF :** L'algorithme de Dijkstra (Shortest Path First) est appliqué sur la LSDB. Chaque routeur se place à la racine d'un arbre et calcule le chemin de coût minimal vers chaque destination. Le coût OSPF = 10^8 / bande passante de l'interface (en bps). Une interface FastEthernet (100 Mb/s) a un coût de 1, Gigabit Ethernet a aussi 1 par défaut (d'où l'intérêt d'ajuster `auto-cost reference-bandwidth`).\n\n**5. Mise à jour de la table de routage :** Les routes calculées sont installées dans la table de routage avec la mention `O` (intra-zone) ou `O IA` (inter-zone). OSPF supporte l'égalisation de charge sur des chemins de coût égal (ECMP).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو بروتوكول STP (Spanning Tree Protocol)، وكيف يمنع حلقات الشبكة في بيئة المحولات (Switches)؟",
+    "output": "بروتوكول STP (IEEE 802.1D) هو بروتوكول طبقة الوصلة (Layer 2) مصمم لمنع حلقات التبديل (Switching Loops) في الشبكات التي تحتوي على مسارات احتياطية متعددة.\n\n**المشكلة التي يحلها STP:**\nعند وجود مسارات متعددة بين المحولات، يمكن أن تنشأ حلقات تتسبب في: عاصفة البث (Broadcast Storm)، وعدم استقرار جدول MAC، وانقطاع الشبكة.\n\n**آلية عمل STP:**\n\n1. **انتخاب جسر الجذر (Root Bridge):** يتم انتخاب محول واحد كجذر للشجرة بناءً على أقل قيمة لمعرّف الجسر (Bridge ID = Priority + MAC Address). الأولوية الافتراضية هي 32768.\n\n2. **حساب المسارات:** يحسب كل محول تكلفة المسار (Path Cost) نحو الجذر. التكلفة تعتمد على سرعة المنفذ: Fast Ethernet = 19، Gigabit Ethernet = 4.\n\n3. **تحديد حالة المنافذ:**\n   - **Root Port:** المنفذ الأقرب للجذر على كل محول غير جذري.\n   - **Designated Port:** أفضل منفذ على كل قطعة شبكة.\n   - **Blocked Port:** المنافذ المتبقية تُحجب لقطع الحلقة.\n\n4. **حالات المنفذ:** يمر المنفذ بالحالات: Blocking → Listening → Learning → Forwarding (تستغرق نحو 30-50 ثانية في STP الكلاسيكي).\n\n**الإصدارات المحسّنة:**\n- **RSTP (802.1w):** تقارب أسرع (أقل من ثانية) باستخدام مفاوضة Edge/Non-Edge.\n- **MSTP (802.1s):** يدعم شجرات متعددة لمجموعات VLAN مختلفة.\n\n**أوامر التحقق:** `show spanning-tree` و `show spanning-tree vlan X detail`.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the difference between symmetric and asymmetric encryption, and when should each be used in network security?",
+    "output": "**Symmetric Encryption** uses the same key for both encryption and decryption. Examples include AES-128/256, 3DES, and ChaCha20.\n\n- **Advantages:** Extremely fast; suitable for bulk data encryption. AES-256-GCM, for instance, can encrypt gigabytes per second on modern hardware with AES-NI instructions.\n- **Disadvantages:** Key distribution problem — both parties must securely share the secret key before communication, which is impractical over untrusted networks.\n- **Use cases:** Encrypting files at rest (BitLocker, FileVault), VPN data channel encryption (IPsec ESP), TLS session data after handshake.\n\n**Asymmetric Encryption** uses a mathematically linked key pair: a public key (shareable) for encryption and a private key (secret) for decryption. Examples: RSA-2048/4096, ECDSA (Elliptic Curve), Diffie-Hellman.\n\n- **Advantages:** Solves the key distribution problem. Anyone can encrypt with the public key; only the private key holder can decrypt.\n- **Disadvantages:** Computationally expensive — RSA operations are ~1000x slower than AES, making it impractical for bulk data.\n- **Use cases:** TLS handshake (key exchange), digital signatures (code signing, certificate authentication), SSH public key authentication.\n\n**Hybrid Approach (real-world standard):** TLS 1.3 combines both: asymmetric cryptography (ECDH) is used during the handshake to securely negotiate a temporary session key (perfect forward secrecy), and then symmetric AES-256-GCM encrypts the actual data stream — giving both security and performance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment fonctionne le protocole DHCP et quelles sont les étapes du processus DORA ?",
+    "output": "DHCP (Dynamic Host Configuration Protocol, RFC 2131) permet l'attribution automatique d'adresses IP et de paramètres réseau aux hôtes. Son processus central est le DORA :\n\n**D — Discover (Découverte) :**\nLe client, sans adresse IP, envoie un broadcast UDP `DHCPDISCOVER` (source 0.0.0.0, destination 255.255.255.255, port destination 67). Ce message contient le MAC du client et un identifiant de transaction.\n\n**O — Offer (Offre) :**\nLe(s) serveur(s) DHCP répondent avec un `DHCPOFFER` contenant : une adresse IP proposée, le masque de sous-réseau, la passerelle par défaut, les serveurs DNS, et la durée du bail (lease time).\n\n**R — Request (Demande) :**\nLe client sélectionne la première offre reçue et envoie un broadcast `DHCPREQUEST` (broadcast pour informer tous les serveurs) indiquant l'adresse IP choisie et l'identifiant du serveur sélectionné. Les autres serveurs retirent leur offre.\n\n**A — Acknowledge (Acquittement) :**\nLe serveur confirme avec un `DHCPACK` contenant les paramètres définitifs. Le client configure son interface avec ces paramètres.\n\n**Renouvellement du bail :** À 50% de la durée du bail, le client tente de renouveler directement avec son serveur DHCP (unicast DHCPREQUEST). Si échec, à 87.5%, il tente un broadcast.\n\n**Options importantes :**\n- Option 3 : Passerelle par défaut\n- Option 6 : Serveurs DNS\n- Option 15 : Nom de domaine\n- Option 43 : Infos spécifiques au vendeur\n- Option 82 : DHCP Relay Agent Information (sécurité)\n\n**DHCP Snooping** est une fonctionnalité de sécurité sur les commutateurs qui filtre les réponses DHCP non autorisées en ne faisant confiance qu'aux ports désignés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "اشرح مفهوم الـ VLAN وكيف يتم تطبيقه على المحولات (Switches)، مع ذكر الفرق بين المنافذ Access وTrunk.",
+    "output": "الـ VLAN (Virtual Local Area Network) هو تقنية تُقسّم شبكة فيزيائية واحدة إلى شبكات منطقية معزولة متعددة عند طبقة الوصلة (Layer 2).\n\n**فوائد الـ VLAN:**\n- العزل الأمني بين الأقسام (المالية، الموارد البشرية، الضيوف)\n- تقليل نطاق البث (Broadcast Domain)\n- تبسيط الإدارة والتغييرات\n- تحسين الأداء\n\n**المنفذ Access:**\nينتمي إلى VLAN واحد فقط. الإطارات المارة به لا تحمل أي وسم (Tag). يُستخدم لتوصيل الأجهزة النهائية (أجهزة كمبيوتر، طابعات).\n```\nSW(config)# interface fa0/1\nSW(config-if)# switchport mode access\nSW(config-if)# switchport access vlan 10\n```\n\n**المنفذ Trunk:**\nيحمل حركة مرور VLANs متعددة في وقت واحد. يستخدم بروتوكول **IEEE 802.1Q** لإضافة وسم (Tag) مؤلف من 4 بايت في رأس الإطار، يحتوي على رقم الـ VLAN (VID) من 1 إلى 4094. يُستخدم في الوصلات بين المحولات أو بين المحول والموجّه (Router-on-a-Stick).\n```\nSW(config)# interface fa0/24\nSW(config-if)# switchport mode trunk\nSW(config-if)# switchport trunk encapsulation dot1q\nSW(config-if)# switchport trunk allowed vlan 10,20,30\n```\n\n**الـ Native VLAN:** في الـ Trunk، الإطارات التي تمر دون وسم تُنسب إلى الـ Native VLAN (الافتراضي 1). يجب توحيده على طرفي الوصلة لتجنب مشاكل الاتصال وهجمات VLAN Hopping.\n\n**التحقق:** `show vlan brief` و `show interfaces trunk`.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A server administrator needs to implement a firewall policy using iptables on Linux to allow SSH, HTTP, HTTPS inbound while dropping all other inbound traffic. Provide the complete ruleset.",
+    "output": "Below is a production-safe iptables ruleset with explanations:\n\n```bash\n# Flush existing rules\niptables -F\niptables -X\niptables -Z\n\n# Set default policies: DROP everything inbound, ACCEPT outbound\niptables -P INPUT DROP\niptables -P FORWARD DROP\niptables -P OUTPUT ACCEPT\n\n# Allow loopback interface (essential for local processes)\niptables -A INPUT -i lo -j ACCEPT\n\n# Allow established and related connections (stateful inspection)\niptables -A INPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT\n\n# Allow ICMP (ping) - important for diagnostics\niptables -A INPUT -p icmp --icmp-type echo-request -j ACCEPT\n\n# Allow SSH (port 22) — consider rate-limiting to prevent brute force\niptables -A INPUT -p tcp --dport 22 -m conntrack --ctstate NEW -m limit --limit 3/min --limit-burst 5 -j ACCEPT\n\n# Allow HTTP (port 80)\niptables -A INPUT -p tcp --dport 80 -m conntrack --ctstate NEW -j ACCEPT\n\n# Allow HTTPS (port 443)\niptables -A INPUT -p tcp --dport 443 -m conntrack --ctstate NEW -j ACCEPT\n\n# Log dropped packets (optional but useful for auditing)\niptables -A INPUT -m limit --limit 5/min -j LOG --log-prefix 'iptables-dropped: ' --log-level 4\n\n# Persist rules across reboots\niptables-save > /etc/iptables/rules.v4\n```\n\n**Key concepts:**\n- `ESTABLISHED,RELATED`: Allows return traffic for outbound connections without opening all inbound ports.\n- `--limit` on SSH: Rate-limits new SSH connections to mitigate brute-force attacks.\n- The `-P INPUT DROP` default policy ensures anything not explicitly allowed is silently dropped.\n- For IPv6, mirror these rules with `ip6tables`.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le protocole BGP et quel est son rôle dans le routage sur Internet ?",
+    "output": "BGP (Border Gateway Protocol, RFC 4271) est le protocole de routage inter-domaines d'Internet. C'est le seul protocole de type **EGP (Exterior Gateway Protocol)** utilisé à l'échelle mondiale pour échanger des informations de routage entre **Systèmes Autonomes (AS)**.\n\n**Concept fondamental :**\nChaque organisation connectée à Internet (FAI, grande entreprise) possède un numéro d'AS unique (ASN) attribué par un RIR (ARIN, RIPE NCC, etc.). BGP permet à ces AS d'annoncer les préfixes IP qu'ils possèdent et d'apprendre les préfixes des autres.\n\n**Fonctionnement :**\n1. **Sessions TCP :** BGP s'établit via une session TCP sur le port 179 entre deux pairs (peers). Contrairement à OSPF/EIGRP, BGP n'utilise pas de multicast — les voisins sont configurés manuellement.\n2. **eBGP vs iBGP :** eBGP connecte des AS différents (TTL=1 par défaut). iBGP connecte des routeurs au sein du même AS pour propager les routes BGP internes.\n3. **Sélection du meilleur chemin :** BGP est un protocole à **vecteur de chemin (Path-Vector)**. Il sélectionne le meilleur chemin selon des attributs dans un ordre strict : Weight → Local Preference → AS_PATH le plus court → Origin → MED → eBGP > iBGP → IGP metric...\n4. **Attributs clés :**\n   - `AS_PATH` : Liste des AS traversés (évite les boucles).\n   - `NEXT_HOP` : Adresse IP du prochain saut.\n   - `LOCAL_PREF` : Préférence locale pour le trafic sortant.\n   - `MED` : Hint pour le trafic entrant.\n\n**BGP et sécurité :** RPKI (Resource Public Key Infrastructure) est une couche de sécurité moderne qui valide que les préfixes sont bien annoncés par leur propriétaire légitime, protégeant contre le BGP hijacking.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما الفرق بين TCP وUDP، وفي أي سياقات يُفضَّل استخدام كل منهما؟",
+    "output": "**بروتوكول TCP (Transmission Control Protocol):**\nبروتوكول موجّه بالاتصال (Connection-Oriented) يوفر:\n- **الموثوقية:** إعادة إرسال الحزم المفقودة\n- **الترتيب:** تسليم البيانات بالتسلسل الصحيح عبر أرقام التسلسل (Sequence Numbers)\n- **التحكم في التدفق (Flow Control):** نافذة الاستقبال (Receive Window) تمنع إغراق المستقبل\n- **التحكم في الازدحام (Congestion Control):** خوارزميات مثل CUBIC وBBR\n- **إنشاء الاتصال:** مصافحة ثلاثية (Three-Way Handshake): SYN → SYN-ACK → ACK\n\n**بروتوكول UDP (User Datagram Protocol):**\nبروتوكول بدون اتصال (Connectionless) يتميز بـ:\n- **السرعة والكفاءة:** لا مصافحة، لا إعادة إرسال، حمل رأس البروتوكول أصغر (8 بايت مقابل 20+ لـTCP)\n- **عدم الموثوقية:** لا ضمان لوصول الحزم أو ترتيبها\n- **دعم البث المتعدد (Multicast/Broadcast)**\n\n**متى تستخدم كل منهما؟**\n\n| الاستخدام | البروتوكول | السبب |\n|-----------|-----------|-------|\n| HTTP/HTTPS, FTP, SSH | TCP | الموثوقية وسلامة البيانات |\n| DNS | UDP (عادةً) | طلبات قصيرة وسريعة |\n| DHCP | UDP | بث شبكي |\n| البث الحي (RTP/VoIP) | UDP | التأخير الزمني أهم من الفقدان |\n| الألعاب الإلكترونية | UDP | السرعة الفائقة |\n| QUIC (HTTP/3) | UDP | UDP مع موثوقية مُضافة في طبقة التطبيق |\n\n**ملاحظة:** بروتوكول QUIC (الذي يدعم HTTP/3) يجمع بين سرعة UDP وموثوقية تُحقق على مستوى التطبيق مع تشفير TLS 1.3 المدمج، مما يمثل تطوراً حديثاً مهماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe the OSI model and explain what happens at each layer when a user sends an HTTP request to a web server.",
+    "output": "The OSI (Open Systems Interconnection) model has 7 layers. Here is what happens at each layer during an HTTP GET request:\n\n**Layer 7 — Application:** The browser constructs an HTTP GET request (e.g., `GET /index.html HTTP/1.1\\nHost: example.com`). DNS resolution occurs here to resolve the hostname to an IP address.\n\n**Layer 6 — Presentation:** Handles data encoding and encryption. If HTTPS, TLS encryption is applied here. Character encoding (UTF-8) and compression (gzip) are also negotiated.\n\n**Layer 5 — Session:** Manages the communication session. TCP connection establishment (3-way handshake) and TLS session negotiation are coordinated at this layer. Maintains the logical dialog between client and server.\n\n**Layer 4 — Transport:** TCP segments the HTTP data into chunks. Source port (ephemeral, e.g., 51234) and destination port (443 for HTTPS) are added. Sequence numbers and acknowledgement numbers ensure reliable, ordered delivery.\n\n**Layer 3 — Network:** IP packets are formed. Source IP and destination IP addresses are added. The routing decision is made — the default gateway or direct route is selected based on the IP routing table.\n\n**Layer 2 — Data Link:** Ethernet frames are created. The ARP table is consulted to find the MAC address of the next hop (gateway). Source MAC and destination MAC are added, along with a Frame Check Sequence (FCS/CRC) for error detection.\n\n**Layer 1 — Physical:** Bits are converted to electrical signals (copper), light pulses (fiber), or radio waves (Wi-Fi) and transmitted.\n\nOn the receiving server, this process is reversed (de-encapsulation) from Layer 1 up to Layer 7.",
+    "lang": "en"
+  }
+]

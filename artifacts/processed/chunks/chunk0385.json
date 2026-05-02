@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi la 'Fréquence d'échantillonnage tactile' est-elle importante ?",
+    "output": "Elle mesure combien de fois par seconde l'écran cherche votre doigt. À 240Hz ou 480Hz en 2026, le téléphone 'sent' votre geste avant même qu'il ne soit fini. C'est la logistique de la réactivité : plus le système écoute souvent, plus l'interaction semble instantanée et magique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Spatial Audio'?",
+    "output": "It’s a 2026 sound technology that tricks your ears into thinking sound is coming from all around you, even above. It uses sensors to track your head movement. If you turn left, the 'singer' stays in front of you. It’s the logistics of 3D space applied to your ears.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Bloatware' وكيف أتخلص منه؟",
+    "output": "هي التطبيقات 'الزائدة' التي تأتي مثبتة مسبقاً من الشركة المصنعة (مثل ألعاب تافهة أو تطبيقات طقس غير مفيدة). في 2026، هذه التطبيقات تستهلك مساحة لوجستية ورام دون فائدة. الحل هو 'تعطيلها' أو استخدام أدوات متقدمة لحذفها وتنظيف نظامك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Kernel' (Noyau) de système ?",
+    "output": "C'est le cœur absolu du système d'exploitation. Il fait le lien entre les logiciels et le matériel physique. En 2026, si le Kernel plante, tout s'arrête (l'écran bleu). C'est le chef de gare logistique qui s'assure que les ordres du logiciel arrivent bien aux transistors.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'HEIF' vs 'JPEG' in 2026?",
+    "output": "HEIF is the modern successor to JPEG. It’s much smaller in size but keeps more color detail. In 2026, using HEIF saves you gigabytes of cloud storage. The only logistical downside is that some old computers might not be able to open them without an update. Efficiency wins eventually.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تبدو شاشة الهاتف 'صفراء' قليلاً في الليل؟",
+    "output": "هذا هو 'وضع القراءة' أو 'تصفية الضوء الأزرق'. في 2026، الهواتف تفعل ذلك تلقائياً لأن الضوء الأزرق يخدع دماغك ويجعله يظن أننا في النهار، مما يمنعك من النوم. اصفرار الشاشة هو 'إجراء لوجستي حيوي' يساعد جسمك على الاسترخاء استعداداً للنوم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les PC de bureau existent-ils encore face aux laptops ?",
+    "output": "Pour la logistique de la puissance brute et de l'évolution. Un PC de bureau peut dissiper 500W de chaleur, ce qu'un laptop de 2026 ne pourra jamais faire sans fondre. De plus, vous pouvez changer juste la carte graphique au lieu de racheter tout l'ordinateur. C'est l'investissement durable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Micro-LED' and why is it better than OLED?",
+    "output": "Micro-LED uses tiny non-organic LEDs. It has the perfect blacks of OLED but can get much brighter and **never** suffers from burn-in. In 2026, it’s the 'holy grail' of screens. The only logistical catch? It’s currently incredibly expensive to manufacture in large sizes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يحدث عند عمل 'Defragmentation' للقرص الصلب؟",
+    "output": "في الأقراص القديمة (HDD)، البيانات تتوزع في أماكن متباعدة. إلغاء التجزئة يعيد ترتيبها بجانب بعضها لسهولة الوصول. في 2026، **لا تفعل هذا للـ SSD أبداً**؛ الـ SSD لا يحتاج لترتيب مكاني، وعملية التجزئة تستهلك عمره الافتراضي دون أي فائدة لوجستية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Charge par induction' (Qi2) ?",
+    "output": "C'est charger son téléphone sans câble, mais avec des aimants pour un alignement parfait. En 2026, le standard Qi2 assure que le téléphone est bien placé pour ne pas perdre d'énergie en chaleur. C'est la logistique du magnétisme au service de la simplicité quotidienne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 4K-QAM'?",
+    "output": "QAM is how much data is packed into each signal pulse. 4K-QAM (in Wi-Fi 7) packs 20% more data than Wi-Fi 6. Think of it as a delivery box: we didn't make the truck bigger, we just learned how to pack 20% more items inside the same box using clever logistics.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تزال 'الأسلاك' هي الأفضل للألعاب التنافسية؟",
+    "output": "لأن 'التدخل' (Interference) في الهواء لا يمكن التنبؤ به. في 2026، حتى أفضل واي فاي قد يواجه قفزة مفاجئة في اللاغ بسبب تشغيل ميكروويف أو مرور جار. السلك هو 'قناة خاصة' ومحمية، تضمن وصول بياناتك في وقت ثابت ومضمون. الاستقرار هو الملك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la reconnaissance vocale est-elle si précise en 2026 ?",
+    "output": "Grâce aux modèles de langage (LLM) qui ne se contentent plus d'écouter les sons, mais qui comprennent le 'contexte'. Si vous dites 'pain', l'IA sait si vous parlez de nourriture ou de souffrance (en anglais) selon le reste de la phrase. C'est une logistique sémantique ultra-rapide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'HDR10+' vs 'Dolby Vision'?",
+    "output": "Both are 'dynamic' HDR formats that adjust brightness frame-by-frame. In 2026, Dolby Vision is generally considered superior because it has stricter logistical standards for hardware. HDR10+ is the open-source alternative. For the best movie experience, you want a TV that supports both.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Sideloading' في أجهزة آيفون 2026؟",
+    "output": "هو السماح لمستخدمي آيفون بتثبيت تطبيقات من خارج متجر آبل الرسمي (بسبب القوانين الجديدة). هو يفتح باب 'الحرية اللوجستية' لمطورين جدد، لكنه يتطلب حذراً أكبر من المستخدم لأن آبل لن تكون مسؤولة عن فحص أمان هذه التطبيقات 'الخارجية'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'AirTag' (ou tracker) pour la logistique personnelle ?",
+    "output": "C'est un petit jeton qui envoie sa position via le réseau de téléphones des autres. En 2026, c'est indispensable pour ne plus jamais perdre ses clés ou son sac à Alger. C'est une logistique de 'recherche participative' où chaque passant aide anonymement à retrouver votre objet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Ray Reconstruction' in 2026 GPUs?",
+    "output": "It’s an AI feature (like DLSS 3.5) that fills in the gaps in ray-traced light. Instead of calculating every single photon, the AI 'guesses' the rest perfectly. It saves massive amounts of processing power, making cinematic games run smoothly. It’s logistical AI for light.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني الهاتف 'كود القفل' أحياناً بدلاً من البصمة؟",
+    "output": "هذا إجراء أمني لوجستي يحدث كل 72 ساعة أو بعد إعادة التشغيل. النظام يريد التأكد أنك لا تزال تتذكر 'المفتاح الأساسي' وأن البصمة لم يتم تزويرها أو استخدامها وأنت نائم. الكود هو الحصن الأخير الذي لا يعتمد على جسدك، بل على ذاكرتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les smartwatches mesurent-elles l'oxygène dans le sang (SpO2) ?",
+    "output": "C'est un indicateur de votre santé respiratoire. En 2026, c'est utilisé pour détecter l'apnée du sommeil ou la fatigue extrême. C'est une logistique de surveillance corporelle en temps réel : la montre devient un mini-laboratoire médical qui vous alerte avant que vous ne tombiez malade.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'USB 4.0' speed?",
+    "output": "USB 4.0 reaches up to 80Gbps or even 120Gbps in some 2026 versions. It’s so fast you can connect an external graphics card to a tiny laptop and turn it into a gaming beast. It’s the ultimate logistical bridge for high-speed data and power in one cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Deep Learning' باختصار؟",
+    "output": "هو فرع من الذكاء الاصطناعي يحاكي طريقة عمل الدماغ البشري باستخدام 'طبقات' من البيانات. في 2026، هو المحرك خلف كل شيء: من ترجمة اللغات فوراً إلى قيادة السيارات ذاتياً. هو 'تعلّم لوجستي' يعتمد على التجربة والخطأ بمليارات المرات في الثانية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Throttling' du Cloud en 2026 ?",
+    "output": "C'est quand Google ou Microsoft ralentissent votre accès à leurs services parce que vous avez dépassé une limite invisible ou que leurs serveurs sont surchargés. C'est une régulation de trafic logistique pour éviter que tout le système ne s'effondre à cause de quelques gros utilisateurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Write Endurance' on SSDs?",
+    "output": "Every SSD has a limit on how much data can be written to it before it dies (measured in TBW - Terabytes Written). In 2026, normal users will never hit this limit, but for video editors, it’s a vital logistical metric. Once the cells are 'worn out,' they can only be read, not written.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر 'هالات' (Halos) حول الأشياء المضيئة في شاشات Mini-LED؟",
+    "output": "هذا يسمى 'Blooming'. لأن شاشة الـ Mini-LED تقسم الإضاءة لمناطق؛ عندما يكون هناك شيء صغير جداً ومشرق (مثل نجمة في سماء سوداء)، فإن منطقة الإضاءة تكون أكبر من النجمة، فيتسرب الضوء للخلفية السوداء. عجز لوجستي بسيط في دقة توزيع الضوء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-il risqué de laisser sa webcam sans cache en 2026 ?",
+    "output": "Parce que certains virus peuvent l'activer sans allumer la petite LED de témoin. C'est une intrusion logistique dans votre vie privée. Un simple morceau de plastique (ou un cache intégré) est la seule barrière physique infaillible contre l'espionnage numérique. Le low-tech protège le high-tech.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' in 5G vs 4G?",
+    "output": "4G has about 30-50ms latency. 5G in 2026 can go as low as 1-5ms. This difference is invisible for a website but life-saving for a remote-controlled surgical robot or a self-driving car. It’s the speed of 'reaction,' not just the speed of 'downloading'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني وجود 'علامة مائية' (Watermark) في صور الذكاء الاصطناعي؟",
+    "output": "هي 'توقيع رقمي' غير مرئي يخبر الأنظمة أن هذه الصورة ليست حقيقية. في 2026، هي أداة لوجستية لمحاربة التضليل؛ لكي نعرف أن الصورة التي نراها تم إنشاؤها بواسطة خوارزمية وليست صورة فوتوغرافية لحدث واقعي. هي 'شهادة منشأ' رقمية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Serveur de secours' (Failover) ?",
+    "output": "C'est un serveur 'clone' qui dort en attendant que le serveur principal tombe en panne. Dès qu'un problème survient en 2026, la logistique réseau bascule automatiquement sur lui en quelques millisecondes. Pour l'utilisateur, c'est comme si rien ne s'était passé. Continuité totale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Multi-Stream Transport' (MST) for monitors?",
+    "output": "MST allows you to daisy-chain monitors. You plug the PC into monitor A, and monitor A into monitor B using one cable. In 2026, it simplifies the 'logistics of the desk'—fewer cables running to the PC, and a much cleaner setup for productivity.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يصر المبرمجون على استخدام 'لوحات مفاتيح ميكانيكية'؟",
+    "output": "بسبب 'التغذية الراجعة' (Feedback) والمتانة. في 2026، الكتابة على مفاتيح ميكانيكية تقلل الأخطاء وتوفر راحة أكبر للأصابع خلال العمل الطويل. هي أداة لوجستية دقيقة؛ كل ضغطة لها صوت وإحساس واضح، مما يجعل العقل يربط الحركة بالفعل بشكل أسرع.",
+    "lang": "ar"
+  }
+]

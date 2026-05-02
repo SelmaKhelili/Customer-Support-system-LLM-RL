@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I enable 'USB Storage Sharing' on my router?",
+    "output": "Plug your USB drive into the router. In the settings, enable 'Samba' or 'FTP Server'. You can then access your files from any device on your Wi-Fi by typing the router's IP address in your file explorer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خدمة الرد الآلي' في هاتفي الثابت.",
+    "output": "هذه الخدمة تتطلب جهاز هاتف يدعم 'البريد الصوتي'. يمكنك تفعيلها عبر الشبكة بطلب الكود *61*الرقم# لتحويل المكالمات في حال عدم الرد، أو التواصل معنا لتفعيل صندوق البريد الصوتي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le mode de cryptage de WPA2 à WPA3 ?",
+    "output": "Si votre modem est récent, l'option est disponible dans WLAN > Security. Notez que certains anciens appareils ne pourront plus se connecter car ils ne sont pas compatibles avec la norme WPA3.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check the 'Uptime' of my internet connection?",
+    "output": "In the router interface, go to Status > WAN. Look for 'Connection Up Time'. This tells you how long your current session has been active without a disconnection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'الشبكة مشغولة' عند الاتصال بشخص ما؟",
+    "output": "تحدث هذه الرسالة عند وجود ضغط كبير على البرج الذي تتصل به، أو عند وجود عطل مؤقت في المقسم الرئيسي. جرب إعادة المحاولة بعد دقائق أو انتقل لمكان آخر لتحسين الإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer le 'Roaming' avant de partir à l'étranger ?",
+    "output": "Composez le *600# ou utilisez l'application mobile pour activer l'option 'International Roaming'. Assurez-vous d'avoir un solde suffisant, car les tarifs de données à l'étranger sont différents de votre forfait local.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Google Public DNS' on my router for faster browsing?",
+    "output": "Yes, set Primary DNS to 8.8.8.8 and Secondary DNS to 8.8.4.4. This can sometimes improve website loading speeds and resolve issues with specific sites not opening.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خاصية الانتظار' في المكالمات.",
+    "output": "لتفعيل الخدمة، اطلب الكود *43#. ستسمح لك هذه الميزة باستلام مكالمة ثانية أثناء تحدثك في المكالمة الأولى دون فقدان أي منهما.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi est lent dans la cuisine uniquement ?",
+    "output": "Les appareils comme le micro-ondes ou le réfrigérateur émettent des ondes qui perturbent le signal Wi-Fi. De plus, les murs épais de la cuisine peuvent bloquer le signal. Un répéteur pourrait aider.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update my 'Recovery Phone Number' in the Customer Space?",
+    "output": "Login to your account, go to 'Security Settings' or 'My Profile'. Enter your new recovery number and click 'Update'. You will receive a verification code on the new number to confirm it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع تفعيل 'باقة الإنترنت' عبر الرسائل القصيرة؟",
+    "output": "تأكد من كتابة 'كود الباقة' بشكل صحيح ومن وجود رصيد كافٍ. إذا استمرت المشكلة، فربما تكون شريحتك من نوع قديم لا يدعم التفعيل عبر SMS؛ جرب استخدام تطبيقنا بدلاً من ذلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma fibre est saturée par trop d'utilisateurs ?",
+    "output": "La fibre n'est pas saturée par le nombre d'utilisateurs dans la rue, mais votre propre Wi-Fi peut l'être. Si 10 personnes regardent du 4K en même temps chez vous, votre débit sera divisé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I request a 'Static IP' for my home 4G router?",
+    "output": "Static IPs on 4G are typically reserved for business contracts. For residential users, we use Dynamic IPs. If you need a stable address for cameras, we recommend using a DDNS service.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على 'نسخة من الفاتورة' القديمة.",
+    "output": "يمكنك تحميل فواتير آخر 12 شهرًا بصيغة PDF مباشرة من 'فضاء الزبون' على موقعنا الإلكتروني، أو زيارة أقرب وكالة لطلب نسخة مطبوعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon modem fait-il un petit bruit de sifflement ?",
+    "output": "Un léger sifflement peut provenir des composants électroniques ou du bloc d'alimentation. S'il devient fort ou si le modem chauffe, il vaut mieux le faire vérifier ou remplacer le chargeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Bufferbloat' during my Zoom calls?",
+    "output": "Enable 'QoS' (Quality of Service) in your router settings and set your computer as a 'High Priority' device. This ensures that video call traffic is processed before other data like background updates.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'الرقم غير موجود' عند الاتصال بشخص؟",
+    "output": "تأكد من إدخال الرقم كاملاً (10 أرقام). إذا كان الرقم صحيحاً، فربما قام الطرف الآخر بإلغاء اشتراكه أو تغيير مزود الخدمة دون تفعيل ميزة نقل الرقم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon offre actuelle est la meilleure pour moi ?",
+    "output": "Vous pouvez utiliser notre 'Comparateur d'Offres' sur le site web. Entrez vos habitudes de consommation (vidéo, jeux, télétravail) et il vous recommandera le forfait le plus adapté à vos besoins.",
+    "fr": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 80' for my own web server at home?",
+    "output": "Port 80 is often blocked on residential plans to prevent malware hosting. We recommend using a non-standard port like 8080 or upgrading to a Business plan if you need standard ports to be open.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'نغمة الرنين' المخصصة للمتصلين.",
+    "output": "هذه خدمة 'رنتي'. يمكنك اختيار النغمة وتفعيلها بالاتصال على الرقم 600 أو عبر إرسال كود النغمة في رسالة نصية. يرجى ملاحظة أن هناك اشتراكاً شهرياً صغيراً لهذه الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le mot de passe de mon interface 192.168.1.1 ?",
+    "output": "Oui, c'est même recommandé pour votre sécurité. Allez dans Maintenance > Management > Admin Password. Choisissez un mot de passe complexe avec des lettres, des chiffres et des symboles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check if my 'Cell Tower' is under maintenance?",
+    "output": "You can check the 'Service Status' map in our app. If your area is highlighted in yellow or red, it means there is scheduled maintenance or a fault being repaired on your local tower.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع شحن رصيدي باستخدام 'بطاقة تعبئة' تالفة؟",
+    "output": "إذا كانت الأرقام غير واضحة، يرجى التوجه للوكالة التجارية ومعك البطاقة التالفة ووصل الشراء. سيقوم الموظف باستخراج الكود من النظام وشحن رصيدك يدوياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma connexion est bridée par l'opérateur ?",
+    "output": "Nous ne bridons pas les connexions, sauf si vous avez épuisé votre forfait mensuel (basculement en débit réduit). Si votre débit est lent sans raison, il s'agit probablement d'un souci technique sur la ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'MAC Randomization' on my phone with your router?",
+    "output": "Yes, but if you have enabled 'MAC Filtering' on your router, you should disable randomization for your home Wi-Fi. Otherwise, the router will treat your phone as a new, unauthorized device every time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'المكالمات عبر الجيل الرابع' (VoLTE) في آيفون.",
+    "output": "اذهب إلى الإعدادات > خلوي > خيارات البيانات الخلوية > الصوت والبيانات، ثم فعل 'VoLTE'. سيؤدي هذا لتحسين جودة الصوت بشكل ملحوظ أثناء المكالمات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je avoir deux adresses IP publiques sur le même modem ?",
+    "output": "Non, un abonnement résidentiel standard ne donne droit qu'à une seule adresse IP publique dynamique. Pour des besoins spécifiques (plusieurs IP), vous devez passer sur une offre professionnelle dédiée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set a 'Data Limit' on my Windows 10/11 computer?",
+    "output": "Go to Settings > Network & Internet > Status > Data Usage. Click 'Enter Limit'. You can set a monthly limit to prevent your PC from consuming your entire home data plan in the background.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر رقمي كـ 'غير معروف' عند الاتصال بالخارج؟",
+    "output": "هذا يعتمد على 'بروتوكول الربط' بين شبكتنا والشبكة الدولية في البلد الآخر. في بعض الأحيان، لا يتم تمرير بيانات المتصل (CLI) عبر المسارات الدولية لأسباب تقنية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer le 'Pare-feu' (Firewall) de mon modem ?",
+    "output": "Le pare-feu est activé par défaut sur tous nos modems. Vous pouvez ajuster son niveau (Bas, Moyen, Haut) dans l'onglet Security > Firewall. Le niveau 'Moyen' est recommandé pour un usage domestique.",
+    "lang": "fr"
+  }
+]

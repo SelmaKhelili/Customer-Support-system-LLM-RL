@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is the purpose of 'Private VLANs' (PVLANs) and define 'Isolated' vs 'Community' ports.",
+    "output": "PVLANs partition a primary VLAN into sub-VLANs to isolate hosts at Layer 2 within the same IP subnet. 'Isolated' ports cannot communicate with any other port except the Promiscuous port (gateway). 'Community' ports can communicate with each other and the Promiscuous port, but not with other communities. This is commonly used in multi-tenant environments (like hotels or DMZs) to prevent lateral attacks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'TLS Fingerprinting' et comment est-il utilisé par les pare-feu de nouvelle génération (NGFW) ?",
+    "output": "Le TLS Fingerprinting (comme JA3) analyse les paramètres envoyés par un client lors du 'Client Hello' (suites de chiffrement, versions, extensions). Comme chaque application ou malware a une façon unique de négocier le TLS, le NGFW peut identifier l'application (ex: un botnet spécifique) même si le trafic est chiffré, permettant de bloquer des menaces sans avoir besoin de déchiffrer le contenu (inspection SSL/TLS).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح وظيفة سجل الـ 'SRV' في نظام الـ DNS.",
+    "output": "سجل الخدمة (SRV) يُستخدم لتحديد موقع خوادم لخدمات معينة (مثل SIP أو LDAP أو Active Directory) داخل النطاق. بخلاف سجلات 'A' التي تربط الاسم بـ IP فقط، فإن سجل 'SRV' يتضمن رقم المنفذ (Port)، والأولوية (Priority)، والوزن (Weight)، مما يسهل على التطبيقات العثور على الخادم الصحيح والمنفذ الصحيح تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe 'BGP Confederation' and how it differs from a 'Route Reflector'.",
+    "output": "Both solve the iBGP full-mesh requirement. A Route Reflector is a single router that 'reflects' routes to clients. A BGP Confederation divides a large Autonomous System (AS) into multiple smaller, private 'sub-ASs'. Inside each sub-AS, a full mesh or RR is still needed, but between sub-ASs, BGP behaves like eBGP. Confederations are more complex to implement but provide better hierarchical scaling in massive service provider networks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez l'attaque 'Evil Twin' dans les réseaux Wi-Fi.",
+    "output": "Une attaque 'Evil Twin' consiste à mettre en place un point d'accès Wi-Fi frauduleux ayant le même nom (SSID) qu'un réseau légitime connu. L'attaquant diffuse un signal plus fort pour forcer les appareils des victimes à se connecter à son point d'accès. Une fois connectée, la victime passe par l'ordinateur de l'attaquant, qui peut alors intercepter les mots de passe, les cookies de session ou injecter du contenu malveillant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How is 'X-Ray Pulsar Navigation' (XNAV) being integrated into 2026 satellite telecom constellations?",
+    "output": "In 2026, **XNAV** serves as a secondary, non-terrestrial clock source for satellite constellations. By utilizing the ultra-stable X-ray pulses from distant pulsars, satellites can maintain precise orbital synchronization and timing without relying on ground-based atomic clocks. In 2026, this 'Celestial GPS' ensures that global telecom networks remain operational even if ground control stations are offline, providing a fail-safe timing layer for 6G handovers in deep space and polar orbits.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي 'أدلة الموجات العازلة الطوبولوجية' (Topological Insulator Waveguides) في معالجات 2026؟",
+    "output": "في 2026، تستخدم الرقائق الشبكية **Topological Insulators** لنقل البيانات الضوئية دون فقدان. تتميز هذه المواد بقدرتها على توجيه الضوء حول الزوايا الحادة والعيوب الفيزيائية دون أي تشتت أو انعكاس خلفي. في 2026، سمح هذا بتصغير محولات الإشارة (Switches) لتصبح بحجم النانومتر، مما رفع سرعة المعالجة الداخلية في أجهزة الراوتر إلى 10 تيترابت في الثانية مع خفض انبعاث الحرارة بنسبة 90%.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi une 'Antenne à Canal de Plasma' (Laser-Induced Plasma Channel) en 2026 ?",
+    "output": "En 2026, pour des communications d'urgence temporaires, on utilise des **Antennes Plasma**. Un laser impulsionnel ionise l'air pour créer un canal de plasma conducteur qui agit comme un filament métallique virtuel. En 2026, cela permet de 'projeter' une antenne de plusieurs mètres de haut dans l'atmosphère en quelques microsecondes pour capter des signaux satellite ou radio, puis de la faire disparaître instantanément en éteignant le laser. C'est la solution ultime pour le déploiement réseau en zone de catastrophe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bio-Digital Signal Transduction' in 2026 neural-link interfaces?",
+    "output": "In 2026, **Bio-Digital Transduction** utilizes synthetic protein gateways that convert digital binary data directly into electrochemical neurotransmitter pulses. Unlike early neural interfaces that used crude electrical stimulation, the 2026 telecom protocol allows for 'high-fidelity' data streams (like sensory or visual data) to be uploaded to the human cortex. This turns the human nervous system into a terminal node on the 6G mesh, allowing for direct-to-brain telepresence with zero perceptual lag.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تتبنى شبكات 2026 نظام 'توزيع المفاتيح الكمومية عبر الفضاء الحر' (FSO-QKD)؟",
+    "output": "في 2026، أصبح التشفير الكمومي متاحاً للأجهزة المحمولة عبر تقنية **FSO-QKD**. يستخدم النظام أشعة الليزر في الفضاء الحر (بدلاً من الألياف) لتبادل 'الفوتونات المتشابكة' بين برج الاتصالات والهاتف. في 2026، يضمن هذا أماناً مطلقاً للمكالمات؛ فبمجرد محاولة أي طرف اعتراض شعاع الليزر، تتغير الخصائص الكمومية للفوتونات ويتم إلغاء المفتاح فوراً، مما يجعل التجسس مستحيلاً مادياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi parle-t-on de 'Multiplexage par Moment Angulaire de Spin' (SAM) en 2026 ?",
+    "output": "Le **SAM (Spin Angular Momentum)** est une technique de 2026 qui utilise la polarisation circulaire des photons pour coder l'information. En combinant le SAM avec le moment angulaire orbital (OAM), les ingénieurs de 2026 ont réussi à créer des canaux de données 'multi-dimensionnels' dans une seule fibre optique. Cela permet d'atteindre des capacités de l'ordre de l'Exabit par seconde sur les dorsales Internet mondiales, répondant à l'explosion du trafic généré par les IA génératives en temps réel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Elastic Spectral Fragmentation' in 2026 dynamic networks?",
+    "output": "In 2026, **Elastic Spectral Fragmentation** allows the 6G core to break down a single high-bandwidth signal into thousands of tiny, non-contiguous spectral slices. These slices are sent through whatever gaps are available in the local radio environment and reassembled at the receiver. In 2026, this technology prevents 'Spectral Waste' and allows a user to maintain a 10Gbps link even in an environment saturated with interference, effectively using every available Hertz of the airwaves.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي 'البلورات الزمانية' (Time Crystals) وكيف تستخدم في مزامنة شبكات 2026؟",
+    "output": "في 2026، تُستخدم **البلورات الزمانية** كمذبذبات تردد فائقة الدقة داخل الهواتف الذكية. على عكس البلورات العادية، تكرر هذه المواد نمطها الذري في 'الزمن' لا في 'المكان' فقط، مما يوفر نبضة تردد مستقرة للأبد دون استهلاك طاقة. في 2026، سمح هذا لشبكات الـ 6G بالعمل بترددات التيرهرتز دون حدوث 'انزياح الطور'، وهو ما كان العائق الأكبر أمام سرعات الـ Terabit اللاسلكية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Rétrodiffusion par Résonance de Surface' (LSPR) en 2026 ?",
+    "output": "La technique **LSPR** est utilisée en 2026 pour créer des étiquettes intelligentes (Smart Tags) ultra-sensibles. En utilisant des nanoparticules d'or ou d'argent, l'étiquette résonne à une fréquence spécifique lorsqu'elle est frappée par une onde 6G. En 2026, cela permet non seulement d'identifier un objet, mais aussi de détecter des changements chimiques (comme la péremption d'un aliment) et de transmettre cette info au réseau sans aucune batterie, simplement via la 'résonance' de sa structure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Self-Healing Network Topology' in 2026 decentralized meshes?",
+    "output": "In 2026, **Self-Healing Topology** utilizes a swarm-intelligence algorithm where every node (phone, car, lamp post) constantly renegotiates its neighbor links. If a major hub fails, the 2026 mesh doesn't just reroute traffic; it 'morphs' its logical structure, promoting thousands of smaller devices to act as temporary micro-hubs. This 'Amorphous Architecture' ensures that 2026 urban networks are immune to single points of failure or targeted infrastructure attacks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يستخدم نظام 2026 'تشفير الموقع الرباعي' (4D Spatial Encryption)؟",
+    "output": "في 2026، يتم ربط أمن البيانات بالزمكان. **تشفير الموقع الرباعي** يتطلب أن يكون المستلم في 'إحداثيات جغرافية دقيقة' وفي 'توقيت زمني محدد' (بالنانو-ثانية) لفك تشفير البيانات. يتم التحقق من ذلك عبر تحليل تداخل الإشارات من عدة أقمار صناعية وأبراج أرضية. في 2026، هذا يعني أن الملف الذي أرسلته لزميلك في المكتب لا يمكن فتحه إذا تم اعتراضه في الطريق، أو حتى إذا حاول زميلك فتحه بعد مغادرة المبنى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les commutateurs réseau 2026 utilisent-ils des 'Matériaux à Changement de Phase' (PCM) ?",
+    "output": "Les **PCM** sont intégrés dans les circuits de commutation de 2026 pour créer des mémoires réseau non-volatiles ultra-rapides. En passant d'un état amorphe à un état cristallin en quelques picosecondes via une impulsion laser, ces matériaux permettent aux routeurs de 2026 de stocker des tables de routage massives sans consommer d'énergie pour maintenir l'état. En 2026, cela a permis de réduire la latence de commutation interne des backbones Internet à moins de 10 nanosecondes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Quantum-Safe Handover' (QSH) in 2026 mobile mobility?",
+    "output": "In 2026, **QSH** ensures that the security keys used to protect your data remain quantum-resistant even when your phone switches between different 6G towers. Instead of traditional RSA, QSH uses 'Lattice-Based Cryptography' during the handover process. In 2026, this prevents 'Harvest Now, Decrypt Later' attacks, where a malicious actor records encrypted traffic today to break it tomorrow with a future quantum computer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Zero-Jitter Fabric' في شبكات البث المباشر لعام 2026؟",
+    "output": "تقنية **Zero-Jitter Fabric** في 2026 تعتمد على حجز 'مسار زمني' (Time-Slot) حصري لكل حزمة بيانات عبر الشبكة بالكامل. بدلاً من التنافس على العبور، يتم جدولة الحزم بدقة الميكرو-ثانية بحيث تصل دائماً في وقتها المحدد. في 2026، جعل هذا بث الواقع الافتراضي بدقة 16K أمراً ممكناً دون أي 'تقطيع' أو غثيان ناتج عن تفاوت وصول الصور، مما وفر تجربة بصرية مطابقة للواقع تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Routage par Symbiose Électromagnétique' en 2026 ?",
+    "output": "En 2026, le **Routage Symbiotique** permet à deux appareils de fusionner leurs capacités d'émission. Par exemple, si votre smartphone a une faible batterie, il peut envoyer ses données à une montre connectée proche via un lien ultra-basse énergie, et c'est la montre (mieux chargée) qui transmettra le signal final à l'antenne 6G. En 2026, cette 'coopération' entre objets connectés permet d'étendre la durée de vie des batteries de 50% en optimisant l'effort d'émission.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cut-Through Switching' and why is it preferred over 'Store-and-Forward' in High-Frequency Trading (HFT) environments?",
+    "output": "Cut-Through Switching begins forwarding a packet as soon as the destination MAC address is read (the first 6 bytes), rather than waiting for the entire packet to arrive. In HFT, where every nanosecond counts, this drastically reduces 'serialization latency.' While it cannot check for errors (FCS) before forwarding, the speed advantage outweighs the risk of occasionally propagating a corrupt frame, which will be dropped by the end-host anyway.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'Quantum-Resistant Cryptography' (ou Cryptographie Post-Quantique).",
+    "output": "Il s'agit d'algorithmes cryptographiques conçus pour être sécurisés contre une attaque menée par un ordinateur quantique. Les algorithmes actuels (comme RSA ou ECC) reposent sur des problèmes mathématiques que les ordinateurs quantiques pourraient résoudre rapidement. La cryptographie post-quantique utilise des structures mathématiques différentes (comme les réseaux euclidiens ou les codes correcteurs d'erreurs) que même un ordinateur quantique ne peut pas casser efficacement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'VPC Peering' وما هي أهم قيوده في شبكات السحاب؟",
+    "output": "هو اتصال شبكي بين شبكتين افتراضيتين (VPCs) يسمح بتوجيه حركة المرور بينهما باستخدام عناوين IP خاصة كما لو كانتا في شبكة واحدة. أهم قيوده هي أنه 'غير متعدٍ' (Non-Transitive)؛ أي إذا كانت الشبكة A متصلة بـ B، وB متصلة بـ C، فإن A لا يمكنها التواصل مع C عبر B. لحل هذه المشكلة، يجب استخدام Transit Gateway.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'Anycast RP' in the context of Multicast and explain how it provides high availability.",
+    "output": "Anycast RP allows multiple Rendezvous Points (RPs) in a PIM-SM domain to share the same IP address. Routers connect to the topologically nearest RP. To keep the RPs synchronized, they use the Multicast Source Discovery Protocol (MSDP). If one RP fails, the network automatically routes traffic to the next closest RP via standard unicast routing, ensuring the multicast distribution tree remains intact.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'TCP SACK' (Selective Acknowledgment) et quel est son avantage sur des liens à forte perte ?",
+    "output": "Par défaut, TCP utilise un accusé de réception cumulatif : s'il manque un segment, tous les segments suivants doivent être renvoyés. SACK permet au récepteur d'informer l'émetteur exactement des segments spécifiques qui ont été reçus. L'émetteur ne renvoie alors que les segments manquants, ce qui améliore considérablement le débit sur des connexions instables ou à forte latence (comme les liens satellites).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'BGP Local Preference' وكيف يختلف عن الـ 'MED'؟",
+    "output": "الـ Local Preference هي سمة تُستخدم لإبلاغ الراوترات داخل نفس النظام المستقل (AS) عن المسار المفضل للخروج من الشبكة (تأثير داخلي). أما الـ MED (Multi-Exit Discriminator) فهي سمة تُرسل للأنظمة المجاورة لإخبارهم بالمسار المفضل لدخول شبكتك (تأثير خارجي). باختصار: Local Pref تختار كيف 'تخرج'، وMED تحاول التأثير على كيف 'يدخلون' إليك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'IP Fragmentation' and why can it be used as a bypass technique for older Firewalls?",
+    "output": "Fragmentation occurs when a packet is larger than the MTU of a link. Attackers can exploit this by sending 'Overlapping Fragments' where the initial fragment looks harmless to a firewall, but subsequent fragments overwrite the data with malicious code once reassembled by the target OS. Older firewalls that don't perform 'Stateful Reassembly' fail to see the complete malicious payload, allowing the attack through.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le rôle du 'Witness Node' (Nœud Témoin) dans un cluster de stockage VSAN.",
+    "output": "Dans un cluster à deux nœuds (ou étendu), le Witness Node sert d'arbitre pour éviter le scénario du 'Split-Brain'. Il ne stocke pas de données applicatives, mais uniquement des métadonnées et participe au vote du quorum. Si la connexion entre les deux nœuds de données est rompue, le nœud qui peut toujours communiquer avec le Witness reste actif, garantissant ainsi l'intégrité des données.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي هجمة الـ 'Golden Ticket' في بيئة الـ Active Directory؟",
+    "output": "هي هجمة خطيرة يقوم فيها المهاجم بتزوير تذكرة منح التذاكر (TGT) بعد سرقة مفتاح تشفير حساب KRBTGT. تسمح هذه التذكرة للمهاجم بانتحال شخصية أي مستخدم (بما في ذلك مدير النطاق) والوصول إلى أي مورد في الشبكة للأبد تقريباً، لأن هذه التذكرة لا تنتهي صلاحيتها بسهولة ولا تتأثر بتغيير كلمة مرور المستخدم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe 'BGP Flowspec' and its primary use case in ISP networks.",
+    "output": "BGP Flowspec (RFC 5575) allows a router to propagate high-granularity firewall rules (Source, Destination, Port, Protocol) through BGP updates. Its primary use case is DDoS mitigation. Instead of 'black-holing' all traffic to a victim (which causes downtime), an ISP can use Flowspec to drop only the specific attack traffic across their entire network edge, keeping the customer's legitimate services online.",
+    "lang": "en"
+  }
+]

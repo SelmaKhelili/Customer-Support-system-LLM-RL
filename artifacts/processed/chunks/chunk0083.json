@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How long does a new fiber installation take",
+    "output": "A standard technician visit takes about one to two hours depending on how difficult it is to run the new wiring into your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My IPSec VPN drops phase two connections exactly every hour",
+    "output": "This is usually caused by Carrier Grade NAT changing your public IP dynamically. We can assign you a static IP address to fix this timeout issue.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am seeing high jitter only on specific BGP routes to European servers",
+    "output": "We can escalate this routing behavior to our Tier 3 network engineers to check our peering agreements with that specific international transit provider.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My VoIP office phones are failing to register properly",
+    "output": "SIP ALG is enabled by default on our consumer routers which modifies packet headers. You will need to access the advanced gateway settings to disable it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to bridge my fiber terminal to use my own pfSense firewall",
+    "output": "We can provision your terminal for bridge mode remotely but you must configure your personal firewall WAN port to use PPPoE authentication over VLAN 10.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The severe fiber bend radius in my wall box is causing optical loss",
+    "output": "A bend radius that tight will definitely degrade the light signal integrity. We will dispatch a senior technician to resplice the termination box.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why am I only getting an IPv6 prefix of 64 instead of 56",
+    "output": "Our residential service tier only delegates a smaller prefix by default. You need an active business account to receive a larger prefix for multiple subnets.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Changing the MTU size to 1492 does not fix my packet fragmentation",
+    "output": "Since our network uses PPPoE overhead you might actually need to drop the MTU down to 1472 or configure your firewall rules to clamp the MSS.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Port forwarding TCP 443 fails even though I set the rule correctly",
+    "output": "Our network intentionally blocks inbound traffic on ports 80 and 443 on residential connections to prevent unmanaged home hosting. You must use a non standard port.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Devices on my isolated guest VLAN cannot get a DHCP lease",
+    "output": "Ensure your managed network switch is tagging the correct VLAN frames on the main trunk port connected directly to our routing equipment.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The TR 069 auto provisioning protocol keeps overwriting my custom DNS settings",
+    "output": "We can disable remote management on our end for your specific hardware MAC address so your custom network configurations remain persistent after a reboot.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أدفع فاتورة الانترنت الشهرية",
+    "output": "يمكنك الدفع بسهولة عبر تطبيقنا المخصص أو الموقع الإلكتروني باستخدام بطاقتك البنكية أو عبر منافذ الدفع المعتمدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الانترنت لا يعمل عندي منذ الصباح",
+    "output": "يرجى التحقق من توصيل الكابلات بدقة وإعادة تشغيل جهاز التوجيه الخاص بك بالكامل قبل محاولة الاتصال مرة أخرى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أين أجد اسم الشبكة وكلمة المرور الافتراضية",
+    "output": "اسم الشبكة وكلمة المرور الأصلية مطبوعان بوضوح على الملصق الموجود خلف أو أسفل جهاز التوجيه الخاص بك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني زيادة سرعة الباقة الحالية",
+    "output": "نعم يمكنك طلب ترقية باقتك إلى سرعة أعلى في أي وقت عبر الاتصال بخدمة العملاء أو من خلال لوحة تحكم حسابك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "يوجد ضوء أحمر ثابت في جهاز المودم",
+    "output": "الضوء الأحمر الثابت يعني انقطاع إشارة الانترنت الرئيسية يرجى التحقق من سلامة الكابل الخارجي الموصل بالجهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "نسيت كلمة المرور الخاصة بشبكة الواي فاي بالكامل",
+    "output": "يمكنك إعادة ضبط المصنع للجهاز بالضغط المطول على الزر الصغير الغائر في الخلف باستخدام دبوس للعودة للإعدادات الأصلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني إيقاف خدمة الانترنت مؤقتا أثناء السفر",
+    "output": "نعم تتيح لك شركتنا تجميد حسابك لمدة تصل إلى ثلاثة أشهر كحد أقصى لتجنب دفع فواتير أثناء فترة غيابك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "متى يكون موعد دفع الفاتورة بالضبط",
+    "output": "تصدر الفاتورة الجديدة في اليوم الأول من كل شهر ميلادي وتكون مستحقة الدفع خلال أسبوعين من تاريخ إصدارها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "التلفاز الذكي الخاص بي يرفض الاتصال بالشبكة تماما",
+    "output": "تأكد من إدخال كلمة المرور بشكل صحيح أو جرب توصيل التلفاز مباشرة بجهاز التوجيه باستخدام كابل شبكة لضمان الاستقرار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل أحتاج إلى فني مختص لتركيب الخدمة الجديدة",
+    "output": "نعم سنقوم بإرسال فني محترف لتركيب الكابلات البصرية وبرمجة الأجهزة والتأكد من عمل الخدمة بشكل صحيح في منزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أواجه مشكلة في تداخل قنوات التردد العالي جدا في مبنى سكني مزدحم",
+    "output": "نوصي بشدة باستخدام أداة تحليل الشبكات لاختيار قناة تردد 5 جيجاهرتز محددة تكون خالية تماما من التداخل الرداري والموجي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل تدعمون بروتوكول توجيه البث المتعدد لخدمات البث التلفزيوني المتقدمة",
+    "output": "نعم ندعم بروتوكول إدارة مجموعة الانترنت للإصدار الثالث ولكن يجب الدخول وتفعيله يدويا من إعدادات جهاز التوجيه المتقدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "يتم حظر اتصالات الخادم الافتراضي الخاص بي بسبب جدار الحماية الخاص بكم",
+    "output": "نحن لا نحظر الاتصالات الصادرة إطلاقا ولكن تأكد من أن عنوان بروتوكول الانترنت الخاص بك ليس ضمن قائمة النات المزدوج المشتركة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أحتاج إلى إعداد شبكة فرعية خاصة لكاميرات المراقبة لتجنب ضغط بروتوكول تحليل العناوين",
+    "output": "ستحتاج إلى استخدام جهاز توجيه متطور يدعم الشبكات المحلية الافتراضية لفصل أجهزة إنترنت الأشياء تماما عن شبكتك الرئيسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "تواجه خوادم نظام أسماء النطاقات المحلية الخاصة بي مهلة زمنية متكررة",
+    "output": "قد يكون هناك حظر أمني مؤقت على منفذ 53 للطلبات المتكررة يرجى استخدام خوادم الشركة الافتراضية أو الترقية لاتصال أعمال مخصص.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أغير إعدادات جودة الخدمة لإعطاء الأولوية القصوى لألعاب الفيديو",
+    "output": "يمكنك الدخول إلى لوحة التحكم الإدارية وإضافة عنوان التحكم في الوصول المادي لجهاز الألعاب الخاص بك إلى أعلى قائمة الأولوية القصوى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "المودم يفقد التزامن كلما ارتفعت درجة حرارة الجو في فترة الظهيرة",
+    "output": "قد يكون هناك تمدد حراري شديد في الكابل النحاسي الخارجي يؤدي إلى زيادة المقاومة الكهربائية سنرسل فريق الصيانة لفحص الخط فورا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لا أستطيع استضافة خادم ماينكرافت الشخصي بسبب عدم وجود عنوان شبكة عام",
+    "output": "باقتك الحالية تستخدم تقنية النات على مستوى مزود الخدمة يمكنك طلب عنوان انترنت عام وثابت مقابل رسوم شهرية إضافية بسيطة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "بروتوكول التكوين الديناميكي توقف عن توزيع العناوين للأجهزة الجديدة في المنزل",
+    "output": "يبدو أنك استنفدت كامل نطاق العناوين المتاحة محليا يرجى تقليل وقت التأجير أو توسيع نطاق الشبكة الفرعية من صفحة الإعدادات.",
+    "lang": "ar"
+  }
+]

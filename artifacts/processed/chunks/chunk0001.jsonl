@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I put my router inside a wooden cabinet to hide the ugly wires?",
+    "output": "You can, if you hate fast internet! Think of your router as a lightbulb. If you put it in a closet, the light won't reach the living room. Wood, metal, and glass absorb Wi-Fi signals. Put it out in the open, ideally elevated. Routers aren't ashamed of how they look, don't hide them!",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ثني كابل الألياف البصرية (Fibre Optique) بزاوية 90 درجة ليمر تحت الباب؟",
+    "output": "إياك أن تفعل ذلك! كابل الألياف البصرية عبارة عن زجاج رقيق جداً ينقل الضوء. إذا قمت بثنيه بزاوية حادة (أقل من 90 درجة)، سينكسر الزجاج الداخلي أو ينعكس الضوء بشكل خاطئ، وستفقد الإشارة تماماً. تعامل معه وكأنه 'معكرونة' غير مطبوخة، يحتاج إلى انحناءات دائرية وواسعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon ping sur Valorant est de 90ms alors que j'ai la fibre optique ?",
+    "output": "La fibre est une autoroute très rapide, mais le 'ping' dépend de la distance et du trajet. Si vous jouez depuis l'Afrique du Nord et que le serveur est à Francfort, les données doivent traverser la mer Méditerranée et plusieurs routeurs européens. La fibre garantit que vous ne serez pas coincé dans les bouchons locaux, mais elle ne raccourcit pas la distance géographique !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My laptop connects to the 5GHz Wi-Fi, but my smart bulbs only see the 2.4GHz network. Is my router broken?",
+    "output": "Not at all, your router is working perfectly. Smart bulbs are like marathon runners: they don't need to go fast, they just need to go far. 2.4GHz goes through walls easily but is slow, which is perfect for a bulb that just needs a 'turn on' command. 5GHz is a sprinter: super fast for your laptop, but gets tired easily and can't pass through thick walls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الأنترنت بطيئة جدا في المساء بين الثامنة والعاشرة ليلا، هل الشركة تقوم بخنق سرعتي عمدا؟",
+    "output": "الشركة لا تستهدفك شخصيا، لكن هذا ما يسمى بـ 'أوقات الذروة' (Prime Time). في هذا الوقت، يعود الجميع من العمل والمدارس، ويبدأ الجميع في مشاهدة Netflix و YouTube في نفس الحي على نفس 'العقدة' (Node) المحلية. الأمر يشبه طريقا سريعا مزدحما في وقت خروج الموظفين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il vrai qu'un câble Ethernet plaqué or va améliorer ma connexion ?",
+    "output": "C'est du pur marketing ! Contrairement à l'audio analogique où l'or peut limiter l'oxydation, internet est un signal numérique (des 0 et des 1). Soit le signal passe, soit il ne passe pas. Un câble Cat6 normal à 5 euros vous donnera exactement les mêmes 0 et 1 qu'un câble 'audiophile' à 100 euros.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I forgot to pay my bill and got disconnected. If I pay now, will I get my internet back immediately?",
+    "output": "Once the payment is processed in the system, the 'block' is lifted automatically. However, your router might still be holding onto the old 'disconnected' session. If you paid and still have no internet 15 minutes later, turn the router off and on again to force it to ask the network for a new, active IP address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل زر الـ WPS في المودم آمن للاستخدام؟",
+    "output": "بصراحة؟ لا. تقنية WPS لتسهيل الاتصال بدون كلمة سر تحتوي على ثغرات أمنية قديمة تسمح للمخترقين بتخمين الرمز (PIN) في بضع ساعات باستخدام برامج معينة. من الأفضل دائما إيقاف تفعيله (Disable) من إعدادات المودم واستخدام كلمة سر قوية (WPA3 أو WPA2) بدلا من ذلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon répéteur Wi-Fi est branché, j'ai toutes les barres de réseau, mais internet est hyper lent. Pourquoi ?",
+    "output": "Avoir toutes les barres avec votre répéteur, c'est bien, mais si le répéteur est placé trop loin de la box principale, il répète un signal déjà faible ! De plus, la plupart des répéteurs standard divisent la bande passante par deux (Half-duplex). Pour régler ça, rapprochez le répéteur de la box, ou passez à un système 'Mesh'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does rain or bad weather affect my 5G home internet?",
+    "output": "Yes, it can. Unlike buried fiber optic cables, 5G relies on high-frequency radio waves traveling through the air. Heavy rain, dense fog, or thick snow can absorb and scatter these frequencies (a phenomenon called 'rain fade'). Your speeds might drop slightly during a heavy storm, but it usually recovers the moment the skies clear.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يعطيني تطبيق Speedtest سرعة 100 ميجا، لكن عندما أحمل ملفا من الإنترنت يحمل بسرعة 12 ميجا فقط؟ هل هذا تلاعب؟",
+    "output": "ليس تلاعبا، إنه مجرد اختلاف في وحدات القياس! شركات الاتصالات وتطبيقات القياس تستخدم 'الميغابت' (Megabit - Mbps)، بينما برامج التحميل تستخدم 'الميغابايت' (Megabyte - MB/s). البايت الواحد يساوي 8 بت. لذا، سرعة 100 ميغابت مقسومة على 8 تساوي بالضبط 12.5 ميغابايت في الثانية. أنت تحصل على حقك كاملا!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je viens d'acheter un routeur Wi-Fi 6, est-ce que mes vieux appareils vont pouvoir s'y connecter ?",
+    "output": "Absolument. Les normes Wi-Fi sont 'rétrocompatibles'. Votre routeur Wi-Fi 6 parlera très bien avec votre vieille imprimante ou votre téléphone de 2018. Seulement, ces appareils utiliseront l'ancienne norme (Wi-Fi 4 ou 5) pour communiquer avec lui. C'est comme une autoroute à 6 voies : les vieilles voitures peuvent y rouler, mais elles n'iront pas plus vite.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my router have both 2.4GHz and 5GHz? Should I connect to both?",
+    "output": "They serve different purposes. 2.4GHz is your 'tractor': it’s slow but can plow through walls and floors easily. 5GHz is your 'sports car': incredibly fast, but stopped easily by a single brick wall. Connect your phone/laptop to 5GHz for speed, and leave your smart plugs and cameras on 2.4GHz.",
+    "lang": "en"
+  },
+  {
+    "instruction": "حرارة المودم مرتفعة جدا، هل هذا طبيعي أم سيحترق؟",
+    "output": "أجهزة المودم مصممة للعمل 24/7، ومن الطبيعي أن تكون دافئة أو حتى حارة قليلا، خاصة إذا كانت الأجهزة المتصلة بها كثيرة وتقوم بتحميل مكثف. ومع ذلك، تأكد من عدم وضع المودم تحت أشعة الشمس المباشرة أو فوق أجهزة أخرى (مثل جهاز الاستقبال التلفزيوني)، ولا تقم بتغطية فتحات التهوية الخاصة به.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce qu'un VPN augmente la vitesse de ma connexion internet ?",
+    "output": "Dans 99% des cas, non. Un VPN ajoute une étape supplémentaire : vos données doivent d'abord aller vers le serveur VPN avant d'atteindre internet, ce qui ajoute du 'ping' et réduit souvent la vitesse à cause du cryptage. La seule exception est si votre FAI 'bride' volontairement un service spécifique (comme l'IPTV) ; le VPN peut alors contourner ce bridage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My kids complain about lag in Fortnite. Will upgrading my fiber from 300Mbps to 1Gbps fix it?",
+    "output": "Probably not. Online gaming actually uses very little bandwidth (often less than 5Mbps). 'Lag' is usually a latency (ping) issue, not a speed issue. Upgrading to 1Gbps won't lower your ping. The absolute best fix for gaming lag is plugging the console directly into the router with an Ethernet cable to bypass Wi-Fi interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "اشتريت شريحة 4G، وتظهر عندي علامة +H بدلاً من 4G. ماذا يعني ذلك؟",
+    "output": "علامة +H (أو HSPA+) هي ما يسمى بالجيل الثالث المطور (3.5G). هذا يعني أحد ثلاثة أشياء: إما أن هاتفك لا يدعم ترددات الـ 4G الخاصة بنا، أو أنك متواجد في منطقة لا تغطيها شبكة 4G حاليا، أو أن إعدادات الشبكة في هاتفك مضبوطة على '3G/2G Only'. جرب التحقق من إعدادات الهاتف أولا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un DNS, et pourquoi on me dit de le changer pour régler mon problème ?",
+    "output": "Le DNS, c'est l'annuaire téléphonique d'internet. Quand vous tapez 'google.com', le DNS le traduit en adresse IP (ex: 142.250.19.46). Si le DNS de votre opérateur est en panne, internet semble coupé, même si votre connexion marche. Changer pour un DNS public (comme 1.1.1.1 ou 8.8.8.8) permet de contourner cet annuaire défectueux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is leaving my phone on the charger all night while tethering Wi-Fi bad for the battery?",
+    "output": "Yes, it's a battery killer. Tethering (mobile hotspot) generates a lot of heat because the phone is using cellular data and broadcasting Wi-Fi simultaneously. Combining that heat with the heat from charging overnight will degrade your lithium-ion battery much faster. If you need permanent internet, a dedicated 4G/5G router is much safer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني إخفاء شبكة الواي فاي (Hide SSID) لمنع الجيران من اختراقها؟",
+    "output": "نعم يمكنك، لكنه مثل إخفاء باب منزلك بالستائر! إخفاء اسم الشبكة يمنع الأجهزة العادية من رؤيتها، لكن أي 'مخترق' يمتلك برامج بسيطة لفحص الشبكات يمكنه كشفها في ثوانٍ. الحل الحقيقي للحماية هو استخدام كلمة سر طويلة ومعقدة (تحتوي على حروف وأرقام ورموز) وتغييرها كل فترة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je veux brancher deux téléviseurs sur ma box fibre, puis-je utiliser un 'splitter' (répartiteur) Ethernet ?",
+    "output": "Attention ! Un simple 'splitter' Ethernet passif en forme de Y va causer des conflits d'IP et ça ne marchera pas correctement. Il vous faut ce qu'on appelle un 'Switch' (commutateur) réseau. C'est une petite multiprise intelligente qui coûte environ 15 euros et permet de brancher plusieurs appareils sans qu'ils ne se gênent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I got an SMS from 'CustomerSupport' saying my bill failed and I need to click a link. Is it you?",
+    "output": "Stop! Do not click that link. That is a classic 'smishing' (SMS phishing) scam. Telecom companies will never ask you to update your credit card details via a random SMS link. If you're worried about your bill, open our official app or type our website directly into your browser to check your balance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الأنترنت تنقطع عندي كلما رن الهاتف الأرضي، ما هو السبب؟",
+    "output": "هذه المشكلة الكلاسيكية سببها غياب أو تلف الـ 'فلتر' (Splitter/Filtre ADSL). الهاتف الأرضي والأنترنت يمران عبر نفس الكابل النحاسي بترددات مختلفة. الفلتر يقوم بفصل إشارة الصوت عن إشارة البيانات. تأكد من تركيب فلتر سليم قبل الهاتف الأرضي، وأن المودم موصول بالمنفذ المخصص له.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce qu'éteindre ma box internet toutes les nuits permet de faire des économies d'énergie ?",
+    "output": "Techniquement, oui, vous économiserez environ 10 à 15 euros par an sur votre facture d'électricité. Cependant, les mises à jour logicielles de la box se font généralement la nuit. De plus, allumer/éteindre constamment l'appareil use ses composants électroniques plus vite. Il vaut mieux la laisser allumée, sauf si vous partez en vacances.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "If I change my Wi-Fi password, will my smart home devices reconnect automatically?",
+    "output": "Unfortunately, no. Changing your Wi-Fi password is like changing the locks on your house. Your smart home devices (cameras, plugs, vacuums) still have the old keys and will be locked out. You will need to manually go into each device's respective app and update the network settings with the new password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن للمودم الخاص بي اختراق الخصوصية وتسجيل المواقع التي أزورها؟",
+    "output": "المودم نفسه لا يتجسس عليك، لكنه يحتفظ بسجل (Log) مؤقت للاتصالات لأغراض تقنية. ومع ذلك، مزود خدمة الإنترنت (ISP) يمكنه نظريا رؤية الـ DNS والمواقع التي تزورها. إذا كنت قلقا بشأن الخصوصية، فإن استخدام بروتوكول HTTPS (والذي أصبح قياسيا الآن) يضمن أن ما تفعله داخل الموقع يظل مشفراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon téléphone indique 'Connecté sans internet'. Qu'est-ce que ça veut dire ?",
+    "output": "Ça veut dire que le Wi-Fi entre votre téléphone et votre box fonctionne parfaitement (vous êtes bien connecté au réseau local). Le problème se situe entre la box et notre réseau (la rue). C'est souvent dû à un câble débranché, un problème de synchronisation de la ligne, ou une panne générale dans votre secteur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why do I need to update my router's firmware? It's just a box that gives internet.",
+    "output": "It's actually a mini-computer guarding your entire digital life! Hackers constantly find new ways to exploit router software to steal data or hijack your network for DDoS attacks. Firmware updates patch these security holes and sometimes even improve Wi-Fi range and stability. Don't ignore them!",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تركيب كاميرات مراقبة IP، هل أحتاج إلى عنوان IP ثابت (IP Fixe)؟",
+    "output": "في الماضي، كان الـ IP الثابت ضروريا للوصول إلى الكاميرات من خارج المنزل. أما اليوم، معظم كاميرات المراقبة الحديثة تستخدم خوادم سحابية (P2P / Cloud) خاصة بالشركة المصنعة. الكاميرا تتصل بالسحابة، وهاتفك يتصل بالسحابة، لذا لم تعد بحاجة لعنوان IP ثابت لدفع تكلفة إضافية، إلا إذا كنت تستخدم خادماً محلياً معقداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Peut-on attraper un virus informatique juste en se connectant à un Wi-Fi public ?",
+    "output": "Pas 'juste' en se connectant, mais un Wi-Fi public sans mot de passe est un terrain de jeu pour les hackers. Ils peuvent intercepter vos données (ce qu'on appelle l'attaque de l'homme du milieu) ou vous rediriger vers de faux sites. Si vous devez utiliser un Wi-Fi de café ou d'aéroport, utilisez absolument un VPN pour crypter votre trafic.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Est-ce que vous proposez des forfaits 'Famille' avec partage de data ?",
+    "output": "Oui, notre offre 'Family Share' permet au compte principal de distribuer un volume de data (ex: 100 Go) entre 4 numéros différents de la même famille.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد إلغاء جميع 'الخدمات المضافة' (VAS) التي تسحب رصيدي يومياً.",
+    "output": "أرسل كلمة 'إلغاء' أو 'STOP' إلى الرقم 660. ستصلك قائمة بجميع الخدمات المشترك فيها مع روابط للإلغاء الفوري لكل منها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My ping is high in Valorant/CS:GO, can you optimize my route?",
+    "output": "While we cannot change routing for a single user, we are constantly updating our peering with European exchanges. Using an Ethernet cable instead of Wi-Fi is the best way to lower ping.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment désactiver la facturation automatique de mon abonnement Fibre ?",
+    "output": "Allez dans votre application, menu 'Paiements' > 'Prélèvement Automatique' et cliquez sur 'Désactiver'. Vous devrez alors payer manuellement chaque mois avant l'échéance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني شراء 'شريحة إضافية' (Multi-SIM) لاستخدامها في السيارة؟",
+    "output": "نعم، خدمة 'Multi-SIM' تمنحك شريحة ثانية مرتبطة بنفس باقة الإنترنت الخاصة بك، وهي مثالية لأنظمة الملاحة في السيارات أو الأجهزة اللوحية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am traveling to Japan. Does my phone need to support specific bands?",
+    "output": "Japan primarily uses LTE bands 1, 3, and 19. Most modern smartphones support these, but check your roaming settings to ensure 'Global Mode' is enabled.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je demander un changement de numéro de téléphone sans changer de contrat ?",
+    "output": "Oui, c'est possible en agence. Des frais de 1500 DA s'appliquent pour le changement technique du numéro sur votre ligne existante.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يظهر رقمي كـ 'رقم خاص' (Private Number) عند الاتصال بالآخرين؟",
+    "output": "قد تكون ميزة 'إخفاء الهوية' مفعلة في إعدادات هاتفك. توجه إلى إعدادات الاتصال > إعدادات إضافية > معرف المتصل واجعلها 'إظهار الرقم'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What happens if I don't pay my postpaid bill for two consecutive months?",
+    "output": "After 30 days, your outgoing calls will be suspended. After 60 days, your line will be fully deactivated and the debt will be sent to our legal department for recovery.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment activer la 4G sur un iPhone qui n'affiche que 'LTE' ?",
+    "output": "Sur iPhone, 'LTE' et '4G' sont identiques. Si vous voulez voir l'icône 4G, assurez-vous que les réglages de votre opérateur sont à jour dans Général > Informations.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'وضع الطيران' وفي نفس الوقت استخدام الواي فاي؟",
+    "output": "قم بتفعيل 'وضع الطيران' أولاً، ثم قم بتشغيل 'الواي فاي' يدوياً من قائمة الاختصارات. سيسمح لك هذا باستخدام الإنترنت دون استقبال مكالمات خلوية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I report a technician who didn't show up for the installation appointment?",
+    "output": "We apologize for the inconvenience. Please provide your ticket number; we will escalate this to the regional supervisor and reschedule your appointment as a priority.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux regarder la télévision via mon abonnement internet sans décodeur ?",
+    "output": "Oui, téléchargez notre application 'Mobile TV' sur votre smartphone ou tablette et connectez-vous avec vos identifiants internet pour regarder vos chaînes en direct.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي ميزة 'توفير البطارية' في تطبيق المودم المحمول؟",
+    "output": "هذه الميزة تقوم بإطفاء الواي فاي تلقائياً إذا لم يكن هناك أي جهاز متصل بالمودم لمدة 10 دقائق، مما يطيل عمر البطارية أثناء التنقل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use a VPN on my router to protect all devices in my house?",
+    "output": "Yes, if your router supports 'VPN Client' (not just Server). You can enter your VPN provider's OpenVPN or WireGuard config to encrypt all home traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM est une carte 64K ou 128K ?",
+    "output": "L'information est généralement imprimée sur la puce elle-même. Les cartes 128K sont nécessaires pour les services avancés et une meilleure capacité de répertoire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا تصلني رسائل البريد الصوتي فوراً؟",
+    "output": "قد يكون هناك تأخير في الشبكة أو أن خدمة البيانات معطلة في هاتفك. تأكد من تفعيل 'تنبيهات البريد الصوتي' في إعدادات الرسائل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the maximum distance for a Wi-Fi signal outdoors?",
+    "output": "In an open space, standard Wi-Fi reaches about 50-100 meters. For longer distances, you would need an 'Outdoor Access Point' with high-gain antennas.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je avoir un remboursement pour un forfait roaming non utilisé ?",
+    "output": "Un forfait roaming est remboursable uniquement s'il n'a pas été activé (zéro consommation) et si la demande est faite dans les 24h suivant l'achat.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير لغة الرسائل النصية التي تصلني من الشركة؟",
+    "output": "اطلب الكود *100#، اختر 'حسابي' ثم 'اللغة'. يمكنك الاختيار بين العربية والفرنسية والإنجليزية لجميع إشعاراتنا المستقبلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I found a lost SIM card. Can you tell me who the owner is so I can return it?",
+    "output": "For privacy and security reasons, we cannot disclose owner information. Please drop it off at any of our branches; we will contact the owner through their backup info.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment configurer le 'Firewall' de mon routeur pour bloquer une IP spécifique ?",
+    "output": "Allez dans Sécurité > Filtrage IP. Ajoutez l'adresse IP cible et sélectionnez 'Bloquer' pour tout le trafic entrant ou sortant vers cette adresse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية دفع فاتورتي عبر أجهزة الصراف الآلي (ATM).",
+    "output": "أدخل بطاقتك البنكية في الصراف، اختر 'دفع الفواتير'، ثم اختر 'اتصالات'. أدخل رقم هاتفك أو رقم العقد واتبع التعليمات لخصم المبلغ من حسابك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I upgrade my plan without losing my current bonus data?",
+    "output": "When you upgrade, your main balance carries over, but promotional bonuses usually expire. It's best to wait until your current bonus is finished before upgrading.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que vous proposez des adresses IPv6 pour les particuliers ?",
+    "output": "Oui, nous sommes en train de migrer tout notre réseau vers l'IPv6. Si votre routeur est compatible, vous recevrez automatiquement une adresse IPv6 en plus de l'IPv4.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي 'باقة التجوال في تونس' وكيف أفعلها؟",
+    "output": "باقة تونس تمنحك 5 جيجابايت و30 دقيقة مكالمات صالحة لـ 7 أيام بسعر 1000 دج. فعلها بطلب *160# قبل عبور الحدود.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check my 4G modem's IMEI without opening the device?",
+    "output": "Log into the modem's web interface (192.168.1.1) and check the 'Device Information' or 'Status' tab; the IMEI will be listed there.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi mon crédit 'Bonus' ne peut pas être utilisé pour les appels internationaux ?",
+    "output": "Le crédit bonus est strictement réservé aux appels et SMS nationaux vers tous les réseaux locaux, sauf indication contraire dans l'offre spécifique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تحويل هاتفي لاستقبال المكالمات فقط عندما يكون جهازي مغلقاً.",
+    "output": "اطلب الكود *62*الرقم# لتفعيل التحويل عند عدم المتاحية. للإلغاء، اطلب الكود #62#.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I am getting a 'Loop detected' error on my office network. What causes this?",
+    "output": "This happens when two ports on your switch are connected to each other, or through multiple routers. Check your cabling and ensure 'Spanning Tree Protocol' (STP) is enabled.",
+    "en": "en"
+  }
+]

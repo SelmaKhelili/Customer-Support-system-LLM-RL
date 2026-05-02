@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا تظهر لي 'سرعة الألياف' 10 ميجا فقط في هاتفي القديم؟",
+    "output": "الهواتف القديمة تدعم معيار Wi-Fi 4 فقط، وسرعتها القصوى الفعلية في ظروف البيت لا تتجاوز 15-20 ميجا. للاستفادة من سرعة الألياف الكاملة، تحتاج لجهاز يدعم Wi-Fi 5 أو 6 (AC أو AX).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je payer ma facture par virement bancaire ?",
+    "output": "Le virement bancaire est surtout utilisé par nos clients Entreprises. Pour les particuliers, nous privilégions le paiement par carte CIB/Edahabia ou en espèces en agence pour une validation immédiate de la transaction.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Mobile Data' turning off by itself on Android?",
+    "output": "Check if 'Battery Saver' is on, as it often disables data to save power. Also, check Settings > Data Usage > Data Limit; if the limit is reached, Android will automatically turn off your data to prevent overcharges.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الإنترنت' الشهرية عبر رسالة نصية.",
+    "output": "يمكنك إرسال كود الباقة (مثلاً '1000') في رسالة نصية للرقم 600. ستصلك رسالة فورية تطلب منك التأكيد؛ بمجرد الرد بـ '1' سيتم تفعيل الباقة وخصم المبلغ من رصيدك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm setting up a Pi-hole on my network. Where do I change the DNS in my Huawei modem so all devices use it?",
+    "output": "Log into 192.168.1.1, go to 'DHCP Server' settings under the LAN tab. Look for 'Primary DNS' and 'Secondary DNS'. Enter your Pi-hole's local IP (e.g., 192.168.1.15) as the primary. Restart your devices for the change to take effect and start blocking those ads!",
+    "lang": "en"
+  },
+  {
+    "instruction": "توفي والدي وهو صاحب عقد الإنترنت. كيف يمكنني نقل العقد لاسمي؟",
+    "output": "نحن نعزيك في مصابك. لنقل العقد، يرجى التوجه للوكالة التجارية ومعك شهادة الوفاة، عقد الفريضة (أو وكالة من الورثة)، وبطاقتك الهوية. العملية تسمى 'انتقال قانوني' وتتم مجاناً لضمان استمرار الخدمة باسمك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un adaptateur USB-C vers Ethernet sur mon iPad Pro pour avoir plus de débit ?",
+    "output": "Absolument ! L'iPad Pro reconnaît nativement les adaptateurs Ethernet. Une fois branché, une section 'Ethernet' apparaîtra dans vos réglages. C'est la solution parfaite pour télécharger de gros fichiers ou jouer en ligne sans les instabilités du Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I keep getting 'Your connection is not private' on every site. My date and time are correct. What's next?",
+    "output": "Check if you have an antivirus or a firewall filtering 'HTTPS' traffic. Sometimes, an old 'Security Certificate' on your Windows/Mac needs updating. Try accessing the sites from a different browser; if it works there, clear your main browser's SSL state in the settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني المودم إدخال رمز 'PIN' عند محاولة الاتصال بالواي فاي عبر WPS؟",
+    "output": "هذا رمز أمني مكون من 8 أرقام تجده عادةً على ملصق خلف المودم. ومع ذلك، ننصح بتعطيل خاصية WPS تماماً من الإعدادات لأنها ثغرة أمنية سهلة الاختراق؛ من الأفضل دائماً استخدام كلمة سر قوية يدوياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon entreprise déménage. Quel est le délai pour transférer nos 5 lignes fibre ?",
+    "output": "Pour les clients Professionnels, le délai de transfert est généralement de 7 à 10 jours ouvrés, sous réserve d'éligibilité technique dans vos nouveaux locaux. Nous vous conseillons de déposer la demande 15 jours à l'avance pour éviter toute interruption de votre activité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I forward 'Port 22' for SSH? I heard it's dangerous.",
+    "output": "It is open, but yes, it's a high-risk port. If you must use it, change the external port to something random like 52222 and forward it to internal port 22. This 'Security by Obscurity' helps stop 99% of automated brute-force bots.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة إذا كان جهازي يدعم 'الجيل الخامس' في الجزائر؟",
+    "output": "تأكد من وجود شعار '5G' على علبة الهاتف أو في مواصفات المعالج (مثل Snapdragon 8 Gen 2 أو Dimensity 9000). حالياً، نوفر التغطية في المدن الكبرى؛ يمكنك التحقق من خريطة التغطية في تطبيقنا للتأكد من وصول الإشارة لحيّك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher deux routeurs en cascade pour couvrir une villa de 3 étages ?",
+    "output": "Oui, c'est possible. Reliez le port LAN du premier au port WAN du second via un câble Ethernet. Configurez le deuxième routeur en 'Mode Point d'Accès' (AP Mode) pour éviter les conflits d'IP (Double NAT) et assurer une navigation fluide partout.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My laptop has no Ethernet port. Is a 'Wi-Fi 6E' USB dongle worth it?",
+    "output": "Only if your router also supports Wi-Fi 6E (the 6GHz band). If your router is a standard model, a Wi-Fi 6 dongle is enough. You'll see better stability and slightly higher speeds, especially if you live in a crowded apartment building.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد شراء 'كاميرا مراقبة' تعمل بالواي فاي. هل ستؤثر على سرعة الإنترنت؟",
+    "output": "الكاميرات تستهلك 'سرعة الرفع' (Upload) خاصة عند المشاهدة عن بعد أو التخزين السحابي. كاميرا واحدة بجودة HD تستهلك حوالي 2 ميجا من الرفع. إذا كان لديك عدة كاميرات، قد تلاحظ بطئاً في إرسال الملفات أو مكالمات الفيديو.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment résilier une option 'Pass Jeux' souscrite par erreur ?",
+    "output": "Vous pouvez vous désabonner instantanément via l'application mobile sous la rubrique 'Mes Services'. Sinon, envoyez 'STOP' par SMS au numéro court indiqué lors de la souscription. Le service sera interrompu à la fin de la période entamée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm using 'Private DNS' on Android 14 (dns.adguard.com). Will it slow down my connection?",
+    "output": "Usually, the delay is unnoticeable (a few milliseconds). However, if AdGuard's servers are far away or busy, your initial website loading might feel slightly 'snappier' if you turn it off. For gaming, it's better to use our default DNS for the lowest latency.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'رقم غير صحيح' عند محاولة تفعيل باقة 2000 دج؟",
+    "output": "تأكد من أن رصيدك المالي الصافي (بدون بونص) كافٍ. أيضاً، تأكد من كتابة الكود بشكل صحيح عبر *444#؛ أحياناً يكون هناك ضغط على النظام، جرب المحاولة مرة ثانية بعد دقيقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que l'orage peut griller ma box fibre optique ?",
+    "output": "La fibre elle-même est en verre et ne conduit pas l'électricité, donc elle est insensible à la foudre. Cependant, le bloc d'alimentation de la box est branché sur le secteur électrique et peut griller en cas de surtension. Utilisez un multiprise parafoudre par précaution.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use a 'Range Extender' with a different brand of router?",
+    "output": "Yes! Wi-Fi extenders are universal. As long as they support the same frequency (2.4GHz or 5GHz), they will work. For the best experience, try to place the extender where it still gets at least 2 bars of signal from the main router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية منع التطبيقات من العمل في الخلفية لتوفير البيانات.",
+    "output": "في أندرويد، اذهب إلى الإعدادات > التطبيقات > اختر التطبيق > بيانات الجوال > قم بإيقاف 'السماح باستعمال البيانات في الخلفية'. هذا سيمنع التطبيق من استهلاك الإنترنت إلا إذا قمت بفتحه بنفسك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je avoir une facture détaillée de mes consommations data par site web ?",
+    "output": "Pour des raisons de confidentialité et de législation, nous ne suivons pas les sites web que vous visitez. Nous ne pouvons fournir que le volume global consommé (en Go). Pour un suivi par site, vous devez utiliser une application de contrôle parental sur votre appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'IPv6: No internet access' on Windows 11?",
+    "output": "This often happens because IPv6 isn't fully configured on your local network. You can safely ignore it if IPv4 is working. If you want to fix it, try updating your network card drivers or disabling IPv6 in the 'Network Adapter Properties' to stop Windows from trying to use it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع الاتصال بالواي فاي من هاتفي بينما لابتوب أخي يتصل عادي؟",
+    "output": "جرب 'نسيان الشبكة' (Forget Network) في هاتفك وأعد إدخال كلمة السر. إذا لم ينفع، ربما هاتفك لا يدعم 'نظام التشفير' الجديد في المودم (مثل WPA3)؛ جرب تغييره في المودم إلى WPA2-AES المتوافق مع الجميع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble Ethernet est de type 'Croisé' ou 'Droit' ?",
+    "output": "Regardez les couleurs des fils à travers le connecteur transparent aux deux extrémités. Si l'ordre des couleurs est identique, c'est un câble droit (le plus courant). Aujourd'hui, la plupart des appareils (Auto MDI-X) acceptent les deux types sans problème.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 123' for NTP time synchronization on my local server?",
+    "output": "Yes, Port 123 is open and essential for time servers. If you're hosting an NTP server, make sure to forward the UDP traffic in your router to keep your network devices perfectly in sync.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية 'تقييد' عدد الأجهزة المتصلة بالمودم بـ 5 أجهزة فقط.",
+    "output": "ادخل لصفحة المودم، قسم WLAN > Advanced. ابحث عن خيار 'Maximum Number of Accessed Devices' وغير القيمة إلى 5. بهذا، لن يستطيع الجهاز السادس الاتصال حتى لو عرف كلمة السر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser mon forfait mobile en Tunisie sans frais supplémentaires ?",
+    "output": "L'utilisation en Tunisie est considérée comme du 'Roaming'. Des frais s'appliquent sauf si vous activez un 'Pass Maghreb' avant votre départ. Sans ce pass, la data et les appels seront facturés au tarif international en vigueur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set up a 'VPN Passthrough' on my router?",
+    "output": "Go to 'Security' or 'Firewall' settings in your router and look for 'VPN Passthrough'. Ensure IPSec, PPTP, and L2TP are set to 'Enable'. This allows VPN traffic to pass through the router's firewall without being blocked.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تصلني رسائل إعلانية كثيرة من أرقام قصيرة؟",
+    "output": "هذه خدمات القيمة المضافة. يمكنك إلغاؤها جميعاً بطلب الكود *154# واختيار 'تعطيل الخدمات'. كما يمكنك إرسال كلمة 'قف' أو 'STOP' للرقم الذي يرسل الإعلانات للتوقف عن استلامها منه.",
+    "lang": "ar"
+  }
+]

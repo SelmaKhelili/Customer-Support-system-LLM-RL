@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا تظهر لي 'صفحة اتصالات الجزائر' عند فتح أي موقع؟",
+    "output": "هذه الصفحة تسمى 'Redirect'. تظهر عادة لثلاثة أسباب: اشتراكك انتهى ويجب التجديد، هناك عطل عام في منطقتك، أو أن المودم يحتاج لإعادة إدخال إعدادات الخدمة (Username/Password) من جديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un disque dur externe en Wi-Fi avec ma box ?",
+    "output": "Oui, branchez-le sur le port USB de la box. Allez dans les réglages et activez le 'Partage de fichiers' (Samba ou FTP). Vous pourrez alors voir vos films et photos sur n'importe quel smartphone ou PC de la maison sans aucun câble.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What should I do if my router is hot to the touch?",
+    "output": "Routers are basically small computers without fans. If it's hot, move it to an open area. Never stack it on top of a warm cable box or inside a drawer. If it stays hot, it might be working too hard due to a device on your network having a virus.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقوية الويفي باستخدام 'الألمنيوم' خلف الهوائيات؟",
+    "output": "نعم، وضع قطعة ألمنيوم مقوسة خلف الهوائي يمكن أن يوجه الإشارة للأمام ويمنع ضياعها خلف المودم. هي 'خديعة' بسيطة لكنها فعالة لزيادة مدى الإشارة في اتجاه معين داخل البيت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer l'accès internet à un voisin indésirable ?",
+    "output": "Utilisez le **Filtrage MAC**. Chaque appareil a une identité unique (Adresse MAC). Vous pouvez l'ajouter à la 'Blacklist' dans les paramètres de sécurité de votre box. Même s'il trouve votre mot de passe, il ne pourra jamais se connecter.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Steam Download is dropping to 0 Mbps'?",
+    "output": "Steam downloads and installs at the same time. If your disk is slow (HDD), Steam pauses the download to finish writing to the disk. Try changing your 'Download Region' in Steam settings to 'France' or 'Italy'—sometimes the local route is just congested.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني هاتفي 'تسجيل الدخول للشبكة' (Sign in to network)؟",
+    "output": "هذا يعني أن هاتفك اتصل بالواي فاي بنجاح، لكن لا توجد إنترنت لتصفح المواقع. المودم يوجهك لصفحة 'فضاء الزبون' لتنبيهك بأن الرصيد نفد أو أن هناك مشكلة في الإعدادات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je laisser ma box allumée pendant un orage ?",
+    "output": "C'est risqué ! La foudre peut passer par la ligne téléphonique ou le réseau électrique et griller les circuits de la box. Par précaution, débranchez la prise électrique et le câble ADSL/Fibre quand le tonnerre gronde très fort.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is 5G Wi-Fi better for streaming 4K movies?",
+    "output": "Definitely. 4K video requires a steady flow of high-speed data. 2.4GHz is often too crowded and slow for 4K, leading to constant buffering. Switch to the **5GHz band** for a smooth, theater-like experience at home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف أن كابل الإيثرنت (خيط الإنترنت) مقطوع من الداخل؟",
+    "output": "إذا كانت لمبة الـ LAN في المودم لا تشتعل عند ربط الجهاز، أو إذا كانت الإنترنت تنقطع بمجرد تحريك الكابل، فهو تالف. كابلات الإيثرنت حساسة جداً للثني القوي؛ استبدله بكابل جديد Cat6 لضمان أفضل أداء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment réinitialiser ma box sans perdre mes identifiants ?",
+    "output": "C'est impossible avec le bouton 'Reset' physique. Pour rafraîchir la box sans tout effacer, utilisez l'option **'Reboot'** (Redémarrer) dans l'interface web. Cela relance le système proprement sans toucher à votre configuration.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'MTU' setting and why should I care?",
+    "output": "MTU (Maximum Transmission Unit) determines the size of data packets. For most fiber/ADSL lines in Algeria, the default is **1492 or 1500**. Don't change it unless you are experiencing 'Packet Loss' in games; setting it wrong can make websites load halfway.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر عنوان الـ IP الخاص بي في 'الجزائر العاصمة' وأنا أسكن في 'وهران'؟",
+    "output": "هذا طبيعي جداً. مزود الخدمة يخصص لك IP من 'كتلة' مسجلة في المركز الرئيسي. مواقع تحديد الموقع لا تعطي مكانك الحقيقي، بل مكان 'مركز التوزيع' الذي تتبعه. لا تقلق، خصوصيتك بأمان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un VPN directement sur ma box ?",
+    "output": "Seulement si votre box est compatible (comme certains modèles Asus ou TP-Link). Les box standard n'ont pas assez de puissance pour cela. Il vaut mieux installer le VPN sur votre PC ou smartphone individuellement pour garder une bonne vitesse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I stop my brother from using all the bandwidth for downloading?",
+    "output": "Enter the router's **QoS** (Quality of Service) settings. You can set 'Priorities'. Set 'Web Browsing' or your own PC as 'High' and 'File Downloads' as 'Low'. Your brother will still get internet, but it won't kill your connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Guest Network' ولماذا أستخدمها؟",
+    "output": "هي 'شبكة الضيوف'. تسمح لك بإنشاء واي فاي ثاني بكلمة سر مختلفة. الضيوف يمكنهم تصفح الإنترنت لكن لا يمكنهم الدخول لملفاتك الشخصية أو التحكم في أجهزتك الذكية. هي جدار حماية لخصوصيتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma tablette ne voit pas le réseau 5GHz ?",
+    "output": "Votre tablette est probablement un peu ancienne. La technologie 5GHz (Wi-Fi 5/6) n'est présente que sur les appareils récents. Si elle ne le voit pas, vous devez obligatoirement utiliser la bande 2.4GHz, qui est plus lente mais plus compatible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it okay to put my router on the floor?",
+    "output": "No, that's a Wi-Fi crime! The floor absorbs the signal, and most of your Wi-Fi will be sent into the ground. Place it at least 1 meter high, on a wooden shelf or table, to give the waves a clear path to your devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقوية الويفي باستخدام 'مكرر إشارة' (Repeater) من ماركة أخرى؟",
+    "output": "نعم، أجهزة الواي فاي تتبع معايير عالمية موحدة. يمكنك ربط مكرر إشارة من أي ماركة (Xiaomi, TP-Link, Tenda) مع مودم اتصالات الجزائر بدون أي مشكلة في التوافق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma prise murale fibre est endommagée ?",
+    "output": "Si le câble jaune qui sort du mur bouge beaucoup ou si vous voyez la petite fibre optique (transparente comme un cheveu) dépasser, c'est cassé. N'essayez pas de la toucher, le laser peut être dangereux pour les yeux. Appelez un technicien.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Err_Connection_Timed_Out' on one specific site?",
+    "output": "If other sites work, the problem is likely that site's server or your ISP's routing to it. Try using a VPN or a Proxy; if it opens, it's a routing issue. If it still won't open, the site is simply down for everyone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على سرعة عالية في 'Speedtest' ولكن التحميل بطيء فعلياً؟",
+    "output": "لأن Speedtest يقيس السرعة بينك وبين أقرب سيرفر في الجزائر. أما التحميل الفعلي فيعتمد على سرعة السيرفر الذي تحمل منه (مثلاً في أمريكا) ومدى الضغط عليه. السرعة في الجزائر قد تكون ممتازة لكن المسافة العالمية تلعب دوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un adaptateur USB-Ethernet sur mon MacBook ?",
+    "output": "Oui, c'est même conseillé pour le travail sérieux ou les appels vidéo importants. Le Wi-Fi peut avoir des micro-coupures, alors qu'une connexion filaire via adaptateur USB-C sera toujours stable et délivrera 100% de votre vitesse fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'UPnP' and should I leave it enabled for gaming?",
+    "output": "UPnP lets your console 'ask' the router to open ports automatically. It's very convenient for gaming (NAT Type 2). While it has some minor security risks, for 99% of home users, leaving it **ON** is the best way to avoid lag and chat issues.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام 'خيط الكهرباء' لنقل الإنترنت في البيت؟",
+    "output": "نعم، باستخدام تقنية تسمى **CPL** (Powerline). تضع قطعة في قابس الكهرباء بجانب المودم وقطعة أخرى في غرفة بعيدة، وتنتقل الإنترنت عبر أسلاك الكهرباء المنزلية. هي حل عبقري للأماكن التي لا يصلها الواي فاي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi disparaît quand quelqu'un utilise le micro-ondes ?",
+    "output": "Le micro-ondes fonctionne sur la fréquence 2.4GHz, exactement comme le Wi-Fi. S'il est mal blindé, il 'étouffe' le signal Wi-Fi. La solution ? Passez vos appareils importants sur la bande **5GHz**, qui n'est pas perturbée par la cuisine !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi has no valid IP configuration'?",
+    "output": "Your PC is confused about its network identity. Open Command Prompt as Admin and type: `ipconfig /release` followed by `ipconfig /renew`. This forces the router to give your PC a fresh identity and usually clears the error immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع الإنترنت فجأة وتعود بعد دقيقة؟",
+    "output": "هذا يسمى 'Micro-coupure'. قد يكون سببه سخونة المودم، أو وجود تشويش على الأسلاك الخارجية. جرب تغيير 'خيط الهاتف' القصير الواصل للمودم، فغالباً ما يكون هو السبب في فقدان الإشارة للحظات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est en fin de vie ?",
+    "output": "Si elle redémarre toute seule sans raison, si le Wi-Fi se coupe alors que les voyants sont allumés, ou si elle sent le chaud, elle est fatiguée. Une box dure généralement 4 à 5 ans avant que ses composants ne commencent à flancher.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is there a way to prioritize my Work Laptop over my kids' iPads?",
+    "output": "Yes, look for **'Bandwidth Control'** or **'Prioritization'** in your router settings. You can add your laptop's MAC address to the 'High Priority' list. This ensures your Zoom calls remain crystal clear even if the kids are watching 4K YouTube.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "أنا أنقل سَكَني، كيف أنقل خط الهاتف الأرضي معي؟",
+    "output": "قدم طلب نقل الخدمة عبر التطبيق باختيار 'نقل الهاتف'. سنحتاج عنوانك الجديد للتحقق من التغطية وتفعيل الخط هناك في التاريخ الذي تحدده.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل سيتغير رقم منزلي الثابت إذا نقلت إلى حي آخر؟",
+    "output": "إذا كان انتقالك ضمن نفس المدينة أو المنطقة الإدارية، نعم يمكنك الاحتفاظ بنفس الرقم الثابت الخاص بك دون أي تغيير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "توفي والدي صاحب الخط، كيف أنقل الرقم لاسمي؟",
+    "output": "عظم الله أجركم. يرجى مراجعة الفرع مع شهادة الوفاة وبطاقة هويتك، وسيقوم الموظف بنقل ملكية الرقم لاسمك مباشرة وإسقاط أي مديونيات متأخرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد دمج فاتورة الإنترنت المنزلي وفاتورة الجوال معاً.",
+    "output": "يمكنك تفعيل 'دمج الفواتير' من حسابك لتوحيد الدفع في يوم واحد. هذا سيمنحك أيضاً خصماً إضافياً ضمن باقاتنا المدمجة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أفصل خط زوجتي ليكون بفاتورة وحساب مستقل؟",
+    "output": "قم بطلب 'فصل خط' من التطبيق. سيصلها رابط لإنشاء حسابها الخاص وإدخال بياناتها البنكية لتستقل بفاتورتها الخاصة بدءاً من الدورة القادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد الاعتراض على رسوم تجوال غير صحيحة، كنت على الحدود فقط.",
+    "output": "أتفهم ذلك، يحدث أحياناً تداخل في الأبراج الحدودية. لقد راجعت السجلات وقمت بإسقاط رسوم التجوال وإصدار رصيد تسوية لحسابك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I was double charged for my monthly bill this morning.",
+    "output": "I apologize for the billing error. It looks like the auto-pay system processed twice. I have immediately issued a refund for the duplicate charge, which will appear in your bank account in 3 to 5 business days.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I apply my military discount to my account?",
+    "output": "Thank you for your service! You can apply the 15% military discount by uploading a copy of your military ID or DD214 through the 'Discounts' section of our online portal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I didn't get the paperless billing bonus this month.",
+    "output": "I see the issue. Your paperless billing was temporarily disabled when your credit card expired last month. I've re-enrolled you and credited the $10 bonus to your current statement.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Will you waive my early termination fee if I move out of the country?",
+    "output": "Yes, moving outside of our coverage area is a valid reason for waiving the ETF. We just need a piece of mail or a utility bill showing your new international address to process the waiver.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I was charged for roaming in Mexico but I have a North America plan.",
+    "output": "You are absolutely right, Mexico is included in your plan. Our system mistakenly flagged the towers near the border. I have wiped those roaming charges from your bill entirely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I make my account tax-exempt for my non-profit?",
+    "output": "Certainly. Please email your 501(c)(3) tax-exempt certificate to our business support team. Once verified, all future invoices will reflect the tax-exempt status.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need a few more days to pay my bill. Can I get an extension?",
+    "output": "No problem at all. I have set up a payment arrangement for you. You now have until the 15th of next month to pay the balance without any late fees or service interruptions.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why did my auto-pay decline when I have money in my account?",
+    "output": "The bank declined the transaction due to an expired card expiration date on file. Please update your card's expiration date in the app and manually trigger the payment.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How long does it take to get my security deposit back?",
+    "output": "Since you have maintained a perfect payment history for 12 consecutive months, your security deposit is currently being processed and will be mailed to you as a check within 14 business days.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to transfer my eSIM from my old iPhone to my new one.",
+    "output": "Ensure both iPhones are on iOS 16 or later, turn on Bluetooth, and place them next to each other. During the new iPhone setup, select 'Transfer from nearby iPhone' to move your eSIM.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My RCS chat features say 'Connecting' but never work.",
+    "output": "Let's fix that. Go to the Messages app settings, turn off 'Chat features', restart your Android device, and then turn 'Chat features' back on to force a fresh connection to the server.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I turn on visual voicemail transcriptions?",
+    "output": "If you have a compatible device, open your Visual Voicemail app, tap the menu icon, go to Settings, and toggle on 'Voicemail Transcription'. It may take 24 hours to activate.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone has no service after the latest software update.",
+    "output": "Sometimes updates corrupt the network settings. Let's do a quick network reset. Go to Settings > General > Reset > Reset Network Settings. This won't delete your personal data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I keep getting a prompt for a 'Carrier Settings Update'.",
+    "output": "You should definitely accept that update! Carrier settings updates improve cellular network connectivity and performance, and they add support for new features like VoLTE or 5G.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can you block all international text messages?",
+    "output": "Yes, I can add an international SMS block to your line. This will prevent you from sending or receiving texts from non-US numbers, which helps avoid unexpected charges.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I think I left my phone in an Uber. What should I do?",
+    "output": "First, use another device to log into iCloud or Google Find My Device to lock it and track its location. I will also suspend your line immediately to prevent unauthorized usage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone is getting extremely hot while charging.",
+    "output": "That is a severe safety risk. Please unplug it immediately and power it down. Do not attempt to charge it again. I am setting up an emergency warranty replacement for you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Wi-Fi calling keeps dropping when I walk outside my house.",
+    "output": "This happens when the phone tries to switch from your home Wi-Fi to the cellular network. If you have weak cellular signal outside, it's best to stay put or disable Wi-Fi calling temporarily.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does the '5G UW' symbol mean on my screen?",
+    "output": "5G UW stands for Ultra Wideband! It means you are connected to our fastest millimeter-wave 5G network, giving you fiber-like speeds for downloading and streaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does your router support IPv6?",
+    "output": "Yes, all our current gateway models fully support IPv6. It is enabled by default, ensuring your network is ready for the latest internet routing standards and better security.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up a guest Wi-Fi network?",
+    "output": "Open our router management app, go to the 'Network' tab, and select 'Guest Network'. You can create a unique name and password to keep your main network secure from visitors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I bought an Eero mesh system, how do I use it with your modem?",
+    "output": "We need to put your modem into 'Bridge Mode' to disable its internal router, allowing your Eero system to handle all the routing without creating a double NAT issue.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to forward port 3074 for Xbox Live.",
+    "output": "Log into the router's admin panel at 192.168.1.1, navigate to Advanced > Port Forwarding, select your Xbox's IP address, and input port 3074 for both TCP and UDP protocols.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm getting massive ping spikes when playing online games.",
+    "output": "Ping spikes are often caused by background devices uploading data over Wi-Fi. Try hardwiring your gaming PC to the router with an Ethernet cable to eliminate wireless interference.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je utiliser ma box 4G pour jouer à des jeux de tir en ligne (FPS) ?",
+    "output": "C'est possible, mais la latence (ping) sur une box 4G est souvent moins stable qu'une connexion fibre, ce qui peut causer des ralentissements dans les jeux compétitifs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I setup 'Quality of Service' (QoS) specifically for Zoom calls?",
+    "output": "In your router's QoS settings, add a new rule and set the priority to 'High' for the ports used by Zoom (TCP/UDP 8801-8802) or for your computer's IP address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو رمز الـ PUK وكيف أحصل عليه إذا تم قفل شريحتي؟",
+    "output": "رمز PUK هو مفتاح فك القفل الشخصي. يمكنك العثور عليه في تطبيقنا تحت 'إدارة الشريحة' أو مطبوعاً على غلاف الشريحة الأصلي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment forcer mon smartphone à rester en 4G uniquement ?",
+    "output": "Allez dans Paramètres > Connexions > Réseaux mobiles > Mode réseau, et sélectionnez '4G uniquement' ou 'LTE uniquement' pour éviter les bascules vers la 3G.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I suspect someone is stealing my Wi-Fi. How can I confirm this?",
+    "output": "Check the 'Client List' or 'DHCP Table' in your router's admin interface. If you see unfamiliar device names or MAC addresses, someone else is likely connected.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني دفع فاتورتي عبر ماكينة الصرف الآلي (ATM)؟",
+    "output": "نعم، من خيار 'سداد المدفوعات' في الصراف، اختر شركة الاتصالات وأدخل رقم الحساب المكتوب في أعلى فاتورتك لإتمام عملية الدفع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la durée de vie moyenne d'une box internet ?",
+    "output": "Une box dure généralement entre 4 et 6 ans. Si la vôtre est plus ancienne et que vous constatez des baisses de débit, demandez un échange pour un modèle récent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I enable 'Port Triggering' for a specific application?",
+    "output": "Go to 'Advanced' > 'Port Triggering'. Enter the 'Trigger Port' that the app uses to start the connection, and the 'Incoming Port' that should be opened in response.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد الحصول على 'شريحة إضافية' بنفس الرقم، هل هذا ممكن؟",
+    "output": "نعم، عبر خدمة 'Multi-SIM'. يمكنك الحصول على شرائح متعددة تشترك في نفس باقة البيانات والدقائق، وهي مثالية للأجهزة اللوحية أو الساعات الذكية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser mon accès à distance (Remote Admin) sur mon routeur ?",
+    "output": "Il est préférable de désactiver l'accès à distance. Si vous en avez besoin, utilisez un port non standard (ex: 8443 au lieu de 80) et un mot de passe complexe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' and how is it different from 'Latency'?",
+    "output": "Latency is the delay in data transfer, while Jitter is the variation in that delay over time. High jitter causes stuttering in voice and video calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل باقة 'التجوال العالمي' قبل السفر؟",
+    "output": "يمكنك إرسال رسالة نصية تحتوي على كود الباقة (مثلاً: 'سفر30') إلى الرقم 900، أو تفعيلها مباشرة من التطبيق قبل إقلاع رحلتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher un disque dur sur ma box pour faire un serveur de fichiers ?",
+    "output": "Oui, branchez-le sur le port USB de la box et activez le partage 'Samba' ou 'FTP' dans les paramètres de stockage pour y accéder depuis vos ordinateurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check the 'Signal-to-Noise Ratio' (SNR) of my DSL line?",
+    "output": "Log into your modem and look at the 'DSL Status' or 'Line Statistics' page. An SNR margin above 6dB is generally required for a stable connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أواجه تقطيعاً في صوت المكالمات عند استخدام سماعات البلوتوث.",
+    "output": "قد يكون هناك تداخل بين تردد البلوتوث والواي فاي (كلاهما 2.4 جيجاهرتز). جرب تغيير تردد الواي فاي في منزلك إلى 5 جيجاهرتز لتقليل التداخل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I need to configure a guest network to broadcast only on the 2.4GHz band. Is this possible?",
+    "output": "Yes, in your router's Wireless Settings, go to the Guest Network section and toggle off the 5GHz radio button while keeping the 2.4GHz radio active.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'وضع توفير البيانات' في تطبيقات التواصل الاجتماعي؟",
+    "output": "يمكنك الدخول إلى إعدادات كل تطبيق (مثل يوتيوب أو إنستغرام) واختيار 'توفير البيانات' لتقليل جودة الصور والفيديوهات تلقائياً عند استخدام الشبكة الخلوية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box internet utilise le protocole IPv6 ?",
+    "output": "Vous pouvez le vérifier dans l'état du réseau de votre interface d'administration ou en visitant un site comme 'test-ipv6.com' depuis votre navigateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPS' and why is it recommended to disable it for better security?",
+    "output": "WPS allows devices to connect with a PIN or button press. It is often disabled because the PIN can be easily cracked by hackers, giving them full access to your Wi-Fi.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تحويل هاتفي لاستقبال المكالمات فقط ومنع إجراء أي مكالمة صادرة.",
+    "output": "يمكنك تفعيل ميزة 'حظر المكالمات الصادرة' بطلب الكود 33 متبوعاً بالرمز السري (الافتراضي 0000) ثم # واتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la procédure pour changer le canal de diffusion Wi-Fi de ma box ?",
+    "output": "Accédez à l'interface d'administration, section 'Wi-Fi' > 'Configuration avancée', et remplacez 'Auto' par un canal fixe (1, 6 ou 11 pour le 2.4GHz).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update the APN settings on my Android device for a new roaming partner?",
+    "output": "Go to Settings > Connections > Mobile Networks > Access Point Names. Tap 'Add' and enter the specific APN name provided by your operator for that destination.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تمديد سلك الألياف البصرية (الفايبر) بنفسي داخل المنزل؟",
+    "output": "لا ينصح بذلك أبداً لأن سلك الفايبر مصنوع من الزجاج ورقيق جداً. أي ثني خاطئ قد يؤدي لكسره وانقطاع الخدمة؛ يرجى طلب فني مختص.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon téléphone affiche 'Appels d'urgence uniquement' malgré une barre de réseau.",
+    "output": "Cela signifie que votre téléphone capte un réseau mais que votre carte SIM n'est pas autorisée. Vérifiez si votre forfait est actif ou si la SIM est mal insérée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does the 'DMZ' host setting do on a home router?",
+    "output": "A DMZ (Demilitarized Zone) exposes one specific device entirely to the internet. This is useful for gaming consoles to avoid NAT issues but is risky for PCs due to security vulnerabilities.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة استهلاك البيانات في الخلفية لتطبيق معين؟",
+    "output": "من إعدادات الهاتف، اختر 'التطبيقات'، ثم اختر التطبيق المعني واضغط على 'بيانات الهاتف' لرؤية استهلاك الخلفية (Background Data) وإيقافه إذا لزم الأمر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je connecter mon imprimante Wi-Fi sur la bande 5GHz ?",
+    "output": "La plupart des imprimantes Wi-Fi anciennes ne supportent que le 2.4GHz. Si elle ne trouve pas votre réseau, assurez-vous que la bande 2.4GHz est bien activée sur votre box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How can I check the remaining balance of my monthly data add-on?",
+    "output": "Dial *123# or log into our mobile app. The data add-on balance is usually listed separately from your primary plan's data allowance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد الاشتراك في خدمة 'رنات المتصل' واختيار أغنية معينة.",
+    "output": "يمكنك الاشتراك بإرسال 'تفعيل' إلى الرقم 1234، ثم تصفح مكتبة الأغاني عبر التطبيق واختيار النغمة التي تريد أن يسمعها المتصلون بك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment réinitialiser les paramètres réseau sur un iPhone ?",
+    "output": "Allez dans Réglages > Général > Transférer ou réinitialiser l'iPhone > Réinitialiser > Réinitialiser les réglages réseau. Cela effacera vos mots de passe Wi-Fi.",
+    "lang": "fr"
+  }
+]

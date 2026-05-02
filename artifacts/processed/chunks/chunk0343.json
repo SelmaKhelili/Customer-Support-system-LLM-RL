@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ماذا يعني رقم 'Optical Power' في إعدادات المودم؟",
+    "output": "هذا الرقم يقيس قوة ضوء الليزر القادم من السنترال. القيمة المثالية تكون بين **-15 dBm و -25 dBm**. إذا كانت القيمة مثلاً -30 dBm، فهذا يعني أن الإشارة ضعيفة جداً (ربما بسبب كابل ملتوي أو متسخ) وستعاني من انقطاعات مستمرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment booster mon Wi-Fi dans une vieille maison aux murs épais ?",
+    "output": "Dans les maisons algériennes traditionnelles, le Wi-Fi ne traverse pas les murs. La meilleure solution en 2026 est le **CPL** (Courant Porteur en Ligne) qui utilise vos câbles électriques pour transporter internet d'une pièce à l'autre sans percer de trous.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it better to use 2.4GHz or 5GHz for Smart Home devices?",
+    "output": "Always use **2.4GHz** for Smart Home devices (bulbs, plugs, sensors). They don't need speed, but they need range and the ability to stay connected through walls. Save the high-speed **5GHz** band for your phones, laptops, and consoles.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'Connected, No Internet'؟",
+    "output": "هذا يعني أن هاتفك متصل بالراوتر بنجاح، لكن الراوتر نفسه لا تصله إنترنت من المصدر. تأكد من لمبة 'Internet' أو 'World' في المودم؛ إذا كانت حمراء أو منطفئة، فالمشكلة من الشركة أو أن رصيدك قد نفد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon ping augmente quand je branche mon chargeur ?",
+    "output": "C'est rare mais possible ! Un chargeur de mauvaise qualité peut créer des interférences électromagnétiques qui perturbent la carte Wi-Fi de votre ordinateur. Essayez d'utiliser un chargeur d'origine ou éloignez votre téléphone en charge de votre routeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SSID Broadcasting' and should I turn it off?",
+    "output": "It’s the feature that makes your Wi-Fi name visible to others. Turning it off (Hiding SSID) makes you a bit less of a target for casual hackers, but it's a pain to connect new devices. It's better to keep it visible but use a very strong password and WPA3.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط مودم 'أ دي أس أل' قديم مع مودم 'الألياف'؟",
+    "output": "نعم، يمكنك استخدامه كـ 'نقطة وصول' (Access Point) لتوسيع التغطية. كل ما عليك فعله هو تعطيل خاصية الـ DHCP في المودم القديم وربطه بكابل إيثرنت مع المودم الجديد. هكذا سيعمل المودم القديم كموزع للواي فاي في غرفة أخرى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble Ethernet est un Cat5, Cat6 ou Cat7 ?",
+    "output": "Regardez l'inscription imprimée sur la gaine du câble. En 2026, si vous voyez **Cat5**, jetez-le, il bride votre vitesse à 100 Mbps. Le **Cat6** est le standard actuel pour 1 Gbps. Le **Cat7/8** est utile uniquement si vous avez un réseau local ultra-rapide (10 Gbps).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' and how is it different from Ping?",
+    "output": "Ping is the delay; Jitter is the **variation** in that delay. If your ping jumps from 40ms to 100ms then back to 40ms, that’s high Jitter. High Jitter is worse than a high stable ping because it causes 'stuttering' in voice calls and games. It’s usually caused by bad Wi-Fi.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تفتح صفحة الإعدادات 192.168.1.1 في متصفحي؟",
+    "output": "تأكد أولاً أنك متصل بالواي فاي الخاص بالمودم. إذا كنت متصلاً ولا تفتح، جرب استخدام متصفح 'مخفي' (Incognito) أو امسح الكاش. أحياناً يكون العنوان مختلفاً مثل 192.168.0.1 أو 192.168.100.1 في بعض مودمات الألياف الحديثة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les vidéos 4K s'arrêtent pour charger (buffering) ?",
+    "output": "Une vidéo 4K demande environ 25-30 Mbps de débit **constant**. Si votre Wi-Fi est instable ou si quelqu'un d'autre utilise la bande passante, le flux se coupe. En 2026, pour la 4K, le câble Ethernet ou le Wi-Fi 5GHz à courte distance sont obligatoires.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi Airtime Fairness'?",
+    "output": "It's a feature that prevents slow, old devices from slowing down your whole network. Instead of waiting for a slow device to finish sending a large packet, the router gives every device the same amount of 'time'. It keeps your fast devices fast even if an old laptop is connected.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير قناة الواي فاي لتفادي التشويش؟",
+    "output": "ادخل للإعدادات، اذهب لـ Wireless، ثم Channel. لتردد 2.4GHz، اختر دائماً القنوات **1، 6، أو 11**. لتردد 5GHz، جرب القناة **36**. استخدم تطبيق 'Wi-Fi Analyzer' لترى أي القنوات فارغة عند جيرانك واختر واحدة منها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment empêcher mon fils de jouer après 22h ?",
+    "output": "Utilisez le **Contrôle Parental** de votre routeur. Vous pouvez identifier la console ou le PC de votre fils via son adresse MAC et programmer une coupure automatique d'internet tous les soirs à 22h. C'est plus efficace que de confisquer les câbles !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Beamforming' technology?",
+    "output": "Instead of broadcasting Wi-Fi in all directions like a normal light bulb, Beamforming focuses the signal directly toward your device like a flashlight. This results in a stronger signal, faster speeds, and fewer dead zones as you move around your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يسخن المودم بشكل كبير في الصيف؟",
+    "output": "المودم جهاز يعمل 24/7 ومعالجته للبيانات تولد حرارة. في صيف الجزائر، إذا لم تكن هناك تهوية، ترتفع حرارته لدرجة 'التجمد' (Freezing). حاول رفعه قليلاً عن السطح الذي يوضع عليه باستخدام أغطية قارورات مثلاً لتسمح بمرور الهواء من الأسفل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le 'Dark Web' est accessible via un routeur normal ?",
+    "output": "Oui, le routeur n'est qu'une passerelle. Pour accéder au Dark Web (réseau Tor), vous avez besoin d'un logiciel spécial comme le **Tor Browser**. Cependant, soyez prudent : c'est un endroit non censuré et risqué pour les utilisateurs non avertis.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Reset' hole on the back of the router?",
+    "output": "It’s the 'Nuclear Option.' If you hold it for 10 seconds, the router wipes everything and goes back to factory settings. Use this only if you forgot your password or the router is completely stuck. You will need to re-configure your internet login afterwards.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أحمي شبكتي من اختراق 'الوي في' بدون برامج؟",
+    "output": "أهم ثلاث خطوات: 1. عطل خاصية الـ **WPS**. 2. استخدم تشفير **WPA2-AES** أو **WPA3**. 3. اجعل كلمة السر طويلة تحتوي على رمز مثل (# أو $). هذه الخطوات تجعل اختراق شبكتك شبه مستحيل بالطرق التقليدية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon répéteur Wi-Fi affiche 'Signal faible' ?",
+    "output": "C'est l'erreur classique : vous l'avez placé là où vous n'aviez plus de Wi-Fi. Un répéteur doit être placé **à mi-chemin** entre la box et la zone morte. S'il ne reçoit pas un bon signal de la box, il ne peut rien répéter de correct.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MTU' size and should I change it to 1492?",
+    "output": "MTU defines the maximum packet size. 1492 is the standard for PPPoE (used by Algeria Telecom). Most routers set this automatically. Only change it manually if you have issues opening certain websites or if your VPN keeps disconnecting.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا احترقت لمبة 'Power' في المودم؟",
+    "output": "جرب أولاً تغيير 'الترانسفو' (المحول الكهربائي) بواحد آخر له نفس الفولت (12V). إذا لم يشتغل، فالمودم قد احترق داخلياً بسبب ضغط كهربائي مفاجئ. في هذه الحالة، يجب أخذه للوكالة التجارية لتبديله أو شراء واحد جديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Peut-on hacker un Wi-Fi juste avec un smartphone en 2026 ?",
+    "output": "C'est devenu très difficile. Les smartphones modernes n'ont pas le mode 'moniteur' nécessaire pour les attaques sérieuses. Les applications qui promettent de hacker le Wi-Fi sont souvent des arnaques pleines de virus. L'époque du hack facile via WPS est quasiment terminée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'UPnP' and why is it a security risk?",
+    "output": "UPnP allows devices to automatically open ports. While great for gaming, a virus on your PC could also use it to open a 'backdoor' and let hackers in. In 2026, the safest approach is to disable UPnP and open ports manually only for what you need.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تختفي شبكة الواي فاي تماماً عند تشغيل 'البلوتوث'؟",
+    "output": "هذا يحدث في الأجهزة القديمة لأن البلوتوث والواي فاي (2.4GHz) يستخدمان نفس الهوائي والتردد. يتصادمان فتتوقف الإنترنت. الحل هو استخدام تردد الـ **5GHz** للواي فاي، فهو لا يتأثر بالبلوتوث إطلاقاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment cacher son nom Wi-Fi (SSID) ?",
+    "output": "Dans les réglages 'Wireless', cherchez 'Hide SSID' ou 'Enable SSID Broadcast' (à décocher). Attention : vous devrez ensuite entrer manuellement le nom exact de votre réseau sur chaque nouvel appareil pour vous connecter.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' and why is it more important than 'Speed' for Zoom?",
+    "output": "Speed is how much data you can send; Latency is how fast it starts moving. For a Zoom call, you only need 3 Mbps, but you need low latency. High latency (Lag) makes people's voices overlap and causes those awkward 'No, you go ahead' moments.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني زيادة سرعة 'الفايبر' ببرامج من الإنترنت؟",
+    "output": "مستحيل. السرعة محددة من 'السنترال' برمجياً حسب اشتراكك. البرامج التي تدعي 'تسريع الإنترنت' هي مجرد وهم أو تقوم بتنظيف الكاش فقط. الطريقة الوحيدة لزيادة السرعة هي دفع اشتراك أعلى في وكالة اتصالات الجزائر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Mac se connecte au Wi-Fi du voisin au lieu du mien ?",
+    "output": "Votre Mac mémorise l'ordre de priorité des réseaux. Allez dans Réglages > Wi-Fi > Avancé, et faites glisser votre propre réseau tout en haut de la liste. Supprimez aussi les réseaux 'publics' gratuits que vous n'utilisez plus pour éviter les connexions automatiques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cat 6a' vs 'Cat 6'?",
+    "output": "Cat 6 is rated for 1 Gbps up to 100 meters. **Cat 6a** (Augmented) is rated for **10 Gbps** up to 100 meters and has better shielding against interference. For 2026 homes, Cat 6 is plenty, but Cat 6a is 'future-proof' for the next decade.",
+    "lang": "en"
+  }
+]

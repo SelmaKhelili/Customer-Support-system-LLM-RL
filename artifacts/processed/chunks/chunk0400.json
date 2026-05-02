@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Digital Twins' in 2026 sports broadcasting?",
+    "output": "During a football match at the 'Nelson Mandela Stadium', a virtual twin of the field shows heat maps and player speeds in real-time AR. It’s the logistics of 'Data-Rich Viewing'—understanding the game deeper than the naked eye can.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'الكتب الصوتية' (Audiobooks) ذكية في 2026؟",
+    "output": "لأنها تغير نبرة القارئ والموسيقى التصويرية بناءً على توتر أحداث الرواية. إذا كانت الرواية في وهران، ستسمع أصوات البحر في الخلفية. هي 'لوجستية الانغماس' التي تحول القراءة إلى تجربة سينمائية سمعية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Jeux Indépendants' algériens explosent-ils en 2026 ?",
+    "output": "Parce que les outils de création IA ont réduit les coûts de développement par dix. Une petite équipe à Annaba peut désormais créer un jeu avec des graphismes 'Triple A'. C'est la démocratisation logistique du talent créatif.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Hyper-Personalized Advertising' in 2026 streaming?",
+    "output": "Instead of showing the same car ad to everyone, the AI changes the car's color to your favorite and sets the background to your city (like Algiers). It’s the logistics of 'Contextual Marketing'—ads that feel like part of your world.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تعمل 'النظارات الذكية' كمترجم ثقافي للسياح في الجزائر؟",
+    "output": "عندما ينظر السائح إلى 'طبق كسكسي'، تظهر له معلومات حول تاريخه، مكوناته، وحتى السعرات الحرارية. في 2026، هي 'اللوجستية الثقافية الرقمية' التي تشرح هويتنا للعالم بضغطة عين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Cloud Gaming' sur mobile en 2026 ?",
+    "output": "C'est jouer à des jeux ultra-puissants sur un téléphone d'entrée de gamme, car le calcul se fait sur des serveurs distants. En Algérie, c'est la fin de la logistique du matériel cher : seul compte le débit internet pour accéder au divertissement premium.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Community-Owned Content' via DAOs?",
+    "output": "In 2026, a YouTube channel can be owned by its viewers. They vote on which topics to cover using tokens. It’s the logistics of 'Creative Democracy'—the audience becomes the boss and the financier of the creator.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي 'الحفلات الموسيقية الافتراضية' (VR Concerts)؟",
+    "output": "هي حفلات يحضرها آلاف الناس عبر 'أفاتارز' من منازلهم. في 2026، فنان جزائري يمكنه الغناء لجمهور في اليابان وأمريكا والجزائر في نفس اللحظة داخل عالم افتراضي واحد. هي 'لوجستية الترفيه بلا حدود'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Écrans Souples' changent-ils notre façon de consommer l'info ?",
+    "output": "En 2026, votre smartphone peut se déplier pour devenir une tablette de 12 pouces ou se rouler comme un stylo. C'est la logistique de la 'Portabilité Adaptative' : avoir un écran de cinéma qui tient dans la poche de son 'Seroual'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Audit' for content authenticity?",
+    "output": "A tool that proves a video was filmed by a human with a real lens. In 2026, as AI-fakes become common, this 'Logistical Seal of Reality' becomes the most important badge for journalists and documentary makers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف ساهمت 'المنصات الرقمية' في إحياء الحكايات الشعبية الجزائرية؟",
+    "output": "عبر تحويل 'قصص الجدات' إلى رسوم متحركة قصيرة باستخدام الذكاء الاصطناعي ونشرها على 'تيك توك'. في 2026، التكنولوجيا لم تقتل التراث، بل أعطته 'لوجستية عصرية' ليصل لقلوب أطفال 'جيل الألفية'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Post-Production' instantanée ?",
+    "output": "C'est une IA qui monte votre vidéo, ajoute la musique et corrige la lumière pendant que vous filmez. En 2026, la logistique du temps est vaincue : on publie du contenu de qualité pro quelques secondes après l'action.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Haptic Storytelling'?",
+    "output": "It’s books or movies that send signals to your wearable vest or gloves. If there’s an explosion on screen, you feel a gentle thud. In 2026, entertainment is a logistical coordination of sight, sound, and touch.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'الترجمة الآلية' تدعم لغة الإشارة في 2026؟",
+    "output": "لأن الكاميرات أصبحت تفهم حركات اليد وتحولها إلى صوت أو نص فوراً. هي 'لوجستية الشمول' التي تسمح لذوي الهمم بالمشاركة الكاملة في صناعة المحتوى والتواصل مع الجميع بلا حواجز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le 'Micro-Journalisme' local explose-t-il ?",
+    "output": "Grâce aux drones et au direct, chaque citoyen à Béchar ou Tizi peut devenir une agence de presse. En 2026, l'info n'est plus verticale; c'est une logistique horizontale où la vérité vient du terrain en temps réel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Algorithmic Curation' for museums?",
+    "output": "AI that looks at your interests and designs a specific path through the 'Bardo Museum' just for you. In 2026, it organizes the logistics of your visit so you only see what truly inspires you, avoiding 'Museum Fatigue'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يعمل 'نظام التنبيه المبكر' في منصات المحتوى؟",
+    "output": "هو ذكاء اصطناعي يكتشف 'خطاب الكراهية' أو التمر قبل انتشاره ويقوم بحظره آلياً. في 2026، هي 'اللوجستية الأخلاقية' التي تضمن أن الفضاء الرقمي الجزائري يبقى مكاناً للتبادل المحترم وليس للتراشق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Rupture Numérique' volontaire ?",
+    "output": "En 2026, c'est le luxe ultime : payer pour des vacances dans un hôtel à Djanet sans Wi-Fi ni réseau. C'est la logistique de la 'Déconnexion Thérapeutique' pour redécouvrir le silence et la nature brute.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Synthesia' for business training in Algiers?",
+    "output": "Using AI avatars to create training videos for employees. You type the text, and an avatar with a local accent explains the logistics of the company. It’s 10x faster and cheaper than traditional video production.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو 'التصوير الفوتوغرافي الحاسوبي' (Computational Photography)؟",
+    "output": "هو استخدام المعالج لتحسين الصور بدلاً من العدسات الضخمة. في 2026، هاتفك المتوسط يلتقط صوراً للنجوم في صحرائنا تنافس الكاميرات الاحترافية. هي 'لوجستية الضوء' التي يحددها الكود وليس الزجاج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Jeux VR' sont-ils utilisés en rééducation ?",
+    "output": "Parce qu'ils motivent les patients à faire des mouvements précis en s'amusant. En 2026, la logistique de la santé fusionne avec le jeu : soigner son dos ou son bras devient une quête épique dans un monde virtuel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic Soundtrack' in 2026 e-books?",
+    "output": "As you read a suspenseful scene, the background music automatically increases in tempo. If you read slowly, the music lingers. It’s the logistics of 'Adaptive Atmosphere' tailored to your reading speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'المنصات الجزائرية' في بيع الفن الرقمي (NFTs)؟",
+    "output": "عبر توفير سوق للمصممين لبيع لوحاتهم المستوحاة من التراث الجزائري للعالم بالعملة الرقمية. في 2026، هي 'اللوجستية المالية للفن' التي حررت المبدع من قيود المعارض التقليدية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Télévision Holographique' ?",
+    "output": "Ce n'est plus une boîte, mais un projecteur qui affiche les infos ou le sport au milieu de votre salon en 3D. En 2026, regarder le '20h' c'est avoir le présentateur assis virtuellement en face de vous. Logistique de la présence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Social Audio' 2.0?",
+    "output": "Live rooms where AI live-translates speakers. An Algerian can talk to a Brazilian in real-time, both hearing their own language. It’s the logistics of 'Universal Dialogue'—breaking the final barrier of human connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'الرياضة الإلكترونية' (e-Sports) تدرس في المدارس الجزائرية؟",
+    "output": "لأنها تنمي التفكير الاستراتيجي، العمل الجماعي، والسرعة اللوجستية في اتخاذ القرار. في 2026، هي معترف بها كرياضة ذهنية رسمية تفتح آفاقاً مهنية جديدة في صناعة التكنولوجيا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Filtres AR' sont-ils des outils de vente ?",
+    "output": "En 2026, vous n'essayez plus des vêtements en magasin. Vous utilisez un filtre sur votre miroir intelligent pour voir le rendu exact sur vous. C'est la logistique de l'essayage instantané qui réduit les retours de colis.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Driven Scriptwriting'?",
+    "output": "In 2026, writers use AI to brainstorm plot twists or check for 'plot holes' in their stories. It doesn't write the soul of the book, but it handles the logistics of consistency, making sure the hero doesn't forget their keys in chapter 2.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تعمل 'منصات البث' على تقليل استهلاك البيانات في الجزائر؟",
+    "output": "عبر استخدام خوارزميات ضغط 'عصبية' توفر جودة عالية جداً بنصف حجم البيانات السابق. في 2026، هي 'لوجستية التوفير' التي تسمح بمشاهدة أفلام 4K حتى مع اشتراكات الإنترنت البسيطة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'V-Commerce' (Virtual Commerce) ?",
+    "output": "C'est faire ses courses dans un supermarché virtuel avec son casque VR et recevoir les produits chez soi 1h après. En 2026, c'est la logistique du confort total : le plaisir du shopping sans la fatigue du déplacement.",
+    "lang": "fr"
+  }
+]

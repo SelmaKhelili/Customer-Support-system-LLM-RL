@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف أعرف أن كابل الإيثرنت الذي اشتريته أصلي؟",
+    "output": "1. الملمس: الكابل الأصلي يكون مرناً وليس بلاستيكياً يابساً. 2. الكتابة: يجب أن تجد مطبوعاً عليه **Category 6** ودرجة تحمل الحرارة. 3. الأداء: جربه بين حاسوبين؛ إذا لم تصل السرعة لـ 1000 Mbps (1 Gbps)، فهو إما مقلد أو Cat5 قديم تم تغيير ملصقه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi s'arrête quand je reçois un appel sur mon fixe ?",
+    "output": "C'est le problème classique de l'ADSL sans **Filtre (Splitter)**. Le signal vocal interfère avec le signal internet. Vérifiez que chaque prise téléphone de la maison a bien son petit boîtier filtre. Si vous avez la fibre, ce problème n'existe plus du tout.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it okay to put my router on top of my PC case?",
+    "output": "Bad idea. Your PC case is a giant metal box that blocks signals, and it also generates a lot of electrical noise and heat. Keeping your router there is like trying to shout from inside a metal bucket. Move it at least 1 meter away for a cleaner signal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ 'Ping' والـ 'FPS'؟",
+    "output": "الـ **FPS** هو سرعة حاسوبك في عرض الصور (قوة الجرافيك). الـ **Ping** هو سرعة تواصل حاسوبك مع السيرفر عبر الإنترنت. إذا كان الـ FPS منخفضاً فاللعبة 'ثقيلة'، وإذا كان الـ Ping عالياً فاللعبة 'تقفز' (Lag) والأعداء يختفون ويظهرون فجأة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment limiter le temps d'écran de mes enfants depuis la box ?",
+    "output": "Allez dans **Contrôle Parental** (Parental Control). Vous pouvez définir des plages horaires (ex: couper le Wi-Fi de leur tablette de 21h à 7h). En 2026, c'est bien plus efficace que de leur courir après pour leur demander de lâcher leur téléphone !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and how does it ruin your Zoom calls?",
+    "output": "Bufferbloat happens when your router gets 'constipated' with too much data. While someone is downloading a game, your Zoom video freezes. The fix is **SQM (Smart Queue Management)**, which prioritizes small, important packets (voice/video) over big, bulky ones (downloads).",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقوية الواي فاي باستخدام علبة كوكاكولا؟",
+    "output": "نعم، هي خدعة قديمة لكنها تعمل تقنياً. قص علبة الألمنيوم على شكل نصف دائرة وضعها خلف الهوائي (Antenna). الألمنيوم يعكس الموجات في اتجاه واحد بدلاً من تشتتها في كل مكان. ستتحسن الإشارة في الجهة المقابلة للعلبة وتضعف خلفها تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les adresses IP commencent souvent par 192.168 ?",
+    "output": "Ce sont des adresses 'privées' réservées exclusivement aux réseaux locaux. Elles sont gratuites et non routables sur l'internet public. C'est comme avoir des numéros de chambres internes dans un hôtel ; chaque hôtel peut avoir une chambre 101 sans que le facteur ne se trompe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Golden Rule' for router placement in 2026?",
+    "output": "High, Central, and Open. **High**: Above eye level. **Central**: In the middle of the house, not in the corner room. **Open**: Not inside a cabinet or behind a TV. Follow this, and you'll solve 80% of your Wi-Fi complaints instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب مني بعض المواقع إغلاق الـ 'AdBlock'؟",
+    "output": "لأن هذه المواقع تعتمد على الإعلانات لتدفع ثمن سيرفراتها ورواتب موظفيها. في 2026، أصبحت المواقع أكثر ذكاءً في كشف مانع الإعلانات. يمكنك إضافتها لـ 'القائمة البيضاء' إذا كنت تثق بها، أو استخدام متصفح **Brave** الذي يحجبها بشكل أكثر ذكاءً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce dangereux d'habiter à côté d'une antenne relais 5G ?",
+    "output": "Selon les normes internationales de 2026, non. Les ondes 5G sont 'non-ionisantes', ce qui signifie qu'elles n'ont pas assez d'énergie pour endommager l'ADN humain. Elles sont bien moins puissantes que la lumière du soleil ou les rayons X médicaux. Vous recevez plus d'ondes de votre propre téléphone que de l'antenne au loin.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Upstream Burst' in Fiber connections?",
+    "output": "It's a temporary boost in upload speed. Since most people only download, the ISP sometimes allows your modem to 'burst' its upload speed for a few seconds to send a large file or start a video stream quickly. It makes the connection feel snappier than it actually is.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أحمي خصوصيتي عند استخدام 'الواي فاي' في المقهى؟",
+    "output": "1. لا تدخل أبداً لموقع البنك أو بريدك الحساس. 2. استخدم **VPN** دائماً لتشفير بياناتك. 3. في إعدادات الويندوز، اجعل الشبكة 'Public' لكي لا يتمكن الآخرون من رؤية ملفات حاسوبك. 4. عطل ميزة الاتصال التلقائي بالشبكات المفتوحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion est-elle lente sur mon VPN ?",
+    "output": "Le VPN crypte vos données et les envoie à un serveur distant, ce qui ajoute un détour. Si vous êtes à Alger et que votre VPN est sur 'USA', vos données font le tour du monde ! En 2026, choisissez un serveur en **France** ou en **Espagne** pour garder une vitesse optimale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SSID Stealth' and does it actually help?",
+    "output": "It’s hiding your Wi-Fi name. It doesn't hide you from 'pro' hackers (they can still see the signals), but it stops neighbors and random kids from trying to guess your password. It’s like hiding your front door behind some bushes—it won't stop a burglar, but it prevents 'looky-loos'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا سقط المودم في الماء؟",
+    "output": "1. افصل الكهرباء فوراً (أهم خطوة!). 2. لا تحاول تشغيله لتجربته. 3. جففه من الخارج وضعه في مكان فيه تيار هوائي (لا تستخدم مجفف الشعر الساخن لأنه يذيب البلاستيك). 4. اتركه 48 ساعة قبل المحاولة. إذا كنت محظوظاً، سيعمل؛ وإلا فالدوائر الداخلية قد احترقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'DNS Sinkhole' ?",
+    "output": "C'est un DNS (comme Pi-hole) qui 'avale' les requêtes vers les serveurs de pub. Quand votre téléphone demande 'ads.google.com', le sinkhole répond 'n'existe pas'. Résultat : la pub ne s'affiche jamais et votre page charge plus vite. C'est le niveau pro du blocage de pub en 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Airtime Fairness' and should I turn it off?",
+    "output": "Keep it **ON**. Airtime Fairness prevents old, slow devices from 'monopolizing' the router. Without it, a 2010 laptop downloading a file can slow down every 2026 iPhone in the house. It forces every device to wait its turn fairly based on time, not data amount.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تفتح صفحة 'مودم الألياف' 192.168.1.1 أحياناً؟",
+    "output": "قد يكون العنوان مختلفاً (جرب 192.168.100.1). أو أنك تستخدم VPN؛ الـ VPN يوجه حركة بياناتك للخارج ويمنعك من رؤية 'البوابة المحلية'. أطفئ الـ VPN وحاول مجدداً، أو جرب متصفحاً مختلفاً تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma fibre est 'bridée' par mon routeur ?",
+    "output": "Branchez un PC en direct par câble. Si vous avez 300 Mbps. Repassez en Wi-Fi à 1 mètre : si vous tombez à 50 Mbps, c'est que votre Wi-Fi est mal réglé ou que votre routeur est trop vieux. En 2026, le Wi-Fi doit pouvoir égaler le câble sur de courtes distances.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MAC Address Randomization' on Android/iOS?",
+    "output": "It’s a privacy feature. Your phone gives a 'fake' ID to every Wi-Fi it joins so you can't be tracked across different locations. If you use 'MAC Filtering' at home to block people, you might accidentally block yourself! Disable it only for your home network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'بينغ' في الجزائر سيتحسن مستقبلاً؟",
+    "output": "في 2026، التحسن يعتمد على أمرين: الأول هو تعميم الألياف البصرية (Fiber) لتقليل التأخير المحلي، والثاني هو جلب سيرفرات الشركات العالمية (مثل Google و Riot Games) لتوضع داخل الجزائر (Data Centers). بدون هذه السيرفرات، ستبقى بياناتنا 'تسافر' لأوروبا وتعود، مما يبقي البينغ فوق 30ms.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les joueurs disent 'L2 pour gagner' ?",
+    "output": "C'est une blague de gamers (souvent sur FIFA ou Call of Duty). Cela fait référence à une touche de la manette, mais dans le contexte réseau, ça veut dire 'Câble Cat6' (Layer 2). Rien ne remplace la stabilité physique du câble pour gagner une partie en ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPS PIN Brute Forcing'?",
+    "output": "It's a way hackers get into your Wi-Fi. They use a program that tries all 8-digit PIN combinations for your WPS button. It takes about 4 to 10 hours. This is why you should **DISABLE WPS** in your settings; it’s like leaving a spare key under a very obvious doormat.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'WLAN' و 'Wi-Fi'؟",
+    "output": "الـ **WLAN** هو اسم الشبكة المحلية اللاسلكية بشكل عام (Wireless Local Area Network). أما الـ **Wi-Fi** فهو العلامة التجارية والتقنية المحددة التي نستخدمها لبناء هذه الشبكة. هما نفس الشيء في الاستخدام اليومي، لكن WLAN هو المصطلح التقني الأوسع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment cacher son activité internet à son employeur ?",
+    "output": "Si vous utilisez le Wi-Fi du bureau, ils peuvent tout voir (via les logs du pare-feu). La seule solution efficace est un **VPN**. Cela crée un tunnel crypté. Votre patron verra que vous êtes connecté à un VPN, mais il ne pourra pas savoir si vous travaillez ou si vous regardez des vidéos de chats.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the '5GHz vs 2.4GHz' trade-off?",
+    "output": "**2.4GHz**: Long distance, slow speed, high interference (goes through walls). **5GHz**: Short distance, super fast, low interference (hates walls). In 2026, if you are in the same room as the router, use 5GHz. If you are in the kitchen two walls away, 2.4GHz is your friend.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني تحديث متصفح 'جوجل كروم' باستمرار؟",
+    "output": "لأن الهاكرز يكتشفون ثغرات جديدة يومياً. التحديثات في 2026 ليست لإضافة ألوان جديدة فقط، بل لإغلاق 'أبواب خلفية' قد تسمح للمواقع الخبيثة بسرقة باسوورداتك أو بيانات بطاقتك البنكية. لا تهمل هذا الزر الأحمر أبداً!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce qu'une cage de Faraday bloque le Wi-Fi ?",
+    "output": "Absolument. Si vous mettez votre routeur dans une boîte métallique, aucun signal ne sortira. C'est pour ça que si vous vivez dans une maison avec beaucoup de ferraille dans les murs (béton armé épais), votre Wi-Fi aura beaucoup de mal à passer d'une pièce à l'autre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Bursting' in gaming?",
+    "output": "It's a synchronization error. Your game client sends a bunch of data at once instead of a smooth stream. To the other players, you look like you're 'teleporting'. It’s usually caused by a congested Wi-Fi channel. Switch to a less crowded channel or use Ethernet.",
+    "lang": "en"
+  }
+]

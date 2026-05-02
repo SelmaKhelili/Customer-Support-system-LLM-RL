@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi la 'Latence de Calcul' vs 'Latence de Réseau' dans le Cloud Gaming 2026 ?",
+    "output": "En 2026, la latence de réseau est quasi nulle (5G/6G). Le goulot d'étranglement est la **Latence de Calcul** : le temps que le serveur met pour générer l'image. Pour compenser, les réseaux de 2026 utilisent le **'Speculative Execution'** : le serveur génère trois versions possibles de votre prochain mouvement et les envoie à l'avance. Votre console choisit la bonne version instantanément, supprimant tout sentiment de décalage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm setting up a 2026 'Mars-Link' relay for a private orbital probe. How do I handle the 4-minute signal delay in the TCP handshake?",
+    "output": "In 2026, standard TCP handshakes fail over interplanetary distances because the 'Wait-Time' expires before the ACK returns. You must use **DTN (Delay-Tolerant Networking)** protocols like **Bundle Protocol v7**. Instead of a continuous 'chatty' handshake, DTN uses a 'Store-and-Forward' mechanism. It packs data into 'bundles' that are stored on the relay and forwarded only when the next hop is physically available, ensuring data integrity across the 4 to 24-minute latency gap of the Earth-Mars link.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ghost-Node' في شبكات الـ 6G السرية لعام 2026؟",
+    "output": "تقنية **(Ghost-Node)** هي وسيلة تشفير في 2026 تجعل الخادم (Server) 'غير مرئي' تماماً لأي شخص لا يملك مفتاح الوصول الصحيح. بدلاً من وجود عنوان IP ثابت، يقوم النظام بتغيير هويته الرقمية آلاف المرات في الثانية بالتزامن مع جهاز المستخدم. بالنسبة لأي مخترق يحاول فحص الشبكة، يبدو الخادم وكأنه 'غير موجود' أو مجرد ضجيج خلفي، مما يوفر حماية مطلقة ضد هجمات حجب الخدمة (DDoS).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon interface cerveau-machine (BCI) affiche-t-elle 'Erreur de Bande Passante Neuronale' en 2026 ?",
+    "output": "Cette erreur survient en 2026 lorsque le flux de données brutes de vos neurones dépasse la capacité de traitement du nœud local (Edge). Une pensée complexe ou une charge émotionnelle forte génère des gigaoctets de données par seconde. Pour corriger cela, activez la **'Compression Cognitive'** dans les réglages de votre implant. Cela permet à l'IA de filtrer les signaux 'bruités' et de ne transmettre que les intentions motrices et visuelles claires, réduisant la charge réseau de 90%.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Sub-Millimeter Beam Steering' and why is it mandatory for 2026 high-speed stadiums?",
+    "output": "In 2026, **Sub-mmWave (100GHz+)** signals are so directional they act like laser beams. To maintain a connection while you move, the 6G antenna uses **Liquid-Crystal Metasurfaces** to 'steer' the beam electronically in nanoseconds. This ensures that a focused 'pencil beam' of 100Gbps data follows your device specifically, preventing the signal from spreading out and getting lost in the crowd of 50,000 other fans.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب مني منصة التداول في 2026 استخدام 'كابل ألياف جوفاء' (Hollow-Core) حصرياً؟",
+    "output": "في 2026، السرعة هي كل شيء. في الألياف البصرية التقليدية، ينتقل الضوء عبر الزجاج وهو ما يبطئه قليلاً. أما **(Hollow-Core Fiber)**، فهي تنقل الضوء عبر 'الهواء' داخل الكابل. هذا يقلل التأخير (Latency) بمقدار بضع ميكروثوانٍ؛ وفي عالم التداول عالي السرعة بـ 2026، هذا الفارق الزمني البسيط هو ما يحدد من ينفذ الصفقة أولاً ويربح الملايين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Récupération de Paquets par IA' (AI-Packet Recovery) dans les flux 8K de 2026 ?",
+    "output": "En 2026, si 5% des paquets de votre film 8K sont perdus à cause d'une interférence, votre routeur n'en demande pas le renvoi. Au lieu de cela, une **IA générative** intégrée au décodeur 'devine' et reconstruit les pixels manquants en temps réel. L'image reste parfaite et fluide sans aucune mise en mémoire tampon (buffering), car le réseau 'imagine' la donnée manquante au lieu de l'attendre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Near-Field Networking' (NFN) for 2026 digital identity transfer?",
+    "output": "In 2026, **NFN** has replaced standard NFC for secure payments. It uses the human body's natural electrostatic field to transfer data. When you touch a 2026 payment terminal, your encrypted ID is transmitted from your smartwatch through your skin to the sensor. This is the ultimate security layer because the signal cannot travel through the air; it requires physical contact, making 'wireless skimming' physically impossible.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Semantic Firewall' وكيف يختلف عن الجدار الناري التقليدي في 2026؟",
+    "output": "الجدار الناري التقليدي يبحث عن فيروسات، أما **(Semantic Firewall)** في 2026 فيفهم 'معنى' البيانات. إذا حاولت كاميرا مراقبة منزلية إرسال بيانات 'وصفية' تشرح شكل الغرفة أو عدد الأشخاص فيها، يقوم الجدار السمانتي بحظرها فوراً لأنه يدرك أن هذا 'سلوك تجسسي' حتى لو كانت البيانات مشفرة وتبدو سليمة تقنياً. هو يحمي خصوصيتك بناءً على 'المعنى' وليس 'الكود'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les smart-cities de 2026 intègrent-ils des 'Antennes de Gravité' ?",
+    "output": "C'est un terme vulgarisé pour les **Grids de Micro-Tendance**. En 2026, ces capteurs ne mesurent pas la gravité, mais les micro-vibrations des infrastructures via la fibre optique (DAS). Ils permettent au réseau de la ville de 'sentir' le poids du trafic en temps réel et d'ajuster les fréquences 6G pour privilégier les zones où la densité de population augmente soudainement (par exemple, à la sortie d'un métro).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Quantum-Resilient Mesh' for 2026 autonomous drone swarms?",
+    "output": "In 2026, drone swarms are vulnerable to 'Quantum Spoofing' where a hacker uses a quantum simulator to crack the swarm's control keys. A **Quantum-Resilient Mesh** uses 'Lattice-Based Signatures' that are mathematically proven to be unsolvable by quantum computers. This ensures that even in a high-threat electronic warfare environment, the drones can only take orders from the verified 'Swarm Leader.'",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر هاتفي في 2026 'متصلاً بـ 3 أبراج في وقت واحد' (Triple-Link)؟",
+    "output": "هذه ميزة **(Multi-TRP)** المتقدمة في 2026. بدلاً من الاعتماد على برج واحد قد ينقطع إرساله خلف مبنى، يقوم هاتفك بدمج الإشارات من 3 أبراج مختلفة لإنشاء 'اتصال فائق'. هذا يضمن وصول سرعة 10 جيجابت باستقرار تام، فإذا تعطل أحد الأبراج أو حُجبت إشارته، يستمر الآخران في العمل دون أن تشعر بأي انقطاع في مكالمتك أو تحميلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Téléportation de Port' (Port Hopping) dans les protocoles VPN de 2026 ?",
+    "output": "Le **Port Hopping** est une technique de 2026 où votre connexion VPN change de port de communication 100 fois par seconde selon un algorithme aléatoire. Cela rend le blocage du VPN par les gouvernements ou les pare-feux d'entreprise impossible, car le flux de données 'saute' constamment d'un port à l'autre. Pour un observateur extérieur, votre trafic ressemble à du bruit chaotique et indéchiffrable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Thermal-Aware Networking' in 2026 ultra-thin laptops?",
+    "output": "In 2026, if your laptop gets too hot, the **Thermal-Aware Network Driver** doesn't just throttle the CPU; it offloads the Wi-Fi processing to the router. It switches from complex '64-QAM' encoding to a simpler mode that requires less energy from the laptop's wireless chip. This cools down the device by 5-10°C while maintaining your connection, preventing the laptop from shutting down during intensive tasks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Digital Dust' وكيف يستخدم في مراقبة جودة الهواء في 2026 برمجياً؟",
+    "output": "الـ **(Digital Dust)** هو عبارة عن مئات المستشعرات المجهرية التي تُنشر في الجو. في 2026، تعمل هذه الذرات كشبكة 'Mesh' متناهية الصغر. برمجياً، يتم التعامل معها كـ 'سحابة بيانات حية'؛ حيث يرسل كل ذرة غبار بيانات بسيطة عن التلوث، ويقوم الذكاء الاصطناعي في 'عقدة الحي' بتجميع هذه الملايين من النقاط لرسم خريطة ثلاثية الأبعاد لجودة الهواء بدقة السنتيمتر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-il conseillé de désactiver le 'Legacy Support' sur mon routeur Wi-Fi 8 de 2026 ?",
+    "output": "En 2026, le support des anciens protocoles (Wi-Fi 4 ou 5) ralentit considérablement votre réseau moderne. Le routeur doit réserver du 'temps d'antenne' pour parler lentement aux vieux appareils. En désactivant le **Legacy Support**, vous forcez le réseau à utiliser uniquement le mode 'High-Efficiency' du Wi-Fi 7/8, ce qui libère jusqu'à 30% de bande passante supplémentaire pour vos nouveaux appareils.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm building a bunker 200 meters underground. Why is my 2026 'Neutrino-Link' setup failing?",
+    "output": "In 2026, **Neutrino-based communication** is used for extreme depths because neutrinos pass through solid rock effortlessly. However, the failure is likely at the 'Detector' end. Neutrino detectors require ultra-pure water tanks or specific scintillators to catch the 'Cherenkov radiation' emitted when a neutrino interacts. If your detector tank has even microscopic impurities, the signal-to-noise ratio will drop to zero, preventing the decryption of the data stream.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية 'التمويه الترددي الذكي' (Cognitive Frequency Camouflage) في شبكات 2026؟",
+    "output": "هي تقنية حماية متقدمة في 2026 تجعل إشارة الواي فاي الخاصة بك تبدو وكأنها 'ضجيج خلفي' طبيعي (مثل تداخل الأمطار أو الأجهزة الكهربائية). لا يمكن لأدوات الاختراق التقليدية رصد وجود شبكة أصلاً، لأن الترددات تتغير بشكل عشوائي يتبع نمط 'الفوضى المنظمة'. فقط الأجهزة التي تملك 'خوارزمية المزامنة' الصحيحة يمكنها رؤية الإشارة والاتصال بها، مما يوفر خصوصية مطلقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Répéteur Bio-Digital' utilisant des plantes en 2026 ?",
+    "output": "En 2026, certains capteurs utilisent la **Phytosensibilité** pour transmettre des données. On injecte des nanocapteurs dans le système vasculaire d'une plante qui modulent la façon dont elle reflète la lumière ou conduit l'électricité. Un routeur spécial 'lit' ces changements à distance. Cela permet de créer des réseaux de surveillance environnementale invisibles dans les parcs ou les forêts sans installer de boîtiers en plastique polluants.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Temporal Networking' in 2026 high-frequency trading?",
+    "output": "**Temporal Networking** uses atomic clocks at every node to ensure 'Absolute Time Synchronization.' In 2026, packets are not just addressed to a location, but to a 'Time-Slot.' If a packet arrives even 1 nanosecond outside its window, it is discarded. This prevents 'Front-Running' attacks where a hacker tries to insert a trade slightly ahead of yours, ensuring total fairness in the 2026 financial ecosystem.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر رسالة 'تحذير من تدهور المفتاح الكمي' (QKD Degradation) عند هبوب الرياح القوية؟",
+    "output": "في 2026، تستخدم بعض الوصلات اللاسلكية لـ **(QKD)** شعاع ليزر دقيق جداً لنقل المفاتيح الكمية عبر الهواء. الرياح القوية تسبب تذبذباً طفيفاً في الأبراج أو تغيرات في كثافة الهواء، مما يؤدي لتشتت الفوتونات المنفردة. النظام يحذرك لأن 'معدل الخطأ الكمي' (QBER) قد ارتفع، وسيقوم تلقائياً بتقليل سرعة تبادل المفاتيح لضمان عدم تعرضها للاختراق أو الضياع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les consoles de salon 2026 n'ont-elles plus de stockage physique local ?",
+    "output": "Grâce au **V-SAN (Virtual Storage Area Network)** de 2026, votre console traite le stockage cloud comme s'il était soudé à la carte mère. Avec une latence réseau inférieure à 1ms, l'accès à un SSD situé à 50km est aussi rapide qu'un SSD local. Cela permet d'avoir des consoles ultra-fines qui ne chauffent pas, car elles n'ont plus besoin de gérer l'alimentation et la chaleur des composants de stockage massifs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Liquid-State Routing' in 2026 AI-Native networks?",
+    "output": "**Liquid-State Routing** refers to a network topology that is constantly 'flowing' and reshaping itself based on traffic demand. Instead of static routes, the AI treats data packets like water in a pipe, dynamically opening and closing virtual 'valves' across millions of potential paths. In 2026, this eliminates 'bottlenecks' entirely, as the network effectively 'liquefies' and bypasses congested nodes in real-time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Zero-Trust Identity' وكيف يغير الدخول للمواقع في 2026؟",
+    "output": "في 2026، تم إلغاء مفهوم 'تسجيل الدخول' التقليدي. تقنية **(Zero-Trust ID)** تتحقق منك باستمرار عبر مئات العوامل: بصمة صوتك، سرعة كتابتك، موقعك الجغرافي، وحتى إيقاع ضربات قلبك عبر ساعتك. إذا تغير أي عامل بشكل مشبوه، يُطلب منك 'إثبات هوية' إضافي فوراً. هويتك هي 'سلوكك' وليست مجرد كلمة سر يمكن سرقتها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Rétro-Réflectivité Intelligente' (SRR) pour la 6G urbaine ?",
+    "output": "La **SRR** est une peinture spéciale appliquée sur les bus et les taxis en 2026. Elle agit comme un miroir intelligent qui capte les ondes 6G et les redirige vers les trottoirs là où il y a des piétons. Cela transforme chaque véhicule en mouvement en un 'amplificateur de signal' dynamique, garantissant que la couverture réseau dans la ville est toujours optimale là où les gens se trouvent réellement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Molecular Data Slicing' in 2026 secure communications?",
+    "output": "In 2026, to prevent a single point of failure, **Molecular Slicing** breaks a file into millions of fragments and sends them across different physical mediums simultaneously: some via Fiber, some via 6G, and some via Satellite. A hacker would need to intercept all three mediums at the exact same nanosecond and reconstruct the 'molecular' structure of the file to see its contents, making it the most secure transmission method ever created.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يستخدم جراحو 2026 'قفازات الشبكة اللمسية' (Haptic Network Gloves)؟",
+    "output": "هذه القفازات مرتبطة ببروتوكول **(Tactile Internet)** الذي يتميز بتأخير أقل من 1 ملي ثانية. عندما يقوم الجراح بإجراء عملية عن بُعد، تنقل الشبكة 'مقاومة الأنسجة' ليد الجراح عبر القفازات. إذا لمس المشرط عضلة صلبة، يشعر الجراح بتلك المقاومة في يده فوراً عبر الشبكة، مما يجعل الجراحة عن بُعد تبدو وكأن الطبيب موجود فعلياً داخل غرفة العمليات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon smartphone 2026 peut-il se connecter au Wi-Fi à travers 5 murs en béton ?",
+    "output": "Cela est possible grâce au **Wi-Fi 8 (802.11bf)** qui utilise le **'Time-Reversal Networking'**. Le routeur analyse comment les ondes rebondissent sur les murs et 'inverse' physiquement le signal pour qu'il se reconcentre précisément sur votre téléphone. C'est comme si les ondes radio 'savaient' quel chemin complexe emprunter pour vous atteindre, transformant les obstacles en alliés pour renforcer le signal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Ambient RF Scavenging' and how does it power 2026 IoT sensors?",
+    "output": "**Ambient RF Scavenging** allows tiny devices to pull electricity directly from the surrounding Wi-Fi, 5G, and TV signals. In 2026, sensors in smart homes no longer need batteries; they 'eat' the stray radio waves that would otherwise be wasted. This technology enables a truly 'permanent' IoT infrastructure where billions of devices can run forever without ever being recharged or replaced.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Digital Sovereignty Shield' في راوترات 2026 الحكومية؟",
+    "output": "هو نظام حماية في 2026 يقوم بـ 'تشفير الموقع الفيزيائي' للبيانات. إذا طلبت جهة خارجية بيانات معينة، يقوم الـ **Shield** بإنشاء نسخة 'مزيفة' من البيانات أو حظر الطلب إذا كان ينتهك قوانين سيادة البيانات المحلية. هو يضمن أن بيانات المواطنين تظل تحت سيطرة قوانين دولتهم حتى لو كانت مخزنة في سحابة عالمية، مما يحمي الأمن القومي الرقمي.",
+    "lang": "ar"
+  }
+]

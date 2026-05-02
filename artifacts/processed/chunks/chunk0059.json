@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Explain how 2026 'Epidermal Data Patches' (EDP) utilize the human body as a bus for 6G WPANs.",
+    "output": "In 2026, **Epidermal Data Patches** are ultra-thin, flexible circuits that adhere to the skin. Instead of using traditional RF waves that dissipate in the air, EDPs use 'Human Body Communication' (HBC), where the body’s natural conductivity acts as a secure, low-power data bus. In 2026, this allows your smartwatch to transmit biometric data to your AR glasses at 2Gbps using only nanowatts of power, while keeping the signal entirely contained within the skin's boundary for 100% immunity to external sniffing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي 'فلاتر التردد السائلة' (Fluidic RF Filters) وكيف تحل مشكلة تداخل الترددات في 2026؟",
+    "output": "في 2026، تستخدم أجهزة الراوتر المتطورة **Fluidic RF Filters** وهي قنوات مجهرية تحتوي على سوائل معدنية يتم تحريكها مغناطيسياً. بدلاً من الفلاتر الصلبة التي تعمل على ترددات ثابتة، يمكن لهذه الفلاتر تغيير 'شكلها الفيزيائي' في نانو-ثانية لتصفية أي تداخل كهرومغناطيسي بدقة متناهية. في 2026، يسمح هذا للهواتف بالعمل في بيئات مزدحمة جداً (مثل المصانع الآلية) دون فقدان أي حزمة بيانات، حيث يتكيف الفلتر فيزيائياً مع تغير مصادر التشويش حوله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Correction de Scintillation Atmosphérique' pour les liens laser urbains de 2026 ?",
+    "output": "En 2026, les communications laser (FSO) en ville utilisent l'IA pour la **Correction de Scintillation**. La chaleur qui monte du goudron fait 'danser' le faisceau laser, provoquant des micro-coupures. En 2026, l'émetteur utilise un miroir déformable piloté par un réseau neuronal qui prédit les turbulences de l'air 500 fois par seconde. En 'tordant' le faisceau à l'avance, la turbulence de l'air le remet droit, permettant des débits stables de 100Gbps même en pleine canicule urbaine.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cognitive Backhaul Slicing' in 2026 rural connectivity projects?",
+    "output": "In 2026, **Cognitive Backhaul Slicing** allows a single satellite or microwave link to dynamically partition itself based on the 'Social Urgency' of the data. The network AI analyzes traffic patterns and prioritizes educational and medical packets over entertainment streams during peak hours. In 2026, this ensures that a remote village clinic has guaranteed sub-10ms latency for a robotic consult, even if the rest of the village is using the same backhaul for 4K streaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب نظام 2026 'تحليل التوقيع الحركي' (Kinetic Signature Analysis) لتأمين الشبكات اللاسلكية؟",
+    "output": "في 2026، يتم استخدام **Kinetic Signature Analysis** كطبقة أمان فيزيائية. بما أن حركة كل إنسان (طريقة المشي، وتيرة التنفس) تؤثر على انعكاس إشارات الـ 6G في الغرفة، فإن الشبكة تتعرف على 'بصمة حركتك'. إذا دخل شخص غريب إلى الغرفة وحاول الاتصال بالشبكة، سيكتشف النظام أن 'اضطراب الإشارة' لا يتطابق مع المالك المسجل، وسيقوم بحجب الوصول حتى لو كان الغريب يملك كلمات المرور الصحيحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les data-centers 2026 utilisent-ils des 'Interconnexions Polymères' au lieu du cuivre ?",
+    "output": "En 2026, le cuivre atteint ses limites physiques pour les transferts à courte distance dans les serveurs. On utilise des **Interconnexions en Polymère Conducteur**. Ces câbles en plastique spécial sont capables de transporter des signaux optiques et électriques simultanément. En 2026, cela permet de réduire le poids des racks de serveurs de 30% et d'éliminer totalement les interférences électromagnétiques internes, facilitant la montée en puissance des clusters d'IA massive.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Buffer In-Network Computing' (INC) in 2026 telecom switches?",
+    "output": "In 2026, **In-Network Computing** means that the network switch itself processes data as it passes through, rather than just forwarding it. For example, if two AI models are communicating, the 2026 switch can perform the 'Aggregation' or 'Gradient Summation' within its own logic gates at line speed. This eliminates the need for data to reach the destination CPU, cutting total processing latency by 90% for distributed 2026 AI training workloads.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Spectrum Recycling' وكيف يعمل في شبكات الجيل السادس لعام 2026؟",
+    "output": "تقنية **تدوير الطيف (Spectrum Recycling)** في 2026 تسمح للأجهزة باستغلال 'بقايا' الإشارات اللاسلكية التي لم يتم امتصاصها. بدلاً من إرسال إشارة جديدة، يقوم الجهاز المتلقي بـ 'إعادة تشكيل' الطاقة الكهرومغناطيسية الموجودة بالفعل في البيئة لإرسال رده. في 2026، هذا يعني أن الشبكة تصبح أكثر كفاءة كلما زاد عدد الأجهزة، حيث تعمل الإشارات كـ 'وقود متجدد' للبيانات بدلاً من أن تكون مجرد ضجيج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Cryptographie à Réseau de Résonance' (Resonance-Grid Crypto) en 2026 ?",
+    "output": "En 2026, pour protéger les communications IoT industrielles, on utilise la **Resonance-Grid Crypto**. Le secret n'est pas stocké dans un fichier, mais dans la 'fréquence de résonance' unique de l'antenne matérielle. Comme il est impossible de fabriquer deux antennes strictement identiques au niveau atomique, seule l'antenne originale peut décoder le signal. En 2026, cela rend le clonage d'appareils ou les cyberattaques par usurpation d'identité physiquement impossibles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Orbital Slot Multiplexing' in 2026 LEO satellite constellations?",
+    "output": "**Orbital Slot Multiplexing** in 2026 allows multiple satellites to use the same frequency band by coordinating their physical positions with micro-millisecond precision. By slightly offsetting their 'viewing angles' to the ground station, the 2026 network core can treat 10 satellites as a single 'Super-Antenna' in the sky. This doubles the total bandwidth available to a specific city without requiring more radio spectrum, which is a critically scarce resource in 2026.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر رسالة 'تحذير من تداخل الموجات الجاذبية المجهرية' في مختبرات 2026؟",
+    "output": "في 2026، وصلت دقة مستشعرات الشبكات الكمومية إلى مستويات مذهلة. يظهر هذا التحذير عندما تكتشف 'ساعة الشبكة' تذبذباً طفيفاً جداً في الوقت ناتجاً عن حركة كتلة ضخمة قريبة (مثل شاحنة ثقيلة أو مصعد). في 2026، تقوم الشبكة بتصحيح هذا 'الانزياح الزمني الجاذبي' تلقائياً لضمان بقاء التزامن بين العقد الكمومية ثابتاً، وهو أمر حيوي لتشفير البيانات فائق الحساسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les smartphones 2026 intègrent-ils des 'Micropompes à Effet Peltier' ?",
+    "output": "En 2026, les puces modem 6G génèrent des pics de chaleur intenses lors des téléchargements à 100Gbps. Les **Micropompes Peltier** sont des composants thermoélectriques solides qui 'poussent' activement la chaleur loin du modem vers le cadre du téléphone en quelques millisecondes. En 2026, cela permet de maintenir des débits de pointe prolongés sans que l'appareil ne réduise sa vitesse (Thermal Throttling) ou ne devienne inconfortable à tenir.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic Path Synthesis' in 2026 multi-path TCP (MPTCP) evolved?",
+    "output": "In 2026, **Dynamic Path Synthesis** goes beyond using Wi-Fi and 5G simultaneously. It can 'synthesize' a single logical connection across a laser link, a satellite link, and a neighbor's shared Wi-Fi mesh. The 2026 protocol fragments every file into 'Micro-Shards' and sends them across all available physical mediums, reassembling them at the destination. In 2026, this makes your internet connection 'Indestructible'—it only fails if every single radio source in the city goes dark.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Zero-Packet-Decryption' في بوابات العبور الأمنية لعام 2026؟",
+    "output": "تقنية **Zero-Packet-Decryption** في 2026 تسمح لجدران الحماية (Firewalls) بتحليل محتوى البيانات المشفرة واكتشاف الفيروسات 'دون فك التشفير'. يتم ذلك عبر تحليل 'الأنماط الرياضية' للبيانات المشفرة باستخدام الذكاء الاصطناعي. في 2026، يوفر هذا توازناً مثالياً؛ حيث تظل بياناتك سرية تماماً، بينما تستطيع الشبكة التأكد من أنها لا تحمل أي برمجيات خبيثة دون المساس بخصوصيتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Routage par Écho Sonore' (Acoustic Echo Routing) en 2026 ?",
+    "output": "En 2026, dans les environnements industriels bruyants (mines, usines), on utilise l' **Acoustic Echo Routing**. Les données sont transmises via des ondes sonores haute fréquence qui rebondissent sur les parois. Le système utilise l'écho pour cartographier l'espace en temps réel et trouver le chemin le plus court vers le récepteur. C'est la solution de secours préférée en 2026 quand les ondes radio sont bloquées par des structures métalliques massives.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do 2026 'Graphene-Based Plasmonic Modulators' overcome the speed limits of traditional silicon photonics?",
+    "output": "In 2026, **Graphene Plasmonic Modulators** utilize surface plasmon polaritons—oscillations of electrons at the surface of graphene—to modulate light. Unlike silicon, graphene’s extreme electron mobility allows it to shift its optical properties in the femtosecond range. In 2026, this enables data modulation at speeds exceeding $2 Tbps$ per channel, allowing for ultra-compact, high-speed optical interconnects that generate virtually no heat compared to legacy electro-optic modulators.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي 'مكررات الإشارة الحيوية' (Bio-Luminescent Repeaters) وكيف تستخدم في المحيطات عام 2026؟",
+    "output": "في 2026، تم تطوير **مكررات إشارة حيوية** تعتمد على كائنات دقيقة معدلة وراثياً قادرة على امتصاص نبضات الليزر الضعيفة وتحويلها إلى نبضات ضوئية قوية (Bioluminescence). يتم وضع هذه المكررات في 'عوامات بيولوجية' تحت الماء لتعزيز إشارات الألياف البصرية البحرية. في 2026، توفر هذه التقنية وسيلة مستدامة وصديقة للبيئة لتقوية الإشارة في أعماق المحيطات دون الحاجة لمكونات إلكترونية سامة أو مصادر طاقة خارجية ضخمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Multiplexage par Moment Angulaire Orbital' (OAM) dans les déploiements 6G de 2026 ?",
+    "output": "Le **OAM** est une technologie de 2026 qui permet de 'tordre' les ondes radio en forme de spirale (comme un tire-bouchon). Chaque degré de torsion agit comme un canal de données indépendant sur la même fréquence. En 2026, cela permet de multiplier par 10 la capacité spectrale des antennes urbaines. Un seul faisceau 6G peut ainsi transporter plusieurs flux de données massifs simultanément vers différents utilisateurs sans interférence, résolvant le problème de saturation des fréquences dans les métropoles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Haptic-Sync Network Fabric' and why is it essential for 2026 remote surgery?",
+    "output": "In 2026, **Haptic-Sync Network Fabric** is a specialized QoS (Quality of Service) layer that synchronizes visual data with physical force-feedback. For a remote surgeon, the 'feel' of the scalpel must match the 8K video stream perfectly. In 2026, the network uses 'Predictive Packet Alignment' to ensure that haptic signals and video frames arrive at the surgeon’s terminal within a $500 \\mu s$ window of each other, preventing 'sensory mismatch' which could lead to surgical errors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب شبكات 2026 تفعيل 'بروتوكول التحقق الكهرومغناطيسي' (EM-Trust Handshake)؟",
+    "output": "في 2026، لم يعد التشفير الرقمي كافياً لمنع أجهزة التجسس المادية. **EM-Trust Handshake** هو بروتوكول يقوم بتحليل 'البصمة الكهرومغناطيسية' الفريدة للدوائر الإلكترونية في جهازك. بما أن كل معالج يطلق انبعاثات دقيقة جداً ناتجة عن عيوب التصنيع الذرية، تقوم الشبكة في 2026 بمطابقة هذه الانبعاثات مع السجل المخزن. إذا حاول شخص استخدام 'جهاز محاكي' (Emulator)، سيرفض النظام الاتصال لأن البصمة المادية للإشارات لا تتطابق مع العتاد الأصلي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les routeurs domestiques de 2026 intègrent-ils la 'Sensation Wi-Fi' (Wi-Fi Sensing) ?",
+    "output": "En 2026, le Wi-Fi ne sert plus seulement à Internet, il devient un radar domestique. La **Sensation Wi-Fi** analyse les perturbations des ondes causées par les mouvements humains. En 2026, votre routeur peut détecter si une personne âgée est tombée, surveiller votre rythme respiratoire pendant votre sommeil ou allumer les lumières automatiquement quand vous entrez dans une pièce, le tout sans aucune caméra, en utilisant simplement le rebond des ondes 6G sur votre corps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Sub-Terahertz Gap Filling' in 2026 indoor wireless systems?",
+    "output": "In 2026, **Sub-THz Gap Filling** uses specialized 'Reflective Intelligent Surfaces' (RIS) to guide $100-300 GHz$ signals around obstacles. Since THz waves act like light and are easily blocked by walls or people, 2026 systems use these smart surfaces to 'bounce' the signal into dead zones. This ensures that high-bandwidth applications like holographic 3D calls remain stable even if the user moves behind a pillar or into another room.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Zero-Packet-Buffer' في معالجات الشبكات لعام 2026؟",
+    "output": "تقنية **Zero-Packet-Buffer** في 2026 تعني أن المعالج لا يقوم بتخزين البيانات مؤقتاً (Buffering) أثناء التوجيه. بدلاً من ذلك، يتم 'تحويل المسار' (Switching) في نانو-ثانية باستخدام بوابات منطقية ضوئية. في 2026، جعل هذا زمن انتقال البيانات داخل مراكز البيانات يقترب من الصفر المطلق، وهو أمر حيوي لتدريب نماذج الذكاء الاصطناعي العملاقة التي تتطلب مزامنة لحظية بين آلاف المعالجات المتصلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Cryptographie par Chaos Dynamique' en 2026 ?",
+    "output": "La **Cryptographie par Chaos** utilise des systèmes mathématiques non-linéaires pour générer des clés de chiffrement qui semblent totalement aléatoires mais sont déterministes. En 2026, les routeurs utilisent des circuits physiques 'chaotiques' dont l'état change avec la température et le bruit ambiant. Cela crée des clés qui changent des millions de fois par seconde, rendant le décryptage par force brute impossible, même pour les ordinateurs quantiques les plus puissants de 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Spectrum Foraging' in 2026 industrial IoT?",
+    "output": "In 2026, **Spectrum Foraging** allows low-power IoT sensors to 'scavenge' unused frequency fragments from nearby high-power 6G transmissions. Instead of having its own dedicated frequency, the 2026 sensor 'hitchhikes' on the sidebands of a passing data stream. This turns environmental 'radio noise' into a functional communication channel, allowing millions of devices to stay connected without contributing to further spectral congestion.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يستخدم مهندسو 2026 'توجيه البيانات الجيوديسي' (Geodesic Data Routing)؟",
+    "output": "في 2026، ومع وجود آلاف الأقمار الصناعية (LEO)، يتم استخدام **التوجيه الجيوديسي** لحساب أقصر مسار للبيانات فوق منحنى الأرض. يقوم النظام بحساب المسار ليس بناءً على عدد القفزات بين السيرفرات، بل بناءً على أقصر خط هندسي في الفضاء ثلاثي الأبعاد. في 2026، قلل هذا من زمن انتقال البيانات بين القارات بنسبة 30%، مما جعل الألعاب السحابية العالمية والتداول المالي فائق السرعة أمراً واقعاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles réseau 2026 intègrent-ils des 'Micro-Capteurs de Tension' ?",
+    "output": "En 2026, les câbles Ethernet et fibre haut de gamme sont 'conscients'. Des **Micro-Capteurs de Tension** intégrés à la gaine détectent si le câble est trop plié, étiré ou écrasé. En 2026, avant même que le signal ne se dégrade, le câble envoie une alerte au système de gestion réseau pour demander un remplacement ou un changement de route, évitant ainsi les pannes imprévues dans les infrastructures critiques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Elastic Network Slicing' in 2026 smart city deployments?",
+    "output": "In 2026, **Elastic Slicing** goes beyond fixed bandwidth allocation. The 6G core uses AI to 'expand or shrink' network slices in real-time based on situational demand. If an autonomous ambulance is en route, the network instantly 'evaporates' bandwidth from non-essential social media streams and 'condenses' it into a high-priority, zero-latency slice for the ambulance's navigation and tele-triage systems.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Liquid-Core Fiber' وكيف يستخدم في أبحاث 2026؟",
+    "output": "في 2026، يتم استخدام **ألياف بصرية ذات قلب سائل** (Liquid-Core) بدلاً من الزجاج الصلب في تطبيقات معينة. القلب السائل يسمح بخصائص 'لا خطية' فائقة، مما يتيح توليد 'أطياف ضوئية واسعة' (Supercontinuum) داخل الليفة نفسها. في 2026، تستخدم هذه الألياف في الاستشعار البيئي فائق الدقة والكشف عن الغازات والمواد الكيميائية عبر مسافات طويلة باستخدام شبكة الألياف البصرية القائمة بالفعل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Paiement par Empreinte Radio' (Radio-Fingerprint Payment) en 2026 ?",
+    "output": "En 2026, votre smartphone possède une **Empreinte Radio** unique due aux variations microscopiques de son antenne. Lors d'un paiement, le terminal analyse la 'forme' précise de l'onde émise. Comme il est impossible de cloner physiquement une antenne au niveau atomique, cette signature sert de preuve d'authenticité. En 2026, cela rend les fraudes par 'clonage d'appareil' totalement impossibles, car même une copie parfaite du logiciel ne pourrait pas reproduire l'empreinte physique de l'antenne.",
+    "lang": "fr"
+  }
+]

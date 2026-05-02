@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is the difference between SMS and the new RCS messaging standard on my phone?",
+    "output": "SMS is an outdated, unencrypted standard limited to 160 text characters. Rich Communication Services (RCS) is an internet-based upgrade that supports high-resolution photos, typing indicators, read receipts, and end-to-end encryption, similar to apps like iMessage or WhatsApp, but built directly into your default texting app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يتم فرض رسوم تجوال دولي إذا استخدمت ميزة اتصال الواي فاي (VoWiFi) أثناء السفر؟",
+    "output": "يعتمد ذلك على مزود الخدمة الخاص بك. معظم الشركات تعتبر مكالمات الواي فاي الصادرة إلى بلدك الأم مجانية وكأنك داخل الشبكة المحلية، ولكن الاتصال بأرقام في البلد الأجنبي الذي تزوره قد يُحتسب كمكالمة دولية باهظة. يجب دائماً تفعيل وضع الطيران لضمان عدم التقاط شبكة خلوية بالخطأ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la latence de la 5G Standalone (SA) est-elle inferieure a celle de la 5G Non-Standalone (NSA) ?",
+    "output": "La 5G NSA utilise l'infrastructure de base de la 4G pour router les donnees, ce qui cree un goulot d'etranglement. La 5G SA possede un cœur de reseau entierement nouveau et dedie, optimisant chaque etape du traitement des paquets, ce qui reduit drastiquement la latence pour les jeux et les voitures autonomes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My phone APN settings have options for IPv4, IPv6, or IPv4/IPv6. Which should I choose?",
+    "output": "You should almost always select IPv4/IPv6 (Dual Stack). This allows your phone to request both types of addresses from the carrier. It ensures compatibility with older websites that only support IPv4, while utilizing the faster, more efficient IPv6 routing for modern apps and services.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تحدد الشرطة أو فرق الإنقاذ موقع هاتفي حتى لو كان نظام GPS مغلقاً؟",
+    "output": "يستخدمون تقنية التثليث الخلوي. يتصل هاتفك باستمرار بأقرب ثلاثة أبراج اتصالات كحد أدنى للحفاظ على الإشارة. من خلال قياس الوقت الذي تستغرقه الإشارة للوصول من هاتفك إلى كل برج، يمكن لشركة الاتصالات رسم دوائر متقاطعة لتحديد موقعك الجغرافي بدقة تصل إلى بضعة أمتار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai saisi le code PUK incorrectement dix fois, que se passe-t-il maintenant ?",
+    "output": "Si le code PUK est saisi de maniere incorrecte 10 fois consecutives, la puce cryptographique de la carte SIM s'autodetruit de maniere permanente par mesure de securite. La carte SIM est desormais inutilisable et vous devez imperativement vous rendre en boutique pour en obtenir une nouvelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does dialing *67 before a phone number actually do on the network level?",
+    "output": "Dialing *67 instructs the carrier's telephony switch to activate the Calling Line Identification Restriction (CLIR) protocol for that specific call. The network still knows who is making the call for billing and legal purposes, but it purposefully strips your caller ID metadata before completing the connection to the recipient.",
+    "lang": "en"
+  },
+  {
+    "instruction": "عندما أسافر، يقوم هاتفي بالاتصال بشبكة أجنبية بطيئة رغم وجود شبكة أخرى أقوى، لماذا؟",
+    "output": "هذا يسمى توجيه التجوال (Roaming Steering). تقوم شركة الاتصالات الخاصة بك ببرمجة شريحتك للاتصال بشبكات شركائها التجاريين المفضلين في الخارج لتقليل التكاليف عليها، حتى لو كانت إشارة تلك الشبكة ضعيفة. يمكنك تجاوز ذلك غالباً بإيقاف اختيار الشبكة التلقائي واختيار الشبكة الأقوى يدوياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je transferer mon eSIM directement de mon ancien iPhone vers le nouveau par Bluetooth ?",
+    "output": "Oui, Apple propose une fonction de transfert rapide d'eSIM. Si votre operateur le supporte, il suffit de placer les deux iPhones sous iOS recent l'un a cote de l'autre. Le processus transfere le profil cryptographique en toute securite via Bluetooth et desactive l'ancienne eSIM automatiquement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between a cellular signal booster and a Femtocell (Microcell)?",
+    "output": "A signal booster requires an outdoor antenna to catch a weak existing cellular signal and amplifies it indoors. A Femtocell acts like a mini cell tower; it generates its own cellular signal from scratch and routes your voice calls over your home broadband internet connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم تقنية 4K QAM في الواي فاي 7 في زيادة السرعة؟",
+    "output": "تقنية تعديل السعة المتعامدة (4K QAM) تتيح تشفير كمية أكبر من البيانات داخل كل موجة راديو. بالمقارنة مع 1K QAM في الواي فاي 6، تزيد تقنية 4K QAM سعة نقل البيانات بنسبة 20%، مما يرفع السرعة القصوى، ولكنها تتطلب أن تكون قريباً جداً من المودم لتجنب أي أخطاء في الإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la difference entre WPA2 Personnel et WPA2 Entreprise ?",
+    "output": "WPA2 Personnel utilise un mot de passe unique partage par tous les utilisateurs (Pre-Shared Key). WPA2 Entreprise s'appuie sur un serveur RADIUS externe ; chaque employe se connecte au Wi-Fi avec son propre identifiant et mot de passe, ce qui permet de revoquer l'acces d'une seule personne sans changer le mot de passe de tout le monde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why should I use 80MHz channel width instead of 160MHz on my Wi-Fi router?",
+    "output": "While 160MHz doubles the theoretical maximum speed, it forces the router to combine many channels, leaving no room to avoid interference. In crowded neighborhoods, a 160MHz channel will constantly overlap with your neighbors' networks, causing severe packet loss. 80MHz provides an optimal balance of high speed and stability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الباك هاول (Backhaul) السلكي في أنظمة شبكات الواي فاي الشبكية (Mesh)؟",
+    "output": "الباك هاول هو المسار الذي تستخدمه وحدات الشبكة (النقاط) للتواصل مع الموجه الرئيسي. إذا كان لاسلكياً، فإنه يستهلك نصف سرعة الواي فاي. أما الباك هاول السلكي، فيعني توصيل الوحدات بكابلات إيثرنت، مما يحرر جميع ترددات الواي فاي لتتصل بها أجهزتك، ويمنحك سرعة قصوى بدون أي فاقد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Que fait le parametre DTIM (Delivery Traffic Indication Message) dans mon routeur ?",
+    "output": "L'intervalle DTIM indique a quelle frequence le routeur reveille les appareils connectes (comme les smartphones) pour leur transmettre des donnees en attente. Un DTIM plus eleve permet a vos appareils de dormir plus longtemps, economisant leur batterie, mais peut entrainer un leger retard dans la reception des notifications.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does MU-MIMO mean on the box of my new Wi-Fi router?",
+    "output": "Multi-User, Multiple-Input, Multiple-Output allows the router's antennas to communicate with multiple devices at the exact same time using separate physical streams. Older routers had to quickly switch between devices one by one. MU-MIMO dramatically reduces lag when multiple people are streaming video simultaneously.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة التلوين المكاني (BSS Coloring) في شبكات واي فاي 6؟",
+    "output": "في المناطق المكتظة، يتوقف المودم عن الإرسال إذا اكتشف شبكة جاره تعمل على نفس القناة. ميزة BSS Coloring تضيف بصمة رقمية (لوناً) لحزم البيانات الخاصة بشبكتك. هذا يجعل المودم الخاص بك يتجاهل إشارات الجيران ذوي الألوان المختلفة، ويستمر في الإرسال دون انتظار، مما يقلل التقطيع بشكل كبير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Cacher le nom de mon reseau (SSID) ameliore-t-il vraiment ma securite Wi-Fi ?",
+    "output": "Non, c'est un mythe. Cacher le SSID empeche simplement les utilisateurs occasionnels de le voir dans leur liste. N'importe quel hacker utilisant un logiciel d'analyse reseau gratuit peut decouvrir un reseau cache en quelques secondes lorsqu'un de vos appareils tente de s'y connecter. C'est inefficace et cela complique les connexions.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my hotel Wi-Fi connection randomly log me out after 24 hours?",
+    "output": "Public networks use captive portals managed by a gateway controller. They implement a hard session timeout, usually 24 hours, to force devices to re-authenticate or pay for another day of access. This also clears out abandoned IP addresses from users who have checked out of the hotel.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو التفاف NAT (NAT Loopback) ولماذا هو مهم لكاميرات المراقبة الخاصة بي؟",
+    "output": "التفاف NAT يسمح لجهاز داخل شبكتك المنزلية بالوصول إلى جهاز آخر في نفس الشبكة باستخدام عنوان IP العام الخارجي الخاص بك. بدونه، لن تتمكن من مشاهدة كاميرات المراقبة الخاصة بك عبر تطبيق الهاتف باستخدام الإنترنت المنزلي، وستضطر دائماً لفصل الواي فاي واستخدام بيانات الهاتف للاتصال بها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quel est l'impact de l'overhead d'un protocole VPN comme IPsec sur ma vitesse ?",
+    "output": "Le cryptage VPN ajoute des donnees supplementaires (l'overhead) a chaque paquet envoye. Cet en-tete de securite reduit la taille utile du paquet (MTU). Par consequent, pour envoyer le meme fichier, le routeur doit generer plus de paquets, ce qui consomme de la puissance processeur et reduit la vitesse de telechargement d'environ 10 a 20 %.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How does an SPI (Stateful Packet Inspection) firewall protect my home network?",
+    "output": "An SPI firewall actively tracks the state of active network connections. If your PC requests a webpage, the firewall opens a temporary hole for the incoming website data. However, if a hacker sends unexpected data that does not match any internal request, the SPI firewall instantly rejects and drops the malicious packets.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو هجوم إغراق TCP SYN (SYN Flood) وكيف يوقف المواقع الإلكترونية؟",
+    "output": "في هذا الهجوم، يرسل المخترق آلاف طلبات الاتصال الأولية (SYN) إلى الخادم، ولكنه لا يكمل أبداً الخطوة الأخيرة من المصافحة. يترك الخادم جميع هذه الاتصالات الوهمية مفتوحة بانتظار الرد، مما يستهلك كامل ذاكرته وقدرته على المعالجة، ويجعله عاجزاً عن الرد على المستخدمين الحقيقيين وتتوقف الخدمة تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les operateurs limitent-ils le debit du protocole ICMP (Ping) sur leurs routeurs ?",
+    "output": "Les operateurs appliquent une limitation de debit (Rate Limiting) sur l'ICMP pour empecher les attaques par deni de service (Ping of Death) ou le balayage intensif du reseau. Cela signifie que si vous envoyez trop de requetes ping rapidement, le routeur en ignorera certaines, meme si votre connexion est parfaitement stable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I spoof my MAC address to bypass the time limit on free airport Wi-Fi?",
+    "output": "Yes. Airport Wi-Fi gateways track usage limits by logging your device's unique MAC address. By using software to temporarily spoof or change your device's MAC address to a random string, the gateway will think you are an entirely new user and grant you another free time block.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو بروتوكول التوجيه OSPF وكيف يعمل في الشبكات الكبيرة؟",
+    "output": "بروتوكول OSPF هو بروتوكول توجيه ديناميكي يُستخدم في شبكات المؤسسات. يقوم الموجهات بحساب أقصر وأسرع مسار لإرسال البيانات. إذا انقطع كابل ألياف بين مدينتين، يكتشف OSPF الانقطاع فوراً ويقوم بتحديث الخرائط في جميع الموجهات لإعادة توجيه حركة المرور عبر مسار بديل في غضون ثوانٍ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un conflit d'adresse IP et comment le resoudre ?",
+    "output": "Un conflit se produit lorsque deux appareils sur le meme reseau local possedent exactement la meme adresse IP, generalement a cause d'une attribution manuelle erronee. Cela bloque l'acces au reseau pour les deux appareils. Pour le resoudre, remettez les parametres reseau des appareils en mode automatique (DHCP) et redemarrez-les.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is DNS over HTTPS (DoH) and how does it increase privacy?",
+    "output": "Traditional DNS queries are sent in plain text, allowing your ISP to see every website you visit. DoH encrypts your DNS requests inside standard HTTPS web traffic. This completely hides your browsing destinations from your ISP and prevents local network administrators from blocking specific websites.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما الفرق بين الموصلات الزرقاء (UPC) والخضراء (APC) في كابلات الألياف الضوئية؟",
+    "output": "تختلف الموصلات في زاوية القطع الزجاجي. الموصل الأزرق مقطوع بشكل مسطح، بينما الموصل الأخضر مقطوع بزاوية 8 درجات لتقليل انعكاس الضوء المرتد (Return Loss) بشكل كبير. يجب عدم دمج لونين مختلفين أبداً في نفس المنفذ، لأن ذلك سيسحق القلب الزجاجي ويدمر الإشارة تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A quoi sert un test OTDR lors de l'installation de la fibre optique ?",
+    "output": "Un reflectometre optique (OTDR) envoie de courtes impulsions laser dans la fibre et analyse la lumiere reflechie. Il permet aux techniciens de localiser avec une precision metrique les micro-coupures, les mauvaises soudures ou les courbures excessives sur des cables longs de plusieurs kilometres.",
+    "lang": "fr"
+  }
+]

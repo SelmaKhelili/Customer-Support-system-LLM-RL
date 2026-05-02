@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use my own router and the ISP router together?",
+    "output": "Yes, but you should put our router into 'Bridge Mode' first. Otherwise, they will fight over who controls the network, causing a 'Double NAT' which breaks many online services.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does the internet speed test show two different numbers?",
+    "output": "Download speed is how fast you get data (watching videos). Upload speed is how fast you send data (posting photos or video calls). Most plans are designed to give you much more download than upload.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is there a limit to how many WiFi names I can have?",
+    "output": "Most routers allow for one main network and one guest network. Adding more can actually slow down your WiFi because the router has to spend time 'announcing' all those different names.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my internet IP address say I'm in another city?",
+    "output": "IP addresses are assigned in 'blocks' to different regional hubs. Sometimes your connection is routed through a hub in a nearby city, so websites think you are physically there.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط مودمين بسلك واحد لتغطية فلة كبيرة؟",
+    "output": "نعم، يمكنك استخدام سلك 'ايثرنت' طويل لربط المودم الثاني بالأول. تأكد من ضبط المودم الثاني على وضع 'Access Point' ليعمل كموزع فقط ولا يتعارض مع المودم الرئيسي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ماذا تعني علامة التعجب الصفراء بجانب برج الواي فاي؟",
+    "output": "تعني أن جهازك متصل بالمودم (الوايرلس سليم)، لكن المودم نفسه لا يصله انترنت من المصدر. تأكد من أن أسلاك المودم مثبتة جيداً أو تواصل مع الدعم الفني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل الانترنت 'يخلص' إذا تركت المودم شغال طول الليل؟",
+    "output": "لا، المودم بحد ذاته لا يستهلك بيانات إذا لم تكن هناك أجهزة تستخدمه. البيانات تستهلك فقط عند فتح الفيديوهات، التحديثات التلقائية، أو تحميل الملفات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا يقطع الانترنت عند استخدام الهاتف الأرضي؟ (في خدمة ADSL)",
+    "output": "هذا يعني وجود مشكلة في قطعة 'السبليتر' (Splitter) التي تفصل صوت الهاتف عن بيانات الانترنت. جرب تغييرها بقطعة جديدة وسيعود الاتصال للاستقرار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل هناك برامج تخترق الواي فاي حقاً؟",
+    "output": "نعم، هناك برامج تستغل ثغرة تسمى 'WPS'. لحماية نفسك، ادخل لإعدادات المودم وقم بإغلاق خاصية الـ WPS تماماً، وبذلك لن يستطيع أحد الدخول لشبكتك حتى لو كان معه أقوى برامج الاختراق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا سرعة الانترنت في الفجر أسرع من الظهر؟",
+    "output": "ببساطة لأن عدد المستخدمين في الفجر قليل جداً، مما يقلل الزحام على 'البوابة الدولية' للشركة. تماماً مثل الشوارع، تكون فارغة في الفجر ومزدحمة في وقت الدوامات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يؤثر طول سلك الـ 'ايثرنت' على السرعة؟",
+    "output": "طالما أن السلك أقل من 100 متر، فلن تلاحظ أي فرق في السرعة. إذا زاد عن ذلك، قد تبدأ الإشارة بالضعف وتحتاج لجهاز تقوية في المنتصف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هي أفضل قناة (Channel) للواي فاي؟",
+    "output": "لتردد 2.4 جيجاهرتز، القنوات 1 و 6 و 11 هي الأفضل لأنها لا تتداخل مع بعضها. معظم المودمات تختار القناة تلقائياً، لكن يمكنك تغييرها يدوياً إذا كان جيرانك يستخدمون نفس القناة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا تنخفض السرعة فجأة عند نهاية الشهر؟",
+    "output": "إذا كانت باقتك 'محدودة' بسعة معينة (مثلاً 200 جيجا)، فمن المحتمل أنك استهلكت السعة كاملة وقامت الشركة بخفض السرعة تلقائياً حتى موعد التجديد القادم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني استخدام المودم كشاحن للجوال؟",
+    "output": "فتحة الـ USB في المودم مخصصة لنقل البيانات (مثل هاردسك أو طابعة). قوتها الكهربائية ضعيفة جداً، وقد تشحن جوالك ببطء شديد أو تتسبب في حرارة زائدة للمودم، لذا لا ننصح بذلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un cable HDMI pour avoir internet ?",
+    "output": "Non, le cable HDMI sert uniquement a transporter l'image et le son vers votre ecran. Pour internet, vous devez utiliser un cable reseau (RJ45) ou le WiFi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi ma box fait des cliquetis ?",
+    "output": "Des bruits de cliquetis peuvent provenir du disque dur interne (si votre box enregistre des programmes) ou de composants electriques defectueux. Si cela s'accompagne de pannes, demandez un echange.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que le signal WiFi est bloque par le carrelage ?",
+    "output": "Oui, le carrelage et surtout la colle a carrelage contiennent des densites minerales qui affaiblissent fortement le WiFi. Si votre box est au sol sur du carrelage, l'émetteur perd une partie de sa puissance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment savoir si ma fibre est tordue ?",
+    "output": "Si votre debit a chute brutalement ou si le voyant 'LOS' (Loss of Signal) clignote en rouge, il est possible que le cable soit trop plie. Verifiez visuellement qu'il n'y a pas d'angle droit sur le fil blanc.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je brancher ma box sur une prise commandee par un interrupteur ?",
+    "output": "C'est déconseillé. Si quelqu'un eteint la lumiere par habitude, votre box s'eteindra aussi, coupant internet, la TV et le telephone fixe pendant plusieurs minutes le temps de redemarrer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi mon WiFi disparait quand j'utilise mon aspirateur ?",
+    "output": "Certains vieux moteurs d'aspirateurs generent des parasites electriques (etincelles internes) qui saturent les ondes radio autour d'eux. C'est un phenomene rare appelé 'Bruit Impulsionnel'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Est-ce que je peux cacher ma box derriere un rideau ?",
+    "output": "Oui, un rideau en tissu n'arrete quasiment pas les ondes WiFi. C'est une bonne solution esthetique tant que le rideau ne bloque pas la circulation de l'air autour de la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi je ne capte pas le WiFi dans mon jardin ?",
+    "output": "Les murs porteurs exterieurs sont tres denses. De plus, les fenetres modernes 'basse consommation' ont un traitement metallique qui agit comme un bouclier contre les ondes radio.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Ma box est tombee de l'etagere, elle marche encore mais fait du bruit.",
+    "output": "Un composant ou le ventilateur s'est peut-etre detache. Meme si elle fonctionne, elle risque de surchauffer ou de court-circuiter. Il vaut mieux nous appeler pour verifier son etat.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Le technicien a mis un boitier sur le mur, puis-je le devisser ?",
+    "output": "Non, ce boitier (PTO) contient la soudure laser de votre fibre. Si vous le devissez, vous risquez de casser la fibre optique invisible, ce qui necessitera une reparation payante.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have an old router from 2010, will it work with fiber?",
+    "output": "It might connect, but it will be a huge bottleneck. Older routers aren't designed for fiber speeds and will likely limit you to 1/10th of the speed you are paying for. Use the modern router we provided.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What happens if I unplug the fiber while it's working?",
+    "output": "Your internet will stop immediately. While it won't break the software, dust can get into the tiny connector, which might degrade your signal quality when you plug it back in. Keep it plugged in.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is 2.4GHz WiFi reach further than 5GHz?",
+    "output": "It's a law of physics: lower frequency waves (2.4GHz) pass through solid objects like walls more easily. Higher frequency waves (5GHz) carry more data but get blocked and absorbed much faster.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I get internet from a wall socket like electricity?",
+    "output": "Only if you use Powerline Adapters (PLC). They turn your home's electrical wiring into a data network. You plug one near the router and another in your bedroom to 'send' internet through the power lines.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My internet speed is fine but my mouse is lagging in games.",
+    "output": "That is usually 'Input Lag', not internet lag. It's caused by your computer's monitor or processor being too slow to display the action, or a low battery in your wireless mouse. It's not an internet issue.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is fiber internet better for the environment?",
+    "output": "Yes! Fiber optics use light and require much less electricity to send data over long distances compared to traditional copper wires. They also last longer and don't corrode over time.",
+    "lang": "en"
+  }
+]

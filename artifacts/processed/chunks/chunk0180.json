@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Why is upload slower than download?",
+    "output": "Most home plans are asymmetrical. Providers allocate more bandwidth for downloading since people watch videos more than they upload files.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا الرفع أبطأ من التنزيل؟",
+    "output": "معظم الخطط المنزلية غير متماثلة. يخصص المزودون عرض نطاق ترددي أكبر للتنزيل لأن الأشخاص يشاهدون مقاطع الفيديو أكثر من رفع الملفات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le debit montant est plus lent que le descendant?",
+    "output": "La plupart des forfaits sont asymetriques. Les fournisseurs allouent plus de bande passante pour le telechargement car les gens regardent plus de videos.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Should I update my router firmware?",
+    "output": "Yes firmware updates patch security flaws and improve performance. Modern routers usually update themselves during the night automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يجب علي تحديث برنامج جهاز التوجيه الخاص بي؟",
+    "output": "نعم تحديثات البرامج تصلح الثغرات الأمنية وتحسن الأداء. عادة ما تقوم أجهزة التوجيه الحديثة بتحديث نفسها أثناء الليل تلقائيا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Dois je mettre a jour le logiciel de mon routeur?",
+    "output": "Oui les mises a jour corrigent des failles de securite et ameliorent les performances. Les routeurs modernes se mettent a jour tout seuls la nuit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does FTTH mean?",
+    "output": "It stands for Fiber To The Home. This means the optical cable goes directly inside your house providing maximum speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني توصيل الألياف للمنزل؟",
+    "output": "هذا يعني أن الكابل البصري يدخل مباشرة داخل منزلك مما يوفر أقصى سرعات ممكنة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Que signifie la technologie FTTH?",
+    "output": "Cela veut dire fibre jusqu au domicile. Le cable optique entre directement dans votre maison pour offrir des vitesses maximales.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is unlimited data really unlimited?",
+    "output": "You have unlimited volume but speeds are slowed down after reaching a specific threshold to ensure fair network usage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل البيانات غير المحدودة غير محدودة حقا؟",
+    "output": "لديك حجم غير محدود ولكن يتم إبطاء السرعات بعد الوصول إلى حد معين لضمان الاستخدام العادل للشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Les donnees illimitees sont elles vraiment sans limite?",
+    "output": "Vous avez un volume infini mais la vitesse est reduite apres avoir depasse un certain seuil pour garantir un partage equitable du reseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the WPS button for?",
+    "output": "It allows you to connect a wireless printer or repeater without typing the password. Just press the button on both devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الغرض من زر الاتصال السريع؟",
+    "output": "يسمح لك بتوصيل طابعة لاسلكية أو مكرر إشارة دون كتابة كلمة المرور. فقط اضغط على الزر في كلا الجهازين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "A quoi sert le bouton WPS?",
+    "output": "Il permet de connecter une imprimante sans fil ou un repeteur sans taper de mot de passe. Pressez juste le bouton sur les deux machines.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have mobile internet but cannot make calls.",
+    "output": "Your line might be restricted. Restart your phone and ensure your voice plan is active on your account dashboard.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لدي إنترنت محمول ولكن لا يمكنني إجراء مكالمات.",
+    "output": "قد يكون خطك مقيدا. أعد تشغيل هاتفك وتأكد من تنشيط خطة الصوت الخاصة بك على لوحة معلومات حسابك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je possede internet mobile mais impossible de passer des appels.",
+    "output": "Votre ligne est peut etre restreinte. Redemarrez votre telephone et verifiez que votre forfait vocal est actif sur votre espace client.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I accurately test my connection speed?",
+    "output": "Use a wired computer and close all background applications. Run the speed test to our official server for accurate results.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أختبر سرعة اتصالي بدقة؟",
+    "output": "استخدم جهاز كمبيوتر سلكي وأغلق جميع تطبيقات الخلفية. قم بتشغيل اختبار السرعة إلى خادمنا الرسمي للحصول على نتائج دقيقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment tester la vitesse de ma connexion avec precision?",
+    "output": "Utilisez un ordinateur branche avec un cable et fermez toutes les applications. Lancez le test de debit vers notre serveur officiel pour de bons resultats.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does using a VPN slow down my internet?",
+    "output": "Yes routing your traffic through an encrypted tunnel adds distance and processing time. This inherently reduces your maximum connection speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤدي استخدام شبكة خاصة افتراضية إلى إبطاء الإنترنت؟",
+    "output": "نعم توجيه حركة المرور الخاصة بك عبر نفق مشفر يضيف مسافة ووقت معالجة. هذا يقلل بطبيعته من سرعة اتصالك القصوى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Utiliser un VPN ralentit ma connexion internet?",
+    "output": "Oui diriger votre trafic par un tunnel chiffre ajoute de la distance et du temps de traitement. Cela reduit forcement votre vitesse maximale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is fiber better than copper lines?",
+    "output": "Fiber uses light to send data making it immune to electrical interference and capable of delivering gigabit speeds over long distances.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا الألياف أفضل من الخطوط النحاسية؟",
+    "output": "تستخدم الألياف الضوء لإرسال البيانات مما يجعلها محصنة ضد التداخل الكهربائي وقادرة على توفير سرعات جيجابت لمسافات طويلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la fibre est superieure aux fils de cuivre?",
+    "output": "La fibre utilise la lumiere pour envoyer des donnees. Elle est insensible aux interferences electriques et delivre des vitesses gigabit sur de longues distances.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I block inappropriate sites for my kids?",
+    "output": "Our router companion application includes family controls. You can pause internet access and apply safe search filters per device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أحجب المواقع غير اللائقة لأطفالي؟",
+    "output": "يتضمن تطبيق جهاز التوجيه الخاص بنا أدوات تحكم عائلية. يمكنك إيقاف الوصول مؤقتا وتطبيق مرشحات بحث آمنة لكل جهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer les sites inadaptes pour mes enfants?",
+    "output": "Notre application compagnon pour routeur inclut un controle parental. Vous pouvez couper internet et appliquer des filtres de recherche securisee par appareil.",
+    "lang": "fr"
+  }
+]

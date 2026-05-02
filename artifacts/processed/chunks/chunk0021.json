@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "هل الأفضل وضع راوتر الـ 5G في منتصف المنزل أم بجوار النافذة؟",
+    "output": "عكس راوتر الألياف الذي يُفضل وضعه في المنتصف لتوزيع الواي فاي، راوتر الجيل الخامس (5G) يعتمد كلياً على التقاط الإشارة من أبراج الاتصالات الخارجية. إشارات الـ 5G ضعيفة جداً في اختراق الجدران الخرسانية. لذلك، يجب وضعه دائماً بجوار نافذة زجاجية (ويُفضل أن تكون مواجهة لأقرب برج اتصال) لضمان حصوله على أقصى سرعة إنترنت، ثم يمكنك استخدام أجهزة Mesh لتوزيع هذه السرعة داخل المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon navigateur web parle-t-il de 'DNS over HTTPS' (DoH) pour la vie privée ?",
+    "output": "Normalement, lorsque vous tapez le nom d'un site (comme google.com), votre requête DNS est envoyée en texte clair. N'importe qui sur le réseau (ou votre opérateur) peut voir quel site vous visitez. Le DoH (DNS over HTTPS) chiffre cette requête comme s'il s'agissait d'une transaction bancaire. Cela empêche les espions de voir quels sites vous demandez à visiter, renforçant considérablement votre confidentialité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My laptop keeps dropping its Wi-Fi connection every time it goes to sleep or the screen turns off. How do I stop this?",
+    "output": "This is usually caused by Windows trying to aggressively save battery power. It shuts off power to the Wi-Fi adapter when idle. To fix it, open the Device Manager, find your Wi-Fi network adapter, right-click it and go to Properties. Under the 'Power Management' tab, uncheck the box that says 'Allow the computer to turn off this device to save power'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "التلفاز الذكي يقطع (يُحمل) كثيراً عند مشاهدة 4K، رغم أن اختبار السرعة في التلفاز يعطي 200 ميجا!",
+    "output": "السرعة ليست المشكلة هنا، بل 'المعالج'! معظم أجهزة التلفاز الذكية تحتوي على معالجات ضعيفة جداً وذاكرة عشوائية (RAM) قليلة لتوفير التكلفة. عندما تشغل فيديو 4K عالي الدقة، يعجز معالج التلفاز عن فك تشفير البيانات الضخمة بالسرعة المطلوبة، مما يسبب التقطيع رغم وجود إنترنت سريع. الحل هو استخدام جهاز بث خارجي قوي (مثل Apple TV أو Chromecast) وربطه بالتلفاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai acheté des boîtiers CPL pour internet par le courant, mais ça ne marche pas dans la chambre de mon fils.",
+    "output": "Si votre maison est grande ou ancienne, vous avez peut-être une installation électrique 'Triphasée' (trois phases distinctes). Les boîtiers CPL envoient le signal internet sur les fils électriques. Si la prise de votre salon est sur la Phase 1 et celle de la chambre sur la Phase 3, les deux boîtiers ne peuvent pas communiquer car les circuits sont physiquement séparés. Il faut installer un 'coupleur de phase' dans votre tableau électrique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What exactly does the 'DHCP' server on my router do?",
+    "output": "DHCP stands for Dynamic Host Configuration Protocol. Think of it as the friendly receptionist at a hotel. When a new device (like your phone) connects to the Wi-Fi, it doesn't have an address. The DHCP server automatically hands it a temporary 'room number' (a local IP address like 192.168.1.50) so it can communicate on the network, preventing IP conflicts without you having to configure anything manually.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لشخص في الأماكن العامة اختراق هاتفي وسرقة صوري عبر البلوتوث؟",
+    "output": "في الهواتف الحديثة والمُحدثة، هذا شبه مستحيل! لكي يتم نقل ملفات أو اختراق هاتفك عبر البلوتوث، يجب أولاً أن توافق أنت يدوياً على طلب 'الاقتران' (Pairing) الذي يظهر على شاشتك. ومع ذلك، يُفضل دائماً إيقاف تشغيل البلوتوث عند عدم استخدامه في الأماكن المزدحمة كإجراء أمني إضافي (وللحفاظ على البطارية)، لمنع أي شخص من محاولة إرسال طلبات اقتران مزعجة أو استغلال ثغرات نادرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne une attaque par 'Déni de Service' (DDoS) sur un site web ?",
+    "output": "Imaginez un petit magasin de quartier. Si 1000 personnes décident d'entrer en même temps, de bloquer les portes et de poser des questions absurdes au vendeur sans rien acheter, les vrais clients ne peuvent plus entrer. C'est exactement un DDoS : des milliers d'ordinateurs piratés (un botnet) envoient simultanément des millions de fausses requêtes à un serveur web. Le serveur est submergé, s'épuise et devient inaccessible pour les utilisateurs légitimes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does putting a piece of curved aluminum foil behind my Wi-Fi router actually boost the signal?",
+    "output": "Yes, it actually works, based on simple physics! Wi-Fi antennas are usually omnidirectional, sending the signal in a full 360-degree circle. By placing a curved piece of metal foil behind the antennas, you reflect the signal that was going backwards (e.g., into a wall) and focus it forward into your room, much like the shiny reflector inside a flashlight focuses the light beam.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام شاشة تلفاز كبيرة 50 بوصة كشاشة لحاسوبي المكتبي المخصص للألعاب بدلاً من شاشة الكمبيوتر؟",
+    "output": "يمكنك ذلك، لكن التجربة ستكون سيئة في الألعاب السريعة! أجهزة التلفاز مصممة لمعالجة الألوان وتحسين الصورة، مما يضيف تأخيراً كبيراً بين لحظة ضغطك على الزر في لوحة المفاتيح ولحظة ظهور الحركة على الشاشة (Input Lag). شاشات الكمبيوتر (Monitors) مصممة لتكون سريعة جداً باستجابة تصل إلى 1 مللي ثانية. إذا كنت مضطراً لاستخدام التلفاز، تأكد من تفعيل وضع الألعاب (Game Mode) في إعداداته لتقليل هذا التأخير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce qu'il est mauvais de laisser mon ordinateur portable branché sur le secteur en permanence ?",
+    "output": "Oui et non. Les PC modernes arrêtent de charger la batterie à 100%, il n'y a donc pas de risque de 'surcharge'. Cependant, maintenir une batterie au lithium constamment à 100% tout en l'exposant à la chaleur des composants accélère son vieillissement chimique, réduisant sa capacité maximale au fil des mois. De nombreux fabricants proposent un mode de 'Préservation de la batterie' dans leurs logiciels, qui bloque la charge à 60% ou 80% pour maximiser sa durée de vie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is my 2.4GHz Wi-Fi so slow even when I have full bars of signal?",
+    "output": "Full signal bars just mean your device is communicating loudly with the router, but it doesn't mean the 'airspace' is clear. The 2.4GHz band is incredibly crowded. It only has 3 non-overlapping channels (1, 6, and 11). If you live in an apartment, you, your neighbors, and their microwaves and Bluetooth devices are all screaming over each other on those same three channels, causing massive interference and low speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا سرعة 'الرفع' (Upload) في إنترنت الـ ADSL أبطأ بكثير من سرعة 'التنزيل' (Download)؟",
+    "output": "حرف (A) في ADSL يعني (Asymmetric) أي 'غير متماثل'. نظراً لأن السعة الإجمالية لأسلاك النحاس الهاتفية محدودة، قامت شركات الاتصالات بتصميم هذه التقنية لتعطي 90% من السعة للتنزيل (لأن المستخدمين يحتاجون لتصفح المواقع ومشاهدة الفيديوهات أكثر بكثير)، وترك 10% فقط للرفع (لإرسال الطلبات البسيطة). في الألياف البصرية (الفايبر)، السعة هائلة جداً لذا غالباً ما تكون السرعات متماثلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Dans un réseau Mesh, comment mes appareils savent-ils quand changer de borne (nœud) ?",
+    "output": "Ce n'est pas la borne qui décide, c'est votre appareil (téléphone ou PC) ! Un bon système Mesh utilise des protocoles intelligents comme le 802.11k/v/r. Ces protocoles envoient en permanence à votre téléphone une carte des bornes disponibles et de leur puissance. Ainsi, quand vous marchez dans le couloir et que le signal baisse, votre téléphone décide de lui-même de basculer instantanément sur la borne la plus proche, sans aucune coupure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does the 'Subnet Mask' number like 255.255.255.0 actually mean?",
+    "output": "The Subnet Mask is a filter that separates an IP address into two parts: the 'Network' part and the 'Device' part. The 255s act as a locked door, meaning those first three numbers (like 192.168.1) represent your home network. The 0 at the end is an open door, meaning the last number (1 to 254) identifies the specific device. This helps the router know if data should stay inside your house or go out to the internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "الإنترنت يفصل في بيتي لثوانٍ معدودة كل بضع ساعات ثم يعود. ما سبب هذا التقطيع الخفي؟",
+    "output": "هذا التقطيع اللحظي (Micro-drops) ينتج غالباً عن مشكلة في المحول الكهربائي (Power Adapter) الخاص بالراوتر. مع مرور الوقت، تضعف المكثفات داخل هذا المحول وتفشل في توفير تيار كهربائي ثابت للراوتر. عند حدوث أي انخفاض طفيف في التيار، يقوم المعالج الداخلي للراوتر بإعادة تشغيل نفسه (Reboot) لتجنب التلف، مما يسبب انقطاعاً لثوانٍ. جرب استبدال المحول بآخر له نفس الفولتية، وغالباً ستُحل المشكلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm using an AI Agent to manage my smart home. Why does it need 'Local Network Access' permission in 2026?",
+    "output": "In 2026, many AI agents operate on a **'Local-First'** architecture for privacy. By granting local access, the agent communicates directly with your Matter-over-Thread devices without sending your voice or command data to a cloud server. This reduces latency to under 10ms and ensures your home remains functional even if your internet connection goes down.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التخصيص الديناميكي للتردد' (Dynamic Spectrum Sharing) في شبكات 2026؟",
+    "output": "هي تقنية ذكية تسمح لشركات الاتصالات باستخدام نفس التردد لخدمة مستخدمي الـ 4G والـ 5G في نفس الوقت وبشكل مرن. في 2026، يقوم النظام بتحليل عدد المستخدمين كل 'ملي ثانية'؛ فإذا كان هناك ضغط كبير من هواتف 5G، يتم تحويل أغلب عرض النطاق لهم تلقائياً، مما يضمن أقصى كفاءة للشبكة دون الحاجة لفصل الترددات يدوياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon navigateur affiche 'HSTS' pour tous les sites. Est-ce que cela ralentit ma connexion ?",
+    "output": "Au contraire ! Le **HSTS (HTTP Strict Transport Security)** indique à votre navigateur de ne jamais essayer de se connecter en HTTP (non sécurisé) et de passer directement au HTTPS. En 2026, cela évite une étape de redirection inutile et protège contre les attaques 'Man-in-the-Middle'. C'est une sécurité invisible qui rend le chargement initial des pages plus rapide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Compute-as-a-Service' in a 2026 router?",
+    "output": "High-end 2026 routers now feature **Edge Compute** chips. Instead of just moving data, the router can host small applications locally, like an AI-powered firewall or a local LLM (Large Language Model) for your smart home. This means your data is processed 'at the edge' of your network, keeping it fast, private, and reducing your reliance on big-tech cloud subscriptions.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر شبكة الواي فاي الخاصة بي باسم '6GHz-Only' في هاتفي الجديد؟",
+    "output": "هذا يعني أنك فعلت ميزة **Wi-Fi 6E أو Wi-Fi 7** بشكل حصري. في 2026، يفضل الكثيرون فصل تردد 6GHz في شبكة مستقلة للأجهزة الحديثة (مثل نظارات الواقع الافتراضي). هذا يضمن أن الأجهزة القديمة (التي تعمل بـ 2.4GHz) لن تتدخل أو تبطئ الأجهزة الحديثة، مما يوفر 'طريقاً سريعاً' خالياً تماماً من التشويش.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Cryptographie Post-Quantique' (PQC) proposée par mon VPN ?",
+    "output": "C'est une protection contre les futurs ordinateurs quantiques. En 2026, les hackers peuvent enregistrer vos données cryptées aujourd'hui pour les déchiffrer dans 10 ans avec une puissance de calcul quantique. Le **PQC** utilise des algorithmes mathématiques si complexes que même un ordinateur quantique ne pourra pas les briser. C'est l'assurance vie de vos données privées sur le long terme.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my 2026 smartphone switch to 'Satellite SMS' inside my own house?",
+    "output": "This happens if you live in a 'Dead Zone' with thick concrete walls and no Wi-Fi. In 2026, if your phone detects zero cellular and zero Wi-Fi signal for more than 30 seconds, it uses its **NTN (Non-Terrestrial Network)** chip to find a satellite through a window. It’s a fail-safe to ensure you are never truly unreachable, even in isolated indoor environments.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكن لتقنية الـ 'Slicing' أن تحسن جودة العمل من المنزل (Remote Work)؟",
+    "output": "في 2026، يمكنك تفعيل 'شريحة عمل' (Work Slice) من مزود الخدمة. هذه الشريحة تعزل بيانات اجتماعات الفيديو (مثل Teams أو Zoom) عن بيانات تحميل الألعاب أو الأفلام التي يقوم بها أفراد عائلتك في الغرف الأخرى. الشبكة تضمن لك 'عرض نطاق' محجوز ومحمي لا يتأثر بأي ضغط خارجي، مما ينهي مشكلة تقطيع الصوت والصورة نهائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma nouvelle voiture 2026 possède-t-elle sa propre adresse IPv6 ?",
+    "output": "En 2026, la voiture est un objet connecté à part entière (**V2X - Vehicle to Everything**). Son adresse IPv6 lui permet de communiquer directement avec les feux de signalisation, les parkings et les autres véhicules sans passer par un serveur central. Cela permet de recevoir des alertes de sécurité (freinage d'urgence du véhicule devant vous) en moins de 10 millisecondes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Driven Roaming' and how does it stop my calls from dropping?",
+    "output": "In 2026, your phone doesn't wait for a signal to drop to 1 bar before switching towers. **AI Roaming** analyzes your movement speed and direction, predicting that you will lose signal in 2 seconds. It 'pre-connects' to the next tower or Wi-Fi node before you even get there, making the transition so smooth that even a high-def video call won't flicker.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Zero-Touch Provisioning' الذي تستخدمه شركات الإنترنت الآن؟",
+    "output": "هي ميزة تجعل تركيب الإنترنت في 2026 لا يحتاج لمهندس. بمجرد توصيل المودم الجديد بالكهرباء وكابل الفايبر، يتعرف 'سيرفر الشركة' على الجهاز تلقائياً عبر الرقم التسلسلي المشفر ويقوم بتحميل كافة إعداداتك واشتراكك في ثوانٍ. لا حاجة لإدخال اسم مستخدم أو كلمة سر يدوياً؛ الجهاز يُفعل نفسه بنفسه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le 'Li-Fi' est enfin utilisable dans mon bureau en 2026 ?",
+    "output": "Oui, le **Li-Fi** (Light Fidelity) commence à se démocratiser. Si votre plafonnier est équipé d'un émetteur Li-Fi et que votre PC possède un récepteur, vous pouvez naviguer à des vitesses dépassant le Wi-Fi sans aucune onde radio. C'est idéal pour les environnements sensibles (hôpitaux, banques) car la connexion s'arrête net aux murs de la pièce, rendant le piratage extérieur impossible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Energy Harvesting' for small IoT sensors in 2026?",
+    "output": "It’s a game-changer for smart homes. Small 2026 sensors (temperature, humidity, door-open) no longer use batteries. They capture tiny amounts of energy from ambient **Wi-Fi and 5G signals** in the air to power themselves. This means you can stick a sensor anywhere and never have to worry about charging it or changing a battery for the next 10 years.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب متصفحي تفعيل 'Encrypted Client Hello' (ECH)؟",
+    "output": "هذا هو أعلى معايير الخصوصية في 2026. في السابق، كان بإمكان مزود الإنترنت رؤية 'اسم الموقع' الذي تزوره حتى لو كان مشفراً. تقنية **ECH** تقوم بتشفير 'المصافحة الأولى' بين جهازك والسيرفر، مما يجعل اسم الموقع مخفياً تماماً عن أي طرف ثالث. هي خطوة ضرورية لمنع حجب المواقع أو تتبع عادات التصفح.",
+    "lang": "ar"
+  }
+]

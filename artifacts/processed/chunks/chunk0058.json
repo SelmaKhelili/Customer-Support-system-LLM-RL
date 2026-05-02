@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Qu'est-ce que l'inspection 'SSL/TLS Termination' vs 'SSL/TLS Bridge' ?",
+    "output": "La 'Termination' déchiffre le trafic sur le proxy et le renvoie en clair vers le serveur interne (plus rapide, mais moins sûr en interne). Le 'Bridge' déchiffre le trafic pour l'inspecter, puis le rechiffre avant de l'envoyer au serveur. Le 'Bridge' offre une sécurité maximale car les données restent chiffrées sur tout le chemin réseau, tout en permettant au pare-feu d'analyser le contenu malveillant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح وظيفة تقنية الـ 'Proxy ARP' ومخاطر تفعيلها.",
+    "output": "هي تقنية تجعل الراوتر يرد على طلبات ARP لجهات لا تنتمي لشبكته المحلية إذا كان يعرف كيف يصل إليها. تساعد في الربط بين شبكات قديمة، لكن مخاطرها تشمل استهلاك موارد الراوتر، وزيادة تعقيد استكشاف الأخطاء، وإمكانية تسببها في هجمات 'رجل في المنتصف' إذا تم استغلالها لتوجيه حركة المرور بشكل خاطئ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Route Distinguisher' (RD) in MPLS L3VPN and why is it necessary?",
+    "output": "An RD is an 8-byte value added to an IPv4 prefix to make it globally unique within an MPLS network. It is necessary because different customers might use the same private IP address space (e.g., 192.168.1.0/24). By prepending the RD, the provider's routers can distinguish between Customer A's 192.168.1.0 and Customer B's 192.168.1.0 in the BGP table.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez la différence entre 'Horizontal Pod Autoscaler' (HPA) et 'Vertical Pod Autoscaler' (VPA) dans Kubernetes.",
+    "output": "HPA augmente ou diminue le *nombre* de réplicas d'un Pod en fonction de la charge (plus de serveurs). VPA ajuste les *ressources* (CPU/RAM) allouées à un Pod existant (serveurs plus gros). HPA est idéal pour la mise à l'échelle d'applications stateless, tandis que VPA est souvent utilisé pour des services qui ne peuvent pas être facilement distribués sur plusieurs instances.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'Pre-Shared Key' (PSK) في بروتوكول IPsec ولماذا يفضل استخدام الـ 'Certificates' في الشركات الكبرى؟",
+    "output": "الـ PSK هو كلمة مرور موحدة يتشاركها الطرفان لتشفير النفق. في الشركات الكبرى، يُفضل استخدام الشهادات الرقمية (Certificates) لأنها أكثر أماناً؛ فهي لا تطلب مشاركة كلمات مرور حساسة، وتعتمد على البنية التحتية للمفاتيح العامة (PKI)، مما يسمح بإلغاء وصول جهاز معين بسهولة عبر إبطال شهادته دون التأثير على باقي الأجهزة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'Infrastructure Drift' and explain how configuration management tools prevent it.",
+    "output": "Infrastructure Drift occurs when manual, undocumented changes are made to servers over time, leading to environments that no longer match their original design or staging counterparts. Tools like Ansible, Puppet, or Terraform prevent this via 'Idempotency'—they constantly compare the current state of a system against the defined 'desired state' and automatically revert any unauthorized manual changes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'BGP Route Reflection' et quelle contrainte de l'iBGP résout-il ?",
+    "output": "L'iBGP impose que tous les routeurs d'un AS soient connectés entre eux (Full Mesh), ce qui est ingérable à grande échelle. Le 'Route Reflector' (RR) permet de rompre cette règle : un routeur désigné comme RR peut recevoir des routes d'un voisin iBGP et les 'réfléchir' vers les autres, réduisant ainsi drastiquement le nombre de sessions BGP nécessaires dans le réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'Object Storage' ولماذا لا يحتوي على 'مجلدات' (Directories) حقيقية؟",
+    "output": "تخزين الكائنات هو نظام مسطح (Flat) حيث تُخزن البيانات كـ 'كائنات' مع معرف فريد ووصف غني (Metadata). لا توجد مجلدات حقيقية لأن النظام مصمم للتوسع الهائل؛ فبدلاً من التنقل في شجرة مجلدات بطيئة، يبحث النظام عن الكائن مباشرة عبر معرفه. الـ 'مجلدات' التي نراها في واجهات مثل S3 هي مجرد وهم بصري يتم إنتاجه باستخدام البادئات (Prefixes) في أسماء الكائنات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'EIGRP Stuck-In-Active' (SIA) and how does it happen?",
+    "output": "SIA occurs when an EIGRP router loses a route and sends a query to its neighbors for a replacement, but one or more neighbors fail to reply within the 3-minute timer. This 'stuck' state causes the router to drop its adjacency with the non-responding neighbor, potentially causing a ripple effect of network instability. It is usually caused by congested links or high CPU on a neighboring router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le fonctionnement d'une attaque 'Man-in-the-Browser' (MitB).",
+    "output": "C'est une variante de l'attaque MitM où l'attaquant infecte le navigateur web de la victime avec un cheval de Troie. Contrairement au MitM réseau, l'attaquant peut voir et modifier les données *avant* qu'elles ne soient chiffrées par le navigateur ou *après* leur déchiffrement. Cela lui permet de modifier le montant d'un virement bancaire ou de voler des cookies de session même sur des sites utilisant HTTPS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'eBPF' (Extended Berkeley Packet Filter) and why is it revolutionary for Linux networking and security?",
+    "output": "eBPF is a technology that allows running sandboxed programs within the Linux kernel without changing kernel source code or loading modules. It is revolutionary because it allows developers to dynamically inject high-performance logic for networking (XDP for DDoS protection), security (runtime auditing), and observability (tracing syscalls) with near-zero overhead, as the code is JIT-compiled and runs at kernel speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez la différence entre le 'Control Plane' et le 'Forwarding Plane' (Data Plane) dans un réseau SDN.",
+    "output": "Le Control Plane est l'intelligence centrale (souvent un contrôleur logiciel) qui décide comment le trafic doit être acheminé en construisant la topologie. Le Forwarding Plane est constitué des équipements physiques (switches/routeurs) qui exécutent les instructions du contrôleur en transmettant les paquets. En SDN, cette séparation permet de programmer le réseau de manière centralisée sans configurer chaque appareil individuellement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'Transit Gateway' في الحوسبة السحابية وما هي المشكلة التي يحلها؟",
+    "output": "هو موزع شبكي مركزي يربط بين مئات الـ VPCs وشبكات الأون-بريميس عبر نقطة واحدة. يحل مشكلة 'تعقيد التوصيل' (Peering Complexity)؛ فبدون Transit Gateway، تحتاج لإنشاء مئات اتصالات الـ Peering المعقدة (Mesh)، بينما معه تصبح الشبكة كشكل النجمة (Hub and Spoke)، مما يسهل الإدارة ويدعم التوجيه المتعدي (Transitive Routing).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'DWDM' (Dense Wavelength Division Multiplexing) and how it maximizes fiber optic capacity.",
+    "output": "DWDM is an optical technology that multiplexes multiple light signals onto a single fiber optic strand by using different wavelengths (colors) of laser light. By spacing these wavelengths very closely, DWDM can carry up to 80+ separate data channels on one fiber pair, potentially increasing the capacity of a single fiber to several terabits per second without laying new cables.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'BGP Route Leak' et comment diffère-t-il d'un 'BGP Hijack' ?",
+    "output": "Un 'Route Leak' est une erreur de configuration où des routes apprises d'un fournisseur sont accidentellement annoncées à un autre fournisseur, propageant du trafic via un chemin non optimal. Un 'Hijack' est une action malveillante où un acteur annonce délibérément une route qu'il ne possède pas pour intercepter le trafic. Le leak est souvent une maladresse, tandis que le hijack est une attaque.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'Cold Migration' مقابل الـ 'Live Migration' في الأنظمة الافتراضية.",
+    "output": "الـ Cold Migration تتطلب إيقاف تشغيل الجهاز الافتراضي (VM) قبل نقله إلى خادم مادي آخر، مما يسبب فترة توقف. أما الـ Live Migration (مثل vMotion) فتقوم بنقل الجهاز وهو قيد التشغيل عبر نسخ الذاكرة النشطة وحالة المعالج عبر الشبكة، مما يسمح بنقل الخدمة دون أن يشعر المستخدم بأي انقطاع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Anycast DNS' and how does it provide inherent protection against localized DDoS attacks?",
+    "output": "Anycast DNS uses BGP to announce the same IP address from multiple global locations. A query is routed to the topologically nearest server. In a DDoS, the attack traffic is naturally distributed to the nearest nodes (sinkholing the attack locally), preventing a single global location from being overwhelmed and ensuring users in other regions remain unaffected.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'Salami Slicing' dans le contexte de la cybercriminalité.",
+    "output": "Le 'Salami Slicing' est une technique de fraude où l'attaquant dérobe de minuscules quantités d'argent ou de données sur un très grand nombre de comptes (par exemple, arrondir les centimes lors de transactions bancaires). Individuellement, les pertes sont si faibles qu'elles passent inaperçues, mais cumulées sur des millions de transactions, elles représentent des sommes considérables.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'Infrastructure as Code' (IaC) و 'Configuration as Code' (CaC)؟",
+    "output": "الـ IaC تركز على إنشاء البنية التحتية الأساسية (مثل بناء سيرفرات، شبكات، موازنات أحمال) باستخدام أدوات مثل Terraform. أما الـ CaC فتركز على إعداد وتكوين البرمجيات داخل تلك البنية (مثل تثبيت Apache، ضبط إعدادات الأمان) باستخدام أدوات مثل Ansible أو Puppet. كلاهما يعتمد على ملفات نصية قابلة للتكرار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe the 'TCP 3-Way Handshake' and the purpose of the 'Sequence Number'.",
+    "output": "The handshake involves three steps: SYN (client requests connection), SYN-ACK (server responds), and ACK (client confirms). The Sequence Number is critical for reliability; it tracks the order of bytes sent so the receiver can reassemble out-of-order packets and identify if any data was lost and needs retransmission.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Port Knocking' et quel est son principal avantage sécuritaire ?",
+    "output": "Le Port Knocking est une méthode qui garde tous les ports d'un serveur fermés au niveau du pare-feu. Pour ouvrir un port (ex: SSH), l'utilisateur doit envoyer une séquence spécifique de paquets de 'frappe' sur des ports prédéfinis. L'avantage est l'invisibilité totale : un attaquant effectuant un scan de ports ne verra aucun service ouvert, rendant l'accès impossible sans connaître la combinaison secrète.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح وظيفة بروتوكول الـ 'VRRP' وكيف يمنع انقطاع الإنترنت عن الأجهزة؟",
+    "output": "بروتوكول VRRP يسمح لمجموعة من الراوترات بالعمل كجهاز افتراضي واحد بعنوان IP واحد (البوابة الافتراضية). إذا تعطل الراوتر الأساسي، يقوم الراوتر الاحتياطي بتولي مهامه فوراً وبنفس العنوان؛ وبذلك لا تحتاج أجهزة المستخدمين لتغيير إعداداتها ولا يشعرون بانقطاع الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'MAC Address Spoofing' and how can 'Port Security' mitigate this risk on a switch?",
+    "output": "MAC Spoofing is changing a device's MAC address to impersonate a legitimate device to bypass access controls. 'Port Security' mitigates this by allowing an administrator to restrict the number of MAC addresses on a port or bind a specific MAC to a port (Sticky MAC). If an unknown or unauthorized MAC attempts to connect, the switch can shut down the port or drop the traffic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez l'utilité du protocole 'ICMP' dans le diagnostic réseau.",
+    "output": "ICMP (Internet Control Message Protocol) est utilisé par les équipements réseau pour envoyer des messages d'erreur et des informations opérationnelles. Ses outils les plus connus sont 'Ping', pour vérifier la connectivité, et 'Traceroute', pour identifier le chemin emprunté par les paquets et localiser les goulots d'étranglement ou les pannes sur un saut spécifique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي ميزة الـ 'Query Logging' في خوادم الـ DNS وكيف تفيد في التحقيقات الجنائية؟",
+    "output": "هي ميزة تسجل كل استعلام DNS يتم إرساله للخادم. تفيد في التحقيقات الجنائية لأنها تسمح بتتبع الأجهزة المصابة التي تحاول التواصل مع خوادم التحكم (C2) الخاصة بالمخترقين، مما يساعد في تحديد وقت بداية الاختراق ونوع البرمجيات الخبيثة المستخدمة عبر تحليل النطاقات المشبوهة التي تم طلبها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'Micro-segmentation' and how it improves security in a flattened network topology.",
+    "output": "Micro-segmentation is a security technique that creates granular zones in data centers and cloud environments to isolate workloads and secure them individually. In a flattened network where everything is on the same VLAN, micro-segmentation applies firewall rules at the NIC level (Layer 4/7), preventing lateral movement of attackers even within the same subnet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce qu'un 'Reverse Proxy' et en quoi diffère-t-il d'un 'Forward Proxy' ?",
+    "output": "Un Forward Proxy agit au nom des clients pour accéder à Internet (souvent pour filtrer ou cacher l'IP du client). Un Reverse Proxy agit au nom des serveurs (ex: Nginx devant une application). Il intercepte les requêtes entrantes pour faire de l'équilibrage de charge, de la terminaison SSL, ou de la mise en cache, protégeant ainsi l'identité et la structure des serveurs internes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'Sticky Session' في موازنات الأحمال.",
+    "output": "الجلسات المثبتة هي تقنية تضمن توجيه جميع طلبات مستخدم معين خلال جلسة واحدة إلى نفس الخادم الخلفي (Backend Server). هذا ضروري للتطبيقات التي تخزن بيانات المستخدم (مثل سلة التسوق) في ذاكرة الخادم المحلية؛ فبدونها قد يفقد المستخدم بياناته إذا تم توجيه طلبه التالي لخادم آخر لا يملك تلك المعلومات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'BGP Peer Group' and why is it used in large-scale network configurations?",
+    "output": "A BGP Peer Group is a configuration template that groups neighbors with identical outbound policies. Instead of the router calculating and generating updates for every individual peer, it generates the update once for the group and replicates it. This significantly reduces CPU utilization and simplifies configuration management in routers with hundreds of BGP neighbors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le rôle du 'TTL' (Time To Live) dans un paquet IP.",
+    "output": "Le TTL est un compteur qui limite la durée de vie d'un paquet sur le réseau. Chaque routeur traversé diminue la valeur du TTL de 1. Si le TTL atteint zéro, le paquet est détruit et un message d'erreur ICMP est renvoyé. Cela empêche les paquets de tourner indéfiniment en boucle en cas de problème de routage, ce qui saturerait le réseau.",
+    "lang": "fr"
+  }
+]

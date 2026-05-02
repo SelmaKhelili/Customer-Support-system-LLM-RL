@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Does 'Incognito Mode' hide my browsing from my ISP?",
+    "output": "No. Incognito only hides your history from other people using your computer. We (your ISP) can still see which websites you are visiting for legal and technical logging purposes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi j'ai besoin d'un boîtier ONT et d'une box ?",
+    "output": "L'ONT est le traducteur qui transforme la lumière de la fibre en électricité. La box est le cerveau qui gère le WiFi et vos appareils. Parfois, ces deux fonctions sont réunies dans un seul appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I set up a password for the router's settings page?",
+    "output": "Yes, and you should! This is different from your WiFi password. It prevents anyone on your network from changing your settings or locking you out of your own internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل سلك الـ 'ايثرنت' يغني عن الواي فاي؟",
+    "output": "نعم، وهو أفضل بكثير. السلك يوفر سرعة كاملة واستقراراً تاماً وبنج (Ping) منخفضاً جداً. ننصح دائماً بتوصيل أجهزة البلايستيشن والكمبيوتر والـ Smart TV بالسلك إذا كان ذلك ممكناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why do I see '5G' on my phone but my internet is 'Fiber'?",
+    "output": "Your phone is likely seeing the 5GHz WiFi band from your router. It's confusing, but '5G' on a router means the 5GHz frequency, while '5G' on your cell signal means the 5th Generation mobile network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use an alcohol wipe to clean the router's plastic shell?",
+    "output": "Yes, that's fine for the outside. Just make sure the wipe isn't dripping wet—you don't want liquid getting inside the vents and touching the electrical circuit board.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Ma Smart TV ne trouve pas mon WiFi 5GHz, pourquoi ?",
+    "output": "Certaines TV un peu plus anciennes ne sont compatibles qu'avec la bande 2.4GHz. Si votre box fusionne les deux réseaux, la TV ne verra que la partie lente. C'est une limitation matérielle de votre téléviseur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does a 'Static IP' make my internet faster?",
+    "output": "No, it just makes your address permanent. It's useful for hosting servers or accessing your home security cameras from work, but it has zero impact on your actual download or upload speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Buffer' ولماذا يظهر عند مشاهدة اليوتيوب؟",
+    "output": "البفر هو 'خزان' مؤقت للبيانات. جهازك يحاول تحميل الثواني القادمة من الفيديو مسبقاً. إذا ظهرت علامة التحميل، فهذا يعني أن سرعة الانترنت أبطأ من سرعة عرض الفيديو، ففرغ الخزان واحتاج لوقت ليمتلئ مجدداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why does my router have a 'WPS' light blinking constantly?",
+    "output": "This means the router is actively looking for a new device to pair with. If you didn't press the button, someone nearby might be trying to connect. You should cancel it in the settings for safety.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I unplug the router when I'm on vacation?",
+    "output": "Yes, it saves electricity and prevents any potential electrical damage while you're away. Just remember that any 'Smart Home' devices (cameras, lights) will stop working until you plug it back in.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi mon ordinateur dit 'Pas d'internet, sécurisé' ?",
+    "output": "Cela signifie que votre PC est bien connecté au WiFi de la box, mais que la box elle-même n'a plus accès au réseau extérieur (panne de ligne ou problème de facturation).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cat8' Ethernet and should I buy it?",
+    "output": "Cat8 is designed for massive data centers. For a home user, it provides no benefit over Cat6 and is much stiffer and harder to hide along baseboards. Stick with Cat6 or Cat6a.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل المودم يسحب كهرباء كثيرة؟",
+    "output": "لا، المودم يستهلك طاقة بسيطة جداً تشبه استهلاك لمبة صغيرة. تركه يعمل طوال الشهر لن يؤثر بشكل ملحوظ على فاتورة الكهرباء، وهو مصمم ليعمل 24/7 دون مشاكل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why does my WiFi speed drop if I stand behind the refrigerator?",
+    "output": "A refrigerator is a massive metal box filled with liquid coolant and a compressor. Metal is the #1 enemy of WiFi signals, and the motor can create electromagnetic noise that disrupts the wave.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I change the 'Admin' username of my router?",
+    "output": "On most modern routers, for security reasons, the username is fixed as 'admin'. However, you should definitely change the default password to something unique and strong as soon as possible.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser un répétiteur WiFi d'une autre marque ?",
+    "output": "Oui, le WiFi est un standard universel. Cependant, si vous voulez créer un réseau 'Mesh' (une seule couverture fluide), il est souvent préférable d'utiliser des appareils de la même marque que votre box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is there a limit to how many devices can connect to WiFi?",
+    "output": "Technically yes, usually around 32 or 64 per band. However, the real limit is bandwidth—if 20 devices are all trying to stream 4K video, the internet will become unusable for everyone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني لمبة 'LOS' الحمراء؟",
+    "output": "كلمة LOS تعني 'Loss Of Signal' (فقدان الإشارة). هذا يعني أن سلك الفايبر لا ينقل الضوء؛ إما لأنه مكسور أو لأن هناك عطلاً عاماً في الكابلات الخارجية في منطقتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why does my Zoom call freeze when I move to the kitchen?",
+    "output": "Kitchens are full of metal appliances and tiles. As you move, the signal has to 'bounce' more. Zoom is very sensitive to these tiny drops in signal, causing the video to freeze while the audio catches up.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I put the router in the attic to get better coverage?",
+    "output": "Attics get very hot in summer and cold in winter, which will shorten the router's life. Also, you'd be sending half your signal up into the sky. It's much better to keep it in a central living area.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment changer le mot de passe WiFi ?",
+    "output": "Connectez-vous à l'adresse indiquée sous votre box (ex: 192.168.1.1), allez dans l'onglet 'WiFi' ou 'Sécurité', et tapez votre nouvelle clé. N'oubliez pas de reconnecter tous vos appareils ensuite !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does 'Airplane Mode' help me connect to WiFi faster?",
+    "output": "Sometimes. Turning on Airplane Mode and then turning WiFi back on forces your phone to ignore cell towers and focus entirely on finding the strongest local WiFi signal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر الجيران الذين لديهم فايبر على سرعتي؟",
+    "output": "لا. في تقنية الفايبر (FTTH)، كل منزل له 'شعيرة' زجاجية أو سعة مخصصة كبيرة جداً، لذا لن تشعر ببطء حتى لو قام جميع جيرانك بالتحميل في نفس الوقت، عكس التقنيات القديمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why does my WiFi name show up twice (2.4G and 5G)?",
+    "output": "Your router is providing two separate 'lanes'. 2.4G is for range and older devices; 5G is for high speed but shorter range. You can use whichever one works better in your current spot.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use a vacuum cleaner to suck dust out of the vents?",
+    "output": "Be careful! Vacuums can create static electricity which can fry electronics. It's better to use 'canned air' to blow dust out rather than sucking it out with a large household vacuum.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Ma box fait un sifflement aigu, est-ce normal ?",
+    "output": "C'est souvent du 'coil whine' (vibration électrique). Ce n'est pas dangereux, mais cela peut indiquer que le bloc d'alimentation faiblit. Si le bruit devient trop fort, demandez un remplacement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does the fiber ONT box need a battery?",
+    "output": "Some older ones have a battery compartment for phone service during outages. Modern ones don't, as most people use cell phones now. If you want backup, plug it into a UPS.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي خاصية الـ 'Parental Controls' (الرقابة الأبوية)؟",
+    "output": "هي ميزة تتيح لك تحديد أوقات معينة لقطع الانترنت عن أجهزة الأطفال، أو حظر مواقع معينة غير مرغوب فيها مباشرة من إعدادات المودم لضمان بيئة آمنة لهم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why is my internet slower on a browser than on a speed test app?",
+    "output": "Browsers have 'overhead' like extensions and cookies that can slow things down. A dedicated speed test app talks directly to the hardware and provides a 'pure' measurement of your line speed.",
+    "lang": "en"
+  }
+]

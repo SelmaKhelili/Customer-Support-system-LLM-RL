@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use 'Port 25565' for a Minecraft server? Is it open by default?",
+    "output": "Yes, Port 25565 is open by default on our network. You just need to create a 'Port Forwarding' rule in your router settings to point that port to your computer's local IP address so your friends can join.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي 'تم رفض الوصول' عند محاولة فتح صفحة المودم؟",
+    "output": "قد يكون السبب هو إدخال كلمة المرور (Admin) بشكل خاطئ عدة مرات. انتظر 15 دقيقة ثم حاول مجدداً. تأكد من إغلاق أي 'بروكسي' أو VPN في متصفحك قبل محاولة الدخول لصفحة الإعدادات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon adresse IP publique manuellement ?",
+    "output": "Vous ne pouvez pas choisir une IP spécifique, mais vous pouvez forcer le changement en éteignant votre modem pendant environ 5 à 10 minutes. À son redémarrage, notre serveur vous assignera normalement une nouvelle adresse IP.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Mobile Data' turning off automatically on my Samsung?",
+    "output": "Check if you have a 'Data Limit' set in Settings > Connections > Data Usage. If the limit is reached, the phone will turn off data to protect you from overcharges. Increase the limit or turn it off to solve the issue.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الإنترنت' في هاتف نوكيا قديم (3310 الجديد).",
+    "output": "اذهب إلى الضبط > التوصيل > البيانات. إذا لم يعمل تلقائياً، ستحتاج لإضافة 'نقطة وصول' (APN) يدوياً بكتابة الاسم 'internet' والعنوان 'internet.telecom.dz'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est en 'Débit Réduit' ?",
+    "output": "Si vous arrivez à ouvrir Google mais que les vidéos ne chargent pas et que vous avez reçu un SMS de fin de forfait, vous êtes en débit réduit. Vous pouvez continuer à utiliser WhatsApp mais à vitesse très basse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 5900' for VNC remote desktop? Is it secure?",
+    "output": "Port 5900 is open, but VNC is often unencrypted. We strongly recommend using an SSH tunnel to encrypt your VNC session, or using a more modern secure tool like TeamViewer or AnyDesk for remote access.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع 'تحويل' رصيد الإنترنت من شريحتي لشريحة أخرى؟",
+    "output": "نظامنا يسمح بتحويل 'الرصيد المالي' فقط وليس 'باقات الإنترنت'. يمكنك تحويل مبلغ مالي لصديقك عبر خدمة *610#، ومن ثم يمكنه هو استخدام ذلك المبلغ لتفعيل الباقة التي يحتاجها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Adaptateur CPL' si j'ai un compteur triphasé ?",
+    "output": "C'est possible mais risqué. Le signal CPL passe difficilement d'une phase à l'autre. Si les deux prises ne sont pas sur la même phase, le débit sera très faible ou inexistant. Un système Wi-Fi Mesh est préférable dans ce cas.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Server Not Found' error on all browsers but apps still work?",
+    "output": "This is a DNS issue. Your browsers can't resolve website names. Go to your Network Settings and manually set your DNS to 8.8.8.8 and 8.8.4.4. This usually fixes the problem immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على 'تذكرة' دعم فني عبر التطبيق.",
+    "output": "من واجهة التطبيق الرئيسية، اختر 'الدعم الفني' ثم 'تبليغ عن مشكلة'. اختر نوع المشكلة (إنترنت، هاتف ثابت) واضغط إرسال. سيتم منحك رقم تذكرة لمتابعة حالة التصليح مع تقنيينا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma prise téléphonique est 'T' ou 'RJ11' ?",
+    "output": "La prise 'T' est le gros bloc rectangulaire classique (français). La prise RJ11 est un petit carré moderne. Si vous avez une prise T, vous devrez acheter un adaptateur 'T vers RJ11' pour y brancher votre modem actuel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 53' for my own DNS server at home?",
+    "output": "Yes, Port 53 (UDP/TCP) is open. However, ensure your DNS server is properly secured with 'Rate Limiting' to prevent it from being used in 'DNS Amplification' attacks against others.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة الواي فاي عندما أبتعد عن المودم بـ 5 أمتار فقط؟",
+    "output": "قد يكون هناك 'عائق معدني' أو جدار خرساني سميك بينك وبين المودم. أيضاً، تردد 5 جيجا سريع جداً ولكنه ضعيف في اختراق الجدران؛ جرب التبديل لتردد 2.4 جيجا فهو أفضل في المسافات الطويلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser mon modem 4G à l'étranger avec une puce locale ?",
+    "output": "Oui, à condition que le modem soit 'désimlocké'. Si vous l'avez acheté chez nous avec un pack, il est probablement bloqué. S'il est libre d'origine, il fonctionnera avec n'importe quelle puce dans le monde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi not showing up' on my new Linux installation?",
+    "output": "Linux often needs 'Proprietary Drivers' for Wi-Fi cards (like Broadcom). Connect via Ethernet, go to 'Software & Updates' > 'Additional Drivers', and select the recommended Wi-Fi driver to install it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'حظر الأرقام' المجهولة في هاتف آيفون.",
+    "output": "اذهب إلى الإعدادات > الهاتف > إسكات المتصلين غير المعروفين (Silence Unknown Callers). بمجرد تفعيلها، سيتم إسكات أي اتصال من رقم ليس في جهات اتصالك وتحويله للبريد الصوتي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin 'brouille' mon signal Wi-Fi ?",
+    "output": "Si votre Wi-Fi disparaît totalement dès que votre voisin allume un appareil spécifique (comme un vieux micro-ondes ou un babyphone), c'est une interférence. Pour un 'brouillage' intentionnel, il faut un scanner de fréquences professionnel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 123' for NTP sync? Is it restricted?",
+    "output": "Port 123 is open and unrestricted. It is essential for keeping your system clock accurate. If you host an NTP server, just make sure to monitor your outgoing traffic to prevent abuse.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع 'تغيير' نوع باقة الإنترنت في منتصف الشهر؟",
+    "output": "الباقات لدينا تعمل بنظام 'الاشتراك المسبق'. لا يمكنك إلغاء باقة نشطة، ولكن يمكنك شراء 'باقة إضافية' (Top-up) إذا انتهت بياناتك، أو انتظار انتهاء الشهر لتغيير الباقة الأساسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm a gamer and I keep getting a 'Double NAT' error on my console. I have my own router connected to your modem. How do I fix this?",
+    "output": "Double NAT happens because both your router and our modem are trying to manage the network. The cleanest fix is to put our modem into 'Bridge Mode'. If your model doesn't support that, put your router's IP address into our modem's 'DMZ' (Demilitarized Zone). This lets game traffic pass straight through to your console. Game on!",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط 'جهاز إنذار' منزلي عبر شريحة هاتف؟ هل توجد باقة مخصصة لذلك؟",
+    "output": "نعم، يمكنك استخدام شريحة 'M2M' (Machine to Machine) المخصصة لهذه الأجهزة. هي باقات صغيرة واقتصادية توفر كمية بسيطة من البيانات والرسائل النصية التي يحتاجها جهاز الإنذار ليرسل لك التنبيهات في حال حدوث أي طارئ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux désactiver le protocole TR-069 dans mon modem pour plus de confidentialité ?",
+    "output": "Techniquement oui, mais c'est déconseillé. Le TR-069 nous permet de mettre à jour votre modem à distance et de diagnostiquer vos pannes sans que vous ayez à ramener le matériel en agence. Le désactiver pourrait vous priver de correctifs de sécurité importants.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I forgot the 'Admin' password for the modem's web interface. Is there a default one for your Huawei models?",
+    "output": "Most of our Huawei modems use 'admin' as both username and password. If that doesn't work, try 'admin' for the user and 'adminHW' or the serial number (S/N) printed on the back label. If all else fails, a 10-second press on the 'Reset' button will return it to the factory defaults.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'الذاكرة ممتلئة' عند محاولة تثبيت تطبيق الشركة؟",
+    "output": "تطبيقنا خفيف جداً، لكن أندرويد يحتاج لمساحة إضافية أثناء التثبيت. جرب مسح 'ذاكرة التخزين المؤقت' (Cache) للتطبيقات الكبيرة مثل فيسبوك أو يوتيوب، وستتمكن من تثبيت تطبيقنا بكل سهولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon ping est excellent sur les serveurs européens mais catastrophique sur les serveurs asiatiques. Pourquoi ?",
+    "output": "C'est une question de 'Routage'. Le trafic vers l'Europe passe par des câbles sous-marins directs. Pour l'Asie, les données doivent souvent transiter par plusieurs pays, ce qui augmente la distance physique parcourue par le signal. Malheureusement, c'est une contrainte géographique difficile à contourner.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 1723' for a PPTP VPN? My office needs it.",
+    "output": "Yes, Port 1723 is open. However, please warn your IT department that PPTP is considered insecure by modern standards. If they have the choice, L2TP/IPsec (Ports 500/4500) or WireGuard (Port 51820) are much better options for protecting office data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الإنترنت' في جهاز تتبع السيارات (GPS Tracker).",
+    "output": "أجهزة التتبع تحتاج لنقطة وصول (APN) بسيطة. قم بضبط الإعدادات في الجهاز كالتالي: اسم نقطة الوصول: 'internet'. لا تحتاج لاسم مستخدم أو كلمة سر. تأكد فقط من وجود رصيد كافٍ في الشريحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Convertisseur de média' fibre vers Ethernet à la place de l'ONT ?",
+    "output": "Non, car l'ONT que nous fournissons contient des certificats d'authentification spécifiques à votre ligne. Un convertisseur standard ne pourra pas se connecter à nos serveurs. Gardez notre ONT et branchez votre équipement derrière.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi not working' on a Linux Mint installation?",
+    "output": "Linux Mint often needs 'Proprietary Drivers' for Wi-Fi. Connect via an Ethernet cable, go to the 'Driver Manager', and look for a Broadcom or Realtek driver. Install it, reboot, and your Wi-Fi should spring to life.",
+    "lang": "en"
+  }
+]

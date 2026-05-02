@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "The internet is out in my entire street. My neighbors also have no signal.",
+    "output": "This confirms a localized area outage (Level 5 Infrastructure issue). Our technical team is already aware and working on the repair. Estimated time of restoration is 4 hours. We apologize for the inconvenience.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد إلغاء اشتراك 'رنتي' (نغمة الانتظار) لأنها تستهلك رصيدي.",
+    "output": "لإلغاء خدمة 'رنتي'، يرجى إرسال كلمة 'STOP' في رسالة نصية قصيرة إلى الرقم 600، أو يمكنك إلغاؤها مباشرة عبر تطبيقنا في قسم 'الخدمات المضافة'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je connecter mon imprimante en Wi-Fi si elle n'a pas d'écran ?",
+    "output": "Oui, utilisez le bouton 'WPS' de votre modem. Appuyez sur le bouton WPS du modem pendant 3 secondes, puis sur le bouton Wi-Fi/WPS de votre imprimante. Ils se synchroniseront automatiquement sans avoir à saisir de mot de passe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set a static IP for my PlayStation 5?",
+    "output": "On your PS5, go to Network Settings > Set Up Internet Connection > Advanced Settings. Change IP Address to 'Manual'. Use an address like 192.168.1.50 (ensure it's outside the DHCP range), Subnet Mask 255.255.255.0, and Gateway 192.168.1.1.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'فشل في جلب البيانات' في تطبيق الشركة؟",
+    "output": "قد يكون التطبيق يحتاج إلى تحديث من متجر التطبيقات، أو أن هناك صيانة مؤقتة في خوادمنا. جرب مسح 'ذاكرة التخزين المؤقت' (Cache) للتطبيق من إعدادات الهاتف وأعد المحاولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin pirate mon Wi-Fi ?",
+    "output": "Connectez-vous à l'interface 192.168.1.1 et regardez l'onglet 'Associated Devices'. Si vous voyez un appareil que vous ne reconnaissez pas, changez immédiatement votre clé de sécurité Wi-Fi et utilisez le cryptage WPA2-AES ou WPA3.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I pay my bill using a gift card or a scratch card?",
+    "output": "Scratch cards (Recharge cards) can only be used for mobile balance or 4G prepaid plans. Fixed ADSL/Fiber bills must be paid via the app (Edahabia/CIB), at a post office, or at our commercial agencies.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'المكالمات عبر الواي فاي' (VoWiFi) في هاتف شاومي.",
+    "output": "اطلب الكود *#*#869434#*#* لإظهار الإعداد المخفي، ثم اذهب إلى إعدادات شريحة SIM وفعل 'Make calls using Wi-Fi'. سيتيح لك هذا إجراء مكالمات حتى لو كانت تغطية الشبكة ضعيفة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre le débit 'Up' et le débit 'Down' ?",
+    "output": "Le débit 'Down' (Téléchargement) est la vitesse à laquelle vous recevez des données (vidéos, pages web). Le débit 'Up' (Téléchargement vers le serveur) est la vitesse à laquelle vous envoyez des données (e-mails, appels vidéo).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My 4G speed is 50Mbps at night but only 2Mbps during the day. Why the huge gap?",
+    "output": "This is due to 'Network Congestion'. During the day, more people share the same local cell tower. At night, the load is lower, allowing you to access more bandwidth. Switching to Fiber would solve this as it provides dedicated bandwidth.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استرجاع الفيديوهات التي شاهدتها عبر تطبيقكم؟",
+    "output": "تطبيقنا لا يقوم بتخزين سجل الفيديوهات التي تشاهدها عبر الإنترنت حفاظاً على خصوصيتك. يمكنك مراجعة سجل المشاهدة داخل التطبيقات التي استخدمتها (مثل يوتيوب أو نتفليكس).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon modem chauffe beaucoup, est-ce dangereux ?",
+    "output": "Il est normal qu'un modem soit tiède, mais s'il est brûlant, cela peut réduire sa durée de vie. Assurez-vous qu'il n'est pas enfermé dans un meuble et qu'il est placé verticalement pour une meilleure dissipation de la chaleur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I block 'In-App Purchases' on my family shared plan?",
+    "output": "You can set a 'Purchase PIN' in our mobile app's 'Account Management' section. Once active, no data add-ons or premium services can be purchased without entering the 4-digit code.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تعمل خدمة 'انتظار المكالمات' في هاتفي الأيفون؟",
+    "output": "تأكد من تفعيل الخدمة من إعدادات الهاتف: الإعدادات > الهاتف > انتظار المكالمات. إذا كانت مفعلة ولا تعمل، اطلب الكود *43# لتنشيطها برمجياً من جانب الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le câble de fibre optique peut transmettre l'électricité ?",
+    "output": "Non, la fibre optique utilise la lumière pour transmettre des données. Contrairement aux anciens câbles en cuivre (ADSL), il n'y a aucun risque de surtension électrique ou de foudre via le câble de fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm moving to a new apartment. Can I take my current modem with me?",
+    "output": "Yes, but you must first submit a 'Relocation Request' in our agency. We will verify if your new address is eligible for the same technology (ADSL/Fiber). If eligible, we will reconfigure your modem for the new line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة ما إذا كانت شريحتي تدعم الجيل الخامس 5G؟",
+    "output": "جميع شرائح USIM الحديثة (التي تدعم 4G) جاهزة تقنياً للعمل على شبكة 5G. تحتاج فقط إلى هاتف يدعم 5G وأن تكون متواجداً في منطقة مغطاة بخدمة الجيل الخامس.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma TV s'arrête quand j'allume mon ordinateur ?",
+    "output": "Cela ressemble à un conflit d'adresse IP ou à une saturation de votre bande passante. Si votre PC lance un téléchargement automatique, il 'vole' tout le débit nécessaire à la TV. Essayez d'activer le 'QoS' sur votre modem.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Reset' button vs 'Restart' in the software interface?",
+    "output": "Restarting (Rebooting) simply turns the device off and on, keeping your settings. Resetting (Factory Reset) wipes all your configurations (Wi-Fi name, passwords) and returns the modem to its original factory state.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تحويل رصيد إنترنت (جيجابايت) لصديقي، هل هذا متاح؟",
+    "output": "حالياً، يمكنك تحويل 'الرصيد المالي' فقط عبر خدمة 'سلكني'. ميزة تحويل 'حجم البيانات' (GB) غير متوفرة في العروض الحالية، ولكن يمكنك شراء باقة 'هدية' لرقم صديقك مباشرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment désactiver la 'Mise à jour automatique' du modem ?",
+    "output": "Pour des raisons de sécurité et de stabilité, les mises à jour du firmware sont gérées automatiquement par notre réseau. Il n'est pas recommandé (et souvent impossible) de les désactiver pour garantir le bon fonctionnement du service.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My phone says 'SIM not provisioned MM#2'. What does this mean?",
+    "output": "This error usually means the SIM card is not yet activated or has been suspended. If it's a new SIM, please wait 24 hours. If it's an old one, your line might have expired due to lack of recharge.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع إشارة الواي فاي عند استخدام سماعات البلوتوث؟",
+    "output": "كلا التقنيتين تستخدمان تردد 2.4GHz. هذا يسبب 'تداخلاً'. لحل المشكلة، قم بتغيير إعدادات المودم لاستخدام تردد 5GHz، أو غير 'قناة الواي فاي' (Channel) إلى رقم بعيد عن تداخل البلوتوث.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Peut-on utiliser un répéteur Wi-Fi d'une autre marque avec votre Box ?",
+    "output": "Oui, les répéteurs Wi-Fi standards sont compatibles avec toutes les Box. Il suffit de les configurer en mode 'Répéteur' ou 'Point d'accès' en suivant les instructions du fabricant de l'appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update my email address for billing notifications?",
+    "output": "Log in to your 'Customer Space' on our website, go to 'Profile Settings', and update your contact email. We will send a verification link to the new address to confirm the change.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كم استهلكت من 'الدقائق المجانية' هذا الشهر.",
+    "output": "يمكنك معرفة ذلك بطلب الكود *100# واختيار 'رصيد الباقة'، أو عبر تطبيقنا حيث يظهر لك رسم بياني يوضح الدقائق المستهلكة والمتبقية بدقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment puis-je bloquer l'accès à certains sites web pour mes enfants ?",
+    "output": "Vous pouvez utiliser la fonction 'Filtrage URL' dans les paramètres de sécurité de votre modem. Saisissez les adresses des sites à bloquer. Pour une protection plus complète, nous conseillons d'utiliser des DNS filtrés comme OpenDNS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have 4 bars of 4G signal but 0 speed. Why?",
+    "output": "High signal bars with no speed usually indicates 'Tower Overload' or a backhaul issue at the station. Your phone is connected to the tower, but the tower itself has no internet capacity. Try switching to 3G briefly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر رقمي كـ 'رقم خاص' (Private Number) عند الاتصال بالآخرين؟",
+    "output": "قد تكون ميزة 'إخفاء الهوية' مفعلة في إعدادات هاتفك. اذهب إلى إعدادات الاتصال > إعدادات إضافية > معرف المتصل، وتأكد من اختيار 'إظهار الرقم'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux demander une suspension de ligne pendant mes vacances ?",
+    "output": "Oui, vous pouvez demander une 'Suspension Temporaire' (jusqu'à 3 mois) en agence. Cela vous évite de payer le forfait complet, mais des frais de maintenance minimes s'appliqueront pour réserver votre numéro.",
+    "lang": "fr"
+  }
+]

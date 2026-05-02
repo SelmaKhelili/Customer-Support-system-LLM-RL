@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ما هي ميزة 'Airtime Fairness' في الإعدادات المتقدمة؟",
+    "output": "تمنع الأجهزة القديمة (البطيئة) من استهلاك كل 'وقت' المودم. بدونها، المودم ينتظر الجهاز البطيء حتى ينهي تحميله، مما يبطئ الأجهزة الحديثة. بتفعيلها، تعطي المودم 'عدلاً' في توزيع الوقت، مما يحسن سرعة الشبكة للجميع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment augmenter la portée de mon Wi-Fi dans un grand appartement ?",
+    "output": "Ne placez pas la box dans un coin ou dans un placard. Mettez-la au centre de l'appartement, en hauteur. Si ça ne suffit pas, installez un système **Mesh**. C'est bien plus efficace que les petits répéteurs blancs qui chauffent et plantent tout le temps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' and why does it matter for Cloud Gaming?",
+    "output": "Latency (Ping) is the time it takes for your 'jump' button press to reach the server and come back. For Cloud Gaming (like Xbox Game Pass), you need under 40ms. In Algeria, this is hard because servers are far away. Fiber is your only chance for a smooth experience.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر شبكة 5GHz في هاتفي القديم؟",
+    "output": "لأن الهواتف القديمة تحتوي على 'لاقط' واي فاي يدعم تردد 2.4GHz فقط. هذا التردد مزدحم وبطيء. إذا أردت سرعات الألياف الحقيقية، ستحتاج لهاتف أو حاسوب يدعم تقنية 'Dual Band' (2.4/5GHz).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux désactiver les LEDs de ma box la nuit ?",
+    "output": "Certains modèles récents ont un bouton 'LED' physique ou une option dans l'interface (System Settings > LED Control). Si ce n'est pas le cas, un petit morceau de ruban adhésif noir est la solution la plus simple pour dormir dans le noir total.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi has no valid IP configuration'?",
+    "output": "This usually means the router's DHCP server is 'stuck'. 1. Restart the router. 2. On your PC, open CMD and type `ipconfig /release` then `ipconfig /renew`. This forces the router to give your computer a fresh ID address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل لمبة 'WPS' في المودم؟",
+    "output": "تسمح بربط الأجهزة (مثل الطابعات) بالواي فاي بضغطة زر دون كتابة كلمة السر. لكن احذر: هي ثغرة أمنية سهلة الاختراق. يفضل دائماً إيقافها من الإعدادات واستخدام كلمة سر قوية يدوياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne ADSL peut supporter 20 Mbps ?",
+    "output": "Regardez le paramètre 'Max Rate' ou 'Attainable Rate' dans l'état de la ligne du modem. S'il affiche 24000 kbps, vous pouvez passer à 20 Mbps sans soucis. S'il affiche 12000, vous aurez des coupures si vous augmentez votre abonnement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'IPv6' and should I enable it in Algiers?",
+    "output": "IPv6 provides billions of new internet addresses. Algeria Telecom is rolling it out. While it won't make your internet 'faster', it helps with connectivity issues in modern apps. If your router has it, enable it; it's the future of the web.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يسخن المودم كثيراً في الصيف؟",
+    "output": "المودم جهاز إلكتروني يعمل 24 ساعة ويقوم بمعالجة بيانات ضخمة، مما يولد حرارة. في جو الجزائر الحار، يحتاج لتهوية. ارفعه عن الطاولة قليلاً (باستخدام سدادات قارورات مثلاً) للسماح للهواء بالمرور من الأسفل وتبريده.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le nom 'Idoom_Fiber_XXXX' de mon Wi-Fi ?",
+    "output": "Bien sûr ! C'est même recommandé pour plus de sécurité. Allez dans 'SSID Settings' et donnez-lui le nom que vous voulez (ex: 'Batcave' ou 'Chez_Moi'). Évitez juste d'y mettre votre nom de famille ou votre numéro de téléphone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update the firmware of my Huawei Idoom Fiber router?",
+    "output": "In Algeria, firmware updates are usually pushed automatically by Algeria Telecom. Manually updating with a file from the internet is **dangerous** and can 'brick' your router. If you have bugs, contact the 100 or ask for a replacement.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping' المثالي للألعاب عبر الألياف البصرية؟",
+    "output": "داخل الجزائر (بين الولايات) يجب أن يكون بين 5ms و 15ms. نحو أوروبا (فرنسا، إسبانيا) يجب أن يكون بين 35ms و 60ms. إذا كان البينغ لديك دائماً فوق 100ms على الألياف، فهناك مشكلة في 'التوجيه' (Routing) أو في حاسوبك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléchargement s'arrête à 99% ?",
+    "output": "Ce n'est pas votre connexion, c'est votre antivirus ou votre navigateur qui 'scanne' le fichier pour vérifier s'il y a un virus avant de le finaliser. Attendez quelques secondes, ou vérifiez si votre disque dur n'est pas plein !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Beamforming' and how does it work?",
+    "output": "Normally, Wi-Fi spreads in all directions like a lightbulb. Beamforming allows the router to 'focus' the signal specifically toward your phone or laptop. It’s like switching from a lamp to a flashlight, giving you a stronger signal even through walls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حظر موقع 'تيك توك' من المودم نهائياً؟",
+    "output": "ادخل للإعدادات > Security > URL Filter. أضف 'tiktok.com' و 'v16-webapp.tiktok.com' للقائمة السوداء. سيحظر هذا الموقع على كل الأجهزة المتصلة بالبيت. ملاحظة: قد يحتاج الأمر لبعض الوقت أو إعادة تشغيل المودم ليدخل الحظر حيز التنفيذ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser ma box comme répéteur pour une autre box ?",
+    "output": "Non, les box Idoom Fiber sont verrouillées pour fonctionner comme des terminaux principaux. Vous pouvez par contre acheter un routeur du commerce (TP-Link, Asus) qui possède un 'Repeater Mode' pour étendre le signal de votre box Idoom.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi keeps dropping on iPhone'?",
+    "output": "Go to Settings > Wi-Fi > [Your Network] and turn OFF 'Private Wi-Fi Address'. Some routers get confused by the changing identity of the iPhone. Also, try 'Reset Network Settings'—this clears all saved Wi-Fi bugs in one go.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل لمبة 'TEL' في المودم؟",
+    "output": "هي خاصة بالهاتف الثابت. في اشتراك الألياف، الهاتف يعمل عبر المودم (VoIP). إذا كانت اللمبة مشتعلة، فخطك الهاتفي شغال. يمكنك ربط هاتف عادي بفتحة RJ11 خلف المودم وإجراء المكالمات بشكل طبيعي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma fibre est saturée par un virus sur mon PC ?",
+    "output": "Si les voyants de la box clignotent à toute vitesse alors que vous ne faites rien, ouvrez le 'Gestionnaire des tâches' (Ctrl+Maj+Echap) et regardez l'onglet 'Performance > Ethernet'. Si vous voyez un envoi massif de données, un logiciel malveillant utilise votre connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'BSS Coloring' in Wi-Fi 6?",
+    "output": "In crowded buildings, your neighbor's Wi-Fi can interfere with yours. BSS Coloring 'marks' your data packets with a specific color code so your router ignores the neighbor's signals. This reduces wait times and makes your Wi-Fi much more efficient in apartments.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع الإنترنت فجأة ثم تعود بعد دقيقتين؟",
+    "output": "هذا غالباً بسبب 'إعادة مزامنة' (Resync). قد يكون هناك تذبذب في الكهرباء أو حرارة عالية في المودم. تأكد من أن كابل الكهرباء راكب بإحكام، وضع المودم في مكان مفتوح. إذا تكرر الأمر كثيراً، فقد يكون المودم تالفاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher ma console de jeu en Wi-Fi 2.4GHz ?",
+    "output": "Vous pouvez, mais vous allez détester l'expérience. Le 2.4GHz est instable pour le jeu en ligne. Pour la PS5 ou Xbox Series, utilisez impérativement le **5GHz** ou, mieux encore, un **câble Ethernet**. Le ping sera divisé par deux !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find my router's IP address on a Mac?",
+    "output": "Hold the 'Option' key and click the Wi-Fi icon at the top of your screen. Look for 'Router:'. It will show a number like 192.168.1.1. Type that into Safari to access your settings. Easy!",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'MTU' الأفضل لاتصالات الجزائر في 2026؟",
+    "output": "للألياف البصرية (Fiber)، القيمة الافتراضية **1500** هي الأفضل. أما للـ ADSL، فقيمة **1492** تعطي استقراراً أكبر. لا تغير هذه القيمة إلا إذا كنت تعاني من مشاكل في فتح بعض المواقع أو تطبيقات الألعاب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser ma box contre les attaques 'Brute Force' ?",
+    "output": "Désactivez la gestion à distance (Remote Management) dans l'onglet Sécurité. Cela empêche quiconque d'essayer de se connecter à votre interface d'administration depuis l'extérieur d'Internet. Seuls vos appareils à la maison pourront y accéder.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the difference between 'Reset' and 'Restart'?",
+    "output": "Restart (Reboot) is just like turning it off and on; it clears memory but keeps your settings. **Reset** wipes everything back to factory settings. Never hit the Reset button unless you have your PPA login/password ready to reconfigure it!",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام 'باور بانك' لتشغيل المودم عند انقطاع الكهرباء؟",
+    "output": "نعم، لكن تحتاج لكابل محول من 5 فولت (USB) إلى 12 فولت (قابس المودم). تباع هذه الكابلات في محلات الإلكترونيات. هي وسيلة رائعة للبقاء متصلاً بالإنترنت حتى لو انقطعت الكهرباء في منزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma télé intelligente perd le Wi-Fi à chaque fois que j'allume le PC ?",
+    "output": "C'est probablement un conflit d'adresse IP. Assurez-vous que tous vos appareils sont en mode 'IP Dynamique' (DHCP). Si vous avez fixé une IP manuellement sur le PC, il a peut-être 'volé' l'adresse de la télé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I disable WPS on a Huawei router?",
+    "output": "Login to 192.168.1.1 > Advanced > Wi-Fi > Wi-Fi WPS. Uncheck 'Enable WPS' and click Save. This closes one of the most common backdoors used by Wi-Fi hacking apps. Your network is now much safer.",
+    "lang": "en"
+  }
+]

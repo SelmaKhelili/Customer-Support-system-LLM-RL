@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا تنخفض سرعة الإنترنت عند استخدام 'مكرر الإشارة' (Wi-Fi Repeater)؟",
+    "output": "لأن مكرر الإشارة التقليدي يعمل بنظام 'نصف الازدواج' (Half-Duplex)؛ حيث يضطر لاستقبال البيانات من الراوتر ثم إعادة إرسالها للأجهزة، مما يقلل السرعة المتاحة للنصف فوراً. يُفضل دائماً استخدام نظام Mesh أو توصيل المكرر بسلك إيثرنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble Ethernet Cat6 pour une connexion 10 Gbps ?",
+    "output": "Oui, le Cat6 peut supporter du 10 Gbps, mais seulement sur une distance maximale de 37 à 55 mètres. Pour garantir du 10 Gbps sur 100 mètres, il est indispensable d'utiliser du câble Cat6a ou supérieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Strict NAT' type on my Xbox or PC for gaming?",
+    "output": "1. Enable UPnP in your router settings. 2. If that fails, set a Static IP for your console/PC and use Port Forwarding for the specific game ports. 3. As a last resort, place the device in the 'DMZ', but be aware this exposes the device directly to the internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي وظيفة الـ 'Access Point Name' (APN) في إعدادات الجوال؟",
+    "output": "الـ APN هو 'نقطة الوصول' التي تربط هاتفك بشبكة الإنترنت الخاصة بالمشغل. بدون إعدادات APN صحيحة، لن يتمكن الهاتف من التعرف على البوابة التي تمر من خلالها البيانات، مما يؤدي لانقطاع خدمة الإنترنت الخلوي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre 'WPA2' et 'WPA3' ?",
+    "output": "WPA3 est plus sûr car il utilise le protocole SAE (Simultaneous Authentication of Equals), ce qui rend le piratage par 'force brute' (dictionnaire de mots de passe) presque impossible. Il chiffre également chaque connexion individuellement, même sans mot de passe complexe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'ISP Throttling' and how can I detect it?",
+    "output": "Throttling is when an ISP intentionally slows down your connection based on what you are doing (e.g., streaming or torrenting). You can detect it by running a speed test, then connecting to a VPN and running it again. If the speed is much faster with the VPN, you are likely being throttled.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إخفاء شبكة الواي فاي (Hide SSID) وهل هذا يحميها؟",
+    "output": "يمكنك ذلك بتعطيل 'Broadcast SSID' من إعدادات الراوتر. ومع ذلك، هذا لا يوفر حماية حقيقية؛ لأن المخترقين يمكنهم العثور على اسم الشبكة بسهولة باستخدام برامج فحص الترددات. الحماية الحقيقية تكمن في استخدام كلمة سر معقدة وتشفير WPA3.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne le 'Powerline' (CPL) pour étendre Internet ?",
+    "output": "Le CPL utilise les câbles électriques de votre maison pour transporter le signal internet. Vous branchez un adaptateur près de votre box et un autre dans la pièce souhaitée. C'est pratique, mais la qualité dépend fortement de la vétusté de votre circuit électrique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check the 'Noise Margin' on my DSL connection?",
+    "output": "Log into your modem's admin page and look for 'DSL Status' or 'Statistics'. A Noise Margin (SNR) below 6dB usually leads to frequent disconnections, while 10dB or higher indicates a very stable and clean line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التجوال المحلي' (National Roaming)؟",
+    "output": "هي ميزة تتيح لك الاتصال بأبراج شركة اتصالات منافسة في المناطق التي لا تتوفر فيها تغطية لشركتك الأساسية، وذلك لضمان بقائك على اتصال في المناطق النائية أو الطرق السريعة دون تكاليف إضافية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm setting up a home server. Should I use a 'Reverse Proxy' or 'Port Forwarding'?",
+    "output": "A Reverse Proxy (like Nginx or Traefik) is much safer. It allows you to access multiple services via a single port (usually 443) using subdomains, provides a layer of security by hiding your internal IPs, and makes managing SSL certificates (HTTPS) much easier through automation like Let's Encrypt.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'وضع توفير البيانات' في تطبيق اليوتيوب؟",
+    "output": "من داخل تطبيق يوتيوب، اضغط على صورة حسابك > الإعدادات > توفير البيانات. قم بتفعيل 'وضع توفير البيانات' الذي سيقوم تلقائياً بتقليل جودة الفيديو وتنزيل الفيديوهات عبر الواي فاي فقط لتوفير باقة الجوال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer un 'Static Route' sur mon routeur et pourquoi ?",
+    "output": "Allez dans 'Routage' > 'Routes Statiques'. Vous définissez une adresse réseau de destination, un masque et une passerelle. C'est utile si vous avez deux routeurs différents dans votre maison et que vous voulez que les appareils de l'un puissent communiquer avec les appareils de l'autre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is '802.11be' and how is it different from Wi-Fi 6?",
+    "output": "802.11be is the technical name for Wi-Fi 7. Unlike Wi-Fi 6, it supports 320 MHz channels (double the width) and 'Multi-Link Operation' (MLO), which allows a device to send and receive data across different frequency bands (2.4, 5, and 6 GHz) simultaneously for extreme speed and reliability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أواجه مشكلة في 'تغطية الواي فاي' في الطابق الثاني، هل استخدم المقوي أم الـ Mesh؟",
+    "output": "نظام Mesh هو الخيار الأفضل للمنازل الكبيرة؛ فهو ينشئ شبكة موحدة تنتقل فيها بين الوحدات دون انقطاع. أما المقوي (Extender) فينشئ شبكة منفصلة وغالباً ما يفقد نصف السرعة لأنه يعيد بث الإشارة لاسلكياً فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la fonction d'un 'Load Balancer' dans un centre de données ?",
+    "output": "Un Load Balancer répartit le trafic entrant de manière égale entre plusieurs serveurs. Cela évite qu'un seul serveur ne soit surchargé, garantit la disponibilité du service si un serveur tombe en panne, et optimise le temps de réponse pour l'utilisateur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I secure my 'IoT' devices from being part of a Botnet?",
+    "output": "1. Change default passwords immediately. 2. Keep firmware updated. 3. Place them on a separate Guest Network or VLAN so they can't access your main computers. 4. Disable UPnP and remote management features in the device settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'MAC Address' وهل يمكنني تغييره؟",
+    "output": "هو عنوان فيزيائي فريد محفور في بطاقة الشبكة لكل جهاز. لا يمكن تغييره بشكل دائم لأنه هاردوير، ولكن يمكن 'تزييفه' (Spoofing) برمجياً عبر إعدادات نظام التشغيل لتغيير الهوية الظاهرة للراوتر أو الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne la technologie 'DOCSIS' pour l'internet par câble ?",
+    "output": "DOCSIS est la norme qui permet de transmettre des données internet à haute vitesse sur les câbles coaxiaux utilisés pour la télévision. Elle alloue différentes fréquences pour le téléchargement et le téléversement, permettant d'atteindre des débits de plusieurs Gbps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latent Heat' and how does it relate to server room cooling?",
+    "output": "In data centers, latent heat refers to the energy absorbed or released during a phase change (like humidity condensing on cooling coils). Managing latent heat is crucial for maintaining proper humidity levels to prevent static electricity or hardware corrosion.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على 'NAT Type 3' وكيف أحوله إلى 'Type 2'؟",
+    "output": "النوع 3 يعني أن شبكتك مقيدة جداً؛ وعادة ما يكون بسبب جدار حماية الراوتر. يمكنك تحويله للنوع 2 عبر تفعيل UPnP أو فتح المنافذ الخاصة بالمنصة (Port Forwarding)، مما يحسن جودة اللعب الجماعي وسرعة الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un injecteur 'PoE' pour alimenter ma caméra de sécurité ?",
+    "output": "Oui, si votre caméra est compatible PoE (Power over Ethernet). L'injecteur envoie l'électricité et les données via le même câble Ethernet, ce qui vous évite d'avoir à installer une prise de courant à l'emplacement de la caméra.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I clear the 'DNS Cache' on my computer and why should I?",
+    "output": "In Windows, type ipconfig /flushdns in the Command Prompt. This clears the local records of website IP addresses. It’s useful if a website has moved to a new server but your computer keeps trying to connect to the old, broken IP address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping of Death' وهل ما زال يشكل خطراً؟",
+    "output": "هو هجوم قديم يعتمد على إرسال حزم بيانات مشوهة أكبر من الحجم المسموح به لإسقاط النظام. لم يعد يشكل خطراً اليوم لأن أنظمة التشغيل وأجهزة الراوتر الحديثة مصممة للتعرف على هذه الحزم وتجاهلها تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre 'FTTH' et 'FTTB' ?",
+    "output": "FTTH (Fiber to the Home) signifie que la fibre arrive directement à l'intérieur de votre logement. FTTB (Fiber to the Building) signifie que la fibre arrive au pied de l'immeuble et que la connexion finale se fait via les vieux câbles en cuivre, ce qui est un peu moins performant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jumbo Frames' and should I enable it on my local network?",
+    "output": "Jumbo Frames increases the standard Ethernet frame size from 1500 to 9000 bytes. It can improve performance for large file transfers on a local network (like a NAS), but it must be enabled on every single device in the chain, otherwise, it causes errors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة ما إذا كان جهازي يدعم تردد الـ '5 جيجاهرتز'؟",
+    "output": "في الأندرويد، اذهب لإعدادات الواي فاي > تفاصيل الشبكة؛ إذا رأيت 'تردد الشبكة 5GHz' فأنت متصل به. في الآيفون، جميع الأجهزة من iPhone 5 وما فوق تدعم هذا التردد تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment fonctionne le 'Dynamic DNS' (DDNS) ?",
+    "output": "Le DDNS associe un nom de domaine (ex: ma-maison.ddns.net) à votre adresse IP publique. Si votre IP change, votre routeur envoie automatiquement la nouvelle adresse au service DDNS, vous permettant de toujours accéder à votre réseau à distance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check for 'Wi-Fi Interference' from Bluetooth devices?",
+    "output": "Bluetooth and 2.4 GHz Wi-Fi share the same frequency. If your Wi-Fi speeds drop when using Bluetooth headphones, try switching your Wi-Fi to the 5 GHz band, which is completely immune to Bluetooth interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية 'SD-WAN' ولماذا تستخدمها الشركات؟",
+    "output": "هي تقنية تتيح للشركات إدارة شبكاتها الواسعة برمجياً. تسمح بدمج عدة أنواع من الاتصالات (فايبر، 5G، أقمار صناعية) وتوجيه البيانات بذكاء بناءً على الأهمية، مما يقلل التكاليف ويزيد من سرعة استجابة التطبيقات.",
+    "lang": "ar"
+  }
+]

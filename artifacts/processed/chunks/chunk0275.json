@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا يتم فصل 'الإنترنت' كلما رفعت سماعة الهاتف الثابت؟",
+    "output": "هذا دليل على وجود مشكلة في 'الفلتر' (Splitter) أو عدم استخدامه. تأكد من وجود فلتر يفصل بين خط المودم وخط الهاتف. إذا كان موجوداً، فمن المحتمل أنه تالف ويحتاج لاستبدال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser mon modem 4G à l'étranger ?",
+    "output": "Le modem fonctionnera physiquement, mais les tarifs de données en 'Roaming' sont extrêmement élevés. Nous vous conseillons d'acheter une carte SIM locale une fois arrivé à l'étranger pour l'insérer dans votre modem (s'il est débloqué).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'DNS Failure' on a PlayStation 4?",
+    "output": "On your PS4, go to Network Settings > Set Up Connection > Custom. Leave everything as Automatic except DNS. Set Primary to 8.8.8.8 and Secondary to 8.8.4.4. This usually solves connection errors on the PSN.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خدمة انتظار المكالمات' للخط الثابت.",
+    "output": "لتفعيل الخدمة، اطلب الكود *43# من هاتفك الثابت. ستسمع نغمة تأكيد. الآن إذا كنت في مكالمة وجاءك اتصال آخر، ستسمع نغمة خفيفة تنبهك بوجود مكالمة ثانية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est 'Grid-Locker' par l'opérateur ?",
+    "output": "Si votre modem n'accepte que nos puces et affiche 'Invalid SIM' avec d'autres, il est bloqué (sim-locked). C'est la norme pour les packs subventionnés. Vous pouvez demander le déblocage après la fin de votre période d'engagement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 1723' for a PPTP VPN?",
+    "output": "Yes, Port 1723 is open for PPTP. However, PPTP is an older and less secure protocol. If possible, consider using L2TP/IPsec or WireGuard for better security on your home network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصلني 'إشعارات' تطبيق الشركة عند صدور الفاتورة؟",
+    "output": "تأكد من تفعيل 'الإشعارات' (Notifications) للتطبيق في إعدادات هاتفك. أيضاً، تأكد من عدم وجود التطبيق في قائمة 'توفير الطاقة الشديد' الذي يمنع عمله في الخلفية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Adaptateur CPL' si mes prises sont sur des disjoncteurs différents ?",
+    "output": "Oui, tant qu'elles sont sur le même compteur électrique général. Les performances peuvent être légèrement réduites si le signal doit traverser plusieurs disjoncteurs, mais cela fonctionne généralement bien pour du streaming.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Frequent Disconnections' on my VDSL line?",
+    "output": "Check your 'SNR Margin' in the modem settings. If it's below 6dB, your line is unstable. This is often caused by moisture in the sockets or too many extensions. Try connecting the modem directly to the first arrival point.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الإنترنت' في جهاز لابتوب لا يحتوي على واي فاي.",
+    "output": "يمكنك استخدام كابل 'إيثرنت' (Ethernet) وتوصيله مباشرة من المودم للابتوب. إذا لم يكن به منفذ كابل، يمكنك شراء 'USB Wi-Fi Adapter' صغير وتركيبه في فتحة الـ USB ليصبح اللابتوب قادراً على استقبال الواي فاي.",
+    "ar": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma zone est éligible au 'VDSL' ?",
+    "output": "Le VDSL dépend de votre distance par rapport au sous-répartiteur (MSAN). Si vous êtes à moins de 800 mètres, vous pouvez y prétendre. Vous pouvez vérifier l'éligibilité exacte en appelant le 100 avec votre numéro de fixe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 8000' for my Icecast radio stream?",
+    "output": "Yes, Port 8000 is open and perfect for streaming services like Icecast or Shoutcast. Make sure to open it in your router's firewall settings and point it to your server's local IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع 'تغيير' نوع الاشتراك من ADSL إلى 4G؟",
+    "output": "هذه تقنيات مختلفة تماماً بعقود منفصلة. لا يمكن 'التحويل' المباشر؛ يجب عليك إلغاء عقد الـ ADSL (إذا رغبت) وفتح عقد جديد تماماً لخدمة الـ 4G والحصول على المودم الخاص بها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Répartiteur HDMI' pour voir la TV sur deux écrans ?",
+    "output": "Oui, un splitter HDMI permettra de dupliquer l'image sur deux téléviseurs. Attention, vous verrez la même chaîne sur les deux écrans. Pour voir deux chaînes différentes, il faut deux décodeurs distincts.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'System Busy' error when using the USSD menu?",
+    "output": "This usually happens during high network traffic (like after a package expires). Wait 5 minutes and try again. Also, ensure your phone is not switching between 4G and 3G while sending the command.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الرقم الدولي' للاتصال بالخارج من منزلي.",
+    "output": "الاتصال الدولي مفعل تلقائياً للخطوط الثابتة. كل ما عليك هو إدخال 00 متبوعاً بمفتاح الدولة ثم الرقم. يرجى مراجعة قائمة الأسعار الدولية على موقعنا لأنها تختلف من بلد لآخر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est configuré en 'Mode Economie d'Energie' ?",
+    "output": "Certains modems réduisent la puissance du Wi-Fi ou éteignent les LEDs la nuit. Allez dans System Settings > Eco Mode. Désactivez-le si vous remarquez que la portée du Wi-Fi diminue à certaines heures.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 51820' for a WireGuard VPN server?",
+    "output": "Yes, Port 51820 (UDP) is the default for WireGuard. It is fast, efficient, and fully supported on our fiber and 4G networks. Don't forget to forward it to your server's IP in the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'غير مسجل في الشبكة' في هاتف سامسونج؟",
+    "output": "هذا يعني أن الهاتف لا يقرأ الشريحة بشكل صحيح أو أن هناك مشكلة في إعدادات الشبكة. جرب 'إعادة ضبط إعدادات الشبكة' من قائمة الإدارة العامة في الهاتف؛ سيعيد هذا تنشيط الاتصال بأبراجنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon adresse de facturation en ligne ?",
+    "output": "Oui, connectez-vous à votre espace client, rubrique 'Mon Profil'. Vous pouvez y modifier votre adresse de correspondance. Notez que cela ne change pas l'adresse physique de l'installation de votre ligne fixe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Lag Spikes' while playing Valorant or CS:GO?",
+    "output": "Lag spikes are usually caused by 'Bufferbloat'. Try to limit background uploads (like Google Photos) while gaming. If you use Wi-Fi, moving to a 5GHz band or using an Ethernet cable is the best fix.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الإنترنت' عبر الويب باستخدام الرصيد.",
+    "output": "ادخل لموقع 'فضاء الزبون' الخاص بنا، سجل دخولك، واذهب لقسم 'تعبئة واشتراك'. اختر 'تفعيل باقة من الرصيد'؛ سيظهر لك الرصيد الحالي والخيارات المتاحة لك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma puce 4G est bridée pour le 'P2P' (Torrent) ?",
+    "output": "Nous ne bridons pas le trafic P2P, mais le protocole Torrent ouvre des centaines de micro-connexions qui peuvent saturer le petit processeur d'un modem 4G. Cryptez votre trafic dans les réglages de votre client Torrent pour plus de fluidité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 5900' for VNC remote access?",
+    "output": "Yes, Port 5900 is open. However, VNC is often unencrypted. We strongly recommend using an SSH tunnel to encrypt your VNC session or using a more modern secure remote tool.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع 'شحن' بطاقتي الذهبية من تطبيق الشركة؟",
+    "output": "تطبيقنا يستخدم بوابة دفع بريد الجزائر. إذا كانت البطاقة جديدة، تأكد من تفعيلها في الصراف الآلي أولاً. إذا كانت قديمة، تأكد من أن الرصيد في حسابك البريدي كافٍ لعملية الشحن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Décodeur' tiers pour votre service TV ?",
+    "output": "Non, notre service TV est sécurisé et nécessite l'utilisation de notre matériel ou de notre application officielle pour fonctionner correctement. Les décodeurs tiers ne pourront pas décrypter nos flux protégés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'No Internet' error on a Macbook while Wi-Fi is connected?",
+    "output": "Open System Settings > Network > Wi-Fi > Advanced. Delete our network from the list and reconnect. Also, check if 'Private Relay' is on in your iCloud settings; sometimes turning it off fixes connection issues.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خدمة التجوال' قبل السفر لدبي.",
+    "output": "قبل المغادرة، اطلب الكود *600# لتفعيل خدمة التجوال الدولي. بمجرد وصولك لدبي، سيتصل هاتفك تلقائياً بالشبكة المحلية هناك. ننصح بشراء باقة تجوال (Roaming Pass) لتوفير التكاليف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est 'Full Duplex' ou 'Half Duplex' ?",
+    "output": "Tous les modems modernes sont Full Duplex (ils envoient et reçoivent en même temps). Si vous voyez 'Half Duplex' dans les paramètres de votre PC, c'est que votre câble Ethernet est endommagé ou trop vieux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 9000' for my self-hosted cloud (Portainer/Docker)?",
+    "output": "Yes, Port 9000 is open and commonly used for web dashboards like Portainer. Make sure your local firewall (UFW/Windows Firewall) is also configured to allow traffic on this port.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment signaler mon changement d'adresse pour la box ?",
+    "output": "Vous pouvez déclarer votre déménagement en ligne. Idéalement, faites-le 15 jours avant la date prévue. Nous testerons l'éligibilité de votre futur logement et organiserons l'activation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je voudrais acheter un nouveau téléphone avec mes points de fidélité.",
+    "output": "Votre engagement est terminé, vous êtes donc éligible au 'Renouvellement Mobile'. Vous bénéficiez d'un tarif préférentiel sur un nouveau smartphone si vous vous réengagez pour 24 mois.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment faire si le titulaire de la ligne est décédé ?",
+    "output": "Toutes nos condoléances. Veuillez nous faire parvenir une copie de l'acte de décès. Nous pourrons alors clôturer la ligne sans aucun frais de résiliation, ou la transférer à un proche.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je veux retirer l'option assurance mobile.",
+    "output": "L'assurance est gérée par un partenaire externe. Vous devez contacter leur service client directement ou vous rendre sur votre portail d'assurance en ligne pour demander la résiliation de l'option.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je pars vivre en Suisse, vais-je payer des frais de résiliation ?",
+    "output": "Le déménagement à l'étranger (hors zone de couverture) est un motif légitime de résiliation sans frais. Il faudra simplement nous fournir un justificatif de domicile suisse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je changer mon numéro de téléphone facilement ?",
+    "output": "Oui, le changement de numéro est possible depuis votre espace client. C'est facturé 18€. Un nouveau numéro aléatoire vous sera attribué immédiatement, et l'ancien sera définitivement perdu.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "La VOD (vidéo à la demande) refuse de se lancer.",
+    "output": "Si le catalogue apparaît mais que le film ne démarre pas, c'restituez d'abord la box TV. Si cela persiste, c'est souvent dû à un cache saturé. Allez dans 'Paramètres > Réinitialiser le décodeur'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon téléphone capte le réseau local alors que je suis proche de la frontière suisse.",
+    "output": "Pour éviter de basculer accidentellement sur le réseau suisse et d'être facturé hors-forfait, allez dans les réglages de votre mobile et passez la sélection du réseau de 'Automatique' à 'Manuel'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "La télécommande de la box ne répond plus du tout.",
+    "output": "Vérifiez les piles. Si elles sont bonnes, refaites l'appairage : appuyez simultanément sur les touches 'Retour' et 'Accueil' pendant 5 secondes en pointant la télécommande vers le décodeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment activer les sous-titres pour sourds et malentendants ?",
+    "output": "Appuyez sur la touche 'Option' (le petit engrenage) de votre télécommande lors d'un programme en direct, puis allez dans 'Sous-titres' et sélectionnez 'SME' (Sourds et Malentendants).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je voyage aux États-Unis, comment utiliser mon GPS sur place ?",
+    "output": "Votre forfait n'inclut pas les USA. Pour utiliser le GPS, je vous recommande de télécharger les cartes hors-ligne avant de partir, ou de souscrire à notre Pass USA à 29€ pour 10Go de données.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "J'ai oublié mon code PIN de Contrôle Parental TV.",
+    "output": "Pour des raisons de sécurité, je vais vous envoyer un lien par SMS sur votre mobile de contact. Ce lien vous permettra de réinitialiser vous-même le code PIN de la télévision.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "L'application Netflix a disparu de ma box TV.",
+    "output": "Il s'agit d'un bug d'affichage logiciel. Veuillez forcer une mise à jour du décodeur en allant dans 'Menu > Réglages > Diagnostic > Mise à jour de l'interface'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Les appels reçus en Espagne me coûtent de l'argent ?",
+    "output": "Non, depuis 2017, grâce à la réglementation européenne (Roam Like at Home), recevoir ou émettre des appels en Espagne vers la France est inclus dans votre forfait, sans surcoût.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon disque dur d'enregistrement affiche 100% plein.",
+    "output": "Vous devez supprimer manuellement d'anciens enregistrements. Allez dans 'Mes Vidéos', sélectionnez les programmes vus, et choisissez 'Supprimer'. Cela libérera de l'espace immédiatement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Peut-on brancher une barre de son en Bluetooth sur la box TV ?",
+    "output": "Oui, notre dernier décodeur intègre le Bluetooth. Allez dans 'Paramètres > Audio et Bluetooth > Ajouter un appareil' et mettez votre barre de son en mode d'appairage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف أعرف رصيد البيانات المتبقي في باقتي؟",
+    "output": "يمكنك معرفة رصيد البيانات المتبقي بسهولة عن طريق إرسال رسالة نصية فارغة إلى الرقم 1411، أو عبر الدخول لتطبيقنا الذكي حيث يظهر لك الرصيد مباشرة على الشاشة الرئيسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "شاشتي مكسورة واللمس لا يعمل، كيف ألغي شريحتي الإلكترونية؟",
+    "output": "لا تقلق، يمكنك زيارة أقرب فرع لنا وسنقوم بإلغاء الشريحة الإلكترونية من الجهاز المعطل وإصدار شريحة جديدة لك لاستخدامها في هاتف آخر لحماية بياناتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "وصلتني رسالة تم حظر خطك لعدم تحديث الهوية.",
+    "output": "لحماية خطك، يتطلب النظام تحديث الهوية دورياً. يمكنك فك الحظر خلال دقائق عن طريق توثيق بصمتك عبر بوابة النفاذ الوطني (أبشر) في تطبيقنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد معرفة رمز PUK الخاص بشريحتي.",
+    "output": "رمز PUK مطبوع على البطاقة البلاستيكية الأصلية للشريحة. إذا فقدتها، يمكنني إرسال الرمز إليك الآن برسالة نصية إلى رقمك البديل المسجل في حسابك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الجيل الخامس 5G لا يظهر في جهازي السامسونج.",
+    "output": "تأكد من تحديث نظام الهاتف لآخر إصدار. ثم اذهب إلى الإعدادات > الاتصالات > شبكات الهواتف المحمولة > نمط الشبكة، واختر (5G/LTE/3G/2G اتصال تلقائي).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد حظر جميع الرسائل الإعلانية التي تصلني.",
+    "output": "لإيقاف الرسائل الدعائية، أرسل كلمة 'قف' أو 'STOP' إلى الرقم 3311، وسيتم إضافتك إلى القائمة السوداء للرسائل الإعلانية خلال 24 ساعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أقوم بتفعيل خدمة انتظار المكالمات؟",
+    "output": "لتفعيل خدمة انتظار المكالمات مجاناً، قم بطلب الرمز *43# ثم اضغط على زر الاتصال. ستظهر لك رسالة تفيد بأنه تم تفعيل الخدمة بنجاح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا لا أستطيع إرسال رسالة وسائط MMS؟",
+    "output": "رسائل الوسائط تتطلب تفعيل بيانات الهاتف المحمول (الإنترنت الخلوي). تأكد من إيقاف الواي فاي مؤقتاً وتفعيل البيانات، وتأكد أيضاً أن إعدادات APN صحيحة في هاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الشبكة تختفي تماماً داخل مقر عملي.",
+    "output": "المباني المعزولة أو التي تحتوي على زجاج عاكس تعيق الإشارة. أفضل حل هو تفعيل خدمة 'مكالمات Wi-Fi' في إعدادات هاتفك، لتستقبل المكالمات عبر شبكة الإنترنت الخاص بالعمل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني تحويل رصيد من باقتي المفوترة لرقم مسبق الدفع؟",
+    "output": "نعم، يمكنك تحويل رصيد من الخط المفوتر عبر التطبيق أو بطلب الرمز *111*رقم المحول إليه*المبلغ# وسيتم إضافة المبلغ المحول إلى فاتورتك القادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد تقسيط جهاز آيفون 15 على فاتورتي.",
+    "output": "للحصول على جهاز بنظام التقسيط، يجب أن يكون خطك المفوتر فعالاً لأكثر من 6 أشهر ولا توجد عليك مديونيات سابقة. سأقوم بالتحقق من أهليتك الائتمانية الآن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل هناك رسوم إضافية عند الدفع عبر بطاقة مدى؟",
+    "output": "لا توجد أي رسوم إضافية عند استخدام بطاقات مدى (الصراف الآلي) أو البطاقات الائتمانية عبر تطبيقنا أو موقعنا الإلكتروني. الدفع مجاني وآمن تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "فاتورتي صدرت بمبلغ أعلى من المعتاد.",
+    "output": "دعني أراجع التفاصيل. أرى أن هناك استهلاكاً للإنترنت خارج الباقة بمقدار 2 جيجابايت بعد انتهاء بياناتك المجانية، وهو سبب الزيادة. هل تريد تفعيل ميزة إيقاف الإنترنت بعد انتهاء الباقة؟",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خصم حماة الوطن (العسكريين)؟",
+    "output": "نشكرك على خدمتك. لتفعيل الخصم الخاص بالعسكريين بنسبة 50%، يرجى زيارة أقرب فرع لنا مع إحضار هويتك العسكرية، وسيتم تطبيق الخصم فوراً على باقتك.",
+    "lang": "ar"
+  }
+]

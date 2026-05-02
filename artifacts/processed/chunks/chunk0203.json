@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is a 'Small Cell' and how does it help indoor 5G coverage?",
+    "output": "A small cell is a low-power cellular base station used to boost capacity and signal strength in indoor areas where macro towers cannot penetrate effectively.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني الحصول على شريحة eSIM بديلة إذا قمت بتهيئة هاتفي؟",
+    "output": "يمكنك إعادة تفعيل شريحتك الإلكترونية عبر مسح كود QR الأصلي الذي استلمته عند الشراء، أو طلب كود جديد عبر تطبيقنا في حال فقدان القديم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher un disque dur SSD sur le port USB 3.0 de ma box ?",
+    "output": "Oui, cela vous permettra de partager des fichiers volumineux très rapidement sur votre réseau local via le protocole FTP ou DLNA configuré sur la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I change the Wi-Fi bandwidth from 20MHz to 40MHz for better speed?",
+    "output": "In your router's 2.4GHz wireless settings, change 'Channel Width' from 20MHz to 40MHz. Note that this may increase interference in crowded areas.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو رمز تفعيل باقة 'التجوال لدول الخليج'؟",
+    "output": "لتفعيل باقة دول مجلس التعاون الخليجي، أرسل الكود 'GCC' إلى الرقم 900؛ توفر هذه الباقة مكالمات وبيانات بأسعار مخفضة جداً أثناء التنقل بين هذه الدول.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I need to set up a 'Site-to-Site' VPN between two offices. What is the standard protocol for this?",
+    "output": "The most common and secure standard is IPsec (Internet Protocol Security). It creates an encrypted tunnel between the two office routers, allowing devices in both locations to communicate as if they were on the same local network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تحويل شريحتي العادية إلى شريحة إلكترونية (eSIM)؟",
+    "output": "يمكنك طلب التحويل مباشرة عبر تطبيقنا؛ بعد التحقق من هويتك، سيظهر لك رمز QR. قم بمسحه من إعدادات الجوال وسيتم تفعيل الشريحة الإلكترونية وإلغاء الشريحة البلاستيكية فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon débit fibre chute-t-il lorsque j'utilise un adaptateur Powerline (CPL) ?",
+    "output": "Le CPL dépend de la qualité de votre installation électrique. Les interférences des appareils électroménagers ou une installation ancienne peuvent limiter considérablement la bande passante par rapport à un câble Ethernet direct.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'MTU' setting in my router and should I adjust it for gaming?",
+    "output": "MTU (Maximum Transmission Unit) defines the size of the largest data packet. While the default is 1500, some gamers lower it slightly (to 1472 or 1450) to reduce packet fragmentation, though standard settings are usually best.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية توزيع إنترنت الفايبر لجميع غرف المنزل عبر الأسلاك الجدارية.",
+    "output": "يجب توصيل منافذ LAN في المودم بلوحة التوزيع (Patch Panel) الموجودة في صندوق الاتصالات بمنزلك، مما سيقوم بتفعيل نقاط الـ RJ45 الموجودة في جدران الغرف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser mon réseau Wi-Fi contre les attaques par force brute ?",
+    "output": "Activez le chiffrement WPA3 si possible, désactivez le WPS, et utilisez un mot de passe complexe mêlant lettres, chiffres et symboles. Limitez également le nombre de tentatives de connexion échouées si votre routeur le permet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I configure 'VLAN Tagging' on my router for an IPTV service?",
+    "output": "In the 'IPTV/VLAN' settings, enable the VLAN function and enter the specific VLAN ID provided by your ISP (e.g., 10 for Internet, 20 for IPTV). This ensures the TV traffic is routed correctly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي خدمة 'الرصيد الممنوح' وكيف يتم احتسابها؟",
+    "output": "هي خدمة تمنحك رصيداً إضافياً مجانياً عند شحن مبالغ معينة (مثلاً اشحن بـ 50 واحصل على 5 ريالات إضافية). هذا الرصيد يكون صالحاً للاستخدام داخل الشبكة فقط ولفترة محدودة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble Ethernet Cat7 pour ma box fibre ?",
+    "output": "Oui, le Cat7 est rétrocompatible et supporte jusqu'à 10 Gbps. C'est un excellent choix pour garantir une latence minimale et une protection contre les interférences grâce à son blindage supérieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latent Heat' in the context of outdoor telecom equipment cooling?",
+    "output": "This refers to cooling systems (like phase-change materials) that absorb heat from telecom cabinets during the day without increasing in temperature, protecting sensitive electronics in hot climates.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خاصية 'التنبيه بالمكالمات الفائتة' والرسائل الصوتية؟",
+    "output": "يمكنك تفعيل خدمة 'موجود' بطلب الكود 62122# لتصلك رسالة بالأرقام التي اتصلت بك، ولتفعيل البريد الصوتي اطلب 61177#.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est victime de 'Crosstalk' (diaphonie) ?",
+    "output": "Le crosstalk survient surtout sur les lignes ADSL/VDSL. Si votre débit fluctue ou se déconnecte lorsque vos voisins utilisent leur connexion, il se peut que les signaux interfèrent dans le même câble de cuivre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How can I check the 'Signal Strength' in RSRP and RSRQ values on my 5G phone?",
+    "output": "On Android, go to Settings > About Phone > Status > SIM Status. Look for RSRP (signal power) and RSRQ (signal quality). An RSRP better than -90dBm is considered excellent.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد الاشتراك في باقة 'انترنت بلا حدود' لمدة يوم واحد فقط.",
+    "output": "نوفر باقة 'اليوم اللامحدود'؛ يمكنك تفعيلها بإرسال الرمز 2111 إلى 900. تنتهي الباقة بعد 24 ساعة من وقت التفعيل وتكلف مبلغاً ثابتاً يتم خصمه من رصيدك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je modifier le 'TTL' (Time To Live) de mes paquets sortants ?",
+    "output": "Modifier le TTL est généralement possible sur des routeurs avancés (OpenWrt). Cela est parfois utilisé pour masquer le partage de connexion (tethering) aux yeux de l'opérateur, mais peut violer les conditions d'utilisation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Mesh Backhaul' and why is a wired backhaul preferred?",
+    "output": "Backhaul is the link between Mesh nodes. A wireless backhaul uses part of the Wi-Fi bandwidth for communication, while a wired backhaul (Ethernet) leaves 100% of the Wi-Fi free for your devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حظر المكالمات الدولية التي تبدأ بأكواد دول معينة؟",
+    "output": "لا يمكن حظر أكواد دول محددة من الشبكة، ولكن يمكنك استخدام تطبيقات مثل 'Truecaller' لضبط قواعد حظر مخصصة للأرقام التي تبدأ بمفتاح دولة معين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment désactiver l'assistance Wi-Fi (Wi-Fi Assist) sur mon iPhone ?",
+    "output": "Allez dans Réglages > Données cellulaires et faites défiler tout en bas pour désactiver 'Assistance Wi-Fi'. Cela empêchera le téléphone d'utiliser la 4G/5G automatiquement quand le Wi-Fi est faible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I perform a 'Trace Route' to find where my connection is lagging?",
+    "output": "Open Command Prompt and type 'tracert https://www.google.com/search?q=google.com'. It will list every server (hop) your data passes through. High milliseconds at a specific hop indicate exactly where the bottleneck is.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'مفتاح الجيل الخامس' (5G Key) على باقة قديمة.",
+    "output": "إذا كانت باقتك تدعم الترقية، يمكنك إرسال '5G' إلى 900. سيتم إضافة الميزة مجاناً أو برسم بسيط، وستعمل فوراً بمجرد دخولك منطقة تغطية الـ 5G.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to set up a 'Site-to-Site' VPN. What are the main differences between an IPsec and a GRE tunnel?",
+    "output": "IPsec provides strong encryption and security but does not natively support multicast or routing protocols. GRE can carry multiple protocols and supports routing, but it has no encryption. Most businesses use GRE over IPsec to get the benefits of both.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة ما إذا كانت باقتي الحالية تدعم ميزة 'مشاركة البيانات' (Data Sharing)؟",
+    "output": "يمكنك التحقق من مميزات باقتك عبر تطبيقنا في قسم 'تفاصيل الباقة'. إذا كانت تدعم المشاركة، ستجد خيار 'إضافة رقم للمشاركة' لتمكين رقم آخر من استخدام بياناتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je installer un 'Load Balancer' pour cumuler les débits de deux box internet différentes ?",
+    "output": "Oui, avec un routeur Multi-WAN, vous pouvez connecter deux box. Le Load Balancer répartira les connexions de vos appareils sur les deux lignes, ce qui augmente la capacité totale du réseau pour plusieurs utilisateurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check the 'Noise Margin' on my VDSL line to see if it is stable?",
+    "output": "Access your modem's DSL statistics page. A noise margin (SNR) of 6dB or higher is generally stable; if it drops below this, you may experience frequent disconnections due to electrical interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد شراء راوتر يدعم تقنية 'المش' (Mesh). هل يجب أن تكون جميع النقاط من نفس الشركة؟",
+    "output": "يفضل ذلك لضمان التوافق التام وسهولة الإدارة. ومع ذلك، إذا كانت الأجهزة تدعم معيار 'EasyMesh'، فيمكنك نظرياً ربط أجهزة من شركات مختلفة معاً.",
+    "lang": "ar"
+  }
+]

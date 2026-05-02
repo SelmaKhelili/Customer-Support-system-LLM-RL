@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا يصر التقني على عدم 'ثني' كابل الألياف بقوة؟",
+    "output": "لأن الألياف من الداخل زجاج وليست نحاساً. إذا قمت بـ 'طي' الكابل بزاوية حادة، سينكسر الزجاج داخلياً أو يتسرب الضوء للخارج. عامل الكابل وكأنه 'أنبوب ماء زجاجي'؛ الانحناءات يجب أن تكون دائرية وواسعة دائماً للحفاظ على جودة الإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment cacher son réseau Wi-Fi (SSID) ?",
+    "output": "Dans les paramètres sans fil, cochez 'Hide SSID'. Mais attention : en 2026, c'est une fausse sécurité. N'importe quel petit hacker peut voir votre réseau avec un scanner. Pire, certains appareils (comme les imprimantes ou vieux téléphones) auront beaucoup de mal à se reconnecter.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Traffic Shaping'?",
+    "output": "It’s a bandwidth management technique that delays some types of data (like a background Windows update) to ensure other data (like your voice on a WhatsApp call) goes through instantly. It’s like a traffic cop giving priority to an ambulance during rush hour.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Host' وكيف يؤثر على تجربتي في الألعاب؟",
+    "output": "الـ Host هو الجهاز الذي 'يستضيف' المباراة. إذا كان الـ Host في أوروبا وأنت في الجزائر، سيكون البينغ مرتفعاً. في 2026، أغلب الألعاب تستخدم 'سيرفرات مخصصة' (Dedicated Servers) بدلاً من الـ Host الشخصي، مما يجعل اللعب أكثر عدلاً واستقراراً للجميع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi Windows me dit 'Pas d'internet, sécurisé' ?",
+    "output": "Cela veut dire que votre PC est bien connecté au Wi-Fi de la box (sécurisé), mais que la box elle-même n'a pas accès au web. En 2026, vérifiez en priorité si votre abonnement Idoom n'est pas expiré ou si le voyant 'Internet' de la box est bien allumé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7's 4K-QAM'?",
+    "output": "It stands for 4096-Quadrature Amplitude Modulation. It’s a fancy way of saying the router can pack **20% more data** into every signal pulse compared to Wi-Fi 6. It’s like a delivery truck that has learned to stack boxes more efficiently to carry more in the same trip.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'Proxy' هو نفسه الـ 'VPN'؟",
+    "output": "لا. البروكسي يغير عنوان الـ IP لمتصفحك فقط. أما الـ VPN فيقوم بتشفير **كل** بيانات جهازك وتغيير هويتك بالكامل. في 2026، الـ VPN أكثر أماناً وخصوصية، بينما البروكسي يستخدم فقط لتجاوز حجب بسيط على بعض المواقع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Powerline Adapter' (CPL) ?",
+    "output": "C'est un boîtier qui utilise les fils électriques de vos murs pour transporter internet. Pratique si vous ne voulez pas percer de trous. Cependant, en 2026, avec les compteurs intelligents et les multiprises, le débit est souvent instable. La fibre reste imbattable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Carrier Aggregation' in 5G?",
+    "output": "It’s the ability for your phone to combine multiple frequency bands at once. Imagine downloading a file through three different straws instead of one. In 2026, this is how 5G reaches speeds over 1 Gbps on your mobile device in urban centers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا كانت لمبة الـ 'WLAN' منطفئة في المودم؟",
+    "output": "هذا يعني أن خاصية الواي فاي معطلة برمجياً. ابحث عن زر صغير خلف أو جانب المودم مكتوب عليه 'Wi-Fi' واضغط عليه لمدة 3 ثوانٍ. إذا لم تشتعل، فيجب عليك الدخول لإعدادات المودم من المتصفح وتفعيلها يدوياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les téléchargements Steam sont-ils si rapides ?",
+    "output": "Steam utilise un réseau de serveurs ultra-optimisés appelés 'Content Delivery Networks' (CDN). Ils ont des serveurs très proches de l'Algérie (souvent en Europe du Sud). En 2026, Steam est l'un des rares services capables de saturer totalement une ligne fibre de 300 Mbps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MU-MIMO'?",
+    "output": "Multiple User, Multiple Input, Multiple Output. It allows a router to talk to multiple devices **at the exact same time** instead of taking turns. It’s like a waiter serving 4 tables simultaneously instead of making 3 families wait while the first one orders.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تمنع الجيران من 'تخمين' كلمة سر الواي فاي؟",
+    "output": "1. عطل خاصية **WPS**. 2. استخدم تشفير **WPA3** (الأحدث في 2026). 3. اجعل كلمة السر جملة طويلة (مثلاً: IloveCouscous2026!) بدلاً من أرقام بسيطة. الكلمات الطويلة مستحيلة الكسر حتى بأقوى الحواسيب حالياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Bail DHCP' (DHCP Lease) ?",
+    "output": "C'est le temps pendant lequel votre box vous 'prête' une adresse IP locale. En 2026, c'est généralement 24 heures. Si vous voyez votre connexion se couper brièvement tous les jours à la même heure, c'est peut-être le moment où votre bail se renouvelle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'OpenWRT'?",
+    "output": "It's an open-source operating system for routers. People install it to unlock features that manufacturers hide, like advanced ad-blocking or professional-grade monitoring. In 2026, 'flashing' your router with OpenWRT is the ultimate power move for tech nerds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'Identified, no internet' في ويندوز؟",
+    "output": "معناه أن حاسوبك حصل على عنوان IP من المودم بنجاح، لكن المودم نفسه 'مقطوع' عن العالم. قد يكون بسبب فاتورة غير مدفوعة أو مشكلة تقنية في السنترال. جرب إطفاء المودم لـ 30 ثانية لتحديث الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon câble Ethernet ne clique plus ?",
+    "output": "La petite languette en plastique est cassée. Sans ce 'clic', le câble peut glisser de quelques millimètres et causer des micro-coupures agaçantes. En 2026, inutile de racheter tout le câble : vous pouvez acheter des petits 'clips' de réparation ou simplement le scotcher légèrement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' vs 'Lag'?",
+    "output": "Latency is the technical measurement (e.g., 50ms). Lag is the *result* of high latency (your character jumping around or the video freezing). In 2026, you can't have 'zero' latency, but with Fiber, you can have 'zero' lag because the response is fast enough for the human eye.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام 'راوتر' قديم كمقوي إشارة؟",
+    "output": "نعم، يمكنك تحويله لـ 'Access Point'. قم بتوصيله بالراوتر الرئيسي عبر كابل إيثرنت، وعطل خاصية الـ DHCP في الراوتر القديم. في 2026، هذه أفضل طريقة لتدوير التكنولوجيا القديمة وتغطية 'النقاط الميتة' في المنزل مجاناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma carte réseau est 'Gigabit' ?",
+    "output": "Sur Windows, allez dans 'État du réseau' > 'Propriétés'. Si vous voyez 'Vitesse : 1.0 Gbps', vous êtes prêt pour la fibre. Si vous voyez '100 Mbps', votre PC est limité et vous ne profiterez jamais de la pleine vitesse de votre abonnement 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SSID Broadcast'?",
+    "output": "It's the router shouting its name into the air so your phone can find it. If you turn off 'SSID Broadcast,' your network becomes invisible. You'll have to type the name manually on every new device to connect. It adds privacy, but it’s a bit of a hassle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'Parental Control' في إعدادات المودم؟",
+    "output": "تسمح لك بتحديد ساعات معينة لإغلاق الإنترنت عن أجهزة الأطفال، أو حجب مواقع محددة بالاسم. في 2026، يمكنك حتى برمجة المودم ليغلق الواي فاي تلقائياً في وقت النوم ليجبر الجميع على الراحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Packet Loss' ?",
+    "output": "C'est quand des morceaux de vos données se perdent en route. C'est le pire ennemi des joueurs : vous tirez, mais le serveur n'a jamais reçu l'info. En 2026, sur une fibre saine, le packet loss doit être de **0%**. S'il est plus élevé, vérifiez vos câbles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'IPv6' in 2026?",
+    "output": "The world ran out of IPv4 addresses (like 1.1.1.1), so we switched to IPv6 which looks like a long string of letters and numbers. It allows every single device on Earth to have its own unique address, making the 2026 'Internet of Things' possible.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ 'MB' والـ 'Mb' في قياس السرعة؟",
+    "output": "الـ **Mb** (بت) هو ما تبيعه لك شركات الاتصال. الـ **MB** (بايت) هو ما تراه عند تحميل ملف. البايت أكبر بـ 8 مرات. لذا إذا كانت سرعتك 100 ميغا، فستحمل في الحقيقة بـ 12.5 ميغا في الثانية. لا تقلق، لست 'مخدوعاً'، إنها مجرد وحدات قياس مختلفة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les sites web sont-ils plus longs à charger la première fois ?",
+    "output": "C'est à cause du 'Cache'. La première fois, votre navigateur doit télécharger toutes les images et logos. En 2026, votre navigateur garde ces fichiers en mémoire pour que la deuxième visite soit instantanée. C'est aussi pour ça qu'on vous conseille souvent de 'vider le cache' en cas de bug.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Beamforming'?",
+    "output": "In old routers, Wi-Fi was like a lightbulb shining in all directions. Beamforming is like a flashlight; the router detects where your phone is and 'focuses' the signal in that specific direction. It gives you a stronger, faster connection even through a couple of walls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تجعل 'اللايف' (Streaming) مستقراً في تيك توك أو يوتيوب؟",
+    "output": "السر هو سرعة الـ **Upload**. في الألياف البصرية، الرفع ممتاز جداً. نصيحة 2026: لا تبث أبداً عبر الواي فاي إذا كنت تريد جودة 4K؛ استخدم كابل إيثرنت لضمان عدم حدوث تقطيع (Drop frames) مهما كان ضغط الشبكة في المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Cloud Gaming' ?",
+    "output": "C'est jouer à des jeux ultra-puissants sur un vieux PC ou un téléphone. Le jeu tourne sur un serveur en Europe et vous recevez juste l'image. En 2026, avec le ping ultra-bas de la fibre en Algérie, c'est enfin devenu jouable sans ressentir de retard entre la manette et l'écran.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic QoS'?",
+    "output": "Normal QoS makes you set rules manually. Dynamic QoS in 2026 uses AI to recognize traffic. If it sees you’re in a video call, it automatically drops the priority of the Netflix movie in the other room. It 'thinks' for you to keep the most important task smooth.",
+    "lang": "en"
+  }
+]

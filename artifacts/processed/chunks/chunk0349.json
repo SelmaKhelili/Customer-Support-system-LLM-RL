@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Zero-Wait DFS'?",
+    "output": "Normally, when a router switches to a high-power 5GHz channel, it must stay silent for 60 seconds to listen for weather radars. 'Zero-Wait' routers have a second chip to listen in the background, so your Wi-Fi never cuts out. A must-have for people living near airports.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'بينغ' في الألياف البصرية أفضل من الـ ADSL؟",
+    "output": "بشكل ساحق! في الـ ADSL، البيانات تمر عبر أسلاك نحاسية قديمة تتأثر بالحرارة والرطوبة، مما يرفع البينغ لـ 60-80ms كحد أدنى. في الألياف، البيانات هي 'ضوء'؛ يمكنك الحصول على بينغ **5ms** داخل الجزائر و **35ms** مع سيرفرات باريس.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box clignote en vert/orange au lieu de blanc ?",
+    "output": "Chaque marque a ses codes. Souvent, cela signifie qu'elle est en train de se mettre à jour (Firmware update). **Ne la débranchez surtout pas !** Si vous coupez le courant pendant une mise à jour, vous risquez de la 'briquer' (la rendre inutilisable définitivement).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and how do I fix it?",
+    "output": "It happens when you plug a new router into your old ISP box. Your data goes through two 'walls', causing issues with gaming and cameras. The fix? Put your ISP box in **Bridge Mode** or put your new router's IP in the ISP box's **DMZ**.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إخفاء اسم شبكة الواي فاي؟",
+    "output": "اذهب للإعدادات وابحث عن خيار 'Hide SSID' أو 'Broadcast SSID' وقم بإلغاء تفعيله. ستختفي الشبكة من البحث؛ للاتصال بها، ستحتاج لكتابة الاسم يدوياً في هاتفك. هي طبقة حماية إضافية ضد المتطفلين العاديين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment limiter la portée de mon Wi-Fi pour qu'il ne sorte pas de ma chambre ?",
+    "output": "Dans les réglages avancés, cherchez 'Transmit Power' (Puissance de transmission). Réglez-le sur 'Low' (Faible) ou 25%. Cela réduit les ondes qui sortent chez les voisins et diminue aussi les interférences dans votre propre domicile.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MU-MIMO' technology?",
+    "output": "It stands for Multi-User, Multiple Input, Multiple Output. Imagine an old router is a waiter who serves one person at a time. MU-MIMO is a waiter with 4 hands who serves 4 people at once. It’s essential in 2026 for homes with 10+ devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني التقني دائماً تغيير 'السبليتر' (Splitter)؟",
+    "output": "لأن السبليتر هو قطعة استهلاكية؛ مع الوقت تتأكسد الموصلات النحاسية داخله بسبب الرطوبة، مما يسبب 'خروشة' في الهاتف وتقطعات في الإنترنت. في 2026، إذا كان خطك ADSL، فتبديل السبليتر كل عام هو 'صيانة وقائية' ذكية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un câble Ethernet de 50 mètres ?",
+    "output": "Oui, sans aucun problème ! Un câble de bonne qualité (Cat6) peut aller jusqu'à **100 mètres** sans perdre une seule miette de vitesse. C'est bien plus stable et rapide que n'importe quel répéteur Wi-Fi haut de gamme.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DNS Leak' and why should I care?",
+    "output": "A DNS leak is when you use a VPN, but your computer still asks your ISP's servers for website addresses. This means your ISP can still see what sites you visit! Always check **dnsleaktest.com** when your VPN is on to ensure your privacy is real.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'Idoom Fiber' و 'Idoom VDSL'؟",
+    "output": "الألياف (Fiber) تصل حتى منزلك بكابل زجاجي وسرعتها تصل لـ 1 جيجا. الـ VDSL هو تطوير للـ ADSL يستخدم الأسلاك النحاسية لكن بسرعات تصل لـ 50 أو 80 ميغا. الألياف دائماً أفضل لأنها لا تتأثر ببعدك عن السنترال ولا بالظروف الجوية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les sites pirates sont-ils souvent bloqués par le DNS ?",
+    "output": "C'est la méthode la plus simple pour la censure : on ne bloque pas le site, on bloque son 'adresse' dans l'annuaire de votre fournisseur d'accès. En changeant vos DNS pour ceux de **Cloudflare (1.1.1.1)**, vous contournez 90% de ces blocages en une seconde.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is 5G really better than Fiber in 2026?",
+    "output": "For mobile? Yes. For home? No. 5G is fast, but it’s inconsistent. If many people use the same tower, your speed drops. Fiber is a dedicated 'pipe' to your house. For gaming and 4K streaming, Fiber is still the undisputed king of stability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة عدد الأجهزة المتصلة حالياً بالمودم؟",
+    "output": "ادخل لصفحة الإعدادات 192.168.1.1، ابحث عن قسم 'Status' ثم 'DHCP Client List' أو 'WLAN Clients'. ستظهر لك قائمة بكل الأجهزة (هواتف، حواسيب، تلفاز) المتصلة بشبكتك في هذه اللحظة مع عناوين الـ IP الخاصة بها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser sa box contre les enfants qui réinitialisent tout ?",
+    "output": "Cachez le bouton Reset avec un petit morceau de ruban adhésif noir ou placez la box dans un endroit inaccessible. Mais surtout, changez le mot de passe de l'interface d'administration. S'ils ne peuvent pas entrer dans les menus, ils ne pourront rien casser logiciellement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'BSS Coloring' in Wi-Fi 6?",
+    "output": "In crowded apartments, your neighbor's Wi-Fi causes noise. BSS Coloring 'colors' your packets so your devices ignore the neighbor's signal. It’s like wearing noise-canceling headphones for your data. It makes Wi-Fi much more stable in 2026 city life.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'User ID' الذي أضعه في المودم عند برمجته؟",
+    "output": "هو رقم هاتف الثابت الخاص بك متبوعاً بـ `@idoom.dz` (مثلاً: `021XXXXXXX@idoom.dz`). هذا هو مفتاحك الخاص الذي يفتح لك بوابة الإنترنت في سنترال اتصالات الجزائر. بدونه، لن تتعرف الشبكة على اشتراكك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon débit est divisé par deux sur mon répéteur ?",
+    "output": "Un répéteur classique 'écoute' puis 'répète'. Comme il utilise la même radio, il doit diviser son temps de travail en deux. Résultat : vous perdez 50% de débit instantanément. Pour garder 100% de vitesse, utilisez un système **Mesh** avec une bande de retour dédiée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7' and is it available in Algeria yet?",
+    "output": "Wi-Fi 7 is the 2026 standard, offering speeds up to 46Gbps! While some high-end routers are available in shops like El Hamiz or online, Algeria Telecom's standard boxes are still Wi-Fi 5 or 6. You can buy your own Wi-Fi 7 router, but you'll need Wi-Fi 7 phones to see the difference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على 'بينغ' عالي رغم أن سرعة التحميل ممتازة؟",
+    "output": "لأن السرعة هي 'كمية' البيانات، والبينغ هو 'سرعة رد الفعل'. قد يكون لديك أنبوب ماء ضخم (سرعة عالية) لكن الماء يستغرق وقتاً طويلاً ليصل (بينغ عالي). السبب غالباً هو استخدام الواي فاي أو وجود ضغط كبير على الرفع (Upload) من أجهزة أخرى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que laisser sa box allumée 24h/24 consomme beaucoup ?",
+    "output": "Une box consomme environ 10 à 15 Watts. En 2026, cela représente environ 500 à 1000 DA par an sur votre facture Sonelgaz. C'est très peu. Il est préférable de la laisser allumée pour que les mises à jour de sécurité se fassent la nuit sans vous déranger.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Upstream Power' in modem signals?",
+    "output": "It's the strength your modem uses to talk back to the ISP. If it's too high, your modem is 'shouting' because the line is noisy. If it's too low, the ISP can't hear it. In 2026, keep an eye on this in the 'Status' page if your internet keeps dropping during rain.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تقليل 'اللاغ' (Lag) في لعبة ببجي؟",
+    "output": "1. استخدم كابل إيثرنت بدلاً من الواي فاي. 2. أغلق جميع تطبيقات الخلفية (يوتيوب، تيك توك). 3. تأكد أنك متصل بسيرفر أوروبا. 4. في إعدادات المودم، فعل خاصية **QoS** وأعطِ الأولوية لهاتفك. هذه الخطوات ستخفض البينغ وتجعله مستقراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi Windows me dit 'Action nécessaire' pour me connecter au Wi-Fi ?",
+    "output": "Cela arrive souvent sur les Wi-Fi publics ou si vous n'avez plus de crédit Idoom. Le système essaie d'ouvrir une 'Page de Capture' (Captive Portal) pour que vous puissiez vous identifier ou recharger votre compte. Cliquez sur le message pour être redirigé vers le site de paiement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Symmetric Fiber'?",
+    "output": "It means your Download speed and Upload speed are the same (e.g., 300 Mbps down / 300 Mbps up). In 2026, most Algerian residential offers are **Asymmetric** (Upload is much slower). Symmetric Fiber is usually reserved for businesses and content creators.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'MAC Address' وهل يمكنني استخدامه للحماية؟",
+    "output": "هو عنوان فيزيائي فريد لكل جهاز (مثل بصمة الإصبع). يمكنك تفعيل ميزة 'MAC Filtering' لكي لا تسمح إلا لأجهزتك المسجلة بالاتصال. هي وسيلة حماية قوية جداً، لكنها متعبة لأنك يجب أن تضيف كل هاتف ضيف يزورك يدوياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Peut-on hacker un Wi-Fi avec 'WPA3' ?",
+    "output": "Le WPA3 est le protocole le plus sûr en 2026. Il utilise une méthode appelée 'SAE' qui rend les attaques par dictionnaire (brute force) presque impossibles. Si votre matériel supporte le WPA3, activez-le : c'est le gilet pare-balles de votre réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and how do I fix it?",
+    "output": "It's a delay caused by your router trying to buffer too much data. Go to `waveform.com` to test it. If you have it, the fix is to enable **SQM (Smart Queue Management)**. It ensures your internet stays snappy even when you're downloading a 100GB game.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني 'المودم' إدخال PIN عند الاتصال أول مرة؟",
+    "output": "هذا هو الـ PIN الخاص بخاصية **WPS**. نصيحة أخوية في 2026: لا تستخدمه! ابحث عن خيار 'الاتصال عبر كلمة السر' وأدخل باسوورد الواي فاي الموجود خلف المودم. الـ PIN سهل الاختراق ويُفضل تعطيل هذه الميزة تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion est instable l'après-midi ?",
+    "output": "En Algérie, la chaleur de l'après-midi peut dilater les câbles ou faire surchauffer les armoires de rue (MSAN). Si votre modem chauffe aussi, essayez de le placer dans un endroit frais. Si le problème persiste, c'est l'infrastructure extérieure qui souffre de la chaleur.",
+    "lang": "fr"
+  }
+]

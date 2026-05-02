@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف يمكنني إخفاء شبكة الواي فاي عن الجيران؟",
+    "output": "في إعدادات الـ SSID، ابحث عن خيار 'Hide SSID' أو 'Broadcast SSID' واجعله 'Disabled'. الشبكة لن تظهر لأحد، وعندما تريد الاتصال بها بهاتفك، عليك كتابة اسمها (Name) ونوع التشفير وكلمة السر يدوياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le Wi-Fi 5GHz traverse mieux les murs que le 2.4GHz ?",
+    "output": "Au contraire ! Le 5GHz a des ondes plus courtes qui rebondissent sur les murs au lieu de les traverser. Il est super rapide mais seulement dans la même pièce. Pour traverser deux ou trois murs, le vieux 2.4GHz reste plus efficace.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I factory reset my router if I forgot the admin password?",
+    "output": "Find the tiny 'Reset' hole on the back. Insert a paperclip and hold it for 10-15 seconds while the router is ON. The lights will flash. Now you can log in using the default 'admin/admin' written on the sticker. You'll need to re-configure everything!",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا وجدت خيط الألياف الأصفر مقطوعاً؟",
+    "output": "لا تحاول لصقه بشريط لاصق؛ هذا لن ينفع لأن الإشارة ضوئية وليست كهربائية. يجب عليك الاتصال باتصالات الجزائر (100) ليأتي التقني ويقوم بـ 'لحام' الألياف بجهاز خاص. أي محاولة يدوية ستزيد الأمر سوءاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I have the 500 Mbps Fiber plan, but my download speed is stuck at 95 Mbps on my PC. Why?",
+    "output": "You have a 'Fast Ethernet' bottleneck. Your PC's LAN port or your cable is limited to 100 Mbps. In the networking world, 100 Mbps actually delivers about 92-95 Mbps. Upgrade to a **Cat6** cable and a **Gigabit** (1000 Mbps) network card to unlock your full speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تشغيل 'بليستيشن 5' و'إكس بوكس' في نفس الوقت على فايبر 20 ميغا؟",
+    "output": "ممكن، لكن ستعاني من 'اللاغ' (Lag) إذا كان كلاهما يلعب أونلاين أو يحمل تحديثات. 20 ميغا هي الحد الأدنى؛ للألعاب الحديثة وتفادي الصداع، أنصحك برفع السرعة إلى 50 أو 100 ميغا، خاصة وأن الفرق في السعر أصبح بسيطاً في 2026.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer un routeur Archer BE800 (Wi-Fi 7) avec le modem d'Algérie Télécom ?",
+    "output": "Branchez le port WAN du Archer au port LAN 1 du modem Idoom. Dans l'interface Archer, choisissez 'Dynamic IP'. Pour de meilleures performances, demandez au service technique de mettre votre modem Idoom en 'Bridge Mode'. Votre Archer gérera alors tout le trafic avec la puissance du Wi-Fi 7.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and how do I test it?",
+    "output": "Bufferbloat is when your ping spikes because someone else is uploading a large file. Go to 'Waveform Bufferbloat Test'. If you get a 'C' or 'D', your router is bad at managing traffic. Enabling **SQM (Smart Queue Management)** in your settings is the only cure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينصح التقني بوضع المودم في مكان مرتفع؟",
+    "output": "لأن موجات الواي فاي تنتشر للأسفل وللخارج مثل المظلة. إذا وضعت المودم على الأرض، فنصف الإشارة سيذهب للأسفل ويضيع. وضعه فوق خزانة خشبية (وليس معدنية) يضمن توزيعاً أفضل للإشارة في غرف المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un SFP direct sur mon routeur perso au lieu de l'ONT ?",
+    "output": "En Algérie, c'est compliqué car Algérie Télécom utilise l'authentification par l'adresse MAC et le SN de l'ONT fourni. Même si vous avez un port SFP, vous aurez besoin des identifiants spécifiques (SLID/Password) souvent verrouillés. Mieux vaut rester sur le combo ONT + Routeur externe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My kids found out the Wi-Fi password. How do I change it without them knowing?",
+    "output": "Change the SSID (Name) and the Password at the same time, then enable 'Hidden SSID'. Tell them the internet is 'broken' for maintenance. Then, manually connect your devices. It’s a bit sneaky, but it gives you back your bandwidth for an evening!",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين كابل Cat6 و Cat7؟ وهل أحتاجه في المنزل؟",
+    "output": "كابل Cat6 كافٍ جداً لسرعات تصل لـ 10 غيغابايت في المسافات القصيرة. Cat7 محمي أكثر ضد التشويش لكنه صلب وصعب التركيب ومكلف. للمنزل في الجزائر، Cat6 هو 'الخيار الذكي' (Best Value) ولن تحتاج لأكثر منه لسنوات طويلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon téléphone chauffe énormément quand je suis en Wi-Fi 6, est-ce normal ?",
+    "output": "Le Wi-Fi 6 traite beaucoup plus de données simultanément, ce qui sollicite davantage la puce réseau de votre téléphone. Si vous téléchargez un gros jeu, c'est normal. Si c'est en simple navigation, vérifiez si vous n'avez pas une application qui synchronise des fichiers en arrière-plan.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set a 'Static IP' for my printer?",
+    "output": "Go to your router's 'DHCP Server' settings and look for 'Address Reservation'. Match your printer's MAC address to an IP like 192.168.1.100. This ensures your computer always finds the printer at the same 'address', preventing those annoying 'Printer Offline' errors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصل الإنترنت لغرفة النوم رغم أنها قريبة من الصالون؟",
+    "output": "قد يكون هناك 'حائط حامل' (Mur porteur) يحتوي على الكثير من الحديد المسلح، أو خزانة ملابس كبيرة بها مرايا. المرايا والمعادن تعكس إشارة الواي فاي وتمنعها من العبور. جرب تغيير زاوية المودم قليلاً أو استخدم 'Powerline' (CPL).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je couper le Wi-Fi à distance quand je suis au travail ?",
+    "output": "Oui, si votre routeur supporte le 'Cloud Management' (comme les applis Tether de TP-Link ou Huawei AI Life). Vous pouvez voir qui est connecté et déconnecter n'importe quel appareil depuis votre 4G. Pratique pour s'assurer que les enfants font leurs devoirs !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the '2.5G' port on the new Idoom Fiber modems?",
+    "output": "It's a high-speed LAN port that supports speeds up to 2500 Mbps. In 2026, as 1 Gbps plans become common, this port ensures you can actually reach those speeds without the 5% overhead loss typical of standard 1G ports. Use it for your main gaming PC or NAS.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن اختراق الواي فاي حتى لو كانت كلمة السر قوية؟",
+    "output": "نعم، عبر خاصية 'WPS' أو عبر 'هجمات التصيد'. إذا ضغطت على زر WPS، يمكن للمخترق الدخول في ثوانٍ. وإذا أدخلت كلمة سرك في صفحة مزيفة تشبه صفحة المودم، فسيحصل عليها. كلمة السر القوية هي البداية فقط، تعطيل WPS هو الأهم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion fibre est instable avec mon VPN ?",
+    "output": "Le VPN ajoute un 'encapsulage' à vos données, ce qui augmente la taille des paquets (MTU). Si votre MTU est trop haut, les paquets sont fragmentés et la connexion devient instable. Essayez de baisser le MTU de votre routeur à **1400** ou changez de protocole VPN (passez à WireGuard).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'IPv6 No Network Access'?",
+    "output": "Most sites still use IPv4. If you see this error but internet works, ignore it. If it doesn't work, disable IPv6 in your Windows Network Adapter settings. It's often a configuration mismatch between your router and the ISP's local exchange.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا أفعل إذا انقطع كابل الألياف داخل المنزل بسبب أعمال ترميم؟",
+    "output": "لا تحاول وصله بشريط لاصق، فالضوء لا يمر عبر 'اللصاق'. يجب عليك طلب خدمة 'اللحام' (Splicing). اتصل بـ 100 أو تقني خواص يملك جهاز لحام الألياف. سيكلفك الأمر حوالي 2000 إلى 3000 دج لكنه الحل الوحيد لعودة الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment optimiser ma box pour le télétravail (Zoom/Teams) ?",
+    "output": "Activez la priorité **QoS** pour votre ordinateur. En 2026, la vidéo-conférence 4K est exigeante. Utilisez un câble Ethernet si possible. Si vous êtes en Wi-Fi, restez sur la bande **5GHz** ou **6GHz** pour éviter les micro-coupures du 2.4GHz causées par les voisins.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is 1.1.1.1 really better than 8.8.8.8 in Algeria?",
+    "output": "1.1.1.1 (Cloudflare) focuses on privacy and speed, while 8.8.8.8 (Google) is extremely reliable. In Algeria, the difference is usually just 2-5ms. The best strategy? Use **1.1.1.1** as Primary and **8.8.8.8** as Secondary. You get the best of both worlds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني توزيع الإنترنت لجياني (الجيران) بطريقة قانونية؟",
+    "output": "قانوناً، اشتراكك مخصص لمنزلك فقط. تقنياً، إذا أردت مساعدتهم، استخدم 'Guest Network' بكلمة سر منفصلة وحدد سرعة لا تتجاوز 5 ميغا. هكذا لا يؤثرون على سرعتك الخاصة، ويمكنك إطفاؤهم في أي وقت بضغطة زر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma box fibre chauffe beaucoup moins que mon ancien modem ADSL, pourquoi ?",
+    "output": "L'ADSL nécessite beaucoup d'énergie pour traiter les signaux électriques analogiques sur des kilomètres de cuivre. La fibre utilise des signaux lumineux (LED/Laser) qui génèrent beaucoup moins de chaleur et de résistance. C'est plus écologique et plus stable !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and how do I avoid it with two routers?",
+    "output": "Double NAT is like having two doors with different keys to enter your house. It breaks online gaming and port forwarding. Fix it by putting your second router in **Access Point (AP) Mode**. This lets your main Idoom modem handle the 'keys' (IPs) while the second router just provides Wi-Fi.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على 'بينغ' منخفض في الفجر ومرتفع في المساء؟",
+    "output": "هذا يسمى 'الازدحام' (Congestion). في المساء، ملايين الجزائريين يستخدمون الكابلات البحرية للوصول لأوروبا. في الفجر، الطريق فارغ تماماً. الألياف تقلل هذا المشكل لكنها لا تلغيه تماماً لأن 'الأنبوب' الدولي له سعة محددة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment cacher mes activités internet à mon fournisseur (ISP) ?",
+    "output": "Utilisez un VPN de confiance avec un cryptage AES-256. Cela crée un tunnel sécurisé. Votre ISP verra que vous envoyez des données, mais il ne pourra pas savoir si vous regardez YouTube, si vous travaillez ou quel site vous visitez. C'est la base de la vie privée en ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix the 'Orange light' on my TP-Link router connected to Fiber?",
+    "output": "An orange light means 'No Internet'. 1. Check the cable between the ONT and Router. 2. Ensure your PPPoE credentials (User/Pass) are correct in the TP-Link settings. 3. Make sure the ONT (Idoom box) has its 'PON' light steady green.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'WiFi Agile Multiband'؟",
+    "output": "هي تقنية تساعد هاتفك على التنقل بسرعة وسلاسة بين تردد 2.4GHz و 5GHz (أو بين المودم والمقوي) دون أن تنقطع الإنترنت أو تلاحظ أي توقف. هي ضرورية جداً إذا كنت تتحرك كثيراً داخل المنزل أثناء مكالمات الفيديو.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I found a 'Satellite-to-Cell' setting on my 2026 smartphone. How is this different from old sat-phones?",
+    "output": "Traditional sat-phones needed a huge antenna and a special plan. In 2026, **Satellite-to-Cell** uses 'Direct-to-Device' technology where Starlink or Kuiper satellites act like 'cell towers in space.' You use your regular phone number and antenna. It's slower (mostly for texts and emergency calls), but it ensures you have a signal in the middle of the ocean or an empty desert without extra hardware.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm setting up a 2026 'Holographic Meeting' room. My 1Gbps Fiber is lagging. Why?",
+    "output": "In 2026, **Holographic Telepresence** requires more than just high bandwidth; it demands 'Isochronous Networking.' Even if you have 1Gbps, if your packets have high 'jitter' (variation in timing), the 3D light-field won't stitch together correctly, causing visual artifacts. You need a router with **TSN (Time-Sensitive Networking)** support and ideally a 2.5Gbps or 10Gbps symmetric link to handle the multi-plane volumetric data streams.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التوجيه القائم على النوايا' (Intent-Based Networking) في راوترات 2026؟",
+    "output": "هي تقنية ذكية تتيح لك إعطاء أوامر عامة للشبكة مثل 'اجعل جودة الفيديو أولوية قصوى' أو 'احمِ بياناتي المالية'. بدلاً من ضبط الإعدادات يدوياً، يقوم الذكاء الاصطناعي في الراوتر بترجمة هذه 'النية' إلى آلاف الإعدادات التقنية المعقدة (مثل QoS وVLANs وFirewall rules) تلقائياً، ويراقب الشبكة للتأكد من تنفيذ هذا الهدف باستمرار.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Backhaul Intégré' (IAB) dans les déploiements 5G-Advanced de 2026 ?",
+    "output": "L'**IAB (Integrated Access and Backhaul)** permet à une antenne 5G de 2026 de se connecter à une autre antenne sans avoir besoin de câble de fibre optique physique. Elle utilise une partie de ses propres ondes radio pour transmettre les données vers le cœur de réseau. Cela permet d'installer des antennes ultra-rapides dans des zones historiques ou protégées où il est interdit de creuser des tranchées pour la fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Physical Layer Security' (PLS) and how is it different from encryption?",
+    "output": "While encryption uses math to hide data, **PLS** in 2026 uses the physical properties of the radio channel (like noise and fading) to ensure that only the intended receiver can physically decode the signal. In 2026, it acts as a 'last line of defense.' If a hacker physically intercepts the radio wave, the signal appears as pure, unusable noise to them, even if they have a quantum computer to try and break the math.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب مني الشركة تفعيل ميزة 'الحوسبة المتطورة' (Edge Computing) في تطبيق الألعاب؟",
+    "output": "تفعيل **Edge Computing** في 2026 يعني أن معالجة رسوميات اللعبة المعقدة تتم في 'سيرفر الحي' القريب منك بدلاً من هاتفك أو سيرفر بعيد. هذا يقلل من حرارة هاتفك ويوفر البطارية، والأهم أنه يقلل زمن الاستجابة (Ping) إلى مستويات تقترب من الصفر، مما يمنحك أفضلية تنافسية في ألعاب التصويب والسرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon smartphone 2026 utilise-t-il la 'Détection de Chute' via le Wi-Fi ?",
+    "output": "Grâce au **Wi-Fi Sensing (802.11bf)**, votre routeur analyse la perturbation des ondes radio causée par le corps humain. En 2026, si une personne âgée chute dans une pièce, le routeur détecte la signature spécifique de ce mouvement et peut envoyer une alerte d'urgence, même sans caméra et sans que la personne ne porte de montre connectée. C'est la surveillance domestique invisible et respectueuse de la vie privée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I see 'IPv6 Segment Routing' (SRv6) in my 2026 enterprise settings. What is it?",
+    "output": "SRv6 is a massive 2026 upgrade for large networks. It allows the data packet itself to carry its own 'instruction list.' Instead of routers deciding the path, the packet 'knows' exactly which nodes to visit for maximum speed or security. This makes the network incredibly flexible, allowing for instant rerouting and automated service chaining without complex manual configuration.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Terahertz Gap' ولماذا يمثل تحدياً لشبكات الـ 6G في 2026؟",
+    "output": "فجوة التيرابايت هي منطقة من الترددات (بين الموجات الدقيقة والأشعة تحت الحمراء). في 2026، يحاول المهندسون استخدامها لأنها توفر سرعات تصل لـ 1000 جيجابت. التحدي هو أن هذه الموجات ضعيفة جداً لدرجة أنها قد تنقطع بسبب 'بخار الماء' في الجو؛ لذا تتطلب شبكات 2026 استخدام 'عدسات راديوية' ومرايا ذكية لتوجيه الإشارة بدقة متناهية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le 'Network Slicing' va rendre mon abonnement internet plus cher ?",
+    "output": "Pas forcément. En 2026, les opérateurs utilisent le **Slicing** pour proposer des options à la demande. Vous pourriez payer 1€ pour avoir une 'Tranche Gaming' pendant 2 heures, ou avoir une 'Tranche Télétravail' incluse dans votre forfait. C'est une facturation à l'usage de la performance plutôt qu'un prix fixe élevé pour tout le monde, ce qui peut même vous faire économiser de l'argent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Distributed Ledger Technology' (DLT) doing in my 2026 router?",
+    "output": "In 2026, some routers use **DLT** (blockchain-like tech) to create a 'Decentralized Trust.' Instead of relying on one central company to verify a firmware update, the router checks a shared ledger of thousands of other nodes. If the update's 'digital fingerprint' doesn't match the ledger, the router rejects it, making it impossible for a hacker to push a fake, malicious update to millions of homes at once.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يجب أن أهتم بتقنية 'CO2-Aware Networking' في 2026؟",
+    "output": "هي تقنية في راوترات 2026 تقوم بجدولة عمليات التحميل الضخمة (مثل تحديثات النظام أو النسخ الاحتياطي) في الأوقات التي تكون فيها شبكة الكهرباء مدعومة بطاقة نظيفة (رياح أو شمس). الراوتر يتواصل مع شبكة الكهرباء الذكية ويقوم بالعمل عندما يكون 'البصمة الكربونية' أقل ما يمكن، مما يساعدك على تقليل أثرك البيئي تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Synchronisation PTP' (Precision Time Protocol) pour mon studio audio ?",
+    "output": "Le **PTP (IEEE 1588)** est devenu standard dans les maisons pro en 2026. Il permet de synchroniser tous vos appareils audio et vidéo sur le réseau avec une précision de moins d'une microseconde. Cela évite les décalages de son (latence) entre vos micros, vos enceintes et votre console de mixage, transformant votre réseau local en une véritable interface audio professionnelle sans câbles XLR.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Sub-6GHz vs mmWave' in the 2026 landscape?",
+    "output": "In 2026, **Sub-6GHz** remains the 'workhorse' of 5G/6G, providing wide coverage and penetrating walls. **mmWave** (Millimeter Wave) is used for ultra-dense spots like stadiums or city centers for 10Gbps+ speeds. Most 2026 devices now 'Carrier Aggregate' both simultaneously, using Sub-6 for reliability and mmWave for speed bursts, giving you the best of both worlds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Open Gateway' وكيف يغير طريقة استخدامي للتطبيقات في 2026؟",
+    "output": "مبادرة **Open Gateway** تسمح للمطورين (مثل مبرمجي الألعاب أو تطبيقات البنوك) بطلب ميزات مباشرة من شبكة الاتصالات عبر أكواد بسيطة. مثلاً، يمكن لتطبيق البنك طلب 'التحقق من موقع الشريحة' لمنع الاحتيال، أو يمكن للعبة طلب 'تقليل التأخير'. الشبكة أصبحت الآن 'منصة برمجية' وليست مجرد أنابيب لنقل البيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon routeur 2026 me demande-t-il de choisir un 'Profil de Mobilité' ?",
+    "output": "En 2026, les réseaux sont optimisés selon votre déplacement. Si vous êtes 'Statique' (bureau), le routeur maximise la stabilité et le débit. Si vous choisissez 'Mobilité Rapide' (en voiture ou train), il ajuste les protocoles de **Handover** pour basculer d'une antenne à l'autre plus agressivement, évitant ainsi les micro-coupures pendant vos appels vidéo en déplacement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi mon imprimante Wi-Fi change-t-elle souvent d'adresse IP et devient introuvable par mon ordinateur ?",
+    "output": "C'est parce qu'elle utilise le protocole DHCP par défaut, qui lui attribue une adresse IP dynamique (temporaire) qui peut changer après un redémarrage du routeur. Pour résoudre cela, connectez-vous à l'interface de votre routeur et attribuez une adresse IP statique (ou 'réservation DHCP') à l'adresse MAC de votre imprimante. Ainsi, le routeur lui donnera toujours la même adresse IP et vos ordinateurs ne perdront plus jamais la connexion avec elle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a VLAN, and why would I need one on my home network?",
+    "output": "A VLAN (Virtual Local Area Network) logically separates a single physical network into multiple isolated networks. In a smart home, you might create a separate VLAN for all your IoT devices (smart bulbs, cameras, cheap smart plugs). If a hacker compromises a vulnerable Wi-Fi lightbulb, the VLAN physically prevents them from crossing over into your main network to access your personal PC, NAS, or banking details.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينصح الخبراء دائماً باختيار القنوات 1 أو 6 أو 11 لشبكة الواي فاي 2.4GHz؟",
+    "output": "نطاق 2.4GHz مزدحم جداً ويحتوي على 13 قناة، لكن المشكلة أن هذه القنوات تتداخل مع بعضها البعض وتسبب تشويشاً كبيراً. القنوات 1 و 6 و 11 هي القنوات الوحيدة الثلاث التي لا تتقاطع أو تتداخل إشاراتها مع بعضها أبداً هندسياً. إذا اخترت القناة 3 مثلاً، فستعاني من تداخل من الأجهزة التي تعمل على القناة 1 والقناة 6 في نفس الوقت، مما يسبب بطئاً شديداً وتقطيعاً مستمراً في الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My computer has an IP address starting with 169.254.x.x, and I have no internet access. What does this mean?",
+    "output": "This is an APIPA (Automatic Private IP Addressing) address. It means your computer asked the router for a valid IP address (via DHCP), but the router completely ignored the request or couldn't be reached over the network. Since your PC can't operate without an identity, Windows automatically assigns itself this 169.254.x.x fallback address. To fix it, check the physical cable to the router, restart the router, or check if the router's DHCP service has crashed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Mon opérateur me vend une offre 'Fibre', mais j'ai un câble avec un embout rond (coaxial) qui arrive dans mon salon. Est-ce une arnaque ?",
+    "output": "C'est ce qu'on appelle du FTTLA (Fiber To The Last Amplifier) ou 'Fibre avec terminaison coaxiale'. La fibre optique arrive bien jusqu'à un boîtier dans votre rue ou en bas de votre immeuble, mais les derniers mètres jusqu'à votre appartement utilisent un réseau de câbles en cuivre classique (coaxial). Bien que les vitesses de téléchargement soient excellentes, ce n'est pas de la vraie fibre de bout en bout (FTTH). La vitesse d'envoi (upload) sera toujours beaucoup plus faible et le ping légèrement plus élevé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يطلب مني موظف الدعم الفني دائماً إعادة تشغيل الراوتر (إطفاءه وتشغيله) لحل مشاكل الإنترنت؟",
+    "output": "الراوتر في الحقيقة هو جهاز كمبيوتر صغير، يحتوي على معالج وذاكرة عشوائية (RAM) ونظام تشغيل. مع مرور الوقت، يمكن أن تمتلئ الذاكرة العشوائية بالبيانات المؤقتة، أو ترتفع حرارة المعالج، أو تحدث أخطاء برمجية صغيرة تتراكم وتسبب بطء الإنترنت أو انقطاعه. إعادة التشغيل (Reboot) تقوم بتفريغ الذاكرة بالكامل، إعادة ضبط الاتصال مع مزود الخدمة، والبدء من جديد بسجل نظيف، مما يحل 90% من المشاكل التقنية المؤقتة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I found an old 'Ethernet Hub' in my basement. Can I use it instead of buying a modern Network Switch to connect more devices?",
+    "output": "You should properly recycle that Hub and buy a Switch. A Hub is a 'dumb' device; when it receives a data packet on one port, it blindly copies and blasts that packet out to every single other port, causing massive data collisions, network congestion, and terrible speeds. A modern Switch is 'smart'; it learns the MAC addresses of connected devices and sends data directly and exclusively to the specific port that requested it, allowing multiple devices to transmit simultaneously at full gigabit speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi le signal Wi-Fi 5 GHz de mon routeur perd-il autant de puissance dès que je change de pièce, contrairement au 2.4 GHz ?",
+    "output": "C'est une simple loi de la physique. Plus la fréquence d'une onde radio est élevée, plus elle a du mal à traverser les objets solides. Le 5 GHz a une longueur d'onde beaucoup plus courte que le 2.4 GHz. Ces petites vagues énergétiques sont facilement absorbées ou réfléchies par les murs en briques, le béton, les métaux ou même les meubles. Le 2.4 GHz a des vagues plus longues qui 'contournent' et traversent la matière beaucoup plus facilement, au détriment de la vitesse pure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو زر (WPS) الموجود في الراوتر، ولماذا ينصح خبراء الأمن بإيقاف تفعيله فوراً؟",
+    "output": "زر WPS (Wi-Fi Protected Setup) صُمم لتسهيل اتصال الأجهزة بالواي فاي دون كتابة كلمة المرور الطويلة، إما بضغط الزر أو بإدخال رمز PIN مكون من 8 أرقام. المشكلة الأمنية الكبرى تكمن في طريقة تصميم رمز الـ PIN؛ فبسبب ثغرة برمجية في البروتوكول، يمكن للقراصنة استخدام برامج تخمين (Brute Force) لتجربة الاحتمالات واختراق هذا الرمز في غضون ساعات قليلة. بمجرد اختراق الـ PIN، يحصل المخترق على كلمة مرور الواي فاي الرئيسية بسهولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm looking at my router's diagnostic page and see network data labeled 'Tx' and 'Rx'. What do these represent?",
+    "output": "'Tx' stands for Transmission (sending), and 'Rx' stands for Reception (receiving). In network terminology, Tx is the data your router is uploading or pushing out to the internet or to a specific device. Rx is the data your router is downloading or pulling in. Monitoring the Tx/Rx rates can help you quickly identify if a specific device on your network is quietly downloading massive updates in the background and hogging all your bandwidth.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Mon entreprise utilise un VPN avec la fonction 'Split Tunneling'. Qu'est-ce que cela change concrètement pour mon ordinateur de télétravail ?",
+    "output": "Sans 'Split Tunneling', tout le trafic Internet de votre PC passe par les serveurs sécurisés de votre entreprise, ce qui ralentit votre connexion et surcharge le réseau de la société (même si vous regardez juste YouTube). Avec le 'Split Tunneling' (Tunnel fractionné), le VPN trie le trafic de manière intelligente : seules les données sensibles destinées aux serveurs internes de l'entreprise passent par le VPN chiffré. Le reste de votre trafic personnel (Netflix, Spotify, navigation web) utilise votre connexion Internet domestique de manière directe et rapide.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "قمت بتغيير استضافة موقعي الإلكتروني، ولكنه لا يزال يفتح على الخادم القديم عند الدخول إليه من حاسوبي فقط. ما الحل التقني؟",
+    "output": "المشكلة أن نظام ويندوز يحتفظ بسجل محلي مخزن (DNS Cache) لتسريع فتح المواقع التي زرتها مسبقاً، لذلك هو لا يزال يتذكر عنوان الـ IP القديم لموقعك ولم يطلب العنوان الجديد من الإنترنت. لحل هذه المشكلة فوراً، افتح موجه الأوامر (CMD) كمسؤول واكتب الأمر 'ipconfig /flushdns' ثم اضغط Enter. هذا الأمر سيمسح الذاكرة المؤقتة، مما يجبر حاسوبك على الاستعلام عن العنوان الجديد من الإنترنت وفتح الموقع على الخادم الصحيح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How does my network router know which physical computer or phone should receive an incoming IP packet?",
+    "output": "It uses the Address Resolution Protocol (ARP). When an IP packet arrives at the router destined for local address '192.168.1.5', the router doesn't actually know where that device physically is. It shouts an ARP broadcast to the whole local network saying, 'Who has 192.168.1.5? Tell me your MAC address!' The device holding that IP replies with its unique hardware MAC address. The router updates its internal 'ARP Table' with this mapping and forwards the packet to that exact hardware location.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la différence fondamentale en matière de sécurité entre un serveur Proxy et un VPN ?",
+    "output": "Un Proxy agit comme un simple intermédiaire pour une seule application à la fois (généralement votre navigateur web) ; il masque votre adresse IP pour cette application spécifique, mais ne chiffre pas nécessairement le contenu des données. Un VPN (Virtual Private Network) agit au niveau du système d'exploitation tout entier. Il crée un tunnel sécurisé et chiffre l'intégralité du trafic réseau de votre ordinateur (navigateur, jeux en ligne, mises à jour en arrière-plan, emails) avec des algorithmes complexes, offrant une sécurité globale bien supérieure.",
+    "lang": "fr"
+  }
+]

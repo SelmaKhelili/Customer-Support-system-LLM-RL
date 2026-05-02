@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "هل يمكن إخفاء شبكة 5G وترك 2.4G ظاهرة؟",
+    "output": "نعم! من إعدادات المودم المتقدمة، يمكنك فصل الشبكتين وإعطاء كل واحدة اسماً مختلفاً، ثم اختيار إخفاء البث (Hide Broadcast) لشبكة 5G فقط، لتكون متاحة لمن يعرفها فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "فاتورتي هذا الشهر مضاعفة، هل هناك خطأ؟",
+    "output": "أهلاً بك. بعد مراجعة حسابك، وجدت أن فاتورة الشهر الماضي لم تُسدد، لذا فإن الفاتورة الحالية تشمل رصيد الشهرين معاً. يمكنك سدادها على دفعات مجدولة إذا أردت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني الاعتراض على رسوم إضافية في الفاتورة؟",
+    "output": "من حقك مراجعة أي رسوم. يمكنك فتح 'تذكرة اعتراض' مباشرة من خلال التطبيق في قسم الفواتير، وسيقوم فريق التدقيق المالي بمراجعتها والرد عليك خلال 48 ساعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد نقل ملكية الخط لاسم أخي، ما هي الشروط؟",
+    "output": "نقل الملكية سهل جداً. يجب أن يكون الخط غير مفصول، ولا توجد مبالغ غير مسددة. يمكنك بدء الطلب عبر التطبيق، وسيصل لأخيك رابط لاستكمال النقل عبر نظام النفاذ الوطني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل هناك رسوم عند إلغاء عقد الفايبر قبل نهايته؟",
+    "output": "نعم، الباقات المرتبطة بعقد التزام لمدة سنة يكون عليها شرط جزائي يُحسب بناءً على عدد الأشهر المتبقية (قيمة جهاز المودم والتركيب المجاني). يمكنني حساب المبلغ المتبقي لك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "تم سحب المبلغ من بطاقتي لكن الفاتورة ما زالت غير مسددة.",
+    "output": "لا تقلق، أحياناً تتأخر استجابة بوابة الدفع البنكية وتكون العملية 'معلقة'. سيتم تحديث النظام تلقائياً خلال ساعتين كحد أقصى، أو سيقوم البنك بإعادة المبلغ لبطاقتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني دفع الفاتورة باستخدام Apple Pay؟",
+    "output": "بالتأكيد! تطبيقنا يدعم الآن الدفع السريع والآمن باستخدام Apple Pay. فقط افتح الفاتورة واختر طريقة الدفع المناسبة، وستتم العملية بلمسة واحدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ماهي ضريبة القيمة المضافة على الفواتير؟",
+    "output": "حسب الأنظمة الحكومية، يتم إضافة ضريبة القيمة المضافة بنسبة 15% على إجمالي قيمة خدمات الاتصالات والإنترنت. الفاتورة التي تصلك تشمل توضيحاً مفصلاً للمبلغ الأساسي وقيمة الضريبة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد إيقاف الخدمة مؤقتاً لسفري للخارج.",
+    "output": "تروح وترجع بالسلامة! يمكنك تعليق الخدمة مؤقتاً لمدة تصل إلى 6 أشهر برسوم إيقاف رمزية. هذا سيحافظ على رقمك وخط الفايبر دون دفع الاشتراك الشهري الكامل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أحصل على تقرير مفصل بمكالماتي الصادرة؟",
+    "output": "التقرير المفصل متوفر مجاناً. يمكنك استخراجه بصيغة PDF من خلال موقعنا الإلكتروني، قسم الفواتير. ستجد خيار 'تفاصيل الاستهلاك' الذي يوضح أرقام المكالمات وأوقاتها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل أسترد مبلغ التأمين عند إلغاء الخدمة؟",
+    "output": "نعم، مبلغ التأمين الذي دفعته عند التأسيس يُسترد بالكامل عند إلغاء الخدمة أو نقلها لشركة أخرى، ويتم تحويله لحسابك البنكي بعد تصفية الفاتورة النهائية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is a subnet mask and do I need to change it?",
+    "output": "A subnet mask determines the size of your local network. For 99% of homes, the default 255.255.255.0 is perfect, allowing up to 254 devices. You only need to change it if you run a massive enterprise network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my ping jump to 200ms when I use Wi-Fi, but Ethernet is 15ms?",
+    "output": "Wi-Fi is a half-duplex radio frequency, meaning it can only send or receive data one at a time. Interference from neighbor routers or walls causes retries, spiking your ping. Ethernet is full-duplex and immune to this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between TCP and UDP traffic?",
+    "output": "TCP requires a 'delivery receipt' for every packet, making it reliable for web browsing and downloads. UDP just fires packets continuously without checking if they arrived, which is better for live video and fast-paced gaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I set up a secondary DNS server on your router?",
+    "output": "Yes, it's highly recommended! In your router's WAN settings, you can add a primary DNS (like Google 8.8.8.8) and a secondary DNS (like Cloudflare 1.1.1.1) so you never lose internet if one goes down.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My logs show 'DHCP Discover' constantly. Is my network broken?",
+    "output": "Not necessarily broken, but a device is struggling. A device on your network keeps asking for an IP address but isn't accepting the router's offer. Try rebooting smart plugs or old printers, as they are usually the culprit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is a 'guest isolation' setting?",
+    "output": "Guest isolation is a fantastic security feature. It allows visitors to connect to the internet, but physically prevents their devices from 'seeing' or hacking into your personal computers, security cameras, or NAS drives on the same Wi-Fi.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my company VPN keep dropping every hour exactly?",
+    "output": "This sounds like a precise 'Key Lifetime' timeout in IPSec VPN protocols conflicting with NAT. You might need to ask your IT department to enable 'NAT-T' (NAT Traversal) on their corporate firewall, or enable VPN passthrough on your router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is there a benefit to changing MTU from 1500 to 1492?",
+    "output": "Only if you are on an older PPPoE connection (like ADSL/VDSL). PPPoE headers take up 8 bytes of space, so changing MTU to 1492 prevents packet fragmentation. On modern fiber (DHCP), leave it at 1500.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does Tx/Rx rate mean in my Wi-Fi analyzer?",
+    "output": "Tx is your Transmit rate (uploading from device to router) and Rx is Receive rate (downloading to device). These numbers fluctuate constantly based on signal strength and interference, showing your true theoretical local speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I bond two internet connections together for faster speeds?",
+    "output": "Our standard routers do not support connection bonding (Multi-WAN load balancing). You would need to purchase an advanced dual-WAN router (like a Ubiquiti or Peplink) to merge a cable and 5G connection together.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I changed my legal name, how do I update my account?",
+    "output": "Congratulations! To update your legal name, simply upload a copy of your new driver's license or marriage certificate through our secure portal, and our account verification team will update it within 24 hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I merge my mobile and home internet bills into one?",
+    "output": "Yes, absolutely! We call this 'Account Consolidation'. Not only does it make paying easier, but you will also unlock our multi-service bundle discount. I can link them together for you right now.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is your data retention policy for call logs?",
+    "output": "By law, we are required to store call routing logs (who called whom, and when) for a period of up to 12 months for law enforcement compliance. However, we never record the actual audio of your phone calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I suspect fraud on my account, someone ordered a phone.",
+    "output": "I take this very seriously. I am freezing your account immediately so no further orders can process. I will now transfer you to our Fraud Resolution team who will investigate and reverse these unauthorized charges.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I setup a PIN for customer service calls?",
+    "output": "Setting a Voice PIN adds great security! You can create a 4-to-8 digit PIN in the 'Security' section of the mobile app. We will require this PIN anytime someone calls in trying to make account changes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my bill fluctuate by a few cents every month?",
+    "output": "Those tiny fluctuations are due to varying state and local telecom taxes. Municipal tax rates on communication services can shift slightly from month to month, which affects the final penny count on your bill.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I request a vanity phone number?",
+    "output": "Yes, we can search our database for a vanity number (like one ending in a specific word or repetitive digits). There is a one-time $25 search-and-assign fee for custom numbers, subject to availability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What happens if I forget my account security questions?",
+    "output": "If you forget your security answers, we will send a temporary one-time passcode (OTP) to your backup email address or phone number on file to verify your identity before resetting them.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you offer internet plans for low-income households?",
+    "output": "Yes, we participate in the national Affordable Connectivity Program. If you qualify based on income or government assistance, you could receive a massive discount or even completely free basic broadband service.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi le Cloud Gaming ?",
+    "output": "Le jeu est execute sur des serveurs surpuissants a distance. La video du jeu est envoyee sur votre ecran via Internet, et vos actions de manette sont renvoyees au serveur. Cela permet de jouer a des jeux tres gourmands sur une vieille TV ou un simple telephone, a condition d'avoir une excellente connexion fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Que signifie Mégabit par rapport a Mégaoctet ?",
+    "output": "C'est la plus grande confusion du web. Un octet (Byte) est compose de 8 bits. Les fournisseurs d'acces vendent la vitesse en Megabits par seconde (Mbps). Pour connaitre votre vraie vitesse de telechargement en Megaoctets (Mo/s) pour vos fichiers, il faut diviser le chiffre de votre FAI par 8.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Qu'est-ce que la bande 6 GHz du Wi-Fi 6E ?",
+    "output": "Pendant des annees, le Wi-Fi a utilise les bandes 2,4 et 5 GHz qui sont desormais saturees. Le Wi-Fi 6E ajoute une nouvelle bande radio de 6 GHz, totalement vide, agissant comme une autoroute reservee aux nouveaux appareils pour eviter tous les embouteillages.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi les ports du routeur sont-ils fermes par defaut ?",
+    "output": "Fermer les ports par defaut est une mesure de securite vitale du pare-feu pour bloquer tout trafic inattendu provenant d'Internet. Si un port etait ouvert, un pirate pourrait envoyer des donnees malveillantes directement a vos appareils locaux (cameras, ordinateurs) et en prendre le controle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment fonctionne la reconnaissance faciale (Face ID) dans le noir ?",
+    "output": "Au lieu d'utiliser une camera normale qui a besoin de lumiere, Face ID projette des milliers de points infrarouges invisibles sur votre visage, puis lit ce motif en 3D avec une camera infrarouge. C'est pourquoi cela fonctionne meme dans l'obscurite totale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi ma batterie se vide plus vite quand je n'ai pas de reseau ?",
+    "output": "Quand le signal est faible ou inexistant, la puce radio de votre telephone augmente sa puissance d'emission au maximum pour tenter desesperement de trouver une antenne eloignee. Cet effort energetique constant draine la batterie tres rapidement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi un MVNO (Operateur Mobile Virtuel) ?",
+    "output": "Un MVNO (comme Lebara ou La Poste Mobile) est une entreprise qui vend des forfaits mobiles mais qui ne possede aucune antenne physique. Elle loue en gros le reseau des grands operateurs (comme Orange, SFR) et revend l'acces sous sa propre marque.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A quoi sert le bouton 'Reset' sur la box ?",
+    "output": "Le bouton Reset (qui necessite souvent un trombone) efface tous les reglages que vous avez faits (mots de passe, ports ouverts, IP statiques) et remet la box exactement dans le meme etat que le jour ou elle est sortie d'usine. C'est la solution de dernier recours si vous avez fait une mauvaise manipulation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi le protocole ICMP ?",
+    "output": "L'ICMP (Internet Control Message Protocol) n'est pas utilise pour envoyer des donnees, mais pour envoyer des messages d'erreur ou d'etat sur le reseau. La commande 'Ping' utilise des paquets ICMP pour verifier si un serveur est en ligne ou s'il y a un probleme de routage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi la fibre a besoin d'un boitier ONT ?",
+    "output": "Le signal qui circule dans la fibre est de la lumiere pure. Or, votre routeur ou votre box ne comprend que des signaux electriques (Ethernet). Le boitier ONT (Optical Network Terminal) est le traducteur indispensable qui convertit la lumiere en electricite pour votre box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Spoofing' d'adresse IP ?",
+    "output": "C'est une technique ou un pirate modifie l'en-tete d'un paquet de donnees pour falsifier l'adresse IP source. Cela lui permet de faire croire au serveur cible que la requete provient d'un ordinateur de confiance ou de masquer sa veritable identite lors d'une attaque DDoS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment l'adresse IP peut-elle reveler ma ville ?",
+    "output": "Les blocs d'adresses IP sont distribues aux FAI par pays et par region. Des bases de donnees mondiales (GeoIP) associent publiquement ces IP aux villes ou le FAI possede ses grands routeurs de distribution. C'est pour cela que les sites web peuvent deviner votre region.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "C'est quoi un certificat SSL/TLS ?",
+    "output": "C'est une carte d'identite numerique pour un site web, delivree par une autorite de confiance. Il prouve que le site est authentique (ex: que vous etes bien sur le vrai site de votre banque) et fournit la cle publique necessaire pour etablir la connexion securisee HTTPS.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Pourquoi l'ecran de mon telephone s'allume quand je recois un message ?",
+    "output": "C'est gere par un serveur de notification Push (comme APNs pour Apple ou FCM pour Google). L'application n'a pas besoin de tourner en arriere-plan. Le serveur de WhatsApp envoie un signal au serveur d'Apple, qui reveille instantanement votre ecran pour afficher l'alerte, ce qui economise la batterie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 5G mmWave technology?",
+    "output": "mmWave (Millimeter Wave) uses extremely high-frequency radio bands (like 28 GHz) to deliver mind-blowing speeds up to 4 Gbps. However, these tiny waves are so delicate they can be blocked by a tree leaf, a window, or even your hand holding the phone. It's mostly useful in packed stadiums or dense city corners.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my SSH session drop when I leave it idle?",
+    "output": "Routers handle millions of connections via NAT. To save memory, NAT tables automatically clear out connection records that haven't sent any data for a set amount of time (usually 5 to 30 minutes). Once the router clears that record, your idle SSH connection is severed. Enabling 'TCP KeepAlive' prevents this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between a Hub and a Switch?",
+    "output": "An old Ethernet Hub is 'dumb'; when it receives data on one port, it blindly blasts it out to every other port, causing collisions and slow speeds. A modern Switch is 'smart'; it learns the MAC addresses of connected devices and sends the data exclusively to the correct port, allowing full speeds simultaneously.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does a 'Default Gateway' do?",
+    "output": "The Default Gateway is the IP address of your router's inside interface (like 192.168.1.1). When your computer wants to talk to a website, it realizes the website isn't on your local home network. It must send the data to the Default Gateway, which knows how to forward it out to the Internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do Enterprise access points cost $500 while a home router costs $50?",
+    "output": "Enterprise APs are built with heavier processors, advanced antennas, and robust firmware to handle hundreds of active clients simultaneously without crashing. They also support advanced features like VLAN tagging, seamless roaming (802.11r), and central controller management, which home routers simply lack.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is Network Jitter?",
+    "output": "Jitter is the variance in latency over time. If your ping is exactly 50ms every single second, jitter is 0. If your ping fluctuates wildly between 20ms and 150ms every few seconds, you have high jitter. High jitter destroys the quality of real-time apps like VoIP calls or competitive gaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is a 'Denial of Service' (DoS) attack?",
+    "output": "A DoS attack is an attempt to make a server or network unavailable by flooding it with an overwhelming amount of fake traffic or malformed requests. The server's CPU maxes out trying to handle the junk data, preventing legitimate users from accessing the website.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do Fiber Optic splitters work in a GPON network?",
+    "output": "A passive optical splitter acts like a prism. It takes a single beam of light from the ISP's main fiber cable and physically splits it into 32 or 64 smaller beams to serve multiple houses in a neighborhood. It requires no electricity to function, which makes fiber networks incredibly reliable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the TCP 3-way handshake?",
+    "output": "Before TCP sends any actual data, it establishes a reliable connection in 3 steps: 1) Your PC sends a SYN (synchronize) packet. 2) The Server replies with SYN-ACK (acknowledge). 3) Your PC replies with a final ACK. Only after this polite introduction does the data transfer begin.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do some VPNs block local network access?",
+    "output": "Corporate VPNs often use a feature called 'Full Tunneling' for security. It forces 100% of your computer's network traffic through the encrypted VPN tunnel to the office. Because all traffic is routed away, your computer can no longer 'see' your local home printer or other devices on your home network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is a DMZ on a home router?",
+    "output": "A Demilitarized Zone (DMZ) setting on a home router takes one specific IP address (like a gaming console) and places it completely outside the router's protective firewall, exposing all its ports directly to the Internet. It fixes NAT issues for gaming, but is highly insecure for PCs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the 'Localhost' IP address?",
+    "output": "Localhost (127.0.0.1) is a special loopback IP address. Any network traffic sent to this address doesn't leave your computer; it just loops right back inside. It's primarily used by developers to test software and servers on their own machine without needing a real network connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do some routers have USB ports?",
+    "output": "You can plug a USB flash drive or an external hard drive into the router to create a basic NAS (Network Attached Storage). This allows anyone connected to your Wi-Fi to easily access and share the files, movies, or backups stored on that drive.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is an IPsec Tunnel?",
+    "output": "IPsec is a suite of protocols that creates a highly secure, encrypted 'tunnel' between two remote networks over the public Internet. It authenticates and encrypts every single data packet, making it the standard for connecting a branch office securely to a headquarters.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does 'Quality of Service' (QoS) do on a router?",
+    "output": "QoS acts like a traffic cop for your internet bandwidth. It identifies specific types of data (like a Zoom call or online gaming) and gives them high-priority 'fast lanes', ensuring they don't lag or drop out even if someone else in the house is downloading a massive file.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو جهاز 'المودم' وما الفرق بينه وبين 'الراوتر'؟",
+    "output": "المودم هو الجهاز الذي يجلب الإنترنت من مزود الخدمة (عبر الكابل أو الألياف) إلى منزلك، فهو المترجم للإشارة. أما الراوتر (الموجه) فهو الذي يأخذ هذا الإنترنت ويوزعه على أجهزتك المختلفة عبر الواي فاي أو الكابلات. غالباً ما تأتي أجهزة اليوم مدمجة وتقوم بالوظيفتين معاً.",
+    "lang": "ar"
+  }
+]

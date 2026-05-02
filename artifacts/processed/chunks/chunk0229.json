@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I check the data usage of each member in my family plan?",
+    "output": "As the primary account holder, you can view the 'Usage Dashboard' in the mobile app, which breaks down consumption by each linked number.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je payer ma facture par chèque bancaire ?",
+    "output": "Le paiement par chèque est accepté uniquement dans nos agences commerciales et doit être libellé à l'ordre de 'Telecom Algeria'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'وضع توفير البيانات' في إعدادات التطبيق؟",
+    "output": "توجه إلى إعدادات التطبيق > جودة الفيديو/الصور > اختر 'توفير البيانات'. سيؤدي ذلك إلى تقليل جودة الوسائط لتوفير باقتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm getting a 'DNS Probe Finished No Internet' error on my browser.",
+    "output": "Try restarting your router first. If it persists, manually set your PC's DNS to Google's (8.8.8.8 and 8.8.4.4) in your network adapter settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si j'ai des factures impayées sur mon ancienne ligne ?",
+    "output": "Connectez-vous à notre portail avec votre numéro de client. Toutes les dettes antérieures seront affichées dans l'onglet 'Historique Financier'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة رقم العقد (Numéro de contrat) الخاص بي.",
+    "output": "رقم العقد موجود في أعلى يمين أي فاتورة ورقية، أو يمكنك الحصول عليه بإرسال 'CONTRACT' إلى الرقم 100 من رقمك المسجل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the maximum speed supported by your ADSL2+ technology?",
+    "output": "ADSL2+ supports up to 24Mbps download. However, the actual speed depends on your distance from the central office (MSAN).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que l'installation de la Fibre est gratuite ?",
+    "output": "L'installation est gratuite pour tout nouvel abonnement avec un engagement de 12 mois. Nous fournissons également le modem gratuitement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يمكنني الاتصال بالأرقام التي تبدأ بـ 0800؟",
+    "output": "هذه الأرقام هي خطوط خضراء مجانية، ولكن بعضها يتطلب أن يكون لديك حد أدنى من الرصيد (حتى لو لم يخصم) للسماح بالاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use my mobile data in the USA with my current pack?",
+    "output": "No, USA is in Roaming Zone 3. You need to purchase a 'World Travel Pass' specifically for North America via the app before you fly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment activer le service de transfert d'appels vers l'international ?",
+    "output": "Le transfert vers l'étranger n'est pas possible pour les particuliers pour éviter les fraudes. Il est réservé uniquement aux comptes Entreprise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني تغيير كلمة سر الواي فاي عن بعد وأنا خارج المنزل؟",
+    "output": "نعم، إذا كان لديك تطبيق 'Smart Home' مفعلاً، يمكنك التحكم في إعدادات المودم من أي مكان عبر الإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My phone says 'SIM Not Provisioned MM#2'. What does this mean?",
+    "output": "This error means your SIM card is not yet activated or has been suspended. Please contact us to check your account status.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux avoir deux modems Fibre sur le même abonnement ?",
+    "output": "Non, un abonnement Fibre est lié à un seul point d'accès physique. Pour un deuxième modem, il faut souscrire à une deuxième ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد تفعيل ميزة 'التعبئة الاحتياطية' عند انتهاء رصيدي فجأة.",
+    "output": "خدمة 'احتياطي' تمنحك 100 ميجابايت و5 دقائق مكالمات صالحة لـ 24 ساعة، يتم خصم قيمتها عند أول شحن قادم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I update the firmware on my provided Huawei router?",
+    "output": "Firmware updates are pushed automatically by our network. If you suspect a problem, you can manually trigger a check in the 'System Tools' menu of the router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise mon Wi-Fi sans mon autorisation ?",
+    "output": "Connectez-vous à l'interface de votre routeur et allez dans 'Statistiques Sans Fil' ou 'Liste des clients DHCP' pour voir tous les appareils connectés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني تحويل شريحتي العادية إلى شريحة نانو (Nano SIM)؟",
+    "output": "نعم، يرجى زيارة أي وكالة تجارية. سيقوم الموظف بقص الشريحة باحترافية أو منحك شريحة جديدة بنفس الرقم مجاناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the APN for high-speed 4G data?",
+    "output": "The APN for our network is 'internet.telecom'. Make sure the APN type is set to 'default,supl' for best performance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je payer ma facture via une borne de paiement automatique ?",
+    "output": "Oui, nos bornes 'Self-Service' en agence acceptent les paiements par carte CIB et Edahabia 24h/24.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني حماية رواتري من اختراق 'WPS'؟",
+    "output": "يجب عليك الدخول لإعدادات اللاسلكي في المودم وتعطيل خاصية 'WPS' فوراً، لأنها ثغرة أمنية تسمح بالوصول السهل لكلمة السر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to donate my remaining reward points to a charity. Is it possible?",
+    "output": "Yes! You can choose 'Donate Points' in the loyalty menu. We partner with several NGOs to convert points into monetary donations.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment faire pour que mon numéro n'apparaisse pas dans l'annuaire public ?",
+    "output": "Vous pouvez demander d'être inscrit sur la 'Liste Rouge'. Votre numéro sera alors masqué des recherches publiques et de l'annuaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل باقة 'العمل عن بعد' (Remote Work) لا تزال متوفرة؟",
+    "output": "نعم، تمنحك هذه الباقة وصولاً غير محدود لتطبيقات Zoom و Microsoft Teams و Google Meet بأسعار مخفضة جداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use an eSIM and a physical SIM at the same time on iPhone 15?",
+    "output": "Yes, iPhone 15 supports Dual SIM using one physical SIM and one eSIM, allowing you to have two active numbers simultaneously.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je commander une nouvelle batterie pour mon modem Mi-Fi ?",
+    "output": "Oui, les batteries de rechange sont disponibles dans nos boutiques officielles au prix de 1500 DA.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أواجه مشكلة في تفعيل خدمة 'الجيل الرابع' على شريحتي القديمة.",
+    "output": "الشرائح القديمة (2G/3G) لا تدعم الجيل الرابع. يجب عليك استبدالها بشريحة USIM جديدة من الوكالة مع الحفاظ على نفس رقمك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I set up Port Forwarding for my Xbox/PlayStation?",
+    "output": "Go to 'Forwarding' > 'Virtual Servers' in your router. Add the specific ports required by your console to reduce NAT type issues.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment résilier une option TV spécifique de mon bouquet ?",
+    "output": "Vous pouvez gérer vos bouquets TV directement sur votre décodeur dans le menu 'Mon Compte' ou via l'application mobile.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الحد الأدنى لشحن الرصيد عبر الإنترنت؟",
+    "output": "الحد الأدنى للشحن الإلكتروني هو 100 دج، ويمكنك الشحن بأي مبلغ تريده فوق هذه القيمة.",
+    "lang": "ar"
+  }
+]

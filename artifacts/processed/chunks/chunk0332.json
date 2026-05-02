@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ما هو الفرق بين WPA2 و WPA3؟",
+    "output": "WPA3 هو المعيار الأمني الجديد في 2026. هو يجعل اختراق كلمة سر الواي فاي شبه مستحيل حتى لو كانت كلمة سرك بسيطة. إذا كان مودمك وهاتفك يدعمان WPA3، فقم بتفعيله فوراً؛ الأمان لا يقدر بثمن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer un routeur Archer AX12 avec la fibre ?",
+    "output": "Reliez le port LAN1 de l'ONT au port WAN de l'Archer. Dans l'interface TP-Link, choisissez 'PPPoE', entrez votre nom d'utilisateur (nom@idoom.dz) et votre mot de passe. N'oubliez pas de configurer le **VLAN ID** (généralement 10 ou 100) pour que la connexion s'active.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can a bad Ethernet cable cause high ping?",
+    "output": "Absolutely. A damaged or poorly shielded cable (like an old Cat5) can cause 'Packet Loss', forcing your router to resend data. This looks like a lag spike. Check if your cable has sharp bends or if the clips are broken. When in doubt, swap to a fresh **Cat6**.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لمبة 'LOS' حمراء في المودم؟",
+    "output": "اللون الأحمر في 'LOS' يعني انقطاع الإشارة الضوئية (لا يوجد ضوء يصل للمودم). قد يكون السبب كابلاً منكسراً في المنزل أو مشكلة في العلبة الخارجية. تفقد الخيط الأصفر الصغير؛ إذا كان منثنياً بقوة، فهذا هو السبب. إذا كان سليماً، اتصل بـ 100.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le Wi-Fi 7 est utile en Algérie actuellement ?",
+    "output": "En 2026, c'est surtout un investissement pour l'avenir. Le Wi-Fi 7 est incroyable pour réduire la latence dans une maison saturée d'appareils (VR, streaming 8K, domotique). Si vous avez la fibre 1 Gbps et beaucoup d'utilisateurs, c'est un luxe qui devient vite une nécessité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'DNS Server Not Responding' on Windows?",
+    "output": "Your computer is lost and can't find website addresses. Manual fix: Go to Network Settings > IPv4 Properties > Set DNS to **8.8.8.8** (Google) or **1.1.1.1** (Cloudflare). It’s faster, more reliable, and bypasses many local routing glitches.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ VPN يقلل من سرعة الإنترنت؟",
+    "output": "نعم، قليلاً. التشفير وإرسال البيانات عبر سيرفر وسيط يأخذ وقتاً (يقلل السرعة بـ 10-20%). لكن في 2026، مع بروتوكولات مثل **WireGuard**، الفرق أصبح غير ملحوظ في الاستخدام اليومي أو المشاهدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma propre box à la place de celle d'Algérie Télécom ?",
+    "output": "Pas directement pour la partie fibre (ONT), car elle est liée à votre ligne via son adresse MAC. Par contre, vous pouvez (et devriez) brancher un excellent routeur derrière leur box pour gérer le Wi-Fi. C'est le meilleur compromis pour la performance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the best way to clean a Fiber optic connector?",
+    "output": "Don't use your shirt! Use a **lint-free wipe** with 99% isopropyl alcohol. Even a tiny speck of dust or a fingerprint can block the light and drop your speed from 500 Mbps to 50 Mbps. Treat that little yellow tip like a diamond.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'QoS' في إعدادات الراوتر؟",
+    "output": "هي 'شرطي المرور' لشبكتك. تسمح لك بإعطاء الأولوية لجهاز معين (مثل حاسوب العمل أو البلايستيشن). إذا بدأ شخص آخر بالتحميل، الراوتر سيضمن وصول الإنترنت لجهازك 'المهم' أولاً دون لاغ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma Smart TV déconnecte du Wi-Fi à chaque démarrage ?",
+    "output": "Les Smart TV ont souvent des puces Wi-Fi bas de gamme. Essayez de lui attribuer une **IP Statique** dans les réglages du routeur. Cela évite que la télé ne se 'batte' avec le serveur DHCP pour obtenir une adresse à chaque fois qu'elle s'allume.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Double NAT' and why is it bad for gaming?",
+    "output": "Double NAT happens when you have two routers (e.g., Idoom box + TP-Link) both trying to manage the network. It confuses game servers and blocks voice chat. Solution: Put the second router in **Access Point (AP) Mode** or use Bridge Mode on the first one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف كم بقي لي من رصيد إنترنت 4G Idoom؟",
+    "output": "يمكنك التحقق عبر موقع 'espace-client.algerietelecom.dz' أو عبر تطبيقهم الرسمي. أدخل رقم خطك وكلمة السر (التي تجدها في عقد الاشتراك) لمتابعة استهلاك الجيغابايت المتبقية وتاريخ التجديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer les publicités au niveau du routeur ?",
+    "output": "Utilisez les serveurs DNS d'**AdGuard** (94.140.14.14). En changeant simplement cette adresse dans votre routeur, les publicités seront bloquées sur tous les appareils de la maison (télés, smartphones, tablettes) sans aucune application supplémentaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does '160MHz' channel width mean on my router?",
+    "output": "Think of it as adding more lanes to a highway. Standard Wi-Fi uses 80MHz. 160MHz doubles the capacity, allowing speeds over 1 Gbps on Wi-Fi 6. Only use it if you are in a house; in a crowded apartment, it might pick up too much interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينقطع الإنترنت عند استخدام الهاتف الثابت (في الـ ADSL)؟",
+    "output": "هذا دليل على تلف 'السبليتر' (Splitter) أو عدم تركيبه. السبليتر هو الذي يفصل ترددات الصوت عن ترددات الداتا. إذا كان قديماً، استبدله بواحد جديد؛ تكلفته بسيطة لكنه يحل مشاكل التقطعات المزعجة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre le 2.4 GHz et le 5 GHz ?",
+    "output": "Le **2.4 GHz** va loin et traverse les murs, mais il est lent. Le **5 GHz** est ultra-rapide mais s'arrête au premier mur épais. Règle d'or : Restez sur le 5 GHz pour le gaming/streaming dans la même pièce, et utilisez le 2.4 GHz pour le reste de la maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use a Power Bank to power my Fiber modem during a blackout?",
+    "output": "Yes! Most Fiber modems use 12V. You can buy a 'USB to 12V DC' step-up cable for a few dollars. Plug it into a decent power bank, and you’ll have internet even when the lights go out. A 10,000mAh bank can keep you online for 4-6 hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي وظيفة زر 'WPS' ولماذا ينصح بتعطيله؟",
+    "output": "وظيفته ربط الأجهزة بضغطة زر دون باسوورد. المشكلة أنه ثغرة أمنية كبيرة؛ يمكن لبرامج بسيطة اختراق الـ PIN الخاص به والدخول لشبكتك في دقائق. عطل 'WPS' فوراً في الإعدادات واعتمد على كلمة سر قوية فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon répéteur Wi-Fi capte 4 barres mais l'internet est lent. Pourquoi ?",
+    "output": "Le répéteur capte peut-être bien le signal du routeur, mais il doit aussi 'rediffuser'. Si vous le placez trop loin, il répète un signal déjà faible. Placez-le à mi-chemin entre la box et la zone morte pour un résultat optimal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MU-MIMO' technology?",
+    "output": "In the old days, routers talked to one device at a time (very fast, but one by one). MU-MIMO allows the router to talk to multiple devices simultaneously. It’s like a waiter who can serve four tables at once instead of one. Essential for busy 2026 households.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير كلمة سر الواي فاي لمودم ZTE؟",
+    "output": "ادخل لصفحة الإعدادات (192.168.1.1)، اذهب لتبويب 'Local Network' ثم 'WLAN'. ابحث عن 'WLAN SSID Settings' وستجد خانة 'WPA Password'. غيرها واضغط 'Apply'. لا تنسَ إعادة ربط أجهزتك بالكلمة الجديدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment améliorer mon ping sur Valorant/Fortnite ?",
+    "output": "1. Oubliez le Wi-Fi, utilisez un câble Ethernet. 2. Désactivez les mises à jour Windows en arrière-plan. 3. Utilisez un DNS optimisé (Cloudflare). 4. Assurez-vous qu'aucun autre appareil ne télécharge de vidéos 4K pendant votre partie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is 1.1.1.1 safe for online banking?",
+    "output": "Yes, it's actually safer than most default ISP DNS servers. Cloudflare (1.1.1.1) doesn't sell your data and clears its logs every 24 hours. It adds a layer of privacy by making it harder for third parties to track which sites you visit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصلني سرعة 200 ميغا كاملة في الطابق العلوي؟",
+    "output": "إشارة الواي فاي تضعف مع كل حائط تعبره، خاصة الأسمنت المسلح المستخدم في الجزائر. في الطابق العلوي، قد تصلك 20-30 ميغا فقط. الحل هو تمرير كابل إيثرنت للأعلى ووضع 'نقطة وصول' (Access Point) هناك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je limiter la bande passante de mes enfants ?",
+    "output": "Oui, via le 'Contrôle Parental' ou le 'Bandwidth Control' de votre routeur. Vous pouvez définir une limite (ex: 5 Mbps) pour leurs appareils afin qu'ils ne saturent pas toute la connexion avec TikTok pendant que vous travaillez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between Fiber and VDSL?",
+    "output": "VDSL uses the old copper phone lines and is limited by distance (max 100 Mbps). Fiber (FTTH) uses light over glass cables and has virtually no limit (1 Gbps+). If Fiber is available in your neighborhood, switch immediately—it’s the gold standard.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا أفعل إذا نسيت كلمة سر صفحة إعدادات المودم؟",
+    "output": "إذا لم تغيرها، فهي مكتوبة خلف المودم (غالباً admin). إذا غيرتها ونسيتها، يجب عمل 'Reset' كامل للمودم عبر الضغط بفتحة صغيرة في الخلف لمدة 10 ثوانٍ. تحذير: سيمسح هذا كل الإعدادات وستحتاج لإعادة برمجته.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion fibre est instable le soir ?",
+    "output": "Ce n'est pas la fibre elle-même, mais souvent l'encombrement du réseau international ou du Wi-Fi de vos voisins. Le soir, tout le monde utilise le Wi-Fi, ce qui crée des interférences. Essayez de passer sur le canal 5 GHz pour éviter ce 'bruit'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'IPv6' and should I enable it?",
+    "output": "IPv6 is the modern way devices get addresses on the internet. In 2026, most networks support it. Keep it enabled; it can slightly improve connection times to major sites like Google or Facebook, as it removes the need for some complex routing steps (NAT).",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'WPA2-AES'?",
+    "output": "It's the industry standard for Wi-Fi encryption. AES is the same encryption used by banks and governments. In 2026, if your router is still on 'TKIP', it’s slow and insecure. Always select **WPA2-PSK (AES)** or **WPA3** for the best performance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط 'راوتر' خارجي بمودم اتصالات الجزائر؟",
+    "output": "نعم، وهذا ما يفعله المحترفون! تربط كابل إيثرنت من منفذ LAN في مودم الشركة إلى منفذ WAN في الراوتر الجديد (مثل Xiaomi أو Asus). هكذا ستحصل على واي فاي أقوى وميزات تحكم أكثر احترافية من المودم العادي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment booster mon signal Wi-Fi avec du papier aluminium ?",
+    "output": "C'est une astuce de grand-père qui marche ! Placez une feuille d'alu courbée derrière les antennes de votre box pour 'réfléchir' le signal vers l'avant. Ça ne crée pas de miracle, mais ça peut gagner une barre de signal dans la pièce d'en face.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SSID Broadcast'?",
+    "output": "It's the setting that makes your Wi-Fi name visible to everyone. If you turn it off, your network becomes 'Hidden'. People won't see it, but you'll have to manually type the name every time you want to connect a new device. Good for privacy, bad for convenience.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تفتح مواقع معينة (مثل نيتفليكس) عند تشغيل الـ VPN؟",
+    "output": "لأن نيتفليكس تملك قائمة سوداء بعناوين الـ IP الخاصة بشركات الـ VPN لمنع الناس من مشاهدة محتوى دول أخرى. في 2026، تحتاج لـ VPN احترافي يغير خوادمه باستمرار لتجاوز هذا الحظر، أو استخدامه فقط للتصفح العادي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Multi-Link Operation' (MLO)?",
+    "output": "In 2026, MLO is the 'holy grail' of speed. Old Wi-Fi makes your phone pick one band (2.4, 5, or 6GHz). MLO lets your phone use **all of them at the same time**. It’s like merging three small pipes into one massive one. If your router and phone support it, lag effectively disappears.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني وضع المودم داخل خزانة الملابس ليكون مخفياً؟",
+    "output": "يمكنك ذلك إذا كنت تريد إنترنت 'مخنوقة'. الخشب، وبالأخص الملابس والمنسوجات، تمتص موجات الواي فاي بجدارة. إخفاء المودم داخل الخزانة هو أسرع طريقة لتحويل سرعة الألياف البصرية إلى سرعة سلحفاة. المودم يحب المساحات المفتوحة والارتفاع!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise un 'Wi-Fi Jammer' ?",
+    "output": "Si votre Wi-Fi se déconnecte brusquement de TOUS vos appareils alors que la box est allumée, et que même le Bluetooth rame, c'est suspect. En 2026, ces gadgets sont illégaux. Vérifiez avec une appli comme 'Wi-Fi Analyzer' : si vous voyez un bruit de fond énorme (interférences) sans nom de réseau, c'est peut-être un brouilleur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DNS over HTTPS' (DoH) and should I enable it?",
+    "output": "Absolutely. Normally, your ISP can see every website name you look up. DoH encrypts those requests inside a standard HTTPS 'tunnel'. It prevents nosy middle-men from tracking your browsing habits. In 2026, it’s a standard feature in Chrome and Firefox—keep it ON.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يسخن المودم كثيراً في الصيف بالجزائر؟",
+    "output": "لأن المودم يعالج آلاف البيانات في الثانية، ومع حرارة جو الجزائر التي تفوق 40 درجة، المراوح الداخلية الصغيرة (إن وجدت) لا تكفي. نصيحة: ارفعه عن السطح بمقدار سنتيمترين باستخدام أغطية قارورات ماء بلاستيكية لتركه يتنفس من الأسفل، وسينخفض تهنيجه فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon PC affiche 'Connecté, pas d'internet', mais mon téléphone marche. Pourquoi ?",
+    "output": "C'est souvent un conflit d'adresse IP ou un mauvais DNS sur le PC. Windows essaie de garder une ancienne configuration. Essayez la commande magique dans le CMD : `ipconfig /flushdns` puis `ipconfig /renew`. Ça force votre PC à demander une nouvelle 'place' propre sur le réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is a $500 router actually better than the free one from the ISP?",
+    "output": "For pure speed? Maybe not much. But for **stability**? Yes. A $500 router has a quad-core CPU and 1GB of RAM, meaning it won't crash when you have 50 smart bulbs, 3 TVs, and a gaming PC running at once. It's like comparing a bus to a bicycle; both move, but one carries a lot more weight.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Guest Network' ولماذا هي مهمة؟",
+    "output": "هي شبكة 'معزولة' للضيوف. تعطي جيرانك أو أصدقاءك باسوورد مختلفاً يمنحهم الإنترنت فقط، لكنه **يمنعهم** من الدخول لملفات حاسوبك، أو طابعتك، أو التحكم في أضواء منزلك الذكية. هي جدار حماية لخصوصيتك في 2026.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles plats (Flat Ethernet) sont-ils déconseillés ?",
+    "output": "Ils sont jolis et passent sous les tapis, mais ils n'ont pas de 'blindage' (Shielding). Les fils à l'intérieur ne sont pas torsadés correctement, ce qui les rend sensibles aux interférences électriques. Pour le gaming ou la fibre stable en 2026, préférez toujours les câbles ronds classiques **Cat6**.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What happens if I cut a fiber optic cable by mistake?",
+    "output": "Don't try to tape it back! Unlike copper, you can't just twist it together. It's glass. You'll need a technician with a 'Fusion Splicer' to melt the glass back together. It’s a precise job that costs money, so keep your fiber cables away from vacuum cleaners and pets.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تسريع 'ستريم' (Stream) المباريات على IPTV؟",
+    "output": "1. استخدم كابل إيثرنت (لا تعتمد على الواي فاي). 2. غير الـ DNS في جهاز الاستقبال إلى `8.8.8.8`. 3. إذا كان السيرفر يقطع، جرب تشغيل VPN على سيرفر أوروبي؛ أحياناً يكون 'المسار' الدولي لشركة الاتصالات مزدحماً والـ VPN يجد طريقاً أسرع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Latence' vs le 'Jitter' ?",
+    "output": "La latence est le retard (ex: 50ms). Le **Jitter** est la variation de ce retard. Si votre ping passe de 50ms à 200ms puis 60ms, c'est du jitter. Pour une vidéo ça passe, mais pour le gaming ou la voix sur IP, le jitter est bien plus destructeur qu'un ping un peu haut mais stable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use my own ONT (Modem) with Algeria Telecom?",
+    "output": "It’s tricky. Algeria Telecom 'locks' the connection to the MAC address and Serial Number of the device they gave you. You can't just plug in any ONT. However, you can plug your own powerful **Router** into their ONT and disable their Wi-Fi for a much better experience.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني لمبة 'ALM' الحمراء في مودم هواوي؟",
+    "output": "تعني **Alarm**. هناك مشكلة في الإشارة الضوئية. غالباً الكابل الأصفر منقطع أو منحنٍ بشكل حاد جداً (كأن يكون تحت باب). تفقد الكابل من المودم وصولاً للعلبة في الحائط. إذا كان سليماً، فالمشكلة خارجية في 'الفايبر' الذي يأتي من الشارع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le Wi-Fi 6 consomme plus de batterie sur mon téléphone ?",
+    "output": "Au contraire ! Grâce à la technologie **TWT** (Target Wake Time), le routeur et le téléphone s'accordent sur le moment exact de l'envoi des données. Le Wi-Fi de votre téléphone 'dort' donc plus souvent, ce qui économise de la batterie par rapport au vieux Wi-Fi 5.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is a 'Wireless Mesh' vs a 'Repeater'?",
+    "output": "A repeater is a 'copycat' that creates a second network (often slower). A **Mesh** is a single, intelligent system where all units talk to each other. In 2026, Mesh is the only way to cover a large house without your phone constantly disconnecting as you walk between rooms.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة الألياف البصرية في 'الليل'؟",
+    "output": "الألياف نفسها لا تضعف، لكن 'الارتباط الدولي' للجزائر (الذي يمر عبر الكابلات البحرية) يصبح مزدحماً. في الليل، يفتح الجميع نيتفليكس، يوتيوب، وألعاب الفيديو في نفس الوقت. هو 'زحام مروري' رقمي، والحل الوحيد هو أن تزيد الشركة سعة الكابلات الدولية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer les pubs directement depuis mon routeur ?",
+    "output": "Utilisez un DNS filtrant comme **AdGuard DNS** ou **NextDNS**. En changeant l'adresse DNS dans les réglages de votre box, les publicités seront bloquées sur tous les appareils de la maison (télés, téléphones, tablettes) sans rien installer de plus. Magique pour YouTube sur Smart TV !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it safe to use Public Wi-Fi in 2026 without a VPN?",
+    "output": "Short answer: No. Long answer: Even if sites use HTTPS, a hacker on the same Wi-Fi can see which domains you visit and potentially redirect you to fake login pages (Phishing). If you're at an airport or café in Algiers, **always** turn on your VPN before checking bank apps.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Bridge Mode' ومتى أحتاجه؟",
+    "output": "هو وضع 'الجسر'. يحول المودم الخاص بشركة الاتصالات إلى مجرد 'وسيط' يمرر الإشارة لراوتر خارجي قوي قمت بشرائه أنت. تحتاجه إذا كنت تريد التحكم الكامل في شبكتك، وفتح البورتات بسهولة، وتجنب مشاكل الـ Double NAT في الألعاب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box redémarre quand j'allume le climatiseur ?",
+    "output": "C'est une 'chute de tension'. Le climatiseur demande un énorme pic de courant au démarrage, ce qui fait baisser brièvement le voltage de votre prise. La box, très sensible, redémarre. La solution en 2026 : branchez votre box sur un petit **onduleur (UPS)** ou un régulateur de tension.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3' and why isn't my laptop connecting to it?",
+    "output": "WPA3 is the latest security standard (more secure than WPA2). If your laptop is from 2018 or earlier, its Wi-Fi card might not speak 'WPA3'. You should set your router to **WPA3/WPA2 Mixed Mode** so newer devices stay safe while old ones can still connect.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل تؤثر الرطوبة في المناطق الساحلية على سرعة الإنترنت؟",
+    "output": "في الـ ADSL (النحاس)، نعم وبقوة، لأنها تأكل الموصلات. في 'الفايبر' (الألياف البصرية)، لا تتأثر الإشارة بالرطوبة أبداً لأنها ضوء. لكن، الرطوبة العالية قد تؤثر على 'رأس الكابل' (Connector) إذا لم يكن مغلقاً بإحكام، مما يسبب ضياعاً بسيطاً في الإشارة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Port' dans un routeur (ex: Port 80, 443) ?",
+    "output": "Imaginez que votre adresse IP est l'adresse d'un immeuble. Les **Ports** sont les numéros d'appartements. Le port 80 est pour le Web, le 25 pour les mails, etc. Ouvrir un port, c'est comme déverrouiller une porte spécifique pour laisser entrer un invité (comme un joueur sur votre serveur Minecraft).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DFS Channels' in 5GHz Wi-Fi?",
+    "output": "DFS channels are 'extra' lanes in the 5GHz band that are also used by weather radars. If your router detects a radar, it must jump to another channel instantly. This is why your 5GHz Wi-Fi might disappear for a minute sometimes—it’s avoiding a 'collision' with a radar!",
+    "lang": "en"
+  }
+]

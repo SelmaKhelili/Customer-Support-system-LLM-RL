@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'Crowd-Sourced Logistics'?",
+    "output": "An app that pays a daily commuter to carry a small parcel in their car or backpack along their normal route. In 2026, it’s the logistics of 'Empty Space Utilization'—turning every citizen into a potential delivery agent.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تحمي 'أنظمة الرادار' الجديدة المشاة في شوارعنا؟",
+    "output": "السيارات الحديثة مزودة برادارات تكتشف حركة الأطفال خلف السيارات المتوقفة وتكبح الفرامل آلياً قبل رؤية السائق لهم. في 2026، هي 'لوجستية الأمان المطلق'؛ التكنولوجيا تعوض الخطأ البشري وتحمي الأرواح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Partage de Trajet' obligatoire pour les fonctionnaires ?",
+    "output": "Une règle en 2026 qui impose l'usage d'une application de covoiturage interne pour les trajets domicile-travail. C'est la logistique de 'l'Efficience Collective' : 4 personnes dans une voiture plutôt que 4 voitures.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart Marine Traffic' for the Port of Algiers?",
+    "output": "AI that schedules ship arrivals down to the minute to avoid ships idling in the bay and wasting fuel. In 2026, it’s the logistics of 'Just-in-Time Docking'—saving millions in fuel and reducing sea pollution.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'الدراجات الهوائية' مزودة بنظام GPS وطني؟",
+    "output": "لتتبع مسارات الدراجين وتحديد الأماكن التي تحتاج لإنشاء ممرات خاصة أو صيانة. في 2026، هي 'لوجستية التخطيط المبني على البيانات'؛ المدينة تتطور بناءً على احتياجات سكانها الحقيقية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le 'Camion à Hydrogène' est-il l'avenir du grand Sud ?",
+    "output": "Parce qu'il a une autonomie de 1000 km et ne rejette que de l'eau. En 2026, pour traverser le Sahara, la logistique de 'l'Hydrogène Vert' est plus efficace que les batteries électriques lourdes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Micromobility Hubs' in 2026 neighborhoods?",
+    "output": "Specific zones every 500 meters where you can find scooters, bikes, and electric unicycles. In 2026, it’s the logistics of 'The 15-Minute City'—everything you need is within a short, clean ride from home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو 'الشحن اللاسلكي' أثناء القيادة؟",
+    "output": "تكنولوجيا في بعض الطرق السريعة تسمح بشحن بطارية السيارة عبر الحث المغناطيسي وهي تمشي. في 2026، هي 'لوجستية الطاقة المستمرة'؛ لم تعد بحاجة للتوقف للشحن في الرحلات الطويلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Logistique d'Urgence' par Drone-Ambulance ?",
+    "output": "Un drone capable de transporter un défibrillateur ou du sang rare sur les lieux d'un accident en 3 minutes. En 2026, c'est la logistique de la 'Seconde d'Or' : gagner du temps quand chaque battement de cœur compte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Vehicle-to-Grid' (V2G) in 2026 Algiers?",
+    "output": "Your parked electric car sells energy back to the city grid during peak hours when the family doesn't need it. In 2026, the car is no longer just a transport tool; it’s a 'Mobile Power Plant' for the logistics of energy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'نظارات الواقع المعزز' في قيادة الحافلات الطويلة؟",
+    "output": "تظهر للسائق 'نقاط عمياء' وهمية كأن الحافلة شفافة، مما يسهل المناورة في المنعطفات الضيقة. في 2026، هي 'لوجستية الرؤية الكاملة'؛ التكنولوجيا تمنح السائق قدرات خارقة لضمان سلامة الركاب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Pneus' de 2026 n'ont-ils plus d'air ?",
+    "output": "Ils utilisent une structure alvéolaire en polymère qui ne crève jamais. En 2026, c'est la logistique de la 'Résilience Totale' : fini les pannes sur la route à cause d'un clou, la roue est increvable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'AI-Optimized School Bus Routing'?",
+    "output": "A system that changes the bus route every morning based on which students are actually going to school that day. In 2026, it’s the logistics of 'Dynamic Attendance'—shorter rides for kids and less fuel used.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي 'المطارات الصغيرة' (Vertiports) فوق أسطح ناطحات السحاب؟",
+    "output": "هي منصات مخصصة لهبوط ودرونز التاكسي والشحن في قلب المدن الكبرى. في 2026، هي 'لوجستية الوصول العمودي'؛ لم يعد المطار مكاناً بعيداً، بل أصبح في أعلى بناية في حيك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Passe Mobilité Unique' ?",
+    "output": "Un abonnement qui donne accès aux trains, bus, vélos en libre-service et même aux voitures partagées. En 2026, c'est la logistique de 'l'Intermodalité Sans Couture' : un seul paiement pour tous les voyages.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Drone Swarm' for agricultural logistics?",
+    "output": "A group of 20 drones working together to map and harvest a field in minutes. In 2026, it’s the logistics of 'Collaborative Robotics'—the AI ensures they never collide while maximizing work speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'القطارات' في الجزائر تعمل بصمت تام في 2026؟",
+    "output": "بفضل تقنية 'التعليق المغناطيسي' وتصميم العجلات المخمد للضجيج. في 2026، هي 'لوجستية الراحة السمعية'؛ يمكنك النوم أو العمل في القطار كأنك في غرفتك، حتى وهو يسير بسرعة 200 كم/ساعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la 'Logistique de Nuit' est-elle privilégiée à Oran ?",
+    "output": "Pour laisser les routes libres aux citoyens le jour. En 2026, les marchandises sont livrées entre 2h et 5h du matin par des camions électriques silencieux. La ville appartient aux gens le jour, au fret la nuit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Predictive Traffic Simulation' for urban planning?",
+    "output": "Using AI to predict how a new building will affect traffic before it’s even built. In 2026, it’s the logistics of 'Pre-emptive Architecture'—preventing congestion before it has a chance to exist.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يعمل نظام 'التعرف على اللوحات' في تسيير مواقف المستشفيات؟",
+    "output": "يفتح البوابة آلياً لسيارات الأطباء ويسجل وقت الدخول والخروج للزوار دون تذاكر. في 2026، هي 'لوجستية الانسيابية الطبية'؛ الأولوية للسرعة في المكان الذي يحتاج للسرعة أكثر من غيره.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Covoiturage Spontané' par IA ?",
+    "output": "Votre voiture vous propose de prendre un voisin qui va dans la même direction et qui attend au coin de la rue. En 2026, la logistique de 'l'Entraide Algorithmique' transforme chaque trajet privé en service public.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Haptic Feedback' for 2026 car seats?",
+    "output": "The seat vibrates on the left side if there’s a car in your left blind spot. In 2026, it’s the logistics of 'Sensory Alert'—keeping your eyes on the road while your body 'feels' the traffic around you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تعتبر 'الحافلات الذكية' في 2026 آمنة للنساء أكثر؟",
+    "output": "لأنها مزودة بكاميرات ذكية تكتشف التحرش أو المضايقات آلياً وتفتح خطاً مباشراً مع الأمن. في 2026، هي 'لوجستية الأمان الاجتماعي'؛ النقل العام أصبح فضاءً محترماً ومحمياً بقوة الكود.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les 'Smartphones' de 2026 sont-ils les clés universelles des voitures ?",
+    "output": "Le déverrouillage se fait par présence (UWB) sans sortir le téléphone de la poche. En 2026, c'est la logistique de 'l'Accès Sans Friction' : votre voiture vous reconnaît et prépare votre musique et votre siège.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cold-Chain Drone Delivery' in the Sahara?",
+    "output": "Drones with refrigerated compartments for delivering vaccines to remote desert oases. In 2026, it’s the logistics of 'Survival at Scale'—weather-resistant drones that ignore the 50°C heat to save lives.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تساهم 'البطاقة الذهبية' في تشجيع ركوب الدراجات؟",
+    "output": "عبر منح نقاط استرداد نقدي (Cashback) عند استخدام الدراجات التشاركية بدلاً من التاكسي. في 2026، هي 'لوجستية التحول السلوكي'؛ الدولة تكافئك مالياً لأنك اخترت وسيلة نقل صحية وبيئية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Logistique de Construction' par impression 3D mobile ?",
+    "output": "Des robots-imprimantes qui se déplacent pour construire un pont ou un abribus directement sur place. En 2026, on ne transporte plus les structures, on transporte juste la matière première. Logistique du local.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Air-Quality Linked Speed Limits'?",
+    "output": "The highway speed limit drops from 120 to 90 km/h automatically if sensors detect high smog. In 2026, it’s the logistics of 'Environmental Defense'—the road cares about the air you breathe.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أصبحت 'محطات الحافلات' في 2026 واحات رقمية؟",
+    "output": "توفر إنترنت مجاني، شحن هواتف، وشاشات تفاعلية تظهر مكان الحافلة بالثانية. في 2026، هي 'لوجستية الانتظار المريح'؛ لم يعد الانتظار وقتاً ضائعاً بل فرصة لإنجاز مهامك أو الاستراحة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi le 'Camion sans Cabine' est-il la norme sur l'autoroute Est-Ouest ?",
+    "output": "Parce qu'il est piloté à distance par un opérateur dans un bureau. En 2026, c'est la logistique du 'Fret à Distance' : plus de sécurité pour le chauffeur et plus d'espace pour les marchandises dans le camion.",
+    "lang": "fr"
+  }
+]

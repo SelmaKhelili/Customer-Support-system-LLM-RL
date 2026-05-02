@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I pay my bill using a foreign credit card (Visa/Mastercard)?",
+    "output": "Currently, our online payment portal only supports national cards (CIB/Edahabia). You may need to use a local payment service if you are abroad.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je demander une intervention technique le vendredi ?",
+    "output": "Le vendredi est un jour de repos, mais notre équipe de garde intervient uniquement pour les pannes majeures affectant tout un quartier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة رقمي (My Number) إذا نسيته؟",
+    "output": "اطلب الكود *101# وسيظهر رقم هاتفك كاملاً على الشاشة مجاناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I set up a Wi-Fi schedule so it turns off at midnight?",
+    "output": "Look for 'Wi-Fi Schedule' in your router's wireless settings. You can set the days and times when the Wi-Fi radio should be active.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon téléphone est 'simlocké' par un autre opérateur ?",
+    "output": "Insérez notre carte SIM. Si le téléphone demande un 'Code de déverrouillage réseau', cela signifie qu'il est bloqué sur son opérateur d'origine.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'الإنترنت الليلي' غير المحدود.",
+    "output": "هذا العرض متوفر في باقات معينة؛ اطلب *444# واختر 'باقة الليل' التي تمنحك إنترنت غير محدود من الساعة 1 صباحاً حتى 8 صباحاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'FaceID' to authorize payments in the app?",
+    "output": "Yes, if your phone supports it, you can enable biometric authorization for recharges and bill payments in the app's security settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je demander un duplicata de ma facture de l'année dernière ?",
+    "output": "Oui, les archives de facturation sont disponibles pendant 24 mois. Vous pouvez les télécharger gratuitement en format PDF depuis votre espace client.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل 'الجيل الرابع' في المناطق الريفية البعيدة؟",
+    "output": "التغطية في المناطق الريفية تعتمد على وجود أبراج قريبة. نحن نعمل على توسيع الشبكة، ولكن حالياً قد تتوفر خدمة الجيل الثاني فقط في بعض القرى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I clear the 'ARP table' on my router to fix connection drops?",
+    "output": "The easiest way is to reboot the router. If you have advanced access via SSH, you can use the 'arp -d' command to clear individual entries.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment activer le mode 'Haute Qualité' pour mes appels vidéo ?",
+    "output": "Assurez-vous d'être connecté en 4G ou Wi-Fi et activez l'option 'Appels HD' ou 'VoLTE' dans les paramètres de votre smartphone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "هل يمكنني إلغاء 'طلب خط هاتف جديد' بعد أسبوع من التقديم؟",
+    "output": "نعم، إذا لم يتم التركيب بعد، يمكنك الإلغاء واسترداد رسوم التأمين. توجه للوكالة التي قدمت فيها الطلب لإتمام الإجراءات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I block my stolen phone remotely using my account?",
+    "output": "You can suspend your SIM card remotely via the app, but to block the phone itself (IMEI), you must provide a police report to our branch.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Carrier Aggregation' et comment savoir si je l'utilise ?",
+    "output": "C'est une technologie qui combine plusieurs fréquences 4G pour plus de vitesse. Si vous voyez '4G+' ou 'LTE+' sur votre écran, c'est actif.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية استبدال 'الشريحة المكسورة' دون فقدان قائمة الأسماء.",
+    "output": "يمكننا استبدال الشريحة بسهولة، ولكن إذا كانت الأسماء مخزنة داخل الشريحة المكسورة، فللأسف لا يمكن استرجاعها. ننصح دائماً بحفظ الأسماء في 'حساب جوجل'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني طلب حذف جميع بياناتي الشخصية من سجلاتكم نهائياً؟",
+    "output": "وفقاً لقانون حماية البيانات، يمكنك تقديم طلب 'حق النسيان' عبر زيارة وكالتنا الرئيسية. سيتم حذف بياناتك غير المتعلقة بالالتزامات المالية والقانونية في غضون 30 يوماً من معالجة الطلب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I received a bill for $500 after a week in Dubai. I thought I had a roaming pack!",
+    "output": "We apologize for the shock. Please check if you received a 'Welcome SMS' confirming the activation. If the pack was not active, your phone likely used 'Pay-as-you-go' rates. We can review this and offer a one-time adjustment if it's your first roaming error.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que je peux brancher un disque dur externe sur mon décodeur TV pour enregistrer des émissions ?",
+    "output": "Oui, le port USB à l'arrière supporte les disques durs jusqu'à 2 To. Une fois branché, allez dans 'Gestion du Stockage' pour formater le disque et activer la fonction 'PVR' (Enregistrement Numérique).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تم احتساب رسوم 'تثبيت' رغم أنني قمت بتركيب المودم بنفسي؟",
+    "output": "رسوم التثبيت تشمل 'الربط التقني' في خزانة التوزيع الخارجية وتفعيل الخط في نظامنا، وليس فقط تركيب المودم داخل المنزل. هذه الرسوم إجبارية لجميع المشتركين الجدد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My Fiber speed is 100Mbps via cable but only 30Mbps via Wi-Fi. Why the big difference?",
+    "output": "Wi-Fi is subject to environmental interference and hardware limits of the 2.4GHz band. To get closer to 100Mbps wirelessly, ensure you are connected to the 5GHz band and that your device supports Wi-Fi 5 or 6.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM a été désactivée pour manque d'identification ?",
+    "output": "Si vous ne pouvez ni appeler ni recevoir de SMS et que l'icône réseau est absente, votre ligne est peut-être suspendue. Vous devez vous présenter en agence avec votre pièce d'identité pour régulariser votre dossier.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية استرجاع مبلغ مالي قمت بشحنه بالخطأ في رقم غير موجود.",
+    "output": "إذا كان الرقم غير موجود فعلياً، فستبقى العملية معلقة. يرجى تزويدنا برقم المعاملة (Transaction ID) وتاريخ الشحن، وسنقوم باسترجاع المبلغ إلى رصيدك أو بطاقتك خلال 48 ساعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I configure 'Static Routes' on my enterprise router for a site-to-site VPN?",
+    "output": "Access the 'Advanced Routing' menu. Add the destination network IP, subnet mask, and the Gateway IP of your VPN tunnel. This ensures traffic for the remote branch is correctly routed through the tunnel.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je changer mon forfait au milieu du mois ? Comment sera calculée ma facture ?",
+    "output": "Oui. Vous serez facturé au 'Prorata' : vous paierez l'ancien forfait pour les jours utilisés et le nouveau forfait pour les jours restants. Votre volume data sera également ajusté proportionnellement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'اسم مستخدم الواي فاي' و'اسم مستخدم الولوج للإنترنت'؟",
+    "output": "اسم مستخدم الواي فاي هو ما يظهر لهاتفك للاتصال باللاسلكي (SSID)، أما اسم مستخدم الولوج (PPPoE) فهو الكود السري الذي يربط المودم بالشبكة الرئيسية لتوفير الإنترنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Is there a way to prioritize my Work Laptop's traffic over the kids' gaming consoles?",
+    "output": "Yes, enable 'QoS' (Quality of Service) in your router. Add your laptop's MAC address to the 'High Priority' list. This ensures your video meetings remain stable even when others are gaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Mon voisin a coupé mon câble de fibre par accident lors de ses travaux. Qui doit payer ?",
+    "output": "Si les travaux ont eu lieu sur la voie publique, nous prenons en charge la réparation. S'ils ont eu lieu sur votre propriété privée, des frais de réparation de 5000 DA seront appliqués sur votre prochaine facture.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا يطلب مني تحديث 'إعدادات المشغل' (Carrier Settings) على هاتفي باستمرار؟",
+    "output": "هذه التحديثات تضمن توافق هاتفك مع أحدث ترددات الشبكة، وتحسن جودة المكالمات، وتفعل ميزات جديدة مثل VoLTE و 5G فور توفرها في منطقتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How can I check if my IP address is 'Blacklisted' by certain websites?",
+    "output": "You can visit sites like 'WhatIsMyIP' or 'Spamhaus'. If your IP is blacklisted, it's often because a device on your network is infected with malware. Try rebooting the modem to get a new IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment activer le 'Double Appel' sur un téléphone fixe analogique ?",
+    "output": "Décrochez et composez le *43#. Vous entendrez un bip de confirmation. Désormais, si quelqu'un vous appelle pendant que vous êtes en ligne, vous recevrez un signal sonore.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je utiliser un routeur 4G comme solution de secours (failover) pour ma fibre ?",
+    "output": "Oui, si votre routeur principal possède un port 'Dual-WAN', vous pouvez brancher le routeur 4G et configurer le basculement automatique en cas de coupure fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check for 'Packet Loss' on my home network?",
+    "output": "Open Command Prompt and type 'ping https://www.google.com/search?q=google.com -t'. If you see 'Request timed out' messages frequently, you are experiencing packet loss, likely due to a faulty cable or signal interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حظر المكالمات المزعجة من شركات التسويق؟",
+    "output": "يمكنك تفعيل ميزة 'إسكات المتصلين غير المعروفين' من إعدادات الهاتف، أو الإبلاغ عن الرقم كـ 'سبام' في تطبيقنا ليتم حظره برمجياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer le 'Multi-SSID' pour isoler mes objets connectés (IoT) ?",
+    "output": "Dans les paramètres Wi-Fi du routeur, créez un second SSID avec un mot de passe différent. Connectez vos appareils IoT dessus pour qu'ils n'aient pas accès à vos ordinateurs personnels.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Lease Time' in DHCP settings and should I increase it?",
+    "output": "Lease time is how long a device keeps its IP address. For home use, 24 hours is standard. Increase it if you have many static devices; decrease it if you have many guests coming and going.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أواجه مشكلة في تفعيل خدمة 'الواي فاي الرقمي' (VoWi-Fi) على جهازي.",
+    "output": "تأكد من تحديث نظام التشغيل إلى آخر إصدار وتفعيل الخيار من 'إعدادات المكالمات'. كما يجب أن تكون متصلاً بشبكة واي فاي مستقرة لتعمل الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi 5GHz a-t-il une portée beaucoup plus faible que le 2.4GHz ?",
+    "output": "Les ondes à haute fréquence (5GHz) s'atténuent plus rapidement lorsqu'elles traversent des obstacles physiques comme les murs et les meubles par rapport aux basses fréquences.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find the 'IMEI SV' and how is it different from a standard IMEI?",
+    "output": "The IMEI SV (Software Version) includes an extra two digits indicating the software version of the device. You can find it under 'About Phone' > 'Status'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد شراء باقة بيانات إضافية لمرة واحدة فقط.",
+    "output": "يمكنك تفعيل 'جوائز البيانات' أو 'البيانات لمرة واحدة' من التطبيق؛ هذه الباقة لا تتجدد تلقائياً وتنتهي بنهاية الشهر أو نفاذ الكمية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment désactiver la sélection automatique du réseau à l'étranger ?",
+    "output": "Allez dans 'Réseaux mobiles' > 'Opérateurs réseau' et décochez 'Sélection automatique'. Choisissez manuellement le partenaire roaming recommandé pour de meilleurs tarifs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Traffic Shaping' and why do ISPs use it?",
+    "output": "Traffic shaping is a bandwidth management technique used to delay certain types of data (like torrents) to ensure priority for time-sensitive traffic (like VoIP and gaming).",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني استرجاع المبالغ الزائدة المدفوعة في فاتورتي؟",
+    "output": "المبالغ الزائدة تظهر كـ 'رصيد دائن' في حسابك ويتم خصمها تلقائياً من فاتورة الشهر القادم. يمكنك أيضاً طلب تحويلها لحسابك البنكي عبر الفرع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher ma box fibre sur une prise murale Ethernet RJ45 ?",
+    "output": "Oui, si votre logement dispose d'un coffret de communication VDI, vous pouvez distribuer internet dans toutes les pièces en raccordant les ports de la box au tableau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I clear the ARP cache on my computer to fix a network conflict?",
+    "output": "Open the Command Prompt as Administrator and type 'arp -d *'. This clears the address resolution table and forces the system to re-discover devices on the local network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'النطاق العريض' المتماثل للأعمال؟",
+    "output": "هي خدمة توفر سرعة رفع (Upload) مطابقة لسرعة التحميل (Download)، وهي ضرورية للشركات التي تستخدم الحوسبة السحابية أو تعقد مؤتمرات فيديو مستمرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I need to set up an 'IP Reservation' for my wireless printer so it doesn't change its address. How do I do this?",
+    "output": "Log into your router's admin panel, find the 'DHCP Server' or 'Address Reservation' section, and map your printer's MAC address to a specific IP address within your subnet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خدمة 'الرقم الموحد' (9200) لمتجري الإلكتروني؟",
+    "output": "يمكنك طلب الخدمة عبر قسم مبيعات الشركات؛ تتطلب الخدمة وجود سجل تجاري وسيتم ربط الرقم بسنترال افتراضي يتيح لك استقبال عدة مكالمات في وقت واحد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon routeur supporte la technologie Beamforming ?",
+    "output": "Consultez les spécifications techniques de votre routeur Wi-Fi 5 (802.11ac) ou Wi-Fi 6 (802.11ax). Cette fonction permet de diriger le signal spécifiquement vers vos appareils actifs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'NAT Loopback' and why do I need it for my local server?",
+    "output": "NAT Loopback allows you to access your local server using your public IP address or domain name while you are still inside your own local network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد حجب استهلاك البيانات عن تطبيق يوتيوب فقط عند استخدام باقة الجوال.",
+    "output": "من إعدادات الأندرويد أو الآيفون، انتقل إلى 'البيانات الخلوية' وابحث عن يوتيوب في القائمة وقم بإيقاف المفتاح الخاص به لمنعه من العمل بدون واي فاي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box fibre fait-elle un bruit de sifflement ou de ventilateur ?",
+    "output": "Un sifflement peut indiquer un composant électronique défaillant ou une accumulation de poussière. Assurez-vous que la box est bien ventilée et non couverte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update the 'Service Center Number' (SMSC) on my iPhone?",
+    "output": "iPhones usually update this automatically. To check or change it, dial #50057672# to see the current number or contact support for the specific carrier code.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التحكم الأبوي' في راوتر الفايبر الجديد؟",
+    "output": "تسمح لك هذه الميزة بتحديد ساعات معينة لقطع الإنترنت عن أجهزة أطفالك، وحجب مواقع وتطبيقات محددة لضمان تصفح آمن لهم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer le 'Mode Pont' (Bridge Mode) sur ma box pour utiliser mon propre routeur ?",
+    "output": "Allez dans les réglages avancés de la box, section 'Mode de fonctionnement', et sélectionnez 'Pont'. Notez que cela désactivera le Wi-Fi et les fonctions routeur de la box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'DFS' channel in Wi-Fi 5GHz and should I use it?",
+    "output": "Dynamic Frequency Selection (DFS) channels are shared with radar systems. Using them can unlock more bandwidth, but your router will switch channels if it detects radar activity.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'رصيد الطوارئ' عندما ينتهي رصيدي فجأة؟",
+    "output": "يمكنك الحصول على رصيد مؤقت بطلب الكود *404#؛ سيتم إضافة الرصيد فوراً وخصم قيمته مع رسوم بسيطة عند قيامك بعملية الشحن القادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un répartiteur Wi-Fi (Extender) avec une box d'un autre opérateur ?",
+    "output": "Oui, les répéteurs Wi-Fi sont universels. Il suffit de les synchroniser via le bouton WPS ou l'application mobile dédiée pour étendre la portée de votre signal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check if my mobile phone has been 'Blacklisted' due to loss or theft?",
+    "output": "You can check the status using your 15-digit IMEI number on official GSMA databases or by contacting our security department with your device details.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية إعداد 'الرد التلقائي' للرسائل النصية أثناء القيادة.",
+    "output": "هذه الميزة موجودة في نظام تشغيل هاتفك؛ فعل وضع 'عدم الإزعاج أثناء القيادة' وسيقوم الهاتف بإرسال رد تلقائي يخبر المتصلين بأنك تقود حالياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment limiter la vitesse de téléchargement pour un appareil spécifique sur mon réseau ?",
+    "output": "Utilisez la fonction 'Bandwidth Control' ou 'Limiteur de débit' dans les paramètres QoS de votre routeur en saisissant l'adresse IP de l'appareil concerné.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I am not receiving confirmation messages from my bank.",
+    "output": "Short codes might be blocked on your profile. Log into your account settings and enable premium text messaging services.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لا أتلقى رسائل تأكيد من البنك الذي أتعامل معه.",
+    "output": "قد يتم حظر الرموز القصيرة في ملفك الشخصي. قم بتسجيل الدخول إلى إعدادات حسابك وقم بتمكين خدمات الرسائل النصية المميزة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je ne recois pas les messages de confirmation de ma banque.",
+    "output": "Les numeros courts sont peut etre bloques sur votre profil. Connectez vous aux reglages de votre compte et activez les services de messages premium.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Do I still need a micro filter for my telephone line?",
+    "output": "If you use an old copper line you need a filter to separate voice and data signals. Fiber connections do not require them.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل ما زلت بحاجة إلى مرشح صغير لخط الهاتف الخاص بي؟",
+    "output": "إذا كنت تستخدم خطا نحاسيا قديما فأنت بحاجة إلى مرشح لفصل إشارات الصوت والبيانات. اتصالات الألياف لا تتطلب ذلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Dois je encore utiliser un filtre ADSL pour ma prise telephonique?",
+    "output": "Si vous avez une vieille ligne en cuivre il faut un filtre pour separer la voix et les donnees. Les connexions fibre ne en ont pas besoin.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Should I connect to the two point four or five gigahertz band?",
+    "output": "Five gigahertz offers faster speeds but shorter range. Use it for devices in the same room as the router. Use the other band for distant rooms.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يجب أن أتصل بنطاق اثنين فاصل أربعة أو خمسة جيجاهرتز؟",
+    "output": "يوفر النطاق خمسة سرعات أسرع ولكن مدى أقصر. استخدمه للأجهزة الموجودة في نفس الغرفة مع جهاز التوجيه. استخدم النطاق الآخر للغرف البعيدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je dois me connecter a la bande deux virgule quatre ou cinq gigahertz?",
+    "output": "Le cinq gigahertz offre des vitesses superieures mais une portee courte. Utilisez le pour les machines proches. Utilisez autre bande pour les pieces eloignees.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My connection drops entirely when it rains heavily.",
+    "output": "Water is likely entering an exposed junction box on the street pole causing short circuits. We will send a technician to inspect the external wiring.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ينقطع اتصالي تماما عندما تمطر بشدة.",
+    "output": "من المحتمل أن المياه تدخل صندوق تقاطع مكشوف في الشارع مما يتسبب في حدوث ماس كهربائي. سنرسل فنيا لفحص الأسلاك الخارجية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma connexion coupe totalement quand il pleut beaucoup.",
+    "output": "De eau rentre probablement dans un boitier expose dans la rue provoquant des courts circuits. Nous enverrons un technicien inspecter le cablage exterieur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How long does fiber installation take?",
+    "output": "A typical installation takes two hours. Our technician will drill a small hole for the cable and mount the optical box on your wall.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كم يستغرق تركيب الألياف؟",
+    "output": "يستغرق التثبيت النموذجي ساعتين. سيقوم الفني لدينا بحفر ثقب صغير للكابل وتثبيت الصندوق البصري على الحائط الخاص بك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Combien de temps prend une installation fibre optique?",
+    "output": "Une installation classique dure deux heures. Notre technicien va percer un petit trou pour passer le cable et fixer le boitier sur votre mur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I open network ports for my web camera?",
+    "output": "Access the port forwarding menu in your router configuration. Enter the camera IP address and specify the required ports to allow external access.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أفتح منافذ الشبكة لكاميرا الويب الخاصة بي؟",
+    "output": "قم بالوصول إلى قائمة إعادة توجيه المنافذ في إعدادات الموجه. أدخل عنوان الكاميرا وحدد المنافذ المطلوبة للسماح بالوصول الخارجي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment ouvrir les ports de mon routeur pour ma camera web?",
+    "output": "Accedez au menu de redirection des ports dans la configuration. Entrez adresse IP de la camera et specifiez les ports requis pour autoriser un acces externe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My video calls keep dropping audio randomly.",
+    "output": "This packet loss happens when your connection is unstable. Try switching from wireless to a direct cable connection or restart your home modem.",
+    "lang": "en"
+  },
+  {
+    "instruction": "مكالمات الفيديو الخاصة بي تستمر في إسقاط الصوت عشوائيا.",
+    "output": "يحدث فقدان الحزم هذا عندما يكون اتصالك غير مستقر. حاول التبديل من اللاسلكي إلى اتصال كابل مباشر أو أعد تشغيل مودم منزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mes appels video perdent le son de facon aleatoire.",
+    "output": "Cette perte de paquets arrive quand votre connexion est instable. Essayez de passer du sans fil a un cable direct ou redemarrez votre modem.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I need a public IPv4 address instead of carrier grade NAT.",
+    "output": "We can assign a dynamic public IP address to your profile for free. Contact our support hotline to have this provisioned within twenty four hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أحتاج إلى عنوان شبكة عام بدلا من توجيه مزود الخدمة.",
+    "output": "يمكننا تعيين عنوان عام ديناميكي لملفك الشخصي مجانا. اتصل بالخط الساخن للدعم ليتم توفيره في غضون أربع وعشرين ساعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je ai besoin de une adresse IP publique au lieu du NAT.",
+    "output": "Nous pouvons assigner une adresse dynamique publique a votre profil gratuitement. Contactez notre ligne de assistance pour faire configurer cela sous vingt quatre heures.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I renew my IP address?",
+    "output": "Simply power off your modem and wait ten minutes before turning it back on. The server will assign you a new lease upon reconnection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أقوم بتجديد عنوان الشبكة الخاص بي؟",
+    "output": "ما عليك سوى إيقاف تشغيل المودم والانتظار لمدة عشر دقائق قبل إعادة تشغيله. سيعين لك الخادم تأجيرا جديدا عند إعادة الاتصال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment renouveler mon adresse IP actuelle?",
+    "output": "Eteignez simplement votre modem et patientez dix minutes avant de le rallumer. Le serveur vous donnera un nouveau bail lors de la reconnexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Websites take too long to start loading.",
+    "output": "Your provider DNS servers might be overloaded. You can change your router DNS settings to a reliable public server like Google or Cloudflare.",
+    "lang": "en"
+  },
+  {
+    "instruction": "تستغرق مواقع الويب وقتا طويلا لبدء التحميل.",
+    "output": "قد تكون خوادم الأسماء مثقلة. يمكنك تغيير إعدادات الموجه إلى خادم عام موثوق مثل جوجل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Les sites web mettent trop de temps a charger.",
+    "output": "Les serveurs DNS de votre fournisseur sont peut etre surcharges. Vous pouvez changer les parametres de votre routeur pour un serveur public fiable comme Google.",
+    "lang": "fr"
+  }
+]

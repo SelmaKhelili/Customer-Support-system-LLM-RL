@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is 'IGMP Snooping'?",
+    "output": "It’s a feature that prevents your network from being flooded by IPTV traffic. It ensures that the 'multicast' video stream only goes to your TV box and not to your laptop or smartphone, which would otherwise slow down their Wi-Fi connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني تغيير الباسوورد لـ 'WPA2-PSK' حصراً؟",
+    "output": "لأن الـ WPA القديم والـ WEP أصبحا سهلي الاختراق جداً (في ثوانٍ). الـ **WPA2-PSK (AES)** هو الحد الأدنى للأمان حالياً. إذا كان جهازك يدعم WPA3 فهو الأفضل، لكن WPA2 يبقى الخيار الأكثر توافقاً مع جميع الأجهزة من 2015 إلى 2026.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion fibre est instable avec mon VPN ?",
+    "output": "Le cryptage du VPN demande beaucoup de calculs. Si vous utilisez un VPN sur un vieux PC ou un routeur bas de gamme, le processeur sature et crée des micro-coupures. Essayez de changer de protocole pour **WireGuard**, c'est le plus rapide et le plus léger en 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi Roaming Threshold'?",
+    "output": "It's a setting that tells your phone when to 'give up' on a weak Wi-Fi signal and look for a stronger one. If it's too low, your phone will cling to a 1-bar signal from the living room while you're standing right next to the bedroom router. Adjusting this makes Mesh systems work much better.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا ضاعت منك كلمة سر 'الواي فاي'؟",
+    "output": "إذا كان لديك حاسوب متصل بالشبكة، يمكنك رؤيتها في 'خصائص الشبكة اللاسلكية'. إذا لم يكن لديك أي جهاز متصل، فالحل هو ربط الحاسوب بالمودم عبر كابل إيثرنت والدخول للإعدادات (192.168.1.1). آخر حل هو عمل 'Reset' كامل للمودم وإعادة برمجته.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le Wi-Fi 6 capte plus loin que le Wi-Fi 5 ?",
+    "output": "Pas vraiment. La portée dépend de la puissance d'émission (limitée par la loi). Cependant, le Wi-Fi 6 est bien plus efficace en 'bordure' de zone : là où le Wi-Fi 5 décroche, le Wi-Fi 6 arrive encore à maintenir une petite vitesse stable grâce à une meilleure gestion du signal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cloud Management' for routers?",
+    "output": "It allows you to manage your home network through a website or app from anywhere in the world. You can see who is online, block devices, or update settings while at work. It’s the standard for 2026 'Smart Home' routers like those from TP-Link, Asus, or Google.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر لمبة 'Phone' في مودم الألياف البصرية؟",
+    "output": "لمبة Phone تشتعل فقط إذا كنت مشتركاً في خدمة الهاتف الثابت عبر الألياف (VoIP). إذا كان هاتفك مربوطاً بالمنفذ الرمادي في المودم وتم تفعيل الخدمة من طرف اتصالات الجزائر، فستشتعل. إذا كنت تستخدم الإنترنت فقط، فمن الطبيعي أن تبقى منطفئة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment empêcher Windows de télécharger des mises à jour pendant que je joue ?",
+    "output": "Activez le 'Mode Jeu' dans Windows 11 et réglez votre connexion Wi-Fi comme 'Connexion limitée' (Metered Connection). Windows arrêtera alors de télécharger les gros fichiers en arrière-plan, préservant ainsi votre ping pour votre partie de Valorant ou CS2.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Half-Duplex' vs 'Full-Duplex'?",
+    "output": "Half-duplex is like a walkie-talkie: only one side can talk at a time (Old Wi-Fi/Hubs). Full-duplex is like a phone call: both sides talk simultaneously (Ethernet/Modern Switches). In 2026, always ensure your Ethernet is set to '1.0 Gbps Full Duplex' for maximum performance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني إخفاء شبكة الواي فاي (Hide SSID) لزيادة الأمان؟",
+    "output": "هي خطوة جيدة لإبعاد المتطفلين العاديين، لكنها لا تحمي من 'الهاكرز' المحترفين الذين يملكون أدوات لكشف الشبكات المخفية بسهولة. الأمان الحقيقي هو كلمة سر قوية (أرقام، رموز، حروف) وتعطيل خاصية الـ WPS.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon câble Ethernet se déconnecte quand je bouge mon PC ?",
+    "output": "Le petit ergot en plastique (le clip) de la fiche RJ45 est probablement cassé. Sans lui, le câble ne 'verrouille' plus dans le port. Au lieu de racheter tout le câble, vous pouvez acheter des petits protecteurs ou simplement remplacer la fiche avec une pince à sertir.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'UPnP' and why is it controversial?",
+    "output": "UPnP lets devices open ports automatically. It’s great for gaming but a security nightmare because a virus could also open a 'door' to your PC from the internet. In 2026, many experts suggest disabling UPnP and opening ports manually for better security.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة رقم 'الفي دي أس أل' (VDSL) الخاص بي؟",
+    "output": "رقم الـ VDSL هو نفسه رقم هاتفك الثابت مسبوقاً برمز الولاية (مثلاً 021 للجزائر العاصمة). ستحتاجه لتعبئة الرصيد أو تقديم شكوى. يمكنك العثور عليه في فاتورة اتصالات الجزائر أو عبر تطبيق 'My Idoom'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Is Starlink available in Algeria in 2026, and is it better than Fiber?",
+    "output": "As of early 2026, Starlink is still in a legal grey area in Algeria. Even if you could get it, 'Idoom Fiber' is technically superior for gaming and stability. Satellite is amazing for the Sahara or remote mountains, but for a city home, Fiber gives you lower ping (20ms vs 60ms+) and isn't affected by heavy clouds or rain.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر سرعة الإنترنت كاملة في هاتفي وضعيفة في 'الرسيفر'؟",
+    "output": "معظم أجهزة الرسيفر (حتى في 2026) تستخدم بطاقات واي فاي رخيصة جداً لا تدعم سوى تردد 2.4GHz وبمدى استقبال ضعيف. إذا كان الرسيفر بعيداً عن المودم، فالحل ليس في زيادة سرعة الإنترنت، بل في ربطه بـ 'كابل إيثرنت' أو وضع 'Repeater' بجانبه مباشرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Ping de la mort' ? Est-ce que ça existe encore ?",
+    "output": "Le 'Ping of Death' est une relique des années 90 où l'on envoyait un paquet trop gros pour faire planter un PC. En 2026, c'est totalement corrigé par tous les systèmes d'exploitation. Aujourd'hui, le vrai 'mort' du ping, c'est juste une saturation de votre ligne par un téléchargement non limité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Load Balancing' and do I need two internet providers?",
+    "output": "Load Balancing allows you to use two different internet lines (e.g., Fiber + 5G) at the same time. If one fails, the other takes over, or you can combine their speeds. It’s overkill for most, but if you’re a professional freelancer in Algiers, having a 5G backup for your Fiber is a lifesaver.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني إخفاء مودم الألياف داخل خزانة معدنية؟",
+    "output": "أسوأ فكرة ممكنة! الخزانة المعدنية تعمل كـ 'قفس فاراداي' (Faraday Cage)، وهي تمنع موجات الواي فاي من الخروج تماماً. ستحصل على إشارة ممتازة وأنت بجانب الخزانة، وصفر إشارة بمجرد ابتعادك مترين. استخدم رفاً خشبياً أو بلاستيكياً دائماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon débit chute quand j'utilise mon micro-ondes ?",
+    "output": "Le micro-ondes et le Wi-Fi 2.4 GHz partagent la même fréquence. Si le four est vieux ou mal blindé, il 'hurle' littéralement sur la fréquence de votre Wi-Fi. La solution : passez au **5 GHz**, qui est sur une 'autoroute' totalement différente et ne sera jamais perturbé par votre pop-corn.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the '80/20 Rule' in networking?",
+    "output": "It’s an old rule of thumb: 80% of traffic should be local (intranet) and 20% should go to the internet. However, in 2026, this is reversed! Almost 99% of our data (Netflix, TikTok, Cloud) goes to the internet. This is why your router's 'WAN' performance is now more important than its internal speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Bridge Mode' ومتى يجب أن أستخدمه؟",
+    "output": "وضع الجسر (Bridge) يحول مودم اتصالات الجزائر إلى 'جسر' فقط، حيث يقوم بتمرير الإشارة لراوتر احترافي آخر (مثل Asus أو TP-Link Archer) ليقوم هو بكل العمل. استخدمه إذا كنت تريد تحكماً كاملاً بالأمان، توزيع السرعة، وتغطية واي فاي أقوى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si quelqu'un 'sniffe' mes données sur un Wi-Fi public ?",
+    "output": "Sur un Wi-Fi non sécurisé, c'est invisible à l'œil nu. Un pirate peut voir les sites que vous visitez (si ils ne sont pas en HTTPS). Pour vous protéger en 2026, vérifiez toujours le petit cadenas dans le navigateur et utilisez un **VPN** dès que vous vous connectez au Wi-Fi d'un café ou d'un aéroport.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I power my Fiber ONT with a Power Bank during a blackout?",
+    "output": "Yes! Most ONTs use 12V. You need a 'USB to 12V DC' step-up cable. Connect it to a high-quality Power Bank, and you'll have internet for hours even when the lights are out. It’s the ultimate 2026 survival kit for remote workers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب أن أضع المودم قرب النافذة تحت أشعة الشمس؟",
+    "output": "الحرارة هي العدو الأول للألياف البصرية. أشعة الشمس المباشرة ترفع حرارة المعالج الداخلي وتؤدي لتلف 'الليزر' في وحدة الاستقبال (SFP). هذا يسبب انخفاضاً تدريجياً في السرعة حتى يحترق الجهاز تماماً. ابحث عن زاوية باردة ومظلمة في منتصف المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre un canal 20MHz et 80MHz ?",
+    "output": "Le canal 20MHz est étroit mais va loin (idéal pour traverser les murs). Le 80MHz (ou 160MHz en Wi-Fi 6) est très large et permet des vitesses énormes, mais il est très sensible aux obstacles. En 2026, utilisez le 80MHz pour le salon et le 20MHz pour les pièces éloignées.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and why does it make me lose in Warzone?",
+    "output": "Bufferbloat happens when your router tries to buffer too much data, causing a huge ping spike exactly when you need a fast reaction. It’s like a traffic jam at a toll booth. To fix it, enable **QoS** or **SQM** in your router to prioritize gaming packets over background updates.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة إذا كان كابل الإيثرنت 'أصلي' أم 'مقلد'؟",
+    "output": "الكابل الأصلي (Pure Copper) يكون مرناً وثقيلاً، وعند تقشيره تجد الأسلاك نحاسية لامعة. الكابل المقلد (CCA) يكون مصنوعاً من الألومنيوم المطلي بالنحاس؛ هو أرخص لكنه ينكسر بسهولة ويسبب ضياعاً كبيراً في السرعة على المسافات الطويلة. دائماً ابحث عن علامة 'Full Copper'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que laisser le Wi-Fi allumé toute la nuit est mauvais pour la santé ?",
+    "output": "Scientifiquement, en 2026, il n'y a aucune preuve que les ondes non-ionisantes du Wi-Fi soient nocives à ces niveaux de puissance. C'est beaucoup moins puissant que le signal de votre téléphone mobile. Si cela vous inquiète, vous pouvez utiliser le 'WiFi Scheduler' pour l'éteindre automatiquement de minuit à 6h.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DHCP Lease Time' and should I change it?",
+    "output": "It’s how long a device 'keeps' its IP address before asking the router for a renewal. In a home, the default (24 hours) is perfect. In a busy cafe, you should lower it to 1 hour so the router doesn't 'run out' of addresses for new customers.",
+    "lang": "en"
+  }
+]

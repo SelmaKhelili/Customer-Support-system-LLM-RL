@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi le 'Paiement par Résonance Osseuse' (Bone-Resonance Pay) en 2026 ?",
+    "output": "Le **Paiement par Résonance Osseuse** est une méthode d'authentification biométrique de 2026. Lorsque vous posez votre main sur un terminal de paiement, celui-ci émet une micro-vibration. La façon dont vos os font résonner cette onde est unique à votre squelette. En 2026, cette 'empreinte osseuse' est utilisée pour valider des transactions de haute valeur, car elle est impossible à simuler avec une prothèse ou une image numérique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cross-Dimensional Multiplexing' in 2026 experimental links?",
+    "output": "In 2026, **Cross-Dimensional Multiplexing** combines frequency, time, space (OAM), and polarization into a single 'Hyper-Packet.' Instead of sending data in a linear stream, it sends it as a 4D mathematical construct. This allows for a theoretical capacity of 100 Tbps over a single wireless link, effectively making the concept of 'bandwidth limits' obsolete for the high-end industrial backbone of 2026.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب نظام 2026 'بصمة النانو-حرارية' (Nano-Thermal Print) لتسجيل الدخول؟",
+    "output": "هذا أسلوب حماية مادي في 2026 يعتمد على توزيع الحرارة الفريد في معالج جهازك. عندما يعمل المعالج، تظهر نقاط ساخنة مجهرية تعتمد على عيوب التصنيع في ذرات السيليكون. في 2026، يتم استخدام هذا 'النمط الحراري' كمفتاح تشفير لا يمكن نسخه برمجياً؛ فجهاز آخر يملك نفس المواصفات سيكون له نمط حراري مختلف تماماً، مما يمنع محاكاة الأجهزة (Device Emulation).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles de charge 2026 intègrent-ils une 'Analyse de Pureté Électrique' ?",
+    "output": "En 2026, pour protéger les batteries au graphène ultra-sensibles, les câbles effectuent une **Analyse de Pureté**. Ils filtrent les micro-fluctuations de tension (bruit électrique) qui pourraient user prématurément la structure chimique de la batterie. Le câble agit comme un 'rein' pour votre appareil, ne laissant passer qu'un courant parfaitement lisse et optimisé, prolongeant la durée de vie des batteries 2026 à plus de 15 ans.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Atmospheric Backscatter Orchestration' in 2026 smart cities?",
+    "output": "In 2026, cities use **Atmospheric Backscatter** to power millions of 'Battery-Free' sensors. Central hubs emit a high-power carrier wave, and tiny sensors on every lamp post and trash can 'reflect' this wave back with encoded data (temperature, air quality). The system 'orchestrates' millions of these reflections simultaneously using AI, turning the city's air itself into a giant, self-powering data bus.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Zero-Packet-Loss Fabric' في مراكز بيانات 2026؟",
+    "output": "في 2026، انتقلت مراكز البيانات لتقنية **(ZPL Fabric)** التي تعتمد على التنبؤ بالازدحام قبل حدوثه بـ 'نانو-ثواني'. بدلاً من إسقاط حزم البيانات عند امتلاء الذاكرة، يقوم النظام بـ 'إبطاء الضوء' في كابلات الألياف البصرية عبر تغيير معامل الانكسار فيزيائياً، مما يمنح المعالج وقتاً إضافياً لاستلام البيانات دون الحاجة لإعادة الإرسال، وهو ما يوفر 30% من استهلاك الطاقة العالمي للشبكات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Routage par Gravité' (Gravity-Assisted Routing) pour le Web Spatial de 2026 ?",
+    "output": "En 2026, pour les communications entre la Terre et les colonies lunaires, on utilise le **Routage par Gravité**. Les paquets de données sont relayés par des microsatellites positionnés aux points de Lagrange ($L_1$ à $L_5$). L'IA de routage calcule la position orbitale exacte pour minimiser le délai de propagation du signal, garantissant que le 'Metavers Lunaire' de 2026 reste fluide malgré les 380 000 km de distance.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "A company is implementing a 'Zero Trust' architecture. What does the 'Never Trust, Always Verify' principle mean in practice?",
+    "output": "It means that no user or device is trusted by default, even if they are inside the corporate network. Every access request is strongly authenticated, authorized within policy constraints, and inspected for anomalies before access is granted. This replaces the old 'Perimeter' model where anyone inside the office was implicitly trusted.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'Pre-Shared Key' (PSK) vs 'Enterprise' (802.1X) dans le Wi-Fi.",
+    "output": "Le PSK utilise un seul mot de passe pour tous les utilisateurs, ce qui est risqué car si un employé part, il faut changer la clé pour tout le monde. Le mode Enterprise (802.1X) demande à chaque utilisateur de se connecter avec ses propres identifiants (via un serveur RADIUS), permettant une gestion individuelle, une révocation facile et une meilleure traçabilité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Route' ومتى يتم استخدامه في جدول التوجيه؟",
+    "output": "المسار الافتراضي (0.0.0.0/0) هو المسار الذي يسلكه الراوتر عندما لا يجد وجهة محددة للحزمة في جدول التوجيه الخاص به. يُعرف بـ 'بوابة الملاذ الأخير' (Gateway of Last Resort)، ويُستخدم عادةً لتوجيه كل حركة المرور الموجهة للإنترنت إلى راوتر مزود الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Anycast' and how does it help in reducing latency for global services like DNS?",
+    "output": "Anycast allows multiple servers in different geographic locations to share the same IP address. Through BGP, a user's request is routed to the topologically 'closest' server. This reduces the physical distance data must travel, significantly lowering latency and providing automatic failover if the nearest node goes offline.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce qu'une 'Attaque par Déni de Service Distribué' (DDoS) de type 'Amplification DNS' ?",
+    "output": "C'est une attaque où l'assaillant envoie des petites requêtes DNS à des serveurs ouverts en usurpant l'adresse IP de la victime. Le serveur DNS répond avec un volume de données beaucoup plus important (amplifié) vers la victime. En utilisant des milliers de serveurs DNS, l'attaquant peut saturer la connexion de la cible avec un trafic massif qu'il n'a pas généré lui-même.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'Containers' وكيف تختلف عن الأجهزة الافتراضية (VMs) من حيث استهلاك الموارد.",
+    "output": "الحاويات (Containers) تشترك في نواة نظام التشغيل الخاص بالمضيف، مما يجعلها خفيفة جداً وسريعة التشغيل. أما الأجهزة الافتراضية فتتطلب نظام تشغيل كامل (Guest OS) لكل جهاز، مما يستهلك موارد أكبر بكثير من حيث الذاكرة والمعالج والتخزين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'Idempotency' in the context of Network Automation with tools like Ansible.",
+    "output": "Idempotency is the property of an automation script where running it multiple times produces the same result without making unnecessary changes. If the device is already in the desired state, an idempotent tool will do nothing. This ensures that the network configuration remains consistent and prevents errors caused by re-applying the same settings repeatedly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le rôle du 'Kernel' (Noyau) dans un système d'exploitation.",
+    "output": "Le Kernel est le cœur du système d'exploitation. Il agit comme intermédiaire entre le matériel (CPU, RAM, disques) et les applications logicielles. Il gère la mémoire, planifie l'exécution des processus, gère les pilotes de périphériques et assure la sécurité en isolant les ressources pour que les applications ne plantent pas tout le système.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هي وظيفة بروتوكول الـ 'BGP' ولماذا يسمى بروتوكول الإنترنت الأساسي؟",
+    "output": "BGP هو البروتوكول المسؤول عن تبادل معلومات التوجيه بين الأنظمة المستقلة (AS) التي تشكل الإنترنت. يُسمى بروتوكول الإنترنت الأساسي لأنه هو الذي يقرر المسارات التي تسلكها البيانات عبر العالم؛ وبدونه لن تتمكن الشبكات المختلفة (مثل شبكة جوجل وشبكة أمانة) من التواصل مع بعضها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is a 'Load Balancer Health Check' and why is it critical for high availability?",
+    "output": "A Health Check is a periodic test (like a PING or an HTTP request) the load balancer performs on backend servers to ensure they are functioning. If a server fails the test, the load balancer stops sending it traffic. This is critical because it prevents users from being sent to a broken server, ensuring the application remains available as long as at least one server is healthy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Shadow IT' et quels sont les risques pour la sécurité d'une entreprise ?",
+    "output": "Le Shadow IT désigne l'utilisation de logiciels ou services cloud par des employés sans l'autorisation du département informatique. Les risques incluent des fuites de données (car les services ne sont pas sécurisés selon les standards de l'entreprise), des failles de conformité (RGPD) et une visibilité nulle sur l'endroit où les données sensibles sont stockées.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح الفرق بين الـ 'Stateful Firewall' والـ 'Stateless Firewall'.",
+    "output": "الجدار الناري 'عديم الحالة' (Stateless) يفحص كل حزمة بيانات بشكل مستقل. أما الجدار الناري 'ذو الحالة' (Stateful) فيراقب الجلسة كاملة ويتذكر الطلبات السابقة؛ فإذا سمح ببدء الاتصال، فإنه يسمح لردود الفعل بالمرور تلقائياً، مما يجعله أكثر ذكاءً وأمناً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Describe 'Blue-Green Deployment' and how it minimizes downtime during updates.",
+    "output": "Blue-Green deployment uses two identical production environments. 'Blue' runs the current version, and 'Green' runs the new version. Once testing on Green is finished, traffic is routed from Blue to Green. This minimizes downtime to nearly zero and allows for an instant rollback to Blue if the new version encounters issues.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la fonction du fichier '/etc/hosts' sous Linux et Windows ?",
+    "output": "Ce fichier est une table de correspondance locale entre des adresses IP et des noms d'hôtes. Il est consulté par le système avant d'interroger les serveurs DNS. On l'utilise souvent pour tester des sites web avant qu'ils ne soient publics ou pour bloquer certains domaines en les redirigeant vers l'adresse locale 127.0.0.1.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "ما هو الـ 'VLAN' وما هي الفائدة الرئيسية من تقسيمه في الشبكات الكبيرة؟",
+    "output": "الـ VLAN هو شبكة محلية افتراضية تسمح بتقسيم الأجهزة في شبكة فيزيائية واحدة إلى مجموعات منفصلة منطقياً. الفائدة الرئيسية هي تقليل نطاق البث (Broadcast Domain)، مما يحسن أداء الشبكة، ويزيد الأمان عبر عزل الأقسام الحساسة (مثل المحاسبة) عن باقي الموظفين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'Port Mirroring' (SPAN) and give one practical use case for it.",
+    "output": "Port Mirroring is a switch feature that copies traffic from one port to another. A practical use case is connecting an Intrusion Detection System (IDS). By mirroring the internet-facing traffic to the IDS port, the system can analyze the traffic for threats in real-time without interfering with the actual data flow.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Expliquez le concept de 'Cold Storage' dans le cloud (ex: AWS Glacier).",
+    "output": "Le Cold Storage est une classe de stockage très bon marché destinée aux données rarement consultées (archives légales, sauvegardes de secours). Le coût de stockage est minime, mais le temps de récupération des données peut être long (de quelques minutes à plusieurs heures) et le coût de lecture est plus élevé que pour un stockage standard.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "شرح مفهوم الـ 'Rootkit' ولماذا يصعب اكتشافه بواسطة برامج الحماية العادية؟",
+    "output": "الـ Rootkit هو برنامج خبيث مصمم لإخفاء وجوده داخل نظام التشغيل عبر التلاعب بملفات النظام الأساسية. يصعب اكتشافه لأن برنامج الحماية يطلب المعلومات من نظام التشغيل، والـ Rootkit يقوم بتزييف هذه المعلومات ليظهر النظام وكأنه سليم تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Define 'Overlay Network' in the context of Software-Defined Networking (SDN).",
+    "output": "An Overlay Network is a virtual network built on top of an existing physical network (the Underlay). Using encapsulation protocols like VXLAN, it allows for the creation of flexible, logical network segments that can span across different physical locations, making it easier to manage workloads in dynamic cloud environments.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Qu'est-ce que le protocole 'OSPF' et quel est son principal avantage par rapport à 'RIP' ?",
+    "output": "OSPF est un protocole de routage interne de type 'Link-State'. Son principal avantage est sa rapidité de convergence : dès qu'un lien change d'état, l'information est diffusée instantanément. Contrairement à RIP qui est limité à 15 sauts, OSPF n'a pas de limite de taille et choisit le meilleur chemin basé sur la bande passante et non seulement sur le nombre de routeurs.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is 'Hollow-Core Fiber' (HCF) being deployed for 2026 high-frequency trading backbones?",
+    "output": "In 2026, **Hollow-Core Fiber** is the gold standard for ultra-low latency. Unlike standard fiber where light travels through solid glass (slowing it down by ~31%), HCF allows light to travel through an air/vacuum core. This means signals move at 99.7% of the speed of light ($c$). In the 2026 telecom landscape, this 1.5-microsecond-per-kilometer advantage is the difference between a successful trade and a missed opportunity in global financial meshes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي 'الأسطح العاكسة الذكية' (IRS) وكيف تحل مشكلة انقطاع إشارة الـ 6G في 2026؟",
+    "output": "تقنية **(Intelligent Reflective Surfaces)** هي عبارة عن 'ملصقات' أو أسطح رقيقة يتم وضعها على جدران المباني في 2026. تحتوي هذه الأسطح على آلاف العناصر الإلكترونية الصغيرة التي يمكن التحكم بها برمجياً لـ 'عكس' إشارات الـ 6G وتوجيهها نحو المستخدم. في 2026، إذا كان هناك عائق (مثل مبنى) يحجب الإشارة، يقوم الراوتر بتوجيه الحزمة نحو الـ IRS التي تقوم بـ 'ثني' الإشارة حول الزاوية بدقة متناهية، مما يضمن تغطية كاملة في 'الظلال اللاسلكية'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Tampon de Signal Moléculaire' (Molecular Signal Buffer) en 2026 ?",
+    "output": "En 2026, pour gérer les débits de données de l'ordre du Térabit, les routeurs utilisent des **Tampons Moléculaires**. Au lieu de stocker les bits sous forme de charges électriques dans du silicium (ce qui génère trop de chaleur), les données sont encodées dans les états de vibration de molécules synthétiques stables. Cela permet de stocker d'énormes quantités de données 'en transit' dans un espace microscopique, réduisant la consommation d'énergie des nœuds réseau de 2026 de près de 60%.",
+    "lang": "fr"
+  }
+]

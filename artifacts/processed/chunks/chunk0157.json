@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I broke my phone screen. How do I file an insurance claim?",
+    "output": "I'm sorry about your screen! 1. Go to our partner site, Asurion.com/claims. 2. Enter your phone number. 3. Select 'Cracked Screen' and pay the deductible to schedule a repair or replacement.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My car broke down and I have the Roadside Assistance add-on. What do I do?",
+    "output": "Stay safe! 1. Open your phone dialer. 2. Dial #ROAD (#7623) and press call. 3. Provide the dispatcher with your location and they will send a tow truck or locksmith covered by your plan.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I activate the cloud gaming pass included in my 5G plan?",
+    "output": "To claim your gaming pass: 1. Log into your carrier account online. 2. Go to 'Gaming Perks'. 3. Click 'Redeem Code'. You will receive a code to enter into the Xbox or GeForce Now app.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I use the family location tracking feature?",
+    "output": "To set up Family Locator: 1. Download our Family Safety app on all family phones. 2. Log in as the primary account holder. 3. Send invites to your family members. Once they accept, their locations will appear on your map.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I install the anti-virus software included with my home internet?",
+    "output": "To protect your PC: 1. Log into your home internet portal from your computer. 2. Go to 'Security Extras'. 3. Click 'Download Anti-Virus'. 4. Run the installer and use your carrier login to activate the license.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I cancel the Digital Security bundle?",
+    "output": "To remove the security bundle: 1. Log into your account online. 2. Navigate to 'Add-ons & Services'. 3. Uncheck the 'Digital Security Bundle' and click Save. Your access will end at the end of the billing cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إعداد شبكة واي فاي للضيوف؟",
+    "output": "إعدادها سهل ومفيد للأمان. 1. ادخل لإعدادات الراوتر عبر 192.168.1.1. 2. اذهب إلى 'الشبكة اللاسلكية' ثم 'شبكة الضيوف'. 3. قم بتفعيلها، وضع كلمة مرور جديدة، ثم احفظ التغييرات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أغير كلمة مرور الواي فاي الخاصة بي بسرعة؟",
+    "output": "لحماية شبكتك: 1. افتح تطبيق مزود الخدمة. 2. اذهب إلى 'إدارة الشبكة'. 3. اختر اسم شبكتك، واضغط 'تعديل كلمة المرور'. 4. اكتب الرمز الجديد واضغط حفظ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد إخفاء اسم شبكة الواي فاي (SSID).",
+    "output": "لإخفاء الشبكة: 1. سجل الدخول لصفحة الراوتر. 2. انتقل إلى إعدادات WLAN. 3. قم بإلغاء تحديد خيار 'Broadcast SSID' أو 'بث اسم الشبكة'. 4. اضغط تطبيق للحفظ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو زر WPS في الراوتر؟ وكيف أستخدمه؟",
+    "output": "الزر يتيح الاتصال بدون كلمة مرور. 1. اضغط على زر WPS في الراوتر لثانيتين. 2. خلال دقيقتين، اختر الشبكة من هاتفك أو طابعتك، وسيتم الاتصال تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أقوم بتحديث نظام تشغيل الراوتر (Firmware)؟",
+    "output": "التحديث يحسن الأداء. 1. ادخل لإعدادات الراوتر من المتصفح. 2. اذهب إلى 'إدارة النظام' أو 'أدوات النظام'. 3. اضغط على 'تحديث البرنامج' ثم 'التحقق من وجود تحديثات'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أحدد وقت نوم لأجهزة الأطفال لقطع الإنترنت؟",
+    "output": "يمكنك التحكم عبر الرقابة الأبوية. 1. افتح تطبيق الإنترنت المنزلي. 2. اذهب لـ 'الملفات الشخصية'. 3. أنشئ ملفاً لجهاز طفلك. 4. حدد 'وقت النوم' ليتم فصل الإنترنت تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أجبر اللابتوب على الاتصال بشبكة 5GHz السريعة؟",
+    "output": "للحصول على أقصى سرعة: 1. ادخل لإعدادات الراوتر. 2. أوقف خيار 'Smart Connect'. 3. قم بتغيير اسم شبكة 5GHz (أضف -5G للاسم). 4. اتصل بالاسم الجديد من اللابتوب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الإنترنت بطيء جداً، كيف أعيد تشغيل الراوتر بشكل صحيح؟",
+    "output": "إعادة التشغيل تحل معظم المشاكل. 1. افصل كابل الكهرباء من خلف الراوتر. 2. انتظر 30 ثانية كاملة. 3. أعد توصيل الكابل وانتظر دقيقتين حتى تضيء اللمبات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أعرف من متصل بشبكة الواي فاي الخاصة بي؟",
+    "output": "لمعرفة المتصلين: 1. افتح تطبيق إدارة الراوتر. 2. اذهب إلى 'الأجهزة المتصلة' (Connected Devices). ستظهر لك قائمة بكل الأجهزة، ويمكنك حظر أي جهاز غريب من هناك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أفتح بورت (Port) في الراوتر لأجل البلايستيشن؟",
+    "output": "لفتح منفذ: 1. ادخل لصفحة الراوتر (192.168.1.1). 2. اذهب لـ Advanced > Port Forwarding. 3. أضف قاعدة جديدة وضع الـ IP الخاص بالبلايستيشن وأرقام المنافذ المطلوبة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أفعل الدفع التلقائي للفاتورة (AutoPay)؟",
+    "output": "لتفعيل الدفع التلقائي: 1. سجل الدخول لحسابك عبر التطبيق. 2. اذهب إلى 'الفواتير' واختر 'الدفع التلقائي'. 3. أضف بطاقتك البنكية ووافق على الشروط. سيتم الخصم تلقائياً كل شهر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "أريد الفاتورة الإلكترونية بدلاً من الورقية.",
+    "output": "لإيقاف الفواتير الورقية: 1. افتح التطبيق واذهب إلى 'الإعدادات'. 2. اختر 'تفضيلات الفاتورة'. 3. قم بتفعيل خيار 'الفاتورة الإلكترونية' (Paperless Billing) وتأكد من صحة بريدك الإلكتروني.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "يوجد مبلغ إضافي في الفاتورة لا أعرفه، كيف أعترض عليه؟",
+    "output": "لتقديم اعتراض مالي: 1. افتح التطبيق واذهب لقسم 'الفواتير'. 2. اضغط على الفاتورة والمبلغ المعني. 3. اختر 'اعتراض على الرسوم'. سيقوم النظام بمراجعته وإفادتك فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أحمل نسخة PDF من الفاتورة لتقديمها لجهة العمل؟",
+    "output": "للحصول على الفاتورة: 1. سجل الدخول لموقعنا من الكمبيوتر. 2. اذهب إلى 'سجل الفواتير'. 3. بجانب شهر الفاتورة المطلوب، اضغط على أيقونة التحميل (PDF).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يمكنني تغيير تاريخ صدور الفاتورة إلى يوم 25؟",
+    "output": "يمكن تعديل دورة الفوترة: 1. اذهب لـ 'إعدادات الحساب' في التطبيق. 2. اختر 'تغيير تاريخ الاستحقاق'. 3. حدد يوم 25. ملاحظة: الفاتورة القادمة ستكون نسبية لتغطية فارق الأيام.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer un réseau Wi-Fi invité ?",
+    "output": "C'est excellent pour la sécurité. 1. Connectez-vous au routeur (192.168.1.1). 2. Allez dans 'Sans fil' > 'Réseau invité'. 3. Activez-le, définissez un mot de passe et sauvegardez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Je dois changer mon mot de passe Wi-Fi immédiatement.",
+    "output": "Sécurisons votre réseau. 1. Ouvrez notre application. 2. Allez dans 'Mon réseau'. 3. Sélectionnez votre Wi-Fi. 4. Appuyez sur 'Modifier le mot de passe', saisissez le nouveau et enregistrez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment masquer le nom de mon Wi-Fi (SSID) ?",
+    "output": "Pour masquer votre réseau : 1. Accédez à la page d'administration du routeur. 2. Allez dans les paramètres WLAN. 3. Décochez la case 'Diffuser le SSID' et appliquez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "À quoi sert le bouton WPS sur mon routeur ?",
+    "output": "Le WPS permet de se connecter sans mot de passe. 1. Appuyez sur le bouton WPS pendant 2 secondes. 2. Dans les deux minutes, sélectionnez le réseau sur votre appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment mettre à jour le firmware de mon routeur ?",
+    "output": "Pour une performance optimale : 1. Connectez-vous au routeur. 2. Allez dans 'Outils système' ou 'Administration'. 3. Cliquez sur 'Mise à jour du firmware' puis 'Rechercher des mises à jour'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Puis-je définir des limites d'heure de coucher pour le Wi-Fi de mes enfants ?",
+    "output": "Oui, le contrôle parental est intégré. 1. Ouvrez l'application réseau. 2. Allez dans 'Profils familiaux'. 3. Créez un profil. 4. Réglez l'heure du coucher pour couper l'accès automatiquement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment forcer mon ordinateur à utiliser la bande 5GHz ?",
+    "output": "Pour privilégier la vitesse : 1. Connectez-vous au routeur. 2. Désactivez 'Smart Connect'. 3. Renommez le réseau 5GHz (ajoutez '-5G'). 4. Connectez l'ordinateur à ce nouveau nom.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Mon internet est très lent. Comment redémarrer le routeur ?",
+    "output": "Un redémarrage résout la plupart des problèmes. 1. Débranchez le câble d'alimentation. 2. Attendez 30 secondes. 3. Rebranchez et attendez 2 minutes que les voyants se stabilisent.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Comment voir qui est connecté à mon Wi-Fi ?",
+    "output": "Je comprends votre besoin de sécurité. 1. Ouvrez l'application. 2. Appuyez sur 'Appareils connectés'. Vous verrez la liste et pourrez bloquer tout appareil inconnu.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "الإنترنت يعمل لدي بشكل ممتاز في الصباح، لكنه يصبح بطيئاً جداً ومزعجاً كل يوم بعد الساعة 8 مساءً. ما السبب؟",
+    "output": "هذه ظاهرة تقنية تُعرف باسم 'وقت الذروة' (Prime Time Congestion). في المساء، يعود الجميع من العمل والمدارس إلى منازلهم، ويبدأون في بث مسلسلات 4K، وتحديث الألعاب، واستخدام الإنترنت بكثافة شديدة في نفس الوقت. البنية التحتية لشركات الاتصالات (وخاصة في أبراج الجيل الرابع والخامس، وكابلات الأحياء المشتركة) تتشارك سعة إنترنت محددة بين المستخدمين. عندما يزداد الضغط بشكل هائل، تقل حصة كل مستخدم، فتنخفض السرعة للجميع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I see 'BSS Coloring' mentioned in my Wi-Fi 6 router manual. Does it change the color of my LED lights?",
+    "output": "Not at all! It’s a digital 'tagging' system. In crowded apartments, your router often waits to talk because it hears a neighbor's router on the same channel. **BSS Coloring** adds a digital color (code) to your packets. Your router can then ignore 'Red' packets from the neighbor and only listen to its own 'Blue' packets, allowing multiple routers to talk at once without waiting. It's a huge congestion killer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر شبكة الـ 5G في هاتفي رغم أنني في وسط العاصمة؟",
+    "output": "هناك ثلاث احتمالات: أولاً، قد تكون شريحتك (SIM) قديمة ولا تدعم الجيل الخامس وتحتاج لتبديلها بـ 'USIM'. ثانياً، تأكد من تفعيل خيار 5G في إعدادات الشبكة بالهاتف. ثالثاً، بعض الهواتف الموجهة لأسواق خارجية لا تدعم 'الترددات' التي تستخدمها شركات الاتصال المحلية (مثل النطاق n78). تأكد من توافق ترددات هاتفك مع شبكتك المحلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'VPN No-Log' et pourquoi c'est important pour ma vie privée ?",
+    "output": "Un VPN 'No-Log' s'engage à ne garder aucune trace de votre passage : ni les sites visités, ni votre adresse IP réelle, ni l'heure de connexion. C'est crucial car si une autorité demande vos données à l'opérateur VPN, celui-ci ne peut rien donner car rien n'a été enregistré. C'est la seule façon de garantir un anonymat réel sur internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet speed cut in half when I use a Bluetooth headset during a video call?",
+    "output": "This happens if you are using **2.4GHz Wi-Fi**. Both Wi-Fi and Bluetooth live in the same frequency neighborhood. Because your phone has limited antennas, it has to 'time-share' between your internet data and your audio stream. The fix is simple: switch your router to the **5GHz band**. 5GHz is a completely different neighborhood where Bluetooth can't bother your internet speed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن اختراق هاتفي بمجرد الرد على مكالمة من رقم دولي غريب؟",
+    "output": "تقنياً، لا يمكن اختراق الهاتف بمجرد الرد الصوتي. الخطر الحقيقي يكمن في 'الهندسة الاجتماعية' (إقناعك بتحويل أموال) أو في 'روابط' يرسلونها لك عبر SMS بعد المكالمة. لكن، احذر من معاودة الاتصال بهذه الأرقام (Wangiri Scam)، لأنها أرقام مدفوعة التكلفة ستستنزف رصيدك في ثوانٍ بمجرد الاتصال بها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai entendu parler du 'Li-Fi'. Est-ce que ça va remplacer mon Wi-Fi ?",
+    "output": "Le Li-Fi utilise la lumière des ampoules LED pour transmettre des données au lieu des ondes radio. C'est 100 fois plus rapide que le Wi-Fi et impossible à pirater depuis l'extérieur (car la lumière ne traverse pas les murs). Mais ce n'est pas pour demain : il faut que votre appareil soit directement sous la lampe. C'est un complément génial pour les bureaux ou les hôpitaux, mais pas encore un remplaçant total.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Carrier Aggregation' and why does my phone show 4G+ instead of 4G?",
+    "output": "4G+ is your phone being smart. Instead of connecting to just one 'lane' of frequency, it combines two or three lanes (e.g., 800MHz and 1800MHz) into one giant pipe. This effectively doubles or triples your potential speed. It's like turning a one-lane road into a highway. If you see 4G+, you're getting the best possible performance your local tower can offer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تقليل استهلاك البيانات في تطبيق 'تيك توك'؟",
+    "output": "تيك توك هو 'عدو' باقات البيانات. لتقليل الاستهلاك، اذهب إلى الإعدادات والخصوصية > تحرير المساحة > وتأكد من تفعيل **'وفر البيانات' (Data Saver)**. هذا سيقلل جودة الفيديو قليلاً ويمنع تحميل الفيديوهات مسبقاً. أيضاً، تجنب استخدام التطبيق بجودة 'عالية الوضوح' (HD) عند استخدام بيانات الهاتف واستخدمها فقط على الواي فاي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma connexion Fibre saute quand mon voisin utilise sa perceuse ?",
+    "output": "C'est très rare avec la Fibre, mais cela peut arriver si votre boîtier ONT ou votre Box est branché sur la même prise électrique que la perceuse. Les 'parasites' électriques remontent par le courant et font planter le processeur de la Box. Essayez d'installer un **onduleur** ou une prise parafoudre filtrante pour stabiliser l'électricité qui arrive à vos équipements réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7' and is it worth buying a new router for it in 2026?",
+    "output": "Wi-Fi 7 is the king of low latency. Its secret weapon is **MLO (Multi-Link Operation)**, which lets your phone connect to 2.4GHz, 5GHz, and 6GHz *simultaneously*. In older versions, you could only use one at a time. If you are a professional gamer or use VR/AR headsets, it's a game-changer. For standard Netflix and browsing? Your Wi-Fi 6 router is still perfectly fine.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Roaming' وهل سيتم خصم مبالغ إضافية إذا كنت قرب الحدود؟",
+    "output": "الرومينغ هو 'التجوال'. إذا كنت تسكن قرب الحدود، فقد يلتقط هاتفك إشارة قوية من برج في الدولة المجاورة. إذا لم تكن تملك باقة دولية، فسيتم احتساب الاستهلاك بأسعار خيالية. لتجنب ذلك، ادخل لإعدادات الشبكة واختر الشبكة 'يدوياً' بدلاً من 'تلقائياً' لتجبر هاتفك على البقاء متصلاً بشركتك المحلية فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble Ethernet est un 'vrai' câble ou une contrefaçon ?",
+    "output": "Un vrai câble de qualité est marqué 'TIA/EIA' avec sa catégorie (Cat6, etc.). Si le câble est très fin, très mou et n'a pas de marquage, c'est probablement du **CCA (Copper Clad Aluminum)**. C'est de l'aluminium recouvert d'une fine couche de cuivre. Ces câbles chauffent, cassent facilement et perdent du débit sur la distance. Préférez toujours les câbles marqués 'Pure Copper'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm setting up a home server. Should I use 'Port Forwarding' or a 'VPN Tunnel'?",
+    "output": "Port Forwarding is like leaving a window open in your house for friends—anyone can try to climb through it. A **VPN Tunnel** (like WireGuard or Tailscale) is like giving your friends a private key to a secret back door. For security, a VPN tunnel is 100 times better. It keeps your server invisible to the public internet while allowing you to access it securely from anywhere.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينقطع الإنترنت عندي في الغرفة البعيدة رغم أن 'الإشارة' تظهر ممتلئة؟",
+    "output": "هذا ما نسميه 'الإشارة الخادعة'. هاتفك يرى المودم بوضوح (استقبال)، لكن المودم لا يسمع هاتفك (إرسال) لأن الهواتف تملك هوائيات أضعف بكثير من المودم. أنت تسمع صراخ المودم لكنه لا يسمع همسك. الحل ليس بزيادة قوة المودم، بل بإضافة 'نقطة وصول' (Access Point) قريبة منك لتتمكن من 'سماعك' بوضوح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux cacher mon SSID (nom du Wi-Fi) pour être mieux protégé ?",
+    "output": "C'est une fausse bonne idée. Cacher votre SSID n'arrête aucun hacker sérieux ; ils utilisent des scanners qui voient les réseaux cachés en une seconde. Par contre, cela rend la connexion plus difficile pour vos propres appareils, qui doivent 'chercher' le réseau activement, ce qui consomme plus de batterie. Une bonne clé WPA3 est 1000 fois plus efficace que de cacher son nom.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I found an 'SFP' port on my professional network switch. Can I plug a standard Ethernet cable into it?",
+    "output": "Not directly. An SFP (Small Form-factor Pluggable) port is an empty 'cage.' To use it, you need an SFP Transceiver module. You can get an 'RJ45 SFP' to use an Ethernet cable, but these ports are usually intended for Fiber Optic modules to connect switches over long distances (up to 10km) without signal degradation.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'الشهادة غير صالحة' (Invalid Certificate) عند محاولة فتح بعض المواقع؟",
+    "output": "في 90% من الحالات، السبب هو عدم ضبط 'الوقت والتاريخ' في جهازك. بروتوكول HTTPS يعتمد على التوقيت العالمي للتحقق من أمان الموقع. إذا كان تاريخ هاتفك يسبق أو يتأخر عن الواقع، سيعتقد المتصفح أن الموقع غير آمن. تأكد من ضبط الساعة على الوضع 'تلقائي' وستختفي المشكلة فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la différence entre le 'Cloud' et un serveur 'On-premise' ?",
+    "output": "Le 'On-premise', c'est comme avoir sa propre voiture : vous gérez l'achat, l'entretien et l'essence dans votre propre garage. Le 'Cloud' (AWS, Azure), c'est comme prendre un taxi ou un Uber : vous payez uniquement pour le trajet, et c'est quelqu'un d'autre qui gère la maintenance et la sécurité du véhicule. Pour une petite entreprise, le Cloud est souvent plus rentable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' in 5G and why is it sometimes higher than my home Wi-Fi?",
+    "output": "Latency is the 'reaction time' of the network. Even if 5G is fast, the signal has to travel from your phone to the tower, then to the carrier's core network, and finally to the internet. If you are far from a tower or the network is congested, this round-trip takes longer. Home Wi-Fi is often faster because the 'first hop' is only 5 meters away to your router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping' المثالي للألعاب التنافسية مثل Valorant أو CS:GO؟",
+    "output": "البينغ المثالي هو تحت **20ms**. إذا كان بين **20ms و 50ms** فاللعب ممتاز جداً. فوق الـ **100ms** ستبدأ بملاحظة تأخير (Lag) يجعل من الصعب الفوز في المواجهات السريعة. أفضل طريقة لخفض البينغ هي استخدام كابل إيثرنت بدلاً من الواي فاي، واختيار سيرفرات قريبة جغرافياً من بلدك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon smartphone chauffe-t-il énormément quand j'utilise la 5G ?",
+    "output": "La 5G demande un travail processeur beaucoup plus intense pour traiter des fréquences plus larges et des débits plus élevés. De plus, si le signal est faible, le modem du téléphone augmente sa puissance d'émission pour 'chercher' l'antenne, ce qui génère de la chaleur. Pour refroidir le téléphone, passez temporairement en 4G ou connectez-vous au Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I heard about 'Wi-Fi 7'. Is it worth upgrading my router in 2026?",
+    "output": "Only if you have massive bandwidth needs. Wi-Fi 7 introduces 'Multi-Link Operation' (MLO), allowing a device to send data over multiple bands (2.4, 5, and 6GHz) at the same time. This virtually eliminates lag. If you are a pro gamer or use 8K VR headsets, it's a huge jump. For standard 4K Netflix and browsing, Wi-Fi 6 is still more than enough.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حماية 'المودم' الخاص بي من الصواعق الكهربائية أثناء العواصف؟",
+    "output": "أفضل حماية هي فصل كابل الكهرباء وكابل الهاتف/الألياف تماماً من الجدار. الصواعق يمكن أن تنتقل عبر أسلاك النحاس وتدمر المودم حتى لو كان مطفأً. إذا كنت تريد حماية دائمة، استثمر في 'موزع كهرباء' مزود بميزة (Surge Protection) وقم بتوصيل كابل الإنترنت من خلاله أيضاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Proxy' et est-ce la même chose qu'un VPN ?",
+    "output": "Non. Un Proxy change uniquement votre adresse IP pour votre navigateur, mais il ne crypte pas vos données. C'est comme mettre un masque. Un VPN, en revanche, crée un tunnel sécurisé et crypte tout le trafic de votre appareil. Le VPN est une armure complète, alors que le Proxy est juste un déguisement superficiel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My laptop has a 'Killer' Wi-Fi card. Is it better than a standard Intel card?",
+    "output": "Technically, 'Killer' cards are built by Intel but include specialized software. This software prioritizes gaming traffic over background updates. While the hardware is excellent, the software can sometimes cause stability issues. For 99% of users, a standard Intel AX210/211 card provides the exact same performance without the extra software bloat.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما الفرق بين التردد 2.4 جيجاهرتز و 5 جيجاهرتز في الواي فاي؟",
+    "output": "تردد **2.4GHz** مثل الشاحنة: بطيء لكنه يغطي مسافات طويلة ويخترق الجدران بسهولة. تردد **5GHz** مثل سيارة السباق: سريع جداً لكن مداه قصير جداً وأي جدار يعيق حركته. استخدم الـ 5GHz للألعاب والبث المباشر في نفس الغرفة، واستخدم الـ 2.4GHz للهواتف في الغرف البعيدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Ma connexion internet ralentit tous les soirs vers 21h. Pourquoi ?",
+    "output": "C'est ce qu'on appelle la 'Saturaton de quartier'. En ADSL ou en Fibre partagée, vous partagez une partie de la bande passante avec vos voisins. À 21h, tout le monde lance Netflix ou YouTube en même temps, ce qui sature le nœud de raccordement local. C'est un phénomène physique de congestion contre lequel seul l'opérateur peut agir en augmentant la capacité du réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and why is it ruining my Zoom calls?",
+    "output": "Packet loss is when data 'disappears' during transit. Think of it like a letter lost in the mail. In a video call, this causes the screen to freeze or your voice to sound like a robot. It's usually caused by weak Wi-Fi interference. Switching to a wired Ethernet cable is the most effective way to eliminate packet loss instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام 'راوتر' قديم كمقوي إشارة (Repeater)؟",
+    "output": "نعم، معظم الراوترات القديمة تدعم وضع 'Bridge Mode' أو 'Access Point'. ستحتاج لتوصيل الراوتر القديم بالمودم الأساسي عبر كابل إيثرنت طويل، ثم ضبط إعدادات الواي فاي في الراوتر القديم ليكون بنفس الاسم والرقم السري. هذا أفضل بكثير من شراء مقوي إشارة رخيص يعتمد على الهواء.",
+    "lang": "ar"
+  }
+]

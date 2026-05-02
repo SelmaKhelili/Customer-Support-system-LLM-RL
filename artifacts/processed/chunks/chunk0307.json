@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Peut-on brancher une imprimante USB sur ma box ?",
+    "output": "Oui, si votre box a un port USB et supporte le 'Print Server'. Une fois branchée, l'imprimante devient accessible pour tous les PC de la maison via le réseau. C'est très pratique pour ne pas avoir à déplacer son PC à chaque impression.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Bufferbloat' and why does it ruin my gaming?",
+    "output": "Bufferbloat happens when your router tries to store too much data in its 'waiting room' (buffer). When someone starts a download, your game packets get stuck in line, causing a huge ping spike. Enable **SQM** or **QoS** in your router to fix it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تقوية إشارة الويفي في الطابق الثاني بدون 'خيوط'؟",
+    "output": "استخدم جهاز **Mesh Wi-Fi**. هو نظام مكون من قطعتين أو أكثر تعمل معاً كشبكة واحدة ذكية. تضع واحدة في الطابق الأول والثانية في الثاني، وسيقومان بنقل الإشارة بينهما بسلاسة وبسرعة عالية جداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box fibre a 4 antennes ? C'est plus rapide ?",
+    "output": "Les antennes permettent le **MIMO** (Multiple Input, Multiple Output). C'est comme avoir 4 autoroutes au lieu d'une. Cela ne multiplie pas votre vitesse internet, mais cela permet de gérer plus d'appareils en même temps sans ralentissement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Your connection is not private' on 192.168.1.1?",
+    "output": "Don't panic! This is because your router uses a 'Self-Signed Certificate' that browsers don't recognize. Click 'Advanced' and then 'Proceed to 192.168.1.1'. It's perfectly safe since you are just talking to your own device in your own house.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استعمال 'باور بانك' لتشغيل المودم عند انقطاع الكهرباء؟",
+    "output": "نعم، لكن ستحتاج لكابل خاص يسمى **DC Step-up 5V to 12V**، لأن الباور بانك يخرج 5 فولت والمودم يحتاج 12 فولت. بهذا الكابل البسيط، يمكنك تشغيل الإنترنت لساعات طويلة بهاتفك ومودمك فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer un site web spécifique pour toute la maison ?",
+    "output": "Le plus simple est d'aller dans l'interface de la box, rubrique **URL Filter** ou **Content Filtering**. Ajoutez l'adresse du site (ex: facebook.com) et personne ne pourra y accéder, que ce soit sur téléphone, tablette ou PC.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Is it better to use a 20MHz or 40MHz channel width on 2.4GHz?",
+    "output": "In a crowded apartment building, stick to **20MHz**. It's narrower and less likely to overlap with your neighbors' Wi-Fi. **40MHz** is faster but very sensitive to interference; only use it if you live in a detached house with no neighbors nearby.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع الإنترنت عندما أقوم بـ 'تحميل' ملف كبير؟",
+    "output": "هذا يحدث في الـ ADSL لأن قناة 'الرفع' (Upload) تضعف جداً عند امتلاء قناة 'التحميل'. الحل هو تحديد سرعة التحميل في برنامج الداونلود (مثل IDM) لترك مساحة صغيرة للمودم لكي 'يتنفس' ويرسل طلبات المواقع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Peut-on changer l'antenne de sa box pour une plus grande ?",
+    "output": "Si l'antenne est dévissable, oui. Installer une antenne 'High Gain' (plus longue) peut améliorer la portée horizontale. Mais attention, cela réduit souvent la portée verticale. Si vous habitez une maison à étages, ça n'aidera pas beaucoup.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and how do I fix it?",
+    "output": "Double NAT happens when you plug a router into *another* router. It creates two walls, making online gaming and port forwarding impossible. Fix: Set the first modem to 'Bridge Mode' or put the second router's IP address in the first modem's 'DMZ'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أجعل 'بينغ' الألعاب مستقراً في وقت الذروة؟",
+    "output": "أفضل حل هو استخدام **كابل إيثرنت** بدلاً من الواي فاي. أيضاً، تأكد من إطفاء ميزة 'التحديث التلقائي' في الويندوز والهواتف، لأنها تبدأ فجأة وتستهلك كل التدفق، مما يرفع البينغ فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box clignote en rouge pendant 5 minutes puis redevient verte ?",
+    "output": "C'est probablement une mise à jour automatique du 'Firmware'. La box télécharge un nouveau logiciel pour s'améliorer. Ne la débranchez surtout pas pendant cette phase, car cela pourrait 'tuer' le système de la box définitivement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 21' for my home FTP server?",
+    "output": "Yes, but Port 21 is unencrypted and very old. Hackers scan Port 21 constantly. If you want to share files securely, use SFTP on Port 22 or, better yet, a cloud service. If you must use Port 21, use a very, very strong password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'فايبر' (Fiber) يحتاج لـ 'فلتر' مثل الـ ADSL؟",
+    "output": "لا، الألياف البصرية لا تحتاج لفلتر إطلاقاً. الهاتف الأرضي في الألياف يربط مباشرة خلف المودم في فتحة تسمى **TEL** أو **Phone**. الإشارة رقمية بالكامل ولا يوجد تداخل بين الصوت والبيانات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise un 'Amplificateur' Wi-Fi ?",
+    "output": "Si vous voyez un réseau qui a le même nom que le vôtre mais avec une extension comme '_EXT', c'est un répéteur. Si ce n'est pas le vôtre, cela veut dire qu'il a votre mot de passe et qu'il 'étend' votre réseau chez lui. Changez de mot de passe !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'IP Address Conflict' on my network?",
+    "output": "Two devices are trying to use the same 'ID number.' Usually, a simple restart of both devices fixes it. If it keeps happening, check if you have assigned a 'Static IP' manually to a device that the router is also trying to give to someone else.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'Band Steering' في المودمات الجديدة؟",
+    "output": "هي ميزة ذكية تدمج ترددي 2.4GHz و 5GHz في اسم واحد. المودم يقرر تلقائياً: إذا كنت قريباً يعطيك 5GHz سريعة، وإذا ابتعدت ينقلك لـ 2.4GHz لكي لا ينقطع الاتصال. مريحة جداً وتغنيك عن التبديل اليدوي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que laisser le Bluetooth allumé sur mon PC ralentit le Wi-Fi ?",
+    "output": "Oui, car le Bluetooth et le Wi-Fi 2.4GHz utilisent la même fréquence. Si vous avez une souris, un clavier et un casque Bluetooth, votre Wi-Fi peut saccader. Pour éviter cela, connectez votre PC au Wi-Fi 5GHz, qui est totalement immunisé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I bypass the ISP router and use my own directly?",
+    "output": "On ADSL, yes, you just need a modem-router compatible with Annex A. On Fiber, it’s harder because you need the ONT (the fiber box). Most people keep the ISP fiber box and connect their powerful router to it via Ethernet for better Wi-Fi.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تعمل خدمة 'التحدث بالصوت' في الألعاب أحياناً؟",
+    "output": "هذا غالباً بسبب **NAT Type 3**. المودم يغلق المنافذ اللازمة للتواصل الصوتي. الحل هو تفعيل خاصية **UPnP** في إعدادات المودم، أو فتح البورتات الخاصة باللعبة يدوياً لتسهيل خروج ودخول بيانات الصوت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment nettoyer les connecteurs d'une box qui a pris l'humidité ?",
+    "output": "Utilisez un coton-tige avec un peu d'alcool isopropylique (pas d'eau !). Nettoyez doucement les contacts métalliques des ports LAN. Attendez que ce soit bien sec avant de rebrancher. Cela peut sauver une box qui ne reconnaît plus les câbles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the best DNS for privacy in Algeria?",
+    "output": "If you want privacy, use **9.9.9.9** (Quad9). They don't log your IP address and they block malicious sites automatically. Another great option is **UncensoredDNS** or **Cloudflare (1.1.1.1)**. Avoid using the default ISP DNS if you want more privacy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'WPA2-AES' و 'WPA2-TKIP'؟",
+    "output": "الـ **AES** هو الأسرع والأكثر أماناً، وهو الخيار الافتراضي لكل الأجهزة الحديثة. أما الـ **TKIP** فهو قديم وبطيء وغير آمن. إذا اخترت TKIP، فسرعة الويفي لن تتجاوز 54 ميغا حتى لو كان عندك ألياف بصرية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma box fibre comme un serveur de stockage ?",
+    "output": "Oui, si elle a un port USB. Branchez un disque dur, activez le 'DLNA' ou le 'Media Server' dans les réglages, et vous pourrez regarder les films stockés sur le disque directement sur votre Smart TV ou votre téléphone sans fil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'High Ping' when my family is watching Netflix?",
+    "output": "Netflix is a bandwidth hog. The best fix is to enable **QoS** (Quality of Service) on your router and set your PC/Console to 'Highest Priority.' This tells the router: 'Make sure the game data gets through first, the movie can wait a millisecond!'",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع الإنترنت عند هطول الأمطار في الجزائر؟",
+    "output": "في الـ ADSL، مياه الأمطار قد تدخل للعلب الخارجية (La Réglette) وتسبب 'ماص' أو تآكل في أسلاك النحاس. هذا يسبب تشويشاً كبيراً يقطع الإنترنت. في الألياف البصرية، هذا المشكل غير موجود لأن الكابلات معزولة تماماً ولا تتأثر بالماء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que réinitialiser ma box efface mes factures payées ?",
+    "output": "Pas du tout ! Vos factures sont liées à votre compte chez l'opérateur, pas à la mémoire de la box. Vous pouvez la réinitialiser 100 fois, votre abonnement et votre crédit resteront intacts sur les serveurs de l'entreprise.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use an Ethernet cable to connect two houses?",
+    "output": "Yes, as long as the distance is under 100 meters. If the houses are across a street, be careful of lightning; a long outdoor cable can act as an antenna. Using a **Fiber Media Converter** between the two houses is safer and more professional.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'Airtime Fairness' في إعدادات الواي فاي؟",
+    "output": "هي ميزة ذكية تمنع الأجهزة 'القديمة والبطيئة' من تعطيل الأجهزة 'السريعة'. بدونها، الجهاز البطيء يأخذ وقتاً طويلاً لإرسال بياناته ويجعل الجميع ينتظر. بتفعيلها، المودم يعطي وقتاً متساوياً للجميع، مما يحسن أداء الشبكة ككل.",
+    "lang": "ar"
+  }
+]

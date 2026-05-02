@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "أريد معرفة كيفية 'إخفاء' رقمي عند الاتصال بشخص ما.",
+    "output": "هذه الخدمة (CLIR) تتطلب تفعيلاً خاصاً من الوكالة التجارية لبعض الاشتراكات. بمجرد تفعيلها، يمكنك طلب #31# قبل أي رقم ليبقى رقمك مخفياً. ملاحظة: قد لا تعمل مع بعض الشبكات الدولية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Switch' Gigabit pour ma maison ?",
+    "output": "Absolument. Si vous avez beaucoup d'appareils (consoles, PC, TV) et que vous voulez de la stabilité, un switch Gigabit est idéal. Branchez-le sur un port LAN de votre modem et vous aurez instantanément plus de ports ultra-rapides.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 9000' for Portainer or Docker management?",
+    "output": "Yes, Port 9000 is open and unrestricted. It's a very common choice for web-based management tools. Just ensure you have a strong password on Portainer, as exposing management interfaces is always a security risk.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر لي 'سرعة الألياف' كاملة عند قياسها من الهاتف؟",
+    "output": "الهاتف محدود بقدرة شريحة الواي فاي فيه. للحصول على قياس دقيق لسرعة الألياف (مثلاً 100 ميجا)، يجب استخدام حاسوب موصول بكابل 'إيثرنت' مباشرة بالمودم. الواي فاي يتأثر بالمسافة والجدران دائماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise un 'Brouilleur' de signal ?",
+    "output": "Si votre Wi-Fi se coupe net dès que vous approchez d'un mur mitoyen, c'est suspect. Cependant, les interférences sont plus souvent causées par des appareils comme les vieux micro-ondes ou les babyphones. Testez en changeant votre canal Wi-Fi sur '11'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'DNS Server Not Responding' on Windows 11?",
+    "output": "Open PowerShell as Administrator and type 'netsh winsock reset'. Restart your computer. This clears the network socket settings and often fixes deep-rooted DNS communication errors that simple restarts can't touch.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'رنة المتصل' (Ranati) لتعمل بدلاً من الرنة العادية.",
+    "output": "يمكنك الاشتراك عبر طلب الكود *163# واختيار النغمة التي تعجبك من القائمة. سيسمع المتصلون بك الموسيقى بدلاً من 'طوووط' التقليدية. تذكر أنها خدمة باشتراك شهري بسيط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer le mode de mon modem en 'ADSL2+' manuellement ?",
+    "output": "Oui, dans l'interface du modem sous 'DSL Settings'. Forcer l'ADSL2+ peut parfois stabiliser une ligne qui saute souvent en mode 'Auto'. C'est une astuce de pro pour les lignes un peu vieilles ou éloignées du central.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 443' for my personal VPN to bypass firewalls?",
+    "output": "Yes! Port 443 is used for HTTPS, so it's almost never blocked. Setting your VPN (like OpenVPN or SoftEther) to run on Port 443 is a smart way to stay connected even in environments with very strict internet filters.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'غير مسجل في الشبكة' عند وضع الشريحة؟",
+    "output": "هذا يعني أن الشريحة لم يتم تفعيلها بعد أو أنها تالفة. جرب تنظيف الجزء الذهبي بقطعة قماش جافة. إذا لم ينجح الأمر، يرجى زيارة الوكالة للتأكد من أن عقدك مفعل في النظام.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma consommation data est 'normale' ?",
+    "output": "Une heure de streaming HD consomme environ 2 à 3 Go. Si vous passez 3 heures par jour sur TikTok ou Netflix, 100 Go peuvent partir en deux semaines. Surveillez l'usage par application dans les réglages de votre smartphone.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'IPv6: No Internet Access' while IPv4 works?",
+    "output": "This is normal on many segments of our network as IPv6 is still being rolled out. As long as your IPv4 shows 'Internet', everything will work fine. You can safely ignore the IPv6 status or disable it in your network settings to stop the notification.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'باقة الإنترنت' عبر تطبيق بريدي موب.",
+    "output": "من تطبيق بريدي موب، اختر 'Paiement' ثم 'Telecom'. اختر شركتنا وأدخل رقم هاتفك والمبلغ. بعد وصول الرصيد، اطلب الكود *100# من هاتفك لتفعيل الباقة التي تريدها. البريدي موب يشحن الرصيد فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Répéteur Wi-Fi' avec une box Fibre ?",
+    "output": "Oui, mais attention : un répéteur classique divise souvent la vitesse par deux. Pour une box fibre, il est bien préférable d'utiliser un système 'Mesh' qui garde toute la puissance du signal dans toute la maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 25565' for my Minecraft server? Is it open?",
+    "output": "Port 25565 is open and ready! Just set up the port forwarding in your modem settings. Minecraft is one of the most common reasons our users open ports, so we make sure it works perfectly for your multiplayer sessions.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع الدخول لموقع 'مودم 192.168.1.1' من هاتفي؟",
+    "output": "تأكد أولاً أنك متصل بشبكة الواي فاي الخاصة بالمودم. إذا كنت تستخدم VPN أو 'توفير البيانات' في المتصفح، قم بإيقافهما. أحياناً المتصفح يحاول الدخول عبر 'https'، جرب كتابة العنوان كالتالي: http://192.168.1.1 يدوياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est infecté par un malware ?",
+    "output": "Si vous voyez un trafic sortant massif alors qu'aucun appareil n'est utilisé, ou si vos réglages DNS changent tout seuls, c'est mauvais signe. Faites un 'Hard Reset' et changez immédiatement le mot de passe admin du modem.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'One-way audio' on my VoIP landline?",
+    "output": "This is usually a 'SIP ALG' issue. Log into your modem, find the 'Advanced' or 'Security' settings, and disable 'SIP ALG'. This feature often breaks VoIP packets, causing you to hear them but they can't hear you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'المكالمات عبر الواي فاي' (VoWiFi).",
+    "output": "هذه الخدمة تفعل تلقائياً إذا كان هاتفك يدعمها وباقة اشتراكك تسمح بذلك. اذهب لإعدادات الاتصال في هاتفك وفعل خيار 'Wi-Fi Calling'. ستتمكن من إجراء مكالمات واضحة جداً حتى لو كانت تغطية الشبكة ضعيفة في غرفتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon forfait ADSL vers la Fibre en gardant le même numéro fixe ?",
+    "output": "Oui, c'est tout à fait possible et c'est même automatique lors de la migration. Vous garderez vos contacts habituels tout en profitant d'une vitesse de navigation multipliée par dix !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 445' for SMB sharing over the internet?",
+    "output": "Absolutely not. Port 445 is extremely dangerous and is the main gateway for ransomware like WannaCry. We block it at the network level for your safety. If you need to access files remotely, use a secure VPN tunnel instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يتم فصل الإنترنت عني عندما أرفع سماعة الهاتف الثابت؟",
+    "output": "هذا يعني وجود مشكلة في 'الفلتر' (Splitter). تأكد من أن المودم موصول بفتحة 'Modem' والهاتف بفتحة 'Phone'. إذا كان التوصيل صحيحاً، فالفلتر تالف ويجب استبداله بآخر جديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma zone est éligible à la Fibre ?",
+    "output": "Vous pouvez vérifier l'éligibilité sur notre site web via la carte interactive ou en appelant le 100. Si vous voyez des techniciens installer des boîtiers gris avec des étiquettes vertes dans votre rue, c'est que la fibre arrive chez vous !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Strict NAT' on a Nintendo Switch?",
+    "output": "The Switch is very picky. The best fix is to give your Switch a 'Static IP' and then enable 'UPnP' in your router. If that doesn't work, putting the Switch's IP in the DMZ is the 'nuclear option' that always results in NAT Type A.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية 'زيادة' مدى الواي فاي بدون شراء أجهزة إضافية.",
+    "output": "جرب وضع المودم في مكان مرتفع وفي وسط المنزل بعيداً عن المرايا والمطبخ. أيضاً، تأكد من توجيه الهوائيات (Antennas) بشكل عمودي. هذه التغييرات البسيطة قد تزيد التغطية بنسبة 20% مجاناً!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Décodeur IPTV' tiers avec ma connexion ?",
+    "output": "Oui, notre connexion est ouverte à tous les services. Cependant, pour une expérience optimale sans saccades, assurez-vous que votre décodeur est branché par câble Ethernet plutôt qu'en Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 80' to host a website from my home PC?",
+    "output": "Yes, Port 80 is open. Keep in mind that hosting a public website on a residential connection might be slow for many visitors due to the 'Upload' speed limit. For a small personal site or testing, it works perfectly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع إرسال رسائل 'SMS' دولية؟",
+    "output": "تأكد من كتابة الرقم بالصيغة الدولية (مثلاً +33 لفرنسا). أيضاً، بعض الباقات المحلية لا تشمل الرسائل الدولية وتحتاج لرصيد إضافي (Credit) لإتمام الإرسال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma vitesse est bridée par mon câble Ethernet ?",
+    "output": "Regardez l'inscription sur le câble. S'il est écrit 'Cat 5', vous êtes limité à 100 Mbps. Pour profiter des offres à 200 Mbps ou plus, il vous faut absolument un câble 'Cat 5e' ou 'Cat 6'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi keeps dropping' on a Macbook?",
+    "output": "Go to System Settings > Network > Wi-Fi > Advanced and delete the saved network. Then, turn off 'Location Services' for Wi-Fi in the Privacy settings. MacOS often drops connections while scanning for location updates.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Est-ce que je peux utiliser ma propre box ADSL sur une ligne VDSL ?",
+    "output": "Seulement si votre modem est marqué **'VDSL2 compatible'**. Un ancien modem ADSL ne pourra pas synchroniser le signal VDSL et vous n'aurez aucun accès internet, même si les câbles sont bien branchés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latent Lag' and how do I fix it?",
+    "output": "It's when your internet seems fast but 'freezes' for a second every minute. This is usually caused by **background software updates** or a virus. Run a malware scan and check your task manager for apps using 'Network' in the background.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تغيير مكان مقبس الألياف البصرية في البيت؟",
+    "output": "لا تحاول فعل ذلك بنفسك! سلك الألياف زجاجي رقيق جداً وأي ثنية خاطئة ستكسره وتفقد الإشارة. يجب عليك الاتصال بالدعم الفني ليقوم تقني متخصص بنقله واستخدام 'لحام' ضوئي إذا لزم الأمر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma prise murale Ethernet est bien câblée ?",
+    "output": "Si vous branchez un PC et qu'il affiche 'Câble non branché', une des 8 petites fiches à l'intérieur de la prise est peut-être mal sertie. Vous avez besoin d'un **testeur de câble** (petit boîtier à 1000 DA) pour vérifier l'ordre des fils.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I block a specific device from internet only at night?",
+    "output": "Yes! Use **'Parental Control'** or **'Access Control'** in the modem settings. You can pick your son's tablet and set a schedule: 'Block from 22:00 to 07:00.' It's the digital version of 'Go to bed now!'",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر 'إكس' أحمر على علامة الواي فاي في ويندوز؟",
+    "output": "هذا يعني أن كارت الواي فاي في جهازك مطفأ. جرب الضغط على زر **Fn** مع زر مرسوم عليه برج إرسال، أو تأكد أن 'وضع الطيران' غير مفعل. إذا استمرت، فقد تحتاج لتحديث 'التعريفات' (Drivers) من مدير الأجهزة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le CPL (Powerline) fonctionne sur une multiprise ?",
+    "output": "C'est fortement déconseillé. Les multiprises (surtout celles avec interrupteur) filtrent les hautes fréquences, ce qui tue le signal CPL. Branchez toujours votre boîtier CPL **directement sur la prise murale** pour avoir le maximum de débit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Limited Connection' on my laptop?",
+    "output": "This is often a local IP conflict. Open CMD, type `ipconfig /release` then `ipconfig /renew`. This forces your router to give your laptop a fresh, non-conflicting IP address. Usually fixes the yellow triangle icon instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا أفعل إذا وقع المودم في الماء؟",
+    "output": "افصله عن الكهرباء فوراً! لا تحاول تشغيله. قم بهزه لإخراج الماء ثم ضعه في مكان دافئ (وليس ساخناً جداً) ليجف لمدة 48 ساعة على الأقل. لا تستخدم 'السشوار' لأنه قد يذيب القطع البلاستيكية الداخلية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi est-il plus lent que la 4G de mon téléphone ?",
+    "output": "Cela arrive souvent si vous avez un vieil abonnement ADSL (ex: 4Mbps) alors que la 4G dans votre quartier est excellente (jusqu'à 50Mbps). Pensez à passer à la **Fibre** pour que votre Wi-Fi à domicile redevienne le roi de la vitesse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I run a small web server on my home internet?",
+    "output": "Technically, yes, by forwarding **Port 80**. However, residential IP addresses change frequently. You'll need a **Dynamic DNS (DDNS)** service like No-IP so your 'domain name' can find your house even after your IP changes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة كمية البيانات المتبقية في عرض الـ 4G؟",
+    "output": "أسهل طريقة هي الدخول لموقع 'فضاء الزبون' أو استخدام الكود الخاص بشركتنا (مثلاً *100#). ستظهر لك سعة البيانات المتبقية وتاريخ انتهاء الصلاحية بالتدقيق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon routeur est en mode 'Auto' pour les canaux ?",
+    "output": "Dans les paramètres Wi-Fi, regardez la section 'Channel'. S'il est sur 'Auto', le routeur choisira seul le moins encombré. C'est bien, mais en Algérie, le forcer sur le **Canal 1, 6 ou 11** est souvent plus stable car beaucoup d'appareils gèrent mal le mode Auto.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I setup a Static IP on my Windows PC?",
+    "output": "Go to Network Settings > Adapter Options > Right-click Wi-Fi > Properties > IPv4. Select 'Use the following IP address'. Enter **192.168.1.50** (to avoid conflicts), Subnet: **255.255.255.0**, Gateway: **192.168.1.1**. Done!",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع المكالمة عند الانتقال من غرفة لغرفة؟",
+    "output": "هذا يحدث في 'الويفي' إذا كان عندك مكرر إشارة (Repeater). هاتفك يظل متمسكاً بالمودم البعيد حتى لو كانت الإشارة ضعيفة جداً بدلاً من الانتقال للمكرر القريب. حل هذه المشكلة هو استخدام تقنية **Mesh** التي تدعم الانتقال السلس.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un câble de catégorie 7 ou 8 ?",
+    "output": "C'est comme utiliser un moteur de Ferrari pour aller à la supérette. Le **Cat7/8** est destiné aux centres de données. Pour la fibre domestique, un bon **Cat6** est déjà parfait et beaucoup moins cher.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'MTU' setting and should I change it?",
+    "output": "MTU determines the size of data packets. For most connections, **1500** is perfect. If you have a specific 'fragmentation' error in games, some suggest **1492**. Don't touch it unless you're experiencing very specific connection drops on consoles.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني زيادة سرعة الإنترنت بوضع 'مغناطيس' على الكابل؟",
+    "output": "هذه 'أسطورة' لا أساس لها من الصحة. المغناطيس لن يحسن سرعة تدفق البيانات، بل قد يؤدي لتشويش الإشارة إذا كان قوياً جداً وقريباً من المودم. اعتمد على جودة الكابلات والإعدادات الصحيحة فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est en 'Interleaved' ou en 'Fastpath' ?",
+    "output": "Regardez dans les statistiques ADSL du modem sous 'Latency'. Le mode **Fastpath** réduit le ping mais augmente les erreurs de ligne. Le mode **Interleaved** est plus stable mais ajoute environ 20ms de ping. Nous choisissons le plus stable pour vous par défaut.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My laptop says 'Wi-Fi doesn't have a valid IP configuration'. Help!",
+    "output": "Your laptop is 'shouting' but the router isn't answering. Restart the modem first. If that fails, go to Device Manager, uninstall your Wi-Fi driver, and restart your laptop. Windows will reinstall it fresh, which usually fixes the 'shouting' match.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني اليوتيوب إدخال 'كود' عند محاولة الربط مع التلفاز؟",
+    "output": "هذا إجراء أمان للتأكد أنك الشخص الذي يتحكم في التلفاز. افتح يوتيوب في التلفاز، اذهب لـ 'ربط عبر كود التلفاز'، ثم أدخل الأرقام التي تظهر لك في هاتفك. هكذا يمكنك اختيار الفيديوهات من هاتفك وعرضها مباشرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Power Bank' pour alimenter ma box en cas de coupure d'électricité ?",
+    "output": "Oui, si vous avez un câble adaptateur 'USB vers 12V'. Les box consomment peu ; une batterie externe de 20 000 mAh peut faire tenir votre internet pendant 4 à 6 heures. Idéal pour continuer à travailler quand le quartier est dans le noir !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'High Jitter' on my internet connection?",
+    "output": "Jitter is the 'wobble' in your ping. It's usually caused by weak Wi-Fi or local network congestion. Move closer to the router, use an Ethernet cable, and make sure nobody is using **BitTorrent** on your network while you're trying to have a stable connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تفتح 'صفحة المودم' رغم كتابة الباسورد الصحيح؟",
+    "output": "تأكد أن زر الـ **Caps Lock** غير مفعل. أيضاً، بعض المتصفحات تقوم بملء كلمة السر تلقائياً بشكل خاطئ. امسح الخانات واكتبها يدوياً. إذا استمر الخطأ، فربما قام شخص آخر بتغيير كلمة السر، وهنا ستحتاج لعمل **Reset** للمودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon voisin utilise mon Wi-Fi pour des choses illégales ?",
+    "output": "Vous ne pouvez pas voir ce qu'il fait, mais vous pouvez voir s'il est là. Regardez les **journaux système (Logs)** de votre modem. Si vous voyez une activité intense à 3h du matin alors que vous dormez, déconnectez tout le monde et changez de mot de passe immédiatement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use a VPN to bypass the 4G data limit?",
+    "output": "Nice try, but no. A VPN encrypts **what** you are doing, but it doesn't hide **how much** data you are using. Your ISP still sees the total Gigabytes passing through, so a VPN won't give you 'infinite' internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تمديد خيط 'الألياف البصرية' باستخدام لاصق؟",
+    "output": "مستحيل! الألياف البصرية تنقل الضوء، وليس الكهرباء. أي كسر أو محاولة وصل يدوية باللاصق ستمنع مرور الضوء تماماً. وصل الألياف يحتاج لجهاز 'لحام ليزري' تبلغ قيمته الملايين. اتصل بالتقني فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box affiche-t-elle l'heure de Paris au lieu de l'heure d'Alger ?",
+    "output": "Certaines box sont configurées par défaut sur le fuseau horaire GMT+1 (Paris). Allez dans les paramètres système du modem et réglez le fuseau sur **GMT+1 (West Central Africa)** ou réglez le serveur de temps (NTP) manuellement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I protect my modem from overheating in the Algerian summer?",
+    "output": "Don't stack it on other electronics! Elevate it by putting 4 small bottle caps under its feet to let air flow underneath. And please, don't put a 'decorative cloth' over it—it needs to breathe or its brain will melt.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة هل جاري سرق كلمة السر عبر 'ثغرة WPS'؟",
+    "output": "إذا كان الـ WPS مفعلاً (اللمبة مشتعلة في المودم)، فهناك احتمال كبير. ادخل للإعدادات وعطّل خاصية WPS فوراً. إذا لاحظت أن اسم الشبكة تغير أو أنك لا تستطيع الدخول بكلمة سرك، فغالباً تم اختراقه.",
+    "lang": "ar"
+  }
+]

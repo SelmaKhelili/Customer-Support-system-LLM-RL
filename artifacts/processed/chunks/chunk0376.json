@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi un 'Domaine' (.com, .dz, .net) ?",
+    "output": "C'est le nom humain de votre site. Le '.com' est commercial, le '.dz' est pour l'Algérie. En 2026, posséder un bon nom de domaine est comme posséder un terrain sur l'avenue principale de l'internet. C'est votre identité logistique sur la toile.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Airtime Fairness' in a router?",
+    "output": "It’s a feature that prevents an old, slow laptop from slowing down everyone else. Instead of letting the slow device talk for as long as it needs, the router gives everyone the same 'amount of time'. In 2026, it keeps the network fast even if your grandma's 2015 tablet is online.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Access Point' وما فرقُه عن الـ 'Repeater'؟",
+    "output": "الـ **Access Point** يتصل بالراوتر عبر 'كابل' ويعطيك سرعة كاملة. الـ **Repeater** يتصل بالراوتر عبر 'الواي فاي' ويعيد بث الإشارة (لكنه يخسر نصف السرعة). في 2026، إذا كنت تريد جودة حقيقية، استخدم دائماً الـ Access Point المتصل بكابل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon PC chauffe-t-il quand je regarde une vidéo 8K ?",
+    "output": "Parce que décoder une vidéo 8K demande des milliards de calculs par seconde à votre carte graphique. En 2026, même si l'internet est rapide, c'est votre matériel qui doit faire le 'travail lourd' pour transformer les données en images. C'est un effort logistique interne intense.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic IP' vs 'Static IP'?",
+    "output": "A Dynamic IP changes every time you restart your modem. A Static IP never changes. In 2026, gamers and businesses love Static IPs because they make it easier to host servers or access cameras from far away. For normal users, Dynamic IP is safer and cheaper.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني 'إخفاء' شبكة الواي فاي الخاصة بي؟",
+    "output": "من إعدادات الراوتر، ابحث عن 'SSID Broadcast' واجعله 'Disabled'. الشبكة ستختفي من القوائم العامة، وسيكون عليك كتابة اسمها يدوياً للاتصال. في 2026، هي وسيلة رائعة لتقليل محاولات الاختراق من المتطفلين العابرين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Bande passante' (Bandwidth) ?",
+    "output": "C'est la largeur du tuyau. Plus elle est grande, plus vous pouvez faire passer de données en même temps. En 2026, avoir une grande bande passante permet à toute la famille de regarder des films différents sans que personne ne subisse de ralentissement. C'est la capacité logistique pure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is '2FA' (Two-Factor Authentication) and why is it vital in 2026?",
+    "output": "2FA means you need two things to log in: your password AND a code from your phone. Even if a hacker steals your password in 2026, they can't get in without your phone. It’s the single most important logistical step to protect your digital life.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'Guest Network' في راوترات 2026؟",
+    "output": "هي 'شبكة معزولة' للضيوف. هم يحصلون على الإنترنت، لكنهم لا يستطيعون رؤية أجهزتك الأخرى أو ملفاتك. في 2026، هي ضرورة أمنية؛ لا تعطي كلمة سر شبكتك الأساسية لأي شخص، حتى لو كان صديقاً، لحماية خصوصيتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les virus s'appellent-ils des 'Trojan' (Chevaux de Troie) ?",
+    "output": "Parce qu'ils se cachent à l'intérieur d'un programme qui a l'air inoffensif (comme un jeu gratuit). Une fois installé en 2026, le 'cheval' s'ouvre et libère les pirates dans votre système. C'est une tactique de ruse logistique vieille comme le monde, mais toujours efficace.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' in 2026 Satellite Internet (Starlink)?",
+    "output": "Because the satellites are in 'Low Earth Orbit' (very close), the ping is surprisingly good, around 25-40ms. In 2026, it’s almost as good as fiber for gaming, which is a logistical miracle for people living in the middle of the desert or on a boat.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'بينغ' يتأثر بجودة كابل الإيثرنت؟",
+    "output": "نعم، إذا كان الكابل تالفاً أو قديماً جداً (مثل Cat5). في 2026، الكابل المقطوع جزئياً يسبب ضياع البيانات، مما يجعل الراوتر يحاول إرسالها مجدداً، وهذا يرفع البينغ فوراً. استخدم دائماً كابلات **Cat6** على الأقل لضمان أقل بينغ ممكن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Cluster' de serveurs ?",
+    "output": "C'est un groupe de serveurs qui travaillent comme s'ils n'étaient qu'une seule machine. Si l'un tombe en panne en 2026, les autres reprennent le travail sans que vous ne remarquiez rien. C'est la base de la haute disponibilité logistique pour les sites comme Amazon ou Google.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Spectrum Analysis' in a Wi-Fi tool?",
+    "output": "It’s a graph that shows you exactly which frequencies are 'noisy'. In 2026, professional installers use spectrum analyzers to see invisible interference from power lines or neon signs. It helps find the 'silent spot' for perfect Wi-Fi. It’s like seeing the invisible colors of the air.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني الرمز 'dBm' في إشارة الواي فاي؟",
+    "output": "هو وحدة قياس قوة الإشارة. الرقم دائماً بالسالب؛ فمثلاً **-30dBm** هي إشارة ممتازة (قريبة جداً)، بينما **-80dBm** هي إشارة ضعيفة جداً وقد تنقطع. في 2026، إذا أردت استقراراً، حاول دائماً أن تكون إشارتك فوق **-60dBm**.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les cookies sont-ils nécessaires pour rester connecté ?",
+    "output": "Le cookie est comme un 'badge' que le site vous donne après votre connexion. À chaque nouvelle page, votre navigateur montre ce badge au site. En 2026, sans cookies, vous devriez retaper votre mot de passe à chaque fois que vous cliquez sur un lien. Une logistique de mémoire indispensable.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'End-to-End Encryption' (E2EE)?",
+    "output": "It means only the sender and the receiver can read the message. Not even the company (like WhatsApp) can see it. In 2026, it’s the gold standard for privacy. It’s like sending a letter in a box that only your friend has the key to open. Pure logistical security.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب وضع الراوتر داخل 'خزانة' خشبية؟",
+    "output": "لأن الخشب يمتص ويشتت الإشارة، والأهم من ذلك: الحرارة. الراوتر في 2026 هو حاسوب صغير يحتاج للتنفس. وضعه في مكان مغلق يرفع حرارته ويقلل من عمره الافتراضي ويجعل الإنترنت 'تهنج'. اتركه في الهواء الطلق ليعطيك أفضل ما عنده.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Botnet' ?",
+    "output": "C'est un réseau de milliers d'appareils piratés (PC, caméras, frigos) contrôlés à distance par un seul pirate. En 2026, ces 'zombies' sont utilisés pour attaquer des pays ou des banques en les inondant de trafic. C'est l'armée de l'ombre de la cyber-logistique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MU-MIMO' and why do I need it for a family of 5?",
+    "output": "MU-MIMO stands for 'Multi-User, Multiple Input, Multiple Output'. Older routers could only talk to one device at a time (very fast). In 2026, MU-MIMO allows the router to talk to 4 or 8 devices **simultaneously**. It’s like going from a one-lane road to an 8-lane highway. Everyone gets their data at once.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Firmware' ولماذا يجب تحديثه؟",
+    "output": "الـ **Firmware** هو 'نظام التشغيل' الداخلي للراوتر. تحديثه في 2026 ليس للرفاهية، بل لإغلاق ثغرات أمنية قديمة أو لتحسين توزيع الإشارة. الراوتر بدون تحديث هو مثل السيارة بدون صيانة؛ سيعمل لفترة لكنه سيخذلك في النهاية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les pirates utilisent-ils le 'Phishing' ?",
+    "output": "Parce qu'il est plus facile de tromper un humain que de pirater un serveur sécurisé. Le phishing en 2026 consiste à vous envoyer un mail qui ressemble à celui de votre banque pour que vous donniez vous-même votre mot de passe. C'est de la manipulation logistique sociale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jumbo Frames' in 2026 local networks?",
+    "output": "Jumbo Frames allow your network to send much larger pieces of data in one go (9000 bytes instead of 1500). In 2026, this is great for moving huge video files between your PC and a storage server, but it can cause problems on the normal internet. Only for pros in closed networks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني لمبة 'Internet' عندما تكون 'حمراء'؟",
+    "output": "تعني أن الراوتر متصل بالكهرباء وبالكابل، لكن 'سيرفر' الشركة لا يقبل دخولك. في 2026، قد يكون السبب خطأ في اسم المستخدم أو انتهاء الاشتراك. إذا كانت حمراء، جرب إدخال إعداداتك مجدداً أو اتصل بخدمة الزبائن لتفعيل حسابك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Mainframe' en 2026 ?",
+    "output": "C'est un ordinateur surpuissant utilisé par les banques ou les gouvernements pour traiter des millions de transactions par seconde. Contrairement aux serveurs classiques, un mainframe ne s'arrête JAMAIS, même pour les mises à jour. C'est le titan de la logistique de données massive.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'PoE Splitter'?",
+    "output": "It’s a device that takes a 'Power over Ethernet' cable and splits it back into a separate power plug and a data plug. In 2026, this lets you power non-PoE devices (like old tablets or cheap cameras) using a modern professional network switch. A great logistical hack for old tech.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تختفي بعض الملفات عند نقلها لـ 'فلاش ديسك' تالف؟",
+    "output": "لأن نظام الملفات في الفلاش ديسك لم يستطع 'كتابة' جدول العناوين بشكل صحيح. في 2026، هذا يسمى 'Data Corruption'. الملف قد يكون موجوداً فيزيائياً لكن الحاسوب لا يملك 'الخريطة' للوصول إليه. دائماً اختر 'Eject' قبل سحب الفلاش ديسك لتجنب هذا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la fibre optique est-elle faite de verre ?",
+    "output": "Parce que le verre pur est le meilleur matériau pour laisser passer la lumière sur des kilomètres sans qu'elle ne s'éteigne. En 2026, on utilise un verre si pur qu'une fenêtre de 10 km d'épaisseur serait aussi transparente qu'une vitre normale. C'est le triomphe de la logistique des matériaux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Anycast DNS'?",
+    "output": "It’s when a DNS provider (like 1.1.1.1) has hundreds of servers around the world with the same IP. In 2026, your request always goes to the one closest to you. This makes the 'lookup' time—the time it takes to find a site—almost zero. Logistics at the speed of light.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Technical Debt' in a 2026 home network?",
+    "output": "It's the mess of old Cat5 cables, dusty routers, and 'temporary' Wi-Fi extenders you installed years ago but never replaced. In 2026, this 'debt' causes crashes and slow speeds. You 'pay it back' by ripping out the old junk and installing a clean, unified Mesh system. It’s a logistical spring cleaning for your data.",
+    "lang": "en"
+  }
+]

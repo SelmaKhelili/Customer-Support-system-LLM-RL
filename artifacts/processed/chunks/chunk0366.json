@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment optimiser sa box pour le Télétravail ?",
+    "output": "Priorisez votre PC professionnel dans les réglages **QoS** (Quality of Service). En 2026, cela garantit que vos appels Zoom ou Teams passeront toujours avant les téléchargements de jeux de vos enfants. C'est la clé pour éviter que l'image ne se fige en pleine réunion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cat6a' vs 'Cat6' Ethernet cable?",
+    "output": "Cat6 is great for 1 Gbps up to 100 meters. Cat6a is 'augmented' and can handle **10 Gbps** over the same distance. In 2026, if you are wiring your house for the next 10 years, Cat6a is the better choice to future-proof your network for ultra-fast speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'Certificate Error' عند فتح بعض المواقع؟",
+    "output": "غالباً لأن 'تاريخ ووقت' جهازك غير مضبوطين بدقة. في 2026، شهادات الأمان (SSL) تعتمد على الوقت للتحقق من هويتها. تأكد من ضبط الساعة على 'التحديث التلقائي' في ويندوز أو هاتفك وسوف تختفي المشكلة فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Range Extender' (Répéteur) ?",
+    "output": "C'est un petit boîtier qui capte votre Wi-Fi et le renvoie plus loin. Attention : en 2026, un répéteur divise souvent votre vitesse par deux car il doit 'écouter' puis 'répéter'. Préférez un système **Mesh** pour garder toute votre vitesse partout.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DNS Leak' and why is it dangerous?",
+    "output": "A DNS leak happens when your VPN is on, but your computer still asks your ISP's DNS for website addresses. This means your ISP can still see which sites you are visiting. In 2026, always check `dnsleaktest.com` to make sure your VPN is actually private.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة كمية البيانات (Data) التي استهلكتها هذا الشهر؟",
+    "output": "في اشتراكات الألياف (Fiber) بالجزائر لعام 2026، الاستهلاك غير محدود (Illimité). لكن يمكنك دائماً التحقق من إحصائيات المودم في صفحة الإعدادات تحت قسم **Traffic Statistics** لرؤية حجم البيانات التي مرت عبر جهازك منذ آخر تشغيل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les jeux mobiles demandent-ils 'Autoriser la recherche d'appareils à proximité' ?",
+    "output": "C'est pour utiliser le protocole mDNS et trouver d'autres joueurs sur le même Wi-Fi pour des parties locales. En 2026, c'est aussi utilisé pour 'caster' le jeu sur votre télé ou votre tablette. C'est inoffensif si l'application est officielle.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart Connect'?",
+    "output": "It's a feature that combines 2.4GHz and 5GHz into one Wi-Fi name. The router automatically moves your device to the best band. In 2026, it's great for simplicity, but if you want full control over your gaming lag, it's often better to keep them separate.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني 'مزامنة السحابة' (Cloud Sync) ولماذا تبطئ الإنترنت؟",
+    "output": "هي عندما يقوم هاتفك برفع صورك وفيديوهاتك تلقائياً لـ Google Photos أو iCloud. في 2026، وبما أن جودة الصور أصبحت عالية جداً، فإن هذه المزامنة 'تخنق' سرعة الرفع (Upload) وتسبب لاغ (Lag) في الألعاب. يفضل ضبطها لتعمل في الليل فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est compatible Wi-Fi 6 ?",
+    "output": "Regardez l'étiquette sous l'appareil. Si vous voyez la mention **AX** (ex: AX1800 ou AX3000), c'est du Wi-Fi 6. Si vous voyez **AC**, c'est du Wi-Fi 5. En 2026, le Wi-Fi 6 est devenu la norme pour profiter pleinement des vitesses de la fibre optique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wired Backhaul' in a Mesh system?",
+    "output": "It means connecting your Mesh units together with an Ethernet cable instead of Wi-Fi. In 2026, this is the 'gold standard' for home networking. It ensures that the secondary units give you 100% of the speed without any wireless loss between the nodes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'بينغ' يتأثر بطول كابل الإيثرنت؟",
+    "output": "نظرياً نعم، لكن عملياً لا تلاحظ أي فرق حتى يتجاوز طول الكابل **100 متر**. في منزل عادي عام 2026، استخدام كابل بطول 10 أو 20 متراً لن يضيف حتى 1 ميلي ثانية من التأخير. الكابل دائماً أسرع من الواي فاي مهما كان طوله.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Hoax' en informatique ?",
+    "output": "C'est une fausse rumeur ou une légende urbaine (ex: 'Partage ce message sinon ton Wi-Fi sera payant'). En 2026, avec l'IA, les hoaxes sont plus crédibles. Ne croyez jamais les messages alarmistes qui vous demandent de modifier des réglages système sans vérifier sur un site officiel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SSID' and can it be emojis?",
+    "output": "SSID is just your Wi-Fi name. And yes, in 2026, most modern routers allow you to use emojis in the name (like 🏠_Wi-Fi). However, some older devices (like smart plugs) might get confused and fail to connect, so it's better to stick to letters and numbers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنخفض السرعة عند استخدام 'موزع' (Splitter) إيثرنت رخيص؟",
+    "output": "لأن الموزعات الرخيصة (بدون كهرباء) تقوم بـ 'تقسيم' الأسلاك فعلياً، مما يحد السرعة بـ **10 Mbps** فقط. في 2026، يجب دائماً استخدام **Gigabit Switch** (يحتاج كهرباء) لتوزيع الإنترنت على عدة أجهزة مع الحفاظ على السرعة الكاملة لكل جهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment tester la stabilité de son Ping sur Windows ?",
+    "output": "Ouvrez l'invite de commande (CMD) et tapez `ping google.com -t`. Laissez tourner pendant une minute. Si le temps (ms) est stable, votre ligne est saine. Si vous voyez 'Délai d'attente dépassé' ou des sauts à 500ms, vous avez un problème de stabilité en 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Day Vulnerability'?",
+    "output": "It's a security hole in software that the creators don't know about yet. Hackers have 'zero days' to exploit it before a fix is made. In 2026, this is why keeping your router firmware updated is crucial—it's your first line of defense against new threats.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Dark Mode' وهل يوفر إنترنت؟",
+    "output": "الوضع المظلم يغير ألوان الشاشة فقط لراحة العين وتوفير بطارية شاشات OLED. هو لا يوفر في استهلاك البيانات (Data) نهائياً في 2026. التحميل هو نفسه سواء كانت الشاشة بيضاء أو سوداء، لكنه بالتأكيد يجعل التصفح الليلي ألطف بكثير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les sites web utilisent-ils des 'Cookies' ?",
+    "output": "Pour se souvenir de vous (votre panier, votre langue, votre session). Sans cookies en 2026, vous devriez vous reconnecter à chaque fois que vous changez de page sur un site. C'est pratique, mais c'est aussi utilisé pour le ciblage publicitaire.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Ethernet over Power' (Powerline)?",
+    "output": "It's using your home's electrical wiring to send internet signals. It's great if you can't drill holes for cables. However, in 2026, it can be unstable if you have noisy appliances like hair dryers or old fridges on the same circuit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا كان 'الويفي' يصل لغرفة واحدة فقط؟",
+    "output": "1. غير مكان المودم ليكون في مركز البيت. 2. ارفعه عن الأرض (ضعه فوق خزانة). 3. إذا ظل المشكل قائماً في 2026، فالحل هو شراء **Wi-Fi Extender** أو الأفضل نظام **Mesh** لتغطية المساحات الكبيرة والزوايا الميتة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Latence de Bout en Bout' ?",
+    "output": "C'est le temps total mis par une info pour aller de votre doigt sur la souris jusqu'au serveur et revenir à votre écran. En 2026, avec la fibre et les écrans 240Hz, on arrive à une latence si basse que l'action semble se produire instantanément.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7's 6GHz Band'?",
+    "output": "It's a brand new 'highway' for Wi-Fi. Most old devices use 2.4 or 5GHz, which are crowded. The 6GHz band in 2026 is empty and ultra-wide, allowing for massive speeds and almost zero interference from your neighbors' Wi-Fi.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا يجب أن أترك 'بلوتوث' هاتفي مشتغلاً طوال الوقت؟",
+    "output": "في 2026، ترك البلوتوث يستهلك القليل من البطارية، لكن الأهم أنه قد يُستخدم لتتبع موقعك داخل المحلات التجارية أو حتى كمداخل لثغرات أمنية نادرة. من الأفضل إطفاؤه إذا كنت لا تستخدم سماعات أو ساعة ذكية حالياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer les publicités au niveau du routeur ?",
+    "output": "La méthode pro en 2026 est d'utiliser un **Pi-Hole** ou un DNS comme **AdGuard DNS**. En changeant les réglages DNS de votre box, vous bloquez les publicités sur TOUS les appareils de la maison, même sur les applications mobiles et les Smart TV.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jumbo Frames' in local networking?",
+    "output": "Jumbo Frames allow your network to send larger packets of data (up to 9000 bytes instead of 1500). It's great for moving huge files between two PCs in 2026, but it can cause issues with internet connectivity, so keep it off unless you know what you're doing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping Spiking' وكيف أتخلص منه؟",
+    "output": "هو عندما يقفز البينغ فجأة من 40ms إلى 500ms لثوانٍ ثم يعود. سببه في 2026 غالباً تطبيقات 'التحديث التلقائي' أو شخص آخر بدأ يشاهد فيديو 4K. الحل هو تفعيل **Limit Bandwidth** من إعدادات المودم لكل جهاز متصل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les techniciens testent-ils la 'Puissance Optique' ?",
+    "output": "Ils mesurent si le signal laser qui arrive dans votre fibre est assez fort (entre -15 et -25 dBm). Si le signal est trop faible en 2026, vous aurez des déconnexions dès qu'il pleut ou qu'il fait trop chaud. C'est la base d'une installation fibre réussie.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and why does it break voice chat?",
+    "output": "Double NAT happens when two routers are both trying to assign IPs. This confuses the 'handshake' needed for voice chat in games or apps like Discord. In 2026, it often leads to people being able to hear you, but you not being able to hear them.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني جعل 'البلايستيشن' يحمل الألعاب بسرعة أكبر؟",
+    "output": "1. استخدم كابل إيثرنت (إجباري للسرعة القصوى). 2. ضع الجهاز في 'Rest Mode'؛ نظام التحميل في هذا الوضع أسرع. 3. غير الـ DNS لـ `8.8.8.8`. في 2026، هذه الخطوات تضمن لك استغلال كامل سرعة الفايبر في التحميل.",
+    "lang": "ar"
+  }
+]

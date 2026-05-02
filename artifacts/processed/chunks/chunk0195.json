@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "أريد الحصول على رمز الـ PUK الخاص بي.",
+    "output": "يمكنك الحصول على رمز الـ PUK عبر تطبيقنا في قسم 'إدارة الخط' أو بالاتصال بخدمة العملاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je payer ma facture par prélèvement automatique ?",
+    "output": "Oui, fournissez votre RIB en agence ou sur votre espace client pour activer le prélèvement automatique mensuel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How to set up data usage alerts?",
+    "output": "In your phone settings under 'Data Usage', you can set a warning level that notifies you when you reach a certain limit.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أقوم بتفعيل عرض الـ 100 جيجا الجديد؟",
+    "output": "لتفعيل عرض الـ 100 جيجا، أرسل الكود '100G' في رسالة نصية إلى الرقم 1100.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que vous proposez des forfaits pour les entreprises ?",
+    "output": "Oui, nous avons une gamme 'Business' avec des flottes mobiles et des solutions de fibre dédiée pour les pros.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I’m having trouble with slow speeds on my Fiber connection during peak hours.",
+    "output": "This is likely due to local network congestion. Try switching your router to the 5GHz frequency band and ensuring your firmware is up to date.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خدمة 'الرقم الموحد' لشركتي الصغيرة؟",
+    "output": "يمكنك طلب خدمة الرقم الموحد (9200) عبر بوابة مبيعات الشركات، وسيقوم فريقنا الفني بربطه بسنترال شركتك خلال 3 أيام عمل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon téléphone capte la 4G mais pas la 5G, même si je suis dans une zone couverte.",
+    "output": "Assurez-vous que le mode '5G On' est activé dans vos réglages réseau et que votre carte SIM est bien un modèle compatible 5G.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between a dynamic and static IP address?",
+    "output": "A dynamic IP changes periodically, while a static IP remains the same. Static IPs are better for hosting servers or remote access applications.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد الحصول على عرض أسعار لخدمة 'الإنترنت المخصص' (DIA) لمكتبي.",
+    "output": "يمكنك تزويدنا بموقع المكتب والسرعة المطلوبة عبر البريد الإلكتروني المخصص للشركات، وسنرسل لك عرضاً تقنياً ومالياً خلال 24 ساعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer un VPN directement sur mon routeur ?",
+    "output": "Connectez-vous à l'interface du routeur, allez dans 'Paramètres Avancés' > 'VPN', et entrez les informations fournies par votre fournisseur VPN (L2TP/IPSec).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why is my 5G upload speed much lower than the download speed?",
+    "output": "5G technology is typically designed to prioritize download traffic. Upload speeds depend heavily on your distance from the tower and the specific frequency band being used.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تمديد كابل الألياف البصرية داخل منزلي لمسافة أطول؟",
+    "output": "لا ننصح بتحريك كابل الألياف يدوياً لتجنب الكسر. يرجى طلب 'خدمة نقل المودم' ليقوم فني مختص بتمديد الكابل بشكل آمن.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon routeur clignote en orange, qu'est-ce que cela signifie ?",
+    "output": "Le clignotement orange indique généralement que le routeur est en cours de mise à jour ou qu'il attend une synchronisation avec le réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I enable 'Wi-Fi Calling' on my device?",
+    "output": "Go to Settings > Phone > Wi-Fi Calling and toggle it on. This allows you to make calls over a Wi-Fi network when cellular signal is weak.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أواجه مشكلة في تفعيل التجوال في دولة قطر.",
+    "output": "تأكد من اختيار الشبكة يدوياً واختيار المشغل الشريك (Ooredoo أو Vodafone) وتفعيل 'تجوال البيانات' من إعدادات الهاتف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il possible de limiter la bande passante pour les invités ?",
+    "output": "Oui, la plupart des routeurs permettent de créer un 'Réseau Invité' avec une limite de vitesse spécifique pour ne pas ralentir votre connexion principale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What are 'Small Cells' in a 5G network?",
+    "output": "Small cells are low-power wireless access points that operate in short range to increase network capacity and coverage in dense urban areas.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حماية الراوتر من الاختراق؟",
+    "output": "ننصح بتغيير كلمة سر المسؤول الافتراضية، وتفعيل تشفير WPA3، وإيقاف خاصية الوصول عن بعد (Remote Management).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment vérifier si mon adresse est raccordée à la fibre ?",
+    "output": "Vous pouvez utiliser notre carte de couverture en ligne en saisissant votre adresse postale ou votre numéro de ligne fixe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I need a secondary SIM card for my tablet using the same data pool. How?",
+    "output": "You can order a 'Data-Only SIM' as an add-on to your existing plan for a small monthly fee to share your primary data allowance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل باقة 'الإنترنت اللا محدود' تخضع لسياسة الاستخدام العادل؟",
+    "output": "باقاتنا اللا محدودة للمنزلي لا تخضع لسياسة الاستخدام العادل، بينما قد تخضع بعض باقات الموبايل لتقليل السرعة بعد استهلاك 100 جيجابايت يومياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un routeur tiers à la place de celui fourni par l'opérateur ?",
+    "output": "Oui, à condition qu'il supporte les protocoles de votre connexion (comme PPPoE ou DHCP) et que vous disposiez de vos identifiants de connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What happens to my number if I don't recharge for 90 days?",
+    "output": "If a prepaid line is not recharged for 90 days, it enters a grace period before the number is eventually deactivated and recycled.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تحويل هاتفي لاستقبال المكالمات فقط ومنع الصادرة.",
+    "output": "يمكنك تفعيل 'حظر المكالمات الصادرة' بطلب الكود *33*0000# (حيث 0000 هو الرمز الافتراضي).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I’m moving to a new apartment. How do I transfer my fiber service?",
+    "output": "You can request a 'Relocation' via the app. Provide your new address and moving date; we will schedule a technician to set up the connection at your new home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين التردد 2.4 جيجاهرتز و5 جيجاهرتز في الواي فاي؟",
+    "output": "تردد 2.4 جيجاهرتز يوفر تغطية أوسع واختراقاً أفضل للجدران، بينما يوفر 5 جيجاهرتز سرعات أعلى وتداخلاً أقل ولكن لمسافات قصيرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon téléphone est compatible avec la technologie VoWi-Fi ?",
+    "output": "Allez dans les réglages de votre téléphone, section 'Appels'. Si l'option 'Appels Wi-Fi' apparaît, votre appareil est compatible et peut être activé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I received an SMS about a 'Fair Usage Policy' (FUP). What does it mean?",
+    "output": "FUP means that after consuming a very high amount of data, your speed is temporarily reduced to ensure all users have fair access to the network bandwidth.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط هاتفي بالإنترنت عبر كابل إيثرنت بدلاً من الواي فاي؟",
+    "output": "نعم، يمكنك ذلك باستخدام محول (Adapter) من نوع USB-C إلى Ethernet وتوصيل الكابل مباشرة بهاتفك للحصول على سرعة مستقرة جداً.",
+    "lang": "ar"
+  }
+]

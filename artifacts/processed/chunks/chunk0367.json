@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi un 'Proxy' par rapport à un 'VPN' ?",
+    "output": "Un Proxy change l'adresse IP de votre navigateur uniquement. Un VPN crée un tunnel sécurisé pour TOUT votre appareil. En 2026, le Proxy est utile pour contourner un blocage léger, mais seul le VPN protège réellement vos données contre l'espionnage.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Dynamic Range' in Wi-Fi signals?",
+    "output": "It's the ratio between the strongest and weakest signal a router can handle. In 2026, good routers have a high dynamic range, meaning they can still 'hear' your phone even if it's very far away or behind a thick wall with lots of noise.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني ويندوز 'إعادة ضبط الشبكة' (Network Reset)؟",
+    "output": "هذا هو 'الحل النووي' لمشاكل الاتصال. هو يقوم بمسح كل تعريفات الشبكة وإعادتها لحالة المصنع. نستخدمه في 2026 إذا كان الواي فاي يعمل في كل البيت إلا في حاسوبك، وغالباً ما يحل مشاكل الـ 'No Internet Access' الغامضة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne est victime de 'Crosstalk' ?",
+    "output": "C'est un problème d'ADSL où les fils de cuivre se parasitent entre eux. En 2026, si votre internet se coupe dès que le voisin reçoit un appel téléphonique, c'est du crosstalk. La seule vraie solution est de passer à la Fibre Optique qui est insensible à cela.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Fiber to the Curb' (FTTC)?",
+    "output": "It's a compromise. Fiber goes to a box on your street, and then old copper wires go to your house. It's faster than ADSL but slower than 'Fiber to the Home' (FTTH). In 2026, always check which one you are getting, as FTTH is much more reliable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Firewall' وهل يجب أن أفعله في المودم؟",
+    "output": "جدار الحماية هو حارس البوابة. هو يراقب البيانات القادمة من الإنترنت ويمنع 'الطلبات' غير المصرح بها من الدخول لجهازك. في 2026، يجب أن تتركه دائماً **مفعلاً (ON)** في إعدادات المودم لأنه خط الدفاع الأول ضد الاختراق.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les sites 'HTTPS' sont-ils plus sûrs ?",
+    "output": "Le 'S' signifie Sécurisé. Cela veut dire que tout ce que vous tapez (mots de passe, cartes bancaires) est crypté avant de quitter votre PC. En 2026, ne donnez jamais d'informations sensibles sur un site qui n'affiche pas le petit cadenas vert dans la barre d'adresse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' in satellite internet vs fiber?",
+    "output": "Fiber is light traveling in a straight glass pipe (very low latency). Satellite is data going to space and back (very high latency). Even in 2026, fiber is king for gaming, while satellite is great for remote deserts where cables can't reach.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Anycast' routing and how does it help 2026 internet speed?",
+    "output": "Anycast is a routing trick where multiple servers across the globe share the same IP address. When you make a request, the network automatically sends it to the 'nearest' one. In 2026, this is why global sites like Cloudflare or Google feel like they are hosted right next door in Algiers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'Wi-Fi Extender' الرخيص يحل مشكلة التغطية فعلاً؟",
+    "output": "في الحقيقة، هو غالباً ما يزيد الطين بلة. المقويات الرخيصة تستقبل الإشارة الضعيفة أصلاً ثم تعيد بثها، مما يضاعف 'البينغ' ويقلل السرعة للنصف. في 2026، إذا كنت تريد تغطية حقيقية، فاستثمر في نظام **Mesh** أو كابل إيثرنت مباشر؛ لا تشتري 'خردة' تزيد من أعصابك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Latence de Propagation' dans une fibre optique ?",
+    "output": "C'est le temps physique mis par la lumière pour traverser le verre. Même si la lumière va vite, elle perd environ 30% de sa vitesse dans le verre par rapport au vide. En 2026, c'est ce qui explique qu'on aura toujours au moins 15-20ms de ping vers l'Europe, peu importe la puissance de votre box.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DNS over HTTPS' (DoH) and should I enable it?",
+    "output": "DoH encrypts your DNS queries so your ISP (and hackers) can't see which websites you are looking up. In 2026, it's a huge privacy win. Most modern browsers let you toggle it in 'Privacy & Security' settings. It's like sending your mail in a locked box instead of a postcard.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب أجهزة التلفاز الذكية (Smart TV) كابل إيثرنت رغم وجود الواي فاي؟",
+    "output": "لأن بث محتوى **4K** أو **8K** في 2026 يتطلب تدفقاً ثابتاً جداً للبيانات. الواي فاي قد يتذبذب إذا قام أحدهم بتشغيل الميكروويف أو أغلق باباً. الكابل يضمن لك 'أنبوباً' مخصصاً لا يتأثر بالتشويش، مما يمنع تقطع الصورة في أهم لقطة من الفيلم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon adresse IP locale commence-t-elle souvent par 192.168... ?",
+    "output": "C'est une convention mondiale pour les réseaux privés. Ces adresses sont 'réservées' pour l'usage interne et ne peuvent pas être vues directement depuis l'internet public. En 2026, c'est ce qui permet à 50 appareils chez vous de partager une seule connexion officielle sans se mélanger les pinceaux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cellular Backhaul' in 2026 logistics?",
+    "output": "It's when a Wi-Fi network uses a 5G/6G signal as its primary internet source instead of a cable. This is vital for remote events or construction sites in Algeria where laying fiber isn't possible yet. It’s basically a high-speed 'bridge' between the air and your local devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'نطاق التردد' (Bandwidth) و 'السرعة الحقيقية' (Throughput)؟",
+    "output": "الباندويث هو حجم الطريق (مثلاً 100 ميغا)، أما الـ **Throughput** فهو عدد السيارات التي تمر فعلاً في الثانية. في 2026، قد يكون لديك طريق واسع لكن 'الزحام' (التشويش أو ضغط السيرفر) يجعلك تسير ببطء. دائماً ركز على النتيجة النهائية في اختبار السرعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Atténuateur Optique' ?",
+    "output": "C'est un petit composant qui 'freine' le signal laser s'il est trop fort. On l'utilise rarement chez les particuliers, mais en 2026, si vous habitez juste à côté du central (NRO), le signal peut être si puissant qu'il 'éblouit' le modem. L'atténuateur sert alors de lunettes de soleil pour la fibre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7's 320MHz Channel'?",
+    "output": "In 2026, Wi-Fi 7 doubles the 'width' of the Wi-Fi road from 160MHz to 320MHz. Imagine going from a 4-lane highway to an 8-lane highway. It allows for massive file transfers (multi-gigabit) between devices in your house without any bottlenecks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أحمي خصوصيتي عند استخدام 'الواي فاي العام' في 2026؟",
+    "output": "القاعدة الأولى: لا تدخل لحساباتك البنكية. القاعدة الثانية: استخدم **VPN** موثوق لتشفير بياناتك. في 2026، الهاكرز يمكنهم إنشاء شبكة وهمية بنفس اسم المقهى 'Free_WiFi' ليسرقوا معلوماتك بمجرد اتصالك. كن ذكياً ولا تثق بأي شبكة مجانية بدون حماية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les gamers préfèrent-ils le mode 'NAT Type 1' (Open) ?",
+    "output": "Parce que cela signifie que votre console peut communiquer avec n'importe quel autre joueur sans aucune restriction du pare-feu. En 2026, un NAT 'Strict' ou 'Type 3' vous empêchera de rejoindre des groupes vocaux ou de trouver des parties rapidement. C'est le Graal de la connectivité gaming.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Network Congestion' at the OLT level?",
+    "output": "The **OLT** is the big machine at the ISP that manages thousands of fiber lines. If too many people in the same district are using 100% of their bandwidth at 8 PM, the OLT can get 'congested.' In 2026, logistics upgrades aim to make these machines more powerful to handle the evening rush.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني وجود 'ضجيج' (Noise) في خط الإنترنت؟",
+    "output": "في كابلات النحاس (ADSL)، الضجيج هو تداخل كهربائي من أسلاك الكهرباء أو المصاعد القريبة. في الألياف (2026)، لا يوجد ضجيج كهربائي، ولكن هناك 'تشتت ضوئي' إذا كان الكابل متسخاً. النتيجة واحدة: بيانات ضائعة وإنترنت متقطعة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Point de Présence' (PoP) ?",
+    "output": "C'est un centre de données local où les grands fournisseurs de contenu (Netflix, Facebook) installent leurs équipements pour être plus proches des utilisateurs. En 2026, avoir un PoP à Alger réduit drastiquement le temps de réponse pour charger vos stories ou vos vidéos préférées.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'P2P' (Peer-to-Peer) and why do ISPs throttle it?",
+    "output": "P2P is direct sharing between users (like BitTorrent). It consumes huge amounts of 'Upload' bandwidth. In 2026, some ISPs might slow it down to prevent the network from crashing, but with Fiber’s high capacity, this 'throttling' is becoming less common in Algeria.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تفشل عملية 'تحديث المودم' (Firmware Update) أحياناً؟",
+    "output": "غالباً بسبب انقطاع الكهرباء أو الإنترنت أثناء العملية. في 2026، تحديث المودم هو مثل 'عملية جراحية للمخ'؛ إذا انقطع التيار، قد يصبح الجهاز 'Brick' (مجرد قطعة بلاستيك لا تعمل). دائماً تأكد من استقرار الكهرباء قبل الضغط على 'Update'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi est-il 'instable' près du micro-ondes ?",
+    "output": "C'est physique ! Le micro-ondes fonctionne sur la fréquence **2.4GHz**, exactement comme le vieux Wi-Fi. Quand vous chauffez votre pizza, les ondes s'échappent légèrement et 'écrasent' le signal internet. En 2026, passez au **5GHz** ou **6GHz** pour cuisiner et surfer en même temps sans bug.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'VLAN Tagging' in prosumer networks?",
+    "output": "It’s a way to separate one physical network into multiple 'virtual' ones. In a 2026 smart home, you might use VLANs to keep your 'insecure' smart light bulbs on a separate network from your private work laptop. It’s like having invisible walls inside your router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التشغيل بلمسة واحدة' (WPS) وهل هي آمنة؟",
+    "output": "هي زر يسمح لك بالاتصال دون كتابة الباسوورد. مريحة؟ نعم. آمنة؟ لا! في 2026، تعتبر ثغرة أمنية كبرى لأن الهاكرز يمكنهم تخمين كود الـ WPS في وقت قصير. نصيحة المحترفين: عطل هذه الخاصية فوراً واستخدم الباسوورد التقليدي دائماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi le 'Ping d'Héritage' ?",
+    "output": "C'est un terme ironique pour désigner les gens qui ont encore 150ms de ping parce qu'ils sont restés sur de vieux câbles en cuivre. En 2026, avec la généralisation de la fibre, avoir un ping élevé est devenu une anomalie technique ou le signe d'un matériel préhistorique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Load Balancing' for small businesses?",
+    "output": "It’s using two internet connections (e.g., Fiber + 5G) at the same time. A special router balances the traffic between them. If the fiber cable gets cut during roadworks in 2026, the 5G kicks in instantly, and your business never goes offline. Zero downtime logistics.",
+    "lang": "en"
+  }
+]

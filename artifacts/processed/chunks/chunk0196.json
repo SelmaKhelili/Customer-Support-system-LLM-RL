@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi ma latence (Ping) est-elle élevée dans les jeux en ligne ?",
+    "output": "Une latence élevée peut être due à l'utilisation du Wi-Fi ou à un serveur de jeu trop éloigné. Utilisez un câble Ethernet pour minimiser le délai.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I change the Wi-Fi password for my guest network?",
+    "output": "Log into your router's admin panel, navigate to 'Guest Network settings', and update the 'WPA Pre-shared Key' field. Save to apply.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد حجز موعد لصيانة المودم في منزلي.",
+    "output": "يمكنك حجز موعد صيانة عبر تطبيقنا باختيار 'الدعم الفني' ثم 'طلب زيارة فنية'، وسيتم تأكيد الموعد عبر رسالة نصية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment désactiver les mises à jour automatiques d'applications sur données mobiles ?",
+    "output": "Dans le Google Play Store ou l'App Store, allez dans les paramètres et sélectionnez 'Mettre à jour via Wi-Fi uniquement'.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Millimeter Wave' (mmWave) in 5G?",
+    "output": "mmWave is a high-frequency spectrum that offers ultra-fast speeds but has a very short range and can be blocked by obstacles like walls or trees.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل توفرون باقات انترنت مخصصة لأجهزة الـ GPS لتتبع السيارات؟",
+    "output": "نعم، لدينا باقة 'M2M' المخصصة للأجهزة الذكية، وهي توفر كميات بيانات صغيرة وبأسعار منخفضة جداً تناسب أجهزة التتبع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon routeur supporte-t-il le Wi-Fi 6 ?",
+    "output": "Vérifiez l'étiquette sous le routeur. S'il mentionne la norme '802.11ax', alors il est compatible avec le Wi-Fi 6.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I want to set a spending cap on my monthly roaming charges.",
+    "output": "You can enable a 'Roaming Limit' in the billing settings of our portal to automatically cut off data once you reach a specific dollar amount.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني الحصول على عنوان IP ثابت (Static IP) لمنزلي؟",
+    "output": "العنوان الثابت متاح عادةً لباقات الأعمال، ولكن يمكنك طلبه كخدمة إضافية مقابل رسوم شهرية عبر الاتصال بخدمة العملاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre un modem et un routeur ?",
+    "output": "Le modem apporte internet dans votre maison, tandis que le routeur distribue cette connexion à vos différents appareils via Wi-Fi ou Ethernet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I factory reset my router?",
+    "output": "Find the small 'Reset' hole on the back of the device. Use a paperclip to press and hold it for 10 seconds until the lights flash.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تفعيل ميزة 'التنبيه بالمكالمات' أثناء انشغال الخط.",
+    "output": "يمكنك تفعيل خدمة 'انتظار المكالمات' بطلب الكود *43# ليظهر لك تنبيه عند تلقي مكالمة أخرى أثناء حديثك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment augmenter la portée de mon signal Wi-Fi sans acheter de matériel ?",
+    "output": "Placez votre routeur dans un endroit central et surélevé, loin des autres appareils électroniques comme les micro-ondes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'SIM PIN' and where can I find it?",
+    "output": "The SIM PIN is a 4-digit security code. You can find the default PIN on the plastic card holder your SIM came with.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إلغاء الاشتراك في خدمة الرسائل الإخبارية؟",
+    "output": "لإلغاء الاشتراك، أرسل كلمة 'قف' أو 'UNSUB' إلى الرقم الذي يرسل لك هذه الرسائل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm experiencing jitter while using VoIP. How can I fix this?",
+    "output": "Jitter is often caused by network congestion. Try enabling Quality of Service (QoS) on your router to prioritize voice traffic over data downloads.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل باقة 'سوشيال ميديا' فقط؟",
+    "output": "يمكنك تفعيل باقة التواصل الاجتماعي اللامحدودة بطلب الكود *210#، والتي تغطي تطبيقات واتساب، فيسبوك، وإنستغرام.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre la fibre FTTH et FTTB ?",
+    "output": "Le FTTH arrive directement jusqu'à votre salon, tandis que le FTTB s'arrête au pied de l'immeuble et utilise le cuivre pour les derniers mètres.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update the firmware on my provider-supplied router?",
+    "output": "Most modern routers update automatically overnight. To do it manually, log into the admin panel and check the 'System Tools' or 'Update' section.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تفعيل شريحة ثانية (Data SIM) لجهاز الآيباد.",
+    "output": "يمكنك استخراج شريحة بيانات إضافية مرتبطة بنفس رصيد باقتك الأساسية مقابل رسوم شهرية بسيطة عبر زيارة أقرب فرع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon téléphone repasse-t-il en 3G à l'intérieur des bâtiments ?",
+    "output": "Les fréquences 4G/5G ont parfois du mal à pénétrer les murs épais. L'activation des 'Appels Wi-Fi' peut aider à maintenir une bonne connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How can I block premium rate numbers from my phone bill?",
+    "output": "You can enable 'Premium SMS Barring' in your account security settings to prevent accidental subscriptions to costly third-party services.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة استهلاك كل تطبيق للبيانات بشكل منفصل؟",
+    "output": "من إعدادات الهاتف، اختر 'الاتصالات' ثم 'استخدام البيانات'، وستظهر لك قائمة بالتطبيقات مرتبة حسب الأكثر استهلاكاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer le contrôle parental sur mon décodeur TV ?",
+    "output": "Allez dans les paramètres du décodeur, choisissez 'Sécurité' et définissez un code PIN pour verrouiller les chaînes adultes ou payantes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'Network Selection' setting in my mobile menu?",
+    "output": "By default, it's 'Automatic'. If you're near a border and roaming is expensive, you can set it to 'Manual' to stay on your home network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يدعم الراوتر الخاص بي تقنية Beamforming؟",
+    "output": "إذا كان الراوتر من الفئة الحديثة (Wi-Fi 5 أو 6)، فهو يدعمها غالباً. تساعد هذه التقنية في توجيه الإشارة مباشرة نحو جهازك بدلاً من بثها في كل اتجاه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon débit fibre est lent en Wi-Fi mais rapide par câble, pourquoi ?",
+    "output": "Le Wi-Fi est sujet aux interférences et à la distance. Le câble Ethernet offre une connexion directe sans perte de signal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find my router's MAC address?",
+    "output": "The MAC address is usually printed on a sticker at the bottom or back of the router, labeled as 'MAC' or 'Physical Address'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تفعيل خدمة 'سلفني' لأن رصيدي نفذ.",
+    "output": "يمكنك الحصول على رصيد طوارئ بطلب الكود *400#، وسيتم خصم المبلغ عند قيامك بعملية الشحن القادمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment changer le canal Wi-Fi pour éviter les interférences des voisins ?",
+    "output": "Accédez à l'interface de gestion du routeur, allez dans 'Sans fil' et changez le canal vers 1, 6 ou 11 pour le 2.4GHz.",
+    "lang": "fr"
+  }
+]

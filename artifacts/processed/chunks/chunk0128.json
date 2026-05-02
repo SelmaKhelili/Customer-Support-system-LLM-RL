@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "I'm so sick of this terrible service. My calls drop every single day on my commute. Fix it or I'm leaving.",
+    "output": "I hear how incredibly annoying it is to deal with dropped calls every day. Let's get this sorted. Can you provide the specific zip codes or highway route where this happens? I can check our coverage maps for known dead zones or submit a network ticket to our engineers to investigate tower congestion in that specific area.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why the hell is my internet down AGAIN? I work from home and you guys are costing me money!",
+    "output": "I know how critical a stable connection is when you work from home, and I apologize for the disruption. I'm checking the network status in your area now. There is a confirmed fiber cut affecting your neighborhood, and our crews are already on-site. The estimated time for repair is 2 hours. I will add a credit for the day's outage to your next bill.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Explain to me why I have to pay for a router I already returned a month ago! This is literally theft.",
+    "output": "I realize it's upsetting to see a charge for equipment you already returned. Let's fix this right away. Do you happen to have the UPS tracking number or the return receipt from the store? Once I can verify the tracking scan, I will immediately reverse the unreturned equipment fee and ensure it doesn't show up on future bills.",
+    "lang": "en"
+  },
+  {
+    "instruction": "You people charged me twice for my bill this month. Give me my money back right now.",
+    "output": "I understand your alarm at seeing a double charge. Looking at your payment history, it appears the AutoPay triggered on the 15th, but a manual payment was also submitted via the app on the 14th. I can process a refund for the duplicate payment directly back to your card, which usually takes 3-5 business days to clear.",
+    "lang": "en"
+  },
+  {
+    "instruction": "This is ridiculous! I specifically asked to NOT have international roaming on, and now I have a $200 bill!",
+    "output": "I can see why a $200 unexpected charge is highly concerning, especially if you requested a block. I'm looking at the notes from your last interaction, and I do see the request. It seems the roaming block wasn't properly applied to the network side. This is our error. I am wiping the $200 roaming charges from your bill entirely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Stop sending me to automated menus! I want a real human to explain why my data is so slow!",
+    "output": "You've got a human right here, and I'm happy to help. I know navigating automated systems is frustrating. Regarding your data speed, you have reached the 50GB premium data limit on your unlimited plan for this month. During times of high network traffic, your speeds are temporarily deprioritized until your next billing cycle begins in 4 days.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Cancel my account. Just cancel it. I'm done arguing with your company about these hidden fees.",
+    "output": "I'm genuinely sorry we've made you feel this way, and I respect your decision if you wish to leave. Before I process the cancellation, I want to ensure you don't face any surprise early termination fees. Your contract still has 3 months remaining. Would you like me to look into removing those disputed fees first to see if we can resolve the root issue?",
+    "lang": "en"
+  },
+  {
+    "instruction": "My kids can't even play their Xbox because your internet is a joke. 1000 Mbps is a lie!",
+    "output": "I understand the frustration when the speeds you're paying for aren't reflecting in your home. Often with consoles, Wi-Fi interference causes massive lag. Is the Xbox connected via Wi-Fi or directly with an Ethernet cable? If we hardwire the console to the router, you should see those gigabit speeds immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm furious! The technician didn't even show up today, and I took the whole day off work!",
+    "output": "I completely understand why you are angry. Taking time off work only for a no-show is unacceptable. Let me contact dispatch right now to find out exactly what happened to your technician. In the meantime, I am applying a $50 credit to your account for the missed appointment. Let's get someone out to you first thing tomorrow.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Please, please help me! I think someone swapped my SIM card, my phone suddenly says 'No Service' and I can't access my bank!",
+    "output": "Take a deep breath, I am here to help. I am locking your account immediately to prevent any further unauthorized access. It does look like a SIM swap was initiated an hour ago. I have just reversed it and deactivated the fraudulent SIM. Let's update your account PIN and set up additional security questions right now.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quick! My husband's phone was just stolen out of his hand, how do we wipe it before they see our photos?",
+    "output": "I'm so sorry that happened, but we can secure the device. I'm instantly blocking the device's IMEI and suspending the service on our network. To wipe the photos, you need to use Apple's 'Find My' or Google's 'Find My Device' from a computer to issue a remote erase command. As soon as the thief connects to Wi-Fi, it will wipe completely.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Emergency! I'm stranded on the side of the road and my phone says I have no data left to use maps!",
+    "output": "That's a stressful situation. Don't worry about the limit right now. I have just added an emergency 5GB data pass to your line completely free of charge. You might need to toggle Airplane Mode on and off for a second to refresh the connection. Your GPS and maps should be working in just a moment.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I accidentally clicked a text link saying my bill was unpaid, and I entered my password! What do I do?!",
+    "output": "Thank you for contacting us immediately. That was definitely a phishing attempt. I am force-logging out all devices currently logged into your account and sending a secure password reset link to your email address. I also highly recommend changing the password for your email and checking your bank statements if you entered any card info.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Help! My toddler grabbed my phone and now everything is in Chinese and I can't read the menus to fix it!",
+    "output": "We can fix this without needing to read the screen! On an iPhone, ask Siri, 'Change my language to English.' If it's an Android, hold the home button for Google Assistant and say the same thing. If voice assistants are off, we will just count the menu icons together step-by-step. Go to the Settings icon that looks like a gray gear...",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need help ASAP, my business internet just went down and my point-of-sale system is offline! I have customers waiting!",
+    "output": "I understand the urgency; losing your POS system costs you sales. I am running a line test right now. Your modem is offline. Please find the power cord for the modem, unplug it for exactly 10 seconds, and plug it back in. While that reboots, do you have a smartphone? I can walk you through turning on your hotspot to run the POS temporarily.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm in the airport boarding a flight to London in 10 minutes and forgot to add international calling! Can you do it fast?",
+    "output": "Absolutely, we have plenty of time. I am adding the International Day Pass to your line right now. It's done. You are fully covered for $10 a day, and it only triggers if you use data, text, or call while abroad. Have a safe and wonderful flight to London!",
+    "lang": "en"
+  },
+  {
+    "instruction": "My ex just threatened me and I need to change my phone number right now today, please.",
+    "output": "I am so sorry you are going through this, and your safety is the priority. I am waiving the usual number change fee. Let's get this done immediately. Please confirm your zip code, and I will generate a list of new numbers for you to choose from. The change will take effect within 15 minutes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My fiber line was just pulled down by a moving truck outside! Wires are everywhere!",
+    "output": "That is a serious safety hazard. Please do not touch or approach the wires, as they may be tangled with electrical lines. I am dispatching an emergency line crew to your address right now. They prioritize physical hazards and should be there shortly to secure the area and restore your connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I just deleted a super important voicemail from my boss by accident! Can you recover it?!",
+    "output": "If you just deleted it and haven't hung up the phone yet, you can usually press * to recover it from the 'Deleted Messages' menu. However, if you already ended the call, I'm very sorry, but deleted voicemails are permanently purged from our servers for privacy reasons and cannot be recovered.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Wait, I don't understand... if I have unlimited data, why is there a 50GB limit mentioned on my bill?",
+    "output": "That's a very common question! You do have unlimited data; we will never cut off your internet or charge you overages. The 50GB is a 'premium data threshold'. If you use more than 50GB in a month and the cell tower you are connected to is very crowded, your speeds might just slow down temporarily to let others connect.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm so confused by this new router. It only has one Wi-Fi name, but my old one had a 2G and a 5G. Where did the other one go?",
+    "output": "Your new router uses a smart feature called 'Band Steering'. It broadcasts both the 2.4 GHz and 5 GHz signals under one single name. Your phone or laptop will automatically decide which frequency is best as you walk around the house, so you don't have to manually switch networks anymore.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I don't get what 'prorated charges' means. Why is my first bill $85 when the plan is $50?",
+    "output": "Proration happens because your billing cycle doesn't start on the exact day you activated your phone. You are being billed for the full upcoming month ($50), plus the few days you used the service *before* your official billing cycle began ($35). Next month, your bill will drop to the normal $50.",
+    "lang": "en"
+  },
+  {
+    "instruction": "So if I pay off my phone early, do I lose my promotional trade-in credits? That makes no sense.",
+    "output": "I know it can be confusing. When you trade in a phone, we spread the credit out over 24 months to keep you on our service. If you pay off the phone early, the contract ends, and you forfeit the remaining monthly credits. If you want to keep getting the free money, it's best to just let the standard monthly payments run their course.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is an eSIM? The store guy didn't give me a little plastic card and I'm very confused.",
+    "output": "An eSIM is an 'embedded' SIM. Instead of a removable plastic chip, your new phone has a tiny chip soldered inside it. We just download your phone number and network information directly onto that chip digitally. It does the exact same thing, but it's more secure because it can't be physically stolen.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm looking at my data usage and it says 'Background Data'. I wasn't even using my phone!",
+    "output": "Background data is exactly that—data your phone uses while the screen is off. Apps like email checking for new messages, weather widgets updating, or cloud photos syncing will quietly use data in the background. You can restrict this in your phone's settings under 'App Data Usage'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I keep seeing this '5G UC' icon on my screen. What does the UC stand for?",
+    "output": "'UC' stands for Ultra Capacity. It means you are connected to our fastest, mid-band 5G network, which provides significantly faster download speeds than standard 5G. It's essentially the premium version of 5G, and you'll usually see it in cities and dense areas.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Wait, does my mobile hotspot use my regular data, or is that a separate thing I pay for?",
+    "output": "Your hotspot data comes out of your main plan's data pool. You don't pay extra for the feature itself, but if your plan has a 15GB hotspot limit, using the hotspot counts toward both that 15GB limit and your overall data usage for the month.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my bill have a charge for 'Universal Service Fund'? I didn't sign up for that.",
+    "output": "The Universal Service Fund (USF) is not an optional service or a carrier fee; it's a mandatory federal tax. The government requires all telecom providers to collect this fee to help fund telecom services in rural areas, low-income households, and schools.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm not sure how this family plan works. If my son uses 40GB, does that slow down my phone too?",
+    "output": "Not at all! On our modern unlimited plans, data limits are calculated per line, not per account. If your son uses 40GB, only his line might experience slower speeds if he hits the limit. Your line has its own separate limit and will not be affected by his usage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Oh brilliant. My internet is down again. You guys must run your servers on potatoes.",
+    "output": "I understand your frustration with the outage, and I appreciate the humor. We aim for better than potato-quality. There is currently a hardware failure at the local node affecting your street. Our technicians are replacing the damaged equipment, and service should be restored within the hour.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment réinitialiser ma box aux paramètres d'usine ?",
+    "output": "Utilisez un trombone pour maintenir enfoncé le bouton 'Reset' à l'arrière pendant environ 10 secondes. Attention : cela effacera votre mot de passe Wi-Fi personnalisé et toutes vos configurations.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أواجه تقطيعاً في إشارة الواي فاي داخل غرف النوم، ما الحل؟",
+    "output": "قد يكون السبب وجود عوائق أو تداخل. جرب وضع الراوتر في مكان مرتفع ومركزي، أو استخدم أجهزة 'مقوي الإشارة' (Extenders) أو نظام 'Mesh' لتوسيع نطاق التغطية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la fonction du protocole 'DHCP' ?",
+    "output": "Le DHCP (Dynamic Host Configuration Protocol) attribue automatiquement une adresse IP unique à chaque appareil qui se connecte à votre réseau, évitant ainsi les conflits d'adresses manuels.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3' and is it worth enabling on my router?",
+    "output": "WPA3 is the latest Wi-Fi security standard. It offers much stronger encryption than WPA2 and protects against password guessing. If your router and devices support it, you should definitely enable it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up a 'Guest Network' and why is it safer?",
+    "output": "In your router settings, enable the 'Guest Network' option. This creates a separate Wi-Fi name for visitors, preventing them from accessing your private files, computers, or smart home devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'المكالمات عبر الواي فاي' (Wi-Fi Calling)؟",
+    "output": "هي ميزة تتيح لك إجراء واستقبال المكالمات باستخدام شبكة الواي فاي بدلاً من أبراج الجوال، وهي مفيدة جداً في الأماكن التي تكون فيها تغطية الجوال ضعيفة مثل الأدوار الأرضية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm experiencing 'Bufferbloat' during large downloads. How can I mitigate this?",
+    "output": "Bufferbloat is caused by excessive buffering in networking equipment. You can mitigate it by enabling 'Smart Queue Management' (SQM) or 'FQ_CoDel' in your router's settings. This ensures that small, time-sensitive packets (like gaming or DNS) aren't stuck behind large data transfers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'المكالمات الجماعية' لعدة أشخاص في وقت واحد؟",
+    "output": "أثناء المكالمة الأولى، اضغط على 'إضافة مكالمة' واتصل بالطرف الثاني، ثم اضغط على 'دمج المكالمات'. يمكنك إضافة حتى 5 أشخاص في نفس المكالمة حسب دعم شبكتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Qu'est-ce que le 'Beamforming' sur un routeur Wi-Fi ?",
+    "output": "Le Beamforming est une technologie qui permet au routeur de localiser vos appareils et de concentrer le signal Wi-Fi directement vers eux, plutôt que d'émettre de manière circulaire, améliorant ainsi la portée et la vitesse.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between 'Fat AP' and 'Fit AP' in enterprise networks?",
+    "output": "A Fat AP is a standalone device that manages its own security and configuration. A Fit AP (or Thin AP) is managed by a central Wireless LAN Controller (WLC), which handles all settings and roaming logic for multiple APs.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خيار المطورين' لتحسين أداء الشبكة في الأندرويد.",
+    "output": "انتقل إلى الإعدادات > حول الهاتف، واضغط على 'رقم الإصدار' 7 مرات. ثم في خيارات المطورين، فعّل 'تسجيل Wi-Fi Verbose' لمراقبة قوة الإشارة بدقة، و'البيانات الخلوية نشطة دائماً' لتسريع الانتقال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer un 'DNS Over HTTPS' (DoH) sur mon navigateur Chrome ?",
+    "output": "Allez dans Paramètres > Confidentialité et sécurité > Sécurité. Activez 'Utiliser un DNS sécurisé' et choisissez un fournisseur comme Cloudflare ou Google dans la liste déroulante.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I perform a 'Trace Route' (tracert) to find where my connection is failing?",
+    "output": "Open the Command Prompt and type 'tracert https://www.google.com/search?q=google.com'. It will show every 'hop' (router) your data passes through. If you see stars (*) or high latency at a specific hop, that is where the bottleneck or failure is located.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التخصيص التلقائي' للتردد (Band Steering)؟",
+    "output": "هي ميزة تجعل الراوتر يقرر تلقائياً توصيل جهازك بتردد 5 جيجاهرتز إذا كان قريباً، أو 2.4 جيجاهرتز إذا كان بعيداً، وذلك باستخدام اسم شبكة واحد (SSID) لكليهما.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est l'utilité d'un serveur 'Proxy' par rapport à un VPN ?",
+    "output": "Un Proxy change uniquement l'adresse IP de votre navigateur ou d'une application spécifique sans chiffrer tout le trafic. Un VPN crée un tunnel sécurisé et chiffre l'intégralité des données de votre appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is '802.11ax' and why is it better than '802.11ac'?",
+    "output": "802.11ax is the technical name for Wi-Fi 6. It is superior to Wi-Fi 5 (802.11ac) because it handles high-density environments better, reduces battery drain on mobile devices, and offers higher theoretical top speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إعداد 'تنبيه استهلاك البيانات' على هواتف الآيفون؟",
+    "output": "الآيفون لا يدعم تحديد حد أقصى للبيانات بشكل تلقائي مثل الأندرويد، ولكن يمكنك مراقبة الاستهلاك في 'الإعدادات > خلوي' وإعادة تعيين الإحصائيات يدوياً بداية كل شهر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Powerline' (CPL) si mon installation électrique est vieille ?",
+    "output": "C'est risqué. Les vieux câbles électriques ou les tableaux à fusibles anciens créent beaucoup de parasites qui peuvent réduire drastiquement le débit ou causer des déconnexions fréquentes avec les boîtiers CPL.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I change the 'Wi-Fi Encryption' from TKIP to AES?",
+    "output": "Log into your router, go to Wireless Security, and select 'WPA2-PSK (AES)'. Avoid 'WPA/WPA2 Mixed' or 'TKIP' as they are outdated, slower, and significantly less secure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل خدمة 'البريد الصوتي المرئي' (Visual Voicemail).",
+    "output": "هذه الميزة تتطلب دعماً من المشغل والجهاز؛ إذا كانت مدعومة، ستجدها في تطبيق 'الهاتف' تحت تبويب 'البريد الصوتي' حيث تظهر الرسائل كقائمة صوتية يمكنك تشغيلها مباشرة دون الاتصال برقم معين.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer le 'Wake-on-LAN' (WoL) pour allumer mon PC à distance ?",
+    "output": "Activez 'Wake on Magic Packet' dans les propriétés de votre carte réseau sur Windows et dans le BIOS. Vous devrez ensuite utiliser une application pour envoyer le paquet 'magique' à l'adresse MAC de votre PC.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' and how is it measured?",
+    "output": "Latency is the time it takes for a data packet to travel from your device to a server and back. It is measured in milliseconds (ms) using tools like 'Ping'. Lower latency is critical for real-time tasks like gaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تحسين سرعة 'الرفع' (Upload) في شبكة الفايبر؟",
+    "output": "تأكد من استخدام كابل إيثرنت بدلاً من الواي فاي، وتجنب استخدام تطبيقات الـ VPN التي قد تحد من سرعة الرفع، وتأكد من عدم وجود أجهزة أخرى تقوم برفع ملفات ضخمة (مثل النسخ الاحتياطي للسحاب) في نفس الوقت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je connecter deux routeurs entre eux avec un câble de 50 mètres ?",
+    "output": "Oui, les câbles Ethernet (Cat5e/Cat6) supportent jusqu'à 100 mètres sans perte de signal. Assurez-vous d'utiliser un câble blindé (STP) si le câble passe près de câbles électriques pour éviter les interférences.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find my 'IMEI' number if my phone screen is broken?",
+    "output": "You can find the IMEI on the original box the phone came in, on the SIM card tray (in very small print), or by logging into your Google or Apple ID account online and checking your registered devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين 'البيانات المحلية' و 'بيانات التجوال'؟",
+    "output": "البيانات المحلية تُستخدم داخل نطاق شبكة مشغلك في بلدك، أما بيانات التجوال فهي التي تستهلكها عند الاتصال بشبكة مشغل آخر خارج البلاد، وغالباً ما تكون تكلفتها مختلفة ما لم تشترك في باقة تجوال.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm setting up a small office network. Should I use a 'Mesh' system or 'Access Points' with Ethernet backhaul?",
+    "output": "For professional stability, Access Points (APs) with Ethernet backhaul are superior. Each AP has a dedicated wired connection to the switch, ensuring full speed and lower latency. Mesh systems are easier to install but often rely on wireless signals between nodes, which can be degraded by distance and obstacles.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Quelle est la différence entre une IP publique fixe et une IP dynamique ?",
+    "output": "Une IP fixe ne change jamais, ce qui est idéal pour héberger des serveurs ou accéder à distance à des caméras. Une IP dynamique change périodiquement (souvent à chaque redémarrage), ce qui est la norme pour les particuliers.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and why is it a problem for gaming?",
+    "output": "Double NAT happens when you connect your own router to the router provided by your ISP. This creates two private networks, which often blocks incoming connections, causing 'Strict NAT' issues in online games.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm experiencing high 'Ping' and 'Latency' while gaming on Wi-Fi. How can I lower it?",
+    "output": "To lower ping, connect via an Ethernet cable to eliminate wireless interference. If you must use Wi-Fi, switch to the 5 GHz or 6 GHz band, move closer to the router, and enable 'Game Mode' or QoS settings to prioritize gaming traffic over other background downloads.",
+    "lang": "en"
+  }
+]

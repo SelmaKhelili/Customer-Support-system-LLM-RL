@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I check if my phone is locked to your network?",
+    "output": "To check lock status on an iPhone: 1. Go to Settings > General > About. 2. Scroll down to 'Carrier Lock'. If it says 'No SIM restrictions', the phone is fully unlocked.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My iPhone screen is completely black and won't turn on or charge!",
+    "output": "Let's try a force restart. 1. Press and quickly release Volume Up. 2. Press and quickly release Volume Down. 3. Press and hold the Side Power button for 15 seconds until the Apple logo appears.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone won't charge, the cable keeps falling out of the port.",
+    "output": "This is usually pocket lint packed into the port. 1. Turn the phone off. 2. Use a wooden or plastic toothpick (no metal). 3. Very gently scrape the bottom of the charging port to remove the debris.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I know if my phone supports wireless charging?",
+    "output": "To check compatibility: 1. Look up your exact phone model specifications online. 2. Look for the 'Qi-certified' or 'Wireless Charging' feature. Most flagship phones made after 2018 support it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I stop my apps from auto-updating and using all my data?",
+    "output": "Let's save your data. 1. Open the App Store (or Play Store). 2. Go to your Profile settings. 3. Find 'App Updates' or 'Network Preferences'. 4. Change auto-updates to 'Over Wi-Fi Only'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My battery is dying so fast today, how do I see what's causing it?",
+    "output": "Let's find the culprit. 1. Go to Settings > Battery. 2. Scroll down to view the battery usage chart. It will list exactly which apps have consumed the highest percentage of your battery in the last 24 hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I update the email address linked to my carrier account?",
+    "output": "To update contact info: 1. Log into your account portal. 2. Go to 'Profile & Settings'. 3. Edit your Contact Email. 4. We will send a verification link to the new email to confirm.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to transfer billing responsibility of my line to my husband.",
+    "output": "You can initiate this transfer online. 1. Log into your account. 2. Go to 'Transfer of Billing'. 3. Select the line and enter his email. He will receive a link to accept liability and run a credit check.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I add my daughter as an authorized user so she can call support?",
+    "output": "To grant account access: 1. Go to Account Settings > Manage Users. 2. Click 'Add Authorized User'. 3. Enter her name and phone number. She will now be able to verify and make account changes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I lost my phone! How do I suspend the service so no one uses it?",
+    "output": "Let's block it immediately. 1. Log into your account from a computer. 2. Go to 'Devices' > 'Suspend Service'. 3. Select 'Lost/Stolen' as the reason. This stops all calls and data instantly.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I check if I am eligible for a phone upgrade?",
+    "output": "To view your upgrade status: 1. Open our mobile app. 2. Tap the 'Shop' or 'Devices' tab. 3. Select your current phone. It will tell you if you are eligible and what your current trade-in value is.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I link my home internet and mobile accounts together?",
+    "output": "Combining logins makes it easier. 1. Log into your mobile account online. 2. Go to 'Account Settings' > 'Link Accounts'. 3. Enter your home internet account number and follow the prompts to merge them.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm switching to another company. How do I get my Port-Out PIN?",
+    "output": "To transfer your number: 1. Do not cancel your service yet. 2. Log into the app. 3. Go to Account Settings > Number Transfer. 4. Request a 'Transfer PIN'. Give this 6-digit PIN to your new carrier.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I delete my online web profile completely?",
+    "output": "To delete your digital footprint: 1. If your account is closed, visit our Privacy Center online. 2. Submit a 'Data Deletion Request'. If you still have active service, you can only delete secondary profiles.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I moved, how do I update my billing address?",
+    "output": "Let's update your records. 1. Log into the app. 2. Go to 'Profile' > 'Billing Address'. 3. Enter your new address and save. Make sure your credit card zip code matches this new address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I cancel the $5 Premium Voicemail add-on?",
+    "output": "You can manage add-ons anytime. 1. Log into your account online. 2. Go to 'Plan Details' > 'Manage Add-ons'. 3. Uncheck the box for Premium Voicemail and click 'Save Changes'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I bought a smart bulb but it only uses 2.4GHz Wi-Fi. How do I connect it?",
+    "output": "Smart devices can be picky. 1. Go to your router settings. 2. Temporarily turn off 'Band Steering' to separate the 2.4GHz and 5GHz networks. 3. Connect your phone to the 2.4GHz network, set up the bulb, then re-enable Band Steering.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I activate cellular service on my new Apple Watch?",
+    "output": "To connect your watch: 1. Open the 'Watch' app on your iPhone. 2. Tap 'Cellular' > 'Set Up Cellular'. 3. Log into your carrier account when prompted to add the $10 watch plan to your bill.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I activate the GPS tracker I bought for my dog?",
+    "output": "Most trackers require a dedicated IoT plan. 1. Log into your carrier account. 2. Go to 'Add a Device' > 'Tracker'. 3. Enter the IMEI number on the back of the tracker to activate the low-data SIM.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I turn on the Wi-Fi hotspot built into my car?",
+    "output": "To activate connected car Wi-Fi: 1. Turn on your car's ignition. 2. Go to the infotainment settings > Wi-Fi Hotspot. 3. Note the network name and password. 4. Go to our Connected Car portal to link it to your data plan.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I add my iPad to my unlimited data plan?",
+    "output": "Adding a tablet is simple. 1. On your iPad, go to Settings > Cellular Data. 2. Tap 'Add a New Plan'. 3. Choose our carrier, log in, and select the unlimited tablet add-on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My security cameras won't stream while I'm away from home.",
+    "output": "You likely need port forwarding. 1. Log into your router (192.168.1.1). 2. Go to 'Advanced' > 'Port Forwarding'. 3. Open the specific ports required by your camera brand (e.g., port 80 or 443) to the camera's local IP address.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My smart plug keeps disconnecting from the Wi-Fi.",
+    "output": "Let's fix the connection. 1. Unplug the smart plug for 10 seconds. 2. If it's far from the router, check your Wi-Fi signal strength in that room. 3. Ensure your router's 2.4GHz channel is set to 1, 6, or 11 to avoid interference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set a data limit for my alarm system's backup SIM?",
+    "output": "To prevent overages on IoT devices: 1. Log into your account. 2. Select the alarm system line. 3. Go to 'Usage Controls' and set a hard cap at 500MB. It will shut off if it exceeds this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "One of my mesh Wi-Fi nodes in the bedroom is blinking red.",
+    "output": "A red light means it lost connection to the main router. 1. Unplug the bedroom node. 2. Move it slightly closer to the main router. 3. Plug it back in and wait 3 minutes for it to resync (solid green light).",
+    "lang": "en"
+  },
+  {
+    "instruction": "My smart thermostat isn't syncing with the app after I changed the router.",
+    "output": "You need to update its Wi-Fi credentials. 1. Go to your thermostat's physical screen. 2. Navigate to Settings > Network. 3. Select your new Wi-Fi name and enter the new password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My plan includes Netflix for free, how do I link my account?",
+    "output": "Let's activate your perk. 1. Log into your carrier app. 2. Go to 'Plan Perks' > 'Netflix'. 3. Tap 'Activate'. You will be redirected to Netflix to sign in and link the billing to us.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I cancel the $9.99 music streaming add-on?",
+    "output": "You can manage subscriptions directly. 1. Log into the web portal. 2. Go to 'Manage Add-ons'. 3. Find the music service, click 'Manage', and select 'Cancel Subscription'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I access the 50GB cloud storage that comes with my plan?",
+    "output": "To use your cloud storage: 1. Download our official Cloud Backup app from the app store. 2. Log in with your carrier phone number. 3. Select which items (photos, contacts) you want to auto-backup.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I use the Premium Tech Support feature I pay for?",
+    "output": "Premium support skips the queue. 1. Open your carrier app. 2. Go to 'Support'. 3. Tap the 'Premium Expert' button. You will be instantly connected to a tier-2 technician via chat or phone.",
+    "lang": "en"
+  }
+]

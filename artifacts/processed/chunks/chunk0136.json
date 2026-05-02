@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I turn on 5G? I bought a 5G phone but it only says LTE.",
+    "output": "Let's make sure 5G is enabled in your cellular settings. 1. Go to your phone's Settings. 2. Tap 'Cellular' (or Mobile Data), then 'Cellular Data Options'. 3. Tap 'Voice & Data'. 4. Ensure '5G Auto' or '5G On' is selected instead of 'LTE'. If it was already on, toggle airplane mode on and off to force the phone to search for the local 5G tower.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My laptop won't connect to my phone's hotspot. It says 'Wrong Password' but I know it's right.",
+    "output": "Sometimes devices get confused if the security protocols don't match. Let's refresh the hotspot completely. 1. On your phone, go to the Hotspot settings. 2. Change the hotspot password to something entirely new and simple for testing (like 'password123'). 3. On your laptop, tell it to 'Forget' the old hotspot network. 4. Try connecting again with the new password. This usually clears the error.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني إعداد شبكة واي فاي للضيوف (Guest Network) في الراوتر؟",
+    "output": "إعداد شبكة للضيوف فكرة ممتازة لحماية أجهزتك الشخصية. 1. افتح تطبيق إدارة الراوتر الخاص بنا. 2. اذهب إلى 'إعدادات متقدمة' (Advanced Settings) ثم 'شبكة الضيوف' (Guest Wi-Fi). 3. قم بتفعيل الزر (On). 4. اختر اسماً للشبكة (مثلاً Guest-Wi-Fi) وعيّن كلمة مرور خاصة بها. 5. اضغط حفظ. الآن يمكن لضيوفك الاتصال بهذه الشبكة المعزولة عن أجهزتك الأساسية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أقوم بتحديث نظام التشغيل (Firmware) لجهاز الراوتر؟",
+    "output": "تحديث نظام الراوتر يحسن من الأداء والأمان. للقيام بذلك: 1. ادخل إلى صفحة إعدادات الراوتر عبر المتصفح (192.168.1.1). 2. اذهب إلى 'إدارة النظام' (System Management) أو 'التحديثات' (Maintenance). 3. اضغط على خيار 'التحقق من وجود تحديثات' (Check for Updates). 4. إذا توفر تحديث، اضغط على 'تحديث الآن' (Update Now). لا تقم بفصل الكهرباء عن الراوتر أثناء هذه العملية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني تشغيل الترجمة (Subtitles) في جهاز التلفزيون التفاعلي الخاص بكم؟",
+    "output": "لتشغيل الترجمة أثناء مشاهدة الأفلام أو البرامج: 1. أثناء عرض البرنامج، اضغط على زر 'خيارات' (Options) أو الزر الأصفر في جهاز التحكم عن بعد. 2. ستظهر لك قائمة على الشاشة، اختر 'اللغة والترجمة' (Language & Subtitles). 3. انتقل إلى 'لغة الترجمة' واختر 'العربية' (أو أي لغة تفضلها). 4. اضغط 'موافق' (OK) ليتم تطبيق التغيير فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I need to set up a MAC address filter on my router to block my son's Xbox after 10 PM. Steps?",
+    "output": "MAC filtering is a reliable way to manage device access. 1. Log into your router's web interface (usually 192.168.1.1). 2. Navigate to 'Advanced Settings' > 'Security' > 'MAC Filtering' (or Access Control). 3. Change the filtering mode to 'Deny' or 'Block'. 4. Add the Xbox's MAC address to the list and set the active schedule for 10:00 PM to 6:00 AM. 5. Apply changes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I factory reset my iPhone before I sell it to someone else?",
+    "output": "It's crucial to completely wipe your data before selling. 1. Go to Settings > your name > 'Find My', and turn off 'Find My iPhone' (requires your Apple ID password). 2. Go back to Settings > General. 3. Scroll to the very bottom and tap 'Transfer or Reset iPhone'. 4. Tap 'Erase All Content and Settings'. 5. Follow the prompts to confirm. The phone will wipe itself and restart at the setup screen.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أقوم بنقل أرقام الاتصال من هاتفي القديم إلى الشريحة الجديدة (SIM)؟",
+    "output": "إذا كنت تستخدم هاتف أندرويد وتريد حفظ الأسماء على الشريحة: 1. افتح تطبيق 'جهات الاتصال' (Contacts). 2. اضغط على القائمة (الثلاث نقاط أو الخطوط) واختر 'إدارة جهات الاتصال' (Manage Contacts). 3. اختر 'استيراد/تصدير' (Import/Export). 4. اختر 'تصدير إلى بطاقة SIM' (Export to SIM card). حدد الأسماء التي تريدها واضغط تأكيد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف يمكنني إيقاف خدمة تجديد الباقة التلقائي؟ أريد تجديدها يدوياً متى شئت.",
+    "output": "لإيقاف التجديد التلقائي لباقتك: 1. أرسل رسالة نصية قصيرة تحتوي على الرمز 'إيقاف التجديد' أو 'Stop Auto' إلى الرقم 900. 2. ستصلك رسالة تؤكد استلام طلبك. 3. كخيار بديل، يمكنك فتح التطبيق، الدخول لصفحة باقتك، وإلغاء تفعيل زر 'التجديد التلقائي'. ستستمر باقتك الحالية حتى نهايتها ثم تتوقف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is the USSD code to quickly check my prepaid balance?",
+    "output": "You can check your balance instantly without using any data. 1. Open your phone's dialer. 2. Type *123# on the keypad. 3. Press the 'Call' button. Within a few seconds, a pop-up message will appear on your screen showing your exact remaining balance and plan expiration date.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I update the APN settings manually? My data isn't working on this unlocked phone.",
+    "output": "Unlocked phones often need manual APN configuration. Here are the steps for Android: 1. Go to Settings > Network & Internet > Mobile Network. 2. Expand 'Advanced' and tap 'Access Point Names'. 3. Tap the '+' icon or 'Add' at the top. 4. Enter our network name, set the APN to 'internet.fast.com', and leave the rest blank. 5. Tap the three dots to 'Save', then select this new APN. Toggle airplane mode to connect.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أحذف بطاقتي الائتمانية من التطبيق؟ لا أريد الاحتفاظ بها هناك لأسباب أمنية.",
+    "output": "قرار حكيم، وحذف البطاقة أمر بسيط جداً. 1. افتح التطبيق وسجل الدخول لحسابك. 2. اذهب إلى 'الملف الشخصي' (Profile) أو 'الإعدادات'. 3. اختر 'طرق الدفع' (Payment Methods). 4. ستجد بطاقتك مسجلة هناك، اضغط على أيقونة 'سلة المهملات' بجانبها أو اسحب لليسار واضغط 'حذف'. 5. قم بتأكيد الإجراء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "الرسائل النصية الطويلة تصلني مقسمة إلى أجزاء غير مفهومة، ما الحل؟",
+    "output": "هذا يحدث بسبب إعدادات تطبيق الرسائل القديم. لتصحيح ذلك في هواتف الأندرويد: 1. افتح تطبيق الرسائل. 2. اضغط على القائمة واختر 'الإعدادات'. 3. اذهب إلى 'إعدادات متقدمة' (Advanced). 4. ابحث عن خيار 'الرسائل الطويلة' أو 'الإنشاء التلقائي' (Auto-combination) وقم بتفعيله. هذا سيجعل الهاتف يدمج الأجزاء في رسالة واحدة متصلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can you show me how to clear my network settings? Wi-Fi and Bluetooth are completely broken.",
+    "output": "Resetting network settings is the best fix for stubborn connectivity issues. It will erase saved Wi-Fi networks, so have your passwords ready. For iPhone: 1. Go to Settings > General. 2. Scroll to 'Transfer or Reset iPhone'. 3. Tap 'Reset'. 4. Choose 'Reset Network Settings' and enter your passcode. The phone will reboot with fresh network configurations.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I force my browser to do a hard refresh? The normal refresh button isn't loading the new website design.",
+    "output": "A hard refresh clears the cached page and pulls the newest version directly from the server. 1. If you are on Windows using Chrome/Edge/Firefox: Hold down the 'Ctrl' key and press 'F5' on your keyboard. 2. If you are on a Mac using Chrome/Safari: Hold down the 'Cmd' and 'Shift' keys and press 'R'. The page will take a second longer to load, but will show the updated design.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تسجيل شاشة هاتفي لحفظ محادثة فيديو مع خدمة العملاء؟",
+    "output": "إذا كان هاتفك آيفون، يمكنك تسجيل الشاشة بسهولة. 1. اسحب الشاشة من أعلى اليسار أو الأسفل لفتح 'مركز التحكم' (Control Center). 2. ابحث عن أيقونة الدائرة التي بداخلها نقطة (تسجيل الشاشة). 3. إذا لم تجدها، اذهب إلى الإعدادات > مركز التحكم، وأضف 'تسجيل الشاشة'. 4. عند الضغط عليها سيعد تنازلياً من 3 ويبدأ التسجيل. لإيقافه، اضغط على الشريط الأحمر أعلى الشاشة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أقوم بتغيير لغة العرض في جهاز التلفزيون الخاص بكم (الرسيفر)؟",
+    "output": "لتغيير لغة القوائم في جهاز الرسيفر: 1. اضغط على زر 'Menu' في جهاز التحكم. 2. اذهب إلى 'الإعدادات' (Settings) بأسهم التوجيه واضغط OK. 3. اختر 'إعدادات النظام' (System Settings). 4. اختر 'لغة النظام' (System Language). 5. حدد اللغة المفضلة لديك واضغط OK. ستتغير لغة القوائم فوراً دون الحاجة لإعادة التشغيل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I want to apply a promo code I got in an email to my monthly bill. Where do I enter it?",
+    "output": "I can guide you on where to apply that! 1. Log into your account on our website. 2. Navigate to the 'Billing' section. 3. Look for the box that says 'Make a Payment' or 'Current Balance'. Just below that, there is a link that says 'Have a Promo Code?'. 4. Click the link, enter your code exactly as it appears in the email, and click 'Apply'. You'll see the discount reflect on your total immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My phone is stuck in Safe Mode. There's a watermark at the bottom and half my apps are missing!",
+    "output": "Safe Mode turns off all third-party apps for troubleshooting purposes. Exiting it is very simple. 1. Press and hold the power button on the side of your phone until the power menu appears. 2. Tap 'Restart' or 'Reboot'. 3. Let the phone turn off and turn back on completely untouched. When it boots up, the Safe Mode watermark will be gone and all your apps will be back.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد حجب موقع معين من الراوتر حتى لا يدخله الأطفال، كيف؟",
+    "output": "لحجب موقع معين عبر إعدادات الراوتر: 1. ادخل لإعدادات الراوتر عبر المتصفح (192.168.1.1). 2. اذهب إلى قسم 'الأمان' (Security) أو 'الرقابة الأبوية' (Parental Controls). 3. ابحث عن خيار تصفية المواقع (URL Filter) وقم بتفعيله. 4. اكتب رابط الموقع الذي تريد حظره (مثال: www.badsite.com) في القائمة واضغط 'إضافة' (Add) ثم حفظ الإعدادات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "كيف أقوم بنقل خطي المفوتر الحالي إلى شركة أخرى مع الاحتفاظ بنفس الرقم؟",
+    "output": "للانتقال لمشغل آخر مع الاحتفاظ برقمك (MNP): 1. تأكد أولاً من تسديد كامل الفاتورة الحالية لخطك لدينا لتجنب رفض الطلب. 2. اذهب إلى فرع الشركة الجديدة التي ترغب في الانتقال إليها. 3. اطلب منهم خدمة 'نقل الرقم'. 4. سيصلك رمز تأكيد (PIN) على هاتفك من شبكتنا، أعطه لموظف الشركة الجديدة. سيتم نقل الرقم خلال 24 ساعة عمل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I activate an eSIM on my new iPhone?",
+    "output": "Hello! Activating an eSIM is quick. Just connect to Wi-Fi, open your camera, and scan the QR code we emailed you. Your phone will guide you through the rest of the cellular setup automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I locked my SIM card and it's asking for a PUK code.",
+    "output": "Don't worry, this happens! You can find your 8-digit PUK code on the original plastic card your SIM came in. If you lost it, I can securely verify your identity right now and provide the code.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why am I being charged for international roaming?",
+    "output": "I understand the surprise. If data roaming is left on while traveling abroad, background apps will use data at international rates. I can help you add a retroactive travel pass to reduce these charges.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I keep my current phone number if I switch to your network?",
+    "output": "Absolutely! This is called 'porting'. Just don't cancel your current service yet. Give us your current account number and PIN, and we will handle the transfer for you behind the scenes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My 5G signal keeps dropping to LTE.",
+    "output": "This usually happens when you are on the edge of a 5G coverage zone or indoors where high-frequency 5G waves struggle to penetrate. Your phone auto-switches to LTE to ensure you don't lose connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up visual voicemail on Android?",
+    "output": "To use Visual Voicemail, simply download our official carrier app from the Play Store. Once installed, tap the Voicemail tab and follow the prompts to activate it on your account.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I share my mobile data with my laptop?",
+    "output": "Yes, you can! You can turn on the 'Personal Hotspot' feature in your phone's settings. Just be aware that hotspot data pulls from your monthly mobile data allowance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I keep getting spam calls. Do you have a filter?",
+    "output": "We certainly do. We offer a free 'Scam Shield' feature that blocks known spam numbers at the network level. I've just activated it for your line, so you should see a big drop in those calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is Wi-Fi Calling and should I use it?",
+    "output": "Wi-Fi Calling routes your phone calls through your home internet instead of cell towers. It's highly recommended if you live in a building with poor indoor cellular reception.",
+    "lang": "en"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Puis-je utiliser un 'Splitter' pour ma ligne fixe et mon modem ?",
+    "output": "Oui, c'est obligatoire pour l'ADSL/VDSL. Le splitter sépare les fréquences vocales (téléphone) des données (internet). Sans lui, vous aurez des grésillements et l'internet coupera dès que vous recevrez un appel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 51820' for WireGuard? Is it faster than OpenVPN?",
+    "output": "Port 51820 is open and yes, WireGuard is significantly faster and more efficient, especially on mobile devices. It's much lighter on the battery and the connection is almost instantaneous compared to OpenVPN.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'سرعة 200 ميجا' لخط الألياف الخاص بي.",
+    "output": "يمكنك القيام بذلك عبر التطبيق باختيار 'تغيير العرض'. إذا لم يظهر لك عرض 200 ميجا، فربما تحتاج لتحديث عقدك في الوكالة التجارية أو استبدال المودم القديم بآخر يدعم السرعات العالية جداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma connexion est bridée par ma propre TV ?",
+    "output": "Certaines Smart TV ont un processeur lent qui ne peut pas gérer les flux 4K même si la connexion est bonne. Testez la même vidéo sur un PC branché en Ethernet; si ça marche bien, c'est que votre TV est le goulot d'étranglement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi doesn't have a valid IP configuration'?",
+    "output": "Restart your modem first. If it persists, open Command Prompt as admin and type 'netsh winsock reset'. This resets the basic networking components of Windows and usually fixes the IP assignment errors.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحتاج لـ 'رقم فك التشفير' (PUK)؟ وكيف أحصل عليه؟",
+    "output": "رقم PUK مطلوب لفتح الشريحة إذا أدخلت رمز PIN خاطئاً 3 مرات. تجده مكتوباً خلف البطاقة الكبيرة التي نزعت منها الشريحة. إذا ضاعت منك، اتصل بـ 100 أو زور الوكالة للحصول عليه مجاناً بعد التأكد من هويتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser une 'Antenne Interne' plus puissante sur ma box ?",
+    "output": "Si votre box a des antennes dévissables, oui. Remplacer une antenne de 3dBi par une de 9dBi peut améliorer la portée. Si les antennes sont internes, ne démontez pas la box, utilisez plutôt un répéteur ou un point d'accès.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 8080' for a local proxy? Is it allowed?",
+    "output": "Port 8080 is open and allowed. It's commonly used for internal web development or proxy servers. There's no ISP-level restriction on it for residential accounts.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية 'إيقاف' التحديثات التلقائية للتطبيقات في هاتفي.",
+    "output": "في متجر Play Store، اذهب للإعدادات > الإعدادات المفضلة للشبكة > التحديث التلقائي للتطبيقات > اختر 'عدم التحديث التلقائي'. بهذا ستوفر الكثير من رصيد الإنترنت وتحدث فقط ما تحتاجه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma prise murale est une 'RJ11' ou une 'RJ45' ?",
+    "output": "La prise RJ11 est petite (4 ou 6 fils) et sert au téléphone/ADSL. La RJ45 est plus large (8 fils) et sert au réseau local ou à la fibre. Un câble RJ11 peut rentrer dans une RJ45, mais l'inverse est physiquement impossible !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Your connection was interrupted' on Android during large downloads?",
+    "output": "This happens if 'Battery Optimization' kills your browser in the background. Go to Settings > Apps > [Your Browser] > Battery and set it to 'Unrestricted'. This keeps the download alive even when the screen is off.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي 'رصيد سالب' (-50 دج) في شريحتي؟",
+    "output": "هذا يعني أنك استخدمت خدمة 'رصيد الطوارئ' (SOS) أو خدمة 'اشحن لي' من قبل. سيتم خصم هذا المبلغ من أول عملية شحن تقوم بها لتسوية رصيدك والعودة للصفر أو الموجب.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Convertisseur HDMI vers AV' pour ma vieille TV ?",
+    "output": "Oui, si vous avez un décodeur TV moderne avec seulement une sortie HDMI. Branchez-le sur le convertisseur, et reliez les câbles Jaune/Rouge/Blanc à votre vieille TV. C'est parfait pour redonner vie à une TV cathodique !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 445' for file sharing? Why does everyone say it's blocked?",
+    "output": "Port 445 (SMB) is blocked by nearly every ISP in the world because it was the main target for the WannaCry virus. It is NOT safe to open. Use a VPN to access your home files; it's much more secure and won't get blocked.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على 'فاتورة مفصلة' لآخر 3 أشهر.",
+    "output": "يمكنك تحميلها مجاناً من 'فضاء الزبون' في موقعنا الرسمي بصيغة PDF. ستجد فيها تفاصيل الاستهلاك، المبالغ المدفوعة، وتواريخ الاستحقاق. لا حاجة للتنقل للوكالة من أجل ذلك!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma connexion fibre est 'Saturée' ?",
+    "output": "Une connexion fibre ne sature presque jamais au niveau du câble. Si c'est lent, c'est soit votre Wi-Fi qui sature (trop d'appareils), soit le serveur du site que vous visitez qui est lent. Testez en Ethernet pour être fixé.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Wi-Fi connected, no internet' after changing the password?",
+    "output": "Your device is probably trying to use the old password saved in its memory. 'Forget' the network in your Wi-Fi settings, then reconnect and enter the new password from scratch. That should clear the sync error.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'رقم غير صحيح' عند الاتصال بـ *100#؟",
+    "output": "تأكد من أن شريحتك موضوعة بشكل صحيح وأن هناك إشارة اتصال. إذا استمر المشكلة، جرب كتابة الكود يدوياً في لوحة الاتصال وتأكد من عدم وجود مسافات قبل أو بعد الكود. أحياناً يكون هناك ضغط مؤقت على الشبكة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un 'Onduleur' pour protéger mon modem ?",
+    "output": "Absolument, c'est recommandé ! Un petit onduleur (UPS) évitera que votre modem redémarre à chaque micro-coupure de courant, ce qui peut prendre 2 à 3 minutes à chaque fois. Cela protège aussi les circuits fragiles du modem.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 32400' for Plex? Is it restricted on high-speed plans?",
+    "output": "Port 32400 is unrestricted on all our plans. Plex works beautifully on fiber. Just make sure 'Remote Access' is enabled in your Plex settings so the software knows it's allowed to talk through that port.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خاصية البحث عن هاتفي' في حال ضياعه.",
+    "output": "لأجهزة أندرويد، فعل 'Find My Device' في إعدادات جوجل. للآيفون، فعل 'Find My' في إعدادات iCloud. يجب أن يكون الهاتف مرتبطاً بحساب بريد إلكتروني ويكون الإنترنت مفعلاً لكي تجده عند ضياعه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma vitesse est bridée par mon processeur ?",
+    "output": "Si vous faites un test de vitesse et que l'utilisation de votre processeur (CPU) monte à 100% dans le gestionnaire des tâches, c'est votre PC qui limite le débit. Le processeur n'arrive pas à traiter les données assez vite !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'DHCP Lookup Failed' on an LG Smart TV?",
+    "output": "LG TVs sometimes have 'sticky' network cards. Unplug the TV from the wall for 60 seconds. This does a hard reset of the TV's internal network chip and usually allows it to get a fresh IP from the router immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا أستطيع مشاهدة الفيديوهات بجودة '4K' رغم أن سرعتي 50 ميجا؟",
+    "output": "جودة 4K تحتاج لسرعة ثابتة لا تقل عن 25 ميجا. إذا كان هناك أشخاص آخرون يستخدمون الإنترنت معك في البيت، أو إذا كنت تستخدم واي فاي ضعيف، فستنخفض الجودة تلقائياً. جرب استخدام كابل إيثرنت.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon modem ADSL par un modem 4G avec la même ligne ?",
+    "output": "Non, ce sont deux technologies différentes. L'ADSL passe par la ligne fixe, la 4G par les ondes. Vous pouvez cependant garder votre ligne fixe et souscrire à un abonnement 4G séparé si vous avez besoin de mobilité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 161' for SNMP monitoring of my network?",
+    "output": "Yes, Port 161 (UDP) is open. It's a great way to monitor your router's health. For security, we recommend using SNMPv3 with a strong password, as SNMPv1 and v2 transmit data in plain text.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'رصيد مجاني' بمناسبة عيد ميلادي.",
+    "output": "نقوم أحياناً بإرسال هدايا ومكافآت لزبائننا الأوفياء في المناسبات. تفقد الرسائل النصية التي تصلك من الشركة أو افتح تطبيقنا في يوم ميلادك لترى إذا كان هناك عرض خاص متاح لك!",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est 'EoL' (End of Life) ?",
+    "output": "Si votre modem ne reçoit plus de mises à jour de firmware depuis 2 ans ou s'il ne supporte pas le Wi-Fi 5 (5GHz), il est considéré comme obsolète. Il est temps de demander un modèle plus récent pour profiter des nouvelles vitesses.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Default Gateway is not available' on Windows 11?",
+    "output": "This is often a power-saving glitch. Go to Device Manager > Network Adapters > Right-click your adapter > Properties > Power Management and uncheck 'Allow the computer to turn off this device to save power'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يظهر لي تنبيه 'قد تكون هذه الشبكة مراقبة' عند استخدام الواي فاي؟",
+    "output": "هذا تنبيه أمني يظهر عند استخدام 'شهادة أمان مخصصة' أو VPN. إذا كنت في بيتك، فهذا يعني غالباً أنك تستخدم تطبيق حماية أو رقابة أبوية. لا تقلق، هو مجرد تنبيه تقني من أندرويد.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Pourquoi mon débit est divisé par deux dès que je m'éloigne de 5 mètres ?",
+    "output": "C'est probablement parce que vous êtes sur la bande **5GHz**. Elle est super rapide mais elle déteste les obstacles. Un seul mur en briques peut bloquer 50% du signal. En 2026, restez dans la même pièce pour le 5GHz, ou passez en 2.4GHz si vous devez aller aux toilettes à l'autre bout de l'appart.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I reduce 'Input Lag' for cloud gaming in 2026?",
+    "output": "1. Use Ethernet (non-negotiable). 2. Use a monitor instead of a TV (or turn on 'Game Mode'). 3. Choose a DNS close to the server. 4. Disable 'Location Services' on your device, as it periodically scans for Wi-Fi and causes tiny stutters that ruin cloud gaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'بينغ' 20ms يعتبر جيداً للاعب محترف؟",
+    "output": "في الجزائر، 20ms يعتبر 'حلم'. أغلب المحترفين يلعبون ببينغ يتراوح بين 35ms و 55ms على سيرفرات أوروبا. إذا كنت تملك 20ms، فأنت تملك أفضلية تقنية هائلة على خصومك. أي رقم تحت 60ms يعتبر ممتازاً للعب التنافسي في 2026.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Atténuateur' sur une ligne fibre ?",
+    "output": "Parfois, le signal laser est **trop fort** et 'éblouit' le modem (comme regarder le soleil en face). On installe alors un petit bouchon appelé atténuateur pour baisser la puissance. Si votre box perd la connexion sans raison et que le signal est à -8dBm, vous avez peut-être besoin de ça.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MU-MIMO 4x4' vs '2x2'?",
+    "output": "It's like having 4 lanes on a highway instead of 2. A 4x4 router can handle more devices simultaneously without queuing data. If you live in a house with 10+ people all on TikTok and Netflix in 2026, you absolutely need a 4x4 router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تغيير قناة الواي فاي (Channel) لتفادي تداخل الجيران؟",
+    "output": "حمل تطبيق 'Wi-Fi Analyzer' على هاتفك. سيكشف لك القنوات المزدحمة. في تردد 2.4GHz، اختر دائماً القنوات **1 أو 6 أو 11**. في 5GHz، جرب القنوات العالية مثل **149**؛ فهي غالباً ما تكون فارغة تماماً في الأحياء المكتظة بالجزائر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux brancher mon propre routeur Wi-Fi 7 sur l'ONT d'Algérie Télécom ?",
+    "output": "Oui, et c'est recommandé pour les 'power users' ! Désactivez simplement le Wi-Fi de la box d'origine et branchez votre routeur Wi-Fi 7 sur le port LAN1. Vous profiterez d'une bien meilleure portée et de fonctionnalités de sécurité avancées que la box standard ne propose pas.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SQM' (Smart Queue Management)?",
+    "output": "The ultimate cure for 'Bufferbloat.' It ensures that when your sister uploads a 1GB video to YouTube, your video call doesn't lag. It manages the queue so that small, time-sensitive packets always jump to the front of the line. Essential for 2026 multi-user households.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'Identified, no internet' في ويندوز؟",
+    "output": "معناه أن الحاسوب متصل بالمودم لكنه لم يحصل على 'عنوان IP' صحيح، أو أن المودم نفسه غير متصل بالإنترنت. جرب إطفاء المودم لـ 30 ثانية. إذا لم ينجح، تأكد من أن إعدادات 'IPv4' في حاسوبك مضبوطة على 'Obtain automatically'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les box internet ont-elles des antennes internes maintenant ?",
+    "output": "C'est principalement pour l'esthétique et pour éviter que les gens ne les cassent. En 2026, la technologie a évolué : les antennes internes sont souvent aussi performantes que les 'cornes' externes, à condition de ne pas enfermer la box dans un meuble en métal !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How many devices can a standard 2026 Fiber modem handle?",
+    "output": "The hardware can usually handle 32 devices on 2.4GHz and 32 on 5GHz. However, the 'real' limit is about **15-20 active devices** before you notice a slowdown. If you have a smart home with 50+ bulbs and sensors, you need a dedicated professional Access Point.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Gateway' وكيف يساعدني؟",
+    "output": "هو عنوان 'الباب' الذي تخرج منه بياناتك للإنترنت، وهو غالباً عنوان المودم (192.168.1.1). إذا عرفت هذا الرقم، يمكنك الدخول لإعدادات المودم من أي متصفح لتغيير الباسوورد أو حظر المتطفلين. هو مفتاح التحكم في شبكتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment sécuriser mon Wi-Fi contre les attaques par 'WPS PIN' ?",
+    "output": "C'est simple : **Désactivez le WPS** dans les paramètres de votre box. C'est une faille de sécurité majeure. En 2026, la plupart des pirates n'essaient pas de deviner votre long mot de passe, ils attaquent le petit code PIN du WPS qui est beaucoup plus facile à craquer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'BSS Coloring' and how does it help in apartments?",
+    "output": "In a crowded building in Algiers, your neighbor's Wi-Fi causes 'noise' for yours. BSS Coloring tags your packets with a 'color' so your devices ignore the neighbor's noise. It’s like having a conversation in a crowded room while only listening to people wearing the same color hat as you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تنقطع الإنترنت عندما تمطر بغزارة في بعض المناطق؟",
+    "output": "إذا كان خطك أليافاً (Fiber)، فلا يجب أن تتأثر. أما إذا كان نحاسياً (ADSL/VDSL)، فالمياه قد تدخل في 'علب التوزيع' القديمة في الشارع وتسبب تماساً كهربائياً يضعف الإشارة. الرطوبة هي العدو الأول للنحاس، لكنها لا تهم الألياف البصرية أبداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux installer mon routeur au plafond ?",
+    "output": "Oui, et c'est même une excellente idée ! Les ondes Wi-Fi descendent mieux qu'elles ne montent. En plaçant le routeur au plafond ou très haut sur un mur, vous évitez que les meubles et les corps humains ne bloquent le signal. C'est le secret des bureaux et des hôtels en 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Preamble Puncturing'?",
+    "output": "It's a clever 2026 feature. Normally, if part of a Wi-Fi channel is blocked by interference, the whole channel becomes unusable. Preamble Puncturing 'cuts out' only the noisy part and uses the rest. It's like driving around a single pothole instead of closing the entire highway.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف أعرف أن كابل الألياف (الباتش كورد) تالف دون رؤية كسر؟",
+    "output": "انظر لنهاية الكابل (الموصل البلاستيكي)؛ إذا رأيت خدوشاً على الرأس الزجاجي الصغير أو اتساخاً، فهذا يسبب ضياع الإشارة. أيضاً، إذا قمت بثني الكابل ووجدته 'ليناً جداً' في نقطة معينة، فقد يكون الزجاج الداخلي قد تفتت. الحل هو تبديله بكابل جديد بـ 500 دج.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi Windows me dit 'Action nécessaire' pour me connecter ?",
+    "output": "Cela arrive souvent quand vous n'avez plus de crédit Idoom Fiber. Votre box vous redirige vers la 'page de capture' d'Algérie Télécom pour que vous puissiez recharger. Cliquez sur la notification, et si la page de rechargement s'affiche, vous avez trouvé le coupable : il faut payer la facture !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'NAT Type 3' on PlayStation and how to fix it?",
+    "output": "NAT Type 3 means 'Strict.' You can play, but you can't host matches or hear some friends in chat. To fix it in 2026, you need to enable **UPnP** on your router or give your PS5 a **Static IP** and put it in the **DMZ** (use DMZ with caution!).",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'بينغ' يتأثر بعدد الأجهزة المتصلة؟",
+    "output": "نعم، إذا كانت تلك الأجهزة 'تستهلك' البيانات (تحميل أو فيديو). إذا كان هناك 10 هواتف متصلة لكنها 'صامتة'، لن يتأثر البينغ. لكن بمجرد أن يبدأ أحدهم في رفع فيديو على تيك توك، سيرتفع البينغ فوراً بسبب ضغط الـ Upload. الحل هو خاصية **QoS**.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Powerline Adapter' (CPL) et est-ce fiable ?",
+    "output": "Le CPL utilise les câbles électriques de votre maison pour transporter internet. C'est pratique pour éviter les trous dans les murs, mais en 2026, c'est souvent moins stable que le Wi-Fi 6. Si votre installation électrique est vieille ou si vous branchez le CPL sur une multiprise, les performances seront médiocres.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MAC Address Randomization'?",
+    "output": "Your phone creates a 'fake' ID when scanning for Wi-Fi so stores and advertisers can't track your movement. However, this can break 'MAC Filtering' on your home router. In 2026, make sure to set your home Wi-Fi to 'Use Device MAC' in your phone's connection settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين الـ 'Reset' والـ 'Reboot'؟",
+    "output": "**Reboot** هو إطفاء وتشغيل (مثل النوم والاستيقاظ)، ينظف الذاكرة فقط. **Reset** هو العودة لضبط المصنع (مثل مسح الذاكرة بالكامل)؛ سيمسح اسم الشبكة والباسوورد وكل شيء برمجته. لا تضغط على زر Reset إلا إذا كنت تملك معلومات اشتراكك لإعادة برمجته.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les sites pirates sont-ils souvent bloqués par le DNS ?",
+    "output": "C'est la méthode de blocage la plus simple. Quand vous tapez l'adresse, le DNS de votre opérateur 'ment' et dit que le site n'existe pas. En passant aux DNS de **Google (8.8.8.8)** ou **Cloudflare (1.1.1.1)**, vous contournez ce mensonge et accédez au site normalement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Half-Duplex' vs 'Full-Duplex'?",
+    "output": "Half-Duplex is like a walkie-talkie (one person speaks at a time). Old Wi-Fi works like this. Full-Duplex is like a phone call (both can speak at once). Modern 2026 Ethernet and advanced Wi-Fi 7 features move closer to full-duplex, making everything feel twice as fast.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة من يسرق الواي فاي الخاص بي من الهاتف؟",
+    "output": "حمل تطبيق اسمه **Fing**. سيقوم بفحص شبكتك وإظهار قائمة بكل الأجهزة المتصلة (ماركة الهاتف، عنوان الـ IP). إذا وجدت جهازاً غريباً، ادخل فوراً لإعدادات المودم وغير كلمة السر لـ **WPA2-AES** أو **WPA3** وقم بتعطيل الـ **WPS**.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que laisser sa box allumée 24h/24 réduit sa durée de vie ?",
+    "output": "Les box sont conçues pour ça. En 2026, les composants sont robustes. En fait, l'éteindre et l'allumer brusquement chaque jour fatigue plus les condensateurs à cause des chocs électriques. Laissez-la allumée, mais assurez-vous qu'elle soit bien ventilée pour éviter la surchauffe.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 MLO' (Multi-Link Operation)?",
+    "output": "The star of 2026! MLO allows a device to connect to both 5GHz and 6GHz bands **simultaneously**. If one band gets interference, the other keeps the data flowing. No more 'stuttering' when you walk behind a wall. It’s a massive upgrade for gaming and VR.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا كان المودم يشتغل لكن لمبة الـ 'LOS' تومض بالأحمر؟",
+    "output": "هذه الرسالة تعني 'Loss of Signal' (فقدان الإشارة). معناه أن الضوء لا يصل للمودم. تأكد من أن الكابل الأصفر مركب جيداً. إذا كان كل شيء سليماً، فالمشكلة خارجية (انقطاع في الكابل الرئيسي في الشارع). يجب عليك الاتصال بالرقم 12 لفتح تذكرة صيانة.",
+    "lang": "ar"
+  }
+]

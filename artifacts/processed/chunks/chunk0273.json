@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف يمكنني تغيير 'كلمة سر المدير' (Admin) لصفحة المودم لزيادة الأمان؟",
+    "output": "بعد الدخول لصفحة 192.168.1.1، ابحث عن قسم 'Maintenance' أو 'System Tools' ثم 'Password'. سيطلب منك كلمة السر القديمة (غالباً admin) ثم إدخال الجديدة مرتين. هذا يمنع أي شخص متصل بالواي فاي من العبث بإعداداتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon voisin m'a dit qu'il peut booster son débit avec un logiciel. C'est possible ?",
+    "output": "Non, c'est un mythe. Le débit est bridé techniquement au niveau de nos serveurs selon votre abonnement. Les logiciels 'Booster' ne font souvent que vider le cache ou modifier le DNS, ce qui peut donner une impression de fluidité, mais ne change pas la vitesse réelle de la ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 80' for my home website or is it blocked for residential users?",
+    "output": "Port 80 is usually open, but some routers reserve it for their internal web interface. If your website isn't showing up, try changing the router's management port to 8080 first, or use Port 443 (HTTPS) which is more secure and generally unrestricted.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية حظر المواقع الإباحية من المودم مباشرة لكل المنزل.",
+    "output": "أسهل طريقة هي تغيير الـ DNS في إعدادات المودم إلى 'OpenDNS Family Shield' باستخدام العناوين: 208.67.222.123 و 208.67.220.123. سيقوم هذا تلقائياً بحجب تلك المواقع عن جميع الهواتف والحواسيب المتصلة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma demande de fibre a été rejetée pour 'Saturation' ?",
+    "output": "Si l'étude technique conclut à une saturation, vous recevrez un appel ou un SMS vous informant que votre zone n'a plus de ports disponibles. Vous serez mis sur liste d'attente et contacté dès qu'une extension de boîtier (PBO) sera installée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm moving to a temporary apartment for 2 months. Can I pause my fiber subscription?",
+    "output": "We don't offer a 'pause' for short periods like 2 months for residential plans. However, you can stop paying, but the line will be suspended. To avoid losing the line entirely, it's better to keep the minimum subscription or request a line transfer if the new place is eligible.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي إشارة 4G ممتلئة ولكن الإنترنت بطيء جداً؟",
+    "output": "قوة الإشارة (الشرطات) لا تعني دائماً سرعة عالية؛ فقد يكون 'البرج' مزدحماً بالمستخدمين في منطقتك. جرب تغيير وضع الشبكة إلى 3G يدوياً؛ أحياناً يكون الـ 3G أقل ازدحاماً وأسرع في أوقات الذروة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un câble RJ11 de 10 mètres pour mon téléphone fixe ?",
+    "output": "Oui, pour la voix (téléphone), la longueur du câble RJ11 n'impacte pas vraiment la qualité. Par contre, si ce câble relie la prise murale à votre modem ADSL, évitez les longueurs excessives car cela peut créer des erreurs de synchronisation et baisser votre débit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check my 'Data Usage' for the last hour on my mobile?",
+    "output": "Our app shows your total remaining balance, but for hourly breakdowns, you should check your phone's built-in settings. Go to Settings > Connections > Data Usage. It will show exactly which apps consumed data in the last 60 minutes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا أفعل إذا انقطع كابل الألياف البصرية (الأصفر) داخل منزلي؟",
+    "output": "لا تحاول لصقه بشريط لاصق لأن الألياف تعمل بالضوء وليس بالكهرباء. يجب عليك زيارة الوكالة لطلب 'إصلاح كابل داخلي'. سيقوم التقني باستخدام جهاز 'اللحام البصري' لإعادة توصيله بدقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux payer ma facture via une borne de paiement automatique ?",
+    "output": "Oui, des bornes sont disponibles dans nos principales agences commerciales. Il vous suffit de scanner le code-barres de votre facture et d'insérer votre carte CIB ou Edahabia pour un paiement instantané avec reçu.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have a 'Smart TV' and I want to fix the IP address so it doesn't change. How?",
+    "output": "Go to the TV's Network Settings > IP Settings and change from 'Automatic' to 'Manual'. Enter an IP like 192.168.1.100, set the Gateway to 192.168.1.1, and Subnet to 255.255.255.0. This prevents IP conflicts with other devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني تطبيق 'بريدي موب' رمز OTP عند شحن الرصيد؟",
+    "output": "هذا إجراء أمني لحمايتك؛ يتم إرسال الرمز لهاتفك المرتبط بالبطاقة الذهبية للتأكد من أنك صاحب العملية. أدخل الرمز في التطبيق لتأكيد الدفع بنجاح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je changer mon forfait ADSL vers la Fibre en gardant le même modem ?",
+    "output": "Non, la technologie est différente. L'ADSL utilise une prise téléphonique, tandis que la Fibre nécessite un modem optique (ONT). Lors de l'installation de la Fibre, nous vous fournirons un nouveau modem compatible.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How can I block 'Anonymous' callers from reaching my mobile?",
+    "output": "Most Android and iPhones have a 'Block Unknown Callers' feature in the Dialler settings. Once enabled, any call from a 'Private Number' or 'Hidden ID' will be automatically rejected without ringing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة إذا كان بإمكاني الحصول على 'مودم 4G' مجاني عند الاشتراك في باقة معينة.",
+    "output": "نوفر أحياناً عروضاً ترويجية تشمل المودم بـ 0 دج عند الالتزام باشتراك مسبق الدفع لمدة 6 أو 12 شهراً. يرجى مراجعة صفحة 'العروض' الحالية في موقعنا لمعرفة التوفر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon ping est très instable (Jitter). Est-ce la faute du Wi-Fi ?",
+    "output": "Probablement. Le Wi-Fi subit des interférences des autres appareils. Pour tester, branchez un câble Ethernet. Si le ping devient stable, alors le problème vient de votre environnement Wi-Fi (murs, obstacles ou saturation des canaux).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 3389' for Remote Desktop safely?",
+    "output": "Opening 3389 directly to the internet is risky as it's targeted by bots. It's much safer to use a non-standard port (like 45000) and forward it to 3389 internally, or better yet, use a VPN to access your network first.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة 'رقم العقد' الخاص بي إذا ضاعت الورقة؟",
+    "output": "رقم العقد مطبوع عادةً على فواتيرك الشهرية. كما يمكنك إيجاده داخل تطبيقنا في قسم 'معلوماتي الشخصية' بعد تسجيل الدخول برقم هاتفك المرتبط بالخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la durée de vie moyenne d'un modem ADSL ?",
+    "output": "Un modem peut durer 5 à 7 ans, mais ses performances Wi-Fi et sa stabilité peuvent décliner après 3-4 ans à cause de la chaleur. Si votre modem redémarre souvent tout seul, il est peut-être temps de le remplacer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I suspect my neighbor has my Wi-Fi password. How can I see who is connected right now?",
+    "output": "Log into your modem (192.168.1.1) and look for a section called 'LAN Status', 'DHCP Client List' or 'Associated Devices'. It will show a list of all phones and PCs currently using your connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد شراء 'موزع شبكة' (Switch). هل يؤثر على سرعة الإنترنت؟",
+    "output": "الـ Switch العادي لا يقلل السرعة، بل يقوم بتوزيعها. تأكد من شراء نوع 'Gigabit Switch' (10/100/1000) إذا كانت سرعتك تزيد عن 100 ميجا، لتضمن وصول السرعة كاملة لكل الأجهزة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser ma propre box Android avec votre service IPTV ?",
+    "output": "Oui, notre service IPTV est compatible avec la plupart des box Android via notre application officielle. Il vous suffit d'entrer vos identifiants d'abonnement pour retrouver vos chaînes et contenus VOD.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update my 'Recovery Phone Number' for my customer account?",
+    "output": "Login to the web portal, go to Profile Settings > Security. You will need to verify the change via a code sent to your 'current' recovery number. If you no longer have access to it, you must visit an agency with your ID.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'خطأ في بطاقة SIM' عند السفر لولاية أخرى؟",
+    "output": "قد يكون السبب هو اهتزاز الشريحة داخل الهاتف. جرب تفعيل 'وضع الطيران' ثم إيقافه. إذا استمرت المشكلة، تأكد من تفعيل ميزة 'التجوال المحلي' (National Roaming) في إعدادات الشبكة بهاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que l'exposition au soleil peut endommager mon modem 4G derrière la fenêtre ?",
+    "output": "Oui, une exposition directe peut provoquer une surchauffe, ce qui ralentit les composants et peut même faire gonfler la batterie (pour les modèles portables). Placez-le dans un endroit lumineux pour capter le signal, mais à l'ombre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I accidentally deleted the 'Internet Settings' (APN) on my phone. What are the values?",
+    "output": "Go to Mobile Networks > Access Point Names. Add a new one with Name: 'Telecom' and APN: 'internet.telecom.dz'. Leave the rest as default, save it, and select it. Your mobile data should start working immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'المكالمات عبر الواي فاي' (VoWiFi).",
+    "output": "هذه الخدمة تفعل تلقائياً إذا كان هاتفك يدعمها وباقة اشتراكك تدعمها. تأكد من تفعيل خيار 'Wi-Fi Calling' في إعدادات الاتصال بهاتفك؛ ستظهر أيقونة سماعة وفوقها علامة واي فاي في الأعلى.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je partager ma connexion 4G avec ma tablette via Bluetooth ?",
+    "output": "Oui, c'est le 'Partage de connexion via Bluetooth'. C'est moins rapide que le Wi-Fi mais cela consomme beaucoup moins de batterie sur votre smartphone. Idéal pour de la lecture simple ou des emails sur votre tablette.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I know if a technician is officially from your company and not a scammer?",
+    "output": "All our technicians wear an official uniform with the company logo and carry a professional ID card. You should also receive a SMS confirmation of the visit schedule before they arrive at your home.",
+    "lang": "en"
+  }
+]

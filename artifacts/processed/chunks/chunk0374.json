@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "C'est quoi un 'Serveur Racine' (Root Server) ?",
+    "output": "C'est l'un des 13 serveurs mondiaux qui dirigent tout le trafic DNS. Ils sont le cerveau de l'internet. En 2026, même s'ils sont répartis sur des centaines de sites physiques pour la sécurité, sans eux, taper 'google.com' ne mènerait nulle part. C'est le sommet de la pyramide logistique du web.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and why should gamers avoid it in 2026?",
+    "output": "Double NAT happens when you connect a router to another router. Your data has to pass through two 'checkpoints' instead of one. For 2026 online gaming, this causes 'Strict NAT' issues, meaning you can't host matches or use voice chat. The solution: set the first router to 'Bridge Mode'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب بعض المواقع 'كابتشا' (CAPTCHA) رغم أنني لست روبوتاً؟",
+    "output": "لأن حركات الفأرة الخاصة بك أو سرعة نقرك كانت مريبة لوهلة. في 2026، الكابتشا ليست لاختبار ذكائك، بل لتدريب الذكاء الاصطناعي ولحماية السيرفرات من هجمات 'البوتات' التي قد تسبب زحاماً لوجستياً يمنع المستخدمين الحقيقيين من الدخول.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les câbles Ethernet sont-ils torsadés à l'intérieur ?",
+    "output": "C'est pour annuler les interférences électromagnétiques. Chaque paire de fils s'annule mutuellement le 'bruit' ambiant. En 2026, si vous dépliez ces torsades, votre câble passera de 1 Gbps à une vitesse de tortue. C'est une astuce de physique simple pour une logistique de données pure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cloudflare' and why do I see it everywhere in 2026?",
+    "output": "Cloudflare is like a giant digital shield and delivery service. It sits between you and the website you want to visit, blocking attacks and making the site load faster by serving it from a local server in Algiers. In 2026, it protects about 20% of the entire web, making the internet feel much more stable than it actually is.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التحديث التلقائي' في الراوتر وهل هي آمنة؟",
+    "output": "هي آمنة جداً وضرورية. في 2026، تظهر ثغرات أمنية جديدة كل يوم. التحديث التلقائي يضمن أن الراوتر الخاص بك حصل على 'الدرع' الجديد فور صدوره. الشيء الوحيد المزعج هو أن الإنترنت قد تنقطع لدقيقتين في منتصف الليل أثناء التحديث؛ ثمن بسيط مقابل حماية بياناتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Port' informatique (ex: Port 80, 443) ?",
+    "output": "Imaginez que votre adresse IP est l'adresse d'un immeuble ; les ports sont les portes des appartements. Le port 80 est pour le web classique, le 443 pour le web sécurisé (HTTPS). En 2026, si un port est fermé, c'est comme si l'habitant de l'appartement refusait de vous ouvrir. La logistique réseau repose sur ces milliers de portes invisibles.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the '5-Second Rule' for resetting a 2026 modem?",
+    "output": "It’s not for falling food! If you hold the reset button for 5-10 seconds, you wipe all settings and return to factory defaults. Use this ONLY as a last resort in 2026, because you'll lose your Wi-Fi password and ISP configuration. It’s the 'nuke' option of troubleshooting.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقوية الواي فاي باستخدام 'ورق الألمنيوم'؟",
+    "output": "نظرياً، نعم؛ الألمنيوم يعكس الأمواج. إذا وضعته خلف الراوتر، سيوجه الإشارة للأمام بدلاً من الجدار. لكن عملياً في 2026، النتائج 'بدائية' وقد تسبب تشويشاً أكثر من الفائدة. شراء راوتر أفضل أو نظام Mesh هو الحل اللوجستي المحترم لبيتك، اترك القصدير للمطبخ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les adresses IPv4 sont-elles vendues aux enchères en 2026 ?",
+    "output": "Parce qu'elles sont devenues des pièces de collection technologiques. Comme il n'y en a plus de nouvelles, les entreprises qui en possèdent beaucoup les vendent très cher à celles qui n'ont pas encore fini leur transition vers l'IPv6. C'est la loi de l'offre et de la rareté appliquée aux chiffres.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Symmetrical Fiber' and why do I want it for TikTok/Reels?",
+    "output": "Symmetrical means your 'Upload' is as fast as your 'Download'. In 2026, if you are a content creator, you don't want to wait an hour to upload a 4K video. With symmetrical fiber, sending the video is as fast as watching it. It’s the ultimate logistical boost for the 'social media generation'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني علامة 'قفل' (HTTPS) في متصفحك؟",
+    "output": "تعني أن الطريق بين جهازك والسيرفر 'مشفر'. حتى لو استطاع شخص ما اعتراض بياناتك في 2026، فسيراها كرموز غير مفهومة. بدون هذا القفل، أي شيء تكتبه (كلمات سر، بطاقات بنكية) يكون واضحاً كرسالة مكتوبة على ورقة مكشوفة. لا تشترِ أبداً من موقع بدون القفل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'AS Number' (Autonomous System) ?",
+    "output": "C'est l'identifiant d'un grand réseau (comme celui d'Algérie Télécom ou d'Orange). Internet est en fait un club de milliers d'AS qui s'échangent des données. En 2026, la logistique mondiale du web consiste à trouver le chemin le plus court entre deux AS Numbers pour réduire le ping.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'BSS Coloring' in Wi-Fi 6 and why is it like a 'VIP Badge'?",
+    "output": "In 2026, if you live in a crowded apartment, your neighbor's Wi-Fi often interferes with yours. BSS Coloring adds a 'color' (a digital tag) to your packets. Your devices ignore any packet with the 'wrong color'. It’s like having a VIP badge that lets you ignore the crowd and focus on your own music.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينصح 'بإبعاد' الراوتر عن أحواض السمك؟",
+    "output": "لأن الماء هو العدو الأول لموجات الواي فاي؛ هو يمتصها تماماً. حوض سمك كبير في 2026 بينك وبين الراوتر هو بمثابة جدار من الرصاص. إذا أردت إنترنت سريعة، تأكد من أن الطريق بينك وبين الراوتر ليس فيه سوائل أو معادن كثيرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi Windows me dit 'Connexion limitée' ?",
+    "output": "Cela signifie que vous êtes connecté au routeur, mais que le routeur n'a pas accès au grand internet. En 2026, c'est souvent dû à une facture impayée, une panne de fibre dans votre rue, ou un serveur DNS qui a décidé de prendre sa retraite prématurément.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' and why does it feel like 'Lag'?",
+    "output": "Latency is the physical time it takes for a command (like 'jump') to travel to a server and back. In 2026, if your latency is 100ms, you are playing 0.1 seconds in the past. It feels like lag because your eyes see one thing, but the server sees another. Fiber reduces this to 'humanly unnoticeable' levels.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'DNS' ولماذا يغيره الناس لـ 8.8.8.8؟",
+    "output": "الـ DNS هو 'دفتر عناوين' الإنترنت؛ يحول الأسماء (google.com) إلى أرقام (IP). أحياناً يكون دفتر العناوين الخاص بمزود الخدمة بطيئاً. تغييرك للرقم **8.8.8.8** (سيرفر جوجل) في 2026 يجعل المواقع تفتح أسرع لأن جوجل لديها أسرع 'دفتر عناوين' في العالم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Switch Poe' (Power over Ethernet) ?",
+    "output": "C'est un boîtier magique qui envoie l'électricité et les données dans le même câble Ethernet. En 2026, c'est idéal pour installer des caméras de surveillance ou des bornes Wi-Fi au plafond sans avoir besoin d'une prise de courant à côté. Un seul câble pour tout faire : la simplicité logistique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Loss' and why is it worse than slow speed?",
+    "output": "Slow speed means your data arrives late. Packet loss means it **never** arrives. In 2026, this causes stuttering in videos and 'teleporting' in games. You'd rather have a slow, stable connection than a fast one that drops 5% of your data into the digital abyss.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام 'خيط الهاتف' القديم للألياف البصرية؟",
+    "output": "مستحيل. خيط الهاتف القديم ينقل الكهرباء عبر النحاس، والألياف تنقل الضوء عبر الزجاج. في 2026، إذا انتقلت للألياف، سيقوم التقني بتمديد كابل جديد تماماً. النحاس والزجاج لا يلتقيان؛ هما من عصرين مختلفين تماماً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les mises à jour se lancent-elles toujours au mauvais moment ?",
+    "output": "Parce que votre ordinateur attend que vous ne l'utilisiez pas pour faire sa maintenance. Dès que vous faites une pause café en 2026, il se dit : 'C'est mon moment !'. La logistique des logiciels modernes privilégie la sécurité sur votre confort immédiat. Vous pouvez les programmer à 3h du matin pour éviter ça.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3' and is my 2021 smartphone compatible?",
+    "output": "WPA3 is the most secure Wi-Fi encryption as of 2026. Most smartphones from 2021 onwards support it. It prevents 'Brute Force' attacks (hackers guessing your password). If your router supports it, turn it on—it’s like upgrading from a wooden door to a steel vault.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تفعل إذا احترقت 'لمبة' LOS في المودم؟",
+    "output": "لمبة **LOS** (Loss Of Signal) تعني أن 'الضوء' انقطع عن كابل الألياف. في 2026، لا يمكنك إصلاح هذا بنفسك؛ غالباً الكابل انكسر في الشارع أو تحت الباب. اتصل بالدعم الفني فوراً، وأخبرهم أن 'الإشارة الضوئية مفقودة'. لا تحاول النظر داخل الكابل، الليزر قد يؤذي عينك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Honeypot' (Pot de miel) en sécurité ?",
+    "output": "C'est un faux système volontairement vulnérable pour attirer les pirates. En 2026, les entreprises les utilisent comme des alarmes : si quelqu'un touche au 'miel', on sait qu'un intrus est dans le réseau. C'est un piège logistique pour protéger les vraies données.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Mesh Wi-Fi' vs 'Range Extender'?",
+    "output": "A Range Extender is like a megaphone; it listens to a weak signal and screams it again (losing speed). A Mesh system in 2026 is like a team of synchronized swimmers; all units work together as one big network. Mesh is smarter, faster, and doesn't drop your connection as you walk.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تختفي إشارة الواي فاي عند تشغيل 'الميكروويف'؟",
+    "output": "لأن الميكروويف القديم يهرب بعض الإشعاعات على تردد **2.4GHz**، وهو نفس تردد الواي فاي. في 2026، هذا 'الضجيج' يغطي على إشارة الإنترنت تماماً. الحل هو الانتقال لتردد **5GHz**؛ الميكروويف لا يستطيع الوصول لتلك القناة، فتبقى الإنترنت بسلام.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon adresse IP locale est-elle toujours 192.168.x.x ?",
+    "output": "C'est une norme mondiale réservée aux réseaux privés. Ces adresses sont comme des 'noms de code' internes qui ne sortent jamais sur l'internet public. En 2026, cela permet à des millions de foyers d'utiliser les mêmes numéros en interne sans que les données ne se mélangent chez le voisin.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Quality of Service' (QoS) for remote workers?",
+    "output": "QoS is your router's 'traffic cop'. You can tell it: 'Work video calls are more important than Netflix'. In 2026, if someone starts a huge download while you are in a meeting, QoS will slow them down to make sure your voice doesn't cut out. Pure logistical priority.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'MAC Address' وهل يمكنني تغييره؟",
+    "output": "هو 'رقم الهوية' الحقيقي لقطعة الواي فاي في جهازك. في 2026، يمكنك 'تزويره' برمجياً (Spoofing) لحماية خصوصيتك، لكنه في الأصل ثابت لا يتغير. هو ما يستخدمه الراوتر ليعرف أن هذا 'هاتف سامي' وليس 'لابتوب الجار'.",
+    "lang": "ar"
+  }
+]

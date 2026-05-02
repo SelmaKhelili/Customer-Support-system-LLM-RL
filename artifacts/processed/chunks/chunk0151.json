@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What happens to my account when I turn 18?",
+    "output": "Happy early birthday! Once you turn 18, you are legally an adult and can assume billing responsibility. Your parents can initiate a transfer, allowing you to build your own credit history with your mobile line.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The fiber installer drilled a hole and left dust everywhere.",
+    "output": "I sincerely apologize for the mess; our technicians are supposed to clean up completely. I will note this on the technician's record and apply a $25 courtesy credit to your account for the inconvenience.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I install the fiber modem in a media cabinet?",
+    "output": "You can place the ONT (fiber box) in a cabinet, but we strongly advise against putting the Wi-Fi router in an enclosed space, especially a metal cabinet, as it will severely block the wireless signal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My apartment building won't let your technician pull the cable.",
+    "output": "In multi-dwelling units, we often need written permission from the property manager or landlord to drill or pull new fiber. Please have them sign the 'Right of Entry' form, and we will reschedule the install.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do I need a battery backup for my fiber internet?",
+    "output": "Fiber internet requires a powered ONT to work. If you lose electricity, your internet and home phone will go down. If you live in an area with frequent outages, buying a small UPS battery backup is highly recommended.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I paint the white cable running along my baseboards?",
+    "output": "Yes, you can absolutely paint over the jacket of the indoor fiber or ethernet cables to match your walls! Just be careful not to bend the cables sharply or staple them, as fiber optics are made of fragile glass.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my connection drop every time the microwave runs?",
+    "output": "Microwaves operate on the exact same 2.4GHz frequency as older Wi-Fi. A poorly shielded microwave will blast interference and knock out your connection. Ensure your critical devices are connected to the 5GHz band instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My PC is hardwired but only getting 100Mbps on a gigabit plan.",
+    "output": "This almost always means you are using an old Cat5 Ethernet cable or a damaged cable. The router detects a poor physical connection and limits the port to 100Mbps for stability. Try swapping to a new Cat5e or Cat6 cable.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I have full Wi-Fi bars in the bedroom, but nothing loads.",
+    "output": "Full bars just mean your phone can hear the router loudly. But if your phone's tiny antenna isn't strong enough to talk *back* through the walls, nothing will load. A mesh node in the hallway should fix this imbalance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I prioritize my work laptop on the network?",
+    "output": "You can use the Quality of Service (QoS) feature in your router settings. Log in, find 'Device Prioritization' or 'QoS', and select your work laptop to ensure it always gets bandwidth first during video calls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is it safe to leave my Wi-Fi router on 24/7?",
+    "output": "Yes, absolutely. Modern routers are designed to run continuously for years. In fact, leaving them on ensures they receive automated security patches and firmware updates that usually install overnight.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use your router if I already have Google Nest Wi-Fi?",
+    "output": "Yes, but to avoid network conflicts, we should set our gateway into 'Bridge Mode'. This turns off our Wi-Fi and routing features, passing the raw internet straight to your Google Nest hub to manage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I keep getting a 'Double NAT' error on my Xbox.",
+    "output": "A Double NAT happens when you have two routers connected together (like our modem/router combo and your own personal router). We need to put one of them into 'Access Point' or 'Bridge' mode to resolve the conflict.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change my NAT type from Strict to Open?",
+    "output": "To open your NAT, log into the router settings and look for UPnP (Universal Plug and Play) and toggle it on. If that fails, you can manually Port Forward the specific ports required by your game console.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my ping spike when someone streams Netflix?",
+    "output": "Video streaming uses bursts of data that can fill up your router's queue, delaying your small gaming packets. Enabling 'Smart Queue Management' (SQM) in your router will organize the traffic and stop these ping spikes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I host a dedicated Minecraft server on a residential line?",
+    "output": "Yes, you can! You just need to set a static IP for your PC and forward port 25565 in your router settings. Just be aware that residential upload speeds may limit how many players can join without lagging.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My work VPN connects, but I can't browse any local websites.",
+    "output": "This happens when your VPN is configured to route *all* traffic through your corporate office (Full Tunnel). You will need to ask your IT department to enable 'Split Tunneling' so regular web browsing uses your fast home internet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I watch local TV channels without a cable box?",
+    "output": "We offer a standalone streaming app! If you subscribe to our basic TV tier, you can download our app on your Apple TV, Roku, or Firestick, and stream your local channels live over your Wi-Fi.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My TV shows have a narrator describing the scenery.",
+    "output": "You have accidentally turned on Audio Description (AD) for the visually impaired. Press the 'Audio' or 'SAP' button on your remote to switch the audio track back to standard English.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is the picture on my SD channels a tiny square in the middle?",
+    "output": "Standard Definition (SD) channels broadcast in a 4:3 square ratio. Your TV box is adding black bars on the sides, and your TV is adding black bars on top. Tune to the HD version of the channel to fill your screen.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I set my DVR to record the game, but it cut off the end.",
+    "output": "Live sports frequently run over their scheduled time slots. In your DVR recording options, always select 'Extend Recording' and add an extra 30 or 60 minutes so you don't miss overtime.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I use my smartphone to cast videos to my cable box?",
+    "output": "Yes! Our latest cable boxes have built-in Chromecast technology. Just connect your phone to the same Wi-Fi network, and tap the 'Cast' icon in apps like YouTube or Spotify to send it to your TV.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My remote works the TV, but I have to aim it perfectly.",
+    "output": "If you have to aim precisely, the remote is using Infrared (IR) instead of Radio Frequency (RF). Press and hold the 'Setup' button until the light turns green, then press the 'Menu' button to pair it via RF.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why do the actors' mouths not match the words on TV?",
+    "output": "This 'lip-sync' error usually happens if your TV is processing the video slower than your soundbar plays the audio. Check your TV's audio settings for an 'Audio Delay' or 'Lip Sync' slider to correct it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I access the hidden diagnostic menu on the TV box?",
+    "output": "For security and stability, we don't encourage customers to alter diagnostic settings. However, if an engineer asked you for signal levels, hold the 'Exit' button for 5 seconds, then press the Down arrow twice, then the number 2.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do you offer international channels like Rai Italia?",
+    "output": "Yes, we offer various international add-on packages. The Italian bundle, including Rai Italia, is an extra $10/month. You can add it directly from channel 1 on your TV or I can activate it for you now.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why did my smart lock stop working after I changed my Wi-Fi password?",
+    "output": "Smart devices don't update automatically. You will need to use your smart lock's companion app, put the lock back into pairing mode, and manually enter the new Wi-Fi password so it can reconnect to your network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My Wi-Fi security cameras use up all my monthly data.",
+    "output": "Continuous 24/7 cloud recording consumes massive amounts of data. To save bandwidth, go into your camera app and switch the recording mode to 'Event Only' or 'Motion Detection', or lower the resolution from 4K to 1080p.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is Zigbee and why does my smart hub use it?",
+    "output": "Zigbee is a low-power wireless frequency designed specifically for smart homes. It prevents your Wi-Fi from getting clogged with dozens of light bulbs, and allows the devices to form their own mesh network for better range.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I connect my Philips Hue bridge via Wi-Fi?",
+    "output": "No, the Philips Hue Bridge requires a physical Ethernet connection to your router. This ensures the bridge has a perfect connection to broadcast its Zigbee signals to your bulbs without Wi-Fi latency.",
+    "lang": "en"
+  }
+]

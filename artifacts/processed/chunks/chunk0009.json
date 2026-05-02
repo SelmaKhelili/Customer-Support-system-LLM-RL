@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Ma Box redémarre toute seule deux ou trois fois par jour. Est-elle cassée ?",
+    "output": "Pas forcément. Vérifiez d'abord le bloc d'alimentation : s'il est chaud ou s'il siffle, il ne donne plus assez de jus et la Box plante. Autre possibilité : une micro-coupure sur votre ligne électrique. Branchez votre Box sur une autre prise, sans multiprise, pour voir si le problème persiste. Si oui, demandez un échange standard à votre SAV.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What's the difference between a 'Modem' and a 'Router'?",
+    "output": "A **Modem** is the interpreter: it brings the internet into your house (translating light from fiber or signals from cable into digital data). A **Router** is the traffic cop: it takes that data and directs it to your phone, laptop, and TV. Nowadays, most companies give you a 'Gateway' which is both devices combined into one box.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تصلني رسائل التحقق (OTP) من البنك أحياناً؟",
+    "output": "قد يكون السبب 'تصفية الرسائل المزعجة' (Spam Filter) في هاتفك، أو أن ذاكرة الرسائل ممتلئة. لكن السبب التقني الشائع هو أنك قمت مؤخراً بنقل رقمك من شركة اتصالات إلى أخرى (Porting)، مما يسبب ضياع رسائل الأنظمة الآلية في المسارات القديمة. جرب وضع الشريحة في هاتف 'بسيط' (غير ذكي) للتأكد من وصول الرسالة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai branché mon PC en Ethernet mais je n'ai que 10 Mbps de débit. Pourquoi ?",
+    "output": "C'est souvent un problème de 'négociation'. Votre PC et votre Box ne se sont pas mis d'accord sur la vitesse. Cela arrive si l'une des 8 petites broches à l'intérieur du connecteur RJ45 est tordue ou sale. Essayez un autre câble. Si c'est pareil, forcez la vitesse à '1.0 Gbps Full Duplex' dans le gestionnaire de périphériques de Windows.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm buying a new phone. Should I care about 'Wi-Fi 6E'?",
+    "output": "If you live in a crowded apartment building, yes. Standard Wi-Fi 6 uses the 2.4GHz and 5GHz bands, which are crowded. Wi-Fi 6E opens up the **6GHz band**, which is like having a private highway with zero traffic. You'll need a 6E-compatible router to use it, but it’s the best way to get 'fiber-like' speeds wirelessly in 2026.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر 'الوضع الليلي' في الهاتف على استهلاك البطارية والبيانات؟",
+    "output": "يؤثر بشكل كبير على البطارية إذا كانت شاشتك من نوع **OLED/AMOLED** لأن اللون الأسود يعني إطفاء البكسلات تماماً. أما بالنسبة للبيانات، فالوضع الليلي لا يغير شيئاً؛ حجم الصور والفيديوهات التي تحملها يظل كما هو سواء كانت الخلفية بيضاء أو سوداء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why is 'Upload Speed' important if I just watch movies and don't make YouTube videos?",
+    "output": "You use upload speed much more than you realize! Every time you have a Zoom or FaceTime call, you are uploading live video of your face. When your phone backs up photos to iCloud or Google Photos in the background, that's uploading. Even playing online games requires you to constantly upload your controller inputs to the server. If your upload speed is choked, all of these things will lag.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينقطع الإنترنت عن المودم (ADSL) في كل مرة يرن فيها هاتف المنزل الثابت؟",
+    "output": "هذه مشكلة كلاسيكية سببها غياب أو تلف 'الفلتر' (Splitter). إشارات الإنترنت (الترددات العالية) وإشارات الصوت (الترددات المنخفضة) تسير في نفس السلك النحاسي. وظيفة الفلتر هي فصل هذه الترددات عن بعضها. إذا قمت بتوصيل الهاتف مباشرة بالجدار بدون فلتر، فإن رنين الهاتف يرسل شحنة كهربائية تشوش على ترددات الإنترنت وتفصل المودم فوراً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les ampoules connectées exigent-elles un réseau 2.4 GHz et refusent le 5 GHz ?",
+    "output": "C'est une question de coût et de portée ! Les puces Wi-Fi 2.4 GHz sont extrêmement bon marché à fabriquer et, surtout, elles ont une portée beaucoup plus longue pour traverser les murs jusqu'à votre garage ou votre jardin. Une ampoule n'a besoin d'envoyer que quelques octets de données pour s'allumer ou s'éteindre ; elle n'a absolument pas besoin de la vitesse fulgurante (et de la faible portée) du 5 GHz.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "If I change my DNS to Google's 8.8.8.8, will I get Google Fiber internet speeds?",
+    "output": "Unfortunately, no. DNS stands for Domain Name System; it's just the 'phone book' of the internet. Changing your DNS to Google's might make your browser *find* the address of a website a tiny fraction of a second faster, but it absolutely does not increase your actual bandwidth or download speed. You'll still get whatever speed you are paying your ISP for.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل حقاً الألعاب الأونلاين (مثل فورتنايت) تستهلك مئات الجيجابايت من باقة الإنترنت؟",
+    "output": "هذه خرافة شائعة! تحميل اللعبة لأول مرة أو تحميل التحديثات هو ما يستهلك الجيجابايت. أما 'اللعب' الفعلي أونلاين، فهو يستهلك كمية ضئيلة جداً من البيانات (حوالي 40 إلى 150 ميجابايت في الساعة فقط). اللعبة ترسل وتستقبل فقط بيانات بسيطة مثل 'إحداثيات اللاعبين' و'الطلقات'، وليس رسوميات اللعبة، لأن الرسوميات موجودة بالفعل داخل جهازك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Je viens de passer en mode navigation privée (Incognito). Mon opérateur voit-il encore ce que je fais ?",
+    "output": "Oui, absolument ! Le mode 'Incognito' empêche uniquement VOTRE navigateur (Chrome, Safari) de sauvegarder votre historique sur votre ordinateur local. Mais les requêtes sortent toujours de chez vous pour aller sur les serveurs de votre opérateur avant d'atteindre internet. Votre FAI (et le réseau Wi-Fi de votre entreprise ou école) peut toujours voir les noms de domaine des sites que vous visitez.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My IT friend told me to stop 'hiding' my Wi-Fi network name (SSID) because it's less secure. How?",
+    "output": "It sounds counter-intuitive, right? When you hide your network, your router stops announcing its presence. However, your phone *keeps shouting* 'Are you there, HiddenNetwork?' everywhere you go—at the mall, the airport, the coffee shop. A hacker with a basic scanner can intercept your phone's shouts, create a fake 'HiddenNetwork', and trick your phone into connecting to them. It's much safer to leave it visible with a strong WPA3 password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو وضع الـ (Bridge Mode) في المودم ولماذا يطلبه محترفو الألعاب؟",
+    "output": "وضع 'الجسر' يحول مودم الشركة إلى مجرد 'أنبوب' غبي يعبر منه الإنترنت دون أي تدخل أو معالجة أو حماية. يتم استخدام هذا الوضع عندما تشتري راوتر ألعاب احترافي غالي الثمن وتريد أن يقوم هو بكل العمل (مثل توزيع الـ IP، الحماية، وإدارة الـ QoS). إذا تركتهما يعملان معاً بدون Bridge Mode، سيتعارضان ويسببان تقطيعاً وتأخيراً في الألعاب (Double NAT).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "La fibre optique chez moi est très lente tous les soirs entre 19h et 22h. C'est un bridage ?",
+    "output": "Pas nécessairement un bridage volontaire, mais plutôt de la congestion. La plupart des réseaux fibre grand public utilisent la technologie GPON. Cela signifie que le câble principal dans votre rue (qui transporte 2,5 Gbps) est divisé et partagé entre environ 32 ou 64 foyers. Si tous vos voisins rentrent du travail, allument Netflix en 4K et téléchargent des jeux en même temps, ce 'tuyau' principal sature temporairement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I bought a CAT8 ethernet cable for my PS5. Why isn't my 100Mbps internet any faster?",
+    "output": "Because a water hose can't deliver more water than the city provides! A CAT8 cable is an ultra-premium, heavily shielded cable capable of handling 40,000 Mbps (40 Gbps) over short distances for massive enterprise data centers. It's absolute overkill for a home. Your internet speed is capped at 100Mbps by your ISP plan, so an old, cheap CAT5e cable would give you the exact same result.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن للمطر الشديد أن يؤثر على سرعة الألياف البصرية (الفايبر) مثلما كان يحدث في الـ ADSL؟",
+    "output": "لا، أبداً! الألياف البصرية تنقل البيانات عن طريق 'نبضات ضوئية' داخل زجاج نقي، والزجاج لا يتأثر بالرطوبة أو المياه. على عكس الـ ADSL الذي يعتمد على الكابلات النحاسية التي تتأكسد وتسبب تشويشاً كهربائياً عند تعرضها للبلل. المرة الوحيدة التي ينقطع فيها الفايبر بسبب الطقس هي إذا سقطت شجرة وقطعت الكابل مادياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "J'ai un forfait 4G de 100 Go. Que se passe-t-il exactement quand je dépasse cette limite ?",
+    "output": "Cela dépend de votre contrat, mais en général, vous n'êtes pas coupé d'internet et vous ne payez pas de hors-forfait. À la place, l'opérateur applique ce qu'on appelle le 'Fair Use' (utilisation équitable). Votre débit est drastiquement réduit (souvent bridé à 128 Kbps ou 256 Kbps). Vous pourrez toujours envoyer des messages WhatsApp en texte, mais ouvrir une vidéo YouTube sera un cauchemar absolu.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My phone is connected to my home Wi-Fi, but there's a little exclamation mark and it says 'No Internet'.",
+    "output": "This means your home network is partially working, but broken at the source. Your phone successfully connected to your Wi-Fi router, got an IP address, and is authenticated. However, the router itself is unable to reach the outside world (the ISP). It's like having the keys to a perfectly fine car, but there's no gas in the tank. You need to restart the router or check for an ISP outage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل 5G أفضل من الألياف البصرية (الفايبر) للألعاب التنافسية؟",
+    "output": "لا، الفايبر يتفوق دائماً في الألعاب التنافسية. بينما الـ 5G قد يعطيك سرعة تحميل هائلة تضاهي الفايبر، إلا أن مشكلته تكمن في الـ Ping (زمن الاستجابة) واستقرار الاتصال (Jitter). الموجات اللاسلكية تتأثر بالطقس، الجدران، وعدد المتصلين بالبرج، مما يسبب تذبذباً في البينج. الفايبر السلكي يوفر اتصالاً ثابتاً ومباشراً لا يتغير، وهو ما تحتاجه للفوز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je brancher ma Box 5G dans ma voiture pour avoir le Wi-Fi sur la route des vacances ?",
+    "output": "Techniquement oui, si vous avez un adaptateur de prise de courant dans la voiture, la box va s'allumer et créer un réseau Wi-Fi. Cependant, ce n'est pas conçu pour ça ! Contrairement à votre smartphone qui sait 'changer d'antenne' rapidement quand vous roulez à 130 km/h, une box 5G fixe risque de perdre la connexion et de planter à chaque changement de cellule radio. En plus, certains opérateurs géolocalisent la box et la bloquent si elle quitte votre domicile.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "If I turn my Wi-Fi router off every night, will I save a lot on my electricity bill?",
+    "output": "Not at all. The average home router consumes about 6 to 10 watts of power. If you leave it on 24/7 for an entire year, it costs you roughly $10 to $15 annually. By turning it off for 8 hours a night, you might save $4 a year. Plus, turning it off constantly stops your smart home devices from updating and prevents your phone from doing its automated cloud backups overnight.",
+    "lang": "en"
+  },
+  {
+    "instruction": "نسيت كلمة سر الواي فاي ولا أريد عمل 'فورمات' (Reset) للمودم، لكن هاتفي لا يزال متصلاً بالشبكة. هل هناك حل؟",
+    "output": "نعم، حل سهل جداً في الهواتف الحديثة! اذهب إلى إعدادات الواي فاي في هاتفك (الآيفون أو الأندرويد)، واضغط على اسم الشبكة المتصل بها. ستجد خياراً لإظهار 'رمز الاستجابة السريعة' (QR Code) أو خياراً لعرض كلمة السر مباشرة (بعد إدخال بصمة وجهك أو إصبعك). يمكنك مشاركة هذا الرمز مع ضيوفك أو كتابة كلمة السر مجدداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon ordinateur m'avertit que le réseau public du café n'est 'Pas Sécurisé'. Qu'est-ce que je risque ?",
+    "output": "Sur un réseau Wi-Fi public sans mot de passe, les données voyagent en clair dans les airs. N'importe qui avec un petit logiciel gratuit, assis à la table d'à côté, peut 'écouter' ce que vous envoyez. Heureusement, la majorité des sites utilisent aujourd'hui le 'HTTPS' (le petit cadenas), ce qui chiffre vos données avant l'envoi. Mais pour une sécurité totale (surtout pour votre banque), utilisez toujours un VPN sur un Wi-Fi public.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between a modem, a router, and a switch?",
+    "output": "Think of it like a business. The **Modem** is the receptionist: it talks to the outside world (your ISP) and brings the internet into the building. The **Router** is the office manager: it takes that internet, creates the Wi-Fi, and hands out local IP addresses to everyone securely. A **Switch** is just an extension cord with more outlets: it doesn't give out IPs or provide Wi-Fi, it just adds more physical Ethernet ports to the network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي تقنية (Mesh Wi-Fi) وكيف تختلف عن مقويات الإشارة التقليدية (Repeaters)؟",
+    "output": "المقوي التقليدي يأخذ إشارة المودم الضعيفة ويبثها كشبكة جديدة (مثلاً Home_EXT)، مما يضطرك لتغيير الشبكة يدوياً في هاتفك كلما تحركت في المنزل، كما أنه يخفض السرعة للنصف. أما نظام הـ Mesh، فهو عبارة عن عدة أجهزة ذكية تتخاطب مع بعضها لإنشاء شبكة واحدة قوية وموحدة بنفس الاسم وكلمة السر، وتنقل هاتفك تلقائياً لأقوى جهاز في أجزاء من الثانية أثناء تجولك في المنزل دون أن تشعر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser le boîtier de ma fibre optique comme rallonge pour mon chien ?",
+    "output": "Absolument pas ! Le câble de fibre optique (la jarretière) est extrêmement fragile. À l'intérieur du plastique jaune ou blanc se trouve un fil de verre plus fin qu'un cheveu humain. Si vous tirez dessus, si vous le pliez avec un angle trop serré, ou si un animal marche dessus, le verre à l'intérieur va se briser. Le signal laser ne passera plus, et l'internet sera définitivement coupé jusqu'au remplacement du câble.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Why does my internet speed test show 800Mbps, but downloading a file from a website is incredibly slow?",
+    "output": "A speed test is an ideal, artificial scenario: it connects you to a massive, local server specifically built to blast data as fast as possible. Real life is different. If you are downloading a file from a small, independent website hosted on a cheap server halfway across the world, their server is the bottleneck. They might only be able to upload the file to you at 5Mbps, regardless of how fast your fiber connection is.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل حقاً شركة الاتصالات تستطيع قراءة رسائلي على واتساب أو الاستماع لمكالماتي عليه؟",
+    "output": "لا، هذا مستحيل تقنياً. تطبيق واتساب (وغيره من تطبيقات المراسلة الحديثة) يستخدم تقنية 'التشفير من طرف إلى طرف' (End-to-End Encryption). هذا يعني أن الرسالة تُشفر داخل هاتفك، وتسافر عبر أبراجنا وكابلاتنا كأنها لغة غير مفهومة تماماً، ولا يتم فك تشفيرها إلا عند وصولها لهاتف الشخص الآخر. نحن نرى فقط أنك تستخدم بيانات، ولكن لا نعرف محتواها أبداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon FAI me propose une adresse IP Fixe gratuitement, dois-je accepter ?",
+    "output": "Seulement si vous en avez un besoin spécifique ! Une adresse IP Fixe (statique) est géniale si vous hébergez un serveur de jeu, un NAS, ou des caméras de sécurité, car votre adresse 'internet' ne changera jamais. L'inconvénient, c'est la sécurité : si un hacker ou un joueur malveillant trouve votre IP, il peut lancer des attaques DDoS en continu sur votre box. Avec une IP dynamique (qui change à chaque redémarrage), vous êtes une cible mouvante, donc mieux protégé.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "My visual voicemail disappeared on my Android. How do I get it back?",
+    "output": "This happens after software updates sometimes. 1. Go to Settings > Apps > Voicemail. 2. Tap 'Storage', then 'Clear Data'. 3. Open the Voicemail app again to force it to resync with the network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I add a third person to my phone call?",
+    "output": "To make a conference call: 1. While on the first call, tap 'Add Call'. 2. Dial the second person's number. 3. Once they answer, tap 'Merge Calls' to join everyone together.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My office has no signal. How do I turn on Wi-Fi calling?",
+    "output": "Wi-Fi calling is perfect for dead zones. 1. Go to Settings > Cellular (or Connections). 2. Tap 'Wi-Fi Calling' and turn it on. 3. Enter your E911 emergency address when prompted.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I activate the free spam call filter?",
+    "output": "Let's block those scammers. 1. Download our carrier security app. 2. Log in. 3. Toggle 'Scam Block' to ON. Known fraudulent numbers will now be blocked at the network level before your phone even rings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My Bluetooth and Wi-Fi are glitching. Support said to reset network settings.",
+    "output": "This fixes many connection bugs. 1. Go to Settings > General (or System). 2. Find 'Reset' options. 3. Tap 'Reset Network Settings'. Warning: This will erase your saved Wi-Fi passwords, so have them handy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I enable VoLTE for HD voice calls?",
+    "output": "For crystal clear calls: 1. Go to Settings > Cellular > Cellular Data Options. 2. Tap 'Voice & Data'. 3. Ensure 'LTE' is checked, and toggle 'VoLTE' to ON.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I got a text claiming my bill is overdue with a weird link. What do I do?",
+    "output": "That sounds like a phishing scam. 1. Do not click the link. 2. Forward the text message to 7726 (SPAM). 3. Delete the message and block the sender.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change my 4-digit account security PIN?",
+    "output": "Updating your PIN regularly is smart. 1. Log into your account online. 2. Go to 'Profile' > 'Security'. 3. Click 'Change Account PIN', verify your identity via SMS, and enter the new code.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set up two-factor authentication on my carrier account?",
+    "output": "To lock down your account: 1. Go to your online account settings. 2. Select 'Two-Step Verification'. 3. Choose your method (SMS or Authenticator App) and verify the setup code.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I got an email about a login from a new device, but it wasn't me!",
+    "output": "Let's secure your account immediately. 1. Click 'This wasn't me' in the email to freeze the session. 2. Log in and change your password immediately. 3. Call our fraud department to ensure no unauthorized SIM swaps occurred.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My kid is buying game coins via SMS billing. How do I block this?",
+    "output": "We can block premium SMS billing easily. 1. Open the app and select your child's line. 2. Go to 'Usage Controls'. 3. Toggle 'Block Premium Purchases' to the ON position.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I prevent someone from stealing my phone number (SIM swapping)?",
+    "output": "We offer Port Freeze for ultimate security. 1. Call customer service or log into the app. 2. Search for 'Number Lock' or 'Port Freeze'. 3. Enable it. No one can move your number without disabling this first.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I stop random devices from trying to connect to my phone's Bluetooth in public?",
+    "output": "Let's make your phone invisible. 1. Go to Settings > Bluetooth. 2. If you aren't actively pairing a new device, just turn Bluetooth off temporarily, or on Android, turn off 'Discoverable' mode in advanced settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I change the admin password for my router, not the Wi-Fi password?",
+    "output": "Securing the admin panel is crucial. 1. Log into 192.168.1.1. 2. Go to 'System Tools' or 'Administration'. 3. Select 'Change Login Password'. 4. Enter the old password (often 'admin') and your new secure one.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I stop apps from tracking my exact location?",
+    "output": "You have full control over your privacy. 1. Go to Settings > Privacy > Location Services. 2. Select the specific app. 3. Change access to 'Never' or toggle off 'Precise Location'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My browser is acting weird, how do I clear the cache on my phone?",
+    "output": "Clearing cache solves many browser glitches. 1. Open Chrome/Safari. 2. Go to Settings > Privacy & Security. 3. Tap 'Clear Browsing Data'. 4. Select 'Cached images and files' and clear it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "5G is draining my battery, how do I force my phone to stay on LTE?",
+    "output": "If LTE is fast enough, you can turn 5G off. 1. Go to Settings > Cellular > Cellular Data Options. 2. Tap 'Voice & Data'. 3. Select 'LTE' instead of '5G Auto'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm almost out of data, how do I turn on Data Saver?",
+    "output": "Let's stretch your remaining data. 1. Go to Settings > Cellular (or Network & Internet). 2. Find 'Low Data Mode' or 'Data Saver' and toggle it ON. This stops background syncing.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I stop Instagram from using mobile data in the background?",
+    "output": "To restrict specific apps: 1. Go to Settings > Apps > Instagram. 2. Tap 'Mobile Data'. 3. Toggle off 'Allow background data usage'. It will only load when you actively open it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I run a speed test on my mobile network?",
+    "output": "Let's check your bandwidth. 1. Turn off your Wi-Fi so you are on cellular. 2. Open your browser and go to fast.com or download the Speedtest app. 3. Hit 'Go' to see your download and upload speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I brought an unlocked phone and data doesn't work. How do I fix the APN?",
+    "output": "You likely need manual settings. 1. Go to Settings > Cellular > Cellular Data Network. 2. In the 'APN' field under Cellular Data, type 'internet'. 3. Leave username and password blank. Toggle Airplane mode to reset.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I set a hard data limit so my son's phone stops working at 5GB?",
+    "output": "For Android phones: 1. Go to Settings > Network & Internet > Mobile Data. 2. Tap 'Data warning & limit'. 3. Toggle on 'Set data limit' and type '5.0 GB'. Data will shut off automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Where can I see how much hotspot data I've used this month?",
+    "output": "To check hotspot usage: 1. Open our mobile app. 2. Tap 'Usage Details'. 3. You will see a separate progress bar specifically labeled 'Mobile Hotspot Data' showing what you've used out of your allowance.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I check if there is a carrier settings update for my iPhone?",
+    "output": "These updates improve network connectivity. 1. Connect to Wi-Fi. 2. Go to Settings > General > About. 3. Wait on this screen for 15 seconds. If an update is available, a prompt will appear.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What does the '5G UW' icon on my phone mean?",
+    "output": "That's great news! 1. The 'UW' or 'UC' stands for Ultra Wideband. 2. It means you are connected to our fastest millimeter-wave towers. You don't need to do anything, just enjoy the ultra-fast speeds.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My app is crashing every time I open it. How do I fix it without deleting it?",
+    "output": "Let's clear the app's cache. 1. On Android, go to Settings > Apps > [App Name]. 2. Tap 'Storage'. 3. Tap 'Clear Cache' (do NOT tap Clear Data unless you want to log out).",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I completely wipe my iPhone before trading it in?",
+    "output": "You must remove your data safely. 1. Go to Settings > [Your Name] > Find My, and turn it off. 2. Go to Settings > General > Transfer or Reset iPhone. 3. Tap 'Erase All Content and Settings'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My Android is glitching badly. How do I restart it in Safe Mode?",
+    "output": "Safe Mode temporarily disables third-party apps. 1. Hold the Power button. 2. Long-press the 'Power Off' icon on the screen. 3. A prompt will ask to reboot to Safe Mode. Tap OK.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My IT guy needs my phone's MAC address to allow it on the Wi-Fi.",
+    "output": "I can help you find that. 1. Go to Settings. 2. On iPhone: General > About > 'Wi-Fi Address'. On Android: About Phone > Status > 'Wi-Fi MAC address'. It looks like 1A:2B:3C:4D.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm trying to unlock my phone and need my IMEI number.",
+    "output": "The easiest way to find your IMEI: 1. Open your phone's dialer. 2. Type *#06#. 3. The 15-digit IMEI number will instantly pop up on the screen. Take a screenshot for your records.",
+    "lang": "en"
+  }
+]

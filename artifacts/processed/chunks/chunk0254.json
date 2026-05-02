@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I setup a 'Guest Wi-Fi' that doesn't have access to my shared files?",
+    "output": "When enabling the 'Guest Network' in your settings, ensure the option 'Allow Guests to access Local Network' is UNCHECKED. This creates a virtual barrier (VLAN) between your guests and your private devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment réinitialiser les paramètres réseau de mon iPhone ?",
+    "output": "Allez dans Réglages > Général > Transférer ou réinitialiser l'iPhone > Réinitialiser > Réinitialiser les réglages réseau. Cela effacera vos mots de passe Wi-Fi mais réglera souvent les problèmes de 4G/5G.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على فاتورة 'مفصلة' لمكالماتي.",
+    "output": "يمكنك طلب 'Facture Détaillée' من فضائك الشخصي على الموقع. ستظهر لك قائمة بكل الأرقام التي اتصلت بها، مدة كل مكالمة، وتكلفتها الدقيقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My router is blinking red on the 'Alarm' light. Is it broken?",
+    "output": "An 'Alarm' or 'LOS' red light usually means the fiber optic cable is physically damaged or unplugged. Check the thin yellow cable; if it's bent or broken, you need a technician to replace the connector.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je utiliser ma propre passerelle VoIP avec votre connexion Fibre ?",
+    "output": "Oui, tant que vous avez les paramètres SIP. Cependant, nous ne fournissons officiellement le support technique que pour les téléphones branchés directement sur le port 'TEL' du modem fourni.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'وضع توفير البيانات' في تطبيق فيسبوك؟",
+    "output": "من إعدادات فيسبوك، اختر 'الوسائط' (Media)، ثم فعل خيار 'توفير البيانات'. سيقوم هذا بتقليل جودة الصور ومنع تشغيل الفيديوهات تلقائياً عند استخدام بيانات الهاتف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I check if my IP is 'Public' or 'Private' (CGNAT)?",
+    "output": "Check the WAN IP in your router status. If it starts with 10.x.x.x or 100.x.x.x, you are behind CGNAT (Private). If it matches the IP you see on 'WhatIsMyIP.com', you have a Public IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pourquoi mon crédit se consomme-t-il même quand je n'utilise pas mon téléphone ?",
+    "output": "Les smartphones effectuent des mises à jour en arrière-plan (système, iCloud, Play Store). Désactivez les 'Données en arrière-plan' pour les applications non essentielles dans vos paramètres de consommation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'الرقم غير موجود' عند الاتصال بشخص ما؟",
+    "output": "تأكد من إدخال الرقم كاملاً (10 أرقام). إذا كان الرقم صحيحاً، فربما الشخص قد ألغى شريحته أو انتقل لمزود آخر ولم يتم تحديث قاعدة البيانات الدولية بعد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I request a 'Statutory Credit' if my internet was down for 3 days?",
+    "output": "Yes. If the outage was caused by a technical fault on our side (and not a cut cable in your house), you can file a claim for a pro-rated refund for the days you were without service.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment activer le 'Contrôle Parental' sur le décodeur TV ?",
+    "output": "Dans le menu Réglages du décodeur, choisissez 'Sécurité'. Vous pouvez définir un code PIN (par défaut 0000) pour bloquer les chaînes pour adultes ou les achats de films (VOD).",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تغيير 'اسم المستخدم' الخاص بالواي فاي.",
+    "output": "ادخل لصفحة المودم (192.168.1.1)، اختر 'WLAN Settings' ثم ابحث عن 'SSID Name'. اكتب الاسم الجديد الذي تريده واضغط 'Save'. ستنقطع جميع الأجهزة وعليك إعادة وصلها بالاسم الجديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My Wi-Fi 6 router only gives 100Mbps via cable, but I pay for 300Mbps. Why?",
+    "output": "Check your Ethernet cable. If it is an old 'Cat5' cable, it is limited to 100Mbps. You need a 'Cat5e' or 'Cat6' cable to reach Gigabit speeds (1000Mbps).",
+    "lang": "en"
+  },
+  {
+    "instruction": "Puis-je payer ma facture internet via une carte 'Edahabia' ?",
+    "output": "Oui, absolument. Le paiement via la carte Edahabia est disponible sur notre application mobile et sur notre portail web. C'est instantané et sans frais supplémentaires.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا لا يعمل الإنترنت في 'جهاز الاستقبال' (Démo) رغم توصيله بالكابل؟",
+    "output": "تأكد من تفعيل خيار 'Ethernet' في إعدادات الشبكة داخل الديمو. إذا كان يعمل بالواي فاي فقط، فقد تحتاج لقطعة 'Wifi Antenna' خارجية متوافقة مع نوع الجهاز.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I enable 'USB File Sharing' to access a pendrive from my phone?",
+    "output": "Plug the pendrive into the router. In the settings, enable 'Samba Server' or 'Storage Sharing'. On your phone, use a 'File Manager' app to connect to the IP 192.168.1.1 using the 'Network' option.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si ma carte SIM a été bloquée définitivement ?",
+    "output": "Si après avoir inséré le code PUK vous obtenez toujours 'Carte SIM non valide' ou 'Appels d'urgence uniquement', et que vous n'avez pas rechargé depuis plus de 6 mois, la ligne est probablement résiliée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'رصيد الطوارئ' (سلفني).",
+    "output": "اطلب الكود *150#؛ سنقوم بإقراضك مبلغاً بسيطاً أو باقة إنترنت صالحة لـ 24 ساعة. سيتم خصم القيمة تلقائياً من أول عملية شحن رصيد تقوم بها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "My router keeps rebooting every time someone uses the microwave. Fix?",
+    "output": "This is rare but happens due to electrical interference on the power line or 2.4GHz interference. Try moving the router to a different power outlet further away, or switch your Wi-Fi to 5GHz.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Est-ce que l'offre 'Nuit' consomme mon forfait principal ?",
+    "output": "Non, les offres 'Nuit' (ex: de 00h à 08h) utilisent un volume dédié. Votre forfait principal ne sera touché que si vous dépassez le volume de l'offre nuit ou si vous naviguez en dehors de ces horaires.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تنخفض سرعة الألياف البصرية (Fiber) عند استخدام 'الموزع' (Splitter)؟",
+    "output": "الألياف البصرية لا تستخدم الموزعات التقليدية. إذا كنت تقصد 'Switch' إيثرنت، فتأكد أنه يدعم سرعة 'Gigabit'. الموزعات القديمة (Fast Ethernet) تحد السرعة في 100 ميجا فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I block a specific website like 'TikTok' on the router level?",
+    "output": "Go to Security > URL Filter. Add 'tiktok.com' and 'v16m.tiktokcdn.com' to the blacklist. Note that apps often use many subdomains, so a dedicated 'Parental Control' app on the phone is more effective.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si mon modem est trop vieux pour ma nouvelle vitesse ?",
+    "output": "Si vous avez souscrit à une offre de 50 Mbps ou plus mais que votre modem est un ancien modèle ADSL2+ blanc, il ne pourra pas dépasser 20 Mbps. Vous devez demander un modem VDSL (noir) en agence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية تفعيل 'خاصية الانتظار' في المكالمات.",
+    "output": "اطلب الكود *43# ثم اضغط زر الاتصال. ستتلقى رسالة تؤكد تفعيل الخدمة. الآن، إذا اتصل بك شخص وأنت في مكالمة، ستسمع نغمة تنبيه وتتمكن من الرد عليه.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Can I use 'Custom DNS' (like 8.8.8.8) directly on my Android phone?",
+    "output": "Yes. Go to Settings > Network & Internet > Private DNS. Select 'Private DNS provider hostname' and type 'dns.google' or '1dot1dot1dot1.cloudflare-dns.com'.",
+    "en": "en"
+  },
+  {
+    "instruction": "Puis-je demander le déplacement de ma prise optique dans une autre chambre ?",
+    "output": "Oui, c'est une intervention payante. Un technicien doit venir pour souder une nouvelle fibre. Vous pouvez programmer ce rendez-vous en appelant le service technique au 121.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "لماذا تظهر لي رسالة 'الشبكة مشغولة' عند محاولة الاتصال؟",
+    "output": "هذا يحدث عند وجود ضغط كبير على البرج في منطقتك (مثلاً أثناء مباراة كرة قدم أو حدث كبير). حاول تغيير وضع الشبكة من 4G إلى 3G يدوياً لإجراء المكالمات الصوتية بشكل أسهل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "How do I disable 'WPS' for better security? I heard it's hackable.",
+    "output": "Yes, WPS is vulnerable to PIN brute-force. To disable it, log into the router, go to WLAN > WLAN Advanced > WPS Settings, and set it to 'Disabled'. This is highly recommended.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Comment savoir si quelqu'un utilise mon Wi-Fi sans permission ?",
+    "output": "Consultez la liste des 'Status' > 'User List' ou 'DHCP Clients' dans votre modem. Si vous voyez des noms d'appareils que vous ne connaissez pas, changez immédiatement votre clé Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "أريد معرفة كيفية إخفاء 'آخر ظهور' في تطبيق الشركة.",
+    "output": "تطبيقنا لا يحتوي على خاصية 'آخر ظهور' لأنه ليس تطبيق دردشة. نحن نحافظ على خصوصيتك ولا نظهر نشاطك لأي مستخدم آخر.",
+    "lang": "ar"
+  }
+]

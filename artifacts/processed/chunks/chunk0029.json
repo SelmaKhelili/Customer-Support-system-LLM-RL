@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "كيف أختبر إذا كان الراوتر الخاص بي يعاني من مشكلة (Bufferbloat) التي تسبب التقطيع في الألعاب؟",
+    "output": "يمكنك زيارة مواقع مجانية متخصصة مثل (Waveform Bufferbloat Test). هذا الاختبار سيقوم بقياس الـ Ping الخاص بك وهو في حالة سكون، ثم يقوم بملء سرعة التحميل والرفع (Download/Upload) لديك للحد الأقصى ويقيس الـ Ping مرة أخرى. إذا ارتفع الـ Ping من 20ms إلى 200ms أو أكثر أثناء التحميل، فهذا يعني أن الراوتر الخاص بك لا يجيد إدارة الطوابير ويعاني من الـ Bufferbloat. لحل ذلك، ستحتاج إلى تفعيل ميزة QoS في الراوتر أو ترقيته لجهاز يدعم إدارة الطوابير الذكية (SQM).",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Why are we moving from IPv4 to IPv6, and will it make my internet faster?",
+    "output": "We are moving to IPv6 because we completely ran out of IPv4 addresses (there were only about 4.3 billion). IPv6 provides virtually limitless addresses. While it doesn't inherently increase your maximum bandwidth, it eliminates the need for NAT (Network Address Translation). This direct device-to-device communication can slightly reduce processing latency, making connections feel a bit more responsive, especially in online gaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما الفرق بين شبكة 5GHz القديمة وشبكة 6GHz الجديدة في أجهزة واي فاي 6E؟",
+    "output": "شبكة 5GHz ممتازة ولكنها أصبحت مزدحمة جداً، حيث تشاركها مع جيرانك وأجهزة الرادار. شبكة 6GHz الجديدة (الموجودة في Wi-Fi 6E و Wi-Fi 7) توفر نطاقاً ترددياً واسعاً ونظيفاً تماماً خالي من أي تداخل. إنها تشبه طريقاً سريعاً جديداً مخصصاً فقط للسيارات الحديثة. توفر سرعات هائلة تصل للجيجابت وزمن استجابة منخفض جداً، لكن عيبها الوحيد أن قدرتها على اختراق الجدران أضعف قليلاً من 5GHz.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Le filtrage d'adresse MAC sur mon routeur est-il une sécurité inviolable contre les pirates ?",
+    "output": "Non, c'est l'une des protections les plus faibles. Le filtrage MAC indique à votre routeur de n'accepter que les appareils figurant sur votre liste blanche. Cependant, les adresses MAC sont diffusées en texte clair dans les airs. Un pirate peut facilement 'écouter' votre réseau avec des outils gratuits, copier l'adresse MAC d'un appareil autorisé (comme votre téléphone), et 'usurper' (spoof) cette adresse sur son propre ordinateur pour contourner complètement le filtre.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What does it mean when a VPN provider claims to have a 'Strict No-Logs Policy'?",
+    "output": "It means the VPN company promises not to record or store any data about your online activities, such as the websites you visit, the files you download, or your real IP address. If a government or law enforcement agency demands your data, a true no-logs VPN has nothing to hand over. However, since you have to trust their word, it's crucial to choose a VPN whose no-logs policy has been verified by independent third-party audits or proven in court.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أمتلك إنترنت نحاسي بسرعة 100 ميجابت، وصديقي لديه ألياف بصرية (فايبر) بنفس السرعة 100 ميجابت. لماذا الـ Ping لديه أفضل بكثير في الألعاب؟",
+    "output": "السرعة (بالميجابت) تعبر عن 'كمية' البيانات التي يمكن تحميلها في الثانية، لكن الـ Ping يعتمد على 'الوسط الناقل' وكيفية معالجة الإشارة. الكابلات النحاسية تنقل البيانات عبر إشارات كهربائية تتأثر بالمجالات المغناطيسية والحرارة وتتطلب أجهزة لمعالجتها وتضخيمها في الطريق، مما يضيف تأخيراً (Latency). الألياف البصرية تنقل البيانات كنبضات ضوئية نقية بسرعة تقارب سرعة الضوء دون أي تداخل أو حاجة لتعديل الإشارة، مما يوفر Ping منخفضاً ومستقراً جداً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il dangereux d'ouvrir des ports (Port Forwarding) sur mon routeur pour héberger un serveur Minecraft ?",
+    "output": "Oui, cela comporte un risque. Le Port Forwarding perce un trou direct dans le pare-feu (Firewall) de votre routeur. Vous dites au routeur : 'Si quelqu'un sur Internet frappe à la porte 25565, laisse-le entrer directement vers mon PC'. Si le logiciel de votre serveur Minecraft a une faille de sécurité, un pirate pourrait l'exploiter pour prendre le contrôle de votre ordinateur. Pour minimiser les risques, gardez le serveur toujours à jour et n'ouvrez que les ports strictement nécessaires.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I disconnected my fiber optic cable to move the router, and now the internet is unstable. Did I break it?",
+    "output": "You likely didn't break it, but you may have contaminated the tip. The core of a fiber optic cable is a strand of glass thinner than a human hair. Just a single speck of microscopic dust or a smudge of finger oil on the tip can scatter the light pulses, causing severe packet loss and instability. Never touch the exposed tip of a fiber cable. You can use a specialized fiber optic cleaning pen or an alcohol wipe to carefully clean it before reconnecting.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تصفح الإنترنت وفتح المواقع على التلفاز الذكي أبطأ بكثير وأكثر تعليقاً من حاسوبي المحمول؟",
+    "output": "التلفاز الذكي مصمم في الأساس لغرض واحد: فك تشفير وعرض تدفق الفيديو (Streaming) بكفاءة. المعالج والذاكرة العشوائية (RAM) في معظم أجهزة التلفاز ضعيفة جداً ومحدودة مقارنة بأي حاسوب أو هاتف. متصفحات الويب الحديثة تستهلك موارد هائلة لمعالجة الأكواد البرمجية (مثل JavaScript) والإعلانات والصور المتحركة. عندما تفتح موقعاً معقداً على التلفاز، يختنق المعالج وتنفد الذاكرة فوراً، مما يسبب بطئاً شديداً أو انهيار المتصفح.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Sur la boîte de mon switch, il est écrit '10/100/1000 Mbps'. Qu'est-ce que cela signifie exactement ?",
+    "output": "Cela indique que votre switch est 'Gigabit' et doté d'une fonction d'auto-négociation. Il s'adapte automatiquement à la vitesse maximale de l'appareil que vous branchez. Si vous y connectez un vieux PC, le port basculera à 10 Mbps ou 100 Mbps. Si vous y connectez un PC moderne avec un câble Cat5e ou Cat6, le port utilisera sa capacité maximale de 1000 Mbps (1 Gbps). Cela garantit une compatibilité totale avec les anciens et les nouveaux équipements.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have 500 Mbps internet, but cloud gaming services like GeForce Now still feel laggy compared to playing games installed directly on my PC. Why?",
+    "output": "The lag isn't about your bandwidth (500 Mbps is plenty), it's about physical latency. When you press a button in cloud gaming, that signal must travel miles to the company's server, the server renders the frame, encodes it into a video, and sends that video back to your screen. Even with fiber internet, this round-trip takes tens of milliseconds. This fundamental delay of physics cannot be eliminated, making fast-twitch competitive games feel inherently 'heavier' than playing locally.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل شراء محول واي فاي صغير يعمل عبر منفذ (USB) يعطي نفس أداء بطاقة الواي فاي الداخلية (PCIe) في الحاسوب المكتبي؟",
+    "output": "لا، بطاقة (PCIe) الداخلية تتفوق دائماً. محولات الـ USB الصغيرة (Nano) لا تمتلك مساحة لهوائيات (Antennas) كبيرة، مما يجعل قدرتها على التقاط الإشارة ضعيفة جداً وتتأثر بالحرارة بسرعة، كما أن عرض النطاق الترددي لمنفذ USB قد يحد من السرعة. بطاقات PCIe تحتوي على هوائيات خارجية كبيرة وتتصل مباشرة باللوحة الأم، مما يوفر سرعة قصوى، ثباتاً عالياً، و Ping منخفضاً يناسب الألعاب والتحميل الثقيل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon fournisseur d'accès Internet (FAI) peut-il savoir si je télécharge des torrents, même si j'utilise des sites légaux ?",
+    "output": "Oui, absolument. Le protocole BitTorrent utilise un modèle 'Peer-to-Peer' (P2P) qui génère un motif de trafic réseau très spécifique : votre ordinateur ouvre des dizaines, voire des centaines de connexions simultanées avec des adresses IP du monde entier. Les FAI utilisent des équipements d'inspection profonde des paquets (DPI) qui reconnaissent instantanément cette 'signature' P2P. Si vous utilisez beaucoup de bande passante, le FAI peut brider (ralentir) intentionnellement votre connexion, à moins que vous ne masquiez ce trafic avec un VPN.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the practical difference between the 'ping' command and the 'tracert' (traceroute) command?",
+    "output": "'Ping' is like asking 'Are you there?'—it sends a quick message to a destination and tells you the total time it took to get a reply. It's a basic connectivity test. 'Tracert' is like mapping the entire journey. It lists every single router (called a 'hop') your data passes through to reach the destination, showing the time it took between each stop. If your connection is failing, traceroute tells you exactly *where* the breakdown occurred, while ping only tells you *that* it failed.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد توصيل جهازين بكابل شبكة واحد. هل أشتري موزع شبكة (Ethernet Splitter) أم (Switch)؟",
+    "output": "اشترِ (Switch) دائماً! مقسم الشبكة (Splitter) الرخيص يقوم فيزيائياً بتقسيم أسلاك الكابل الثمانية إلى قسمين، مما يجبر كلا الجهازين على العمل بسرعة بطيئة جداً (100 ميجابت كحد أقصى) ويسبب تداخلاً ومشاكل في الاتصال. أما الـ (Switch)، فهو جهاز ذكي يحتاج إلى مصدر طاقة، ويستقبل كابل الإنترنت ليعيد توزيعه بكفاءة كاملة وسرعة جيجابت (1000 ميجابت) دون فقدان للسرعة أو تداخل بين الأجهزة الموصولة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-il si critique de changer le mot de passe 'admin' par défaut de l'interface de mon routeur ?",
+    "output": "Tous les routeurs d'une même marque sortent d'usine avec le même mot de passe d'administration (souvent 'admin', 'password' ou vide). Des bases de données listant ces mots de passe sont publiques sur Internet. Si un logiciel malveillant s'introduit sur l'un de vos ordinateurs (ou téléphone), il peut tenter de se connecter automatiquement à votre routeur en utilisant ces identifiants par défaut. S'il réussit, il peut modifier vos serveurs DNS pour vous rediriger vers des sites frauduleux et voler vos mots de passe bancaires.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between a Wi-Fi Range Extender and a Wireless Access Point (WAP)?",
+    "output": "A Wi-Fi Extender connects to your main router wirelessly, cuts its own bandwidth in half to talk back and forth, and creates a laggy, secondary network (e.g., 'Network_EXT'). A Wireless Access Point (WAP) connects to your main router using a physical Ethernet cable. It receives full gigabit speeds through the wire and broadcasts a brand new, full-strength Wi-Fi signal without any bandwidth penalty. A WAP is vastly superior for performance and stability.",
+    "lang": "en"
+  },
+  {
+    "instruction": "عند إعداد الراوتر، ما الفرق بين اختيار اتصال (PPPoE) واختيار (Dynamic IP/DHCP)؟",
+    "output": "اتصال (PPPoE) يتطلب إدخال اسم مستخدم وكلمة مرور تزودك بهما شركة الاتصالات (ISP). هذا النظام يُستخدم للتحقق من هويتك واشتراكك قبل منحك الوصول للإنترنت، وهو شائع جداً في اتصالات DSL والألياف الضوئية. أما (Dynamic IP/DHCP)، فهو نظام توصيل وتشغيل مباشر؛ بمجرد توصيل الكابل من المودم إلى الراوتر، يقوم المودم بإعطاء الراوتر عنوان IP تلقائياً دون الحاجة لكلمة مرور، وهو شائع في اشتراكات الكيبل أو عند استخدام مودم منفصل مبرمج مسبقاً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon processeur (CPU) monte à 100% d'utilisation lorsque je télécharge un jeu très rapidement avec ma fibre optique. Est-ce normal ?",
+    "output": "Oui, c'est tout à fait normal avec les connexions très haut débit. Les plateformes comme Steam ou Epic Games ne se contentent pas de télécharger les fichiers : ils téléchargent des fichiers fortement compressés, qu'ils doivent décompresser et installer 'à la volée' sur votre disque dur. À des vitesses de fibre optique (ex: 1 Gbps), le flux de données compressées arrive si vite que le processeur de votre PC doit travailler à plein régime pour réussir à décompresser le jeu en temps réel.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What do NAT Type 1, Type 2, and Type 3 actually mean on my PlayStation or Xbox?",
+    "output": "NAT (Network Address Translation) dictates how easily your console connects to others. Type 1 (Open) means your console is plugged directly into the modem with zero firewall—it's highly compatible but insecure. Type 2 (Moderate) means you are behind a router with a firewall, but the correct ports are open or UPnP is working; this is the ideal state for gaming. Type 3 (Strict) means your router is aggressively blocking incoming connections, causing matchmaking failures and breaking voice chat with other players.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل من الجيد وضع راوتر الواي فاي خلف شاشة التلفاز الذكي لإخفائه عن الأنظار؟",
+    "output": "لا، هذه واحدة من أسوأ الأماكن لوضع الراوتر! التلفاز عبارة عن درع معدني كبير يحتوي على لوحات إلكترونية وتيار كهربائي. وضع الراوتر خلفه سيؤدي إلى حجب وتشتيت الإشارة اللاسلكية بشكل كبير، مما يخلق (نقاطاً ميتة) في الغرف الأخرى. بالإضافة إلى ذلك، الحرارة المنبعثة من التلفاز ستؤدي إلى ارتفاع حرارة الراوتر، مما يجعله يفصل بشكل متكرر وتضعف كفاءته. ضع الراوتر في مكان مرتفع ومفتوح بعيداً عن الأجهزة الإلكترونية الكبيرة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm setting up a 2026 'Tactile Internet' station for remote VR puppetry. Why is standard 5G not enough?",
+    "output": "Standard 5G (Release 15/16) focuses on throughput, but the **Tactile Internet** requires a sub-1ms 'Round-Trip Time' (RTT) to sync physical touch with visual feedback. In 2026, you need **5G-Advanced (Release 18)** with 'Ultra-Reliable Low-Latency Communications' (URLLC). This ensures that when you move your hand, the haptic motors in the puppet respond instantly, preventing the 'sensory disconnect' that causes nausea.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Quantum Key Distribution' (QKD) وهل يمكنني استخدامه في منزلي في 2026؟",
+    "output": "تقنية **توزيع المفاتيح الكمومية** (QKD) هي أقصى درجات الأمان في 2026. هي تستخدم فوتونات الضوء لتبادل مفاتيح التشفير؛ وإذا حاول أي مخترق 'مراقبة' الإشارة، تتغير الخصائص الكمومية فوراً وينكشف الهجوم. حالياً، هي مقتصرة على البنوك والحكومات لأنها تتطلب كابلات ألياف بصرية مخصصة ومعدات ليزر غالية الثمن، لكنها تمهد الطريق لـ 'الإنترنت الكمومي' المستقبلي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon nouveau routeur 2026 possède-t-il une option 'Vapor Chamber Cooling' ?",
+    "output": "Les routeurs Wi-Fi 7 et les futurs prototypes 6G de 2026 traitent des volumes de données massifs (jusqu'à 46 Gbps), ce qui génère une chaleur intense au niveau du processeur réseau. La **chambre à vapeur** permet de dissiper cette chaleur de manière passive et silencieuse, évitant ainsi le 'Thermal Throttling' (baisse de débit due à la surchauffe) sans avoir besoin d'un ventilateur bruyant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Energy Harvesting' for 2026 smart home sensors and do they need a battery?",
+    "output": "In 2026, many sensors are 'Battery-Free.' They use **Energy Harvesting** to pull power from ambient sources like indoor light (via organic PV cells) or even background **Wi-Fi radio waves** (RF harvesting). This is ideal for leak detectors or temperature sensors inside walls where changing a battery would be impossible. They store tiny amounts of power in supercapacitors rather than chemical batteries.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر شبكة الواي فاي في 2026 باسم 'Standard Power' و 'Low Power Indoor'؟",
+    "output": "هذا يعود لتنظيمات استخدام تردد 6GHz. وضع **LPI (Low Power Indoor)** مخصص للاستخدام داخل المنزل لضمان سرعات خيالية دون التداخل مع الرادارات. أما **Standard Power (SP)**، فهو مسموح به فقط للأجهزة التي تستخدم نظام (AFC) لتنسيق الترددات تلقائياً مع المواقع الحكومية. في 2026، سيعطيك وضع SP تغطية أوسع بكثير في الحديقة أو الفناء الخارجي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Micro-Segmentation' IA sur mon pare-feu 2026 ?",
+    "output": "Contrairement aux anciens pare-feux, la **micro-segmentation pilotée par l'IA** analyse le comportement de chaque appareil. Si votre ampoule connectée commence soudainement à essayer d'accéder à votre NAS (disque dur réseau), l'IA comprend que c'est une anomalie et isole l'ampoule dans un segment virtuel 'quarantaine' sans couper le reste de votre maison. C'est la sécurité dynamique par excellence.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Predictive Backhaul' in 2026 cellular networks?",
+    "output": "Predictive Backhaul uses AI to forecast data traffic spikes before they happen. For example, if a train is arriving at a station, the network predicts the sudden surge of 500 people connecting at once and 'pre-allocates' bandwidth and cooling to that specific tower. This prevents the temporary 'data blackout' usually felt when stepping off a crowded train in 2026.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكن لشبكة الـ 6G في 2026 أن تساعد في 'شحن هاتفى' لاسلكياً؟",
+    "output": "بشكل بسيط، نعم. أحد أبحاث 2026 هو **(Wireless Power Transfer)** عبر موجات الميليمتر. وبينما لن يشحن هاتفك من 0% إلى 100% بسرعة، إلا أنه يوفر 'شحناً مستمراً ضئيلاً' (Trickle Charge) يكفي للحفاظ على نسبة البطارية ثابتة أثناء تصفحك للإنترنت داخل مناطق تغطية معينة، مما يطيل عمر الاستخدام اليومي بشكل كبير.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-il important d'activer le 'BSS Coloring' sur mon routeur Wi-Fi 6/7 ?",
+    "output": "Le **BSS Coloring** ajoute une 'étiquette numérique' (une couleur) à votre signal Wi-Fi. En 2026, dans un immeuble saturé, votre routeur peut ignorer instantanément les signaux des voisins qui ont une 'couleur' différente. Cela réduit drastiquement les collisions de paquets et permet à votre réseau de rester rapide même si 50 autres routeurs fonctionnent sur le même canal à côté de vous.",
+    "lang": "fr"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "ماذا تفعل إذا كان المودم يسخن كثيراً؟",
+    "output": "المودم جهاز يعمل 24 ساعة، لذا من الطبيعي أن يسخن. لكن إذا كان 'يحرق'، فسيؤثر ذلك على السرعة. الحل في 2026: 1. لا تضعه فوق أجهزة أخرى (مثل الرسيفر). 2. ضعه في مكان فيه تهوية. 3. يمكنك إلصاق 'أرجل' مطاطية صغيرة لرفعه عن الطاولة قليلاً ليبرد من الأسفل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon Wi-Fi change de nom tout seul ?",
+    "output": "Si vous n'avez pas été piraté, c'est probablement que vous avez activé le 'Smart Connect' ou 'Band Steering'. Le routeur fusionne les noms 2.4GHz et 5GHz pour n'en montrer qu'un. En 2026, c'est pratique, mais ça peut perturber les vieux objets connectés.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency Compensation' in games?",
+    "output": "It’s a trick developers use so that if you have 100ms ping and your enemy has 20ms, the game tries to balance it. It 'predicts' where you are moving so you don't feel too disadvantaged. It’s why sometimes you feel like you got shot behind a wall—that's the netcode at work.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Default Gateway' وكيف أصل إليه؟",
+    "output": "هو عنوان 'البوابة' أو 'المودم' في شبكتك المحلية، وغالباً ما يكون **192.168.1.1**. لتصل إليه، اكتب هذا الرقم في متصفح هاتفك. هو المفتاح لتغيير الباسوورد، رؤية المتصلين، وتأمين شبكتك من المتطفلين في 2026.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Neutralité du Net' ?",
+    "output": "C'est le principe selon lequel votre opérateur doit traiter toutes vos données de la même façon. Il n'a pas le droit de ralentir YouTube pour vous forcer à utiliser son propre service vidéo. C'est un combat majeur pour un internet libre et égalitaire en 2026.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'UPnP' and is it a security risk?",
+    "output": "Universal Plug and Play. It allows your Xbox or PC to open 'doors' (ports) in your router automatically to make online gaming easier. The risk? Malware can also use it to open doors into your network. In 2026, most security experts recommend turning it OFF and opening ports manually.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الـ 'فايبر' يمرض؟ (تدهور الإشارة عبر الزمن)",
+    "output": "الألياف لا 'تمرض' مثل النحاس الذي يصدأ. لكنها قد تضعف إذا تلوثت النهايات بالغبار أو إذا حدث انحناء شديد في الكابل (Micro-bend). في 2026، إذا كانت سرعتك تنقص تدريجياً على مدار أشهر، فاطلب من التقني تنظيف موصلات الليزر بكحول خاص.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma télé connectée rame alors que mon téléphone est rapide ?",
+    "output": "Les Smart TV ont souvent des puces Wi-Fi très bas de gamme comparées aux smartphones. En plus, elles sont souvent placées contre un mur ou dans un meuble qui bloque le signal. Solution 2026 : branchez-la avec un câble Ethernet, vous verrez la différence instantanément.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Oversubscription' in ISP logistics?",
+    "output": "It’s when an ISP sells more bandwidth than they actually have, betting that not everyone will use it at once. In 2026, if you notice slow speeds every Friday night when everyone is home, you’re experiencing oversubscription. The neighborhood 'pipe' is full.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'Guest Network' في المودم؟",
+    "output": "تسمح لك بإنشاء شبكة واي فاي ثانوية للضيوف بكلمة سر مختلفة. الميزة الكبرى في 2026 هي أن الضيف يمكنه تصفح الإنترنت لكنه **لا يستطيع** رؤية ملفات حاسوبك أو الدخول لإعدادات المودم. أمان كامل لك ولهم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Traceroute' ?",
+    "output": "C'est une commande qui vous montre le chemin exact que prend votre donnée pour aller jusqu'à un site (ex: Google). Vous voyez chaque 'escale' (routeur) et le temps passé à chaque arrêt. C'est l'outil parfait en 2026 pour savoir si le lag vient de chez vous, de l'opérateur, ou du site lui-même.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3-Personal' vs 'WPA3-Enterprise'?",
+    "output": "Personal uses a single password for everyone (like your home Wi-Fi). Enterprise requires a username and password for every single person (connected to a server). In 2026, unless you are running a big office in Algiers, 'Personal' is more than enough for your security.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف تزيد من 'مدى' الواي فاي في منزل من عدة طوابق؟",
+    "output": "لا تستخدم 'المكرر اللاسلكي' (Repeater) فهو يقطع السرعة للنصف. الأفضل في 2026 هو نظام **Mesh Wi-Fi** أو توصيل كل طابق بكابل إيثرنت ينتهي بنقطة وصول (Access Point). هكذا تحافظ على السرعة الكاملة في كل مكان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les box ont-elles de moins en moins d'antennes visibles ?",
+    "output": "C'est purement esthétique ! En 2026, la technologie a évolué pour que les antennes soient cachées à l'intérieur tout en étant très performantes. Mais attention : cela rend la box encore plus sensible au fait d'être enfermée dans un meuble en métal.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Steering'?",
+    "output": "In 2026 routers with multi-core CPUs, Packet Steering distributes the processing of internet traffic across all cores. It prevents one core from getting overwhelmed while the others are idle, ensuring smooth 4K streaming even with 20 devices connected.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Ping Spiking' وكيف تعالجه؟",
+    "output": "هو عندما يكون البينغ مستقراً ثم يقفز فجأة لـ 500ms ثم يعود. سببه غالباً جهاز آخر في المنزل بدأ 'رفع' صورة أو فيديو. في 2026، الحل هو تفعيل **Bandwidth Limit** لكل جهاز لتترك دائماً مساحة فارغة (Buffer) للألعاب والاتصالات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon câble fibre est 'plié' à l'intérieur du mur ?",
+    "output": "Si votre débit est instable ou si le voyant 'LOS' clignote de temps en temps, il y a peut-être une contrainte physique. Un technicien peut utiliser un 'VFL' (stylo laser rouge) : si vous voyez de la lumière rouge sortir de la gaine du câble dans un coin, c'est que la fibre est cassée à cet endroit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DNS Prefetching'?",
+    "output": "It’s a trick your browser uses to look up the IP addresses of all the links on a page *before* you click them. It makes the web feel 'instant.' In 2026, most browsers do this by default to shave milliseconds off your browsing experience.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تطلب أجهزة 'الآيفون' باسوورد الواي فاي مجدداً أحياناً؟",
+    "output": "غالباً بسبب ميزة 'Private Wi-Fi Address'. الآيفون يغير هويته (MAC Address) ليمنع تتبعك. أحياناً المودم 'يرتبك' ويظن أنه جهاز جديد تماماً فيطلب الباسوورد. في 2026، يفضل إيقاف هذه الميزة لشبكة منزلك فقط لتجنب هذه المشاكل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi est-il risqué de faire un 'Reset' de sa box sans réfléchir ?",
+    "output": "Le bouton Reset remet la box à zéro. Vous perdrez non seulement votre mot de passe Wi-Fi, mais aussi vos **identifiants de connexion Idoom**. Si vous ne les avez pas notés sur un papier, vous n'aurez plus internet du tout jusqu'à ce que vous appeliez le 12 pour les récupérer.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Target Wake Time' (TWT)?",
+    "output": "It's a Wi-Fi 6/7 feature that allows the router and your phone to schedule when the phone 'wakes up' to talk. It keeps the Wi-Fi chip asleep for 99% of the time, saving a huge amount of battery on your 2026 mobile devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Fiber Splitter' وكيف يوزع الإنترنت للحي؟",
+    "output": "هو قطعة صغيرة داخل العلبة في الشارع تأخذ شعيرة ليزر واحدة وتقسمها لـ 8 أو 16 أو 32 زبوناً. هذا هو سبب تسمية الشبكة بـ 'Passive' (سلبية) لأنها لا تحتاج كهرباء في الشارع لتوزيع الإشارة، مما يجعلها مقاومة للأعطال في 2026.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment tester sa vitesse réelle sans passer par un site web ?",
+    "output": "Sur Windows ou Mac, vous pouvez utiliser l'application **Speedtest CLI** dans le terminal. Cela évite que les pubs et le moteur de rendu de votre navigateur ne ralentissent le résultat. C'est la méthode la plus précise en 2026 pour connaître votre vrai débit brute.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Preamble Puncturing'?",
+    "output": "Normally, interference blocks a whole Wi-Fi channel. Preamble Puncturing 'cuts out' only the noisy part of the frequency and lets you use the rest. It’s like having a pothole on a road: instead of closing the road, you just drive around the hole. A massive 2026 upgrade for city dwellers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا لا تظهر شبكة الـ '5GHz' في حاسوبي المحمول القديم؟",
+    "output": "لأن بطاقة الشبكة في حاسوبك قديمة وتدعم تردد 2.4GHz فقط. في 2026، لا يمكنك 'تحديثها' ببرنامج؛ ستحتاج لشراء 'مفتاح واي فاي USB' (Wi-Fi Dongle) يدعم تردد 5GHz أو Wi-Fi 6 لتستمتع بالسرعات العالية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon internet est-il plus lent avec un câble de 20 mètres ?",
+    "output": "Si le câble est de bonne qualité (Cat6), 20 mètres ne changent rien. Mais si c'est un câble bas de gamme non blindé, il peut capter des interférences électriques le long du chemin. En 2026, pour les longues distances, assurez-vous d'utiliser du câble **FTP** ou **STP** pour rester au top.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' in Fiber vs Satellite?",
+    "output": "Fiber sends data through glass at almost the speed of light (approx 200,000 km/s). Satellite sends it to space and back. Fiber latency is usually 5-20ms, while even the best 2026 LEO satellites (like Starlink) are around 30-50ms. For hardcore gaming, Fiber is still the undisputed king.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'Bridge Mode' ومتى يجب تفعيله؟",
+    "output": "هو وضع يحول مودم شركة الاتصالات إلى 'جسر' فقط، حيث يقوم بتمرير الإنترنت لراوتر احترافي خاص بك ليدير هو كل شيء. نفعل ذلك في 2026 إذا كنت تملك راوتر قوياً (مثل Asus أو TP-Link Gaming) وتريد التحكم الكامل في البينغ والأمان.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "What is 'ISP Peering' and why does it affect my YouTube buffering?",
+    "output": "Peering is like a handshake between two networks. If Algérie Télécom has a 'direct' handshake with Google, your YouTube data flies over a private bridge. If they don't, your video has to take the 'public bus' through multiple countries. In 2026, better peering is the reason why 4K video finally feels instant in North Africa.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ترفض بعض 'الكاميرات الذكية' الاتصال بشبكتي الجديدة؟",
+    "output": "أغلب كاميرات المراقبة (حتى في 2026) تعمل بتردد **2.4GHz** فقط لزيادة المدى. إذا كان مودمك يدمج الترددين باسم واحد (Smart Connect)، فقد ترتبك الكاميرا. الحل هو فصل الترددين في الإعدادات وتوصيل الكاميرا بتردد 2.4GHz يدوياً.",
+    "lang": "ar"
+  }
+]

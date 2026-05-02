@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "What is the function of a 'Signal Repeater' and how is it different from a 'Mesh' node?",
+    "output": "A repeater picks up and rebroadcasts an existing signal (often losing speed), while a Mesh node works as part of a unified system to provide seamless coverage without speed loss.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني حظر الرسائل الدعائية المزعجة؟",
+    "output": "يمكنك إرسال كلمة 'قف' أو 'STOP' إلى الرقم المرسل، أو تفعيل ميزة 'حماية السبام' في إعدادات الرسائل بهاتفك لحظرها تلقائياً.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un adaptateur CPL avec ma box fibre ?",
+    "output": "Oui, les adaptateurs CPL utilisent votre réseau électrique pour transporter internet. C'est une excellente solution si le Wi-Fi ne passe pas à travers les murs épais.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find the IP address of my router if 192.168.1.1 is not working?",
+    "output": "Open Command Prompt and type 'ipconfig'. Look for 'Default Gateway'; the IP address listed there is the one you need to access your router.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أواجه مشكلة في تفعيل خدمة 'البريد الصوتي'.",
+    "output": "لتفعيل البريد الصوتي، اطلب الكود 61123# واتباع التعليمات الصوتية لتسجيل رسالة الترحيب الخاصة بك وتعيين رمز سري.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I need to set up a 'Static Route' on my router to reach a local sub-network. How is this done?",
+    "output": "Go to the 'Advanced Routing' section in your router's settings, enter the destination network IP, the subnet mask, and the gateway IP address, then save the rule.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خدمة 'الرقم الخاص' لإخفاء هويتي عند الاتصال؟",
+    "output": "هذه الخدمة تتطلب اشتراكاً شهرياً؛ بعد تفعيلها من الشركة، يمكنك إخفاء رقمك بإضافة الكود #31# قبل الرقم الذي تود الاتصال به.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment vérifier si mon smartphone supporte la 5G millimétrique (mmWave) ?",
+    "output": "Consultez la fiche technique de votre modèle. Généralement, seuls les modèles haut de gamme destinés à certains marchés disposent de l'antenne latérale pour la mmWave.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Double NAT' and why should I avoid it?",
+    "output": "Double NAT occurs when two routers are connected in a series, creating two private networks. It causes issues with online gaming and port forwarding; to fix it, set the first router to 'Bridge Mode'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة كيفية الحصول على فاتورة تفصيلية للمكالمات الصادرة.",
+    "output": "يمكنك تحميل الفاتورة التفصيلية بصيغة PDF عبر تطبيقنا، حيث تظهر فيها جميع الأرقام التي تم الاتصال بها، مدة المكالمات، وتكلفة كل مكالمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je limiter le temps de connexion Wi-Fi pour mes enfants via la box ?",
+    "output": "Oui, utilisez la fonction 'Planification horaire' ou 'Contrôle Parental' dans l'interface de la box pour définir des heures de coupure automatique par appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I update the PRL (Preferred Roaming List) on an older CDMA device?",
+    "output": "You can usually update the PRL by dialing *228 and following the voice prompts, which helps the device find the best towers while roaming.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الفرق بين باقة 'البيانات المحدودة' وباقة 'التواصل الاجتماعي'؟",
+    "output": "الباقة المحدودة تستهلك من رصيد الجيجابايت لكل المواقع، بينما باقة التواصل الاجتماعي تمنحك استخداماً غير محدود لتطبيقات معينة مثل واتساب وتويتر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment connecter ma box internet à un onduleur (UPS) ?",
+    "output": "Branchez simplement la prise d'alimentation de votre box sur l'une des prises secourues de l'onduleur. Cela évitera les coupures internet lors de micro-coupures de courant.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Cellular Fallback' on a business router?",
+    "output": "It is a feature where the router automatically switches to a 4G/5G mobile connection if the primary fiber or DSL line fails, ensuring zero downtime.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل مفتاح الـ 5G على شريحة مسبقة الدفع؟",
+    "output": "أرسل كلمة '5G' في رسالة نصية إلى الرقم 900. سيتم تفعيل الخدمة فوراً إذا كان هاتفك يدعم الـ 5G وكنت ضمن منطقة التغطية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la vitesse de téléchargement est-elle plus lente en HTTPS qu'en HTTP ?",
+    "output": "Le HTTPS nécessite un cryptage/décryptage des données, ce qui utilise des ressources processeur supplémentaires sur votre appareil et peut légèrement ralentir le débit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I check if my fiber optic cable has a high 'Light Loss' value?",
+    "output": "You need an optical power meter to measure the dBm level at the end of the cable. A healthy fiber connection should typically show a signal between -15dBm and -25dBm.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أواجه مشكلة في استقبال رسائل الـ SMS عند السفر للخارج.",
+    "output": "تأكد من اختيار شبكة المشغل المحلي يدوياً من الإعدادات، وتأكد أن خدمة 'التجوال' مفعلة على خطك قبل مغادرة البلاد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer le 'Wake on LAN' (WoL) sur mon routeur ?",
+    "output": "Activez le WoL dans le BIOS de votre PC et dans les paramètres de la carte réseau, puis configurez une règle de transfert de port (souvent le port 9) sur votre routeur.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'MU-MIMO' technology in modern Wi-Fi routers?",
+    "output": "Multiple User, Multiple Input, Multiple Output (MU-MIMO) allows a router to communicate with multiple devices simultaneously rather than sequentially, increasing network efficiency.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني طلب تغيير مكان مودم الفايبر داخل المنزل؟",
+    "output": "يجب عليك طلب 'خدمة نقل موقع المودم' عبر التطبيق؛ سيقوم فني بزيارتك لتمديد سلك جديد وتركيب المودم في المكان المطلوب مقابل رسوم الخدمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un répartiteur (splitter) sur une ligne ADSL ?",
+    "output": "Oui, le répartiteur est indispensable pour séparer les fréquences vocales (téléphone) des fréquences de données (internet) et éviter les interférences.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I find the 'BSSID' of my specific Wi-Fi access point?",
+    "output": "The BSSID is the MAC address of the wireless access point. You can find it using a Wi-Fi analyzer app or by running 'netsh wlan show interfaces' in Windows CMD.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تفعيل ميزة 'قفل الشريحة' برمز PIN لزيادة الأمان.",
+    "output": "من إعدادات الأمان في هاتفك، اختر 'قفل شريحة SIM' وقم بتعيين رمز PIN. تأكد من الاحتفاظ برمز PUK في حال أدخلت الـ PIN بشكل خاطئ 3 مرات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm setting up a VPN at the router level. Should I use OpenVPN or WireGuard protocol?",
+    "output": "WireGuard is generally recommended for modern routers as it is faster and more resource-efficient, whereas OpenVPN is older and may limit your speeds due to high CPU usage.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خاصية 'التنبيهات الذكية' لاستهلاك البيانات؟",
+    "output": "يمكنك ضبط تنبيهات تلقائية تصلك برسائل نصية عند استهلاك 50% و80% و100% من باقتك عبر قسم 'إدارة الاستهلاك' في تطبيقنا.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si mon débit internet est bridé par mon câble Ethernet ?",
+    "output": "Vérifiez la catégorie inscrite sur le câble. Un câble 'Cat5' est limité à 100 Mbps, tandis qu'un câble 'Cat5e' ou 'Cat6' supporte jusqu'à 1 Gbps.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'DNS over HTTPS' (DoH) and how do I enable it for privacy?",
+    "output": "DoH encrypts your DNS queries to prevent tracking. You can enable it in your browser settings (Chrome/Firefox) under 'Security' or directly on supported modern routers.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة صلاحية رصيدي الحالي في باقة مسبق الدفع.",
+    "output": "لمعرفة تاريخ انتهاء صلاحية الرصيد والشريحة، اطلب الكود *102# وسيظهر لك التاريخ المتبقي وكمية الرصيد المتوفرة.",
+    "lang": "ar"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Can I use 'Port 1723' for a PPTP VPN?",
+    "output": "Port 1723 is open, but **PPTP is obsolete and insecure**. It can be cracked in minutes. If you value your privacy, please use L2TP/IPsec (Ports 500/4500) or WireGuard (Port 51820) instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا ينطفئ المودم عند لمس 'خيط الكهرباء'؟",
+    "output": "هذا يعني وجود 'تلامس ضعيف' (Loose connection) في مقبس الكهرباء أو في فتحة المودم. قد يكون السلك تالفاً من الداخل. جرب تحريك السلك برفق؛ إذا انطفأ، فاستبدل الشاحن فوراً لتجنب حدوث شرارة تحرق المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser un routeur 4G avec une antenne satellite ?",
+    "output": "Non, ce sont deux technologies totalement différentes. Une antenne satellite reçoit des signaux de l'espace, alors qu'un routeur 4G communique avec des tours au sol. Pour booster la 4G, il vous faut une antenne râteau (Yagi) ou une antenne panneau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'ERR_TOO_MANY_REDIRECTS'?",
+    "output": "This is almost always a 'Cookie' problem. Your browser is stuck in a loop. Clear your browser cookies for that specific site, and check if your system's 'Date and Time' are correct. If the clock is wrong, the security handshake fails and causes loops.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد معرفة أفضل مكان لوضع المودم في شقة F4.",
+    "output": "أفضل مكان هو 'الرواق' (Couloir) أو الصالون، بشرط أن يكون في منطقة مركزية ومرتفعاً عن الأرض بمتر ونصف على الأقل. لا تضعه في الزاوية البعيدة أو داخل خزانة، لكي تصل الإشارة لكل الغرف بالتساوي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Puis-je utiliser un clavier USB sur ma box ?",
+    "output": "Non, les ports USB des box sont conçus pour le stockage (disques durs) ou les imprimantes. Ils ne reconnaissent pas les périphériques d'entrée comme les claviers ou les souris. Pour cela, il vous faut une Box Android TV séparée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Can I use 'Port 9000' for my local development dashboard?",
+    "output": "Yes, Port 9000 is open. It's very common for tools like Portainer (Docker management) or PHP-FPM. Since these tools can control your whole server, make sure you don't expose them to the internet without a very strong password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا أحصل على 'بينغ' عالي رغم أن السرعة 100 ميغا؟",
+    "output": "السرعة (Speed) هي كمية البيانات، أما البينغ (Ping) فهو سرعة استجابة الخط. يمكنك أن تملك سيارة شحن ضخمة (سرعة عالية) لكنها بطيئة في الانطلاق (بينغ عالي). البينغ يعتمد على المسافة للسيرفر وجودة الأسلاك، وليس فقط على حجم الباقة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma box est compatible avec le 'Seamless Roaming' ?",
+    "output": "Cette fonction est réservée aux systèmes **Mesh**. Elle permet de passer d'une borne à l'autre sans aucune coupure (idéal pour les appels WhatsApp en marchant). Si vous avez un modem classique et un répéteur, vous n'aurez pas cette fluidité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I fix 'Connection is not private' on 192.168.1.1?",
+    "output": "Your browser is worried because the router's login page uses an 'Unknown' certificate. Since you are in your own house, it's safe! Click **'Advanced'** and then **'Proceed'**. It's just a formality for local network devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني استخدام 'خيط الهاتف' القديم للألياف البصرية؟",
+    "output": "مستحيل. خيط الهاتف القديم ينقل الكهرباء عبر النحاس، أما الألياف البصرية فتنقل الضوء عبر الزجاج. عند الانتقال للألياف، سيقوم التقني بتركيب كابل جديد تماماً من الخارج إلى داخل منزلك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I found a 'Reset' button on the back of my Fiber box. Is it safe to press it if the internet is slow?",
+    "output": "Whoa, hold your finger! Pressing that button for more than a few seconds will wipe all your settings, including your ISP credentials. You'll be left with a very expensive paperweight until a technician comes to reconfigure it. Try a simple 'unplug and replug' first—it's much safer.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تظهر لمبة 'LOS' باللون الأحمر وتومض بسرعة؟",
+    "output": "كلمة LOS تعني 'Loss Of Signal'. هذا يعني أن خيط الألياف البصرية مقطوع أو غير موصل جيداً في العلبة الخارجية. تأكد من أن السلك الأصفر داخل البيت غير منحنٍ بشدة. إذا كان سليماً، فالمشكلة خارجية وعليك التبليغ عن عطل في الخط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que je peux utiliser mon propre routeur Wi-Fi 6 derrière ma box ADSL ?",
+    "output": "Oui, c'est une excellente idée ! Pour ce faire, désactivez le Wi-Fi de votre ancienne box et branchez le nouveau routeur sur le port LAN1. Votre Wi-Fi sera plus stable, plus rapide et couvrira mieux les recoins de la maison.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "My neighbor says he can 'sniff' my traffic because I have an open SSID. Is that true?",
+    "output": "If your Wi-Fi has no password (Open), then yes, anyone with a basic app can see which websites you are visiting. Even if you don't care about the bandwidth, your privacy is at risk. Put a **WPA2** password on it right now—don't let your neighbor be your digital shadow.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط 'تلفازين' بمودم واحد لمشاهدة قنوات مختلفة عبر الإنترنت؟",
+    "output": "نعم، يمكنك ذلك بكل سهولة عبر الواي فاي أو كابل LAN. لكن تذكر أن كل تلفاز يستهلك حصته من السرعة. إذا كنت تشاهد بدقة 4K على الاثنين معاً، فستحتاج لسرعة لا تقل عن 50 ميغا لضمان عدم حدوث تقطيع.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon PC affiche 'Un réseau non identifié' quand je branche le câble ?",
+    "output": "C'est souvent un problème de 'conflit d'IP'. Votre PC essaie d'utiliser une adresse que le modem refuse. Essayez de taper `netsh int ip reset` dans l'invite de commande (en mode admin) et redémarrez. C'est comme un petit lavage de cerveau pour votre carte réseau.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I change my Wi-Fi from 2.4GHz to 5GHz? I can only see one network.",
+    "output": "Your router is likely using 'Smart Connect,' which blends both bands into one name. To split them, go to Wireless settings, disable 'Smart Connect' or 'Dual-band Selection,' and name them differently (e.g., 'MyHome_2.4G' and 'MyHome_5G'). Use 5G for gaming and 2.4G for everything else.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تسخن علبة التغذية (البلوك) الخاصة بالمودم في الصيف؟",
+    "output": "بسبب الحرارة المرتفعة في الجزائر والضغط المستمر. إذا كانت العلبة 'تحرق' عند لمسها، فهذا دليل على أنها بدأت تتلف أو أنها موضوعة في مكان ضيق. حاول وضعها في مكان مهوى وبعيداً عن أشعة الشمس لتجنب احتراق المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Peut-on mettre un mot de passe avec des caractères arabes pour le Wi-Fi ?",
+    "output": "Techniquement oui, mais c'est une très mauvaise idée. Beaucoup d'appareils (consoles, smart TV, vieux téléphones) ne reconnaissent pas les caractères spéciaux ou non-latins. Restez sur des lettres classiques, des chiffres et des symboles pour éviter les bugs de connexion.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I have 20 smart bulbs and my internet is lagging. Are they the suspects?",
+    "output": "Absolutely! Most cheap smart bulbs use the 2.4GHz band. If you have 20 of them plus phones and laptops, your router's 2.4GHz 'highway' is completely jammed. Solution: Move your phones and TVs to the **5GHz band** to leave the bulbs alone in their slow lane.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة عدد الأجهزة التي 'تتحملها' علبة الواي فاي الخاصة بي؟",
+    "output": "المودم العادي يتحمل عادة من 15 إلى 20 جهازاً في وقت واحد. إذا زاد العدد، ستبدأ الأجهزة في الانفصال تلقائياً. إذا كان لديك عائلة كبيرة أو ضيوف كثر، فكر في إضافة **Access Point** احترافية لتوزيع الحمل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la vitesse de téléchargement est plus lente le soir après 20h ?",
+    "output": "C'est 'l'heure de pointe' numérique. Tout le monde rentre du travail et lance Netflix ou YouTube en même temps dans votre quartier. Même avec la fibre, si le serveur du site que vous visitez est saturé, vous ressentirez un ralentissement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the 'WPS' button and why do people say it's dangerous?",
+    "output": "WPS lets you connect devices without typing a password, which sounds cool but it's like leaving a spare key under the doormat. Hackers use 'Pin-Brute-Force' tools to crack WPS in minutes. My advice? Turn it OFF in your settings and type your passwords like a pro.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تشغيل الإنترنت في البيت أثناء انقطاع الكهرباء؟",
+    "output": "نعم، إذا كان لديك 'Mini UPS' (بطارية صغيرة للمودم). بما أن مراكز اتصالاتنا مزودة بمولدات، فإن خط الألياف أو ADSL يظل شغالاً. فقط امنح المودم طاقة من بطارية وسيكون لديك إنترنت بينما الجيران في الظلام.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon téléphone capte le Wi-Fi dans la rue mais pas dans ma chambre, pourquoi ?",
+    "output": "Les murs algériens (brique rouge et béton armé) sont de véritables boucliers anti-ondes. Si votre modem est dans le salon et votre chambre est au bout du couloir, le signal s'épuise. Un petit répéteur placé à mi-chemin réglera le problème.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "Does 'Static IP' make my internet faster for gaming?",
+    "output": "It won't make the data move faster, but it makes your connection more 'orderly.' With a Static IP, your router doesn't have to keep re-assigning an address to your PC, which can prevent those annoying 'Connecting to Server' hiccups in games like Warzone or FIFA.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'Parental Control' في إعدادات المودم؟",
+    "output": "هي 'الرقابة الأبوية'. تسمح لك بتحديد ساعات معينة ينقطع فيها الإنترنت عن أجهزة أطفالك (مثلاً بعد 10 ليلاً)، أو حظر مواقع معينة. هي أداة ممتازة لضمان عدم سهر الأطفال على الهواتف طوال الليل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il nécessaire de redémarrer ma box tous les matins ?",
+    "output": "Pas du tout. Une box moderne est faite pour rester allumée. Cependant, un petit redémarrage une fois par semaine permet de vider la mémoire cache et de forcer une nouvelle synchronisation avec le central, ce qui peut redonner un coup de peps au débit.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I'm buying a Cat8 Ethernet cable for my 20Mbps ADSL. Is it worth it?",
+    "output": "That's like putting racing tires on a lawnmower. A Cat8 cable is designed for 40,000Mbps. For your 20Mbps line, a standard **Cat5e or Cat6** cable is more than enough and costs way less. Save your money for a better router!",
+    "lang": "en"
+  }
+]

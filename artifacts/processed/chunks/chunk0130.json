@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How do I put the pictures from my old phone onto my new phone? I don't want to lose my grandkids' photos.",
+    "output": "Don't worry, your photos are safe. Since both are iPhones, we can use a tool called 'Quick Start'. Just turn on the new phone and place it right next to your old one. A message will pop up on your old phone asking if you want to transfer data. Just follow the prompts on the screen, and it will copy everything over automatically.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The TV screen says 'No Signal'. Did you guys cut off my cable?",
+    "output": "Your account is perfectly fine, we haven't cut anything off! 'No Signal' usually means your TV is on the wrong input. Grab the remote that came with your actual TV (not the cable box remote), look for a button that says 'Input' or 'Source', and press it until you see 'HDMI 1' or 'HDMI 2'. Your picture should come right back.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I have the little cloud icon on my phone, but how do I know if my contacts are actually inside the cloud?",
+    "output": "That's a great question. The easiest way to check is from a computer. If you go to iCloud.com and sign in with your Apple ID, you can click on the 'Contacts' icon. Whatever you see listed there is safely backed up in the cloud. If you lose your phone, those are the contacts that will come back.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my phone making a weird little clicking noise when I type messages?",
+    "output": "That clicking noise is called 'keyboard feedback,' and it's a normal feature to let you know you've pressed a key. If you find it annoying, we can turn it off! Go into your Settings app, tap on 'Sounds & Haptics', and turn off the switch that says 'Keyboard Clicks'.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is 'Bluetooth'? Do I need to pay extra for it to play music in my car?",
+    "output": "No, Bluetooth is completely free! It's just a wireless radio built into your phone that lets it talk to nearby devices, like your car speakers or wireless headphones. It doesn't use any of your cellular data and costs nothing to use.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My grandson told me to clear my 'cookies' because the internet is slow. Where do I find them?",
+    "output": "He gave you good advice! Cookies are just tiny files websites save on your phone. To clear them on an iPhone, go to Settings, scroll down and tap 'Safari', then scroll down again and tap 'Clear History and Website Data'. This cleans up the browser and can make websites load a bit faster.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I keep getting messages saying my storage is full. Do I need to buy a bigger phone?",
+    "output": "You might not need a new phone just yet! Often, phones get filled up with old videos or apps you don't use anymore. Before buying a new phone, try deleting a few long videos or old text message threads. You can also pay $1 a month for cloud storage to move your photos off the phone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "The little battery picture at the top of my phone turned yellow. Is it broken?",
+    "output": "Your phone is perfectly fine! The yellow battery icon just means your phone has automatically entered 'Low Power Mode'. It does this when your battery drops below 20% to help it stay alive longer. As soon as you plug it into a charger and it reaches 80%, the icon will turn back to normal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I know if I'm using the Wi-Fi or my data? I don't want to get charged.",
+    "output": "Look at the very top of your phone screen. If you see an icon that looks like a slice of pie with curved lines, you are connected to Wi-Fi, and it's free to use. If you see '4G', 'LTE', or '5G', you are using your cellular data plan. To be safe at home, just leave Wi-Fi turned on.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Look, I just want my bill reduced. What discounts can you give me today?",
+    "output": "I appreciate you being direct. I can absolutely review your account for savings. I see you are currently on a legacy plan. If we switch you to our newer Unlimited Starter plan and enroll you in AutoPay, I can drop your bill by $15 a month, and you'll actually get more hotspot data. Sound good?",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to cancel my third line. Don't try to save it, just cancel it.",
+    "output": "Understood. I will process the cancellation for the third line ending in 8294 right now. There are no early termination fees, and the cancellation will take effect at the end of your current billing cycle on the 28th. Is there anything else you need handled today?",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is the new iPhone actually worth upgrading to, or is it basically the same as my iPhone 13?",
+    "output": "It depends on what you value. Compared to your iPhone 13, the new model offers a much better camera, a brighter screen, and a universal USB-C charging port. However, for everyday texting and browsing, they feel very similar. If your current battery is holding up fine, you might not need the upgrade just yet.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to buy the Galaxy S24, but I'm not paying it off over 36 months. Can I do 12 months?",
+    "output": "Currently, our standard financing agreements are structured strictly for 24 or 36 months to keep the monthly cost low. We don't have a 12-month option. However, you are completely free to make large manual payments whenever you want to pay off the device balance early without any penalty.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Just tell me honestly, does your 'Unlimited' plan actually slow down or not?",
+    "output": "Honestly: yes, it can. The 'Premium' tier gives you completely unthrottled data no matter what. But the 'Starter' tier, while unlimited, is subject to deprioritization. This means if you are at a crowded sports stadium, your data will slow down to let others connect. If you are in your quiet neighborhood, you won't notice a difference.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm moving to a competitor next week. Unlock my phone today.",
+    "output": "I can certainly process the unlock request for you. Let me check the device status. Since your phone is fully paid off and your account is in good standing, I've just submitted the unlock. You'll receive an email within 24 hours confirming the device is permanently unlocked for use on any network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Give me the best deal you have on internet. I don't need TV, I don't need a home phone. Just internet.",
+    "output": "Straight to the point, I like it. Our best standalone internet deal right now is our 500 Mbps fiber tier. It's $55 a month, price locked for two years, and we include the Wi-Fi 6 router rental for free. No TV, no phone, no hidden fees. Shall I set up the installation?",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my upload speed so garbage compared to my download speed? I'm a streamer.",
+    "output": "Because you are on a traditional coaxial cable connection. Cable technology is asymmetrical; it dedicates 90% of its capacity to downloading, which is what most consumers do, leaving very little room for uploading. As a streamer, you need our Fiber optic service, which offers symmetrical speeds (e.g., 500 down and 500 up).",
+    "lang": "en"
+  },
+  {
+    "instruction": "I missed my payment by two weeks. Are you going to shut my phone off today?",
+    "output": "I appreciate you checking in. Since your account is past due, the system will automatically suspend service soon. However, I can set up a 'Payment Arrangement' right now. If you promise to pay the balance next Friday, I can place a hold on your account to ensure your service stays active until then.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I want to take my number to a prepaid carrier. What's my account number and transfer PIN?",
+    "output": "I can provide those. Your account number is located at the top right of your bill. To generate your secure Transfer PIN, you just need to dial *PORT (*7678) from your mobile phone. You'll receive a text immediately with the PIN to give to your new carrier.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm so embarrassed, but I dropped my phone in the toilet. Will insurance cover my stupidity?",
+    "output": "Please don't be embarrassed, you'd be surprised how often this happens! Yes, your premium insurance policy fully covers accidental liquid damage. Because the phone needs to be completely replaced, there will be a $99 deductible, and we will overnight a replacement device to you right away.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I feel really silly asking this, but I can't figure out how to turn the flashlight off on my phone.",
+    "output": "Not silly at all, it's very easy to hit by accident! If you are on an iPhone, just tap the screen to wake it up, and press and hold the little flashlight icon in the bottom left corner of the lock screen until you feel a click. It should turn right off.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I am so sorry to bother you, I know you are busy, but I can't find my Wi-Fi password anywhere.",
+    "output": "You are not bothering me at all, this is exactly what I'm here for! Since you are using our provided router, I can actually see the password on my end. Your Wi-Fi password is 'BlueOcean92!'. Would you like me to stay on the line while you try connecting your device?",
+    "lang": "en"
+  },
+  {
+    "instruction": "I accidentally bought a $100 movie on the TV instead of renting it. My wife is going to kill me, can you please refund it?",
+    "output": "Let's save you from your wife! Since the movie was purchased less than an hour ago and you haven't watched the entire thing, I am able to cancel the transaction. I have refunded the $100 purchase and changed it to a $5 rental. I also recommend setting up a Purchase PIN to prevent accidental clicks in the future.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I apologize, I didn't realize the data roaming in Dubai would be $2 a megabyte. My bill is $400. Is there any way you can help me?",
+    "output": "I understand that's a massive shock, and I can definitely help. What I can do is retroactively apply our International Travel Pass ($10/day) to your account for the days you were in Dubai. This will recalculate the bill, wiping out the $400 charge and replacing it with a $50 flat fee. How does that sound?",
+    "lang": "en"
+  },
+  {
+    "instruction": "I feel terrible, I broke the router you guys sent me. It fell off the shelf. How much do I owe you?",
+    "output": "Accidents happen, please don't stress over it! Our router rental fee includes hardware replacement. Just take the broken unit to one of our retail stores, and they will hand you a brand new one over the counter, completely free of charge.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Sorry, I lost my temper earlier on the automated system. I'm just very stressed because my internet is down and I have an exam.",
+    "output": "No need to apologize at all, exams are stressful enough without technology failing you. Let's focus on getting you back online. I see the outage in your area. As a quick backup, I am adding 10GB of mobile hotspot data to your cell phone right now for free, so you can tether your laptop and take your exam.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm calling because I gave a scammer my account PIN. I feel so foolish. Can you secure my account?",
+    "output": "Please don't feel foolish, these scammers are incredibly sophisticated. You did the right thing by calling immediately. I am resetting your account PIN right now, logging out all active web sessions, and placing a 'Fraud Alert' on your account so no major changes can be made without you visiting a store with a physical ID.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I messed up my phone settings and now it's stuck in black and white. I'm sorry for such a dumb question.",
+    "output": "There are no dumb questions! You accidentally turned on an accessibility feature called 'Color Filters'. To fix it, go to Settings > Accessibility > Display & Text Size, and scroll down to 'Color Filters'. Just toggle that switch off, and all your vibrant colors will come right back.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I accidentally threw away the return label for my old modem. Could you possibly email me another one?",
+    "output": "Of course! It happens all the time. I've just emailed a new prepaid UPS return label to the address on file. You can either print it out, or simply show the QR code in the email to the UPS clerk, and they will print and attach the label for you.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm so exhausted trying to fix this router. I've been on the phone for two hours. Please, can someone just come look at it?",
+    "output": "I completely understand your fatigue, and you've done more than enough troubleshooting. Let's get a professional out there. I am scheduling a technician to visit your home tomorrow morning between 8 AM and 10 AM. I will also waive the standard $99 dispatch fee for the inconvenience.",
+    "lang": "en"
+  }
+]

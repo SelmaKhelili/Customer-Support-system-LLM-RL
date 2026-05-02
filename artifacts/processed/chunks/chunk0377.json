@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "لماذا لا تزال 'الأسلاك' موجودة في 2026 رغم أن كل شيء أصبح لاسلكياً؟",
+    "output": "لأن اللاسلكي هو 'رفاهية'، أما السلك فهو 'الأساس'. كلما زاد عدد الأجهزة اللاسلكية في منزلك، زاد الزحام والتشويش. في 2026، الخبراء يستخدمون الأسلاك لربط الأشياء الثابتة (التلفاز، البلايستيشن، الحاسوب) ليتركوا 'الهواء' فارغاً للهواتف والأجهزة المحمولة. السلك هو الطريق السريع الخاص الذي لا يعرف الازدحام.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'No-Log VPN' en 2026 ?",
+    "output": "C'est un service qui promet de ne garder aucune trace de vos activités. Imaginez un facteur qui livre vos lettres mais qui oublie instantanément qui vous êtes et à qui vous avez écrit. En 2026, c'est le seul type de VPN recommandé pour ceux qui prennent leur logistique de vie privée au sérieux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi Roaming' and why does my phone fail at it?",
+    "output": "Roaming is when your phone switches from the living room router to the bedroom node. In 2026, if your system isn't configured correctly, your phone 'clings' to the weak signal from the far room like a desperate ex. A good Mesh system uses protocols like **802.11k/v/r** to force a smooth, logistical handoff.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'IoT Zombie' وكيف أحمي منزلي منه؟",
+    "output": "هو جهاز ذكي قديم (مثل مصباح أو كاميرا) توقفت شركته عن تحديثه، فاصبح مليئاً بالثغرات. الهاكرز يحولونه لـ 'زومبي' يهاجم شبكات أخرى. في 2026، الحل هو عزل هذه الأجهزة في شبكة منفصلة تماماً (VLAN) وتغييرها فوراً إذا لم تعد تحصل على تحديثات أمنية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les ports USB-C remplacent-ils tout en 2026 ?",
+    "output": "Parce que c'est le couteau suisse de la logistique matérielle. Il transporte l'électricité, la vidéo 8K et les données à 40 Gbps en même temps. Fini le sac rempli de 10 câbles différents ; en 2026, un seul standard règne sur tout, du smartphone au moniteur professionnel. C'est l'unification totale.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Baud Rate' and do people still use it in 2026?",
+    "output": "Baud rate measures how many times a signal changes per second. In 2026, it’s mostly for engineers working with microcontrollers (like Arduino) or industrial machines. For your daily 1 Gbps fiber, we talk in 'Bitrate'. Baud rate is the vintage language of the logistical foundation.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تبدو المواقع الحكومية أحياناً 'بطيئة' جداً رغم سرعتي العالية؟",
+    "output": "المشكلة ليست في 'الطريق' (الإنترنت الخاصة بك)، بل في 'المخزن' (سيرفر الموقع). في 2026، عندما يحاول آلاف الأشخاص التسجيل في منحة أو مسابقة في نفس اللحظة، يختنق السيرفر لوجستياً. سرعتك العالية هنا مثل سيارة فيراري عالقة في زحمة سير خانقة؛ قوتها لا تنفعها.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi la 'Neutralité du Net' en termes simples ?",
+    "output": "C'est le principe que votre opérateur ne doit pas ralentir Netflix pour vous forcer à regarder sa propre plateforme de streaming. En 2026, c'est la garantie que l'autoroute de l'information reste ouverte à tous, sans privilèges pour ceux qui paient des pots-de-vin numériques.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Smart Queue Management' (SQM)?",
+    "output": "SQM is the 'anti-bufferbloat' tool. It ensures that no single device can hog the entire connection. In 2026, if you are downloading a huge game, SQM makes sure your sister's Zoom call doesn't lag. It’s like a fair traffic controller who lets the ambulances (voice calls) pass first.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يحدث إذا قمت بـ 'ثني' كابل الألياف البصرية بقوة؟",
+    "output": "ستكسر الزجاج الداخلي الرقيق جداً. الضوء سيتسرب بدلاً من أن يرتد داخل الكابل. في 2026، هذا يسبب 'خسارة إشارة' (Attenuation) تجعل الإنترنت تنقطع أو تبطأ بشكل رهيب. تعامل مع كابل الألياف كأنك تتعامل مع خيط من الكريستال؛ لا تطوه أبداً بزاوية حادة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon 'Cloud' est-il parfois inaccessible ?",
+    "output": "Même en 2026, le 'Cloud' n'est que l'ordinateur de quelqu'un d'autre. Si le centre de données (Data Center) subit une coupure de courant ou une cyberattaque, vos fichiers disparaissent temporairement. La logistique de sauvegarde impose toujours d'avoir une copie physique chez soi pour les documents vitaux.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 Puncturing'?",
+    "output": "Imagine a 3-lane road where the middle lane is blocked by a broken car. Older Wi-Fi would close the whole road. Wi-Fi 7 in 2026 simply 'punctures' (skips) the blocked lane and keeps the other two open. It's a massive logistical upgrade for crowded neighborhoods.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا تختفي بعض القنوات عند هطول 'الأمطار' الشديدة؟",
+    "output": "هذه ظاهرة تسمى 'Rain Fade'. قطرات المطر تمتص وتشتت إشارات الأقمار الصناعية عالية التردد. في 2026، هذا يحدث للستلايت والإنترنت الفضائي، لكنه لا يؤثر على الألياف البصرية (الفايبر) لأن إشارتها محمية تحت الأرض داخل كابلات زجاجية. الفايبر هو ملك الشتاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Cold Storage' pour les données ?",
+    "output": "C'est une méthode de stockage pour des données que vous n'utilisez presque jamais (vieilles photos, archives). Elles sont stockées sur des disques qui ne sont pas alimentés en électricité. En 2026, c'est écologique et sécurisé : si le serveur est éteint, aucun pirate ne peut y accéder.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency Compensation' in 2026 shooters?",
+    "output": "It’s a trick where the game server 'rewinds time' slightly to see if your shot hit the enemy where they were on *your* screen. This is why you sometimes get shot 'behind a wall'. The server is trying to balance the logistical delay between different players.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'DNS over HTTPS' (DoH) ولماذا أحتاجه؟",
+    "output": "هو تشفير طلبات الـ DNS الخاصة بك. بدونها، يمكن لمزود الخدمة (أو أي شخص في الشبكة) معرفة المواقع التي تزورها حتى لو كانت مشفرة. في 2026، تفعيل DoH في متصفحك يضيف طبقة خصوصية لوجستية تمنع المتطفلين من رسم 'خريطة' لاهتماماتك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les routeurs ont-ils tant d'antennes en 2026 ?",
+    "output": "Ce ne sont pas des décorations. Chaque antenne permet de créer des flux de données séparés (MIMO). Plus il y a d'antennes, plus le routeur peut 'viser' précisément vos appareils et leur envoyer des données sans qu'ils ne se gênent entre eux. C'est de la gestion de trafic spatial.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Edge Computing' vs 'Cloud Computing'?",
+    "output": "Cloud is a giant brain far away (like Europe or USA). Edge is a small brain right next to you (like a server in Algiers). In 2026, Edge Computing is used for things that need zero lag, like self-driving cars or VR, where waiting for a signal from halfway across the world is too slow.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني زيادة سرعة الإنترنت عبر تنظيف 'كاش' (Cache) المتصفح؟",
+    "output": "لا تزيد السرعة 'الفيزيائية' للخط، لكنها تسرع 'تجربة' التصفح. الكاش هو ذاكرة الصور والملفات القديمة؛ إذا امتلأت أو فسدت، يصبح المتصفح ثقيلاً. في 2026، تنظيفها يشبه تنظيف زجاج سيارتك؛ لا يجعل المحرك أسرع، لكنه يجعلك ترى الطريق بشكل أفضل وأسلس.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Bit' par rapport à un 'Octet' ?",
+    "output": "Un Bit est l'unité de base (0 ou 1). Un Octet (Byte) est un groupe de 8 Bits. Les opérateurs vendent en Bits pour que le chiffre paraisse plus grand. En 2026, si vous avez '100 Mega' (bits), vous téléchargez en réalité à 12,5 Mo par seconde. Divisez toujours par 8 pour avoir la vérité logistique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Wi-Fi 7 MLO' (Multi-Link Operation)?",
+    "output": "It’s the crown jewel of 2026 Wi-Fi. It allows your phone to use the 5GHz and 6GHz bands **at the same time**. It’s like having two gas tanks and two engines in your car. If one fails or gets slow, the other takes over instantly with zero disconnection. Pure redundancy.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا يعني وجود 'منفذ USB' خلف الراوتر؟",
+    "output": "له فائدتان في 2026: 1. توصيل طابعة لتصبح متاحة لكل البيت. 2. توصيل 'فلاش ديسك' أو قرص صلب لمشاركة الأفلام والملفات (مثل سيرفر منزلي صغير). هي ميزة لوجستية منسية يحول فيها الراوتر من مجرد 'موزع إنترنت' إلى 'مركز بيانات' منزلي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les entreprises utilisent-elles des 'SD-WAN' ?",
+    "output": "C'est une technologie qui gère intelligemment plusieurs connexions internet (Fibre, 5G, Satellite) pour garantir que l'entreprise ne soit jamais déconnectée. En 2026, si la fibre d'Algérie Télécom coupe, le SD-WAN bascule automatiquement sur la 5G sans que les employés ne s'en aperçoivent. C'est la survie logistique par l'automatisation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Packet Sniffing' and is it legal in 2026?",
+    "output": "Packet sniffing is capturing data as it travels across a network. It’s legal for network admins to troubleshoot problems, but illegal for hackers trying to steal passwords. In 2026, almost everything is encrypted (HTTPS), so a 'sniffer' only sees gibberish, not your actual messages.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يصر المبرمجون على استخدام 'الوضع الليلي' (Dark Mode)؟",
+    "output": "ليس فقط لأنه يبدو 'كول'. في 2026، شاشات OLED توفر الطاقة عند استخدام اللون الأسود (لأن البكسلات تنطفئ تماماً). كما أنه يقلل من 'إجهاد العين' خلال ساعات العمل الطويلة. هو اختيار لوجستي يوازن بين صحة العين وكفاءة البطارية.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Air-Gap' en cybersécurité ?",
+    "output": "C'est la sécurité ultime : un ordinateur qui n'est connecté à RIEN, ni Wi-Fi, ni câble, ni Bluetooth. En 2026, c'est la seule façon de protéger des secrets d'État ou des clés de crypto-monnaies contre les pirates. Pour voler les données, il faut physiquement entrer dans la pièce avec une clé USB.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Half-Duplex' vs 'Full-Duplex' in 2026 networking?",
+    "output": "Half-duplex is like a walkie-talkie: only one person can talk at a time. Old Wi-Fi worked like this. Full-duplex is like a phone call: both can talk simultaneously. Modern 2026 Ethernet and advanced Wi-Fi 7 features allow for full-duplex-like performance, cutting down waiting times to zero.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'UPnP' ولماذا ينصح الخبراء بإطفائها؟",
+    "output": "تسمح للأجهزة بفتح 'أبواب' (Ports) في الراوتر تلقائياً لتسهيل الألعاب أو الكاميرات. المشكلة في 2026 هي أن البرمجيات الخبيثة يمكنها استخدام نفس الميزة لفتح 'باب خلفي' لجهازك دون علمك. الأمان اللوجستي يقتضي إطفاءها وفتح المنافذ يدوياً عند الحاجة فقط.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi la 5G ne remplace-t-elle pas la Fibre en 2026 ?",
+    "output": "Parce que l'air a ses limites physiques. La 5G est géniale pour la mobilité, mais elle est instable face aux murs et à la pluie. La Fibre est un tunnel privé et protégé. En 2026, la Fibre est le 'camion de transport' massif et stable, tandis que la 5G est le 'coursier à vélo' rapide mais limité.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' in the context of 2026 Satellite Internet?",
+    "output": "Satellite internet (like Starlink) has improved because the satellites are much closer to Earth. In 2026, the signal only has to travel about 550km up and down, resulting in 25-40ms ping. It’s a logistical miracle that makes gaming possible in the middle of the Sahara.",
+    "lang": "en"
+  }
+]

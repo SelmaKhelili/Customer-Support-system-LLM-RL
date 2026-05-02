@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "When doing a traceroute, what does it mean if hop 5 shows 'Request timed out' but hop 6 replies successfully?",
+    "output": "This does not mean the connection is broken. It simply means the router at hop 5 has been configured by its administrator to silently ignore and drop ICMP ping requests to save CPU resources. However, it is still perfectly doing its main job: routing your actual data packet forward to hop 6.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is fiber optic better than ADSL?",
+    "output": "Fiber optic uses light to send data instead of electrical signals over copper wires. This makes it much faster and immune to weather interference. You get symmetrical speeds meaning uploads are as fast as downloads which older copper networks cannot do.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does the router location matter?",
+    "output": "Router location is extremely important. WiFi signals weaken when they pass through thick walls or near large metal appliances. The best spot is in the center of your home and elevated on a shelf to ensure the signal spreads evenly in all directions.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is the difference between 2.4GHz and 5GHz?",
+    "output": "The 2.4 band travels farther and goes through walls easily but it is slower and more crowded. The 5 band is much faster and less crowded but it has a shorter range and struggles to penetrate solid objects. Use 5 for gaming in the same room and 2.4 for distant rooms.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my ping high when downloading is fast?",
+    "output": "Download speed measures how much data you can pull at once while ping measures the reaction time between your device and the server. If your ping is high it is usually because you are playing over a wireless connection or the game server is located far away.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Should I buy a mesh network or a WiFi extender?",
+    "output": "A WiFi extender just catches your current signal and repeats it which often cuts your speed in half. A mesh network uses multiple smart nodes that talk to each other to blanket your home in a single seamless network without losing speed. Mesh is vastly superior for large homes.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my WiFi drop out at night?",
+    "output": "If your connection drops out at the exact same time every night it is likely your router installing automatic firmware updates or performing a scheduled reboot. You can change this schedule in the router settings page so it happens at a more convenient time.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How often should I change my WiFi password?",
+    "output": "You should change your password immediately if you suspect someone is stealing your internet. Otherwise changing it once a year is a good practice to disconnect old devices you no longer use and kick off neighbors who might have guessed it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my internet slow after I use 100GB?",
+    "output": "Many internet plans have a fair use policy. Once you download a certain massive amount of data the provider will intentionally throttle your speed to prevent network congestion for other users. You will need to upgrade to a true unlimited plan to avoid this.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do I need a static IP address?",
+    "output": "Most home users do not need a static address because the standard dynamic address works perfectly for browsing and streaming. You only need a static address if you run a server from home or need to remotely access your security cameras from outside.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I put a VPN directly on my router?",
+    "output": "Yes you can install a Virtual Private Network directly on your router but the router must have a powerful processor to encrypt all that traffic. Cheap routers will struggle and your overall internet speed will drop significantly due to the heavy processing required.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is 5G home internet as good as fiber?",
+    "output": "Home 5G is great because it requires no wires and sets up in minutes. However fiber is still the king of reliability and low latency. 5G speeds fluctuate based on network congestion and weather while fiber provides a constant dedicated connection to your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why will my smart bulb not connect to the router?",
+    "output": "Most smart home devices like bulbs and plugs only contain cheap 2.4 WiFi chips. If your phone is connected to the 5 band during setup the app might fail to pass the network details to the bulb. Force your phone onto the 2.4 network first and try again.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is hiding my WiFi network name safer?",
+    "output": "Hiding your network name stops your neighbors from seeing it in their list but it does not stop a dedicated hacker. Hackers use special software that can easily detect hidden networks. A strong password is the only real way to keep your network secure.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How do I know if my modem is outdated?",
+    "output": "If you are paying for gigabit internet but your devices only receive a fraction of that speed your modem might be the bottleneck. If your modem is older than five years or gets extremely hot to the touch it is definitely time to request a new one from your provider.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What is port forwarding and do I need it?",
+    "output": "Port forwarding tells your router to send specific internet traffic directly to a specific device like your gaming console. This fixes strict NAT type errors and helps you connect to multiplayer matches faster without the router firewall blocking the connection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why is my data running out so fast?",
+    "output": "Video streaming apps play content in the highest possible resolution by default. If you bought a new television it is probably streaming in 4K resolution which uses huge amounts of data compared to standard high definition. Lower the video quality in your app settings.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does weather affect my fiber connection?",
+    "output": "True fiber optic cables are entirely made of glass and transmit light so they are completely immune to water and electromagnetic interference. However if the connection box on the street loses power during a storm your internet will still go down.",
+    "lang": "en"
+  },
+  {
+    "instruction": "What happens if two routers use the same channel?",
+    "output": "When two routers use the exact same frequency channel they have to wait for each other to stop talking before they can send data. This causes interference and slows down the internet for everyone. Changing the channel in your settings will solve this congestion.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can someone steal my WiFi if they have my IP address?",
+    "output": "Knowing your address is not enough to steal your WiFi. Your address just tells them where your router lives on the internet. To actually steal your wireless connection they must be physically near your house and know your secret WiFi password.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Will turning off the router at night save money?",
+    "output": "Turning off your router saves a tiny amount of electricity but it causes more problems than it solves. Routers are designed to stay on continuously so they can receive vital security updates overnight. Turning them off interrupts these updates and shortens the lifespan of the device.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Why does my phone say connected without internet?",
+    "output": "Connected without internet means your phone successfully communicated with the router and got the correct password but the router itself cannot reach the outside world. This usually means the main cable is unplugged or there is a general outage in your neighborhood.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Is a wired ethernet connection always faster than WiFi?",
+    "output": "Yes a wired connection is always faster and more stable than wireless. A physical cable provides a dedicated highway for your data with zero interference from other devices. Always use a cable for smart televisions and gaming consoles if possible.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can a microwave really mess up my internet?",
+    "output": "Yes microwave ovens operate on the exact same 2.4 frequency band as older WiFi signals. When you turn on a leaky microwave it floods the airwaves with electromagnetic noise which will instantly disconnect any wireless devices that are too close to the kitchen.",
+    "lang": "en"
+  },
+  {
+    "instruction": "How many devices can my router handle at once?",
+    "output": "A standard router provided by your internet company can usually handle around 30 devices before it starts freezing. If you have a smart home with dozens of switches and bulbs you need to buy a high end router with more memory to manage all those simultaneous connections.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Do gold plated ethernet cables make the internet faster?",
+    "output": "Gold plated cables are a complete waste of money for internet data. Network data is completely digital meaning it is sent as ones and zeros. The data either arrives perfectly or it does not arrive at all. The gold plating does not make the ones and zeros travel any faster.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل الألياف البصرية أفضل من خطوط المشتركين الرقمية النحاسية؟",
+    "output": "تعتمد الألياف البصرية على الضوء لنقل البيانات بدلا من الإشارات الكهربائية عبر الأسلاك النحاسية. هذا يجعلها أسرع بكثير ومقاومة للتداخلات الجوية. ستحصل على سرعات متماثلة مما يعني أن سرعة الرفع ستكون مساوية لسرعة التحميل وهو ما لا يمكن للشبكات النحاسية القديمة توفيره.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "هل يهم مكان وضع جهاز التوجيه في المنزل؟",
+    "output": "مكان جهاز التوجيه في غاية الأهمية. تضعف إشارات الشبكة اللاسلكية عندما تمر عبر الجدران السميكة أو بالقرب من الأجهزة المعدنية الكبيرة. أفضل مكان هو في وسط منزلك ومرتفع على رف لضمان انتشار الإشارة بالتساوي في جميع الاتجاهات.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "ما هو الفرق بين شبكة 2.4 جيجاهرتز وشبكة 5 جيجاهرتز؟",
+    "output": "نطاق 2.4 يسافر لمسافات أبعد ويخترق الجدران بسهولة لكنه أبطأ وأكثر ازدحاما. أما نطاق 5 فهو أسرع بكثير وأقل ازدحاما لكن مداه أقصر ويواجه صعوبة في اختراق الأجسام الصلبة. استخدم 5 للألعاب في نفس الغرفة و2.4 للغرف البعيدة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "لماذا يكون وقت الاستجابة عاليا جدا في الألعاب رغم سرعة التحميل؟",
+    "output": "تقيس سرعة التحميل كمية البيانات التي يمكنك سحبها في وقت واحد بينما يقيس وقت الاستجابة سرعة التفاعل بين جهازك والخادم. إذا كان وقت الاستجابة لديك مرتفعا فذلك غالبا لأنك تلعب عبر اتصال لاسلكي أو لأن خادم اللعبة يقع في مكان بعيد جدا.",
+    "lang": "ar"
+  }
+]

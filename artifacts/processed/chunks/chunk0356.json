@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Comment améliorer le Ping pour Valorant ou CS:GO ?",
+    "output": "Oubliez le Wi-Fi, utilisez un câble Ethernet. Ensuite, fermez toutes les applis comme Discord (overlay), Chrome ou OneDrive qui utilisent de la bande passante. Enfin, vérifiez si votre routeur a un mode 'Gaming' ou 'Low Latency' pour donner la priorité absolue à vos paquets de jeu.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Fiber to the Room' (FTTR)?",
+    "output": "In 2026, FTTR is the ultimate home setup. Instead of one modem in the living room, a micro-fiber cable is pulled to every room, ending in a small 'node.' It guarantees 1Gbps speed in every corner of the house, eliminating Wi-Fi dead zones forever.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يؤثر 'الميكروويف' على جودة الإنترنت؟",
+    "output": "نعم، إذا كنت تستخدم تردد **2.4GHz**. الميكروويف يعمل بنفس التردد تقريباً. عندما يسخن أحدهم الغداء، ستلاحظ أن الفيديو يقطع أو الإنترنت تنفصل. الحل هو الانتقال لتردد **5GHz**؛ فهو بعيد تماماً عن 'ضجيج' أجهزة المطبخ.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les téléchargements sur Steam sont-ils plus rapides que sur mon navigateur ?",
+    "output": "Steam utilise des serveurs très performants et télécharge les fichiers de manière 'compressée' et en plusieurs morceaux simultanés. Votre navigateur, lui, télécharge souvent un seul flux 'brut'. En 2026, Steam est l'un des meilleurs outils pour tester la vitesse réelle de votre ligne.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Baud Rate' and does it matter today?",
+    "output": "It's an ancient term from the dial-up era referring to symbol changes per second. In 2026, we talk in **Gigabits per second**. You might only see 'Baud Rate' in deep console settings for industrial hardware, but for your home fiber, it's irrelevant. Focus on your Ping and Mbps instead.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني جعل 'البلايستيشن' يحمل الألعاب بسرعة أكبر؟",
+    "output": "1. استخدم كابل إيثرنت. 2. غير الـ DNS في إعدادات الشبكة إلى `8.8.8.8` و `8.8.4.4`. 3. غيّر قيمة الـ **MTU** إلى **1473** أو **1450** (أحياناً تساعد في تجاوز زحمة السيرفرات). 4. الأهم: ضع الجهاز في 'Rest Mode' أثناء التحميل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "C'est quoi un 'Double NAT' et comment s'en débarrasser ?",
+    "output": "Cela arrive quand vous avez deux routeurs l'un derrière l'autre. Ça bloque les jeux en ligne et les accès à distance. La solution est de mettre le premier (la box d'Algérie Télécom) en mode **Bridge** ou de désactiver le DHCP du deuxième routeur pour qu'il serve juste de borne Wi-Fi.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Jitter' in a network test?",
+    "output": "Jitter is the 'variation' in your Ping. If your Ping is 40ms, 45ms, 42ms, that's low jitter (good). If it's 40ms, 500ms, 30ms, that's high jitter (bad). High jitter makes video calls freeze and games stutter, even if your 'average' speed is high.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني ميزة 'Band Steering' في المودمات الجديدة؟",
+    "output": "هي ميزة تدمج ترددي 2.4 و 5 جيجاهرتز في اسم شبكة واحد. المودم يقرر تلقائياً إرسالك للتردد الأسرع إذا كنت قريباً، أو التردد الأقوى إذا كنت بعيداً. هي مريحة لكن المحترفين يفضلون فصلهما للتحكم اليدوي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si ma ligne ADSL est saturée ?",
+    "output": "Si votre débit s'effondre entre 19h et 23h alors que vous êtes seul à la maison, c'est la 'saturation de quartier.' Trop de gens sont connectés au même MSAN (l'armoire dans la rue). En 2026, la seule vraie solution est de passer à la Fibre (Idoom Fiber) pour avoir un débit dédié.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'OFDMA' in Wi-Fi 6/7?",
+    "output": "Imagine a delivery truck. Without OFDMA, the truck delivers to one house and comes back. With OFDMA, the truck delivers small packages to 4 houses in one trip. It drastically reduces waiting time (latency) for all devices in your home.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني إخفاء شبكة الواي فاي لزيادة الأمان؟",
+    "output": "يمكنك إخفاء الـ SSID، لكن هذا 'أمان وهمي'. الهاكرز المبتدئون يمكنهم كشف الشبكات المخفية بسهولة ببرامج مجانية. الأفضل هو تركها ظاهرة مع كلمة سر قوية جداً وتفعيل تشفير **WPA3**. الإخفاء يسبب أحياناً مشاكل في اتصال الأجهزة القديمة.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box clignote-t-elle sans arrêt ?",
+    "output": "Chaque voyant a un sens. Si c'est le voyant 'PON', elle cherche le signal fibre. Si c'est 'LOS', le signal est coupé. Si c'est 'LAN', c'est juste le signe qu'un appareil échange des données par câble. En 2026, un clignotement lent est souvent une mise à jour automatique en cours : ne débranchez rien !",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'WPA3-SAE'?",
+    "output": "It stands for 'Simultaneous Authentication of Equals.' It's the technical name for the handshake in WPA3 that makes it impossible for hackers to crack your password using 'Offline Dictionary' attacks. It's the strongest protection for home Wi-Fi in 2026.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا أفعل إذا نسي الفني إعطائي 'كلمة سر' الدخول للمودم؟",
+    "output": "عادة ما تكون مكتوبة في ملصق خلف المودم (Username: admin / Password: ...). إذا لم تكن هناك، جرب كلمة 'admin' في الخانتين. إذا تم تغييرها، فالحل الوحيد هو عمل **Reset** للمودم وإعادة برمجته من جديد بمعلومات اشتراكك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-ce que le Wi-Fi 6E capte mieux à travers les murs ?",
+    "output": "Non, c'est le contraire. Le Wi-Fi 6E utilise la bande **6GHz**, qui est encore plus sensible aux obstacles que le 5GHz. C'est une technologie faite pour la performance extrême dans la même pièce ou via un système Mesh performant, pas pour traverser trois murs en béton.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Zero-Wait DFS'?",
+    "output": "Normally, a router must 'listen' for 60 seconds before using certain 5GHz channels to avoid weather radars. 'Zero-Wait DFS' routers have a second chip that listens in the background, so you get those fast, empty channels instantly without any Wi-Fi blackout.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة استهلاك الإنترنت الخاص بي خلال الشهر؟",
+    "output": "في الجزائر، يمكنك الدخول لـ 'فضاء الزبون' (E-Client) عبر موقع اتصالات الجزائر. هناك تجد تفاصيل اشتراكك وتاريخ انتهاء الصلاحية. أما لمعرفة أي جهاز في منزلك يستهلك أكثر، فستحتاج لراوتر احترافي يوفر ميزة 'Traffic Monitor'.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi ma box fait-elle un petit bruit de sifflement ?",
+    "output": "C'est souvent du 'Coil Whine' (sifflement de bobine). C'est un bruit électrique normal causé par les composants qui vibrent à haute fréquence. En 2026, si le bruit est très fort, c'est peut-être le transformateur (chargeur) qui fatigue. Essayez de changer le bloc d'alimentation.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'IPv6' and should I care in 2026?",
+    "output": "IPv6 is the new address system because the world ran out of IPv4 addresses. In Algeria, we are slowly transitioning. You don't need to do anything; your modem handles it. It won't make you faster, but it makes the internet more efficient for billions of devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هو الـ 'MTU' وما هي القيمة المناسبة للألعاب في الجزائر؟",
+    "output": "الـ MTU يحدد حجم أكبر طرد بيانات يمكن إرساله. لاتصالات الجزائر، القيمة الافتراضية هي **1492**. في الألعاب، تجربة قيم مثل **1450** قد تقلل من تقطيع البيانات (Fragmentation) وتجعل الاتصال يبدو أكثر سلاسة، لكن 1492 هو المعيار الرسمي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment bloquer l'accès à internet à un appareil spécifique la nuit ?",
+    "output": "Utilisez le **Contrôle Parental** de votre box. Vous pouvez entrer l'adresse MAC du téléphone de votre enfant et définir une règle : 'Pas d'internet du dimanche au jeudi de 21h à 07h'. C'est imparable et ça évite les nuits blanches sur TikTok.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Beamforming' and do I need to enable it?",
+    "output": "It’s like a spotlight. Instead of broadcasting Wi-Fi in all directions, the router 'focuses' the signal toward your specific device. In 2026, it's usually ON by default. It greatly improves range and stability, especially for devices at the edge of your coverage area.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ماذا تعني لمبة 'WLAN' في المودم؟",
+    "output": "تعني Wireless Local Area Network. إذا كانت مشتعلة، فالواي فاي يعمل. إذا كانت تومض بسرعة، فهناك أجهزة تتبادل البيانات حالياً. إذا كانت منطفئة، فالواي فاي معطل؛ يمكنك تفعيله غالباً بالضغط على زر 'Wi-Fi' الموجود في جانب المودم.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi les adresses IP commencent-elles par 192.168 ?",
+    "output": "Ce sont des adresses réservées aux réseaux privés. Elles ne sont pas accessibles directement depuis l'extérieur. C'est comme le numéro de votre chambre d'hôtel : tout le monde sait que vous êtes à l'hôtel (IP publique), mais seul l'hôtel sait dans quelle chambre (IP privée) vous êtes.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'SSID' in simple terms?",
+    "output": "SSID is just a fancy tech name for your **Wi-Fi Name**. It stands for Service Set Identifier. When you search for Wi-Fi on your phone, the list you see is a list of SSIDs broadcasting nearby.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني تقليل البينغ باستخدام 'برامج تسريع الألعاب'؟",
+    "output": "هذه البرامج (مثل ExitLag) لا تزيد سرعة الإنترنت، بل تبحث عن 'طريق مختصر' في الخريطة العالمية للوصول للسيرفر. في الجزائر، قد تساعدك فعلاً في خفض البينغ بمقدار 10-15ms إذا كان المسار العادي لشركة الاتصالات مزدحماً أو غير مباشر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment savoir si quelqu'un 'sniffe' mon réseau ?",
+    "output": "Si vous utilisez le protocole **WPA3**, c'est presque impossible pour un amateur. En 2026, si vous suspectez un espion, vérifiez si des appareils inconnus apparaissent dans 'Client List'. Un intrus consommera de la bande passante, ce qui fera monter votre ping de manière inexpliquée.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Latency' vs 'Bandwidth'?",
+    "output": "Bandwidth is how *wide* the pipe is (how much data). Latency is how *fast* the water travels through it. For downloading a movie, you want Bandwidth. For a fast-paced game or a video call, Latency is king. Fiber gives you both, but ADSL is limited in both.",
+    "lang": "en"
+  },
+  {
+    "instruction": "لماذا يطلب مني المتصفح أحياناً 'تغيير الـ DNS'؟",
+    "output": "أحياناً يكون سيرفر الـ DNS التابع لشركة الاتصالات بطيئاً أو لا يستطيع العثور على عناوين مواقع معينة. تغيير الـ DNS لـ **Google** أو **Cloudflare** يجعل المواقع تفتح بسرعة أكبر ويحل مشاكل 'الموقع غير موجود' رغم أن الإنترنت تعمل.",
+    "lang": "ar"
+  }
+]

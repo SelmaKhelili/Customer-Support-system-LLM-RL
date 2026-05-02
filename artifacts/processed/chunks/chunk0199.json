@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "How can I stop my phone from automatically switching to Wi-Fi when I'm on a video call?",
+    "output": "Disable the 'Auto-Join' feature for that specific Wi-Fi network or turn off Wi-Fi temporarily before starting the call.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'الوضع الليلي' لتقليل استهلاك البطارية والبيانات؟",
+    "output": "يمكنك تفعيل 'توفير البيانات' من الإعدادات، حيث سيقوم بمنع التطبيقات من استهلاك البيانات في الخلفية أثناء عدم استخدام الهاتف.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la différence entre un amplificateur Wi-Fi et un système Mesh ?",
+    "output": "L'amplificateur répète le signal existant avec perte de débit, tandis que le Mesh crée un réseau unique et intelligent sans coupure.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I register my SIM card if I bought it at an airport kiosk?",
+    "output": "You must provide a copy of your passport or national ID at the kiosk. If not done, visit a retail branch to complete the biometrics registration.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد إلغاء باقة الفايبر نهائياً بسبب الانتقال للعيش خارج البلاد.",
+    "output": "يجب زيارة الفرع لتقديم طلب 'تصفية حساب' وتسليم المودم، وسيتم إصدار فاتورة نهائية بناءً على تاريخ الإلغاء.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm receiving a 'No Service' message on my 5G router. What should I check first?",
+    "output": "Check if the SIM card is properly seated and ensure the antennas are tightly screwed in. If the 'Status' light is still off, try moving the router closer to a window.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل خاصية 'التجوال الوطني' إذا كنت في منطقة نائية؟",
+    "output": "التجوال الوطني يتم تفعيله تلقائياً عند فقدان إشارة شركتنا؛ تأكد فقط من تفعيل خيار 'تجوال البيانات' (Data Roaming) في إعدادات شبكة الجوال بهاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment configurer un DNS dynamique (DDNS) sur ma box pour accéder à mon NAS ?",
+    "output": "Allez dans l'onglet 'Services' de votre routeur, choisissez votre fournisseur (ex: No-IP), et entrez votre nom d'hôte et vos identifiants pour lier votre IP à un nom de domaine.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I set up a guest Wi-Fi network that doesn't have access to my local files?",
+    "output": "Enable the 'Guest Network' feature in your router settings. Most routers automatically isolate guest traffic from the primary LAN to protect your private data.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد حجب الأرقام الدولية من الاتصال بي.",
+    "output": "يمكنك تفعيل خدمة 'حظر المكالمات الدولية الواردة' من خلال إعدادات الحماية في تطبيقنا أو بطلب الكود 3510000#.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Quelle est la procédure pour demander le dégroupage total de ma ligne ?",
+    "output": "Lors de votre souscription, demandez le dégroupage total. Cela nous permet de gérer entièrement votre ligne sans que vous ayez à payer un abonnement à l'opérateur historique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is 'Carrier Aggregation' and how do I know if it's working?",
+    "output": "It combines multiple frequency bands to increase speed. If your phone displays '4G+' or 'LTE-A' instead of just '4G', Carrier Aggregation is active.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني معرفة كمية البيانات المستهلكة عبر 'نقطة الاتصال' (Hotspot)؟",
+    "output": "في إعدادات 'استخدام البيانات' على هاتفك، اضغط على 'نقطة اتصال الواي فاي' لرؤية إجمالي البيانات التي استهلكتها الأجهزة المرتبطة بهاتفك.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Mon décodeur TV affiche une erreur 'S3'. Que faire ?",
+    "output": "L'erreur S3 indique un problème de réception du signal. Vérifiez le branchement du câble coaxial ou Ethernet et redémarrez votre box internet.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How do I change the Wi-Fi encryption from WPA2 to WPA3?",
+    "output": "Access your router's Wireless Security settings. If your hardware supports it, select 'WPA3-SAE' from the dropdown menu to enhance your network security.",
+    "lang": "en"
+  },
+  {
+    "instruction": "هل يمكنني ربط طابعة قديمة بالراوتر عبر منفذ USB؟",
+    "output": "نعم، إذا كان الراوتر يدعم 'خادم الطابعة' (Printer Server)، قم بتوصيلها بالمنفذ الخلفي وتفعيل الميزة من إعدادات البرامج في صفحة الراوتر.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment résilier une option payante souscrite par erreur via SMS ?",
+    "output": "Envoyez le mot 'STOP' au numéro court qui vous a envoyé le message de confirmation pour mettre fin immédiatement à l'abonnement.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "I want to enable 'Band Steering' on my router. What does it do?",
+    "output": "Band Steering automatically pushes dual-band devices to the faster 5GHz frequency, leaving the 2.4GHz band less crowded for older devices.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أواجه مشكلة في تفعيل شريحة eSIM على ساعة آبل.",
+    "output": "تأكد أن هاتفك متصل بشبكة الواي فاي، ثم افتح تطبيق Watch واذهب إلى 'خلوي'. إذا استمرت المشكلة، قد تحتاج إلى إعادة إصدار كود QR جديد.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Pourquoi mon adresse IP est-elle localisée dans une autre ville ?",
+    "output": "Les adresses IP sont attribuées dynamiquement par nos serveurs centraux. La géolocalisation dépend du point de sortie de notre réseau national, pas de votre adresse exacte.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "How can I reduce the power of my Wi-Fi signal to limit it to one room?",
+    "output": "Go to 'Advanced Wireless Settings' and look for 'Transmit Power'. Set it to 'Low' or 'Medium' to reduce the signal's range outside the room.",
+    "lang": "en"
+  },
+  {
+    "instruction": "ما هي ميزة 'التجوال الذكي' (Smart Roaming) في شبكة المش؟",
+    "output": "تسمح هذه الميزة لأجهزتك بالانتقال بسلاسة بين نقاط البث (Mesh Nodes) دون انقطاع الاتصال عند التحرك داخل المنزل.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Est-il possible de programmer l'extinction du Wi-Fi la nuit ?",
+    "output": "Oui, utilisez la fonction 'Wi-Fi Scheduling' dans les paramètres de votre routeur pour définir des plages horaires d'activation et de désactivation automatique.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What should I do if my SIM card tray is stuck?",
+    "output": "Do not force it. Use the official SIM ejector tool and apply firm, straight pressure. If it remains stuck, bring it to a service center to avoid damaging the internal pins.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تفعيل 'تشفير المكالمات' في هاتفي؟",
+    "output": "المكالمات عبر شبكتنا مشفرة تلقائياً بتقنيات GSM/LTE. لمزيد من الأمان، تأكد من استخدام ميزة VoLTE التي توفر بروتوكولات حماية أحدث.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "I'm setting up a small office. Should I use a Mesh system or an Access Point with Ethernet backhaul?",
+    "output": "For the best performance, an Access Point with Ethernet backhaul is superior as it provides a dedicated wired link to the router, whereas Mesh relies on wireless signals which can be degraded by walls.",
+    "lang": "en"
+  },
+  {
+    "instruction": "كيف يمكنني تحويل رصيد من هاتفي إلى رقم آخر في دولة أخرى؟",
+    "output": "خدمة تحويل الرصيد الدولي متاحة عبر تطبيقنا؛ اختر 'تحويل دولي'، أدخل رقم المستلم مع رمز الدولة، وسيتم خصم المبلغ من رصيدك الحالي.",
+    "lang": "ar"
+  },
+  {
+    "instruction": "Comment activer le filtrage par adresse MAC sur mon routeur ?",
+    "output": "Allez dans 'Sécurité' > 'Filtrage MAC'. Ajoutez les adresses physiques de vos appareils autorisés et activez la 'Liste Blanche' pour bloquer tout autre appareil.",
+    "lang": "fr"
+  },
+  {
+    "instruction": "What is the difference between a Public IP and a Private IP?",
+    "output": "A Public IP is your unique address on the global internet, while a Private IP is assigned by your router to identify devices within your local home network.",
+    "lang": "en"
+  },
+  {
+    "instruction": "أريد تفعيل ميزة 'الانتظار' للمكالمات أثناء التحدث.",
+    "output": "لتفعيل انتظار المكالمات، اطلب الكود *43# ثم اتصال. ستتلقى نغمة تنبيه إذا حاول شخص آخر الاتصال بك أثناء انشغالك بمكالمة أخرى.",
+    "lang": "ar"
+  }
+]

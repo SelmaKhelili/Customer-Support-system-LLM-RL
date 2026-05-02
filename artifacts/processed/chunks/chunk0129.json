@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Great job, guys. My bill went up $10 for absolutely no reason. Outstanding customer service.",
+    "output": "I apologize for the unwelcome surprise. Let's take a look. The $10 increase is because the 12-month promotional discount on your internet plan expired yesterday. However, I'd be happy to review your account to see if you qualify for any of our new current promotions to get that price back down.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Let me guess, the solution to my router flashing red is to 'unplug it and plug it back in'?",
+    "output": "You guessed it! While it sounds cliché, unplugging it clears the router's temporary memory and forces it to renegotiate a fresh connection with our servers, which genuinely fixes about 80% of issues. If you've already tried that and it's still flashing red, let me know and we will run a deeper diagnostic.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Wow, 3 Mbps download speed. Is it 2004 again? I'm supposed to have Gigabit.",
+    "output": "I certainly agree that 3 Mbps is nowhere near Gigabit speeds. That usually indicates a severe signal degradation on the coax line or a faulty modem. Are you testing this over Wi-Fi or with an Ethernet cord plugged directly into the modem? Let's isolate the issue so we can fix it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Thanks for the 'unlimited' data that takes 5 minutes to load a single webpage. Very generous.",
+    "output": "I hear your sarcasm, and I'd be annoyed too if my unlimited data was crawling. I see you are currently in an area heavily congested with a local festival. Because the tower is overwhelmed, your data is slowed down. Connecting to a local Wi-Fi network is your best bet until the crowd clears out.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Fantastic, you sent me a 'new' phone for my warranty replacement and it has a scratch on the screen.",
+    "output": "That is definitely not the standard we aim for. Warranty replacements are certified refurbished devices, but they should be in pristine cosmetic condition. I apologize for this oversight. I will process an immediate exchange for a pristine device and waive any restocking fees.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I love paying $100 a month just to get told by an app that I'm roaming in my own living room.",
+    "output": "That is definitely bizarre, and you shouldn't be roaming in your own home. This sometimes happens if you live near an international border, or if a local micro-cell is misconfigured. I can push a network update to your SIM card and manually restrict it to our domestic towers so this stops happening.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Sure, another 'planned maintenance' right in the middle of the workday. Perfect timing.",
+    "output": "I apologize for the inconvenience. We try to schedule maintenance between 1 AM and 5 AM to minimize disruption, but sometimes emergency upgrades have to happen during the day to prevent a larger network crash. This outage should last no longer than 30 minutes. I'm applying a $10 credit to your account for the hassle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "It's so fun when my smart TV disconnects from Wi-Fi every 10 minutes. Really enhances the movie.",
+    "output": "I know how jarring it is to have a movie constantly interrupted. Smart TVs are notorious for having weak Wi-Fi antennas. If your TV is close enough to the router, plugging an Ethernet cable directly from the router to the TV will solve this permanently. If not, we might need to adjust your Wi-Fi channel.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Ah yes, the classic 'transfer you to another department' trick. Am I going to get hung up on this time?",
+    "output": "I apologize if you've been bounced around today. I assure you I will not hang up. I actually have the tools right here to process your device cancellation, so no further transfers are necessary. Let's get this taken care of together right now.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Good morning. Could you kindly help me understand my billing statement? I'm a bit confused by page 2.",
+    "output": "Good morning! I would be absolutely delighted to help you read through your statement. Page 2 usually breaks down the taxes and government surcharges. Which specific line item on that page is causing confusion?",
+    "lang": "en"
+  },
+  {
+    "instruction": "Hello there, I was wondering if it might be possible to upgrade my data plan without extending my contract?",
+    "output": "Hello! Yes, it is entirely possible. Changing your data plan up or down does not extend or alter your current contract or device payment agreements. I can help you move to the higher data tier today, and it will take effect on your next billing cycle.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Excuse me, I'm hoping you can assist me. I seem to have lost my PUK code and my phone is locked.",
+    "output": "I can certainly help you with that. A locked SIM card can be stressful, but it's an easy fix. After verifying your account PIN, I can generate your 8-digit PUK code for you right here so you can unlock your device and get back to using it.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I would greatly appreciate it if you could tell me how to set up automatic payments.",
+    "output": "I would be happy to guide you through that. Enrolling in AutoPay also saves you $5 a month! You can set it up through our website under 'Billing', but if you have your routing and account number handy, I can securely set it up for you right now over the phone.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Pardon me, but I believe there might be a small error on my invoice regarding a roaming charge.",
+    "output": "Thank you for bringing this to my attention. Let's take a look. I see the $15 roaming charge from the 12th. Since you have the North America plan, that charge from Canada was indeed applied in error by our system. I am reversing that $15 charge immediately.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Would you mind checking if my address is eligible for the new fiber optic service? Thank you.",
+    "output": "It would be my pleasure. Please give me just a moment while I check our infrastructure map for your address. Great news! Your neighborhood was just wired for fiber last month. You are eligible for symmetrical Gigabit speeds. Would you like to hear about the pricing?",
+    "lang": "en"
+  },
+  {
+    "instruction": "If it isn't too much trouble, could you explain the difference between the Basic and Premium insurance?",
+    "output": "Not a trouble at all. Basic insurance ($8/mo) covers hardware malfunctions, screen repairs, and accidental liquid damage. Premium insurance ($15/mo) covers all of that, plus loss and theft, and includes 24/7 priority tech support and identity theft protection.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Hello. I am calling on behalf of my elderly mother to cancel her landline service, please.",
+    "output": "Hello. I can certainly assist you with this. To proceed, I will just need to verify you as an authorized user on her account, or briefly speak to her to get her verbal consent to make you the account manager. Do you happen to have her account PIN?",
+    "lang": "en"
+  },
+  {
+    "instruction": "Thank you for taking my call. Could you please show me how to block international calls on my line?",
+    "output": "You are very welcome! Blocking outbound international calls is a great way to prevent accidental charges. I can place an 'International Dialing Block' directly on your line from my system. This is completely free. Shall I apply it to just your line, or all lines on the account?",
+    "lang": "en"
+  },
+  {
+    "instruction": "Good afternoon! I'm hoping to get some advice on which router would be best for a large home.",
+    "output": "Good afternoon! For a larger home, especially anything over 2,500 square feet or with multiple floors, I highly recommend our Mesh Wi-Fi system. Instead of one single router, it uses a main hub and two smaller 'nodes' placed around the house to bathe the entire home in a strong, seamless signal.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I need to put my modem in Bridge Mode. Can you push the configuration file or do I need to access the GUI at 192.168.100.1?",
+    "output": "I can actually do it from my end, or you can do it via the GUI if you prefer. If I push the config now, it will reboot the modem and disable the routing and DHCP functions, passing the public IP straight to your personal router's WAN port. Ready for me to push it?",
+    "lang": "en"
+  },
+  {
+    "instruction": "My homelab's reverse proxy isn't working. Are you guys blocking ports 80 and 443 on residential connections?",
+    "output": "Yes, on standard residential plans, we proactively block ports 80, 443, and 25 to prevent customers from running unsecure web and mail servers, which mitigates spam and botnets. To open those ports, you would need to upgrade to a Business Internet plan, which also provides a Static IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm running a traceroute to a gaming server and I'm seeing massive packet loss on the third hop at your peering node.",
+    "output": "That's excellent troubleshooting. If the packet loss is starting at our peering node and carrying through to the destination, it indicates a routing issue or congestion on our edge network. Could you copy and paste that traceroute output? I will escalate this directly to our Tier 3 NOC engineers for investigation.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Does your IPv6 implementation use dual-stack or DS-Lite? I need to know for my firewall rules.",
+    "output": "We deploy a native Dual-Stack IPv4/IPv6 implementation. You will receive a routable IPv4 address (subject to dynamic changes) alongside a /56 IPv6 prefix delegation. You won't have to deal with the MTU or port-forwarding limitations associated with DS-Lite.",
+    "lang": "en"
+  },
+  {
+    "instruction": "I'm looking at my router logs and seeing a flood of UDP traffic on port 53. Am I being used in a DNS amplification attack?",
+    "output": "If you are seeing a massive influx of unsolicited UDP port 53 traffic, it is very likely your IP is being targeted or utilized in a DNS reflection/amplification attack. I will request our security team to apply an ACL filter to your IP immediately, and I recommend rebooting your modem to pull a new dynamic IP.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I request a custom PTR record for my Static IP so my self-hosted email doesn't get flagged as spam?",
+    "output": "Yes, absolutely. Since you are on a Business plan with a Static IP, we can configure a Reverse DNS (PTR) record for you. Just provide me with the exact domain name you want associated with your IP address, and I will submit the ticket. It usually propagates within 24 to 48 hours.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My fiber ONT is showing a red LOS light but a green PON light. Is the optical tx/rx threshold out of spec?",
+    "output": "That light combination is unusual. A red LOS (Loss of Signal) means no light is reaching the ONT, so the PON (Passive Optical Network) light should normally be off. This implies the ONT firmware is frozen or the optical transceiver has failed. I am dispatching a technician to replace the ONT.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Are you using CGNAT? My Plex server says 'Double NAT detected' and remote access is failing.",
+    "output": "Yes, we recently transitioned to CGNAT (Carrier-Grade NAT) for our residential cellular home internet due to IPv4 exhaustion. This means you do not have a dedicated public IPv4 address, which breaks traditional port forwarding. You might want to look into a solution like Tailscale or Cloudflare Tunnels to expose your Plex server.",
+    "lang": "en"
+  },
+  {
+    "instruction": "Can I configure custom VLANs on the managed switch you provide with the enterprise plan?",
+    "output": "Yes. As an enterprise customer, you have read/write access to the managed switch via our cloud portal. You can tag and untag ports for specific 802.1Q VLANs to separate your guest Wi-Fi, VoIP phones, and corporate data networks.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My BGP session with your edge router flapped three times last night. Can you check your logs for any hold timer expirations?",
+    "output": "I see you are a dedicated fiber client. I'm pulling up the BGP logs for your ASN now. Yes, I see the flaps. Our logs show we missed three consecutive keepalives from your router, which triggered the hold timer expiration. Let's verify the physical link integrity and ensure your router isn't experiencing high CPU utilization.",
+    "lang": "en"
+  },
+  {
+    "instruction": "My magic internet box is blinking orange and the Google isn't working on my iPad.",
+    "output": "I can help get your internet back! The blinking orange light usually means the box is trying to connect to our network. First, let's make sure the cable going into the wall is pushed in tight. Then, unplug the power cord from the back, count to 10, and plug it back in. Let me know when the light turns green.",
+    "lang": "en"
+  }
+]
